@@ -1,3 +1,5 @@
+# Public pages are open to search engines and AI assistants (OAI-SearchBot, GPTBot,
+# ClaudeBot, PerplexityBot, Google-Extended and others). Product summary: /llms.txt, /llms-full.txt
 User-agent: *
 Allow: /
 Disallow: /me/

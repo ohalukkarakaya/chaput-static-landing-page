@@ -46,7 +46,8 @@
   } catch (_) {}
 
   var prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
-  if (storedTheme === 'dark' || (!storedTheme && prefersDark)) {
+  // Light by default to match the homepage; dark only when the visitor picks it.
+  if (storedTheme === 'dark') {
     body.classList.add('theme-dark');
   }
 

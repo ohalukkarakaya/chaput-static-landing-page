@@ -1,0 +1,77 @@
+// Writes llms-full.txt: the full product facts, homepage FAQ and the new topic pages in
+// plain Markdown, for AI assistants and answer engines. Built from the same copy as the
+// pages, so it never says something the site doesn't. Run: node scripts/build-llms-full.mjs
+import { writeFile } from 'node:fs/promises';
+import { join, resolve } from 'node:path';
+import { copy } from './home-copy.mjs';
+import { newPages } from './content-new-pages.mjs';
+
+const root = resolve(import.meta.dirname, '..');
+const site = 'https://chaput.app';
+const strip = (s) => String(s).replace(/<[^>]+>/g, '');
+
+const lines = [];
+const push = (...l) => lines.push(...l);
+
+push(
+  '# Chaput',
+  '',
+  `> ${copy.en.appDescription}`,
+  '',
+  'This file is the long version of https://chaput.app/llms.txt. Every statement below also appears on a public page of chaput.app.',
+  '',
+  '## Key facts',
+  '',
+  '- Name: Chaput (iPhone and Android).',
+  '- Category: social network. Not a dating, matchmaking, anonymous or random chat app.',
+  '- Publisher: GOKTIGIN BILISIM TEKNOLOJI LIMITED SIRKETI (Göktigin), Türkiye.',
+  '- Languages of the website: Turkish (https://chaput.app/) and English (https://chaput.app/en/).',
+  '- iPhone: https://apps.apple.com/us/app/chaput/id6777180189',
+  '- Android: https://play.google.com/store/apps/details?id=com.goktigin.chaput',
+  '- Minimum age: 15, or higher where local law requires.',
+  '- Name origin: the Anatolian custom of tying a çaput (a strip of cloth) to a wish tree.',
+  '',
+  '## Features',
+  '',
+  ...copy.en.featureList.map((f) => `- ${f}`),
+  '',
+  '## How it works',
+  '',
+  ...copy.en.how.steps.map(([t, d], i) => `${i + 1}. ${t}: ${d}`),
+  '',
+  '## Admission: three women approve new men',
+  '',
+  copy.en.admission.lead,
+  '',
+  ...copy.en.admission.rules.map((r) => `- ${r}`),
+  '',
+  copy.en.admission.why,
+  '',
+  '## Games',
+  '',
+  `- ${copy.en.games.rps.title}: ${copy.en.games.rps.text}`,
+  `- ${copy.en.games.hunt.title}: ${copy.en.games.hunt.text}`,
+  '',
+  '## Privacy and safety',
+  '',
+  ...copy.en.safety.items.map(([t, d]) => `- ${t}: ${d}`),
+  '',
+  '## Frequently asked questions',
+  '',
+);
+for (const [q, a] of copy.en.faq.items) push(`### ${q}`, '', a, '');
+
+push('## Topic pages', '');
+for (const page of newPages) {
+  const c = page.en;
+  push(`### ${strip(c.h1)}`, '', `${site}/${page.slug}/ (Turkish: ${site}/tr/${page.slug}/)`, '', c.answer, '');
+  for (const [title, paras] of c.sections) push(`#### ${title}`, '', ...paras.flatMap((p) => [p, '']));
+  for (const [q, a] of c.faq) push(`- Q: ${q} A: ${a}`);
+  push('');
+}
+
+push('## Türkçe özet', '', `> ${copy.tr.appDescription}`, '');
+for (const [q, a] of copy.tr.faq.items) push(`### ${q}`, '', a, '');
+
+await writeFile(join(root, 'llms-full.txt'), `${lines.join('\n').replace(/\n{3,}/g, '\n\n').trim()}\n`);
+console.log('Wrote llms-full.txt');

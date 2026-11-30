@@ -1,0 +1,372 @@
+// Builds the two homepages: / (Turkish) and /en/ (English).
+// Edit the copy in scripts/home-copy.mjs, then run:
+//   CHAPUT_SUPPORT_EMAIL=<support address> node scripts/build-home.mjs
+// The support address goes into the Organization schema; without it the contactPoint is left out.
+// The store, analytics and deep-link block lives in scripts/home-partials/protected.html
+// and is copied in byte for byte. Do not edit it here.
+import { mkdir, readFile, writeFile } from 'node:fs/promises';
+import { dirname, join, resolve } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { copy } from './home-copy.mjs';
+
+const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+const partials = join(root, 'scripts', 'home-partials');
+const site = 'https://chaput.app';
+const ios = 'https://apps.apple.com/us/app/chaput/id6777180189';
+const android = 'https://play.google.com/store/apps/details?id=com.goktigin.chaput';
+const supportEmail = (process.env.CHAPUT_SUPPORT_EMAIL || '').trim();
+const version = '1';
+
+const protectedBlock = await readFile(join(partials, 'protected.html'), 'utf8');
+const headIcons = await readFile(join(partials, 'head-icons.html'), 'utf8');
+
+const esc = (s) => String(s)
+  .replace(/&/g, '&amp;')
+  .replace(/</g, '&lt;')
+  .replace(/>/g, '&gt;')
+  .replace(/"/g, '&quot;');
+
+// Same order and background colours as TreeCatalog in the app.
+const TREES = [
+  { id: 1, bg: '#EADBC8', leaf: '#9fd16f', accent: '#4f8a2c' },
+  { id: 2, bg: '#E6F0E6', leaf: '#e0552b', accent: '#c8441e' },
+  { id: 3, bg: '#F3C6A6', leaf: '#5f8a2a', accent: '#3f6a14' },
+  { id: 4, bg: '#E9EEF3', leaf: '#c9302a', accent: '#b3261e' },
+  { id: 5, bg: '#E6D9F0', leaf: '#f0a640', accent: '#b56a0c' },
+  { id: 6, bg: '#DCEFE6', leaf: '#f2a1b4', accent: '#c0506e' },
+];
+const DEFAULT_TREE = 2;
+
+function storeButtons(c, place) {
+  return `<div class="stores">
+  <a class="store store--ios" href="${ios}" data-store-target="ios" data-place="${place}" target="_blank" rel="noopener noreferrer">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M16.37 12.6c.02 2.43 2.130 3.24 2.16 3.25-.02.06-.34 1.15-1.11 2.28-.67.98-1.36 1.95-2.45 1.97-1.07.02-1.42-.63-2.64-.63-1.23 0-1.61.61-2.62.65-1.05.04-1.85-1.060-2.52-2.03-1.38-1.99-2.43-5.62-1.02-8.07.7-1.22 1.95-1.99 3.31-2.01 1.03-.02 2 .7 2.63.7.63 0 1.81-.86 3.05-.73.52.02 1.98.21 2.92 1.58-.08.05-1.74 1.02-1.72 3.04M14.37 5.1c.56-.67.93-1.61.83-2.55-.8.03-1.77.53-2.35 1.2-.52.6-.97 1.55-.85 2.47.89.07 1.81-.45 2.37-1.12"/></svg>
+    <span><small>${esc(c.store.iosSmall)}</small>App Store</span>
+  </a>
+  <a class="store store--play app__button-play" href="${android}" data-store-target="android" data-place="${place}" target="_blank" rel="noopener noreferrer">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4.2 2.6c-.2.2-.3.6-.3 1v16.8c0 .4.1.8.3 1l9.4-9.4zm10.6 8.2 2.9-2.9L5.6 1c-.3-.2-.6-.2-.8-.1zm0 2.4-9.9 9.9c.2.1.5.1.8-.1l12.1-6.9zm4.1-4.6-3.2 3.4 3.2 3.4 3.3-1.9c.9-.5.9-1.4 0-1.9z"/></svg>
+    <span><small>${esc(c.store.playSmall)}</small>Google Play</span>
+  </a>
+</div>`;
+}
+
+function schema(c) {
+  const organization = {
+    '@type': 'Organization',
+    '@id': `${site}/#organization`,
+    name: 'GOKTIGIN BILISIM TEKNOLOJI LIMITED SIRKETI',
+    url: `${site}/`,
+    logo: `${site}/assets/images/large-logo.png`,
+    sameAs: [ios, android],
+  };
+  if (supportEmail) {
+    organization.contactPoint = [{
+      '@type': 'ContactPoint',
+      contactType: 'customer support',
+      email: supportEmail,
+      availableLanguage: ['tr', 'en'],
+    }];
+  }
+  return {
+    '@context': 'https://schema.org',
+    '@graph': [
+      organization,
+      {
+        '@type': 'WebSite',
+        '@id': `${site}/#website`,
+        url: `${site}/`,
+        name: 'Chaput',
+        alternateName: ['Chaput app', 'Chaput sosyal ağ'],
+        publisher: { '@id': `${site}/#organization` },
+        inLanguage: ['tr', 'en'],
+      },
+      {
+        '@type': 'WebPage',
+        '@id': `${c.url}#webpage`,
+        url: c.url,
+        name: c.title,
+        description: c.description,
+        isPartOf: { '@id': `${site}/#website` },
+        about: { '@id': `${site}/#app` },
+        inLanguage: c.lang,
+      },
+      {
+        '@type': 'MobileApplication',
+        '@id': `${site}/#app`,
+        name: 'Chaput',
+        url: `${site}/`,
+        applicationCategory: 'SocialNetworkingApplication',
+        operatingSystem: 'Android, iOS',
+        image: `${site}/assets/images/large-logo.png`,
+        screenshot: [1, 2, 3, 4, 5].map((n) => `${site}/assets/images/screenshots/${c.shotLang}_${n}.png`),
+        inLanguage: c.lang,
+        sameAs: [ios, android],
+        description: c.appDescription,
+        publisher: { '@id': `${site}/#organization` },
+        downloadUrl: [android, ios],
+        featureList: c.featureList,
+      },
+      {
+        '@type': 'FAQPage',
+        '@id': `${c.url}#faq`,
+        mainEntity: c.faq.items.map(([q, a]) => ({
+          '@type': 'Question',
+          name: q,
+          acceptedAnswer: { '@type': 'Answer', text: a },
+        })),
+      },
+    ],
+  };
+}
+
+function page(c, other) {
+  const swatches = TREES.map((t, i) => `<button type="button" class="swatch${t.id === DEFAULT_TREE ? ' is-on' : ''}" data-tree="${t.id}" style="--sw:${t.leaf};--swbg:${t.bg}" aria-label="${esc(c.hero.treeLabel)} ${t.id}" aria-pressed="${t.id === DEFAULT_TREE}"></button>`).join('');
+  const steps = c.how.steps.map(([title, text], i) => `      <li class="step"><span class="step__n">${String(i + 1).padStart(2, '0')}</span><div><h3>${esc(title)}</h3><p>${esc(text)}</p></div></li>`).join('\n');
+  const rules = c.admission.rules.map((r) => `        <li>${esc(r)}</li>`).join('\n');
+  const faq = c.faq.items.map(([q, a], i) => `      <details class="faq-item"${i === 0 ? ' open' : ''}><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('\n');
+  const safety = c.safety.items.map(([t, d]) => `      <div class="safe"><h3>${esc(t)}</h3><p>${esc(d)}</p></div>`).join('\n');
+  const guides = c.guides.links.map(([href, label]) => `        <li><a href="${href}">${esc(label)}</a></li>`).join('\n');
+  const shots = [1, 2, 3, 4, 5].map((n, i) => `    <figure class="shot"><img src="/assets/images/screenshots/${c.shotLang}_${n}.png" alt="${esc(c.shots.alts[i])}" width="1242" height="2688" loading="lazy" decoding="async"></figure>`).join('\n');
+  const legal = c.footer.legal.map(([href, label]) => `      <li><a href="${href}">${esc(label)}</a></li>`).join('\n');
+
+  return `<!doctype html>
+<html lang="${c.lang}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>${esc(c.title)}</title>
+<meta name="description" content="${esc(c.description)}">
+<meta name="author" content="GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ">
+<meta name="publisher" content="GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ">
+<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="theme-color" content="#E6F0E6">
+<meta name="msapplication-TileColor" content="#E6F0E6">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<link rel="canonical" href="${c.url}">
+<link rel="alternate" hreflang="tr" href="${site}/">
+<link rel="alternate" hreflang="en" href="${site}/en/">
+<link rel="alternate" hreflang="x-default" href="${site}/en/">
+<link rel="alternate" type="application/rss+xml" title="Chaput" href="/feed.xml">
+<link rel="alternate" type="text/plain" href="/llms.txt">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="${c.ogLocale}">
+<meta property="og:locale:alternate" content="${c.ogLocaleAlt}">
+<meta property="og:title" content="${esc(c.ogTitle)}">
+<meta property="og:description" content="${esc(c.ogDescription)}">
+<meta property="og:url" content="${c.url}">
+<meta property="og:site_name" content="Chaput">
+<meta property="og:image" content="${site}/assets/home/og-${c.lang}.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="${esc(c.ogImageAlt)}">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="${esc(c.ogTitle)}">
+<meta name="twitter:description" content="${esc(c.ogDescription)}">
+<meta name="twitter:image" content="${site}/assets/home/og-${c.lang}.png">
+<meta name="twitter:image:alt" content="${esc(c.ogImageAlt)}">
+<script type="application/ld+json">
+${JSON.stringify(schema(c), null, 2)}
+</script>
+<script>
+(function () {
+  // Language: a remembered choice wins, then the browser language. Crawlers and deep links stay put.
+  try {
+    var here = ${JSON.stringify(c.lang)};
+    var q = location.search || '';
+    if (/[?&]deeplink=/.test(q) || /^\\/(me|u|c|post|profile|approve)\\//.test(location.pathname)) return;
+    if (/bot|crawler|spider|slurp|bingpreview|facebookexternalhit|lighthouse/i.test(navigator.userAgent || '')) return;
+    var stored = '';
+    try { stored = localStorage.getItem('chaput_site_language') || ''; } catch (_) {}
+    var nav = (navigator.language || 'en').toLowerCase();
+    var want = stored === 'tr' || stored === 'en' ? stored : (nav.indexOf('tr') === 0 ? 'tr' : 'en');
+    if (want !== here) location.replace((want === 'tr' ? '/' : '/en/') + q + location.hash);
+  } catch (_) {}
+})();
+</script>
+<link rel="preload" href="/assets/fonts/QanelasBlack.otf" as="font" type="font/otf" crossorigin>
+<link rel="preload" href="/assets/fonts/QanelasRegular.otf" as="font" type="font/otf" crossorigin>
+<link rel="stylesheet" href="/assets/home/home.css?v=${version}">
+${headIcons}
+<script type="importmap">{"imports":{"three":"/assets/home/vendor/three/three.module.min.js"}}</script>
+</head>
+<body data-lang="${c.lang}">
+<a class="skip" href="#main">${esc(c.skip)}</a>
+<header class="top">
+  <a class="brand" href="${c.homeHref}" aria-label="Chaput">
+    <img src="/assets/images/appicon.png" alt="" width="34" height="34">
+    <span>Chaput</span>
+  </a>
+  <nav class="top__nav" aria-label="${esc(c.nav.label)}">
+    <a href="#nasil">${esc(c.nav.how)}</a>
+    <a href="#kabul">${esc(c.nav.admission)}</a>
+    <a href="#oyunlar">${esc(c.nav.games)}</a>
+    <a href="#sss">${esc(c.nav.faq)}</a>
+  </nav>
+  <a class="lang" href="${other.href}" hreflang="${other.lang}" data-lang-switch="${other.lang}" aria-label="${esc(other.name)}">${esc(other.label)}</a>
+  <a class="top__cta" href="#indir">${esc(c.nav.download)}</a>
+</header>
+
+<main id="main">
+<div class="story">
+  <section class="hero" aria-labelledby="h1">
+    <p class="eyebrow">${esc(c.hero.eyebrow)}</p>
+    <h1 id="h1">${c.hero.h1}</h1>
+    <p class="lead">${esc(c.hero.lead)}</p>
+${storeButtons(c, 'hero')}
+    <p class="hero__note">${esc(c.hero.note)}</p>
+  </section>
+
+  <div class="stage" id="stage">
+    <div class="stage__sticky">
+      <canvas id="tree" aria-hidden="true"></canvas>
+      <div class="stage__card" id="stage-card" aria-hidden="true"><img src="/assets/home/avatars/w1.png" alt="" width="28" height="28"><span></span></div>
+      <div class="stage__ui">
+        <div class="pill" aria-hidden="true"><img src="/assets/home/avatars/w3.png" alt="" width="30" height="30"><span>${esc(c.hero.pill)}</span><b>+</b></div>
+        <div class="swatches" role="group" aria-label="${esc(c.hero.treePicker)}">${swatches}</div>
+      </div>
+    </div>
+  </div>
+
+  <section class="panel" id="gelenek" data-scene="ribbons" aria-labelledby="h-tradition">
+    <p class="eyebrow">${esc(c.tradition.eyebrow)}</p>
+    <h2 id="h-tradition">${esc(c.tradition.title)}</h2>
+    ${c.tradition.paras.map((p) => `<p>${esc(p)}</p>`).join('\n    ')}
+  </section>
+
+  <section class="panel" id="nasil" data-scene="tie" aria-labelledby="h-how">
+    <p class="eyebrow">${esc(c.how.eyebrow)}</p>
+    <h2 id="h-how">${esc(c.how.title)}</h2>
+    <ol class="steps">
+${steps}
+    </ol>
+  </section>
+
+  <section class="panel" id="agac" data-scene="paint" aria-labelledby="h-tree">
+    <p class="eyebrow">${esc(c.custom.eyebrow)}</p>
+    <h2 id="h-tree">${esc(c.custom.title)}</h2>
+    <p>${esc(c.custom.text)}</p>
+    <p class="muted">${esc(c.custom.unlock)}</p>
+  </section>
+</div>
+
+<section class="admission" id="kabul" aria-labelledby="h-adm">
+  <div class="wrap admission__inner">
+    <div class="admission__copy">
+      <p class="eyebrow">${esc(c.admission.eyebrow)}</p>
+      <h2 id="h-adm">${esc(c.admission.title)}</h2>
+      <p class="lead">${esc(c.admission.lead)}</p>
+      <ul class="rules">
+${rules}
+      </ul>
+      <p class="admission__why">${esc(c.admission.why)}</p>
+    </div>
+    <div class="candidate" id="candidate" aria-hidden="true">
+      <div class="candidate__card">
+        <img class="candidate__face" src="/assets/home/avatars/m1.png" alt="" width="104" height="104">
+        <p class="candidate__q">${esc(c.admission.demoQuestion)}</p>
+        <div class="voters">
+          <span class="voter"><img src="/assets/home/avatars/w2.png" alt="" width="60" height="60"><i>✓</i></span>
+          <span class="voter"><img src="/assets/home/avatars/w1.png" alt="" width="60" height="60"><i>✓</i></span>
+          <span class="voter"><img src="/assets/home/avatars/w4.png" alt="" width="60" height="60"><i>✓</i></span>
+        </div>
+        <div class="meter"><span></span></div>
+        <p class="candidate__count" data-template="${esc(c.admission.demoCount)}">${esc(c.admission.demoCount.replace('{count}', '0'))}</p>
+        <p class="candidate__done">${esc(c.admission.demoDone)}</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="games" id="oyunlar" aria-labelledby="h-games">
+  <div class="wrap">
+    <p class="eyebrow">${esc(c.games.eyebrow)}</p>
+    <h2 id="h-games">${esc(c.games.title)}</h2>
+    <p class="lead">${esc(c.games.lead)}</p>
+    <div class="games__grid">
+      <article class="game game--rps">
+        <div class="rps" aria-hidden="true"><span>✊</span><span>✋</span><span>✌️</span></div>
+        <h3>${esc(c.games.rps.title)}</h3>
+        <p>${esc(c.games.rps.text)}</p>
+      </article>
+      <article class="game game--hunt">
+        <div class="code" aria-hidden="true"><span>7</span><span class="hid">4</span><span>3</span><span class="hid">9</span></div>
+        <h3>${esc(c.games.hunt.title)}</h3>
+        <p>${esc(c.games.hunt.text)}</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="shots" aria-labelledby="h-shots">
+  <div class="wrap">
+    <p class="eyebrow">${esc(c.shots.eyebrow)}</p>
+    <h2 id="h-shots">${esc(c.shots.title)}</h2>
+  </div>
+  <div class="shots__row" tabindex="0" role="region" aria-label="${esc(c.shots.title)}">
+${shots}
+  </div>
+</section>
+
+<section class="safety" id="guvenlik" aria-labelledby="h-safe">
+  <div class="wrap">
+    <p class="eyebrow">${esc(c.safety.eyebrow)}</p>
+    <h2 id="h-safe">${esc(c.safety.title)}</h2>
+    <p class="lead">${esc(c.safety.lead)}</p>
+    <div class="safety__grid">
+${safety}
+    </div>
+  </div>
+</section>
+
+<section class="faq" id="sss" aria-labelledby="h-faq">
+  <div class="wrap wrap--narrow">
+    <p class="eyebrow">${esc(c.faq.eyebrow)}</p>
+    <h2 id="h-faq">${esc(c.faq.title)}</h2>
+    <div class="faq__list">
+${faq}
+    </div>
+    <div class="guides">
+      <h3>${esc(c.guides.title)}</h3>
+      <ul>
+${guides}
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="download" id="indir" aria-labelledby="h-dl">
+  <div class="wrap">
+    <img class="download__icon" src="/assets/images/appicon.png" alt="" width="88" height="88" loading="lazy">
+    <h2 id="h-dl">${esc(c.download.title)}</h2>
+    <p class="lead">${esc(c.download.lead)}</p>
+${storeButtons(c, 'footer')}
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot__inner">
+    <p>${esc(c.footer.made)}</p>
+    <ul>
+${legal}
+    </ul>
+  </div>
+</footer>
+
+<script type="application/json" id="home-data">${JSON.stringify({ cards: c.hero.cards, trees: TREES, start: DEFAULT_TREE }).replace(/</g, '\\u003c')}</script>
+<script src="/assets/home/home.js?v=${version}" defer></script>
+<script type="module" src="/assets/home/tree.js?v=${version}"></script>
+${protectedBlock}</body>
+</html>
+`;
+}
+
+const html = {
+  tr: page(copy.tr, { href: '/en/', lang: 'en', label: 'EN', name: 'English' }),
+  en: page(copy.en, { href: '/', lang: 'tr', label: 'TR', name: 'Türkçe' }),
+};
+
+await writeFile(join(root, 'index.html'), html.tr);
+await mkdir(join(root, 'en'), { recursive: true });
+await writeFile(join(root, 'en', 'index.html'), html.en);
+console.log(`Wrote index.html (tr) and en/index.html (en)${supportEmail ? '' : '. CHAPUT_SUPPORT_EMAIL not set, so the schema has no contactPoint'}.`);

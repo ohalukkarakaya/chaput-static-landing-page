@@ -2,11 +2,46 @@
 <feed xmlns="http://www.w3.org/2005/Atom">
   <link href="https://chaput.app/feed.xml" rel="self" type="application/atom+xml"/>
   <link href="https://chaput.app/" rel="alternate" type="text/html"/>
-  <updated>2026-07-14T00:00:00+02:00</updated>
+  <updated>2026-11-30T00:00:00+03:00</updated>
   <id>https://chaput.app/feed.xml</id>
   <title>Chaput</title>
-  <subtitle>Official product guides for Chaput, a profile-first social app where conversations can become content when privacy settings allow.</subtitle>
+  <subtitle>Official guides for Chaput, a women-led social network where every profile is a 3D tree.</subtitle>
   <author><name>Chaput</name></author>
+  <entry>
+    <title>A social network where women decide who joins</title>
+    <link href="https://chaput.app/women-led-social-network/"/>
+    <id>https://chaput.app/women-led-social-network/</id>
+    <updated>2026-11-30T00:00:00+03:00</updated>
+    <summary>New male members join Chaput after three women approve them. How admission works.</summary>
+  </entry>
+  <entry>
+    <title>The wish tree and the çaput tradition</title>
+    <link href="https://chaput.app/wish-tree-chaput-tradition/"/>
+    <id>https://chaput.app/wish-tree-chaput-tradition/</id>
+    <updated>2026-11-30T00:00:00+03:00</updated>
+    <summary>Why people in Anatolia tie cloth to wish trees, and how Chaput took its name from it.</summary>
+  </entry>
+  <entry>
+    <title>Making new friends on Chaput</title>
+    <link href="https://chaput.app/make-new-friends-app/"/>
+    <id>https://chaput.app/make-new-friends-app/</id>
+    <updated>2026-11-30T00:00:00+03:00</updated>
+    <summary>Get to know people through the stories on their 3D trees and start with one chaput.</summary>
+  </entry>
+  <entry>
+    <title>Games on Chaput</title>
+    <link href="https://chaput.app/chaput-games/"/>
+    <id>https://chaput.app/chaput-games/</id>
+    <updated>2026-11-30T00:00:00+03:00</updated>
+    <summary>Rock Paper Scissors challenges and Code Hunt, with codes that reset every Monday.</summary>
+  </entry>
+  <entry>
+    <title>Make your profile tree your own</title>
+    <link href="https://chaput.app/profile-tree-customization/"/>
+    <id>https://chaput.app/profile-tree-customization/</id>
+    <updated>2026-11-30T00:00:00+03:00</updated>
+    <summary>Six 3D tree models with your own leaf, trunk and background colours.</summary>
+  </entry>
   <entry>
     <title>What is Chaput?</title>
     <link href="https://chaput.app/what-is-chaput/"/>

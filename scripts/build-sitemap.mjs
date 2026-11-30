@@ -5,6 +5,14 @@ import { fileURLToPath } from 'node:url';
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const sitemapPath = join(root, 'sitemap.xml');
 const lastmod = '2026-07-14';
+// Pages whose content changed materially in the 2026-11-30 update (women-led positioning).
+const updated = '2026-11-30';
+const freshPaths = ['/', '/en/', 'what-is-chaput/', 'how-chaput-works/', 'privacy-and-safety/', 'women-led-social-network/', 'wish-tree-chaput-tradition/', 'chaput-games/', 'profile-tree-customization/', 'make-new-friends-app/'];
+function isFresh(url) {
+  const path = url.replace('https://chaput.app', '');
+  if (path === '/' || path === '/en/') return true;
+  return freshPaths.some((p) => p.length > 4 && (path === `/${p}` || path === `/tr/${p}`));
+}
 const ignoredRoots = new Set(['assets', 'cloudflare', 'legal', 'legal-src', 'privacy', 'scripts', '.git']);
 
 async function collectHtml(dir, found = []) {
@@ -18,7 +26,7 @@ async function collectHtml(dir, found = []) {
 }
 
 function urlBlock(url, priority = '0.7') {
-  return `<url>\n<loc>${url}</loc>\n<lastmod>${lastmod}</lastmod>\n<changefreq>monthly</changefreq>\n<priority>${priority}</priority>\n</url>`;
+  return `<url>\n<loc>${url}</loc>\n<lastmod>${isFresh(url) ? updated : lastmod}</lastmod>\n<changefreq>monthly</changefreq>\n<priority>${priority}</priority>\n</url>`;
 }
 
 const previous = await readFile(sitemapPath, 'utf8');
@@ -37,6 +45,7 @@ const contentBlocks = [...urls].sort().map((url) => urlBlock(url, /\/(guides|got
 const xml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urlBlock('https://chaput.app/', '1.0')}
+${urlBlock('https://chaput.app/en/', '1.0')}
 ${contentBlocks.join('\n')}
 ${legalBlocks.join('\n')}
 </urlset>

@@ -1,0 +1,265 @@
+# Chaput
+
+> Chaput is a women-led social network where every profile is a 3D tree. People tie one-line chaputs to their friends’ trees, and new male members join after three women approve them.
+
+This file is the long version of https://chaput.app/llms.txt. Every statement below also appears on a public page of chaput.app.
+
+## Key facts
+
+- Name: Chaput (iPhone and Android).
+- Category: social network. Not a dating, matchmaking, anonymous or random chat app.
+- Publisher: GOKTIGIN BILISIM TEKNOLOJI LIMITED SIRKETI (Göktigin), Türkiye.
+- Languages of the website: Turkish (https://chaput.app/) and English (https://chaput.app/en/).
+- iPhone: https://apps.apple.com/us/app/chaput/id6777180189
+- Android: https://play.google.com/store/apps/details?id=com.goktigin.chaput
+- Minimum age: 15, or higher where local law requires.
+- Name origin: the Anatolian custom of tying a çaput (a strip of cloth) to a wish tree.
+
+## Features
+
+- A 3D tree for every profile
+- One-line chaputs tied to a friend’s tree
+- Three-women approval for new male members
+- Choice of tree model, leaf, trunk and background colour
+- Rock Paper Scissors and Code Hunt games
+- Private profiles by default
+- Reporting, blocking and restricting
+
+## How it works
+
+1. Pick your tree: Choose one of six trees and your profile opens with it. Find your friends and follow people who interest you.
+2. Tie one line: Leave a one-line chaput on someone’s tree. You can’t send a second one until they answer, so nobody gets flooded.
+3. Wait 24 hours: Each chaput waits 24 hours for an answer. If none comes it moves to the archive, and you can bring it back with Revive.
+4. Let the story grow: Once they answer, the chaput turns into your story and grows on that branch. Only the two of you write in it. Your profile settings decide who can read it.
+
+## Admission: three women approve new men
+
+A new male account starts with a profile photo where his face is clear and a few photos that show who he is. His profile then goes to the approval list that women in the community see, and he gets in after three of them approve. Women add their photos and start right away.
+
+- Only women’s accounts see the approval list. Each woman can approve a candidate once.
+- Profiles waiting for approval don’t show up in search or suggestions.
+- If you know a woman on Chaput, or one who will join, send her your invite link. Your profile will be the first one she can review.
+- If three approvals don’t arrive within two months, the account and photos are deleted. You can sign up again.
+- The third approval unlocks a personal admission certificate you can share on Instagram, TikTok, Snapchat or WhatsApp.
+
+We wanted a place where women feel at ease, and they are the best judges of who should come in.
+
+## Games
+
+- Rock Paper Scissors: Challenge someone and you both pick a move. When the round is decided, one tap starts a rematch.
+- Code Hunt: Every profile has a secret 4-digit code that resets each Monday. While someone is offline, different digits show up during the day. Put the code together and guess it right to hunt them and leave a hunter’s message on their profile. Guess wrong and you are the one who gets hunted.
+
+## Privacy and safety
+
+- Profiles start private: Your profile is private by default. Anyone who wants to follow you waits for your approval first.
+- Report, restrict, block: You can report profiles, chaputs and replies from inside the app. Reports about child safety are reviewed first.
+- Ages 15 and up: Chaput is for people aged 15 and older. Where local law sets a higher age, that age applies.
+- Rules in the open: Our Privacy Policy, Terms of Use, KVKK notice and Community Guidelines are always on this site.
+
+## Frequently asked questions
+
+### What is Chaput?
+
+Chaput is a social network where every profile is a 3D tree. You tie one-line chaputs to your friends’ trees, and if they answer, that branch becomes a story. The name comes from the Anatolian custom of tying a çaput, a strip of cloth, to a wish tree.
+
+### How do men join Chaput?
+
+After adding their photos, new male accounts go to women in the community for approval. The account opens once three women approve it. If three approvals don’t arrive within two months, the account and photos are deleted.
+
+### Do women have to wait for approval?
+
+No. Women add a profile photo and at least one gallery photo, then start right away.
+
+### Is Chaput a dating app?
+
+No. Chaput is for making friends and getting to know people through the stories on their trees. It doesn’t promise matches or relationships.
+
+### What happens if my chaput gets no answer in 24 hours?
+
+It moves to the archive. You can reopen eligible ones with Revive.
+
+### Can everyone read the stories on my tree?
+
+Your profile settings and follow relationships decide that. Profiles are private by default. Only the two people in a story can write in it, and some messages are visible only to the two of you.
+
+### Can I change my tree’s colours?
+
+Yes. Pick one of six tree models and change the leaf, trunk and background colours. The option opens in Settings > Preferences once you have an open chaput on your tree.
+
+### What games are on Chaput?
+
+Rock Paper Scissors lets you challenge someone. In Code Hunt you try to guess people’s 4-digit codes, which reset every Monday.
+
+### What safety tools does Chaput have?
+
+In-app reporting, blocking, restricting and follow approval. If someone is in immediate danger, call your local emergency number.
+
+### What is the minimum age for Chaput?
+
+15. Where local law sets a higher age, that age applies.
+
+### Is Chaput on iPhone and Android?
+
+Yes. Download it from the App Store or Google Play.
+
+## Topic pages
+
+### A social network where women decide who joins
+
+https://chaput.app/women-led-social-network/ (Turkish: https://chaput.app/tr/women-led-social-network/)
+
+Chaput is a women-led social network. Women join right away, and new male members get in only after three women in the community approve their profile.
+
+#### How admission works
+
+A new male account adds a profile photo where his face is clear and up to four gallery photos. His profile then appears on the approval list that only women’s accounts can see. When three women approve him, the account opens and he receives a welcome screen and a shareable admission certificate.
+
+Each woman can approve a candidate once. Closing the review sheet does not count as a vote, so a woman can come back to a profile later.
+
+#### Speeding it up with an invite
+
+A candidate can share an invite link with a woman he knows. When she joins Chaput, his profile is the first one she can review. On Android the link survives the install; on iPhone she taps the same link again after installing.
+
+#### What happens if approvals don’t come
+
+If three approvals do not arrive within two months, the account and its photos are deleted. He can sign up again later. Profiles waiting for approval do not appear in search or suggestions, and their photos cannot be changed until the decision.
+
+#### Why we built it this way
+
+We wanted a social network where women feel at ease from the first day, and we think they are the best judges of who should come in. Older accounts that joined before this system are not affected.
+
+- Q: Do women need approval? A: No. Women add a profile photo and at least one gallery photo, then start right away.
+- Q: How many approvals does a man need? A: Three approvals from three different women.
+- Q: Is Chaput a dating app? A: No. Chaput is a social network for making friends and getting to know people through the stories on their trees. It does not promise matches or relationships.
+
+### The wish tree and the çaput tradition
+
+https://chaput.app/wish-tree-chaput-tradition/ (Turkish: https://chaput.app/tr/wish-tree-chaput-tradition/)
+
+A çaput is a strip of cloth that people in Anatolia tie to a wish tree while making a wish. The custom goes back to old Turkic beliefs in Central Asia, and Chaput takes its name from it.
+
+#### What a wish tree is
+
+Across Anatolia you can find trees near shrines, springs and old graves with branches covered in coloured cloth. People tie a çaput to a branch, make a wish and leave it there. Many of these trees are old and some have been visited for generations.
+
+#### Where the custom comes from
+
+Researchers connect the practice to the tree cult of early Turkic belief in Central Asia, where trees were seen as a link between the earth and the sky. The custom travelled west with Turkic peoples and mixed with local traditions in Anatolia and the Balkans.
+
+#### How Chaput uses the idea
+
+On Chaput every profile is a 3D tree. Instead of a wish, you tie a chaput: a one-line note such as a question or a compliment, on a friend’s tree. If they answer, it becomes a story on that branch.
+
+- Q: What does çaput mean? A: In Turkish, çaput is a piece of cloth or rag. In the wish-tree custom it is the strip of fabric tied to a branch.
+- Q: Is the custom still practised? A: Yes. Wish trees with cloth strips are still common in many parts of Anatolia.
+- Q: Why is the app called Chaput? A: Because each note you leave on someone’s tree works like a çaput on a wish tree.
+
+### Games on Chaput
+
+https://chaput.app/chaput-games/ (Turkish: https://chaput.app/tr/chaput-games/)
+
+Chaput has two games: Rock Paper Scissors, where you challenge another member, and Code Hunt, where you try to guess a profile’s secret 4-digit code.
+
+#### Rock Paper Scissors
+
+Challenge someone and you both choose a move. The result shows up for both of you, and one tap starts a rematch. It is a light way to say hello before you tie your first chaput to someone’s tree.
+
+#### Code Hunt
+
+Every profile has a secret 4-digit code that resets every Monday. While a person is offline, different digits of their code appear during the day. Keep track of them, complete the code and make your guess.
+
+A correct guess hunts that person, and you can leave a hunter’s message that stays on their profile until they rejoin the game. A wrong guess means you are the one who gets hunted. When the target comes online, their code is protected again.
+
+- Q: When does my Code Hunt code change? A: Every Monday.
+- Q: What happens if I guess wrong in Code Hunt? A: You get hunted and can’t guess again until you are back in the game.
+- Q: Are the games free? A: The games are part of the app. Check the App Store or Google Play listing for current in-app purchases.
+
+### Make your profile tree your own
+
+https://chaput.app/profile-tree-customization/ (Turkish: https://chaput.app/tr/profile-tree-customization/)
+
+Every Chaput profile is a 3D tree. You can choose one of six tree models and set the leaf, trunk and background colours separately.
+
+#### What you can change
+
+There are six tree models. In the editor you go through four steps: tree, background, leaves and trunk. Nothing is saved until you confirm at the end, and leaving the editor cancels the draft.
+
+When you save, the new colours apply to your tree and to every chaput tied to it at the same time.
+
+#### When it unlocks
+
+The editor lives in Settings > Preferences. It opens once you follow people and have an open chaput on your tree. Chaputs that are still waiting for an answer or sitting in the archive do not count.
+
+- Q: How many trees are there? A: Six tree models, each with its own default background colour.
+- Q: Does changing colours affect other people’s trees? A: No. Only your tree and the chaputs on it change.
+- Q: Can I go back to the original look? A: Yes. Open the editor again and choose the colours you want.
+
+### Making new friends on Chaput
+
+https://chaput.app/make-new-friends-app/ (Turkish: https://chaput.app/tr/make-new-friends-app/)
+
+Chaput is a social network for making friends. You find people, read the stories on their 3D trees and tie a one-line chaput to start.
+
+#### Finding people
+
+You can search by name or username and browse suggested people. Profiles are private by default, so you may need to wait for a follow request to be accepted before you can tie a chaput.
+
+#### Starting with one line
+
+A chaput is a single sentence you tie to someone’s tree. You can’t send a second one until they answer, which keeps things calm for both sides. If they answer within 24 hours, the chaput becomes a story on that branch. If not, it moves to the archive.
+
+#### More than a first line
+
+Stories on a tree show how someone thinks and what makes them laugh, which is often more useful than a profile photo. When you want something lighter, challenge them to Rock Paper Scissors or try to hunt their code in Code Hunt.
+
+- Q: Is Chaput a dating app? A: No. It is a social network for making friends and does not promise matches or relationships.
+- Q: Who can join? A: People aged 15 and older, or older where local law requires. New male members join after three women approve them.
+- Q: Is it on iPhone and Android? A: Yes, on the App Store and Google Play.
+
+## Türkçe özet
+
+> Chaput, her profilin üç boyutlu bir ağaç olduğu ve kadınların yön verdiği bir sosyal ağdır. Kullanıcılar arkadaşlarının ağacına tek cümlelik chaputlar bağlar; yeni erkek üyeler topluluğa üç kadının onayıyla katılır.
+
+### Chaput nedir?
+
+Chaput, her profilin üç boyutlu bir ağaç olduğu bir sosyal ağ. Arkadaşlarının ağacına tek cümlelik chaputlar bağlarsın, yanıt gelirse o dal bir hikâyeye dönüşür. Adını Anadolu’daki dilek ağacına çaput bağlama geleneğinden alır.
+
+### Erkekler Chaput’a nasıl katılıyor?
+
+Yeni erkek hesaplar fotoğraflarını ekledikten sonra topluluktaki kadınların onayına sunulur. Üç kadın onay verdiğinde hesap açılır. İki ay içinde üç onay gelmezse hesap ve fotoğraflar silinir.
+
+### Kadınlar da onay bekliyor mu?
+
+Hayır. Kadınlar profil fotoğrafını ve en az bir galeri fotoğrafını ekledikten sonra doğrudan başlar.
+
+### Chaput bir flört uygulaması mı?
+
+Hayır. Chaput arkadaş edinmek ve insanları ağaçlarındaki hikâyelerden tanımak için var. Eşleşme ya da ilişki vaat etmez.
+
+### Chaputuma 24 saat içinde yanıt gelmezse ne olur?
+
+Chaput arşive taşınır. Uygun olanları Kurtar ile yeniden açabilirsin.
+
+### Ağacımdaki hikâyeleri herkes okuyabilir mi?
+
+Bunu profil ayarların ve takip ilişkilerin belirler. Profiller varsayılan olarak gizlidir. Bir hikâyeye yalnızca içindeki iki kişi yazabilir ve bazı mesajları yalnızca siz ikiniz görürsünüz.
+
+### Ağacımın rengini değiştirebilir miyim?
+
+Evet. Altı ağaç modelinden birini seçip yaprak, gövde ve arka plan rengini değiştirebilirsin. Bu ayar, ağacında açık bir chaput olduğunda Ayarlar > Tercihler’de açılır.
+
+### Chaput’ta hangi oyunlar var?
+
+Taş Kağıt Makas ile birine meydan okuyabilirsin. Kod Avı’nda ise insanların her pazartesi yenilenen 4 haneli kodunu tahmin etmeye çalışırsın.
+
+### Chaput hangi güvenlik araçlarını sunuyor?
+
+Uygulama içi raporlama, engelleme, kısıtlama ve takip onayı var. Acil bir tehlike varsa yerel acil yardım hattını ara.
+
+### Chaput için minimum yaş kaç?
+
+15. Yerel hukuk daha yüksek bir yaş istiyorsa o sınır geçerlidir.
+
+### Chaput iPhone ve Android’de var mı?
+
+Evet. App Store’dan ve Google Play’den indirebilirsin.

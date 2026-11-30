@@ -2,7 +2,34 @@
 
 This document records the landing site's English and Turkish organic-discovery architecture. It covers technical SEO, answer-engine readiness, content quality, measurement and release checks. It does not replace product, safety or legal review.
 
-## Positioning
+## Positioning (updated 2026-11-30)
+
+Chaput is a women-led social network rooted in Turkish culture. Every profile is a 3D tree; people tie one-line chaputs to their friends' trees, and an answer turns a chaput into a story on that branch. New male members join only after three women in the community approve them.
+
+Rules for all public copy:
+
+- Never call Chaput a chat, messaging, anonymous, random-chat or dating app. It was removed from the App Store once for being read as an anonymous chat app.
+- The goth angle is dropped. The /goth/ pages stay online because they are indexed, but nothing new links to them.
+- Spelling: the app's object is always "chaput". Use "çaput" only when describing the Anatolian cloth tradition.
+- Avoid "meet women" / "kadınlarla tanış" phrasing; it attracts the audience the admission gate filters out.
+
+Facts the site states: profiles private by default; one chaput until the recipient answers; 24-hour answer window, then archive and Revive; three women's approval for new men (two-month limit, invite link, admission certificate); six tree models with leaf, trunk and background colours; Rock Paper Scissors and Code Hunt; reporting, blocking and restricting; minimum age 15.
+
+## Build commands
+
+```bash
+CHAPUT_SUPPORT_EMAIL=<support address> node scripts/build-home.mjs   # / and /en/
+node scripts/build-content-pages.mjs   # content pages; never overwrites the hand-edited EN what-is/how-works pages
+node scripts/build-sitemap.mjs
+node scripts/build-llms-full.mjs
+node scripts/seo-smoke-test.mjs
+```
+
+New pages for the women-led positioning (EN at root, TR under /tr/): /women-led-social-network/, /wish-tree-chaput-tradition/, /make-new-friends-app/, /chaput-games/, /profile-tree-customization/. Their copy, and the sections appended to older product pages, live in scripts/content-new-pages.mjs.
+
+The older notes below describe the July 2026 conversation-first positioning and are kept for history.
+
+## Positioning (July 2026, superseded)
 
 Chaput is a conversation-first social app for iPhone and Android. People discover profiles, connect through approved follow relationships when required, and leave one intentional first Chaput. A reply can turn that opening into a conversation.
 

@@ -1,6 +1,9 @@
 import { mkdir, writeFile } from 'node:fs/promises';
 import { dirname, resolve } from 'node:path';
 import { contentPageCopy } from './content-page-copy.mjs';
+import { themeMarkup } from './content-theme.mjs';
+import { readFile } from 'node:fs/promises';
+import { additions, newPages, newRelated } from './content-new-pages.mjs';
 
 const root = resolve(import.meta.dirname, '..');
 const site = 'https://chaput.app';
@@ -294,8 +297,23 @@ const pages = basePages.map((page) => {
   if (!copy) {
     throw new Error(`Missing editorial copy for content page: ${page.slug}`);
   }
-  return { ...page, ...copy };
-});
+  const merged = { ...page, ...copy };
+  const extra = additions[page.slug];
+  if (extra) {
+    for (const lang of ['en', 'tr']) {
+      merged[lang] = {
+        ...merged[lang],
+        sections: [...merged[lang].sections, ...extra[lang].sections],
+        faq: [...merged[lang].faq, ...extra[lang].faq],
+      };
+    }
+  }
+  return merged;
+}).concat(newPages);
+
+// These pages were edited by hand after a build and Google indexed that text.
+// The builder never overwrites them; it only adds the new sections and the theme.
+const handEdited = new Set(['what-is-chaput/en', 'how-chaput-works/en']);
 
 const bySlug = new Map(pages.map((p) => [p.slug, p]));
 const relatedMap = {
@@ -325,6 +343,23 @@ const relatedMap = {
   'goth/meet-alternative-people':['goth/find-goth-friends','goth','goth/safety-and-respect'],
   'goth/safety-and-respect':['goth','goth/meet-goth-women','goth/find-goth-friends'],
 };
+Object.assign(relatedMap, newRelated);
+
+// Rebuilds the FAQPage schema from the visible FAQ so the two always match.
+function syncFaqSchema(html) {
+  const decode = (v) => v.replace(/<[^>]*>/g, '').replace(/&#39;|&apos;/g, "'").replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&').replace(/\s+/g, ' ').trim();
+  const visible = [...html.matchAll(/<details\s+class="faq-item"[^>]*>\s*<summary>([\s\S]*?)<\/summary>\s*<p>([\s\S]*?)<\/p>/g)].map((m) => [decode(m[1]), decode(m[2])]);
+  return html.replace(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/, (whole, json) => {
+    let data;
+    try { data = JSON.parse(json); } catch (_) { return whole; }
+    const nodes = Array.isArray(data['@graph']) ? data['@graph'] : [];
+    const faq = nodes.find((n) => n['@type'] === 'FAQPage');
+    if (!faq || !visible.length) return whole;
+    faq.mainEntity = visible.map(([q, a]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: a } }));
+    const pretty = json.trimStart().startsWith('{\n');
+    return `<script type="application/ld+json">${pretty ? '\n' + JSON.stringify(data, null, 2) + '\n' : JSON.stringify(data).replace(/</g, '\\u003c')}</script>`;
+  });
+}
 
 function esc(value) {
   return String(value).replace(/[&<>"']/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -353,7 +388,7 @@ function schemaFor(page, lang, canonical) {
     {'@type':'BreadcrumbList','@id':canonical+'#breadcrumbs',itemListElement:crumbs},
     {'@type':'FAQPage','@id':canonical+'#faq',mainEntity:copy.faq.map(([q,a])=>({'@type':'Question',name:q,acceptedAnswer:{'@type':'Answer',text:a}}))},
   ];
-  if (page.kind === 'guide') graph.push({'@type':'Article','@id':canonical+'#article',headline:copy.h1,description:copy.description,datePublished:'2026-07-14',dateModified:updated,author:{'@id':site+'/#organization'},publisher:{'@id':site+'/#organization'},mainEntityOfPage:{'@id':canonical+'#webpage'},inLanguage:lang});
+  if (page.kind === 'guide') graph.push({'@type':'Article','@id':canonical+'#article',headline:copy.h1,description:copy.description,datePublished:page.published||'2026-07-14',dateModified:page.published||updated,author:{'@id':site+'/#organization'},publisher:{'@id':site+'/#organization'},mainEntityOfPage:{'@id':canonical+'#webpage'},inLanguage:lang});
   return JSON.stringify({'@context':'https://schema.org','@graph':graph}).replace(/</g,'\\u003c');
 }
 
@@ -414,7 +449,7 @@ function render(page, lang) {
 <main id="main" class="content-shell">
   <nav class="breadcrumb" aria-label="Breadcrumb"><a href="/">${esc(t.home)}</a><span aria-hidden="true">/</span><span aria-current="page">${esc(copy.h1)}</span></nav>
   <section class="content-hero">
-    <div class="content-hero__copy"><p class="eyebrow">${esc(copy.eyebrow)}</p><h1>${esc(copy.h1)}</h1><p class="answer-first">${esc(copy.answer)}</p><div class="hero-actions"><a class="button" href="#download">${esc(t.download)}</a><a class="button button--secondary" href="${route('how-chaput-works',lang)}">${esc(t.learn)}</a></div>${page.kind === 'guide' ? `<div class="byline"><span>${esc(t.published)}</span><span>${esc(t.updated)} ${updated}</span></div>` : ''}</div>
+    <div class="content-hero__copy"><p class="eyebrow">${esc(copy.eyebrow)}</p><h1>${esc(copy.h1)}</h1><p class="answer-first">${esc(copy.answer)}</p><div class="hero-actions"><a class="button" href="#download">${esc(t.download)}</a><a class="button button--secondary" href="${route('how-chaput-works',lang)}">${esc(t.learn)}</a></div>${page.kind === 'guide' ? `<div class="byline"><span>${esc(t.published)}</span><span>${esc(t.updated)} ${page.published || updated}</span></div>` : ''}</div>
     <div class="content-hero__visual"><img src="/assets/images/screenshots/${lang}_${page.image}.png" width="1243" height="2689" alt="${esc(copy.h1)}" loading="eager" fetchpriority="high"></div>
   </section>
   <div class="content-layout"><article>${sections}<section class="article-section" id="faq"><h2>${lang === 'tr' ? 'Sık sorulan sorular' : 'Frequently asked questions'}</h2><div class="faq-list">${faq}</div></section></article>
@@ -432,7 +467,18 @@ for (const page of pages) {
   for (const lang of ['en','tr']) {
     const path = resolve(root, lang === 'tr' ? 'tr' : '', page.slug, 'index.html');
     await mkdir(dirname(path), { recursive:true });
-    await writeFile(path, render(page,lang));
+    if (handEdited.has(`${page.slug}/${lang}`)) {
+      let html = await readFile(path, 'utf8');
+      const extra = additions[page.slug]?.[lang];
+      if (extra && !html.includes('data-added="2026-11"')) {
+        const added = extra.sections.map((s, i) => sectionHtml(s).replace('<section class="article-section">', `<section class="article-section" id="section-new-${i + 1}" data-added="2026-11">`)).join('\n');
+        html = html.replace('<section class="article-section" id="faq">', `${added}\n<section class="article-section" id="faq">`);
+      }
+      html = syncFaqSchema(html);
+      await writeFile(path, themeMarkup(html, lang));
+      continue;
+    }
+    await writeFile(path, themeMarkup(render(page,lang), lang));
   }
 }
 
