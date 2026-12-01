@@ -241,9 +241,9 @@
   } catch (_) {}
 })();
 </script>
-<link rel="preload" href="/assets/fonts/QanelasBlack.otf" as="font" type="font/otf" crossorigin>
+<link rel="preload" href="/assets/fonts/QanelasLight.otf" as="font" type="font/otf" crossorigin>
 <link rel="preload" href="/assets/fonts/QanelasRegular.otf" as="font" type="font/otf" crossorigin>
-<link rel="stylesheet" href="/assets/home/home.css?v=1">
+<link rel="stylesheet" href="/assets/home/home.css?v=4">
 <link rel="shortcut icon" href="/favicon.ico">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
@@ -314,7 +314,7 @@
 <div class="story">
   <section class="hero" aria-labelledby="h1">
     <p class="eyebrow">Kadınların yön verdiği sosyal ağ</p>
-    <h1 id="h1">Arkadaşının ağacına <em>bir chaput</em> bağla.</h1>
+    <h1 id="h1">Arkadaşının ağacına bir <em>chaput</em> bağla.</h1>
     <p class="lead">Chaput’ta her profilin üç boyutlu bir ağacı var. Birine söylemek istediğin şeyi tek cümlelik bir chaput olarak onun dalına bağlarsın. Yanıt verirse o dal ikinizin hikâyesine dönüşür.</p>
 <div class="stores">
   <a class="store store--ios" href="https://apps.apple.com/us/app/chaput/id6777180189" data-store-target="ios" data-place="hero" target="_blank" rel="noopener noreferrer">
@@ -331,6 +331,7 @@
 
   <div class="stage" id="stage">
     <div class="stage__sticky">
+      <div class="stage__glow" aria-hidden="true"></div>
       <canvas id="tree" aria-hidden="true"></canvas>
       <div class="stage__card" id="stage-card" aria-hidden="true"><img src="/assets/home/avatars/w1.png" alt="" width="28" height="28"><span></span></div>
       <div class="stage__ui">
@@ -424,11 +425,13 @@
     <h2 id="h-shots">Chaput içeriden böyle görünüyor</h2>
   </div>
   <div class="shots__row" tabindex="0" role="region" aria-label="Chaput içeriden böyle görünüyor">
+    <div class="shots__strip">
     <figure class="shot"><img src="/assets/images/screenshots/tr_1.png" alt="Chaput’ta 3D profil ağacı ve Bir Chaput Bağla alanı" width="1242" height="2688" loading="lazy" decoding="async"></figure>
     <figure class="shot"><img src="/assets/images/screenshots/tr_2.png" alt="Arkadaş bulma ve yeni insanları keşfetme ekranı" width="1242" height="2688" loading="lazy" decoding="async"></figure>
     <figure class="shot"><img src="/assets/images/screenshots/tr_3.png" alt="Bir arkadaşın profil ağacına chaput bağlama ekranı" width="1242" height="2688" loading="lazy" decoding="async"></figure>
     <figure class="shot"><img src="/assets/images/screenshots/tr_4.png" alt="Arkadaşlara bağlanan chaputları okuma ekranı" width="1242" height="2688" loading="lazy" decoding="async"></figure>
     <figure class="shot"><img src="/assets/images/screenshots/tr_5.png" alt="Chaput profil ağacı ve dallardaki chaputlar" width="1242" height="2688" loading="lazy" decoding="async"></figure>
+    </div>
   </div>
 </section>
 
@@ -482,7 +485,7 @@
 
 <section class="download" id="indir" aria-labelledby="h-dl">
   <div class="wrap">
-    <img class="download__icon" src="/assets/images/appicon.png" alt="" width="88" height="88" loading="lazy">
+    <div class="splash" id="splash"><canvas aria-hidden="true"></canvas><img class="download__icon" src="/assets/images/appicon.png" alt="" width="112" height="112" loading="lazy"></div>
     <h2 id="h-dl">Ağacın seni bekliyor</h2>
     <p class="lead">Chaput’u indir, ağacını seç ve ilk chaputunu bir arkadaşının dalına bağla.</p>
 <div class="stores">
@@ -501,7 +504,7 @@
 
 <footer class="foot">
   <div class="wrap foot__inner">
-    <p>© 2026 Chaput. Göktigin tarafından geliştirildi.</p>
+    <p>© 2026 Chaput. <a class="maker" href="https://goktigin.com" rel="noopener"><img src="/assets/home/goktigin.svg" alt="" width="14" height="15">Göktigin</a> tarafından geliştirildi.</p>
     <ul>
       <li><a href="/legal/">Yasal</a></li>
       <li><a href="/legal/tr/privacy/">Gizlilik Politikası</a></li>
@@ -512,9 +515,9 @@
   </div>
 </footer>
 
-<script type="application/json" id="home-data">{"cards":["Bu ağacın rengini nereden buldun?","Dün akşam konserde sen miydin?","Kod Avı’nda beni avlayan sendin, biliyorum.","En son hangi kitabı bitirdin?","Taş kağıt makas, rövanş var mı?","Hikâyeni okudum, çok güldüm."],"trees":[{"id":1,"bg":"#EADBC8","leaf":"#9fd16f","accent":"#4f8a2c"},{"id":2,"bg":"#E6F0E6","leaf":"#e0552b","accent":"#c8441e"},{"id":3,"bg":"#F3C6A6","leaf":"#5f8a2a","accent":"#3f6a14"},{"id":4,"bg":"#E9EEF3","leaf":"#c9302a","accent":"#b3261e"},{"id":5,"bg":"#E6D9F0","leaf":"#f0a640","accent":"#b56a0c"},{"id":6,"bg":"#DCEFE6","leaf":"#f2a1b4","accent":"#c0506e"}],"start":2}</script>
-<script src="/assets/home/home.js?v=1" defer></script>
-<script type="module" src="/assets/home/tree.js?v=1"></script>
+<script type="application/json" id="home-data">{"cards":["Bu ağacın rengini nereden buldun?","Önerdiğin kitabı bitirdim, sonu neydi öyle?","Kod Avı’nda beni avlayan sendin, biliyorum.","Taş kağıt makasta rövanş istiyorum.","Dünkü hikâyene hâlâ gülüyorum.","Cumartesi kahvaltı bizde, geliyorsun."],"words":["chaput","soru","dilek","şaka","selam","davet"],"trees":[{"id":1,"bg":"#EADBC8","leaf":"#9fd16f","accent":"#4f8a2c"},{"id":2,"bg":"#E6F0E6","leaf":"#e0552b","accent":"#c8441e"},{"id":3,"bg":"#F3C6A6","leaf":"#5f8a2a","accent":"#3f6a14"},{"id":4,"bg":"#E9EEF3","leaf":"#c9302a","accent":"#b3261e"},{"id":5,"bg":"#E6D9F0","leaf":"#f0a640","accent":"#b56a0c"},{"id":6,"bg":"#DCEFE6","leaf":"#f2a1b4","accent":"#c0506e"}],"start":2}</script>
+<script src="/assets/home/home.js?v=4" defer></script>
+<script type="module" src="/assets/home/tree.js?v=4"></script>
 <div class="ios-install-sheet" id="ios-install-sheet" hidden aria-hidden="true">
 <div class="ios-install-sheet__panel" role="dialog" aria-modal="true" aria-labelledby="ios-install-sheet-title">
 <div class="ios-install-sheet__handle" aria-hidden="true"></div>

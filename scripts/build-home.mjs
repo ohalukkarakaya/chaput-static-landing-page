@@ -15,7 +15,7 @@ const site = 'https://chaput.app';
 const ios = 'https://apps.apple.com/us/app/chaput/id6777180189';
 const android = 'https://play.google.com/store/apps/details?id=com.goktigin.chaput';
 const supportEmail = (process.env.CHAPUT_SUPPORT_EMAIL || '').trim();
-const version = '1';
+const version = '4';
 
 const protectedBlock = await readFile(join(partials, 'protected.html'), 'utf8');
 const headIcons = await readFile(join(partials, 'head-icons.html'), 'utf8');
@@ -183,7 +183,7 @@ ${JSON.stringify(schema(c), null, 2)}
   } catch (_) {}
 })();
 </script>
-<link rel="preload" href="/assets/fonts/QanelasBlack.otf" as="font" type="font/otf" crossorigin>
+<link rel="preload" href="/assets/fonts/QanelasLight.otf" as="font" type="font/otf" crossorigin>
 <link rel="preload" href="/assets/fonts/QanelasRegular.otf" as="font" type="font/otf" crossorigin>
 <link rel="stylesheet" href="/assets/home/home.css?v=${version}">
 ${headIcons}
@@ -218,6 +218,7 @@ ${storeButtons(c, 'hero')}
 
   <div class="stage" id="stage">
     <div class="stage__sticky">
+      <div class="stage__glow" aria-hidden="true"></div>
       <canvas id="tree" aria-hidden="true"></canvas>
       <div class="stage__card" id="stage-card" aria-hidden="true"><img src="/assets/home/avatars/w1.png" alt="" width="28" height="28"><span></span></div>
       <div class="stage__ui">
@@ -303,7 +304,9 @@ ${rules}
     <h2 id="h-shots">${esc(c.shots.title)}</h2>
   </div>
   <div class="shots__row" tabindex="0" role="region" aria-label="${esc(c.shots.title)}">
+    <div class="shots__strip">
 ${shots}
+    </div>
   </div>
 </section>
 
@@ -336,7 +339,7 @@ ${guides}
 
 <section class="download" id="indir" aria-labelledby="h-dl">
   <div class="wrap">
-    <img class="download__icon" src="/assets/images/appicon.png" alt="" width="88" height="88" loading="lazy">
+    <div class="splash" id="splash"><canvas aria-hidden="true"></canvas><img class="download__icon" src="/assets/images/appicon.png" alt="" width="112" height="112" loading="lazy"></div>
     <h2 id="h-dl">${esc(c.download.title)}</h2>
     <p class="lead">${esc(c.download.lead)}</p>
 ${storeButtons(c, 'footer')}
@@ -346,14 +349,14 @@ ${storeButtons(c, 'footer')}
 
 <footer class="foot">
   <div class="wrap foot__inner">
-    <p>${esc(c.footer.made)}</p>
+    <p>${esc(c.footer.made).replace('Göktigin', '<a class="maker" href="https://goktigin.com" rel="noopener"><img src="/assets/home/goktigin.svg" alt="" width="14" height="15">Göktigin</a>')}</p>
     <ul>
 ${legal}
     </ul>
   </div>
 </footer>
 
-<script type="application/json" id="home-data">${JSON.stringify({ cards: c.hero.cards, trees: TREES, start: DEFAULT_TREE }).replace(/</g, '\\u003c')}</script>
+<script type="application/json" id="home-data">${JSON.stringify({ cards: c.hero.cards, words: c.hero.words, trees: TREES, start: DEFAULT_TREE }).replace(/</g, '\\u003c')}</script>
 <script src="/assets/home/home.js?v=${version}" defer></script>
 <script type="module" src="/assets/home/tree.js?v=${version}"></script>
 ${protectedBlock}</body>

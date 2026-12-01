@@ -31,7 +31,8 @@ export const copy = {
     store: { iosSmall: 'İndir:', playSmall: 'İndir:' },
     hero: {
       eyebrow: 'Kadınların yön verdiği sosyal ağ',
-      h1: 'Arkadaşının ağacına <em>bir chaput</em> bağla.',
+      h1: 'Arkadaşının ağacına bir <em>chaput</em> bağla.',
+      words: ['chaput', 'soru', 'dilek', 'şaka', 'selam', 'davet'],
       lead: 'Chaput’ta her profilin üç boyutlu bir ağacı var. Birine söylemek istediğin şeyi tek cümlelik bir chaput olarak onun dalına bağlarsın. Yanıt verirse o dal ikinizin hikâyesine dönüşür.',
       note: 'iPhone ve Android için. 15 yaş ve üzeri.',
       pill: 'Bir Chaput Bağla',
@@ -39,11 +40,11 @@ export const copy = {
       treeLabel: 'Ağaç',
       cards: [
         'Bu ağacın rengini nereden buldun?',
-        'Dün akşam konserde sen miydin?',
+        'Önerdiğin kitabı bitirdim, sonu neydi öyle?',
         'Kod Avı’nda beni avlayan sendin, biliyorum.',
-        'En son hangi kitabı bitirdin?',
-        'Taş kağıt makas, rövanş var mı?',
-        'Hikâyeni okudum, çok güldüm.',
+        'Taş kağıt makasta rövanş istiyorum.',
+        'Dünkü hikâyene hâlâ gülüyorum.',
+        'Cumartesi kahvaltı bizde, geliyorsun.',
       ],
     },
     tradition: {
@@ -195,7 +196,8 @@ export const copy = {
     store: { iosSmall: 'Download on the', playSmall: 'Get it on' },
     hero: {
       eyebrow: 'A women-led social network',
-      h1: 'Tie <em>a chaput</em> to a friend’s tree.',
+      h1: 'Tie a <em>chaput</em> to a friend’s tree.',
+      words: ['chaput', 'question', 'wish', 'joke', 'hello', 'invite'],
       lead: 'On Chaput, every profile is a 3D tree. Whatever you want to tell someone, you write it as a one-line chaput and tie it to their branch. If they answer, that branch becomes a story the two of you share.',
       note: 'For iPhone and Android. Ages 15 and up.',
       pill: 'Tie a Chaput',
@@ -203,11 +205,11 @@ export const copy = {
       treeLabel: 'Tree',
       cards: [
         'Where did you find this tree colour?',
-        'Was that you at the concert last night?',
-        'I know you’re the one who hunted me in Code Hunt.',
-        'What was the last book you finished?',
-        'Rock paper scissors. Rematch?',
-        'Read your story, it made me laugh.',
+        'Finished the book you lent me. That ending!',
+        'You hunted me in Code Hunt. I know it.',
+        'Rock paper scissors. I want a rematch.',
+        'Still laughing at your story from yesterday.',
+        'Breakfast at ours on Saturday. You’re coming.',
       ],
     },
     tradition: {

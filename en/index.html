@@ -241,9 +241,9 @@
   } catch (_) {}
 })();
 </script>
-<link rel="preload" href="/assets/fonts/QanelasBlack.otf" as="font" type="font/otf" crossorigin>
+<link rel="preload" href="/assets/fonts/QanelasLight.otf" as="font" type="font/otf" crossorigin>
 <link rel="preload" href="/assets/fonts/QanelasRegular.otf" as="font" type="font/otf" crossorigin>
-<link rel="stylesheet" href="/assets/home/home.css?v=1">
+<link rel="stylesheet" href="/assets/home/home.css?v=4">
 <link rel="shortcut icon" href="/favicon.ico">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
@@ -314,7 +314,7 @@
 <div class="story">
   <section class="hero" aria-labelledby="h1">
     <p class="eyebrow">A women-led social network</p>
-    <h1 id="h1">Tie <em>a chaput</em> to a friend’s tree.</h1>
+    <h1 id="h1">Tie a <em>chaput</em> to a friend’s tree.</h1>
     <p class="lead">On Chaput, every profile is a 3D tree. Whatever you want to tell someone, you write it as a one-line chaput and tie it to their branch. If they answer, that branch becomes a story the two of you share.</p>
 <div class="stores">
   <a class="store store--ios" href="https://apps.apple.com/us/app/chaput/id6777180189" data-store-target="ios" data-place="hero" target="_blank" rel="noopener noreferrer">
@@ -331,6 +331,7 @@
 
   <div class="stage" id="stage">
     <div class="stage__sticky">
+      <div class="stage__glow" aria-hidden="true"></div>
       <canvas id="tree" aria-hidden="true"></canvas>
       <div class="stage__card" id="stage-card" aria-hidden="true"><img src="/assets/home/avatars/w1.png" alt="" width="28" height="28"><span></span></div>
       <div class="stage__ui">
@@ -424,11 +425,13 @@
     <h2 id="h-shots">What Chaput looks like</h2>
   </div>
   <div class="shots__row" tabindex="0" role="region" aria-label="What Chaput looks like">
+    <div class="shots__strip">
     <figure class="shot"><img src="/assets/images/screenshots/en_1.png" alt="A 3D profile tree on Chaput with the Tie a Chaput field" width="1242" height="2688" loading="lazy" decoding="async"></figure>
     <figure class="shot"><img src="/assets/images/screenshots/en_2.png" alt="Finding friends and discovering new people" width="1242" height="2688" loading="lazy" decoding="async"></figure>
     <figure class="shot"><img src="/assets/images/screenshots/en_3.png" alt="Tying a chaput to a friend’s profile tree" width="1242" height="2688" loading="lazy" decoding="async"></figure>
     <figure class="shot"><img src="/assets/images/screenshots/en_4.png" alt="Reading the chaputs tied to friends’ trees" width="1242" height="2688" loading="lazy" decoding="async"></figure>
     <figure class="shot"><img src="/assets/images/screenshots/en_5.png" alt="A Chaput profile tree with chaputs on its branches" width="1242" height="2688" loading="lazy" decoding="async"></figure>
+    </div>
   </div>
 </section>
 
@@ -482,7 +485,7 @@
 
 <section class="download" id="indir" aria-labelledby="h-dl">
   <div class="wrap">
-    <img class="download__icon" src="/assets/images/appicon.png" alt="" width="88" height="88" loading="lazy">
+    <div class="splash" id="splash"><canvas aria-hidden="true"></canvas><img class="download__icon" src="/assets/images/appicon.png" alt="" width="112" height="112" loading="lazy"></div>
     <h2 id="h-dl">Your tree is waiting</h2>
     <p class="lead">Download Chaput, pick your tree and tie your first chaput to a friend’s branch.</p>
 <div class="stores">
@@ -501,7 +504,7 @@
 
 <footer class="foot">
   <div class="wrap foot__inner">
-    <p>© 2026 Chaput. Made by Göktigin.</p>
+    <p>© 2026 Chaput. Made by <a class="maker" href="https://goktigin.com" rel="noopener"><img src="/assets/home/goktigin.svg" alt="" width="14" height="15">Göktigin</a>.</p>
     <ul>
       <li><a href="/legal/">Legal</a></li>
       <li><a href="/legal/en/privacy/">Privacy Policy</a></li>
@@ -512,9 +515,9 @@
   </div>
 </footer>
 
-<script type="application/json" id="home-data">{"cards":["Where did you find this tree colour?","Was that you at the concert last night?","I know you’re the one who hunted me in Code Hunt.","What was the last book you finished?","Rock paper scissors. Rematch?","Read your story, it made me laugh."],"trees":[{"id":1,"bg":"#EADBC8","leaf":"#9fd16f","accent":"#4f8a2c"},{"id":2,"bg":"#E6F0E6","leaf":"#e0552b","accent":"#c8441e"},{"id":3,"bg":"#F3C6A6","leaf":"#5f8a2a","accent":"#3f6a14"},{"id":4,"bg":"#E9EEF3","leaf":"#c9302a","accent":"#b3261e"},{"id":5,"bg":"#E6D9F0","leaf":"#f0a640","accent":"#b56a0c"},{"id":6,"bg":"#DCEFE6","leaf":"#f2a1b4","accent":"#c0506e"}],"start":2}</script>
-<script src="/assets/home/home.js?v=1" defer></script>
-<script type="module" src="/assets/home/tree.js?v=1"></script>
+<script type="application/json" id="home-data">{"cards":["Where did you find this tree colour?","Finished the book you lent me. That ending!","You hunted me in Code Hunt. I know it.","Rock paper scissors. I want a rematch.","Still laughing at your story from yesterday.","Breakfast at ours on Saturday. You’re coming."],"words":["chaput","question","wish","joke","hello","invite"],"trees":[{"id":1,"bg":"#EADBC8","leaf":"#9fd16f","accent":"#4f8a2c"},{"id":2,"bg":"#E6F0E6","leaf":"#e0552b","accent":"#c8441e"},{"id":3,"bg":"#F3C6A6","leaf":"#5f8a2a","accent":"#3f6a14"},{"id":4,"bg":"#E9EEF3","leaf":"#c9302a","accent":"#b3261e"},{"id":5,"bg":"#E6D9F0","leaf":"#f0a640","accent":"#b56a0c"},{"id":6,"bg":"#DCEFE6","leaf":"#f2a1b4","accent":"#c0506e"}],"start":2}</script>
+<script src="/assets/home/home.js?v=4" defer></script>
+<script type="module" src="/assets/home/tree.js?v=4"></script>
 <div class="ios-install-sheet" id="ios-install-sheet" hidden aria-hidden="true">
 <div class="ios-install-sheet__panel" role="dialog" aria-modal="true" aria-labelledby="ios-install-sheet-title">
 <div class="ios-install-sheet__handle" aria-hidden="true"></div>

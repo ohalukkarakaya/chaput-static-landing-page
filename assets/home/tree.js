@@ -8,6 +8,10 @@ const canvas = document.getElementById('tree');
 const card = document.getElementById('stage-card');
 const cardText = card ? card.querySelector('span') : null;
 const cardFace = card ? card.querySelector('img') : null;
+const pill = document.querySelector('.stage__ui .pill');
+const pillText = pill ? pill.querySelector('span') : null;
+const pillBtn = pill ? pill.querySelector('b') : null;
+const pillPlaceholder = pillText ? pillText.textContent : '';
 const data = window.__chaputHome || { cards: [], trees: [] };
 const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 const isPhone = window.matchMedia('(max-width: 960px)').matches;
@@ -112,6 +116,45 @@ function start() {
     g.fillRect(0, 0, 64, 64);
     return new THREE.CanvasTexture(c);
   })();
+
+  // ---------- falling leaves ----------
+  const leafGeo = new THREE.BufferGeometry();
+  leafGeo.setAttribute('position', new THREE.Float32BufferAttribute([0, 0.06, 0, -0.032, 0, 0, 0, -0.06, 0, 0.032, 0, 0], 3));
+  leafGeo.setIndex([0, 1, 2, 0, 2, 3]);
+  const leafMat = new THREE.MeshBasicMaterial({ color: 0xffffff, side: THREE.DoubleSide, transparent: true, opacity: 0.9 });
+  const LEAF_N = reduced ? 0 : (isPhone ? 16 : 30);
+  const leavesFx = new THREE.InstancedMesh(leafGeo, leafMat, Math.max(1, LEAF_N));
+  leavesFx.count = LEAF_N;
+  leavesFx.frustumCulled = false;
+  scene.add(leavesFx);
+  const leafState = [];
+  let lseed = 3;
+  const lrnd = () => ((lseed = (lseed * 16807) % 2147483647) / 2147483647);
+  const spawnLeaf = (l, anywhere) => {
+    const a = lrnd() * Math.PI * 2, r = 0.25 + lrnd() * 1.0;
+    l.x = Math.cos(a) * r; l.z = Math.sin(a) * r * 0.8;
+    l.y = anywhere ? 0.2 + lrnd() * 2.6 : 1.8 + lrnd() * 1.1;
+    l.vy = 0.16 + lrnd() * 0.16; l.ph = lrnd() * 10; l.sp = 0.6 + lrnd() * 1.6; l.s = 0.7 + lrnd() * 0.7;
+    l.drift = 0.25 + lrnd() * 0.5;
+  };
+  for (let i = 0; i < LEAF_N; i += 1) { const l = {}; spawnLeaf(l, true); leafState.push(l); leavesFx.setColorAt(i, new THREE.Color().setScalar(0.8 + lrnd() * 0.35)); }
+  const leafColor = (id) => { const tr = (data.trees || []).find((x) => x.id === id); if (tr) leafMat.color.set(tr.leaf); };
+  const dummy = new THREE.Object3D();
+  function stepLeaves(dt, t) {
+    for (let i = 0; i < LEAF_N; i += 1) {
+      const l = leafState[i];
+      l.y -= l.vy * dt;
+      l.x += Math.sin(t * 0.9 + l.ph) * 0.12 * dt + l.drift * 0.05 * dt;
+      if (l.y < 0.03) spawnLeaf(l, false);
+      const fade = Math.min(1, l.y / 0.35);
+      dummy.position.set(l.x + Math.sin(t * 1.3 + l.ph) * 0.12, l.y, l.z);
+      dummy.rotation.set(t * l.sp + l.ph, t * l.sp * 0.7, Math.sin(t + l.ph) * 1.2);
+      dummy.scale.setScalar(l.s * fade * (pivot.scale.x));
+      dummy.updateMatrix();
+      leavesFx.setMatrixAt(i, dummy.matrix);
+    }
+    leavesFx.instanceMatrix.needsUpdate = true;
+  }
 
   // ---------- tree loading ----------
   const loader = new GLTFLoader();
@@ -260,11 +303,13 @@ function start() {
       pivot.remove(prev.root);
     }
     current = next;
+    leafColor(id);
     pivot.add(next.root);
     pivot.scale.setScalar(0.1);
     swapT = 0;
     swapping = false;
     hideCard();
+    if (tie.st !== 'idle' && tie.st !== 'typing') { tie.st = 'idle'; tie.at = performance.now() + 900; flyer.visible = false; }
     kick();
   }
 
@@ -310,6 +355,12 @@ function start() {
     }
     if (dragDecided && !dragIsH) dragging = false;
   });
+  let mx = 0, my = 0, pmx = 0, pmy = 0;
+  window.addEventListener('pointermove', (e) => {
+    if (e.pointerType !== 'mouse') return;
+    mx = (e.clientX / window.innerWidth) * 2 - 1;
+    my = (e.clientY / window.innerHeight) * 2 - 1;
+  }, { passive: true });
   const endDrag = () => { dragging = false; };
   window.addEventListener('pointerup', endDrag);
   window.addEventListener('pointercancel', endDrag);
@@ -360,6 +411,68 @@ function start() {
     card.style.top = `${Math.max(isPhone ? 64 : 112, Math.min(uiTop - 10, y))}px`;
   }
 
+  // ---------- tie sequence: type a question in the pill, press +, the chaput flies to a branch ----------
+  let tie = { st: 'idle', at: performance.now() + 1600, text: '', i: 0, node: null, fly: null, t0: 0 };
+  const flyer = new THREE.Group();
+  const flyKnot = new THREE.Mesh(knotGeo, new THREE.MeshBasicMaterial({ color: 0xffffff }));
+  const flyStrip = new THREE.Mesh(clothGeo, clothMaterial('#e8402e', 0.5));
+  flyer.add(flyKnot, flyStrip);
+  flyer.visible = false;
+  scene.add(flyer);
+  const p0 = new THREE.Vector3(), p1 = new THREE.Vector3(), pc = new THREE.Vector3(), ray = new THREE.Vector3();
+  function pillWorld(out) {
+    const cr = canvas.getBoundingClientRect();
+    const br = (pillBtn || pill).getBoundingClientRect();
+    const nx = ((br.left + br.width / 2 - cr.left) / cr.width) * 2 - 1;
+    const ny = -(((br.top + br.height / 2 - cr.top) / cr.height) * 2 - 1);
+    ray.set(nx, ny, 0.5).unproject(camera).sub(camera.position).normalize();
+    return out.copy(camera.position).addScaledVector(ray, camDist * 0.55);
+  }
+  function stepTie(now, dt) {
+    if (!pill || !pillText || !data.cards || !data.cards.length || reduced) return;
+    if (tie.st === 'idle' && now > tie.at) {
+      tie.node = pickCardNode();
+      if (!tie.node) { tie.at = now + 400; return; }
+      tie.text = data.cards[cardIdx % data.cards.length];
+      tie.i = 0; tie.st = 'typing'; tie.at = now;
+      pill.classList.add('is-typing');
+      pillText.textContent = '';
+    }
+    if (tie.st === 'typing' && now > tie.at) {
+      tie.i += 1; pillText.textContent = tie.text.slice(0, tie.i); tie.at = now + 34 + Math.random() * 40;
+      if (tie.i >= tie.text.length) { tie.st = 'press'; tie.at = now + 520; }
+    }
+    if (tie.st === 'press' && now > tie.at) {
+      if (pillBtn) { pillBtn.classList.add('is-press'); setTimeout(() => pillBtn.classList.remove('is-press'), 200); }
+      pill.classList.remove('is-typing');
+      pillText.textContent = pillPlaceholder;
+      flyStrip.material.uniforms.uColor.value.set(CLOTH[cardIdx % CLOTH.length] === '#ffffff' ? '#ff4d8d' : CLOTH[cardIdx % CLOTH.length]);
+      pillWorld(p0);
+      flyer.visible = true; tie.t0 = now; tie.st = 'fly';
+    }
+    if (tie.st === 'fly') {
+      const k = Math.min(1, (now - tie.t0) / 1050);
+      const e = k < 0.5 ? 4 * k * k * k : 1 - Math.pow(-2 * k + 2, 3) / 2;
+      tie.node.getWorldPosition(p1);
+      pc.addVectors(p0, p1).multiplyScalar(0.5); pc.y += 0.9; pc.z += 0.4;
+      const a = 1 - e;
+      flyer.position.set(0, 0, 0).addScaledVector(p0, a * a).addScaledVector(pc, 2 * a * e).addScaledVector(p1, e * e);
+      flyer.rotation.set(0, e * Math.PI * 2, Math.sin(e * Math.PI) * 0.8);
+      flyer.scale.setScalar((1.9 - e * 0.9) * pivot.scale.x);
+      if (k >= 1) {
+        flyer.visible = false;
+        const ud = tie.node.userData; ud.born = 0; ud.pulse = 1.8;
+        cardNode = tie.node;
+        cardText.textContent = tie.text;
+        if (cardFace) cardFace.src = FACES[cardIdx % FACES.length];
+        cardIdx += 1;
+        card.classList.add('is-on');
+        tie.st = 'show'; tie.at = now + 3000;
+      }
+    }
+    if (tie.st === 'show' && now > tie.at) { hideCard(); tie.st = 'idle'; tie.at = now + 1200; }
+  }
+
   // ---------- loop ----------
   let visible = true, running = false, lastFrame = 0, idleUntil = 0;
   const clock = new THREE.Clock();
@@ -392,7 +505,9 @@ function start() {
       yaw += yawVel + (reduced ? 0 : dt * 0.16);
     }
     pivot.rotation.y = yaw;
-    camera.position.set(0, camY + camDist * 0.16, camDist);
+    pmx += (mx - pmx) * Math.min(1, dt * 2.5);
+    pmy += (my - pmy) * Math.min(1, dt * 2.5);
+    camera.position.set(pmx * 0.45, camY + camDist * 0.16 - pmy * 0.25, camDist);
     camera.lookAt(0, camY, 0);
 
     // Grow-in after a swap.
@@ -442,24 +557,10 @@ function start() {
       }
     }
 
-    // Floating card.
-    if (card && data.cards && data.cards.length && !dragging) {
-      if (!cardNode && now > nextCardAt) {
-        cardNode = pickCardNode();
-        if (cardNode) {
-          cardText.textContent = data.cards[cardIdx % data.cards.length];
-          if (cardFace) cardFace.src = FACES[cardIdx % FACES.length];
-          cardIdx += 1;
-          cardNode.userData.pulse = 1;
-          card.classList.add('is-on');
-          cardHideAt = now + 3200;
-        } else {
-          nextCardAt = now + 500;
-        }
-      }
-      if (cardNode && now > cardHideAt) { hideCard(); nextCardAt = now + 1100; }
-    }
-    if (dragging && cardNode) { hideCard(); nextCardAt = now + 1500; }
+    // Tie sequence (also handles the card above the branch).
+    stepTie(now, dt);
+    if (dragging && cardNode && tie.st === 'show') { hideCard(); tie.st = 'idle'; tie.at = now + 1500; }
+    stepLeaves(dt, t);
     placeCard();
 
     renderer.render(scene, camera);
