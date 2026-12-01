@@ -7,6 +7,8 @@ const sitemapPath = join(root, 'sitemap.xml');
 const lastmod = '2026-07-14';
 // Pages whose content changed materially in the 2026-11-30 update (women-led positioning).
 const updated = '2026-11-30';
+// The two homepages were redesigned and their Turkish copy rewritten on 2026-12-01.
+const homeUpdated = '2026-12-01';
 const freshPaths = ['/', '/en/', 'what-is-chaput/', 'how-chaput-works/', 'privacy-and-safety/', 'women-led-social-network/', 'wish-tree-chaput-tradition/', 'chaput-games/', 'profile-tree-customization/', 'make-new-friends-app/'];
 function isFresh(url) {
   const path = url.replace('https://chaput.app', '');
@@ -26,7 +28,7 @@ async function collectHtml(dir, found = []) {
 }
 
 function urlBlock(url, priority = '0.7') {
-  return `<url>\n<loc>${url}</loc>\n<lastmod>${isFresh(url) ? updated : lastmod}</lastmod>\n<changefreq>monthly</changefreq>\n<priority>${priority}</priority>\n</url>`;
+  return `<url>\n<loc>${url}</loc>\n<lastmod>${/^https:\/\/chaput\.app\/(en\/)?$/.test(url) ? homeUpdated : isFresh(url) ? updated : lastmod}</lastmod>\n<changefreq>monthly</changefreq>\n<priority>${priority}</priority>\n</url>`;
 }
 
 const previous = await readFile(sitemapPath, 'utf8');

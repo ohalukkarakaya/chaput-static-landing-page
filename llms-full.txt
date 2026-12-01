@@ -222,44 +222,44 @@ Stories on a tree show how someone thinks and what makes them laugh, which is of
 
 ### Chaput nedir?
 
-Chaput, her profilin üç boyutlu bir ağaç olduğu bir sosyal ağ. Arkadaşlarının ağacına tek cümlelik chaputlar bağlarsın, yanıt gelirse o dal bir hikâyeye dönüşür. Adını Anadolu’daki dilek ağacına çaput bağlama geleneğinden alır.
+Chaput, her profilin üç boyutlu bir ağaç olduğu bir sosyal ağ. Arkadaşlarının ağacına tek cümlelik chaputlar bağlarsın; cevap gelirse o dal bir hikâyeye dönüşür. Adını Anadolu’daki dilek ağacına çaput bağlama geleneğinden alır.
 
 ### Erkekler Chaput’a nasıl katılıyor?
 
-Yeni erkek hesaplar fotoğraflarını ekledikten sonra topluluktaki kadınların onayına sunulur. Üç kadın onay verdiğinde hesap açılır. İki ay içinde üç onay gelmezse hesap ve fotoğraflar silinir.
+Yeni erkek kullanıcılar fotoğraflarını ekledikten sonra kadın kullanıcıların onayına sunulur. Üç kadın onay verdiğinde hesap açılır. İki ay içinde üç onay gelmezse hesap ve fotoğraflar silinir.
 
 ### Kadınlar da onay bekliyor mu?
 
-Hayır. Kadınlar profil fotoğrafını ve en az bir galeri fotoğrafını ekledikten sonra doğrudan başlar.
+Hayır. Kadınlar profil fotoğrafını ve en az bir galeri fotoğrafını ekledikten sonra hemen başlar.
 
 ### Chaput bir flört uygulaması mı?
 
-Hayır. Chaput arkadaş edinmek ve insanları ağaçlarındaki hikâyelerden tanımak için var. Eşleşme ya da ilişki vaat etmez.
+Hayır. Chaput, arkadaş edinmek ve insanları ağaçlarındaki hikâyelerden tanımak için var. Eşleşme ya da ilişki vaat etmez.
 
-### Chaputuma 24 saat içinde yanıt gelmezse ne olur?
+### Chaputuma 24 saat içinde cevap gelmezse ne olur?
 
 Chaput arşive taşınır. Uygun olanları Kurtar ile yeniden açabilirsin.
 
 ### Ağacımdaki hikâyeleri herkes okuyabilir mi?
 
-Bunu profil ayarların ve takip ilişkilerin belirler. Profiller varsayılan olarak gizlidir. Bir hikâyeye yalnızca içindeki iki kişi yazabilir ve bazı mesajları yalnızca siz ikiniz görürsünüz.
+Bunu profil ayarların ve takip ilişkilerin belirler. Profiller varsayılan olarak gizlidir. Bir hikâyeye yalnızca içindeki iki kişi yazabilir; bazı mesajları da yalnızca siz ikiniz görürsünüz.
 
 ### Ağacımın rengini değiştirebilir miyim?
 
-Evet. Altı ağaç modelinden birini seçip yaprak, gövde ve arka plan rengini değiştirebilirsin. Bu ayar, ağacında açık bir chaput olduğunda Ayarlar > Tercihler’de açılır.
+Evet. Altı ağaç modelinden birini seçip yaprak, gövde ve arka plan rengini değiştirebilirsin. Bu seçenek, ağacında açık bir chaput olduğunda Ayarlar > Tercihler’de kullanılabilir.
 
 ### Chaput’ta hangi oyunlar var?
 
-Taş Kağıt Makas ile birine meydan okuyabilirsin. Kod Avı’nda ise insanların her pazartesi yenilenen 4 haneli kodunu tahmin etmeye çalışırsın.
+Taş Kâğıt Makas’ta birine meydan okuyabilirsin. Kod Avı’nda ise insanların her pazartesi yenilenen dört haneli kodunu tahmin etmeye çalışırsın.
 
 ### Chaput hangi güvenlik araçlarını sunuyor?
 
-Uygulama içi raporlama, engelleme, kısıtlama ve takip onayı var. Acil bir tehlike varsa yerel acil yardım hattını ara.
+Uygulama içi bildirme, engelleme, kısıtlama ve takip onayı var. Acil bir tehlike varsa yerel acil yardım hattını ara.
 
-### Chaput için minimum yaş kaç?
+### Chaput’u kaç yaşında kullanabilirim?
 
-15. Yerel hukuk daha yüksek bir yaş istiyorsa o sınır geçerlidir.
+15 yaşından itibaren. Yaşadığın yerde yasalar daha yüksek bir yaş sınırı öngörüyorsa o sınır geçerlidir.
 
 ### Chaput iPhone ve Android’de var mı?
 
-Evet. App Store’dan ve Google Play’den indirebilirsin.
+Evet. App Store’dan ve Google Play’den ücretsiz indirebilirsin.

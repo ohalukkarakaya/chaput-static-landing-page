@@ -8,6 +8,7 @@ import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { copy } from './home-copy.mjs';
+import { buildHairline } from './build-hairline.mjs';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const partials = join(root, 'scripts', 'home-partials');
@@ -15,7 +16,7 @@ const site = 'https://chaput.app';
 const ios = 'https://apps.apple.com/us/app/chaput/id6777180189';
 const android = 'https://play.google.com/store/apps/details?id=com.goktigin.chaput';
 const supportEmail = (process.env.CHAPUT_SUPPORT_EMAIL || '').trim();
-const version = '6';
+const version = '11';
 
 const protectedBlock = await readFile(join(partials, 'protected.html'), 'utf8');
 const headIcons = await readFile(join(partials, 'head-icons.html'), 'utf8');
@@ -25,6 +26,12 @@ const esc = (s) => String(s)
   .replace(/</g, '&lt;')
   .replace(/>/g, '&gt;')
   .replace(/"/g, '&quot;');
+// Titles mark their stressed words with *stars*: the rest is set light, the stressed part regular, as in the admin panel.
+const rich = (s) => esc(s).replace(/\*([^*]+)\*/g, '<em>$1</em>');
+const plain = (s) => String(s).replace(/\*/g, '');
+
+// Hairline line figures (assets/home/hairline). Each mounts into a [data-hairline] element.
+const figure = (name, label, cls = '') => `<div class="hl ${cls}" data-hairline="${name}" role="img" aria-label="${esc(label)}"></div>`;
 
 // Same order and background colours as TreeCatalog in the app.
 const TREES = [
@@ -212,6 +219,7 @@ ${headIcons}
     <p class="eyebrow">${esc(c.hero.eyebrow)}</p>
     <h1 id="h1">${c.hero.h1}</h1>
     <p class="lead">${esc(c.hero.lead)}</p>
+    <ul class="chips">${c.hero.chips.map((t) => `<li>${esc(t)}</li>`).join('')}</ul>
 ${storeButtons(c, 'hero')}
     <p class="hero__note">${esc(c.hero.note)}</p>
   </section>
@@ -230,13 +238,13 @@ ${storeButtons(c, 'hero')}
 
   <section class="panel" id="gelenek" data-scene="ribbons" aria-labelledby="h-tradition">
     <p class="eyebrow">${esc(c.tradition.eyebrow)}</p>
-    <h2 id="h-tradition">${esc(c.tradition.title)}</h2>
+    <h2 id="h-tradition">${rich(c.tradition.title)}</h2>
     ${c.tradition.paras.map((p) => `<p>${esc(p)}</p>`).join('\n    ')}
   </section>
 
   <section class="panel" id="nasil" data-scene="tie" aria-labelledby="h-how">
     <p class="eyebrow">${esc(c.how.eyebrow)}</p>
-    <h2 id="h-how">${esc(c.how.title)}</h2>
+    <h2 id="h-how">${rich(c.how.title)}</h2>
     <ol class="steps">
 ${steps}
     </ol>
@@ -244,7 +252,7 @@ ${steps}
 
   <section class="panel" id="agac" data-scene="paint" aria-labelledby="h-tree">
     <p class="eyebrow">${esc(c.custom.eyebrow)}</p>
-    <h2 id="h-tree">${esc(c.custom.title)}</h2>
+    <h2 id="h-tree">${rich(c.custom.title)}</h2>
     <p>${esc(c.custom.text)}</p>
     <p class="muted">${esc(c.custom.unlock)}</p>
   </section>
@@ -253,8 +261,9 @@ ${steps}
 <section class="admission" id="kabul" aria-labelledby="h-adm">
   <div class="wrap admission__inner">
     <div class="admission__copy">
+      ${figure('gate', plain(c.admission.title), 'hl--gate')}
       <p class="eyebrow">${esc(c.admission.eyebrow)}</p>
-      <h2 id="h-adm">${esc(c.admission.title)}</h2>
+      <h2 id="h-adm">${rich(c.admission.title)}</h2>
       <p class="lead">${esc(c.admission.lead)}</p>
       <ul class="rules">
 ${rules}
@@ -281,7 +290,7 @@ ${rules}
 <section class="games" id="oyunlar" aria-labelledby="h-games">
   <div class="wrap">
     <p class="eyebrow">${esc(c.games.eyebrow)}</p>
-    <h2 id="h-games">${esc(c.games.title)}</h2>
+    <h2 id="h-games">${rich(c.games.title)}</h2>
     <p class="lead">${esc(c.games.lead)}</p>
     <div class="games__grid">
       <article class="game game--rps">
@@ -301,9 +310,9 @@ ${rules}
 <section class="shots" aria-labelledby="h-shots">
   <div class="wrap">
     <p class="eyebrow">${esc(c.shots.eyebrow)}</p>
-    <h2 id="h-shots">${esc(c.shots.title)}</h2>
+    <h2 id="h-shots">${rich(c.shots.title)}</h2>
   </div>
-  <div class="shots__row" tabindex="0" role="region" aria-label="${esc(c.shots.title)}">
+  <div class="shots__row" tabindex="0" role="region" aria-label="${esc(plain(c.shots.title))}">
     <div class="shots__strip">
 ${shots}
     </div>
@@ -313,7 +322,7 @@ ${shots}
 <section class="safety" id="guvenlik" aria-labelledby="h-safe">
   <div class="wrap">
     <p class="eyebrow">${esc(c.safety.eyebrow)}</p>
-    <h2 id="h-safe">${esc(c.safety.title)}</h2>
+    <h2 id="h-safe">${rich(c.safety.title)}</h2>
     <p class="lead">${esc(c.safety.lead)}</p>
     <div class="safety__grid">
 ${safety}
@@ -322,17 +331,14 @@ ${safety}
 </section>
 
 <section class="faq" id="sss" aria-labelledby="h-faq">
-  <div class="wrap wrap--narrow">
-    <p class="eyebrow">${esc(c.faq.eyebrow)}</p>
-    <h2 id="h-faq">${esc(c.faq.title)}</h2>
+  <div class="wrap faq__inner">
+    <div class="faq__head">
+      <p class="eyebrow">${esc(c.faq.eyebrow)}</p>
+      <h2 id="h-faq">${rich(c.faq.title)}</h2>
+      ${figure('recipebox', plain(c.faq.title), 'hl--faq')}
+    </div>
     <div class="faq__list">
 ${faq}
-    </div>
-    <div class="guides">
-      <h3>${esc(c.guides.title)}</h3>
-      <ul>
-${guides}
-      </ul>
     </div>
   </div>
 </section>
@@ -343,7 +349,7 @@ ${guides}
       <div class="appicon__body"><img src="/assets/images/appicon.png" alt="" width="112" height="112" loading="lazy"></div>
       <span class="appicon__shadow"></span>
     </div>
-    <h2 id="h-dl">${esc(c.download.title)}</h2>
+    <h2 id="h-dl">${rich(c.download.title)}</h2>
     <p class="lead">${esc(c.download.lead)}</p>
 ${storeButtons(c, 'footer')}
   </div>
@@ -351,16 +357,37 @@ ${storeButtons(c, 'footer')}
 </main>
 
 <footer class="foot">
-  <div class="wrap foot__inner">
-    <p>${esc(c.footer.made).replace('Göktigin', '<a class="maker" href="https://goktigin.com" rel="noopener"><img src="/assets/home/goktigin.svg" alt="" width="14" height="15">Göktigin</a>')}</p>
-    <ul>
+  <div class="wrap">
+    <div class="foot__card">
+      <div class="foot__brand">
+        <a class="brand" href="${c.homeHref}" aria-label="Chaput"><img src="/assets/images/appicon.png" alt="" width="34" height="34" loading="lazy"><span>Chaput</span></a>
+        <p class="foot__tagline">${esc(c.footer.tagline)}</p>
+        <div class="foot__stores">
+          <a href="${ios}" data-store-target="ios" data-place="foot" target="_blank" rel="noopener noreferrer">App Store</a>
+          <a href="${android}" class="app__button-play" data-store-target="android" data-place="foot" target="_blank" rel="noopener noreferrer">Google Play</a>
+        </div>
+      </div>
+      <nav class="foot__col" aria-label="${esc(c.guides.title)}">
+        <h3>${esc(c.guides.title)}</h3>
+        <ul>
+${guides}
+        </ul>
+      </nav>
+      <nav class="foot__col" aria-label="${esc(c.footer.legalTitle)}">
+        <h3>${esc(c.footer.legalTitle)}</h3>
+        <ul>
 ${legal}
-    </ul>
+        </ul>
+      </nav>
+      ${figure('wishtree', c.footer.tagline, 'hl--foot')}
+    </div>
+    <p class="foot__made">${esc(c.footer.made).replace('Göktigin', '<a class="maker" href="https://goktigin.com" rel="noopener"><img src="/assets/home/goktigin.svg" alt="" width="14" height="15">Göktigin</a>')}</p>
   </div>
 </footer>
 
 <script type="application/json" id="home-data">${JSON.stringify({ cards: c.hero.cards, words: c.hero.words, trees: TREES, start: DEFAULT_TREE }).replace(/</g, '\\u003c')}</script>
 <script src="/assets/home/home.js?v=${version}" defer></script>
+<script src="/assets/home/hairline/hairline.js?v=${version}" defer></script>
 <script type="module" src="/assets/home/tree.js?v=${version}"></script>
 ${protectedBlock}</body>
 </html>
@@ -372,6 +399,7 @@ const html = {
   en: page(copy.en, { href: '/', lang: 'tr', label: 'TR', name: 'Türkçe' }),
 };
 
+await buildHairline();
 await writeFile(join(root, 'index.html'), html.tr);
 await mkdir(join(root, 'en'), { recursive: true });
 await writeFile(join(root, 'en', 'index.html'), html.en);
