@@ -15,7 +15,7 @@ const site = 'https://chaput.app';
 const ios = 'https://apps.apple.com/us/app/chaput/id6777180189';
 const android = 'https://play.google.com/store/apps/details?id=com.goktigin.chaput';
 const supportEmail = (process.env.CHAPUT_SUPPORT_EMAIL || '').trim();
-const version = '4';
+const version = '6';
 
 const protectedBlock = await readFile(join(partials, 'protected.html'), 'utf8');
 const headIcons = await readFile(join(partials, 'head-icons.html'), 'utf8');
@@ -339,7 +339,10 @@ ${guides}
 
 <section class="download" id="indir" aria-labelledby="h-dl">
   <div class="wrap">
-    <div class="splash" id="splash"><canvas aria-hidden="true"></canvas><img class="download__icon" src="/assets/images/appicon.png" alt="" width="112" height="112" loading="lazy"></div>
+    <div class="appicon" id="appicon" aria-hidden="true">
+      <div class="appicon__body"><img src="/assets/images/appicon.png" alt="" width="112" height="112" loading="lazy"></div>
+      <span class="appicon__shadow"></span>
+    </div>
     <h2 id="h-dl">${esc(c.download.title)}</h2>
     <p class="lead">${esc(c.download.lead)}</p>
 ${storeButtons(c, 'footer')}

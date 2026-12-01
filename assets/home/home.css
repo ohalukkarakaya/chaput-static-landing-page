@@ -302,11 +302,33 @@ p { margin: 0; }
 
 /* ---------- download ---------- */
 .download { padding: clamp(70px, 9vw, 120px) 0 clamp(80px, 10vw, 130px); text-align: center; }
-.splash { position: relative; width: min(100%, 560px); height: clamp(240px, 30vw, 320px); margin: 0 auto 22px; }
-.splash canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
-.download__icon { position: absolute; left: 50%; top: 50%; width: 112px; height: 112px; margin: -56px 0 0 -56px; border-radius: 25px; box-shadow: 0 18px 44px rgba(0, 0, 0, 0.2); transition: opacity 0.35s ease, transform 0.5s cubic-bezier(0.2, 0.9, 0.25, 1.4); }
-.js .splash:not(.is-done) .download__icon { opacity: 0; transform: scale(0.96); }
-.splash.is-done canvas { opacity: 0; transition: opacity 0.35s ease 0.1s; }
+.appicon { position: relative; width: 112px; height: 150px; margin: 0 auto 26px; }
+.appicon__body { position: absolute; left: 0; top: 0; width: 112px; height: 112px; transform-origin: 50% 100%; }
+.appicon__body img { position: relative; z-index: 2; width: 112px; height: 112px; border-radius: 25px; box-shadow: 0 18px 40px rgba(0, 0, 0, 0.18); }
+.appicon__shadow { position: absolute; left: 50%; bottom: 0; width: 84px; height: 12px; margin-left: -42px; border-radius: 50%; background: rgba(0, 0, 0, 0.16); filter: blur(4px); }
+.js .appicon:not(.is-in) .appicon__body { transform: translateY(-120px) scale(0.6); opacity: 0; }
+.js .appicon:not(.is-in) .appicon__shadow { transform: scale(0.3); opacity: 0; }
+.appicon.is-in .appicon__body { animation: iconDrop 0.9s cubic-bezier(0.3, 0, 0.3, 1) both, iconHop 3.6s 1.6s ease-in-out infinite; }
+.appicon.is-in .appicon__shadow { animation: shadowDrop 0.9s ease both, shadowHop 3.6s 1.6s ease-in-out infinite; }
+.appicon:hover .appicon__body { animation: iconWiggle 0.6s ease both; }
+@keyframes iconDrop {
+  0% { transform: translateY(-120px) scale(0.6); opacity: 0; }
+  45% { transform: translateY(0) scale(1.02, 0.98); opacity: 1; }
+  58% { transform: translateY(0) scale(1.14, 0.84); }
+  74% { transform: translateY(-16px) scale(0.95, 1.06); }
+  88% { transform: translateY(0) scale(1.04, 0.96); }
+  100% { transform: none; opacity: 1; }
+}
+@keyframes iconHop {
+  0%, 70%, 100% { transform: none; }
+  76% { transform: scale(1.08, 0.9); }
+  84% { transform: translateY(-22px) scale(0.96, 1.05) rotate(-4deg); }
+  92% { transform: translateY(0) scale(1.06, 0.94); }
+  96% { transform: scale(0.99, 1.01); }
+}
+@keyframes iconWiggle { 0%, 100% { transform: none; } 25% { transform: rotate(-7deg) scale(1.04); } 50% { transform: rotate(6deg) scale(1.04); } 75% { transform: rotate(-3deg); } }
+@keyframes shadowDrop { 0% { transform: scale(0.3); opacity: 0; } 45%, 100% { transform: none; opacity: 1; } 58% { transform: scale(1.15); } }
+@keyframes shadowHop { 0%, 76%, 92%, 100% { transform: none; opacity: 1; } 84% { transform: scale(0.7); opacity: 0.55; } }
 .download h2 { font-size: clamp(42px, 5.6vw, 80px); margin-bottom: 18px; }
 .download .lead { margin: 0 auto; }
 .download .stores { justify-content: center; }
@@ -350,7 +372,7 @@ body::after { content: ''; position: fixed; inset: 0; z-index: 90; pointer-event
 .js .rv.is-in { opacity: 1; transform: none; }
 @media (prefers-reduced-motion: reduce) {
   .js .rv { opacity: 1; transform: none; transition: none; }
-  .hero h1 .w > span, .js .hero > :not(h1), .js .stage__ui, .stage__glow { animation: none; }
+  .js .appicon:not(.is-in) .appicon__body, .js .appicon:not(.is-in) .appicon__shadow { transform: none; opacity: 1; }
   .rps span { animation: none; }
 }
 
