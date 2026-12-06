@@ -20,6 +20,7 @@ const version = '14';
 
 const protectedBlock = await readFile(join(partials, 'protected.html'), 'utf8');
 const headIcons = await readFile(join(partials, 'head-icons.html'), 'utf8');
+const deepLink404 = await readFile(join(partials, '404-deeplink.html'), 'utf8');
 
 const esc = (s) => String(s)
   .replace(/&/g, '&amp;')
@@ -413,6 +414,90 @@ ${protectedBlock}</body>
 `;
 }
 
+// GitHub Pages serves this one file for every missing path, in both languages. It is written
+// in Turkish; a small script switches it to English under /en/ (and the other listing bases)
+// or for a reader whose browser is not Turkish.
+function notFound() {
+  const t = copy.tr.notFound, e = copy.en.notFound;
+  const both = (k, tag = 'span') => `<${tag} data-tr="${esc(t[k])}" data-en="${esc(e[k])}">${esc(t[k])}</${tag}>`;
+  return `<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+${deepLink404.trim()}
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>${esc(t.title)}</title>
+<meta name="description" content="${esc(t.lead)}">
+<meta name="robots" content="noindex, follow">
+<meta name="theme-color" content="#E6F0E6">
+${headIcons.trim()}
+<link rel="stylesheet" href="/assets/home/home.css?v=${version}">
+<style>
+.nf { min-height: 100svh; display: grid; grid-template-rows: auto 1fr auto; }
+.nf .top { position: static; background: none; box-shadow: none; }
+.nf__main { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr); align-items: center; gap: clamp(16px, 4vw, 64px); width: min(1100px, 100%); margin: 0 auto; padding: 8px var(--pad) 40px; }
+.nf .hl--404 { max-width: 660px; justify-self: center; margin: -40px 0; }
+.nf__code { font-size: 12px; font-weight: 500; letter-spacing: 0.14em; color: var(--ink-2); margin-bottom: 16px; }
+.nf h1 { font-size: clamp(34px, 4vw, 52px); margin-bottom: 16px; }
+.nf h1 em { color: var(--accent); }
+.nf__hint { margin-top: 10px; font-size: 13px; color: var(--ink-2); }
+.nf__actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 26px; }
+.nf__actions a { display: inline-flex; align-items: center; height: 46px; padding: 0 20px; border-radius: 14px; text-decoration: none; font-weight: 500; font-size: 15px; }
+.nf__home { background: var(--ink); color: #fff; }
+.nf__home:hover { background: var(--accent); }
+.nf__app { border: 1px solid var(--line); color: var(--ink); }
+.nf__app:hover { border-color: rgba(22, 20, 18, 0.3); }
+.nf__foot { padding: 0 var(--pad) calc(22px + env(safe-area-inset-bottom, 0px)); text-align: center; font-size: 13px; color: var(--ink-2); }
+@media (max-width: 860px) {
+  .nf__main { grid-template-columns: 1fr; text-align: center; padding-top: 0; }
+  .nf .hl--404 { max-width: 400px; margin: -34px 0 -44px; }
+  .nf .lead { margin: 0 auto; }
+  .nf__actions { justify-content: center; }
+}
+</style>
+</head>
+<body class="nf">
+<header class="top">
+  <a class="brand" href="/" data-home aria-label="Chaput"><img src="/assets/images/appicon.png" alt="" width="34" height="34"><span>Chaput</span></a>
+</header>
+<main class="nf__main">
+  <div class="hl hl--404" data-hairline="lostchaput" role="img" aria-label="${esc(t.figure)}" data-tr-label="${esc(t.figure)}" data-en-label="${esc(e.figure)}"></div>
+  <div>
+    <p class="nf__code">404</p>
+    <h1 data-tr="${esc(rich(t.heading))}" data-en="${esc(rich(e.heading))}">${rich(t.heading)}</h1>
+    <p class="lead">${both('lead')}</p>
+    <p class="nf__hint">${both('hint')}</p>
+    <div class="nf__actions">
+      <a class="nf__home" href="/" data-home>${both('home')}</a>
+      <a class="nf__app" href="/#indir" data-app>${both('app')}</a>
+    </div>
+  </div>
+</main>
+<footer class="nf__foot">${both('made')}</footer>
+<script>
+(function () {
+  var p = location.pathname;
+  var enPath = /^\\/(en|de|es|fr|ru|sv|nb|da|fi|is)(\\/|$)/.test(p);
+  var trPath = p === '/' || /^\\/(ilan|tr)(\\/|$)/.test(p);
+  var lang = enPath ? 'en' : trPath ? 'tr' : (/^tr\b/i.test(navigator.language || '') ? 'tr' : 'en');
+  if (lang === 'tr') return;
+  document.documentElement.lang = 'en';
+  document.title = ${JSON.stringify(e.title)};
+  document.querySelectorAll('[data-en]').forEach(function (el) {
+    if (el.tagName === 'H1') el.innerHTML = el.getAttribute('data-en'); else el.textContent = el.getAttribute('data-en');
+  });
+  var fig = document.querySelector('[data-en-label]');
+  if (fig) fig.setAttribute('aria-label', fig.getAttribute('data-en-label'));
+  document.querySelectorAll('[data-home]').forEach(function (a) { a.href = '/en/'; });
+  document.querySelectorAll('[data-app]').forEach(function (a) { a.href = '/en/#indir'; });
+})();
+</script>
+<script src="/assets/home/hairline/hairline.js?v=${version}" defer></script>
+</body>
+</html>
+`;
+}
+
 const html = {
   tr: page(copy.tr, { href: '/en/', lang: 'en', label: 'EN', name: 'English' }),
   en: page(copy.en, { href: '/', lang: 'tr', label: 'TR', name: 'Türkçe' }),
@@ -422,4 +507,5 @@ await buildHairline();
 await writeFile(join(root, 'index.html'), html.tr);
 await mkdir(join(root, 'en'), { recursive: true });
 await writeFile(join(root, 'en', 'index.html'), html.en);
-console.log(`Wrote index.html (tr) and en/index.html (en)${supportEmail ? '' : '. CHAPUT_SUPPORT_EMAIL not set, so the schema has no contactPoint'}.`);
+await writeFile(join(root, '404.html'), notFound());
+console.log(`Wrote index.html (tr), en/index.html (en) and 404.html${supportEmail ? '' : '. CHAPUT_SUPPORT_EMAIL not set, so the schema has no contactPoint'}.`);

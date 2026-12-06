@@ -175,6 +175,16 @@ export const copy = {
       title: 'Ağacın *seni bekliyor*',
       lead: 'Chaput’u indir, ağacını seç ve ilk chaputunu bir arkadaşının dalına bağla.',
     },
+    notFound: {
+      title: 'Sayfa bulunamadı | Chaput',
+      heading: 'Bu sayfa *dalından düşmüş.*',
+      lead: 'Aradığın sayfa taşınmış ya da kaldırılmış olabilir.',
+      hint: 'Rüzgârın düşürdüğü çaputu boş düğüme geri götürebilirsin.',
+      figure: 'Bir dilek ağacı ve dalından düşmüş tek bir çaput',
+      home: 'Ana sayfaya dön',
+      app: 'Uygulamayı indir',
+      made: '© 2026 Chaput. Göktigin tarafından geliştirildi.',
+    },
     footer: {
       tagline: 'Kadınların yön verdiği, dilek ağacı geleneğinden doğan sosyal ağ.',
       appTitle: 'Uygulama',
@@ -362,6 +372,16 @@ export const copy = {
     download: {
       title: 'Your tree *is waiting*',
       lead: 'Download Chaput, pick your tree and tie your first chaput to a friend’s branch.',
+    },
+    notFound: {
+      title: 'Page not found | Chaput',
+      heading: 'This page *fell off its branch.*',
+      lead: 'The page you were looking for may have moved or been removed.',
+      hint: 'You can carry the chaput the wind blew off back to its empty knot.',
+      figure: 'A wish tree and a single chaput that fell off its branch',
+      home: 'Back to home',
+      app: 'Get the app',
+      made: '© 2026 Chaput. Made by Göktigin.',
     },
     footer: {
       tagline: 'A women-led social network born from the wish tree tradition.',
