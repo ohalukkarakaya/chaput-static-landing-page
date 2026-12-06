@@ -125,6 +125,7 @@ h3{font-size:21px;font-weight:500;letter-spacing:-.01em}
 .store-button{display:inline-flex;align-items:center;gap:10px;min-height:58px;padding:9px 22px 9px 16px;border-radius:18px;background:#fff;color:#161412;text-decoration:none;font-weight:500;font-size:18px;line-height:1.05;transition:transform .18s ease}
 .store-button:hover{transform:translateY(-2px)}
 .store-button svg{width:26px;height:26px;flex:none}
+.store-button>span{text-align:left}
 .store-button small{display:block;font-size:11px;font-weight:500;opacity:.7}
 
 .site-footer{border-top:1px solid var(--line);padding:28px 0 40px;color:var(--muted);font-size:14px}

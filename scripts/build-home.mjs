@@ -16,7 +16,7 @@ const site = 'https://chaput.app';
 const ios = 'https://apps.apple.com/us/app/chaput/id6777180189';
 const android = 'https://play.google.com/store/apps/details?id=com.goktigin.chaput';
 const supportEmail = (process.env.CHAPUT_SUPPORT_EMAIL || '').trim();
-const version = '11';
+const version = '14';
 
 const protectedBlock = await readFile(join(partials, 'protected.html'), 'utf8');
 const headIcons = await readFile(join(partials, 'head-icons.html'), 'utf8');
@@ -204,7 +204,7 @@ ${headIcons}
     <span>Chaput</span>
   </a>
   <nav class="top__nav" aria-label="${esc(c.nav.label)}">
-    <a href="#nasil">${esc(c.nav.how)}</a>
+${c.nav.listings ? `    <a href="${c.listings.base}">${esc(c.nav.listings)}</a>\n` : ''}    <a href="#nasil">${esc(c.nav.how)}</a>
     <a href="#kabul">${esc(c.nav.admission)}</a>
     <a href="#oyunlar">${esc(c.nav.games)}</a>
     <a href="#sss">${esc(c.nav.faq)}</a>
@@ -307,7 +307,19 @@ ${rules}
   </div>
 </section>
 
-<section class="shots" aria-labelledby="h-shots">
+${c.listings ? `<section class="listings" id="ilanlar" aria-labelledby="h-listings">
+  <div class="wrap">
+    <p class="eyebrow">${esc(c.listings.eyebrow)}</p>
+    <h2 id="h-listings">${rich(c.listings.title)}</h2>
+    <p class="lead">${esc(c.listings.lead)}</p>
+    <div class="listings__grid">
+${c.listings.items.map(([icon, title, text, href]) => `      <a class="listing-link" href="${href}"><span class="listing-link__icon" aria-hidden="true">${icon}</span><h3>${esc(title)}</h3><p>${esc(text)}</p></a>`).join('\n')}
+    </div>
+    <p class="listings__more"><a class="listings__all" href="${c.listings.base}">${esc(c.listings.all)} →</a><span>${esc(c.listings.note)}</span></p>
+  </div>
+</section>
+
+` : ''}<section class="shots" aria-labelledby="h-shots">
   <div class="wrap">
     <p class="eyebrow">${esc(c.shots.eyebrow)}</p>
     <h2 id="h-shots">${rich(c.shots.title)}</h2>
@@ -381,7 +393,14 @@ ${legal}
       </nav>
       ${figure('wishtree', c.footer.tagline, 'hl--foot')}
     </div>
-    <p class="foot__made">${esc(c.footer.made).replace('Göktigin', '<a class="maker" href="https://goktigin.com" rel="noopener"><img src="/assets/home/goktigin.svg" alt="" width="14" height="15">Göktigin</a>')}</p>
+    <figure class="foot__quote" tabindex="0">
+      <blockquote>“${esc(c.footer.quote)}”</blockquote>
+      <figcaption class="foot__sign">
+        <img src="/assets/home/ataturk-signature.svg" alt="${esc(c.footer.quoteBy)}" width="112" height="40" loading="lazy">
+        <svg class="foot__heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.4 2.9 4.5 6.6 4.5c2.2 0 3.9 1.3 5.4 3.3 1.5-2 3.2-3.3 5.4-3.3 3.7 0 5.7 3.9 4.2 7.2C19.5 16.4 12 21 12 21z"/></svg>
+      </figcaption>
+    </figure>
+    <p class="foot__made">${esc(c.footer.made).replace('Göktigin', '<a class="maker" href="https://goktigin.com" rel="noopener"><img src="/assets/home/goktigin.svg" alt="" width="14" height="15">Göktigin</a>')}<a class="foot__memorial" href="https://anitsayac.com" target="_blank" rel="noopener" aria-label="${esc(c.footer.memorialLabel)}" title="${esc(c.footer.memorialLabel)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.4 2.9 4.5 6.6 4.5c2.2 0 3.9 1.3 5.4 3.3 1.5-2 3.2-3.3 5.4-3.3 3.7 0 5.7 3.9 4.2 7.2C19.5 16.4 12 21 12 21z"/></svg>${esc(c.footer.memorial)}</a></p>
   </div>
 </footer>
 

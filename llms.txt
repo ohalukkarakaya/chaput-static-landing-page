@@ -17,6 +17,7 @@ Official site: https://chaput.app/ (Turkish) and https://chaput.app/en/ (English
 - How Chaput works: https://chaput.app/how-chaput-works/
 - Privacy and safety: https://chaput.app/privacy-and-safety/
 - Turkish content hub: https://chaput.app/tr/what-is-chaput/
+- Listings (Turkish; roommates, rooms, homes for rent, games and events, by city): https://chaput.app/ilan/
 
 Full version with every FAQ: https://chaput.app/llms-full.txt
 
@@ -52,6 +53,7 @@ Chaput is not a dating or matchmaking service and does not promise any relations
 
 - Tree customization: six tree models plus leaf, trunk and background colours (Settings > Preferences, unlocked once you follow people and have an open chaput).
 - Games: Rock Paper Scissors challenges, and Code Hunt, where you guess a profile's 4-digit code that resets every Monday.
+- Listings: free listings for roommates, rooms, homes for rent, games/sports and events. The poster chooses whether women only, men only or everyone can see and apply. Applying sends the poster one chaput with the listing; if they reply, both follow each other. Public pages at https://chaput.app/ilan/ hide phone numbers, addresses and who posted.
 
 ## Core Product Facts
 

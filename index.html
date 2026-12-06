@@ -243,7 +243,7 @@
 </script>
 <link rel="preload" href="/assets/fonts/QanelasLight.otf" as="font" type="font/otf" crossorigin>
 <link rel="preload" href="/assets/fonts/QanelasRegular.otf" as="font" type="font/otf" crossorigin>
-<link rel="stylesheet" href="/assets/home/home.css?v=11">
+<link rel="stylesheet" href="/assets/home/home.css?v=14">
 <link rel="shortcut icon" href="/favicon.ico">
 <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
@@ -301,6 +301,7 @@
     <span>Chaput</span>
   </a>
   <nav class="top__nav" aria-label="Sayfa bölümleri">
+    <a href="/ilan/">İlanlar</a>
     <a href="#nasil">Nasıl çalışır</a>
     <a href="#kabul">Kabul</a>
     <a href="#oyunlar">Oyunlar</a>
@@ -421,6 +422,23 @@
   </div>
 </section>
 
+<section class="listings" id="ilanlar" aria-labelledby="h-listings">
+  <div class="wrap">
+    <p class="eyebrow">İlanlar</p>
+    <h2 id="h-listings">Ev arkadaşı, oda ya da <em>etkinlik arkadaşı</em></h2>
+    <p class="lead">Ev arkadaşı, kiralık oda, kiralık ev, oyun ve etkinlik ilanını ücretsiz ver. İlanını yalnızca kadınlara, yalnızca erkeklere ya da herkese aç; ilgilenenler sana tek bir mesajla ulaşsın.</p>
+    <div class="listings__grid">
+      <a class="listing-link" href="/ilan/kiz-ev-arkadasi/"><span class="listing-link__icon" aria-hidden="true">🏠</span><h3>Kız ev arkadaşı</h3><p>Yalnızca kadınların görüp başvurabildiği ev arkadaşı ilanları.</p></a>
+      <a class="listing-link" href="/ilan/kiralik-oda/"><span class="listing-link__icon" aria-hidden="true">🛏️</span><h3>Kiralık oda</h3><p>Evinde boş oda olan ve ev arkadaşı arayanlar.</p></a>
+      <a class="listing-link" href="/ilan/kalacak-yer-arayan/"><span class="listing-link__icon" aria-hidden="true">🧳</span><h3>Kalacak yer arayan</h3><p>Oda ya da paylaşacak bir ev arayanlar.</p></a>
+      <a class="listing-link" href="/ilan/kiralik-ev/"><span class="listing-link__icon" aria-hidden="true">🔑</span><h3>Kiralık ev</h3><p>Üyelerin paylaştığı kiralık ev ve daireler.</p></a>
+      <a class="listing-link" href="/ilan/oyun-spor/"><span class="listing-link__icon" aria-hidden="true">🎾</span><h3>Oyun ve spor</h3><p>Maça, koşuya, padele ya da masa oyununa birlikte gidecek biri.</p></a>
+      <a class="listing-link" href="/ilan/etkinlik/"><span class="listing-link__icon" aria-hidden="true">🎟️</span><h3>Etkinlik</h3><p>Konsere, sergiye ya da festivale birlikte gidecek biri.</p></a>
+    </div>
+    <p class="listings__more"><a class="listings__all" href="/ilan/">Tüm ilanlara göz at →</a><span>Telefon numaraları ve adresler ilan sayfalarında gizlenir; iletişim Chaput içinde başlar.</span></p>
+  </div>
+</section>
+
 <section class="shots" aria-labelledby="h-shots">
   <div class="wrap">
     <p class="eyebrow">Uygulamadan</p>
@@ -510,6 +528,7 @@
       <nav class="foot__col" aria-label="Keşfet">
         <h3>Keşfet</h3>
         <ul>
+        <li><a href="/ilan/">Ev arkadaşı ve etkinlik ilanları</a></li>
         <li><a href="/tr/women-led-social-network/">Kadınların yön verdiği sosyal ağ</a></li>
         <li><a href="/tr/wish-tree-chaput-tradition/">Dilek ağacı ve çaput geleneği</a></li>
         <li><a href="/tr/make-new-friends-app/">Chaput’ta arkadaş edinmek</a></li>
@@ -532,14 +551,21 @@
       </nav>
       <div class="hl hl--foot" data-hairline="wishtree" role="img" aria-label="Kadınların yön verdiği, dilek ağacı geleneğinden doğan sosyal ağ."></div>
     </div>
-    <p class="foot__made">© 2026 Chaput. <a class="maker" href="https://goktigin.com" rel="noopener"><img src="/assets/home/goktigin.svg" alt="" width="14" height="15">Göktigin</a> tarafından geliştirildi.</p>
+    <figure class="foot__quote" tabindex="0">
+      <blockquote>“Ey kahraman Türk kadını! Sen yerde sürünmeye değil, omuzlar üzerinde göklere yükselmeye lâyıksın.”</blockquote>
+      <figcaption class="foot__sign">
+        <img src="/assets/home/ataturk-signature.svg" alt="Mustafa Kemal Atatürk" width="112" height="40" loading="lazy">
+        <svg class="foot__heart" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.4 2.9 4.5 6.6 4.5c2.2 0 3.9 1.3 5.4 3.3 1.5-2 3.2-3.3 5.4-3.3 3.7 0 5.7 3.9 4.2 7.2C19.5 16.4 12 21 12 21z"/></svg>
+      </figcaption>
+    </figure>
+    <p class="foot__made">© 2026 Chaput. <a class="maker" href="https://goktigin.com" rel="noopener"><img src="/assets/home/goktigin.svg" alt="" width="14" height="15">Göktigin</a> tarafından geliştirildi.<a class="foot__memorial" href="https://anitsayac.com" target="_blank" rel="noopener" aria-label="Anıt Sayaç: kadına yönelik şiddette hayatını kaybeden kadınların anıtı" title="Anıt Sayaç: kadına yönelik şiddette hayatını kaybeden kadınların anıtı"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7.5-4.6-9.6-9.3C.9 8.4 2.9 4.5 6.6 4.5c2.2 0 3.9 1.3 5.4 3.3 1.5-2 3.2-3.3 5.4-3.3 3.7 0 5.7 3.9 4.2 7.2C19.5 16.4 12 21 12 21z"/></svg>Anıt Sayaç</a></p>
   </div>
 </footer>
 
 <script type="application/json" id="home-data">{"cards":["Bu ağacın rengini nereden buldun?","Önerdiğin kitabı bitirdim, sonu ne öyle?","Kod Avı’nda beni yakalayan sendin, biliyorum.","Taş kâğıt makasta rövanş istiyorum.","Dünkü hikâyene hâlâ gülüyorum.","Cumartesi kahvaltı bizde, haberin olsun."],"words":[],"trees":[{"id":1,"bg":"#EADBC8","leaf":"#9fd16f","accent":"#4f8a2c"},{"id":2,"bg":"#E6F0E6","leaf":"#e0552b","accent":"#c8441e"},{"id":3,"bg":"#F3C6A6","leaf":"#5f8a2a","accent":"#3f6a14"},{"id":4,"bg":"#E9EEF3","leaf":"#c9302a","accent":"#b3261e"},{"id":5,"bg":"#E6D9F0","leaf":"#f0a640","accent":"#b56a0c"},{"id":6,"bg":"#DCEFE6","leaf":"#f2a1b4","accent":"#c0506e"}],"start":2}</script>
-<script src="/assets/home/home.js?v=11" defer></script>
-<script src="/assets/home/hairline/hairline.js?v=11" defer></script>
-<script type="module" src="/assets/home/tree.js?v=11"></script>
+<script src="/assets/home/home.js?v=14" defer></script>
+<script src="/assets/home/hairline/hairline.js?v=14" defer></script>
+<script type="module" src="/assets/home/tree.js?v=14"></script>
 <script>(function(){var host=(window.location.hostname||'').toLowerCase();var analyticsOrigin='';if(host==='chaput.app'||host==='www.chaput.app'){analyticsOrigin='https://api.chaput.app';}else if(host==='test.chaput.app'||host==='www.test.chaput.app'){analyticsOrigin='https://test-api.chaput.app';}var iosStoreUrl='https://apps.apple.com/us/app/chaput/id6777180189';var params=new URLSearchParams(window.location.search);var utmSource=(params.get('utm_source')||'').trim().toLowerCase();var explicitSource=(params.get('source')||utmSource).trim().toLowerCase();var referrerHost='';try{if(document.referrer){referrerHost=(new URL(document.referrer)).hostname.toLowerCase();if(referrerHost.indexOf('www.')===0){referrerHost=referrerHost.slice(4);}}}catch(_){referrerHost='';}var ua=(navigator.userAgent||'').toLowerCase();var isIOS=/iPad|iPhone|iPod/.test(navigator.userAgent||'')&&!window.MSStream;function detectSource(){var raw=explicitSource||referrerHost;if(raw){if(raw.indexOf('youtube')!==-1||raw==='yt'){return 'youtube';}if(raw.indexOf('instagram')!==-1||raw==='ig'){return 'instagram';}if(raw.indexOf('tiktok')!==-1||raw==='tt'||raw.indexOf('bytedance')!==-1){return 'tiktok';}}if(ua.indexOf('youtube')!==-1){return 'youtube';}if(ua.indexOf('instagram')!==-1){return 'instagram';}if(ua.indexOf('tiktok')!==-1||ua.indexOf('bytedance')!==-1){return 'tiktok';}return raw?'other':'direct';}function visitorId(){var key='chaput_lp_vid';try{var existing=window.localStorage.getItem(key);if(existing){return existing;}var created='lp_'+Date.now().toString(36)+'_'+Math.random().toString(36).slice(2,12);window.localStorage.setItem(key,created);return created;}catch(_){return 'lp_'+Math.random().toString(36).slice(2,12);}}var source=detectSource();var vid=visitorId();var pagePath=window.location.pathname+window.location.search;var commonQuery='visitor_id='+encodeURIComponent(vid)+'&source='+encodeURIComponent(source)+'&path='+encodeURIComponent(pagePath)+'&referrer_host='+encodeURIComponent(referrerHost)+'&utm_source='+encodeURIComponent(utmSource||source);function fireStoreClick(target){if(!analyticsOrigin){return;}var beacon=new Image();beacon.referrerPolicy='no-referrer-when-downgrade';beacon.src=analyticsOrigin+'/public/landing/store?platform='+encodeURIComponent(target)+'&'+commonQuery+'&_ts='+(Date.now());}if(analyticsOrigin){var beacon=new Image();beacon.referrerPolicy='no-referrer-when-downgrade';beacon.src=analyticsOrigin+'/public/landing/track.gif?'+commonQuery+'&_ts='+(Date.now());}document.querySelectorAll('[data-store-target]').forEach(function(link){var target=(link.getAttribute('data-store-target')||'').toLowerCase();if(!target){return;}if(target==='ios'){link.setAttribute('href',iosStoreUrl);if(isIOS){link.removeAttribute('target');link.removeAttribute('rel');link.addEventListener('click',function(event){event.preventDefault();fireStoreClick('ios');window.setTimeout(function(){window.location.href=iosStoreUrl;},80);});return;}link.addEventListener('click',function(){fireStoreClick('ios');});return;}if(!analyticsOrigin){return;}link.setAttribute('href',analyticsOrigin+'/public/landing/store?platform='+encodeURIComponent(target)+'&'+commonQuery);});var homePaths={'/':1,'':1,'/index.html':1,'/en/':1,'/en':1,'/en/index.html':1};var isAndroid=/Android/i.test(navigator.userAgent||'');if(!homePaths[window.location.pathname]||(!isIOS&&!isAndroid)){return;}if(/bot|crawl|spider|slurp|lighthouse|headless|inspectiontool|mediapartners|facebookexternalhit|preview|whatsapp|telegram|discord|slack/i.test(navigator.userAgent||'')){return;}if(params.has('stay')||params.get('deeplink')){return;}try{if(document.referrer){var ref=new URL(document.referrer);var rh=ref.hostname.replace(/^www\./,'');if((rh==='chaput.app'||rh==='test.chaput.app')&&!homePaths[ref.pathname]){return;}}}catch(_){ }try{if(window.sessionStorage){if(window.sessionStorage.getItem('chaput_store_redirected')==='1'){return;}window.sessionStorage.setItem('chaput_store_redirected','1');}}catch(_){ }if(isIOS){fireStoreClick('ios');window.setTimeout(function(){window.location.replace(iosStoreUrl);},120);return;}var playUrl=analyticsOrigin?analyticsOrigin+'/public/landing/store?platform=android&'+commonQuery:'https://play.google.com/store/apps/details?id=com.goktigin.chaput';window.location.replace(playUrl);})();</script>
 <script>(function(){var ua=navigator.userAgent||"";var isAndroid=/Android/i.test(ua);var isIOS=/iPad|iPhone|iPod/.test(ua)&&!window.MSStream;if(!isAndroid&&!isIOS){return;}var params=new URLSearchParams(window.location.search);var deeplinkParam=params.get("deeplink");var isDeepPath=/^\/(me|u|c|post|profile)\//.test(window.location.pathname);if(!deeplinkParam&&!isDeepPath){return;}var path=deeplinkParam||window.location.pathname+window.location.search+window.location.hash;var cleanPath=path.replace(/^\//,"");var androidPackage="com.goktigin.chaput";var androidStore="https://play.google.com/store/apps/details?id=com.goktigin.chaput";var iosStore="https://apps.apple.com/us/app/chaput/id6777180189";if(isAndroid){var timeout=setTimeout(function(){if(!document.hidden){window.location.href=androidStore;}},1800);var clear=function(){clearTimeout(timeout);};window.addEventListener("pagehide",clear);var intentPath=cleanPath.replace(/^chaput\.app\//,"").replace(/^www\.chaput\.app\//,"");var hashIndex=intentPath.indexOf("#");if(hashIndex!==-1){intentPath=intentPath.slice(0,hashIndex);}var intent="intent://chaput.app/"+intentPath+"#Intent;scheme=https;package="+androidPackage+";S.browser_fallback_url="+encodeURIComponent(androidStore)+";end";document.querySelectorAll(".app__button-play").forEach(function(link){link.href=intent;link.removeAttribute("target");});try{window.location.replace(intent);}catch(_){window.location.href=androidStore;}return;}var deepLink="com.goktigin.chaput://chaput.app/"+cleanPath;var iosTimeout=setTimeout(function(){if(!document.hidden){window.location.href=iosStore;}},1800);window.addEventListener("pagehide",function(){clearTimeout(iosTimeout);});window.location.href=deepLink;})();</script>
 </body>

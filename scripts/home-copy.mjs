@@ -27,7 +27,7 @@ export const copy = {
       'Bildirme, engelleme ve kısıtlama',
     ],
     skip: 'İçeriğe geç',
-    nav: { label: 'Sayfa bölümleri', how: 'Nasıl çalışır', admission: 'Kabul', games: 'Oyunlar', faq: 'SSS', download: 'İndir' },
+    nav: { label: 'Sayfa bölümleri', listings: 'İlanlar', how: 'Nasıl çalışır', admission: 'Kabul', games: 'Oyunlar', faq: 'SSS', download: 'İndir' },
     store: { iosSmall: 'İndir', playSmall: 'İndir' },
     hero: {
       eyebrow: 'Kadınların yön verdiği sosyal ağ',
@@ -88,6 +88,23 @@ export const copy = {
       demoCount: '3 onaydan {count} tanesi geldi',
       demoDone: 'Kabul edildin. Hoş geldin!',
     },
+    // The listing pages (/ilan/, /en/listings/, …) are rendered by the listings Worker (chaput repo, cloudflare/chaput-listings.mjs).
+    listings: {
+      base: '/ilan/',
+      eyebrow: 'İlanlar',
+      title: 'Ev arkadaşı, oda ya da *etkinlik arkadaşı*',
+      lead: 'Ev arkadaşı, kiralık oda, kiralık ev, oyun ve etkinlik ilanını ücretsiz ver. İlanını yalnızca kadınlara, yalnızca erkeklere ya da herkese aç; ilgilenenler sana tek bir mesajla ulaşsın.',
+      items: [
+        ['🏠', 'Kız ev arkadaşı', 'Yalnızca kadınların görüp başvurabildiği ev arkadaşı ilanları.', '/ilan/kiz-ev-arkadasi/'],
+        ['🛏️', 'Kiralık oda', 'Evinde boş oda olan ve ev arkadaşı arayanlar.', '/ilan/kiralik-oda/'],
+        ['🧳', 'Kalacak yer arayan', 'Oda ya da paylaşacak bir ev arayanlar.', '/ilan/kalacak-yer-arayan/'],
+        ['🔑', 'Kiralık ev', 'Üyelerin paylaştığı kiralık ev ve daireler.', '/ilan/kiralik-ev/'],
+        ['🎾', 'Oyun ve spor', 'Maça, koşuya, padele ya da masa oyununa birlikte gidecek biri.', '/ilan/oyun-spor/'],
+        ['🎟️', 'Etkinlik', 'Konsere, sergiye ya da festivale birlikte gidecek biri.', '/ilan/etkinlik/'],
+      ],
+      all: 'Tüm ilanlara göz at',
+      note: 'Telefon numaraları ve adresler ilan sayfalarında gizlenir; iletişim Chaput içinde başlar.',
+    },
     games: {
       eyebrow: 'Oyunlar',
       title: 'Ağaçların arasında *iki oyun*',
@@ -143,6 +160,7 @@ export const copy = {
     guides: {
       title: 'Keşfet',
       links: [
+        ['/ilan/', 'Ev arkadaşı ve etkinlik ilanları'],
         ['/tr/women-led-social-network/', 'Kadınların yön verdiği sosyal ağ'],
         ['/tr/wish-tree-chaput-tradition/', 'Dilek ağacı ve çaput geleneği'],
         ['/tr/make-new-friends-app/', 'Chaput’ta arkadaş edinmek'],
@@ -162,6 +180,10 @@ export const copy = {
       appTitle: 'Uygulama',
       legalTitle: 'Yasal',
       made: '© 2026 Chaput. Göktigin tarafından geliştirildi.',
+      quote: 'Ey kahraman Türk kadını! Sen yerde sürünmeye değil, omuzlar üzerinde göklere yükselmeye lâyıksın.',
+      quoteBy: 'Mustafa Kemal Atatürk',
+      memorial: 'Anıt Sayaç',
+      memorialLabel: 'Anıt Sayaç: kadına yönelik şiddette hayatını kaybeden kadınların anıtı',
       legal: [
         ['/legal/', 'Yasal belgeler'],
         ['/legal/tr/privacy/', 'Gizlilik Politikası'],
@@ -194,7 +216,7 @@ export const copy = {
       'Reporting, blocking and restricting',
     ],
     skip: 'Skip to content',
-    nav: { label: 'Page sections', how: 'How it works', admission: 'Admission', games: 'Games', faq: 'FAQ', download: 'Download' },
+    nav: { label: 'Page sections', listings: 'Listings', how: 'How it works', admission: 'Admission', games: 'Games', faq: 'FAQ', download: 'Download' },
     store: { iosSmall: 'Download on the', playSmall: 'Get it on' },
     hero: {
       eyebrow: 'A women-led social network',
@@ -255,6 +277,22 @@ export const copy = {
       demoCount: '{count} of 3 approvals',
       demoDone: 'You’re in. Welcome!',
     },
+    listings: {
+      base: '/en/listings/',
+      eyebrow: 'Listings',
+      title: 'A roommate, a room or *someone to go with*',
+      lead: 'Post a roommate, room, home, game or event listing for free. Open it to women only, men only or everyone; people who are interested reach you with a single message.',
+      items: [
+        ['🏠', 'Female roommates', 'Roommate listings only women can see and answer.', '/en/listings/female-roommates/'],
+        ['🛏️', 'Rooms for rent', 'People with a spare room looking for a roommate.', '/en/listings/rooms-for-rent/'],
+        ['🧳', 'Looking for a room', 'People looking for a room or a home to share.', '/en/listings/looking-for-a-room/'],
+        ['🔑', 'Homes for rent', 'Homes and flats for rent, shared by members.', '/en/listings/homes-for-rent/'],
+        ['🎾', 'Games and sports', 'Someone to join for a match, a run, padel or a board game.', '/en/listings/games-and-sports/'],
+        ['🎟️', 'Events', 'Someone to go with to a concert, an exhibition or a festival.', '/en/listings/events/'],
+      ],
+      all: 'Browse all listings',
+      note: 'Phone numbers and addresses are hidden on listing pages; contact starts inside Chaput.',
+    },
     games: {
       eyebrow: 'Games',
       title: 'Two games *between the trees*',
@@ -310,6 +348,7 @@ export const copy = {
     guides: {
       title: 'Explore',
       links: [
+        ['/en/listings/', 'Roommate and event listings'],
         ['/women-led-social-network/', 'A women-led social network'],
         ['/wish-tree-chaput-tradition/', 'The wish tree and çaput tradition'],
         ['/make-new-friends-app/', 'Making friends on Chaput'],
@@ -329,6 +368,10 @@ export const copy = {
       appTitle: 'App',
       legalTitle: 'Legal',
       made: '© 2026 Chaput. Made by Göktigin.',
+      quote: 'Heroic Turkish woman! You deserve not to crawl on the ground, but to be lifted on shoulders to the skies.',
+      quoteBy: 'Mustafa Kemal Atatürk',
+      memorial: 'Anıt Sayaç',
+      memorialLabel: 'Anıt Sayaç: a memorial to the women killed by violence in Turkey',
       legal: [
         ['/legal/', 'Legal'],
         ['/legal/en/privacy/', 'Privacy Policy'],

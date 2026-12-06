@@ -185,4 +185,10 @@
   if (code && !reduced) {
     setInterval(function () { code.classList.toggle('is-reveal'); }, 2200);
   }
+
+  // Footer: on a touch screen, a tap turns Atatürk's signature into a heart and back.
+  var quote = document.querySelector('.foot__quote');
+  if (quote) {
+    quote.addEventListener('click', function () { quote.classList.toggle('is-heart'); });
+  }
 })();

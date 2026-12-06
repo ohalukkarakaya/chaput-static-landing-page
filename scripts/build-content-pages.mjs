@@ -13,7 +13,7 @@ const updated = '2026-07-14';
 
 const ui = {
   en: {
-    home: 'Home', navProduct: 'Product', navGuides: 'Guides', navCreators: 'For creators', navCommunity: 'Community',
+    home: 'Home', navListings: 'Listings', navProduct: 'Product', navGuides: 'Guides', navCreators: 'For creators', navCommunity: 'Community',
     skip: 'Skip to content', download: 'Download Chaput', learn: 'Learn how it works', contents: 'On this page',
     related: 'Keep exploring', storeTitle: 'Start a conversation worth remembering.',
     storeText: 'Discover people through their profiles, connect at your own pace and start with one thoughtful Chaput.',
@@ -24,7 +24,7 @@ const ui = {
     age: 'Chaput is for people aged 15 and older. A higher local minimum age applies where required.',
   },
   tr: {
-    home: 'Ana sayfa', navProduct: 'Ürün', navGuides: 'Rehberler', navCreators: 'Üreticiler için', navCommunity: 'Topluluk',
+    home: 'Ana sayfa', navListings: 'İlanlar', navProduct: 'Ürün', navGuides: 'Rehberler', navCreators: 'Üreticiler için', navCommunity: 'Topluluk',
     skip: 'İçeriğe geç', download: 'Chaput’u indir', learn: 'Nasıl çalıştığını gör', contents: 'Bu sayfada',
     related: 'Keşfetmeye devam et', storeTitle: 'Hatırlamaya değer bir sohbet başlat.',
     storeText: 'İnsanları profilleri üzerinden keşfet, kendi hızında bağlantı kur ve düşünülmüş tek bir Chaput ile ilk adımı at.',
@@ -441,7 +441,7 @@ function render(page, lang) {
 <header class="site-header"><div class="content-shell site-header__inner">
   <a class="brand" href="${rootLink(lang)}" aria-label="Chaput"><img src="/assets/images/appicon.png" width="52" height="52" alt=""><span>Chaput</span></a>
   <nav class="site-nav" aria-label="${lang === 'tr' ? 'Ana menü' : 'Main menu'}">
-    <a href="${route('what-is-chaput',lang)}">${esc(t.navProduct)}</a><a href="${route('guides',lang)}">${esc(t.navGuides)}</a><a href="${route('use-cases',lang)}">${esc(t.navCreators)}</a><a href="${route('goth',lang)}">${esc(t.navCommunity)}</a>
+    <a href="${lang === 'tr' ? '/ilan/' : '/en/listings/'}">${esc(t.navListings)}</a><a href="${route('what-is-chaput',lang)}">${esc(t.navProduct)}</a><a href="${route('guides',lang)}">${esc(t.navGuides)}</a><a href="${route('use-cases',lang)}">${esc(t.navCreators)}</a><a href="${route('goth',lang)}">${esc(t.navCommunity)}</a>
     <a class="language-switch" href="${langHref}" hreflang="${alternateLang}">${esc(t.language)}</a>
     <button class="theme-toggle" type="button" data-theme-toggle data-dark-label="${esc(t.dark)}" data-light-label="${esc(t.light)}" aria-label="${esc(t.dark)}">◐</button>
   </nav>

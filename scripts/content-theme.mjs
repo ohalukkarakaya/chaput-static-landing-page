@@ -20,7 +20,7 @@ export function themeMarkup(html, lang) {
   out = out.replace('<meta name="theme-color" content="#f6f8fa">', '<meta name="theme-color" content="#E6F0E6">');
 
   // Version the shared assets so browsers drop the old purple theme.
-  out = out.replace(/\/assets\/content\.css(\?v=\d+)?"/g, '/assets/content.css?v=3"');
+  out = out.replace(/\/assets\/content\.css(\?v=\d+)?"/g, '/assets/content.css?v=4"');
   out = out.replace(/\/assets\/content\.js(\?v=\d+)?"/g, '/assets/content.js?v=2"');
 
   // Home links go to the homepage in the page's own language.

@@ -29,7 +29,11 @@
     ? storedLanguage
     : (browserLanguage.indexOf('tr') === 0 ? 'tr' : 'en');
 
-  if (!isCrawler && preferredLanguage !== currentLanguage) {
+  // Listing pages (rendered by the listings Worker) come in 11 languages, each at its own
+  // URL with hreflang alternates, so they are never moved between /tr/ and /.
+  var ownLanguagePages = body.dataset.pageKind === 'listings';
+
+  if (!isCrawler && !ownLanguagePages && preferredLanguage !== currentLanguage) {
     var pathname = window.location.pathname || '/';
     var localizedPath = preferredLanguage === 'tr'
       ? (pathname.indexOf('/tr/') === 0 ? pathname : '/tr' + pathname)

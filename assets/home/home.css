@@ -295,6 +295,19 @@ p { margin: 0; }
 .shot { flex: none; margin: 0; height: clamp(420px, calc((min(1180px, 100vw) - 2 * var(--pad)) / 2.315), 640px); scroll-snap-align: start; }
 .shot img { height: 100%; width: auto; }
 
+/* ---------- listings ---------- */
+.listings { padding: clamp(60px, 8vw, 110px) 0 0; }
+.listings h2 { font-size: clamp(28px, 3vw, 42px); margin-bottom: 16px; }
+.listings__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 32px; }
+.listing-link { display: block; padding: 20px 22px; border-radius: 20px; background: var(--card-solid); box-shadow: var(--card-shadow); text-decoration: none; transition: transform 0.18s ease; }
+.listing-link:hover { transform: translateY(-2px); }
+.listing-link__icon { display: block; font-size: 24px; line-height: 1; margin-bottom: 14px; }
+.listing-link h3 { font-size: 16.5px; margin-bottom: 6px; }
+.listing-link p { color: var(--ink-2); font-size: 14.5px; }
+.listings__more { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; margin-top: 22px; color: var(--ink-2); font-size: 14px; }
+.listings__all { display: inline-flex; align-items: center; min-height: 44px; padding: 10px 20px; border-radius: 999px; background: var(--ink); color: #fff; text-decoration: none; font-size: 15px; font-weight: 500; }
+@media (prefers-reduced-motion: reduce) { .listing-link { transition: none; } }
+
 /* ---------- safety ---------- */
 .safety { padding: clamp(60px, 8vw, 110px) 0; }
 .safety h2 { font-size: clamp(28px, 3vw, 42px); margin-bottom: 16px; }
@@ -463,6 +476,7 @@ body::after { content: ''; position: fixed; inset: 0; z-index: 90; pointer-event
   .admission__inner { grid-template-columns: 1fr; }
   .candidate { order: -1; }
   .games__grid, .safety__grid { grid-template-columns: 1fr; }
+  .listings__grid { grid-template-columns: 1fr 1fr; }
   .top__cta { padding: 10px 16px; font-size: 14px; }
   .brand { font-size: 18px; }
 }
@@ -473,4 +487,27 @@ body::after { content: ''; position: fixed; inset: 0; z-index: 90; pointer-event
   .swatches { gap: 8px; }
   .code span { width: 46px; height: 56px; font-size: 26px; }
   .game { padding: 26px 22px; }
+  .listings__grid { grid-template-columns: 1fr; }
+}
+
+/* ---------- footer: Atatürk's words, his signature, and Anıt Sayaç ---------- */
+.foot__quote { margin: 30px auto 0; max-width: 34em; padding: 0 12px; text-align: center; outline: none; cursor: default; -webkit-tap-highlight-color: transparent; }
+.foot__quote blockquote { margin: 0; font-size: 13.5px; font-weight: 300; line-height: 1.6; letter-spacing: 0.005em; color: var(--ink-2); text-wrap: balance; }
+.foot__sign { position: relative; width: 96px; height: 34px; margin: 10px auto 0; }
+.foot__sign img { width: 100%; height: 100%; object-fit: contain; opacity: 0.72; transition: opacity 0.35s ease, transform 0.35s ease, filter 0.35s ease; }
+.foot__heart { position: absolute; left: 50%; top: 50%; width: 22px; height: 22px; margin: -11px 0 0 -11px; fill: #e30a17; opacity: 0; transform: scale(0.4); transition: opacity 0.35s ease, transform 0.45s cubic-bezier(0.34, 1.56, 0.64, 1); }
+.foot__quote:hover .foot__sign img, .foot__quote:focus-visible .foot__sign img, .foot__quote:active .foot__sign img { opacity: 0; transform: scale(0.85); filter: blur(2px); }
+.foot__quote:hover .foot__heart, .foot__quote:focus-visible .foot__heart, .foot__quote:active .foot__heart { opacity: 1; transform: scale(1); }
+.foot__quote.is-heart .foot__sign img { opacity: 0; transform: scale(0.85); filter: blur(2px); }
+.foot__quote.is-heart .foot__heart { opacity: 1; transform: scale(1); }
+@media (hover: none) { .foot__quote:not(.is-heart):hover .foot__sign img { opacity: 0.72; transform: none; filter: none; } .foot__quote:not(.is-heart):hover .foot__heart { opacity: 0; transform: scale(0.4); } }
+@media (prefers-reduced-motion: reduce) { .foot__sign img, .foot__heart { transition: opacity 0.2s ease; } }
+.foot__memorial { display: inline-flex; align-items: center; gap: 4px; margin-left: 10px; padding: 2px 8px 2px 6px; border-radius: 999px; border: 1px solid var(--line); color: var(--ink-2); font-size: 11px; line-height: 1.5; text-decoration: none; vertical-align: 1px; transition: color 0.2s ease, border-color 0.2s ease; }
+.foot__memorial svg { width: 10px; height: 10px; fill: var(--ink); }
+.foot__memorial:hover, .foot__memorial:focus-visible { color: var(--ink); border-color: rgba(22, 20, 18, 0.3); }
+@media (max-width: 560px) {
+  .foot__quote { margin-top: 24px; }
+  .foot__quote blockquote { font-size: 13px; }
+  .foot__sign { width: 84px; height: 30px; }
+  .foot__memorial { display: flex; width: max-content; margin: 8px auto 0; }
 }

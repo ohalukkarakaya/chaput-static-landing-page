@@ -54,7 +54,13 @@ function canonicalToLocal(canonical) {
   return join(root, pathname.replace(/^\//, ''), 'index.html');
 }
 
+// Listing pages (/ilan/ and /{lang}/{base}/ such as /en/listings/) are rendered by the
+// listings Worker (chaput repo, cloudflare/chaput-listings.mjs), not by files in this repo.
+const workerRoots = ['ilan', 'en/listings', 'de/anzeigen', 'es/anuncios', 'fr/annonces', 'ru/obyavleniya',
+  'sv/annonser', 'nb/annonser', 'da/annoncer', 'fi/ilmoitukset', 'is/auglysingar'].map((p) => join(root, p));
+
 async function exists(path) {
+  if (workerRoots.some((w) => path === w || path.startsWith(`${w}/`))) return true;
   try {
     await access(path);
     return true;

@@ -13,3 +13,4 @@ Disallow: /auth/
 Disallow: /account/
 
 Sitemap: https://chaput.app/sitemap.xml
+Sitemap: https://chaput.app/ilan/sitemap.xml
