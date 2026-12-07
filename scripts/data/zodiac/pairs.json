@@ -1,0 +1,1640 @@
+[
+  {
+    "a": "aries",
+    "b": "aries",
+    "score": 8,
+    "tr": {
+      "short": "İki Koç bir araya gelince plan hızla yapılır, yarış da hemen başlar; kırgınlıklar ise geldiği hızla geçer.",
+      "friendship": "İki Koç arkadaş olduğunda hafta sonu boş geçmez. Biri 'yarın sabah yürüyüşe çıkalım' der, öbürü ayakkabısını çoktan bağlamıştır. Masa tenisinde, kutu oyununda, hatta otobüs durağına kimin önce varacağında bile tatlı bir rekabet vardır. Aranızda laf dolandırma yoktur; kızınca söylersiniz, beş dakika sonra birlikte gülersiniz. Birinizin başı sıkıştığında öbürü hiç düşünmeden yanına gelir. Dışarıdan gürültülü görünen bu dostluğun temeli çok sağlamdır.",
+      "love": "Aşkta iki Koç heyecanı sever. İlk buluşma bile küçük bir maceraya dönüşebilir: bir anda karar verilen bir sahil gezisi, gece yarısı yenen bir dürüm. İkiniz de ilk adımı atmak istediğiniz için kimin önce aradığı, kimin önce özür dilediği konusu ara sıra açılır. Aradaki sıcaklık ise kolay kolay soğumaz.",
+      "spark": "Spor, rekabetli oyunlar ve son dakika planları. Birlikte yeni bir şeye başlamak ikinizi de canlandırır.",
+      "watch": "İkiniz de haklı çıkmak istediğinizde küçük bir tartışma büyüyebilir. Arada bir 'tamam, sen kazandın' demek ikinize de iyi gelir.",
+      "tip": "Tartışma ısındığında on dakika ara verin, sonra konuşmaya kaldığınız yerden devam edin."
+    },
+    "en": {
+      "short": "Two Aries make plans fast and turn everything into a race, but their fights burn out as quickly as they start.",
+      "friendship": "Two Aries friends never waste a weekend. One says let's hike at six tomorrow, and the other is already lacing her boots. There is friendly competition in everything, from ping pong to who reaches the bus stop first. Neither of you hints or sulks; you say it straight, and five minutes later you are laughing again. When one of you is in trouble, the other turns up without being asked. It looks loud from outside, but it is a very solid friendship.",
+      "love": "In love, two Aries chase the thrill. A first date can turn into a spontaneous drive to the coast or street food at midnight. Since you both like to make the first move, there can be small standoffs over who calls first or who says sorry first. The warmth between you rarely cools, though.",
+      "spark": "Sports, competitive games and last-minute plans. Starting something new together wakes you both up.",
+      "watch": "When both of you need to be right, a small argument can grow. Letting the other one win now and then does you both good.",
+      "tip": "When a fight heats up, take ten minutes apart, then pick it up where you left off."
+    }
+  },
+  {
+    "a": "aries",
+    "b": "taurus",
+    "score": 5,
+    "tr": {
+      "short": "Koç hızlı, Boğa sakin; tempoları farklı olsa da birbirlerine eksik kalan parçayı verirler.",
+      "friendship": "Koç cumartesi sabahı 'hadi çıkalım' diye mesaj atar, Boğa hâlâ yatakta kahvaltının ne olacağını düşünüyordur. Bu iki arkadaşın temposu farklıdır ama birbirlerine iyi gelirler. Koç, Boğa'yı evden çıkarıp yeni bir semte, yeni bir kafeye götürür. Boğa da Koç'a oturup bir tabak menemenin tadını çıkarmayı öğretir. Koç'un aceleyle yarım bıraktığı işleri Boğa sabırla bitirir. Zamanla Koç, Boğa'nın sözünün ne kadar sağlam olduğunu görür.",
+      "love": "Aşkta Koç hemen her şeyi ister, Boğa ise acele etmeden güven arar. Koç sürpriz bir hafta sonu planlar, Boğa en sevdiği yemeği yapar. Koç biraz yavaşladığında Boğa'nın sıcaklığını keşfeder. Boğa biraz esnediğinde de hayatına renk girer.",
+      "spark": "Güzel bir yemekten sonra uzun bir yürüyüş ikisinin de seveceği bir gündür. Koç rotayı seçer, Boğa lokantayı.",
+      "watch": "Koç acele ettiğinde Boğa inatla yerinden kıpırdamayabilir. İkisi de geri adım atmakta zorlanır, bu yüzden küçük konular uzayabilir.",
+      "tip": "Planı Koç başlatsın, saatini ve yerini Boğa seçsin."
+    },
+    "en": {
+      "short": "Aries runs and Taurus strolls, yet each gives the other the piece she is missing.",
+      "friendship": "Aries texts let's go out at nine on a Saturday while Taurus is still in bed deciding what breakfast will be. Their pace is different, but they are good for each other. Aries gets Taurus out of the house and into a new neighborhood or a new cafe. Taurus teaches Aries to sit down and actually taste a slow breakfast. The projects Aries drops halfway, Taurus quietly finishes. Over time Aries learns how much a promise from Taurus is worth.",
+      "love": "In love, Aries wants everything now and Taurus wants to build trust first. Aries plans a surprise weekend, Taurus cooks her favorite meal. When Aries slows down a little, she finds how warm Taurus really is. When Taurus bends a little, her life gets brighter.",
+      "spark": "A long walk after a good lunch is a perfect day for both. Aries picks the route, Taurus picks the restaurant.",
+      "watch": "When Aries rushes, Taurus may plant her feet and refuse to move. Neither likes to back down, so small things can drag on.",
+      "tip": "Let Aries start the plan and let Taurus choose the time and place."
+    }
+  },
+  {
+    "a": "aries",
+    "b": "gemini",
+    "score": 8,
+    "tr": {
+      "short": "Koç ile İkizler bir araya gelince sohbet de plan da hiç bitmez; sıkılmak bu ikiliye göre değildir.",
+      "friendship": "İkizler bir fikir atar, Koç onu hemen yapmaya kalkar. Gece ikide 'yarın kahvaltıyı adalarda yapalım mı' mesajı bu ikilinin klasiğidir. İkizler'in esprileri Koç'u kahkahaya boğar, Koç'un cesareti de İkizler'i yerinden kaldırır. Konudan konuya atlayan uzun telefon konuşmaları, yarım kalan ama çok eğlenen hobiler bu dostluğun parçasıdır. İkisi de kin tutmaz. Bir gün atışırlar, ertesi gün yeni bir planın peşine düşerler.",
+      "love": "Aşkta bu ikili oyunbaz ve hareketlidir. Mesajlaşmalar esprilerle dolar, buluşmalar bir konserden bir yeni restorana uzanır. Koç'un açık sözlülüğü İkizler'in kararsızlığına iyi gelir. İkizler de Koç'u her gün yeniden şaşırtır.",
+      "spark": "Kaçamak günübirlik geziler, bilgi yarışmaları ve gece uzayan sohbetler.",
+      "watch": "İkizler son anda fikrini değiştirdiğinde Koç sabırsızlanabilir. Koç da fazla emir verirse İkizler sıvışmaya başlar.",
+      "tip": "Ortak bir 'yapılacaklar' listesi tutun, böylece fikirler havada kalmaz."
+    },
+    "en": {
+      "short": "Aries and Gemini never run out of talk or plans; boredom does not stand a chance with these two.",
+      "friendship": "Gemini tosses out an idea and Aries is already doing it. A text at two in the morning saying breakfast by the sea tomorrow is classic for this pair. Gemini's jokes crack Aries up, and Aries's nerve gets Gemini off the couch. Long phone calls that jump from topic to topic and half-finished hobbies that were still fun are part of the deal. Neither holds a grudge. They bicker one day and chase a new plan the next.",
+      "love": "In love, this pair is playful and always on the move. Texts are full of jokes, and dates run from a gig to a new restaurant. Aries's directness helps Gemini make up her mind. Gemini keeps surprising Aries every single day.",
+      "spark": "Day trips on a whim, pub quizzes and conversations that run late into the night.",
+      "watch": "When Gemini changes her mind at the last minute, Aries can lose patience. If Aries gets bossy, Gemini quietly slips away.",
+      "tip": "Keep a shared list of things to do so the good ideas do not just float away."
+    }
+  },
+  {
+    "a": "aries",
+    "b": "cancer",
+    "score": 5,
+    "tr": {
+      "short": "Koç dışarıya, Yengeç eve bakar; ama ikisi de sevdiklerini korumakta çok güçlüdür.",
+      "friendship": "Koç arkadaşına haksızlık yapılınca hemen sesini yükseltir, Yengeç ise eve dönünce ona çorba yapar. İkisi de korur ama farklı yollarla. Koç, Yengeç'i kalabalık bir partiye sürükler, Yengeç de Koç'u yorulduğunda koltuğuna battaniye serip bekler. Koç'un düz sözleri bazen Yengeç'i incitebilir, Yengeç de küsünce bunu açıkça söylemez. Bu dostluk zamanla gerçek bir aile gibi olur: biri cesaret verir, öbürü sığınak olur.",
+      "love": "Aşkta Koç tutkulu ve hızlıdır, Yengeç ise önce güvende hissetmek ister. Koç sabırla yaklaştığında Yengeç'in ne kadar şefkatli olduğunu görür. Yengeç de Koç'un sözlerinin arkasında koca bir yürek olduğunu anlar.",
+      "spark": "Evde film gecesi ama önce dışarıda kısa bir macera. Koç dışarıyı, Yengeç sofrayı hazırlar.",
+      "watch": "Koç'un pat diye söylediği bir söz Yengeç'te günlerce kalabilir. Yengeç'in sessiz kırgınlığını da Koç fark etmeyebilir.",
+      "tip": "Yengeç kırıldığında bunu bir cümleyle söylesin, Koç da o cümleyi ciddiye alsın."
+    },
+    "en": {
+      "short": "Aries looks outward and Cancer looks homeward, but both are fiercely protective of the people they love.",
+      "friendship": "When someone wrongs a friend, Aries speaks up on the spot while Cancer makes soup for her later. They both protect, just in different ways. Aries drags Cancer to a crowded party, and Cancer waits with a blanket on the sofa when Aries comes home worn out. Aries's blunt words can sting Cancer, and Cancer rarely says so when she is hurt. Over time this friendship feels like family: one gives courage, the other gives shelter.",
+      "love": "In love, Aries is fast and passionate while Cancer needs to feel safe first. When Aries is patient, she discovers how tender Cancer is. Cancer, in turn, sees the huge heart behind Aries's blunt talk.",
+      "spark": "A short adventure outside, then a movie night in. Aries handles the outing, Cancer sets the table.",
+      "watch": "A careless line from Aries can stay with Cancer for days. Aries may not even notice Cancer's quiet hurt.",
+      "tip": "When Cancer is hurt, she says it in one sentence, and Aries takes that sentence seriously."
+    }
+  },
+  {
+    "a": "aries",
+    "b": "leo",
+    "score": 9,
+    "tr": {
+      "short": "Koç ile Aslan ateşi ateşe ekler; birlikte cesur, neşeli ve göz önünde bir ikili olurlar.",
+      "friendship": "Koç ile Aslan bir düğüne birlikte gittiğinde piste ilk çıkan onlardır. Koç cesareti, Aslan gösterişi getirir ve ikisi de birbirini alkışlamayı bilir. Aslan, Koç'un doğum gününü unutulmaz yapar; Koç da Aslan'ı kim eleştirirse karşısına dikilir. Arada kim daha çok ilgi topladı diye küçük bir kıskançlık olabilir ama uzun sürmez. Birbirlerinin başarısıyla gerçekten gururlanırlar. Bu dostlukta her zaman bir sonraki eğlenceli plan hazırdır.",
+      "love": "Aşkta bu ikili sıcak ve coşkuludur. Koç kovalamayı sever, Aslan da beğenilmeyi. Büyük jestler, sürpriz çiçekler ve uzun kahkahalar eksik olmaz. Birbirlerinin gururunu incitmemeye dikkat ettiklerinde çok güzel bir uyum yakalarlar.",
+      "spark": "Konserler, dans, kostümlü partiler ve birlikte yeni bir şey denemek.",
+      "watch": "İkisi de liderliği ister. Kimin planının uygulanacağı konusu bazen gerginlik yaratabilir.",
+      "tip": "Sırayla plan yapın: bir hafta Koç seçsin, bir hafta Aslan."
+    },
+    "en": {
+      "short": "Aries and Leo add fire to fire and make a brave, cheerful pair that nobody overlooks.",
+      "friendship": "When Aries and Leo go to a wedding together, they are first on the dance floor. Aries brings the nerve, Leo brings the shine, and both know how to cheer each other on. Leo turns Aries's birthday into an event, and Aries stands up to anyone who criticizes Leo. There may be a flash of jealousy over who got more attention, but it passes fast. They are truly proud of each other's wins. There is always a next fun plan in this friendship.",
+      "love": "In love, this pair is warm and full of fire. Aries loves the chase and Leo loves being admired. Big gestures, surprise flowers and long laughs come naturally. When they take care not to bruise each other's pride, they get along beautifully.",
+      "spark": "Concerts, dancing, costume parties and trying something new side by side.",
+      "watch": "Both want to lead. Whose plan wins can cause some tension now and then.",
+      "tip": "Take turns planning: Aries chooses one week, Leo the next."
+    }
+  },
+  {
+    "a": "aries",
+    "b": "virgo",
+    "score": 5,
+    "tr": {
+      "short": "Koç başlatır, Başak düzene sokar; farklı çalışırlar ama birlikte işleri gerçekten bitirirler.",
+      "friendship": "Koç ani bir kararla hafta sonu kampa gitmeye karar verir, Başak hemen bir liste çıkarır: el feneri, yedek pil, sinek kovucu. Koç bu listeye önce güler, sonra gece karanlıkta el fenerini Başak'tan ister. Başak'ın titizliği Koç'u biraz yavaşlatır, Koç'un cesareti de Başak'ı kendi kabuğundan çıkarır. Başak, Koç'un yarım işlerine sessizce yardım eder. Koç da Başak kendine fazla yüklendiğinde 'bırak, yeterince iyi' diyen kişidir.",
+      "love": "Aşkta Koç tutkuyla, Başak özenle sever. Başak, Koç'un sevdiği kahveyi bilir ve küçük şeyleri hatırlar. Koç da Başak'ı şımartacak cesur sürprizler yapar. İkisi de biraz sabır gösterdiğinde güzel bir denge kurulur.",
+      "spark": "Birlikte bir şey inşa etmek: oda düzenlemek, bir proje bitirmek, bir kamp planlamak.",
+      "watch": "Başak'ın düzeltmeleri Koç'a eleştiri gibi gelebilir. Koç'un aceleciliği de Başak'ı gerebilir.",
+      "tip": "Başak öneriyi soru gibi sorsun, Koç da önce bir dakika dinlesin."
+    },
+    "en": {
+      "short": "Aries starts and Virgo organizes; they work differently, but together they actually finish things.",
+      "friendship": "Aries decides on a whim to go camping this weekend, and Virgo immediately writes a list: flashlight, spare batteries, bug spray. Aries laughs at the list, then asks Virgo for the flashlight in the dark that night. Virgo's care slows Aries down a little, and Aries's nerve pulls Virgo out of her shell. Virgo quietly helps finish the projects Aries leaves half done. Aries is the friend who tells Virgo it is good enough when she pushes herself too hard.",
+      "love": "In love, Aries loves with passion and Virgo with care. Virgo remembers how Aries takes her coffee and all the small details. Aries plans bold surprises that spoil Virgo a bit. With a little patience on both sides, they find a lovely balance.",
+      "spark": "Building something together: redoing a room, finishing a project, planning a camping trip.",
+      "watch": "Virgo's corrections can sound like criticism to Aries. Aries's rush can make Virgo tense.",
+      "tip": "Virgo phrases advice as a question, and Aries listens for one full minute first."
+    }
+  },
+  {
+    "a": "aries",
+    "b": "libra",
+    "score": 7,
+    "tr": {
+      "short": "Koç ile Terazi karşıt burçlardır; biri cesaret, öbürü zarafet getirir ve birbirlerini tamamlarlar.",
+      "friendship": "Koç doğrudan konuşur, Terazi herkesin gönlünü hoş etmeye çalışır. Bir arkadaş grubunda tartışma çıktığında Koç hemen tarafını seçer, Terazi ise ortayı bulur. İkisi birlikte iyi bir takım olur. Terazi, Koç'a bir mesajı nasıl daha yumuşak yazacağını gösterir, Koç da Terazi'ye 'istediğini söyle' diye cesaret verir. Alışveriş günlerinde Terazi kombini seçer, Koç kasaya ilk giden olur. Birbirlerinden öğrenecekleri çok şey vardır.",
+      "love": "Aşkta bu ikili güçlü bir çekim yaşar. Koç tutkulu, Terazi romantiktir. Koç ilk adımı atar, Terazi buluşmayı güzel bir mekâna taşır. Koç biraz incelik, Terazi biraz netlik kattığında ilişki dengelenir.",
+      "spark": "Şık bir akşam yemeğinden sonra plansız bir gece yürüyüşü. Biri ortamı seçer, öbürü macerayı.",
+      "watch": "Terazi kararsız kaldığında Koç sabrını kaybedebilir. Koç'un sert tonu da Terazi'yi geri çekebilir.",
+      "tip": "Küçük kararları Koç, ortamla ilgili olanları Terazi versin."
+    },
+    "en": {
+      "short": "Aries and Libra sit opposite each other on the zodiac; one brings nerve, the other grace, and they complete each other.",
+      "friendship": "Aries speaks her mind, Libra tries to keep everyone happy. When a friend group argues, Aries picks a side at once and Libra finds the middle. Together they make a good team. Libra shows Aries how to write a text that lands softer, and Aries tells Libra to just say what she wants. On shopping days, Libra chooses the outfit and Aries gets to the till first. They have a lot to learn from each other.",
+      "love": "In love, this pair feels a strong pull. Aries is passionate, Libra is romantic. Aries makes the first move and Libra moves the date somewhere beautiful. When Aries adds some tact and Libra adds some clarity, things balance out.",
+      "spark": "A stylish dinner followed by an unplanned walk through the city at night. One picks the place, the other the adventure.",
+      "watch": "When Libra cannot decide, Aries can lose patience. Aries's sharp tone can make Libra pull back.",
+      "tip": "Let Aries make the quick calls and Libra make the ones about mood and setting."
+    }
+  },
+  {
+    "a": "aries",
+    "b": "scorpio",
+    "score": 5,
+    "tr": {
+      "short": "Koç ile Akrep ikisi de güçlü ve tutkuludur; birbirlerine saygı duyduklarında yenilmez bir ikili olurlar.",
+      "friendship": "Koç her şeyi yüksek sesle söyler, Akrep ise çoğu şeyi kendine saklar. İlk başta birbirlerini çözmekte zorlanabilirler. Ama ikisi de sadakati çok ciddiye alır. Akrep, Koç'a bir sırrını verdiğinde Koç onu ölümüne korur. Koç birine kızdığında Akrep sakin kalıp ona durumu baştan sona okur. Gece geç saatte yapılan derin sohbetler bu dostluğun en güzel anlarıdır. İkisi de yarı yolda bırakmayan türden arkadaştır.",
+      "love": "Aşkta yoğun bir enerji vardır. Koç hızlı, Akrep derin sever. Kıskançlık ve gurur konuları dikkat ister. Birbirlerine açık oldukları sürece tutkuları güçlü ve heyecanlı kalır.",
+      "spark": "Gerilim filmleri, kaçış odaları ve gece yarısı itirafları.",
+      "watch": "İkisi de kolay geri adım atmaz. Akrep'in sessiz kırgınlığı ile Koç'un ani öfkesi çarpışabilir.",
+      "tip": "Bir şey canınızı sıktığında aynı gün konuşun, biriktirmeyin."
+    },
+    "en": {
+      "short": "Aries and Scorpio are both strong and intense; when they respect each other, they are an unbeatable pair.",
+      "friendship": "Aries says everything out loud, Scorpio keeps most things to herself. At first they may find each other hard to read. But both take loyalty very seriously. When Scorpio trusts Aries with a secret, Aries guards it with her life. When Aries is furious with someone, Scorpio stays calm and reads the whole situation for her. Late-night deep talks are the best moments of this friendship. Neither of them ever leaves a friend halfway.",
+      "love": "In love, there is a lot of heat. Aries loves fast, Scorpio loves deep. Jealousy and pride need some care. As long as they stay open with each other, the passion stays strong and exciting.",
+      "spark": "Thrillers, escape rooms and confessions at midnight.",
+      "watch": "Neither backs down easily. Scorpio's silent hurt and Aries's sudden temper can collide.",
+      "tip": "When something bothers you, talk about it the same day instead of saving it up."
+    }
+  },
+  {
+    "a": "aries",
+    "b": "sagittarius",
+    "score": 9,
+    "tr": {
+      "short": "Koç ile Yay macera sevgisini paylaşır; birlikte valiz hazırlamak bile bir şenliğe dönüşür.",
+      "friendship": "Yay 'bu yaz otostopla Ege'yi gezelim' der, Koç hiç düşünmeden evet der. Bu ikilinin dostluğunda kahkaha ve plansızlık bol olur. İkisi de açık sözlüdür, bu yüzden aralarında küslük uzun sürmez. Yay, Koç'a daha geniş bakmayı ve kendine gülmeyi öğretir; Koç da Yay'ın fikirlerini hayata geçiren kişidir. Kaybolunan bir köy yolu, yanlış binilen bir otobüs bile sonradan en sevdikleri anı olur.",
+      "love": "Aşkta bu ikili özgür ve neşelidir. Ne kıskançlık ne de ağır dramlar onların tarzıdır. Birlikte gezer, birlikte güler, birbirine alan bırakırlar. Ara sıra yavaşlayıp duygularını konuştuklarında bağları daha da derinleşir.",
+      "spark": "Kamp, geziler, yeni şehirler, sokak yemekleri ve gece yarısı felsefe sohbetleri.",
+      "watch": "İkisi de düşünmeden konuşabilir. Şakayla söylenen bir laf bazen fazla sert düşebilir.",
+      "tip": "Gezide bütçeyi ve dönüş saatini baştan konuşun, gerisini akışa bırakın."
+    },
+    "en": {
+      "short": "Aries and Sagittarius share the same love of adventure; even packing a bag together turns into a party.",
+      "friendship": "Sagittarius says let's backpack the coast this summer, and Aries says yes before she finishes the sentence. This friendship runs on laughter and very little planning. Both are frank, so any falling-out is short. Sagittarius teaches Aries to see the bigger picture and laugh at herself; Aries is the one who turns Sagittarius's ideas into real plans. A wrong turn down a village road or the wrong bus becomes their favorite story later.",
+      "love": "In love, this pair is free and cheerful. Jealousy and heavy drama are not their style. They travel together, laugh together and give each other room. When they slow down now and then to talk about feelings, the bond gets even deeper.",
+      "spark": "Camping, road trips, new cities, street food and midnight talks about life.",
+      "watch": "Both can speak before they think. A joke can land harder than it was meant to.",
+      "tip": "On trips, agree on the budget and the return date first, then let the rest flow."
+    }
+  },
+  {
+    "a": "aries",
+    "b": "capricorn",
+    "score": 5,
+    "tr": {
+      "short": "Koç ile Oğlak iki farklı hızda çalışır ama ikisi de hedefini bırakmaz; birlikte çok iş başarırlar.",
+      "friendship": "Koç sınavdan bir gece önce çalışmaya başlar, Oğlak ise üç hafta önceden programını yapmıştır. Başta birbirlerine şaşırırlar. Zamanla Koç, Oğlak'ın planlarından faydalanır, Oğlak da Koç'un cesaretinden. Oğlak'ın kuru esprileri Koç'u şaşırtıcı biçimde güldürür. Koç, Oğlak'ı ara sıra masasından kaldırıp dışarı çıkaran tek kişi olabilir. İkisi de güçlü kadınlardır ve birbirlerinin hırsına saygı duyar.",
+      "love": "Aşkta Oğlak temkinli, Koç aceleci davranır. Oğlak güvenini yavaş yavaş verir, ama verdiğinde de çok sağlamdır. Koç biraz sabır gösterirse Oğlak'ın sıcak tarafını görür. Oğlak da Koç'un heyecanıyla rahatlar.",
+      "spark": "Birlikte bir hedef koymak: bir koşu yarışına hazırlanmak, bir dil öğrenmek, bir iş fikri kurmak.",
+      "watch": "Koç'un plansızlığı Oğlak'ı rahatsız edebilir. Oğlak'ın temkini de Koç'a fazla yavaş gelebilir.",
+      "tip": "Büyük kararı Oğlak'la planlayın, ilk adımı Koç atsın."
+    },
+    "en": {
+      "short": "Aries and Capricorn work at two different speeds, but neither gives up on a goal, and together they get a lot done.",
+      "friendship": "Aries starts studying the night before the exam, while Capricorn made her schedule three weeks ago. At first they puzzle each other. Over time Aries benefits from Capricorn's plans and Capricorn borrows some of Aries's nerve. Capricorn's dry jokes make Aries laugh more than she expected. Aries may be the only person who can pull Capricorn away from her desk for a night out. Both are strong women, and they respect each other's drive.",
+      "love": "In love, Capricorn is careful and Aries is in a hurry. Capricorn gives trust slowly, but once she does, it is rock solid. If Aries is patient, she meets Capricorn's warm side. Capricorn loosens up thanks to Aries's excitement.",
+      "spark": "Setting a shared goal: training for a race, learning a language, starting a small business.",
+      "watch": "Aries's lack of planning can bother Capricorn. Capricorn's caution can feel too slow to Aries.",
+      "tip": "Plan the big decision with Capricorn and let Aries take the first step."
+    }
+  },
+  {
+    "a": "aries",
+    "b": "aquarius",
+    "score": 8,
+    "tr": {
+      "short": "Koç ile Kova birlikte yeni fikirlerin peşine düşer; bu dostlukta sıradan bir gün pek olmaz.",
+      "friendship": "Kova bir gün 'mahallede bir takas pazarı kuralım' der, Koç ertesi sabah afişleri asmaya başlamıştır. Kova fikri, Koç enerjiyi getirir. İkisi de bağımsızdır, birbirlerinin alanına karışmaz. Haftalarca görüşmeseler de buluştuklarında kaldıkları yerden devam ederler. Kova'nın sıra dışı bakışı Koç'a yeni kapılar açar, Koç da Kova'yı düşünceden eyleme geçirir. Birlikte bir gönüllü projesinde ya da bir festivalde görmek çok olasıdır.",
+      "love": "Aşkta bu ikili hem arkadaş hem sevgilidir. Birbirlerine özgürlük tanır, birbirlerini şaşırtmayı severler. Kova'nın mesafeli anları Koç'u bazen meraklandırır. Koç'un sıcaklığı da Kova'yı yavaş yavaş açar.",
+      "spark": "Festivaller, gönüllülük projeleri, yeni teknolojiler ve sıra dışı mekânlar.",
+      "watch": "Koç hemen sonuç ister, Kova ise fikri uzun uzun tartışmayı sever. Bazen biri fazla hızlı, öbürü fazla soğuk görünebilir.",
+      "tip": "Her yeni fikre bir tarih koyun, Kova planlasın, Koç başlatsın."
+    },
+    "en": {
+      "short": "Aries and Aquarius chase new ideas together; ordinary days are rare in this friendship.",
+      "friendship": "Aquarius says one day that the neighborhood needs a swap market, and by the next morning Aries is putting up posters. Aquarius brings the idea, Aries brings the energy. Both are independent and do not crowd each other. They can go weeks without seeing each other and pick up right where they left off. Aquarius's unusual angle opens new doors for Aries, and Aries turns Aquarius's thinking into action. You will probably find them at a volunteer project or a festival together.",
+      "love": "In love, they are friends as much as partners. They give each other freedom and love to surprise each other. Aquarius's distant moods sometimes make Aries curious. Aries's warmth slowly draws Aquarius out.",
+      "spark": "Festivals, volunteer projects, new gadgets and unusual places.",
+      "watch": "Aries wants results fast, Aquarius likes to debate the idea for a while. One can seem too quick and the other too cool.",
+      "tip": "Give every new idea a date: Aquarius plans it, Aries starts it."
+    }
+  },
+  {
+    "a": "aries",
+    "b": "pisces",
+    "score": 6,
+    "tr": {
+      "short": "Koç cesaret, Balık şefkat getirir; bu ikili birbirine beklenmedik derecede iyi gelir.",
+      "friendship": "Balık bir şarkı yazar ama kimseye göstermeye utanır, Koç onu açık mikrofon gecesine kaydeder. Bu dostlukta Koç, Balık'ın hayallerini dünyaya taşıyan kişidir. Balık da Koç'un sert kabuğunun altındaki yumuşak tarafı ilk gören arkadaştır. Koç kötü bir gün geçirdiğinde Balık bir şey sormadan dinler, sonra ona en sevdiği filmi açar. Bazen Koç'un hızı Balık'ı yorar, ama ikisi de birbirine iyi niyetle bakar.",
+      "love": "Aşkta Koç koruyucu, Balık romantiktir. Koç, Balık'ı dünyanın sertliğinden korumak ister. Balık da Koç'a duygularını göstermenin güzel yanını öğretir. Birbirlerinin hızına alıştıklarında çok tatlı bir ilişki çıkar.",
+      "spark": "Sanat, müzik, yaratıcı projeler ve Koç'un Balık'ı cesaretlendirdiği ilkler.",
+      "watch": "Koç'un açık sözlülüğü Balık'a fazla sert gelebilir. Balık'ın kararsızlığı da Koç'u sabırsızlandırabilir.",
+      "tip": "Koç bir şey söylemeden önce bir saniye yumuşatsın, Balık da istediğini açıkça söylesin."
+    },
+    "en": {
+      "short": "Aries brings courage and Pisces brings tenderness; this pair is surprisingly good for each other.",
+      "friendship": "Pisces writes a song but is too shy to share it, so Aries signs her up for open mic night. In this friendship, Aries is the one who carries Pisces's dreams out into the world. Pisces is the first friend to see the soft side under Aries's tough shell. When Aries has a bad day, Pisces listens without asking questions and then puts on her favorite film. Aries's speed can tire Pisces at times, but they always see each other with goodwill.",
+      "love": "In love, Aries is protective and Pisces is romantic. Aries wants to shield Pisces from the harsh world. Pisces shows Aries how good it feels to let her feelings show. Once they get used to each other's pace, it is a very sweet match.",
+      "spark": "Art, music, creative projects and the first times Aries talks Pisces into.",
+      "watch": "Aries's bluntness can feel too harsh for Pisces. Pisces's indecision can make Aries restless.",
+      "tip": "Aries softens her words for a second before saying them, and Pisces says clearly what she wants."
+    }
+  },
+  {
+    "a": "taurus",
+    "b": "taurus",
+    "score": 8,
+    "tr": {
+      "short": "İki Boğa bir araya gelince sofra kurulur, sözler tutulur; bu dostluk yıllara dayanıklıdır.",
+      "friendship": "İki Boğa arkadaşın en sevdiği plan, evde uzun bir kahvaltıdır. Biri peynirleri seçer, öbürü reçeli getirir, kimse saatle ilgilenmez. Doğum günlerini hiç unutmazlar, hediyeleri de hep işe yarar şeylerdir: kaliteli bir şal, güzel kokulu bir mum. Birbirlerinin sırlarını yıllarca saklarlar. Tek sorun, ikisinin de inatçı olmasıdır. Bir restorana karar vermeleri bazen yarım saat sürer, ama sonunda ikisi de yemekten çok memnun kalır.",
+      "love": "Aşkta iki Boğa sakin ve sadık bir yuva kurar. Romantizmleri gösterişten çok konforludur: battaniye, iyi bir film, güzel bir yemek. Ara sıra rutinden çıkıp yeni bir şey denediklerinde ilişki tazelenir.",
+      "spark": "Yemek yapmak, pazara gitmek, bahçe işleri ve keyifli uzun akşamlar.",
+      "watch": "İkisi de inatlaştığında konu kilitlenebilir. Değişiklikten kaçmak bazen ikisini de yerinde saydırır.",
+      "tip": "Ayda bir kez daha önce hiç gitmediğiniz bir yeri deneyin."
+    },
+    "en": {
+      "short": "When two Taurus friends meet, the table gets set and promises get kept; this friendship lasts for years.",
+      "friendship": "Two Taurus friends love nothing more than a long breakfast at home. One picks the cheeses, the other brings the jam, and nobody checks the clock. They never forget birthdays, and their gifts are always useful: a soft scarf, a lovely scented candle. They keep each other's secrets for years. The only issue is that both are stubborn. Choosing a restaurant can take half an hour, but in the end both are very happy with the meal.",
+      "love": "In love, two Taurus build a calm and loyal home. Their romance is about comfort more than show: a blanket, a good film, a good meal. When they step out of routine and try something new, the relationship feels fresh again.",
+      "spark": "Cooking, market trips, gardening and long, slow evenings.",
+      "watch": "When both dig in, things can get stuck. Avoiding change can keep them both in the same spot.",
+      "tip": "Once a month, try a place neither of you has been before."
+    }
+  },
+  {
+    "a": "taurus",
+    "b": "gemini",
+    "score": 5,
+    "tr": {
+      "short": "Boğa sakinlik, İkizler hareket getirir; birbirlerinin dünyasına merakla baktıklarında çok eğlenirler.",
+      "friendship": "İkizler kafede üç farklı konuyu aynı anda anlatırken Boğa tatlısını yavaş yavaş yer ve gülümser. Bu dostlukta İkizler konuşur, Boğa dinler, ikisi de bundan memnundur. İkizler, Boğa'yı yeni bir podcast'le, bir sergiyle, bir dedikoduyla tanıştırır. Boğa da İkizler'in dağınık hayatına bir sabit nokta olur; her şey karıştığında aranacak ilk kişi odur. İkizler planı son dakika değiştirdiğinde Boğa biraz söylenir ama yine de gelir.",
+      "love": "Aşkta Boğa güven, İkizler çeşitlilik arar. Boğa, İkizler'in esprilerine bayılır ama sık değişen planlar onu yorabilir. İkizler de Boğa'nın sıcak ve sakin yanında dinlendiğini fark eder. Biraz esneklik, biraz sabırla güzel bir uyum yakalanır.",
+      "spark": "Yeni açılan kafeleri denemek ve uzun sohbetli yemekler. İkizler mekânı bulur, Boğa menüyü bilir.",
+      "watch": "İkizler'in sık fikir değiştirmesi Boğa'yı huzursuz edebilir. Boğa'nın yerinden kıpırdamaması da İkizler'i sıkabilir.",
+      "tip": "Planları en az bir gün önce netleştirin; son dakika değişikliği haftada bir kereyle sınırlı kalsın."
+    },
+    "en": {
+      "short": "Taurus brings calm and Gemini brings motion; when they look at each other's worlds with curiosity, they have a lot of fun.",
+      "friendship": "Gemini tells three stories at once in the cafe while Taurus slowly eats her cake and smiles. In this friendship Gemini talks, Taurus listens, and both are happy with that. Gemini introduces Taurus to a new podcast, an exhibition, a piece of gossip. Taurus becomes the fixed point in Gemini's busy life, the first person she calls when everything goes sideways. When Gemini changes plans at the last minute, Taurus grumbles a little but still shows up.",
+      "love": "In love, Taurus wants security and Gemini wants variety. Taurus adores Gemini's jokes, but constant plan changes can wear her out. Gemini notices she can rest beside calm, warm Taurus. With some give and some patience, they find a nice rhythm.",
+      "spark": "Trying new cafes and long meals full of talk. Gemini finds the place, Taurus knows the menu.",
+      "watch": "Gemini's changing mind can unsettle Taurus. Taurus refusing to budge can bore Gemini.",
+      "tip": "Lock in plans at least a day ahead, and keep last-minute changes to one a week."
+    }
+  },
+  {
+    "a": "taurus",
+    "b": "cancer",
+    "score": 9,
+    "tr": {
+      "short": "Boğa ile Yengeç birlikte sıcak bir yuva gibidir; bu dostlukta herkes tok ve huzurlu kalır.",
+      "friendship": "Yengeç, Boğa arkadaşı için fırında mantı yapar, Boğa da evden en güzel tereyağını getirir. Bu iki burç sofrada buluşur ve orada çok mutludur. Yengeç duygularını rahatça anlatır, Boğa sabırla dinler ve sakinleştirir. Birinin kötü bir günü olduğunda öbürü kapıda bir tencere çorbayla bekler. İkisi de eski fotoğrafları, aile tariflerini ve uzun süren dostlukları sever. Yıllar sonra bile aynı kafede, aynı köşede oturduklarını görebilirsin.",
+      "love": "Aşkta bu ikili güven ve şefkat üzerine kurulur. Boğa sağlam bir omuz, Yengeç sıcak bir yuva sunar. Pazar günleri birlikte yemek yapmak, film izlemek ve plan yapmak ikisine de yeter. Dışarıdan sakin görünen bu ilişki içeride çok derindir.",
+      "spark": "Yemek yapmak, eski filmler, bahçe ya da balkon işleri ve ev keyfi.",
+      "watch": "Yengeç'in duygu dalgalanmaları sırasında Boğa fazla sessiz kalabilir. İkisi de değişiklikten çekindiği için bazen yerinde sayabilirler.",
+      "tip": "Ayda bir kez evden çıkıp yeni bir yer keşfedin, sonra da evde birlikte değerlendirin."
+    },
+    "en": {
+      "short": "Taurus and Cancer together feel like a warm home; in this friendship everyone is fed and at ease.",
+      "friendship": "Cancer bakes a tray of her grandmother's pasta for her Taurus friend, and Taurus brings the best butter from the farmers market. These two meet at the table and are very happy there. Cancer talks about her feelings easily, and Taurus listens and calms her down. When one has a bad day, the other is at the door with a pot of soup. Both love old photos, family recipes and long friendships. Years later you may still find them at the same corner table of the same cafe.",
+      "love": "In love, this pair is built on trust and tenderness. Taurus offers a steady shoulder and Cancer offers a warm home. Cooking together on Sundays, watching films and making plans is plenty for both. It looks quiet from outside, but it runs very deep.",
+      "spark": "Cooking, old films, garden or balcony projects and cozy nights in.",
+      "watch": "When Cancer's moods swing, Taurus may go too quiet. Both are wary of change, so they can get stuck.",
+      "tip": "Once a month, go out and discover a new place, then talk it over at home."
+    }
+  },
+  {
+    "a": "taurus",
+    "b": "leo",
+    "score": 5,
+    "tr": {
+      "short": "Boğa ile Aslan ikisi de güzel şeyleri sever; inatları çatışsa da sadakatleri hiç sarsılmaz.",
+      "friendship": "Aslan doğum günü için büyük bir parti ister, Boğa ise daha sakin bir akşam yemeği. Sonunda Boğa yemeği, Aslan da süslemeleri üstlenir ve ortaya çok güzel bir gece çıkar. İkisi de güzel kıyafetlere, iyi yemeğe ve kaliteli şeylere düşkündür. Aslan, Boğa'yı biraz daha görünür olmaya cesaretlendirir. Boğa da Aslan'a her zaman alkış beklemeden de değerli olduğunu hatırlatır. İkisi de bir kez arkadaş olunca kolay kolay vazgeçmez.",
+      "love": "Aşkta bu ikili sıcak ve keyiflidir. Aslan cömert jestler yapar, Boğa bunları sakin bir sevgiyle karşılar. İkisi de inatçı olduğu için tartışmalar uzayabilir. Ama birbirlerine gösterdikleri sadakat bu ilişkiyi ayakta tutar.",
+      "spark": "Şık restoranlar, konser geceleri ve birlikte alışveriş.",
+      "watch": "İkisi de geri adım atmaktan hoşlanmaz. Aslan daha çok ilgi isteyebilir, Boğa daha çok sakinlik.",
+      "tip": "Tartışmada önce haklılığı değil, bu akşamı nasıl güzel geçireceğinizi konuşun."
+    },
+    "en": {
+      "short": "Taurus and Leo both love beautiful things; their stubborn streaks may clash, but their loyalty never wavers.",
+      "friendship": "Leo wants a big birthday party, Taurus would rather have a quiet dinner. In the end Taurus takes care of the food, Leo does the decorations, and it turns into a lovely night. Both have a soft spot for nice clothes, good food and things that are well made. Leo pushes Taurus to be a bit more visible. Taurus reminds Leo that she matters even when nobody is clapping. Once these two become friends, they do not give up on each other.",
+      "love": "In love, this pair is warm and indulgent. Leo makes generous gestures and Taurus answers with calm affection. Both are stubborn, so arguments can drag on. Their loyalty to each other is what holds it all together.",
+      "spark": "Nice restaurants, concert nights and shopping trips together.",
+      "watch": "Neither likes to back down. Leo may want more attention, Taurus more quiet.",
+      "tip": "In a disagreement, talk about how to enjoy the evening before you talk about who is right."
+    }
+  },
+  {
+    "a": "taurus",
+    "b": "virgo",
+    "score": 9,
+    "tr": {
+      "short": "Boğa ile Başak toprak elementinin iki sakin yüzüdür; birlikte işler yolunda gider, sözler tutulur.",
+      "friendship": "Başak ev taşıyacağında ilk aradığı kişi Boğa'dır ve Boğa koliyi bantlamakla kalmaz, akşam için yemek de getirir. Bu ikili birbirine güvenir. İkisi de abartıyı sevmez, sözünü tutar ve küçük ayrıntılara önem verir. Başak, Boğa'nın erteleyip durduğu işleri bir listeye döker; Boğa da Başak'a kendini fazla yormamasını, bazen sadece oturup çay içmesini hatırlatır. Uzun sohbetleri sakin ama doyurucudur.",
+      "love": "Aşkta bu ikili güvenli ve huzurlu bir ilişki kurar. Başak özenli, Boğa şefkatlidir. Ne büyük dramlar ne de belirsizlik olur. İkisi de duygularını kelimelerle anlatmakta biraz çekingen olabilir, ama davranışlarıyla sevgilerini her gün gösterirler.",
+      "spark": "Bitki yetiştirmek, evi düzenlemek, pazar alışverişi ve birlikte yemek yapmak.",
+      "watch": "Başak'ın eleştirileri Boğa'yı inatçı yapabilir. Boğa'nın rahatlığı da Başak'a bazen ağır gelir.",
+      "tip": "Başak her eleştirinin yanına bir teşekkür eklesin."
+    },
+    "en": {
+      "short": "Taurus and Virgo are the two calm faces of earth; with them things run smoothly and promises are kept.",
+      "friendship": "When Virgo moves house, Taurus is the first person she calls, and Taurus not only tapes the boxes but brings dinner too. These two trust each other. Neither likes drama, both keep their word, and both notice small details. Virgo turns the chores Taurus keeps putting off into a tidy list; Taurus reminds Virgo not to wear herself out and to just sit down with a cup of tea sometimes. Their long talks are quiet but filling.",
+      "love": "In love, this pair builds something safe and peaceful. Virgo is attentive, Taurus is affectionate. There is no big drama and no guessing. Both may be a little shy about putting feelings into words, but they show love through what they do every day.",
+      "spark": "Growing plants, reorganizing the house, market runs and cooking together.",
+      "watch": "Virgo's critiques can make Taurus dig in. Taurus's relaxed pace can feel heavy to Virgo at times.",
+      "tip": "Virgo pairs every piece of criticism with a thank you."
+    }
+  },
+  {
+    "a": "taurus",
+    "b": "libra",
+    "score": 6,
+    "tr": {
+      "short": "Boğa ile Terazi'nin yöneticisi Venüs'tür; ikisi de güzelliği, sanatı ve keyifli anları sever.",
+      "friendship": "Terazi müze gezisi önerir, Boğa ardından gidilecek tatlıcıyı seçer. Bu iki arkadaşın ortak noktası güzel şeylere olan sevgileridir. Terazi'nin zevkli kombinleri Boğa'yı etkiler, Boğa'nın kaliteli şeylere olan sezgisi de Terazi'yi. Terazi daha sosyal, Boğa daha evcimendir; bu yüzden biri partiye gider, öbürü erken ayrılır. Ama ertesi gün kahvaltıda geceyi uzun uzun konuşurlar. Kibar ve keyifli bir dostluktur.",
+      "love": "Aşkta bu ikili romantiktir. Çiçekler, mum ışığında yemekler, birlikte dinlenen şarkılar eksik olmaz. Terazi'nin kararsızlığı Boğa'yı zaman zaman zorlar, Boğa'nın inadı da Terazi'yi. Ortak zevkleri ise onları hep bir araya getirir.",
+      "spark": "Sanat sergileri, güzel restoranlar, müzik ve evi süslemek.",
+      "watch": "Terazi her şeyi tartarken Boğa sabırsızlanabilir. Boğa evde kalmak istediğinde Terazi kendini kısıtlanmış hissedebilir.",
+      "tip": "Bir akşam dışarı, bir akşam evde olacak şekilde sırayla plan yapın."
+    },
+    "en": {
+      "short": "Taurus and Libra are both ruled by Venus; they share a love of beauty, art and pleasant moments.",
+      "friendship": "Libra suggests a museum, Taurus picks the dessert place afterward. What ties these friends together is their love of beautiful things. Libra's outfits impress Taurus, and Taurus's instinct for quality impresses Libra. Libra is more social, Taurus is more of a homebody, so one stays at the party and the other leaves early. But the next morning they go over the whole night at breakfast. It is a gentle and enjoyable friendship.",
+      "love": "In love, this pair is romantic. Flowers, candlelit dinners and songs they listen to together come naturally. Libra's indecision can test Taurus, and Taurus's stubbornness can test Libra. Their shared taste keeps bringing them back together.",
+      "spark": "Art shows, beautiful restaurants, music and decorating the home.",
+      "watch": "Taurus can grow impatient while Libra weighs every option. Libra may feel boxed in when Taurus wants to stay home.",
+      "tip": "Take turns: one evening out, one evening in."
+    }
+  },
+  {
+    "a": "taurus",
+    "b": "scorpio",
+    "score": 7,
+    "tr": {
+      "short": "Boğa ile Akrep karşıt burçlardır; ikisi de derin bağlanır ve bir kez güvendi mi bırakmaz.",
+      "friendship": "Akrep sırrını kimseye açmaz ama Boğa'ya açar, çünkü Boğa'nın onu hiçbir yerde anlatmayacağını bilir. Bu dostluk yavaş kurulur ama çok sağlamdır. Boğa, Akrep'in yoğun duygularını sakin bir sesle dengeler. Akrep de Boğa'yı daha derin konuşmalara çeker. İkisi de sadakati her şeyin üstünde tutar. Birlikte kalabalık partilerden çok küçük bir masa, iyi bir yemek ve uzun bir sohbet tercih ederler.",
+      "love": "Aşkta bu ikili güçlü bir çekim yaşar. Boğa'nın sıcaklığı ile Akrep'in tutkusu birleştiğinde derin bir bağ oluşur. İkisi de kıskanç ve inatçı olabilir. Açık konuştuklarında güvenleri her geçen gün büyür.",
+      "spark": "Uzun akşam yemekleri, gerilim dizileri ve baş başa sohbetler.",
+      "watch": "İkisi de inatlaştığında kimse geri adım atmaz. Sessiz küslükler uzayabilir.",
+      "tip": "Küsünce bile 'iyi geceler' mesajını atmayı bırakmayın."
+    },
+    "en": {
+      "short": "Taurus and Scorpio are opposite signs; both bond deeply, and once they trust, they hold on.",
+      "friendship": "Scorpio tells no one her secrets, but she tells Taurus, because she knows Taurus will never repeat them. This friendship builds slowly but it is very strong. Taurus balances Scorpio's intense feelings with a calm voice. Scorpio pulls Taurus into deeper conversations. Both put loyalty above everything. They would rather have a small table, a good meal and a long talk than a crowded party.",
+      "love": "In love, these two feel a strong pull. Taurus's warmth and Scorpio's passion create a deep bond. Both can be jealous and stubborn. When they talk openly, their trust grows every day.",
+      "spark": "Long dinners, crime dramas and one-on-one talks.",
+      "watch": "When both dig in, neither moves. Silent standoffs can last too long.",
+      "tip": "Even when you are upset with each other, keep sending the goodnight text."
+    }
+  },
+  {
+    "a": "taurus",
+    "b": "sagittarius",
+    "score": 5,
+    "tr": {
+      "short": "Boğa evi, Yay yolu sever; farklı yönlere baksalar da birbirlerine yeni bir pencere açarlar.",
+      "friendship": "Yay bu yaz Güney Amerika'ya gitmenin hayalini kurar, Boğa ise yazlıkta hamağını kurmuştur. Ama Yay döndüğünde ilk Boğa'nın kapısını çalar, çünkü onun anlattıklarını sabırla dinleyecek ve ona güzel bir sofra kuracak kişi odur. Yay, Boğa'ya cesaret verir ve onu yeni yerlere götürür. Boğa da Yay'a dinlenmeyi, bir yerde kök salmanın keyfini hatırlatır. İkisi de iyi yemeği ve kahkahayı sever.",
+      "love": "Aşkta Boğa istikrar, Yay özgürlük ister. Bu fark başta zor gelebilir. Ama Yay'ın neşesi Boğa'nın hayatını renklendirir, Boğa'nın sıcaklığı da Yay'a dönecek bir yer verir. Beklentiler baştan konuşulduğunda güzel bir denge kurulur.",
+      "spark": "Yemek turları, yeni mutfaklar denemek, kısa hafta sonu kaçamakları.",
+      "watch": "Yay'ın plansızlığı Boğa'yı huzursuz eder. Boğa'nın rutini de Yay'ı daraltabilir.",
+      "tip": "Gezileri kısa tutun ve dönüşte Boğa'nın sevdiği bir yemekle bitirin."
+    },
+    "en": {
+      "short": "Taurus loves home and Sagittarius loves the road; they face different ways but open a new window for each other.",
+      "friendship": "Sagittarius dreams of South America this summer while Taurus has already hung her hammock in the garden. Still, when Sagittarius comes back, Taurus's door is the first one she knocks on, because Taurus will listen to every story and set a good table. Sagittarius gives Taurus courage and takes her to new places. Taurus reminds Sagittarius how good it feels to rest and put down roots. Both love good food and a good laugh.",
+      "love": "In love, Taurus wants stability and Sagittarius wants freedom. That gap can feel hard at first. But Sagittarius's cheer brightens Taurus's life, and Taurus's warmth gives Sagittarius a place to come home to. Talking about expectations early creates a nice balance.",
+      "spark": "Food tours, trying new cuisines and short weekend getaways.",
+      "watch": "Sagittarius's lack of planning makes Taurus uneasy. Taurus's routine can feel tight to Sagittarius.",
+      "tip": "Keep trips short and end them with Taurus's favorite meal back home."
+    }
+  },
+  {
+    "a": "taurus",
+    "b": "capricorn",
+    "score": 9,
+    "tr": {
+      "short": "Boğa ile Oğlak birlikte sağlam bir ekip kurar; bu dostlukta güven, sabır ve kuru espriler bol bulunur.",
+      "friendship": "Oğlak beş yıllık bir plan yapar, Boğa o plana uygun bir kahve molası ekler. Bu ikili birbirini çok iyi anlar. İkisi de çalışkandır, ikisi de sözünü tutar ve ikisi de gösterişten hoşlanmaz. Oğlak'ın kuru espri anlayışı Boğa'yı güldürür, Boğa'nın keyif sevgisi de Oğlak'ı rahatlatır. Birlikte bir kafede ders çalışmak, aynı spor salonuna gitmek ya da yıllar sonra birlikte küçük bir iş kurmak bu ikiliye çok yakışır.",
+      "love": "Aşkta bu ikili yavaş ama sağlam ilerler. İkisi de güvene önem verir ve birlikte bir gelecek kurmayı sever. Romantizmleri sakin ama derindir. Ara sıra işi bırakıp sadece eğlenmeye vakit ayırdıklarında ilişki daha da güzelleşir.",
+      "spark": "Ortak hedefler, iyi yemek, doğa yürüyüşleri ve sessiz pazar sabahları.",
+      "watch": "İkisi de fazla ciddi ve fazla rutin olabilir. Duygularını konuşmayı ertelemek zamanla mesafe yaratabilir.",
+      "tip": "Takvime ayda bir 'sadece eğlence' günü koyun ve ona iş kadar ciddi uyun."
+    },
+    "en": {
+      "short": "Taurus and Capricorn make a solid team; this friendship has plenty of trust, patience and dry humor.",
+      "friendship": "Capricorn writes a five-year plan, and Taurus adds a coffee break to it. These two understand each other very well. Both work hard, both keep their word and neither likes showing off. Capricorn's dry wit makes Taurus laugh, and Taurus's love of comfort helps Capricorn relax. Studying in the same cafe, going to the same gym or one day opening a small business together suits this pair perfectly.",
+      "love": "In love, they move slowly but surely. Both value trust and enjoy building a future together. Their romance is quiet but deep. When they put work aside now and then just to have fun, things get even better.",
+      "spark": "Shared goals, good food, nature walks and quiet Sunday mornings.",
+      "watch": "Both can get too serious and too routine. Putting off talks about feelings can slowly build distance.",
+      "tip": "Put a just-for-fun day in the calendar once a month and treat it as seriously as work."
+    }
+  },
+  {
+    "a": "taurus",
+    "b": "aquarius",
+    "score": 5,
+    "tr": {
+      "short": "Boğa geleneği, Kova yeniliği sever; ikisi de kendi bildiğini okur ama birbirlerine çok şey öğretir.",
+      "friendship": "Kova 'bu hafta sonu sadece vegan sokak yemekleri deneyelim' der, Boğa ise annesinin köftesinden vazgeçmek istemez. Bu ikili farklı dünyalardan gelir ama ikisi de sadıktır. Kova, Boğa'yı yeni fikirlerle tanıştırır, onu bir atölyeye, bir protestoya, bir bilim festivaline götürür. Boğa da Kova'ya ayaklarını yere basmayı, bir şeyin keyfini çıkarmayı gösterir. Tartıştıklarında bile birbirlerinin kafasının nasıl çalıştığını merak ederler.",
+      "love": "Aşkta bu ikili farklı ritimlere sahiptir. Boğa yakınlık ve rutin, Kova alan ve sürpriz ister. Birbirlerinin ihtiyacına saygı duyduklarında beklenmedik derecede güzel bir ilişki çıkabilir.",
+      "spark": "Atölyeler, yeni tarifler denemek ve uzun fikir tartışmaları.",
+      "watch": "İkisi de inatçıdır, sadece farklı yönlerde. Biri değişmek istemez, öbürü aynı kalmak istemez.",
+      "tip": "Her ay biriniz bir gelenek, öbürünüz bir yenilik seçsin."
+    },
+    "en": {
+      "short": "Taurus loves tradition and Aquarius loves the new; both go their own way, yet they teach each other a lot.",
+      "friendship": "Aquarius wants a weekend of vegan street food, while Taurus will not give up her mother's meatballs. These two come from different worlds, but both are loyal. Aquarius introduces Taurus to new ideas and takes her to a workshop, a march or a science fair. Taurus shows Aquarius how to keep her feet on the ground and actually enjoy something. Even when they argue, they are curious about how the other one thinks.",
+      "love": "In love, this pair runs on different rhythms. Taurus wants closeness and routine, Aquarius wants space and surprises. When they respect each other's needs, it can be an unexpectedly lovely relationship.",
+      "spark": "Workshops, trying new recipes and long debates about ideas.",
+      "watch": "Both are stubborn, just in opposite directions. One does not want to change, the other does not want to stay the same.",
+      "tip": "Each month, one of you picks a tradition and the other picks something new."
+    }
+  },
+  {
+    "a": "taurus",
+    "b": "pisces",
+    "score": 8,
+    "tr": {
+      "short": "Boğa ile Balık birbirine yumuşak ve güvenli bir alan açar; bu dostluk sessiz ama çok sıcaktır.",
+      "friendship": "Balık hayal kurar, Boğa o hayale bir masa ve iki sandalye koyar. Balık 'bir gün kendi seramik atölyemi açacağım' dediğinde Boğa gülmez, ona ilk çamur paketini hediye eder. Boğa'nın sakinliği Balık'ın dağınık duygularını toparlar. Balık da Boğa'nın hayatına müzik, şiir ve renk katar. Birlikte bir pikniğe gidip saatlerce bulutlara bakabilirler. İkisi de nazik ve sadıktır, aralarında kırıcı sözler pek olmaz.",
+      "love": "Aşkta bu ikili romantik ve şefkatlidir. Boğa, Balık'ı korur ve ona güven verir. Balık da Boğa'ya duygularını göstermeyi öğretir. Mum ışığı, sevdikleri bir şarkı ve uzun sarılmalar bu ilişkinin dilidir.",
+      "spark": "Piknikler, müzik, sanat ve deniz kenarında sessiz akşamlar.",
+      "watch": "Balık'ın belirsizliği Boğa'yı huzursuz edebilir. Boğa'nın fazla pratik yaklaşımı da Balık'a soğuk gelebilir.",
+      "tip": "Balık hayalini anlatsın, Boğa da ona sadece bir sonraki küçük adımı sorsun."
+    },
+    "en": {
+      "short": "Taurus and Pisces make a soft, safe space for each other; this friendship is quiet but very warm.",
+      "friendship": "Pisces dreams and Taurus puts a table and two chairs inside the dream. When Pisces says she will open a pottery studio one day, Taurus does not laugh; she gifts her the first bag of clay. Taurus's calm gathers up Pisces's scattered feelings. Pisces fills Taurus's life with music, poems and color. They can go on a picnic and watch clouds for hours. Both are gentle and loyal, so harsh words are rare between them.",
+      "love": "In love, this pair is romantic and tender. Taurus protects Pisces and gives her security. Pisces teaches Taurus to show her feelings. Candlelight, a favorite song and long hugs are the language of this relationship.",
+      "spark": "Picnics, music, art and quiet evenings by the sea.",
+      "watch": "Pisces's vagueness can unsettle Taurus. Taurus's practical streak can feel cold to Pisces.",
+      "tip": "Let Pisces share the dream, and let Taurus ask only about the next small step."
+    }
+  },
+  {
+    "a": "gemini",
+    "b": "gemini",
+    "score": 7,
+    "tr": {
+      "short": "İki İkizler bir araya gelince sohbet hiç bitmez; bu dostlukta her gün yeni bir konu açılır.",
+      "friendship": "İki İkizler arkadaşın telefon faturası kabarık olur. Bir dizinin son bölümünü konuşurken bir anda bir tarih belgeseline, oradan da ortak bir tanıdığın yeni saç rengine geçerler. Birlikte bir hafta sonu üç farklı etkinliğe gidebilirler. Esprileri birbirini tamamlar, iç şakaları ise kimse anlamaz. Tek sorun, ikisinin de plan yapıp sonra unutmasıdır. Ama birbirlerine darılmazlar, çünkü ikisi de aynı huyu bilir.",
+      "love": "Aşkta iki İkizler eğlenceli ve meraklıdır. Uzun mesajlaşmalar, ortak oyunlar ve espriler ilişkiyi canlı tutar. Duygusal konuları konuşmaktan bazen kaçabilirler. Biraz derinleştiklerinde bağları çok güçlenir.",
+      "spark": "Bilgi yarışmaları, kitap kulüpleri, şehir keşifleri ve gece yarısı sohbetleri.",
+      "watch": "İkisi de dağınık olunca planlar havada kalabilir. Derin konuları şakaya vurmak bazen mesafe yaratır.",
+      "tip": "Ortak takvim tutun ve en az bir planı mutlaka sonuna kadar götürün."
+    },
+    "en": {
+      "short": "When two Geminis meet, the conversation never ends; every day this friendship opens a new topic.",
+      "friendship": "Two Gemini friends have impressive screen time. They start on a show's finale, jump to a history documentary and land on a mutual friend's new hair color. They can fit three different events into one weekend. Their jokes finish each other's sentences, and nobody else gets their inside jokes. The only catch is that both make plans and then forget them. They do not hold it against each other, though, since they know the habit well.",
+      "love": "In love, two Geminis are playful and curious. Long text threads, shared games and jokes keep things lively. They may dodge heavy emotional talks at times. When they go a bit deeper, the bond becomes very strong.",
+      "spark": "Quiz nights, book clubs, exploring the city and late-night chats.",
+      "watch": "When both are scattered, plans fall through. Turning serious topics into jokes can create distance.",
+      "tip": "Keep a shared calendar and see at least one plan all the way through."
+    }
+  },
+  {
+    "a": "gemini",
+    "b": "cancer",
+    "score": 6,
+    "tr": {
+      "short": "İkizler kelimelerle, Yengeç duygularla konuşur; birbirlerini dinlediklerinde çok tatlı bir dostluk çıkar.",
+      "friendship": "İkizler şehirdeki yeni etkinlikleri bilir, Yengeç ise herkesin doğum gününü. İkizler, Yengeç'i evden çıkarıp yeni insanlarla tanıştırır. Yengeç de İkizler yorulduğunda onu evine çağırır, ona sıcak bir yemek ve dinleyen bir kulak sunar. İkizler'in esprileri Yengeç'in moralini düzeltir. Yengeç'in hatırladığı küçük ayrıntılar da İkizler'i çok şaşırtır. Bazen İkizler fazla hafif, Yengeç fazla hassas kalabilir, ama ikisi de birbirine iyi niyetlidir.",
+      "love": "Aşkta Yengeç güvence, İkizler hafiflik ister. İkizler'in hızlı değişen ruh hali Yengeç'i tedirgin edebilir. Ama İkizler sözleriyle, Yengeç ilgisiyle sevgisini gösterdiğinde birbirlerini tamamlarlar.",
+      "spark": "Evde film ve atıştırmalık gecesi ama önce kısa bir şehir turu.",
+      "watch": "İkizler bir şeyi şakaya vurduğunda Yengeç kırılabilir. Yengeç'in alınganlığı da İkizler'i şaşırtabilir.",
+      "tip": "İkizler ciddi bir konuda şakayı ertelesin, Yengeç de kırgınlığını hemen söylesin."
+    },
+    "en": {
+      "short": "Gemini speaks in words and Cancer in feelings; when they really listen, a sweet friendship grows.",
+      "friendship": "Gemini knows every new event in town, Cancer knows everyone's birthday. Gemini gets Cancer out of the house and introduces her to new people. When Gemini is drained, Cancer invites her over with a hot meal and a listening ear. Gemini's jokes lift Cancer's mood. The small details Cancer remembers amaze Gemini. Sometimes Gemini can be too light and Cancer too sensitive, but they always mean well toward each other.",
+      "love": "In love, Cancer wants reassurance and Gemini wants lightness. Gemini's quick mood changes can worry Cancer. But when Gemini shows love with words and Cancer with care, they complete each other.",
+      "spark": "A quick spin around town, then a movie and snacks night at home.",
+      "watch": "Cancer can feel hurt when Gemini jokes about something serious. Cancer's sensitivity can catch Gemini off guard.",
+      "tip": "Gemini saves the jokes for later on serious topics, and Cancer says right away when she is hurt."
+    }
+  },
+  {
+    "a": "gemini",
+    "b": "leo",
+    "score": 8,
+    "tr": {
+      "short": "İkizler ile Aslan bir araya gelince ortam şenlenir; biri hikâyeyi anlatır, öbürü sahneye taşır.",
+      "friendship": "Aslan doğum günü partisi verir, İkizler herkesi birbiriyle tanıştırır. Bu ikili sosyal ortamların yıldızıdır. İkizler'in hızlı zekâsı Aslan'ı eğlendirir, Aslan'ın sıcaklığı da İkizler'i rahatlatır. Birlikte karaoke yapabilir, bir grup videosu çekebilir, bir kostüm partisini baştan sona planlayabilirler. Aslan, İkizler'in fikirlerine cesaret verir; İkizler de Aslan'ın esprilerine ilk gülen kişidir. Birbirlerini yüreklendiren, neşeli bir dostluktur.",
+      "love": "Aşkta bu ikili flörtöz ve eğlencelidir. İkizler sözleriyle büyüler, Aslan da cömert jestleriyle. Aslan'ın ilgi ihtiyacını İkizler fark ettiğinde ve İkizler'in özgürlüğüne Aslan saygı duyduğunda çok güzel bir uyum yakalanır.",
+      "spark": "Partiler, karaoke, tiyatro, konserler ve birlikte sosyal medya içeriği üretmek.",
+      "watch": "İkizler'in dağınıklığı Aslan'a ilgisizlik gibi gelebilir. Aslan'ın gururu da İkizler'in şakalarına takılabilir.",
+      "tip": "İkizler arada bir Aslan'a içten bir iltifat etsin, Aslan da ona alan tanısın."
+    },
+    "en": {
+      "short": "Gemini and Leo light up any room; one tells the story and the other takes it to the stage.",
+      "friendship": "Leo throws the birthday party and Gemini introduces everyone to everyone. This pair shines in social settings. Gemini's quick wit entertains Leo, and Leo's warmth puts Gemini at ease. They can do karaoke, film a group video or plan a costume party from start to finish. Leo cheers on Gemini's ideas, and Gemini is always first to laugh at Leo's jokes. It is an upbeat friendship where both keep lifting each other.",
+      "love": "In love, this pair is flirty and fun. Gemini charms with words, Leo with generous gestures. When Gemini notices Leo's need for attention and Leo respects Gemini's freedom, they get along beautifully.",
+      "spark": "Parties, karaoke, theater, concerts and making videos together.",
+      "watch": "Gemini's scattered focus can feel like indifference to Leo. Leo's pride may snag on Gemini's teasing.",
+      "tip": "Gemini gives Leo a sincere compliment now and then, and Leo gives Gemini room to roam."
+    }
+  },
+  {
+    "a": "gemini",
+    "b": "virgo",
+    "score": 5,
+    "tr": {
+      "short": "İkizler ile Başak'ın yöneticisi Merkür'dür; ikisi de zekidir ama biri dağınık, öbürü düzenli düşünür.",
+      "friendship": "Birlikte bir şehir gezisine çıktıklarında Başak saat saat bir program hazırlamıştır, İkizler ise ilk sokakta gözüne kestirdiği bir plak dükkânına dalıp kaybolur. Tartışma kaçınılmazdır ama akşam yemeğinde ikisi de gülerek anlatır. İkisi de konuşmayı, okumayı ve öğrenmeyi sever. Başak, İkizler'in fikirlerini toparlar; İkizler de Başak'ı listelerinin dışına çıkarır. Bir bulmacayı birlikte çözmek ya da aynı kitabı okuyup tartışmak bu ikilinin en keyifli halidir.",
+      "love": "Aşkta bu ikili uzun sohbetlerle yakınlaşır. Başak düzen ve güven, İkizler hafiflik ve çeşitlilik ister. İkizler biraz tutarlı, Başak biraz esnek olduğunda zihinsel uyumları ilişkiyi ayakta tutar.",
+      "spark": "Kitaplar, bulmacalar, podcast'ler ve şehir gezileri.",
+      "watch": "Başak'ın eleştirileri İkizler'e fazla gelebilir. İkizler'in son dakika değişiklikleri de Başak'ı germeye yeter.",
+      "tip": "Gezide programın yarısını Başak yapsın, yarısını boş bırakıp İkizler'e verin."
+    },
+    "en": {
+      "short": "Gemini and Virgo are both ruled by Mercury; both are sharp, one thinks in loops and the other in lists.",
+      "friendship": "On a city trip, Virgo has an hour-by-hour itinerary, and Gemini disappears into a record shop on the very first street. An argument is inevitable, yet by dinner both are laughing about it. Both love talking, reading and learning. Virgo gives Gemini's ideas some shape, and Gemini pulls Virgo off her lists. Solving a crossword together or reading the same book and arguing over it is this pair at its happiest.",
+      "love": "In love, these two grow close through long talks. Virgo wants order and trust, Gemini wants lightness and variety. When Gemini is a bit more consistent and Virgo a bit more flexible, their meeting of minds carries the relationship.",
+      "spark": "Books, puzzles, podcasts and city trips.",
+      "watch": "Virgo's critiques can be too much for Gemini. Gemini's last-minute changes are enough to make Virgo tense.",
+      "tip": "On trips, Virgo plans half the day and the other half stays blank for Gemini."
+    }
+  },
+  {
+    "a": "gemini",
+    "b": "libra",
+    "score": 9,
+    "tr": {
+      "short": "İkizler ile Terazi hava elementinin iki neşeli yüzüdür; birlikte sohbet, sanat ve kahkaha hiç bitmez.",
+      "friendship": "Terazi bir sergi açılışına davet alır, İkizler'i yanına almadan gitmez. Gece boyunca İkizler herkesle konuşur, Terazi herkesin kıyafetini fark eder, eve dönerken de bütün geceyi didik didik ederler. Bu ikili birbirini yormaz. İkisi de sosyaldir, ikisi de yeni fikirleri sever. İkizler, Terazi'nin kararsız kaldığı anlarda ona bir yön gösterir. Terazi de İkizler'e bir şeyi nazikçe söylemenin yolunu öğretir. Grubun en çok davet edilen ikilisi genelde bunlardır.",
+      "love": "Aşkta bu ikili hafif, romantik ve eğlencelidir. Uzun sohbetler, şık buluşmalar ve ortak arkadaşlar ilişkiyi besler. İkisi de zor konuları ertelemeye meyilli olabilir. Biraz cesaretle derinleştiklerinde çok güzel bir bağ kurarlar.",
+      "spark": "Sergiler, konserler, kafe keşifleri ve uzun telefon sohbetleri.",
+      "watch": "İkisi de kararsız kaldığında hiçbir şey yapılmayabilir. Zor bir konuşmayı sürekli ertelemek araya mesafe koyabilir.",
+      "tip": "Ne yiyeceğinize siz karar veremiyorsanız yazı tura atın ve sonuca uyun."
+    },
+    "en": {
+      "short": "Gemini and Libra are the two bright faces of air; their talk, art and laughter never run dry.",
+      "friendship": "Libra gets invited to a gallery opening and would not go without Gemini. All night Gemini chats with everyone, Libra notices everyone's outfit, and on the way home they go over every detail. These two never tire each other out. Both are social and both love new ideas. Gemini gives Libra a direction when she cannot decide. Libra shows Gemini how to say something gently. They are usually the most invited pair in the group.",
+      "love": "In love, this pair is light, romantic and fun. Long talks, stylish dates and shared friends keep it alive. Both may put off difficult topics. With a little courage to go deeper, they build a lovely bond.",
+      "spark": "Exhibitions, concerts, cafe hopping and long phone calls.",
+      "watch": "When both are undecided, nothing gets done. Putting off a hard talk again and again can create distance.",
+      "tip": "If you cannot decide where to eat, flip a coin and stick with it."
+    }
+  },
+  {
+    "a": "gemini",
+    "b": "scorpio",
+    "score": 5,
+    "tr": {
+      "short": "İkizler yüzeyde dans eder, Akrep derine dalar; birbirlerinin merakını uyandıran ilginç bir ikilidir.",
+      "friendship": "İkizler herkesi tanır, Akrep ise herkesin gerçekte ne düşündüğünü bilir. Bir partiden sonra İkizler kimin ne dediğini anlatır, Akrep de bunun arkasındaki hikâyeyi çözer. İkisi de meraklıdır, yalnızca baktıkları yerler farklıdır. Akrep, İkizler'e bir konunun derinine inmeyi gösterir. İkizler de Akrep'i fazla ciddiye aldığı şeylere gülmeye ikna eder. Güven kurulması zaman alır ama kurulduğunda gece yarısı konuşmaları çok keyifli olur.",
+      "love": "Aşkta Akrep derinlik ve sadakat, İkizler hafiflik ve özgürlük ister. Bu fark heyecan verici olduğu kadar zorlayıcı da olabilir. Açık iletişim kurduklarında birbirlerini sürekli şaşırtırlar.",
+      "spark": "Polisiye diziler, gizem kitapları, kaçış odaları ve uzun gece sohbetleri.",
+      "watch": "İkizler'in her şeyi anlatması Akrep'i tedirgin edebilir. Akrep'in kıskançlığı da İkizler'i daraltabilir.",
+      "tip": "Akrep'in sana anlattığı şeyi grupta anlatmadan önce ona sor."
+    },
+    "en": {
+      "short": "Gemini skims the surface and Scorpio dives deep; together they make each other curious.",
+      "friendship": "Gemini knows everyone, Scorpio knows what everyone really thinks. After a party Gemini recaps who said what, and Scorpio figures out the story behind it. Both are curious, they just look in different places. Scorpio shows Gemini how to get to the bottom of something. Gemini talks Scorpio into laughing at things she takes too seriously. Trust takes time to build, but once it is there, their midnight talks are a treat.",
+      "love": "In love, Scorpio wants depth and loyalty, Gemini wants lightness and freedom. That difference can be as exciting as it is tricky. With open communication, they keep surprising each other.",
+      "spark": "Crime shows, mystery novels, escape rooms and long talks at night.",
+      "watch": "Gemini sharing everything can make Scorpio uneasy. Scorpio's jealousy can feel tight to Gemini.",
+      "tip": "Gemini, before you repeat something Scorpio told you, ask her first."
+    }
+  },
+  {
+    "a": "gemini",
+    "b": "sagittarius",
+    "score": 7,
+    "tr": {
+      "short": "İkizler ile Yay karşıt burçlardır; ikisi de merakla dolu, birlikte dünyayı konuşur ve gezerler.",
+      "friendship": "Yay bir festival bileti bulur, İkizler oraya gidecek en ucuz otobüsü. Bu ikili birlikte hiç sıkılmaz. İkisi de yeni yerler, yeni insanlar ve yeni fikirler sever. İkizler ayrıntıları ve dedikoduyu, Yay büyük resmi ve felsefeyi getirir. Gece yarısı bir parkta oturup hayatın anlamını konuşurken bir yandan da en saçma şakaları yapabilirler. İkisi de kin tutmaz, tartıştıkları konuyu ertesi gün unutmuş olurlar.",
+      "love": "Aşkta bu ikili özgür ve oyunbazdır. Birbirlerine alan tanır, birlikte gezer, çok gülerler. Duygusal derinlik zaman alabilir. Birbirlerine söz verdiklerinde o söze sadık kalmak ilişkiyi güçlendirir.",
+      "spark": "Geziler, festivaller, yabancı dil öğrenmek ve gece yarısı tartışmaları.",
+      "watch": "İkisi de taahhütten kaçınabilir, planlar havada kalabilir. Yay'ın açık sözlülüğü bazen İkizler'e sert gelir.",
+      "tip": "Hayalini kurduğunuz geziye bir tarih ve bütçe koyun, sonra bileti alın."
+    },
+    "en": {
+      "short": "Gemini and Sagittarius are opposite signs full of curiosity; together they talk about the world and go see it.",
+      "friendship": "Sagittarius finds festival tickets and Gemini finds the cheapest bus to get there. These two never get bored together. Both love new places, new people and new ideas. Gemini brings details and gossip, Sagittarius brings the big picture and the philosophy. They can sit in a park at midnight discussing the meaning of life while cracking the silliest jokes. Neither holds a grudge; by the next day they have forgotten what they argued about.",
+      "love": "In love, this pair is free and playful. They give each other room, travel together and laugh a lot. Emotional depth can take time. Keeping the promises they make each other is what makes it strong.",
+      "spark": "Road trips, festivals, learning a new language and debates at midnight.",
+      "watch": "Both can shy away from commitment, so plans may hang in the air. Sagittarius's bluntness can sting Gemini.",
+      "tip": "Give the trip you keep dreaming about a date and a budget, then buy the ticket."
+    }
+  },
+  {
+    "a": "gemini",
+    "b": "capricorn",
+    "score": 5,
+    "tr": {
+      "short": "İkizler esneklik, Oğlak düzen getirir; birbirlerinin tarzını öğrendiklerinde güçlü bir ekip olurlar.",
+      "friendship": "Oğlak bir sınav için çalışma programı yapar, İkizler o programın kenarına küçük karikatürler çizer. Başta Oğlak bunu ciddiyetsizlik sanar ama zamanla İkizler'in ders arasında yaptığı şakaların ona ne kadar iyi geldiğini fark eder. İkizler de Oğlak'ın planlarından, hatırlattığı tarihlerden çok faydalanır. Oğlak'ın kuru esprileriyle İkizler'in hızlı zekâsı birleşince ortaya çok komik konuşmalar çıkar. Yavaş kurulan ama kalıcı bir dostluktur.",
+      "love": "Aşkta Oğlak güven ve süreklilik, İkizler hareket ve merak ister. Oğlak biraz gevşediğinde, İkizler de biraz kök saldığında beklenmedik derecede iyi bir denge yakalarlar.",
+      "spark": "Ortak bir projede çalışmak, ders çalışma seansları ve kuru espri yarışmaları.",
+      "watch": "İkizler'in dağınıklığı Oğlak'ı sinirlendirebilir. Oğlak'ın ciddiyeti İkizler'e sıkıcı gelebilir.",
+      "tip": "Oğlak programı yapsın, İkizler de programa eğlenceli bir mola eklesin."
+    },
+    "en": {
+      "short": "Gemini brings flexibility and Capricorn brings structure; once they learn each other's style, they make a strong team.",
+      "friendship": "Capricorn draws up a study schedule, and Gemini doodles cartoons in the margins. At first Capricorn takes it as not caring, but over time she sees how much Gemini's jokes between chapters help her. Gemini, in turn, leans a lot on Capricorn's plans and the deadlines she remembers. Capricorn's dry humor and Gemini's quick wit together make for very funny conversations. It is a friendship that builds slowly and lasts.",
+      "love": "In love, Capricorn wants trust and steadiness, Gemini wants movement and curiosity. When Capricorn loosens up a bit and Gemini puts down a few roots, they find a surprisingly good balance.",
+      "spark": "Working on a shared project, study sessions and dry-humor contests.",
+      "watch": "Gemini's mess can irritate Capricorn. Capricorn's seriousness can bore Gemini.",
+      "tip": "Capricorn writes the schedule and Gemini adds one fun break to it."
+    }
+  },
+  {
+    "a": "gemini",
+    "b": "aquarius",
+    "score": 9,
+    "tr": {
+      "short": "İkizler ile Kova aynı frekansta düşünür; bu dostlukta fikirler havada uçuşur, kahkaha eksik olmaz.",
+      "friendship": "Kova gece yarısı uykunun neden gerekli olduğunu soran bir yazı paylaşır, İkizler beş dakika içinde üç ayrı makaleyle cevap verir. Bu iki arkadaşın beyinleri aynı hızda çalışır. İkisi de yeni fikirleri, garip hobileri ve farklı insanları sever. Birlikte bir bilim festivaline, bir bağımsız film gösterimine, bir masa oyunu kafesine gidebilirler. Birbirlerinin alanına karışmazlar ve uzun süre görüşmeseler de hiçbir şey değişmez.",
+      "love": "Aşkta bu ikili önce iyi arkadaştır. Zihinsel uyumları güçlüdür, birbirlerini sürekli şaşırtırlar. Duyguları konuşmak ikisine de biraz zor gelebilir. Bunu biraz denediklerinde ilişki çok sağlam olur.",
+      "spark": "Masa oyunları, bilim ve teknoloji, bağımsız filmler ve uzun fikir sohbetleri.",
+      "watch": "İkisi de duygusal konuları entelektüel tartışmaya çevirebilir. Bu yüzden önemli bir şey söylenmeden kalabilir.",
+      "tip": "Arada bir 'bugün gerçekten nasılsın' diye sorun ve cevabı şakaya vurmadan dinleyin."
+    },
+    "en": {
+      "short": "Gemini and Aquarius think on the same wavelength; ideas fly around and the laughter never stops.",
+      "friendship": "Aquarius posts at midnight wondering why people really need sleep, and Gemini replies within five minutes with three articles. These two think at the same speed. Both love new ideas, odd hobbies and all kinds of people. They might go to a science fair, an indie film screening or a board game cafe together. They never crowd each other, and even after long gaps nothing changes between them.",
+      "love": "In love, they are good friends first. Their minds click, and they keep surprising each other. Talking about feelings can feel awkward for both. When they give it a try, the relationship becomes very solid.",
+      "spark": "Board games, science and tech, indie films and long talks about ideas.",
+      "watch": "Both can turn feelings into an intellectual debate, so something important may go unsaid.",
+      "tip": "Every so often, ask how she is really doing and listen to the answer without joking it away."
+    }
+  },
+  {
+    "a": "gemini",
+    "b": "pisces",
+    "score": 6,
+    "tr": {
+      "short": "İkizler ile Balık değişken burçlardır; ikisi de hayal gücüyle yaşar, birlikte çok yaratıcı olurlar.",
+      "friendship": "Balık bir hikâye uydurur, İkizler onu bir senaryoya çevirir. Bu ikili birlikte kısa film çekebilir, bir fanzin çıkarabilir ya da sadece bütün gün saçma sapan karakterler uydurarak eğlenebilir. İkizler, Balık'ı daha cesur konuşmaya teşvik eder. Balık da İkizler'e duyguların da en az kelimeler kadar önemli olduğunu gösterir. Bazen İkizler'in hızı Balık'ı yorar, Balık'ın kırılganlığı da İkizler'i şaşırtır, ama ikisi de birbirine yumuşak davranmayı öğrenir.",
+      "love": "Aşkta İkizler kelimelerle, Balık duygularla sever. İkizler'in şakaları Balık'ı güldürür, Balık'ın şefkati de İkizler'i yatıştırır. Biraz netlik ve biraz sabırla bu ilişki çok romantik olabilir.",
+      "spark": "Yaratıcı projeler, müzik, film çekmek ve hayal kurma sohbetleri.",
+      "watch": "İkisi de değişken olduğu için kararlar uzayabilir. İkizler'in dalgın sözleri Balık'ı kırabilir.",
+      "tip": "İkizler önemli konularda sözünü tartsın, Balık da ne hissettiğini açıkça söylesin."
+    },
+    "en": {
+      "short": "Gemini and Pisces are both mutable signs who live by imagination; together they are wonderfully creative.",
+      "friendship": "Pisces makes up a story and Gemini turns it into a script. These two might shoot a short film, start a zine or just spend a whole day inventing ridiculous characters. Gemini nudges Pisces to speak up more boldly. Pisces shows Gemini that feelings matter as much as words. Sometimes Gemini's speed tires Pisces, and Pisces's sensitivity catches Gemini off guard, but both learn to be gentle with each other.",
+      "love": "In love, Gemini loves with words and Pisces with feelings. Gemini's jokes make Pisces laugh, and Pisces's tenderness calms Gemini down. With some clarity and some patience, this can be a very romantic match.",
+      "spark": "Creative projects, music, making films and long daydreaming talks.",
+      "watch": "Both are changeable, so decisions can drag. Gemini's offhand remarks can hurt Pisces.",
+      "tip": "Gemini weighs her words on big topics, and Pisces says clearly what she feels."
+    }
+  },
+  {
+    "a": "cancer",
+    "b": "cancer",
+    "score": 8,
+    "tr": {
+      "short": "İki Yengeç birbirini sözsüz anlar; bu dostluk sıcak bir mutfak, bir fincan çay ve uzun bir sohbet gibidir.",
+      "friendship": "İki Yengeç arkadaşın evinde buzdolabı hep doludur ve birbirlerinin en sevdiği yemeği bilirler. Biri hastalandığında öbürü kapıda ıhlamurla bekler. Eski fotoğraflara bakıp ağlamaktan da gülmekten de çekinmezler. Birbirlerinin annelerini, kardeşlerini, kedilerini tanırlar. Tek sorun, ikisinin de kırgınlığını içine atmasıdır. Biri alındığında öbürü bunu sezer ama konuyu açmak için ikisi de bekleyebilir. Yine de aralarındaki bağ yıllarca sürer.",
+      "love": "Aşkta iki Yengeç şefkatli ve korumacıdır. Birlikte sıcak bir yuva kurmayı, aile sofrası hazırlamayı ve anılarını biriktirmeyi severler. Duygu dalgaları aynı anda geldiğinde zorlanabilirler. Açık konuştuklarında çok derin bir bağ kurarlar.",
+      "spark": "Yemek yapmak, eski fotoğraflar, aile ziyaretleri ve evde film geceleri.",
+      "watch": "İkisi de kırgınlığını söylemeden bekleyebilir. Aynı anda moralleri bozulduğunda kimse öbürünü toparlayamaz.",
+      "tip": "Kırgınlığı tahmin ettirmek yerine bir mesajla açıkça söyleyin."
+    },
+    "en": {
+      "short": "Two Cancers understand each other without words; this friendship feels like a warm kitchen, a cup of tea and a long talk.",
+      "friendship": "Two Cancer friends always keep the fridge full and know each other's favorite dish. When one gets sick, the other is at the door with linden tea. They are not afraid to cry or laugh over old photos. They know each other's mothers, siblings and cats. The only issue is that both bottle up hurt. When one is upset, the other senses it, but both may wait for the other to bring it up. Still, their bond lasts for years.",
+      "love": "In love, two Cancers are caring and protective. They love building a warm home, setting a family table and collecting memories. When their moods dip at the same time, it can be hard. When they talk openly, they form a very deep bond.",
+      "spark": "Cooking, old photos, family visits and movie nights at home.",
+      "watch": "Both may wait instead of naming their hurt. When both are down at once, nobody is left to lift the other.",
+      "tip": "Instead of making her guess, say what hurt you clearly in a text."
+    }
+  },
+  {
+    "a": "cancer",
+    "b": "leo",
+    "score": 6,
+    "tr": {
+      "short": "Yengeç kalbiyle, Aslan sahnesiyle sever; ikisi de sevdiklerine sonuna kadar sadıktır.",
+      "friendship": "Aslan bir yarışmada sahneye çıkar, Yengeç en ön sırada elinde çiçekle oturur. Yengeç, Aslan'ın en sadık seyircisidir; Aslan da Yengeç'i dünyaya cesaretle tanıtan arkadaştır. Aslan, Yengeç'in doğum gününü büyük kutlar, Yengeç de Aslan'ın kötü günlerinde ona ev yemeği yapar. Aslan'ın parlak dış görünüşünün altındaki kırılgan yanı ilk fark eden genelde Yengeç'tir. İkisi de ailesine ve dostlarına çok bağlıdır.",
+      "love": "Aşkta bu ikili sıcak ve romantiktir. Aslan cömert ve korumacı, Yengeç şefkatli ve ilgilidir. Aslan dışarıda parlamayı, Yengeç evde huzuru sever. Bu ikisi arasında denge kurulduğunda çok mutlu olurlar.",
+      "spark": "Kutlamalar, aile sofraları, sürpriz partiler ve evde konforlu akşamlar.",
+      "watch": "Aslan'ın sürekli dışarıda olmak istemesi Yengeç'i yorabilir. Yengeç'in alınganlığı da Aslan'ın gururuna dokunabilir.",
+      "tip": "Aslan ara sıra Yengeç'in evine gelsin, Yengeç de ara sıra Aslan'ın partisine gitsin."
+    },
+    "en": {
+      "short": "Cancer loves with her heart and Leo with her whole stage; both are loyal to the end.",
+      "friendship": "Leo goes on stage at a talent show and Cancer sits in the front row holding flowers. Cancer is Leo's most loyal audience, and Leo is the friend who introduces Cancer to the world with confidence. Leo throws Cancer a big birthday, and Cancer cooks a home meal for Leo on her bad days. Cancer is usually the first to see the fragile side under Leo's bright surface. Both are deeply devoted to family and friends.",
+      "love": "In love, this pair is warm and romantic. Leo is generous and protective, Cancer is tender and attentive. Leo loves to shine outside, Cancer loves peace at home. When they balance the two, they are very happy.",
+      "spark": "Celebrations, family dinners, surprise parties and cozy evenings.",
+      "watch": "Leo always wanting to go out can drain Cancer. Cancer's touchiness can bruise Leo's pride.",
+      "tip": "Leo comes over to Cancer's place now and then, and Cancer goes to Leo's party now and then."
+    }
+  },
+  {
+    "a": "cancer",
+    "b": "virgo",
+    "score": 8,
+    "tr": {
+      "short": "Yengeç şefkat, Başak özen getirir; bu dostlukta birbirine bakmak bir sevgi dilidir.",
+      "friendship": "Başak arkadaşının dolabındaki ilaçların tarihini kontrol eder, Yengeç de ona sıcak bir tabak yemek koyar. Bu ikili birbirine bakmayı sever. Yengeç duygularını anlatır, Başak dinler ve pratik bir çözüm sunar. Başak kendini eleştirmeye başladığında Yengeç ona ne kadar sevildiğini hatırlatır. Birlikte bir doğum günü hazırlığına giriştiklerinde her ayrıntı düşünülmüş olur: pastanın kremasından misafirlerin alerjilerine kadar. Sessiz ama çok derin bir dostluktur.",
+      "love": "Aşkta bu ikili sadık ve özenlidir. Başak küçük şeylerle, Yengeç sıcaklığıyla sevgisini gösterir. Ne büyük dramlar ne de belirsizlik vardır. Biraz daha açık konuştuklarında bağları daha da güçlenir.",
+      "spark": "Birlikte yemek yapmak, ev düzenlemek, doğum günü hazırlığı ve sakin yürüyüşler.",
+      "watch": "Başak'ın eleştirileri Yengeç'i kırabilir. Yengeç'in duygu dalgaları da Başak'ı endişelendirebilir.",
+      "tip": "Başak bir öneri vermeden önce Yengeç'e nasıl hissettiğini sorsun."
+    },
+    "en": {
+      "short": "Cancer brings tenderness and Virgo brings care; in this friendship, looking after each other is a love language.",
+      "friendship": "Virgo checks the expiry dates in her friend's medicine cabinet, and Cancer puts a warm plate of food in front of her. These two love taking care of each other. Cancer talks through her feelings, Virgo listens and offers a practical fix. When Virgo starts being hard on herself, Cancer reminds her how loved she is. When they plan a birthday together, every detail is covered, from the frosting to the guests' allergies. It is a quiet but very deep friendship.",
+      "love": "In love, this pair is loyal and attentive. Virgo shows love through small acts, Cancer through warmth. There is no big drama and no guessing. When they speak a little more openly, their bond grows even stronger.",
+      "spark": "Cooking together, tidying the home, party prep and calm walks.",
+      "watch": "Virgo's critiques can wound Cancer. Cancer's mood swings can worry Virgo.",
+      "tip": "Before giving advice, Virgo asks Cancer how she feels."
+    }
+  },
+  {
+    "a": "cancer",
+    "b": "libra",
+    "score": 5,
+    "tr": {
+      "short": "Yengeç evi, Terazi sosyal hayatı sever; ikisi de uyum ister ve birbirlerine nezaketle davranır.",
+      "friendship": "Terazi bir davet düzenler, Yengeç mutfağa geçip herkesi doyurur. Bu ikili birlikte harika bir ev sahibi ekibi olur. Terazi zarif, Yengeç sıcaktır. Terazi, Yengeç'i yeni insanlarla tanıştırır, Yengeç de Terazi'ye en yakın arkadaşının evinde rahatça pijamayla oturmanın keyfini yaşatır. İkisi de kavgadan hoşlanmaz. Bu yüzden kırgınlıklar bazen dile getirilmez ama birbirlerine karşı hep kibardırlar.",
+      "love": "Aşkta bu ikili romantiktir. Terazi güzel jestler, Yengeç derin bir şefkat sunar. Terazi'nin sosyal hayatı Yengeç'i zaman zaman yalnız hissettirebilir. Açık konuştuklarında birbirlerinin ihtiyacını karşılarlar.",
+      "spark": "Ev davetleri, dekorasyon, romantik filmler ve güzel sofralar.",
+      "watch": "İkisi de çatışmadan kaçtığı için sorunlar birikebilir. Terazi'nin kararsızlığı Yengeç'i belirsizlikte bırakabilir.",
+      "tip": "Ayda bir çay eşliğinde 'aramızda bir şey var mı' sohbeti yapın."
+    },
+    "en": {
+      "short": "Cancer loves home and Libra loves a social life; both want harmony and treat each other kindly.",
+      "friendship": "Libra hosts a dinner party and Cancer slips into the kitchen and feeds everyone. Together they make a wonderful hosting team. Libra is graceful, Cancer is warm. Libra introduces Cancer to new people, and Cancer shows Libra the joy of lounging in pajamas at her best friend's place. Neither likes conflict. Because of that, some hurts go unspoken, but they are always kind to each other.",
+      "love": "In love, this pair is romantic. Libra offers lovely gestures and Cancer offers deep tenderness. Libra's busy social life can sometimes leave Cancer feeling alone. When they talk openly, they meet each other's needs.",
+      "spark": "Dinner parties, decorating, romantic films and beautiful tables.",
+      "watch": "Both avoid conflict, so problems can pile up. Libra's indecision can leave Cancer unsure.",
+      "tip": "Once a month, over tea, check whether anything is sitting between you."
+    }
+  },
+  {
+    "a": "cancer",
+    "b": "scorpio",
+    "score": 9,
+    "tr": {
+      "short": "Yengeç ile Akrep su elementinin derin iki yüzüdür; birbirlerini bakışlarından anlarlar.",
+      "friendship": "Akrep kimseye anlatmadığı bir derdi Yengeç'e anlatır, Yengeç de onu dinlerken bir yandan çayını tazeler. Bu iki arkadaş arasında güven çok derindir. İkisi de hisleriyle hareket eder ve birbirlerinin ruh halini hemen sezer. Akrep, Yengeç'i incitmeye kalkan herkese karşı bir kalkandır. Yengeç de Akrep'e güvende olduğunu hissettiren yuvadır. Uzun telefon konuşmaları, gece yarısı mesajları ve birbirlerine sakladıkları sırlar bu dostluğun özüdür.",
+      "love": "Aşkta bu ikili yoğun ve sadıktır. Akrep tutkusuyla, Yengeç şefkatiyle sever. İkisi de güvence ister ve verir. Kıskançlık anlarında sakin kalabildiklerinde ilişki çok derin ve kalıcı olur.",
+      "spark": "Gece yarısı sohbetleri, deniz kenarı, duygusal filmler ve ev yemekleri.",
+      "watch": "İkisi de küsünce sessizleşebilir. Aynı anda içlerine kapandıklarında aralarına mesafe girebilir.",
+      "tip": "Küslük bir günü geçmesin, biriniz ilk mesajı mutlaka atsın."
+    },
+    "en": {
+      "short": "Cancer and Scorpio are the two deep faces of water; they read each other at a glance.",
+      "friendship": "Scorpio tells Cancer the worry she has told no one, and Cancer refills her tea as she listens. The trust between these two runs very deep. Both act on feelings and sense each other's moods right away. Scorpio is a shield against anyone who tries to hurt Cancer. Cancer is the home where Scorpio feels safe. Long phone calls, midnight texts and the secrets they keep for each other are the heart of this friendship.",
+      "love": "In love, this pair is intense and loyal. Scorpio loves with passion, Cancer with tenderness. Both need reassurance and both give it. When they stay calm through moments of jealousy, the relationship becomes very deep and lasting.",
+      "spark": "Midnight talks, the seaside, emotional films and home cooking.",
+      "watch": "Both go quiet when hurt. When they withdraw at the same time, distance can creep in.",
+      "tip": "Do not let a silent spell last past one day; one of you sends the first text."
+    }
+  },
+  {
+    "a": "cancer",
+    "b": "sagittarius",
+    "score": 5,
+    "tr": {
+      "short": "Yengeç kökleri, Yay kanatları sever; farklı olsalar da birbirlerine iyi gelen bir yan bulurlar.",
+      "friendship": "Yay üç aylık bir gezi için yola çıkar, Yengeç onun bitkilerini sular ve dönüşte ona en sevdiği yemeği yapar. Bu dostlukta Yay maceralarını anlatır, Yengeç dinler ve gülümser. Yay, Yengeç'i evden çıkarıp kısa bir kamp ya da yeni bir şehir gezisine götürür. Yengeç de Yay'a her yerden dönülecek sıcak bir kapı olur. Yay'ın düşünmeden söylediği şeyler Yengeç'i kırabilir, ama Yay'ın iyi niyeti hep belli olur.",
+      "love": "Aşkta Yengeç yakınlık, Yay özgürlük ister. Bu fark başta zor gelebilir. Yay, Yengeç'in hayatına neşe katar; Yengeç de Yay'a sevildiğini hissettirir. Beklentiler açıkça konuşulduğunda bu ilişki şaşırtıcı biçimde güzel olabilir.",
+      "spark": "Kısa geziler, ev yemeği ile kutlanan dönüşler, hikâye anlatma geceleri.",
+      "watch": "Yay'ın açık sözlülüğü Yengeç'i incitebilir. Yengeç'in bağlılık beklentisi de Yay'ı daraltabilir.",
+      "tip": "Yay uzaktayken haftada bir kısa bir sesli mesaj göndersin."
+    },
+    "en": {
+      "short": "Cancer loves roots and Sagittarius loves wings; different as they are, they find a way to be good for each other.",
+      "friendship": "Sagittarius heads off on a three-month trip, and Cancer waters her plants and cooks her favorite meal when she returns. In this friendship Sagittarius tells the adventures and Cancer listens and smiles. Sagittarius takes Cancer on a short camping trip or a visit to a new city. Cancer becomes the warm door Sagittarius can always come back to. Things Sagittarius says without thinking can hurt Cancer, but her good intentions are always clear.",
+      "love": "In love, Cancer wants closeness and Sagittarius wants freedom. That difference can feel hard at first. Sagittarius brings joy into Cancer's life, and Cancer makes Sagittarius feel loved. When expectations are spoken out loud, this can be a surprisingly lovely match.",
+      "spark": "Short trips, homecomings with a home-cooked meal and storytelling nights.",
+      "watch": "Sagittarius's bluntness can hurt Cancer. Cancer's need for closeness can feel tight to Sagittarius.",
+      "tip": "When Sagittarius is away, she sends a short voice note once a week."
+    }
+  },
+  {
+    "a": "cancer",
+    "b": "capricorn",
+    "score": 7,
+    "tr": {
+      "short": "Yengeç ile Oğlak karşıt burçlardır; biri evi ısıtır, öbürü çatıyı sağlam tutar.",
+      "friendship": "Oğlak iş yerinde zor bir gün geçirir ve kimseye belli etmez, ama Yengeç onun sesinden anlar ve akşam kapısına börekle gelir. Bu dostlukta Oğlak güç, Yengeç sıcaklık getirir. Oğlak, Yengeç'e hayallerini plana dökmeyi öğretir; Yengeç de Oğlak'a bazen duygularını göstermenin zayıflık olmadığını hatırlatır. İkisi de aileye, geleneğe ve uzun süren dostluklara önem verir. Yıllar içinde birbirlerinin en güvendiği insan olurlar.",
+      "love": "Aşkta bu ikili güçlü bir çekim yaşar. Oğlak güven ve istikrar, Yengeç şefkat ve yuva sunar. İkisi de bağlılığı ciddiye alır. Oğlak biraz daha sıcak, Yengeç biraz daha net olduğunda ilişki çok sağlam olur.",
+      "spark": "Ev kurmak, aile sofraları, uzun vadeli planlar ve sakin akşam yemekleri.",
+      "watch": "Oğlak'ın mesafeli hali Yengeç'i kırabilir. Yengeç'in duygusallığı da Oğlak'a fazla gelebilir.",
+      "tip": "Oğlak haftada bir kez işini bırakıp Yengeç'e gerçekten nasıl olduğunu anlatsın."
+    },
+    "en": {
+      "short": "Cancer and Capricorn sit opposite each other; one keeps the house warm and the other keeps the roof solid.",
+      "friendship": "Capricorn has a rough day at work and shows it to no one, but Cancer hears it in her voice and turns up that evening with a pastry. In this friendship Capricorn brings strength and Cancer brings warmth. Capricorn teaches Cancer to turn dreams into plans; Cancer reminds Capricorn that showing feelings is not a weakness. Both care about family, tradition and long friendships. Over the years they become the person the other trusts most.",
+      "love": "In love, these two feel a strong pull. Capricorn offers security and stability, Cancer offers tenderness and a home. Both take commitment seriously. When Capricorn is a bit warmer and Cancer a bit clearer, the relationship is very solid.",
+      "spark": "Making a home, family dinners, long-term plans and quiet dinners.",
+      "watch": "Capricorn's reserve can hurt Cancer. Cancer's emotions can feel like a lot to Capricorn.",
+      "tip": "Once a week, Capricorn puts work down and tells Cancer how she is really doing."
+    }
+  },
+  {
+    "a": "cancer",
+    "b": "aquarius",
+    "score": 5,
+    "tr": {
+      "short": "Yengeç kalbiyle, Kova kafasıyla düşünür; birbirlerinden öğrenecekleri çok şey vardır.",
+      "friendship": "Kova mahalledeki sokak hayvanları için bir kampanya başlatır, Yengeç de gönüllülere sandviç hazırlar. Bu ikili ortak bir dava etrafında çok iyi anlaşır. Kova, Yengeç'i alıştığı çevrenin dışına çıkarıp yeni insanlarla tanıştırır. Yengeç de Kova'ya duygularını anlatabilmenin de bir beceri olduğunu gösterir. Kova'nın mesafeli anları Yengeç'e soğuk gelebilir, ama Kova'nın sadakati sessizce kendini belli eder.",
+      "love": "Aşkta Yengeç yakınlık, Kova bağımsızlık ister. Bu fark zorlayıcı olabilir ama ikisi de birbirine yeni bir dünya açar. Açık konuşmayı ve birbirlerinin alanına saygıyı öğrendiklerinde ilişki güzelleşir.",
+      "spark": "Gönüllülük, sokak hayvanları için projeler, belgeseller ve ev yapımı yemekler.",
+      "watch": "Kova'nın ani mesafesi Yengeç'i kırabilir. Yengeç'in yakınlık ihtiyacı da Kova'yı daraltabilir.",
+      "tip": "Kova ortadan kaybolacaksa önceden kısa bir mesaj atsın."
+    },
+    "en": {
+      "short": "Cancer thinks with her heart and Aquarius with her head; they have a lot to learn from each other.",
+      "friendship": "Aquarius starts a campaign for the street animals in the neighborhood, and Cancer makes sandwiches for the volunteers. These two get along beautifully around a shared cause. Aquarius takes Cancer out of her usual circle and introduces her to new people. Cancer shows Aquarius that talking about feelings is its own kind of intelligence. Aquarius's distant moods can feel cold to Cancer, but her loyalty shows itself quietly.",
+      "love": "In love, Cancer wants closeness and Aquarius wants independence. That gap can be challenging, yet each opens a new world for the other. Once they learn to talk openly and respect each other's space, things get better.",
+      "spark": "Volunteering, animal rescue projects, documentaries and homemade food.",
+      "watch": "Aquarius going quiet without warning can hurt Cancer. Cancer's need for closeness can feel tight to Aquarius.",
+      "tip": "If Aquarius needs to go off the radar, she sends a short heads-up first."
+    }
+  },
+  {
+    "a": "cancer",
+    "b": "pisces",
+    "score": 9,
+    "tr": {
+      "short": "Yengeç ile Balık birbirini sözsüz anlar; bu dostluk şefkatin, hayal gücünün ve sadakatin buluştuğu yerdir.",
+      "friendship": "Balık ağlayarak aradığında Yengeç hiçbir şey sormadan çantasını alır ve gelir. Yengeç'in kötü gününde de Balık ona en sevdiği şarkılardan bir çalma listesi yollar. Bu iki arkadaş birbirinin ruh halini uzaktan sezer. Birlikte eski filmler izleyip ağlar, deniz kenarında saatlerce oturup hayal kurarlar. Yengeç, Balık'ın dağınık hayatına bir yuva olur; Balık da Yengeç'in hayatına renk ve şiir katar.",
+      "love": "Aşkta bu ikili çok romantik ve şefkatlidir. Birbirlerinin duygularını anlamak için kelimeye pek ihtiyaç duymazlar. İkisi de hassas olduğu için zor günlerde biri öbürüne güç vermeyi öğrenir.",
+      "spark": "Deniz kenarı, duygusal filmler, müzik, resim yapmak ve ev keyfi.",
+      "watch": "İkisi de aynı anda hüzünlendiğinde birbirlerini daha da aşağı çekebilir. Pratik işler bazen ikisinden de kaçar.",
+      "tip": "Moraliniz bozukken birlikte kısa bir yürüyüşe çıkın, odada oturup beklemeyin."
+    },
+    "en": {
+      "short": "Cancer and Pisces understand each other without words; this friendship is where tenderness, imagination and loyalty meet.",
+      "friendship": "When Pisces calls in tears, Cancer grabs her bag and comes over without asking a single question. On Cancer's bad days, Pisces sends her a playlist of her favorite songs. These two sense each other's moods from miles away. They cry over old films together and sit by the sea for hours dreaming out loud. Cancer gives Pisces's scattered life a home, and Pisces fills Cancer's life with color and poetry.",
+      "love": "In love, this pair is deeply romantic and tender. They hardly need words to understand each other's feelings. Since both are sensitive, they learn to be a little stronger for each other on hard days.",
+      "spark": "The seaside, emotional films, music, painting and nights in.",
+      "watch": "When both feel low at the same time, they can pull each other further down. Practical chores can slip past both of them.",
+      "tip": "When you are both down, go for a short walk together instead of waiting it out indoors."
+    }
+  },
+  {
+    "a": "leo",
+    "b": "leo",
+    "score": 8,
+    "tr": {
+      "short": "İki Aslan bir araya gelince ortam ışıl ışıl olur; ikisi de cömert, ikisi de sadıktır.",
+      "friendship": "İki Aslan arkadaş birlikte bir düğüne gittiğinde herkes onlara bakar, onlar da bunu çok sever. Birbirlerinin fotoğraflarını çeker, kıyafetlerini över, doğum günlerini haftalar öncesinden planlarlar. İkisi de çok cömerttir; restoranda hesabı kimin ödeyeceği konusunda tatlı bir kavga çıkar. Biri üzüldüğünde öbürü onu kahkahaya boğmadan bırakmaz. Ara sıra ilgi odağı konusunda küçük bir rekabet olsa da birbirlerinin en büyük hayranıdırlar.",
+      "love": "Aşkta iki Aslan tutkulu ve gösterişlidir. Büyük jestler, sürprizler ve iltifatlar hiç eksik olmaz. İkisi de takdir edilmek ister. Birbirlerini alkışlamayı unutmadıklarında çok parlak bir ilişki kurarlar.",
+      "spark": "Partiler, sahne gösterileri, fotoğraf çekimleri ve büyük kutlamalar.",
+      "watch": "İkisi de sahnenin ortasında olmak istediğinde gerginlik çıkabilir. Gururları yüzünden özür dilemek gecikebilir.",
+      "tip": "Her ay birinizin 'yıldız günü' olsun; o gün sahne tamamen onundur."
+    },
+    "en": {
+      "short": "Two Leos light up any room; both are generous and both are loyal.",
+      "friendship": "When two Leo friends go to a wedding together, everyone looks at them, and they love it. They take each other's photos, praise each other's outfits and plan each other's birthdays weeks in advance. Both are very generous, so there is always a sweet fight over who pays the bill. When one is sad, the other does not stop until she is laughing again. There may be a little rivalry over the spotlight, but they are each other's biggest fans.",
+      "love": "In love, two Leos are passionate and showy. Big gestures, surprises and compliments never run out. Both want to feel appreciated. As long as they keep cheering each other on, the relationship shines.",
+      "spark": "Parties, stage shows, photo shoots and big celebrations.",
+      "watch": "When both want center stage, tension can rise. Pride can delay an apology.",
+      "tip": "Each month, give one of you a star day; on that day the stage is all hers."
+    }
+  },
+  {
+    "a": "leo",
+    "b": "virgo",
+    "score": 6,
+    "tr": {
+      "short": "Aslan sahnede parlar, Başak perde arkasını kusursuz hazırlar; birlikte çok iyi bir ekip olurlar.",
+      "friendship": "Aslan bir doğum günü partisi hayal eder, Başak davetli listesini, pasta siparişini ve masa düzenini halleder. Parti harika geçer ve Aslan bunu herkese Başak'ın sayesinde olduğunu söyleyerek anlatır. Bu ikili birbirine çok yarar. Aslan, Başak'ı daha görünür olmaya, kendini övmeye cesaretlendirir. Başak da Aslan'a ayrıntıların gücünü gösterir. Başak'ın dürüst geri bildirimleri bazen Aslan'ın gururuna dokunur, ama Aslan zamanla onun ne kadar iyi niyetli olduğunu anlar.",
+      "love": "Aşkta Aslan coşkulu, Başak özenlidir. Aslan büyük jestler yapar, Başak küçük şeyleri hatırlar. Aslan biraz daha dikkatli dinlediğinde, Başak da biraz daha övgü dolu konuştuğunda ilişki çok tatlı olur.",
+      "spark": "Etkinlik planlamak, birlikte alışveriş, ev dekorasyonu ve fotoğraf çekmek.",
+      "watch": "Başak'ın eleştirileri Aslan'ın gururuna dokunabilir. Aslan'ın abartısı da Başak'a fazla gelebilir.",
+      "tip": "Başak her geri bildirimine önce bir iltifatla başlasın."
+    },
+    "en": {
+      "short": "Leo shines on stage and Virgo makes the backstage perfect; together they are a great team.",
+      "friendship": "Leo dreams up a birthday party, and Virgo handles the guest list, the cake order and the seating. The party is wonderful, and Leo tells everyone it happened thanks to Virgo. These two are very useful to each other. Leo pushes Virgo to be more visible and to take credit for herself. Virgo shows Leo the power of details. Virgo's honest feedback sometimes bruises Leo's pride, but over time Leo sees how kindly it is meant.",
+      "love": "In love, Leo is exuberant and Virgo is attentive. Leo makes big gestures, Virgo remembers the little things. When Leo listens a bit more closely and Virgo speaks with a bit more praise, it is very sweet.",
+      "spark": "Planning events, shopping together, decorating and taking photos.",
+      "watch": "Virgo's critiques can sting Leo's pride. Leo's flair can feel like too much to Virgo.",
+      "tip": "Virgo starts each piece of feedback with a compliment."
+    }
+  },
+  {
+    "a": "leo",
+    "b": "libra",
+    "score": 8,
+    "tr": {
+      "short": "Aslan ile Terazi zarafeti ve eğlenceyi birleştirir; bu ikili her davetin en göz alıcı köşesidir.",
+      "friendship": "Terazi kıyafeti seçer, Aslan da o kıyafetle dans pistinin ortasına çıkar. Bu iki arkadaş birlikte alışverişe gittiğinde saatler geçer ama ikisi de çok eğlenir. Terazi, Aslan'ı övmeyi bilir; Aslan da Terazi'nin kararsız kaldığı anlarda ona cesaret verir. İkisi de güzelliği, müziği ve kalabalık sofraları sever. Grup içinde bir gerginlik olduğunda Terazi ortamı yumuşatır, Aslan da herkesi tekrar güldürür.",
+      "love": "Aşkta bu ikili romantik ve şıktır. Aslan'ın cömertliği ile Terazi'nin zarafeti birleşince ortaya film gibi buluşmalar çıkar. İkisi de takdir edilmeyi sever. Birbirlerine iltifat etmeyi unutmadıkları sürece çok mutlu olurlar.",
+      "spark": "Moda, dans, konserler, sanat galerileri ve şık akşam yemekleri.",
+      "watch": "Terazi'nin kararsızlığı Aslan'ı sabırsızlandırabilir. Aslan'ın ilgi ihtiyacı da Terazi'yi yorabilir.",
+      "tip": "Büyük kararları Aslan versin, stil ve ortamla ilgili olanları Terazi."
+    },
+    "en": {
+      "short": "Leo and Libra combine grace and fun; this pair is the most eye-catching corner of any party.",
+      "friendship": "Libra picks the outfit and Leo wears it straight onto the dance floor. When these two go shopping, hours fly by and both have a great time. Libra knows how to praise Leo, and Leo gives Libra courage when she cannot decide. Both love beauty, music and crowded tables. When tension rises in the group, Libra smooths things over and Leo gets everyone laughing again.",
+      "love": "In love, this pair is romantic and stylish. Leo's generosity and Libra's grace add up to dates straight out of a film. Both love to be appreciated. As long as they keep the compliments coming, they are very happy.",
+      "spark": "Fashion, dancing, concerts, galleries and elegant dinners.",
+      "watch": "Libra's indecision can make Leo impatient. Leo's need for attention can tire Libra.",
+      "tip": "Leo makes the big calls, and Libra makes the ones about style and mood."
+    }
+  },
+  {
+    "a": "leo",
+    "b": "scorpio",
+    "score": 5,
+    "tr": {
+      "short": "Aslan ile Akrep ikisi de güçlü ve sadıktır; birbirlerine saygı duyduklarında sarsılmaz bir dostluk kurarlar.",
+      "friendship": "Aslan herkesin önünde konuşur, Akrep ise köşeden her şeyi izler ve gece sonunda Aslan'a kimin ne düşündüğünü anlatır. Bu ikili birbirini çok etkiler. Aslan'ın sıcaklığı Akrep'i yavaş yavaş açar, Akrep'in derinliği de Aslan'a kendini daha iyi tanıma fırsatı verir. İkisi de sadakati çok ciddiye alır; birine bir kez arkadaş diyen asla yarı yolda bırakmaz. Ama ikisi de inatçıdır ve geri adım atmakta zorlanır.",
+      "love": "Aşkta bu ikili tutkulu ve yoğundur. Aslan açıkça, Akrep derinden sever. Kıskançlık ve gurur dikkatle ele alınması gereken konulardır. Birbirlerine güvendiklerinde çok güçlü bir bağ kurarlar.",
+      "spark": "Gerilim filmleri, uzun gece sohbetleri ve birlikte bir hedefe çalışmak.",
+      "watch": "İkisi de geri adım atmaz ve tartışmalar uzayabilir. Aslan'ın görünürlük isteği Akrep'in mahremiyetiyle çatışabilir.",
+      "tip": "Akrep'in özel konularını sosyal medyada paylaşmadan önce ona sorun."
+    },
+    "en": {
+      "short": "Leo and Scorpio are both strong and loyal; when they respect each other, their friendship is unshakable.",
+      "friendship": "Leo speaks in front of everyone while Scorpio watches from the corner, and at the end of the night she tells Leo what everyone really thought. These two have a big effect on each other. Leo's warmth slowly opens Scorpio up, and Scorpio's depth helps Leo know herself better. Both take loyalty very seriously; once they call someone a friend, they never walk away halfway. But both are stubborn and find it hard to back down.",
+      "love": "In love, this pair is passionate and intense. Leo loves openly, Scorpio loves deeply. Jealousy and pride need careful handling. When they trust each other, the bond is very strong.",
+      "spark": "Thrillers, long talks at night and working toward a shared goal.",
+      "watch": "Neither backs down, so arguments can drag on. Leo's love of being seen can clash with Scorpio's need for privacy.",
+      "tip": "Ask Scorpio before sharing anything private about her online."
+    }
+  },
+  {
+    "a": "leo",
+    "b": "sagittarius",
+    "score": 9,
+    "tr": {
+      "short": "Aslan ile Yay ateşin en neşeli hali gibidir; birlikte gülmek, gezmek ve kutlamak bu dostluğun özüdür.",
+      "friendship": "Yay bir yaz gezisi önerir, Aslan bavuluna dört farklı kombin koyar. Bu ikili tatilin her anını fotoğraflar ve her yeri kahkahayla doldurur. Yay'ın esprileri Aslan'ı güldürür, Aslan'ın cömertliği de Yay'ı etkiler. İkisi de açık sözlüdür ve içten konuşur. Biri bir hayalinden bahsettiğinde öbürü 'neden olmasın' der. Birbirlerinin cesaretini besleyen, enerjik ve sıcak bir dostluktur.",
+      "love": "Aşkta bu ikili tutkulu ve eğlencelidir. Birlikte gezer, birlikte güler ve birbirlerini her gün yeniden etkilerler. Aslan'ın ilgi ihtiyacı ile Yay'ın özgürlük isteği dengelendiğinde ilişki uzun soluklu olur.",
+      "spark": "Geziler, festivaller, açık hava konserleri ve büyük doğum günleri.",
+      "watch": "Yay'ın patavatsız bir şakası Aslan'ın gururuna dokunabilir. Aslan'ın beklentisi de Yay'a ağır gelebilir.",
+      "tip": "Yay şakadan önce bir an düşünsün, Aslan da her şakayı kendine alınmasın."
+    },
+    "en": {
+      "short": "Leo and Sagittarius are fire at its most cheerful; laughing, traveling and celebrating are the heart of this friendship.",
+      "friendship": "Sagittarius suggests a summer trip, and Leo packs four outfits for it. These two photograph every moment of the holiday and fill every place with laughter. Sagittarius's jokes crack Leo up, and Leo's generosity impresses Sagittarius. Both are frank and speak from the heart. When one mentions a dream, the other says why not. It is an energetic, warm friendship where each feeds the other's courage.",
+      "love": "In love, this pair is passionate and fun. They travel together, laugh together and keep impressing each other. When Leo's need for attention and Sagittarius's need for freedom are balanced, it lasts a long time.",
+      "spark": "Road trips, festivals, open-air concerts and big birthdays.",
+      "watch": "A careless joke from Sagittarius can bruise Leo's pride. Leo's expectations can feel heavy to Sagittarius.",
+      "tip": "Sagittarius thinks for a second before the joke, and Leo does not take every joke personally."
+    }
+  },
+  {
+    "a": "leo",
+    "b": "capricorn",
+    "score": 5,
+    "tr": {
+      "short": "Aslan ile Oğlak ikisi de hırslıdır; biri sahneyi, öbürü zirveyi hedefler ve birbirine saygı duyar.",
+      "friendship": "Oğlak bir iş görüşmesine hazırlanırken Aslan ona özgüven aşılar ve hangi ceketi giyeceğini seçer. Aslan bir proje başlattığında da Oğlak ona bütçe tablosu hazırlar. Bu ikili ilk bakışta farklı görünür: biri gösterişli, öbürü ağırbaşlı. Ama ikisi de başarmayı sever ve birbirlerinin emeğine değer verir. Oğlak'ın kuru esprileri Aslan'ı şaşırtır, Aslan'ın sıcaklığı da Oğlak'ı yumuşatır.",
+      "love": "Aşkta Aslan coşku, Oğlak güven getirir. İkisi de güçlü ve onurludur. Aslan, Oğlak'ın sevgisini sözlerden çok davranışlarında aramayı öğrendiğinde, Oğlak da arada bir iltifat ettiğinde ilişki çok sağlam olur.",
+      "spark": "Ortak hedefler, kariyer planları, şık akşam yemekleri ve başarı kutlamaları.",
+      "watch": "Oğlak'ın ciddiyeti Aslan'a soğuk gelebilir. Aslan'ın harcamaları da Oğlak'ı huzursuz edebilir.",
+      "tip": "Her başarıyı birlikte kutlayın; Aslan partiyi, Oğlak bütçeyi düzenlesin."
+    },
+    "en": {
+      "short": "Leo and Capricorn are both ambitious; one aims for the stage and the other for the summit, and they respect each other.",
+      "friendship": "When Capricorn prepares for a job interview, Leo boosts her confidence and picks which jacket she should wear. When Leo starts a project, Capricorn builds her a budget spreadsheet. At first glance they look different: one is flashy, the other reserved. But both love to achieve, and both value each other's hard work. Capricorn's dry jokes surprise Leo, and Leo's warmth softens Capricorn.",
+      "love": "In love, Leo brings enthusiasm and Capricorn brings security. Both are strong and proud. When Leo learns to see Capricorn's love in actions more than words, and Capricorn gives a compliment now and then, it is very solid.",
+      "spark": "Shared goals, career plans, elegant dinners and celebrating wins.",
+      "watch": "Capricorn's seriousness can feel cold to Leo. Leo's spending can make Capricorn uneasy.",
+      "tip": "Celebrate every win together; Leo plans the party, Capricorn plans the budget."
+    }
+  },
+  {
+    "a": "leo",
+    "b": "aquarius",
+    "score": 7,
+    "tr": {
+      "short": "Aslan ile Kova karşıt burçlardır; biri kalbiyle, öbürü fikirleriyle parlar ve birbirlerini merak ederler.",
+      "friendship": "Kova bir bağımsız sanat festivali bulur, Aslan oraya en renkli kıyafetiyle gelir. Bu ikili birlikte çok eğlenir. Kova, Aslan'ı sıradışı insanlarla ve fikirlerle tanıştırır. Aslan da Kova'ya sevgiyi göstermenin, sarılmanın, bağırarak alkışlamanın keyfini öğretir. Kova bazen fazla mesafeli, Aslan bazen fazla ilgi bekleyen olabilir. Ama ikisi de sadık ve cömert dostlardır.",
+      "love": "Aşkta bu ikili güçlü bir çekim yaşar. Aslan sıcaklık ve takdir, Kova özgürlük ve özgünlük ister. Birbirlerinin farklı ihtiyaçlarına saygı duyduklarında çok ilgi çekici bir ilişki kurarlar.",
+      "spark": "Festivaller, sanat projeleri, gönüllülük ve yeni insanlarla tanışmak.",
+      "watch": "Kova'nın ilgisiz görünmesi Aslan'ı kırabilir. Aslan'ın ilgi beklentisi de Kova'yı daraltabilir.",
+      "tip": "Kova, Aslan'ın başarısını en az bir kez yüksek sesle kutlasın."
+    },
+    "en": {
+      "short": "Leo and Aquarius are opposite signs; one shines with her heart and the other with her ideas, and they fascinate each other.",
+      "friendship": "Aquarius finds an indie art festival and Leo shows up in her most colorful outfit. These two have a lot of fun together. Aquarius introduces Leo to unusual people and ideas. Leo teaches Aquarius the joy of showing affection, hugging and cheering out loud. Aquarius can seem too distant at times, and Leo can seem to need too much attention. But both are loyal and generous friends.",
+      "love": "In love, this pair feels a strong pull. Leo wants warmth and appreciation, Aquarius wants freedom and originality. When they respect each other's different needs, it is a fascinating relationship.",
+      "spark": "Festivals, art projects, volunteering and meeting new people.",
+      "watch": "Aquarius seeming detached can hurt Leo. Leo's need for attention can feel tight to Aquarius.",
+      "tip": "Aquarius celebrates Leo's wins out loud, at least once."
+    }
+  },
+  {
+    "a": "leo",
+    "b": "pisces",
+    "score": 5,
+    "tr": {
+      "short": "Aslan cesaret, Balık hayal gücü getirir; ikisi de yaratıcıdır ve birbirine tatlı bir ilham olur.",
+      "friendship": "Balık resim yapar ama kimseye göstermez, Aslan onun resimlerini gören ilk kişi olur ve hemen bir sergi fikri ortaya atar. Bu dostlukta Aslan, Balık'ın en büyük destekçisidir. Balık da Aslan'ın sahneden indiğinde kimseye göstermediği yorgunluğunu fark eden arkadaştır. Birlikte bir müzikal izlemek, tiyatroya gitmek ya da sanat atölyesine katılmak ikisine de çok iyi gelir. Aslan'ın yüksek sesi bazen Balık'ı ürkütse de iyi niyeti hep belli olur.",
+      "love": "Aşkta bu ikili romantiktir. Aslan korumacı ve cömert, Balık şefkatli ve hayalperesttir. Aslan biraz yavaşladığında, Balık da biraz daha net olduğunda çok tatlı bir ilişki kurulur.",
+      "spark": "Tiyatro, müzikaller, sanat atölyeleri ve romantik filmler.",
+      "watch": "Aslan'ın baskın enerjisi Balık'ı geri çekebilir. Balık'ın belirsizliği de Aslan'ı sabırsızlandırabilir.",
+      "tip": "Aslan bir şey önermeden önce Balık'a ne istediğini sorsun."
+    },
+    "en": {
+      "short": "Leo brings courage and Pisces brings imagination; both are creative and inspire each other sweetly.",
+      "friendship": "Pisces paints but shows no one, so Leo becomes the first to see her work and immediately pitches an exhibition. In this friendship Leo is Pisces's biggest supporter. Pisces is the friend who notices the tiredness Leo hides after stepping off stage. Watching a musical, going to the theater or joining an art workshop together does both of them good. Leo's loud voice can startle Pisces at times, but her good heart always shows.",
+      "love": "In love, this pair is romantic. Leo is protective and generous, Pisces is tender and dreamy. When Leo slows down a bit and Pisces gets a bit clearer, it is a very sweet relationship.",
+      "spark": "Theater, musicals, art workshops and romantic films.",
+      "watch": "Leo's big energy can make Pisces retreat. Pisces's vagueness can make Leo impatient.",
+      "tip": "Before suggesting a plan, Leo asks Pisces what she would like."
+    }
+  },
+  {
+    "a": "virgo",
+    "b": "virgo",
+    "score": 7,
+    "tr": {
+      "short": "İki Başak birbirinin listesini tamamlar; bu dostlukta her şey yerli yerinde, her söz zamanında olur.",
+      "friendship": "İki Başak arkadaş birlikte tatil planladığında ortak bir tablo açılır: uçuş saatleri, otel karşılaştırmaları, hangi gün hangi müze. İkisi de bu tabloyu yapmaktan çok keyif alır. Birbirlerine her zaman yardım ederler; biri taşınırken öbürü kolileri numaralandırır. Tek sorun, ikisinin de fazla düşünmesi ve kendini eleştirmesidir. Birbirlerine 'yeterince iyi' demeyi öğrendiklerinde bu dostluk ikisine de çok iyi gelir.",
+      "love": "Aşkta iki Başak özenli ve sadıktır. Birbirlerinin küçük ihtiyaçlarını fark eder ve düşünceli davranırlar. Duygularını kelimelere dökmek ikisine de biraz zor gelebilir. Biraz rahatladıklarında ilişki çok huzurlu olur.",
+      "spark": "Planlama, ev düzenleme, bulmacalar ve yeni bir beceri öğrenmek.",
+      "watch": "İkisi de birbirini ve kendini fazla eleştirebilir. Endişeler büyüdüğünde birbirlerini daha da germeleri mümkündür.",
+      "tip": "Haftada bir kez plansız bir şey yapın ve sonucu değerlendirmeyin."
+    },
+    "en": {
+      "short": "Two Virgos complete each other's lists; in this friendship everything is in its place and every promise is on time.",
+      "friendship": "When two Virgo friends plan a holiday, a shared spreadsheet appears: flight times, hotel comparisons, which museum on which day. Both enjoy making it a lot. They always help each other; when one moves house, the other numbers the boxes. The only catch is that both overthink and judge themselves harshly. Once they learn to tell each other that it is good enough, this friendship does both of them a world of good.",
+      "love": "In love, two Virgos are attentive and loyal. They notice each other's small needs and act thoughtfully. Putting feelings into words can feel hard for both. When they loosen up a little, the relationship is very peaceful.",
+      "spark": "Planning, organizing the home, puzzles and learning a new skill.",
+      "watch": "Both can be too critical of each other and of themselves. When worries grow, they can wind each other up.",
+      "tip": "Once a week, do something unplanned and do not grade how it went."
+    }
+  },
+  {
+    "a": "virgo",
+    "b": "libra",
+    "score": 6,
+    "tr": {
+      "short": "Başak ayrıntıya, Terazi güzelliğe bakar; birlikte her şeyi hem düzenli hem zarif yaparlar.",
+      "friendship": "Terazi bir doğum günü masasının nasıl görüneceğini hayal eder, Başak o masanın her ayrıntısını gerçeğe dönüştürür. Bu ikili birlikte çok estetik ve düzenli işler çıkarır. Terazi, Başak'ı biraz daha sosyal olmaya teşvik eder; Başak da Terazi'nin kararsız kaldığı anlarda artı eksi listesi yapar. İkisi de nazik ve düşüncelidir. Bazen Başak fazla eleştirel, Terazi fazla kaçamak olabilir, ama kırıcı olmaktan ikisi de kaçınır.",
+      "love": "Aşkta Başak özen, Terazi romantizm getirir. İkisi de uyum ister ve kavgadan hoşlanmaz. Başak biraz gevşediğinde, Terazi de biraz daha net olduğunda zarif ve huzurlu bir ilişki kurarlar.",
+      "spark": "Dekorasyon, etkinlik planlamak, alışveriş ve sanat sergileri.",
+      "watch": "Başak'ın eleştirileri Terazi'yi kırabilir. Terazi'nin kararsızlığı da Başak'ı yorabilir.",
+      "tip": "Terazi seçenekleri ikiye indirsin, son kararı Başak'ın listesi versin."
+    },
+    "en": {
+      "short": "Virgo looks at details and Libra looks at beauty; together they make things both tidy and lovely.",
+      "friendship": "Libra imagines how a birthday table should look, and Virgo turns every detail of it into reality. Together they produce beautiful, well-organized results. Libra encourages Virgo to be a bit more social; Virgo writes a pros and cons list when Libra cannot decide. Both are kind and considerate. At times Virgo can be too critical and Libra too evasive, but neither wants to hurt the other.",
+      "love": "In love, Virgo brings care and Libra brings romance. Both want harmony and dislike fighting. When Virgo relaxes a bit and Libra gets a bit clearer, they build a graceful, peaceful relationship.",
+      "spark": "Decorating, planning events, shopping and art shows.",
+      "watch": "Virgo's critiques can hurt Libra. Libra's indecision can wear Virgo out.",
+      "tip": "Libra narrows the options to two, and Virgo's list makes the final call."
+    }
+  },
+  {
+    "a": "virgo",
+    "b": "scorpio",
+    "score": 8,
+    "tr": {
+      "short": "Başak ile Akrep birbirine güvenir; ikisi de gözlemcidir, az konuşur ama söylediklerini tartarak söyler.",
+      "friendship": "Bir partide Başak kimin bardağının boşaldığını fark eder, Akrep ise kimin kime kırgın olduğunu. Eve dönerken ikisi de notlarını karşılaştırır ve çok güler. Bu iki arkadaş birbirine dürüst davranır. Akrep, Başak'ın fazla düşündüğü konulara cesur bir bakış getirir. Başak da Akrep'in yoğun duygularına sakin ve pratik bir çözüm sunar. İkisi de sırrını kolay açmaz, ama birbirlerine açtıklarında o sır asla dışarı çıkmaz.",
+      "love": "Aşkta bu ikili derin ve sadıktır. Başak özen, Akrep tutku getirir. İkisi de güven kurulmadan açılmaz. Güvendiklerinde de birbirlerini çok iyi tanıyan, sağlam bir ilişki kurarlar.",
+      "spark": "Polisiye kitaplar, belgeseller, derin sohbetler ve birlikte bir problemi çözmek.",
+      "watch": "Başak'ın eleştirisi ile Akrep'in alınganlığı çatışabilir. İkisi de kırgınlığını içinde tutmaya meyillidir.",
+      "tip": "Bir şey sizi rahatsız ettiğinde onu bir cümleyle, aynı hafta içinde söyleyin."
+    },
+    "en": {
+      "short": "Virgo and Scorpio trust each other; both are observers who talk little and weigh every word.",
+      "friendship": "At a party, Virgo notices whose glass is empty and Scorpio notices who is upset with whom. On the way home they compare notes and laugh a lot. These two are honest with each other. Scorpio brings a bold angle to the things Virgo overthinks. Virgo offers a calm, practical fix for Scorpio's intense feelings. Neither shares secrets easily, but once they share them with each other, those secrets never get out.",
+      "love": "In love, this pair is deep and loyal. Virgo brings care and Scorpio brings passion. Neither opens up before trust is built. Once it is, they form a solid bond where they know each other very well.",
+      "spark": "Crime novels, documentaries, deep talks and solving a problem together.",
+      "watch": "Virgo's critiques and Scorpio's sensitivity can collide. Both tend to keep hurt inside.",
+      "tip": "When something bothers you, say it in one sentence within the same week."
+    }
+  },
+  {
+    "a": "virgo",
+    "b": "sagittarius",
+    "score": 5,
+    "tr": {
+      "short": "Başak ayrıntıyı, Yay büyük resmi görür; birlikte hem hayal kurar hem de onu gerçekleştirirler.",
+      "friendship": "Yay bir hafta sonu dağ köyüne gitmeyi önerir, Başak otobüs saatlerini, hava durumunu ve yedek çorapları ayarlar. Yay buna güler ama dönüşte ilk teşekkür eden de odur. Bu dostlukta Yay neşe ve cesaret, Başak düzen ve özen getirir. İkisi de öğrenmeyi sever: Yay felsefeyi, Başak pratik bilgiyi. Yay'ın patavatsız şakaları bazen Başak'ı kırabilir, Başak'ın uyarıları da Yay'a fazla gelebilir. Ama birbirlerine çok şey katarlar.",
+      "love": "Aşkta Başak güven ve düzen, Yay macera ve özgürlük ister. Bu fark başta zor gelebilir. Yay biraz tutarlı, Başak biraz rahat olduğunda birbirlerini şaşırtan ve büyüten bir ilişki kurarlar.",
+      "spark": "Planlı ama maceralı geziler, kurslar, kitaplar ve uzun yürüyüşler.",
+      "watch": "Yay'ın plansızlığı Başak'ı endişelendirebilir. Başak'ın ayrıntı merakı da Yay'ı sıkabilir.",
+      "tip": "Gezilerde ulaşımı ve konaklamayı Başak, gündüz programını Yay belirlesin."
+    },
+    "en": {
+      "short": "Virgo sees the details and Sagittarius sees the big picture; together they dream things up and make them happen.",
+      "friendship": "Sagittarius suggests a weekend in a mountain village, and Virgo sorts out bus times, the weather forecast and spare socks. Sagittarius laughs at this, but she is the first to say thank you on the way home. In this friendship Sagittarius brings cheer and courage, Virgo brings order and care. Both love to learn: Sagittarius loves big ideas, Virgo loves practical know-how. Sagittarius's careless jokes can sting Virgo, and Virgo's warnings can feel like a lot to Sagittarius. Still, they add so much to each other.",
+      "love": "In love, Virgo wants trust and order, Sagittarius wants adventure and freedom. That gap can feel hard at first. When Sagittarius is a bit more consistent and Virgo a bit more relaxed, they surprise each other and grow together.",
+      "spark": "Well-planned but adventurous trips, courses, books and long walks.",
+      "watch": "Sagittarius's lack of planning can worry Virgo. Virgo's love of detail can bore Sagittarius.",
+      "tip": "On trips, Virgo handles travel and lodging and Sagittarius plans the days."
+    }
+  },
+  {
+    "a": "virgo",
+    "b": "capricorn",
+    "score": 9,
+    "tr": {
+      "short": "Başak ile Oğlak birlikte çok sağlam bir ekip olur; bu dostlukta güven, çalışkanlık ve kuru espriler bol bulunur.",
+      "friendship": "Oğlak bir hedef koyar, Başak o hedefe giden adımları listeler. Bu iki arkadaş aynı kütüphanede saatlerce çalışabilir ve sonra birlikte kahve içmeye gidip haftanın en komik olaylarını anlatırlar. İkisi de güvenilirdir ve sözünü tutar. Oğlak'ın kuru esprileri ile Başak'ın ince gözlemleri birleşince başkalarının anlamadığı bir mizah ortaya çıkar. Birbirlerine 'biraz dinlen' diyebilen tek kişi de genelde öbürüdür.",
+      "love": "Aşkta bu ikili sakin ve güvenlidir. İkisi de sevgisini davranışlarıyla gösterir. Gelecek planları yapmak ikisine de keyif verir. Arada bir romantik sürprizler eklediklerinde ilişki daha da canlanır.",
+      "spark": "Ortak hedefler, çalışma seansları, doğa yürüyüşleri ve sakin kahve molaları.",
+      "watch": "İkisi de fazla çalışıp eğlenceyi ertelemeye meyillidir. Duygular konuşulmadan kalabilir.",
+      "tip": "Haftada bir akşamı sadece eğlenceye ayırın ve o akşam iş konuşmayın."
+    },
+    "en": {
+      "short": "Virgo and Capricorn make a very solid team; this friendship has plenty of trust, hard work and dry humor.",
+      "friendship": "Capricorn sets a goal and Virgo lists the steps to get there. These two can study in the same library for hours, then go for coffee and share the funniest moments of their week. Both are reliable and keep their word. Capricorn's dry jokes and Virgo's sharp observations add up to a humor nobody else quite gets. Each is usually the only person who can tell the other to take a break.",
+      "love": "In love, this pair is calm and secure. Both show love through actions. Making plans for the future is a pleasure for both. When they add a romantic surprise now and then, things come alive even more.",
+      "spark": "Shared goals, study sessions, nature walks and quiet coffee breaks.",
+      "watch": "Both tend to overwork and put off fun. Feelings can go unspoken.",
+      "tip": "Keep one evening a week just for fun, and do not talk about work that night."
+    }
+  },
+  {
+    "a": "virgo",
+    "b": "aquarius",
+    "score": 5,
+    "tr": {
+      "short": "Başak pratik, Kova sıra dışı düşünür; birlikte yeni fikirleri gerçekten işe yarar hale getirirler.",
+      "friendship": "Kova mahalleye bir kitap takas kutusu fikri atar, Başak kutunun ölçülerini, kurallarını ve boyasını ayarlar. Bu ikili ortak bir projede çok iyi çalışır. Kova, Başak'ı alışıldık yolların dışına çıkarır; Başak da Kova'nın uçuk fikirlerine sağlam bir zemin kazandırır. İkisi de zekidir ve uzun tartışmalardan keyif alır. Duygularını açmak ikisine de biraz zor gelir, ama birbirlerine olan saygıları çok derindir.",
+      "love": "Aşkta Başak düzen ve özen, Kova bağımsızlık ve sürpriz ister. Birbirlerini zihinsel olarak çok çekici bulurlar. Duygusal yakınlığa biraz zaman tanıdıklarında ilginç ve dengeli bir ilişki kurarlar.",
+      "spark": "Ortak projeler, gönüllülük, bilim ve teknoloji, uzun fikir tartışmaları.",
+      "watch": "Kova'nın plansızlığı Başak'ı yorabilir. Başak'ın titizliği de Kova'ya kısıtlayıcı gelebilir.",
+      "tip": "Kova fikri getirsin, Başak ilk üç adımı yazsın, sonra birlikte başlayın."
+    },
+    "en": {
+      "short": "Virgo thinks practically and Aquarius thinks outside the box; together they make new ideas actually work.",
+      "friendship": "Aquarius pitches a little book-swap box for the neighborhood, and Virgo works out its size, rules and paint color. These two work very well on a shared project. Aquarius takes Virgo off the usual path, and Virgo gives Aquarius's wild ideas solid ground. Both are clever and enjoy long debates. Opening up about feelings is a bit hard for both, but their respect for each other runs deep.",
+      "love": "In love, Virgo wants order and care, Aquarius wants independence and surprises. They find each other's minds very attractive. When they give emotional closeness some time, they build an interesting and balanced relationship.",
+      "spark": "Shared projects, volunteering, science and tech and long debates.",
+      "watch": "Aquarius's lack of planning can tire Virgo. Virgo's precision can feel restrictive to Aquarius.",
+      "tip": "Aquarius brings the idea, Virgo writes the first three steps, then you start together."
+    }
+  },
+  {
+    "a": "virgo",
+    "b": "pisces",
+    "score": 7,
+    "tr": {
+      "short": "Başak ile Balık karşıt burçlardır; biri düzen, öbürü hayal getirir ve birbirlerini güzelce tamamlarlar.",
+      "friendship": "Balık anahtarını üçüncü kez kaybettiğinde Başak ona bir anahtarlık kancası hediye eder. Balık da Başak'ın kendine fazla yüklendiği bir akşam ona bir şiir okur ve onu sakinleştirir. Bu dostlukta Başak, Balık'ın hayallerine yol haritası çizer; Balık da Başak'a her şeyin kusursuz olmak zorunda olmadığını gösterir. İkisi de yardımseverdir ve başkalarına iyi bakmayı sever. Birlikte bir hayvan barınağında gönüllü olmaları çok olasıdır.",
+      "love": "Aşkta bu ikili şefkatli ve özenlidir. Başak pratik bir sevgi, Balık romantik bir sevgi sunar. Birbirlerinin farklı dilini öğrendiklerinde çok tatlı ve destekleyici bir ilişki kurarlar.",
+      "spark": "Gönüllülük, sanat atölyeleri, bitki yetiştirmek ve sakin akşamlar.",
+      "watch": "Başak'ın eleştirileri Balık'ı kırabilir. Balık'ın dağınıklığı da Başak'ı strese sokabilir.",
+      "tip": "Başak düzeltmeden önce dinlesin, Balık da yardım istediğinde net olsun."
+    },
+    "en": {
+      "short": "Virgo and Pisces are opposite signs; one brings order, the other brings dreams, and they complete each other beautifully.",
+      "friendship": "When Pisces loses her keys for the third time, Virgo gifts her a key hook. On an evening when Virgo is too hard on herself, Pisces reads her a poem and calms her down. In this friendship Virgo draws a map for Pisces's dreams, and Pisces shows Virgo that not everything has to be perfect. Both are helpful and love looking after others. Do not be surprised to find them volunteering at an animal shelter together.",
+      "love": "In love, this pair is tender and attentive. Virgo offers practical love, Pisces offers romantic love. Once they learn each other's language, it is a very sweet and supportive relationship.",
+      "spark": "Volunteering, art workshops, growing plants and calm evenings.",
+      "watch": "Virgo's critiques can hurt Pisces. Pisces's mess can stress Virgo out.",
+      "tip": "Virgo listens before she fixes, and Pisces is clear when she asks for help."
+    }
+  },
+  {
+    "a": "libra",
+    "b": "libra",
+    "score": 7,
+    "tr": {
+      "short": "İki Terazi birlikte zarif ve uyumlu bir ikili olur; tek sorun, ne yiyeceklerine bir türlü karar verememeleridir.",
+      "friendship": "İki Terazi arkadaş bir restoranın önünde on beş dakika durup menüyü tartışır, sonra yan taraftaki kafeye girer. Bu dostlukta kavga pek olmaz. İkisi de nazik, ikisi de estetiğe düşkündür. Birbirlerinin kıyafetlerini över, birlikte sergi gezer, aynı kitapları okurlar. Grup içinde arabulucu olan genelde onlardır. Tek sorun, ikisinin de zor bir konuşmayı ertelemesidir. Biraz cesaret gösterdiklerinde bağları çok derinleşir.",
+      "love": "Aşkta iki Terazi romantik ve şıktır. Mum ışığında yemekler, çiçekler ve güzel sözler eksik olmaz. Çatışmadan kaçtıkları için sorunlar birikebilir. Açık konuşmayı öğrendiklerinde ilişkileri çok huzurlu olur.",
+      "spark": "Sergiler, kafeler, moda, müzik ve şık davetler.",
+      "watch": "Kararsızlık iki kat olunca hiçbir şey yapılmayabilir. Kırgınlıklar kibarlığın arkasına saklanabilir.",
+      "tip": "Karar veremediğinizde sırayla seçin: bu hafta biriniz, gelecek hafta öbürünüz."
+    },
+    "en": {
+      "short": "Two Libras make a graceful, harmonious pair; the only problem is they can never decide where to eat.",
+      "friendship": "Two Libra friends stand in front of a restaurant for fifteen minutes debating the menu, then go into the cafe next door. There is very little fighting in this friendship. Both are kind and both love beautiful things. They praise each other's outfits, visit exhibitions and read the same books. They are usually the peacemakers in the group. The only problem is that both put off hard conversations. With a little courage, their bond grows much deeper.",
+      "love": "In love, two Libras are romantic and stylish. Candlelit dinners, flowers and sweet words come naturally. Since both avoid conflict, issues can pile up. Once they learn to talk openly, the relationship is very peaceful.",
+      "spark": "Exhibitions, cafes, fashion, music and elegant parties.",
+      "watch": "Double the indecision can mean nothing gets done. Hurt can hide behind politeness.",
+      "tip": "When you cannot decide, take turns: one of you chooses this week, the other next week."
+    }
+  },
+  {
+    "a": "libra",
+    "b": "scorpio",
+    "score": 6,
+    "tr": {
+      "short": "Terazi hafiflik, Akrep derinlik getirir; birbirlerinin dünyasına meraklı ve etkileyici bir ikilidir.",
+      "friendship": "Terazi herkesle iyi geçinir, Akrep ise kimseye kolay güvenmez. Ama Terazi'nin içtenliği Akrep'i yavaş yavaş açar. Akrep de Terazi'ye insanların gerçek niyetlerini okumayı öğretir. Bir partiden sonra Terazi kimin ne giydiğini, Akrep kimin kime nasıl baktığını anlatır. Birlikte sanat, müzik ve uzun sohbetlerden keyif alırlar. Terazi'nin herkese gülümsemesi bazen Akrep'i kıskandırabilir, ama bu dostluğun özünde derin bir saygı vardır.",
+      "love": "Aşkta bu ikili büyüleyici bir çekim yaşar. Terazi romantik ve zarif, Akrep tutkulu ve yoğundur. Kıskançlık ve kararsızlık dikkat ister. Açık konuştuklarında çok etkileyici bir ilişki kurarlar.",
+      "spark": "Sanat galerileri, gizem filmleri, şık akşam yemekleri ve derin sohbetler.",
+      "watch": "Akrep'in yoğunluğu Terazi'yi bunaltabilir. Terazi'nin her şeyi hafife alması da Akrep'i kırabilir.",
+      "tip": "Akrep ciddi bir konu açtığında Terazi konuyu değiştirmeden sonuna kadar dinlesin."
+    },
+    "en": {
+      "short": "Libra brings lightness and Scorpio brings depth; they find each other's worlds intriguing.",
+      "friendship": "Libra gets along with everyone, Scorpio trusts no one easily. But Libra's sincerity slowly opens Scorpio up. Scorpio teaches Libra how to read people's real intentions. After a party, Libra describes who wore what and Scorpio describes who looked at whom and how. Both enjoy art, music and long talks. Libra's smile for everyone can make Scorpio a little jealous, but at its core this friendship rests on deep respect.",
+      "love": "In love, this pair feels a magnetic pull. Libra is romantic and graceful, Scorpio is passionate and intense. Jealousy and indecision need care. When they talk openly, it is a compelling relationship.",
+      "spark": "Galleries, mystery films, stylish dinners and deep talks.",
+      "watch": "Scorpio's intensity can overwhelm Libra. Libra keeping things light can hurt Scorpio.",
+      "tip": "When Scorpio raises something serious, Libra listens to the end without changing the subject."
+    }
+  },
+  {
+    "a": "libra",
+    "b": "sagittarius",
+    "score": 8,
+    "tr": {
+      "short": "Terazi ile Yay birlikte çok eğlenir; biri zarafet, öbürü macera getirir ve hayat ikisine de daha renkli gelir.",
+      "friendship": "Yay 'bu yaz İtalya'ya gidelim' der, Terazi hemen hangi şehirlerde hangi kafelere gideceklerini araştırmaya başlar. Bu ikili birlikte harika bir yol arkadaşıdır. Yay'ın neşesi Terazi'yi rahatlatır, Terazi'nin zarafeti de Yay'ın hayatına estetik katar. İkisi de sosyaldir, yeni insanlarla tanışmayı sever. Yay, Terazi'ye karar vermeyi kolaylaştırır. Terazi de Yay'a söylediklerini biraz daha yumuşak söylemeyi öğretir.",
+      "love": "Aşkta bu ikili hafif, romantik ve eğlencelidir. Birlikte gezer, sanatla ilgilenir, çok gülerler. Yay'ın özgürlük isteği ile Terazi'nin yakınlık ihtiyacı dengelendiğinde ilişki çok keyifli olur.",
+      "spark": "Geziler, müzeler, festivaller ve yeni insanlarla tanışmak.",
+      "watch": "Yay'ın açık sözlülüğü Terazi'yi kırabilir. Terazi'nin kararsızlığı da Yay'ı sabırsızlandırabilir.",
+      "tip": "Yay bir şey söylemeden önce kelimeyi bir tık yumuşatsın, Terazi de seçimleri hızlandırsın."
+    },
+    "en": {
+      "short": "Libra and Sagittarius have a lot of fun together; one brings grace, the other adventure, and life feels brighter for both.",
+      "friendship": "Sagittarius says let's go to Italy this summer, and Libra immediately starts researching which cafes to visit in which cities. These two make wonderful travel companions. Sagittarius's cheer relaxes Libra, and Libra's grace adds style to Sagittarius's life. Both are social and love meeting new people. Sagittarius makes decisions easier for Libra. Libra teaches Sagittarius to put things a little more gently.",
+      "love": "In love, this pair is light, romantic and fun. They travel, enjoy art and laugh a lot. When Sagittarius's need for freedom and Libra's need for closeness are balanced, it is a delight.",
+      "spark": "Travel, museums, festivals and meeting new people.",
+      "watch": "Sagittarius's bluntness can hurt Libra. Libra's indecision can make Sagittarius impatient.",
+      "tip": "Sagittarius softens her words a notch, and Libra speeds up her choices."
+    }
+  },
+  {
+    "a": "libra",
+    "b": "capricorn",
+    "score": 5,
+    "tr": {
+      "short": "Terazi zarafet, Oğlak kararlılık getirir; ikisi de kaliteye önem verir ve birbirlerine saygı duyar.",
+      "friendship": "Oğlak önemli bir sunuma hazırlanır, Terazi slaytların renklerini ve yazı tipini seçer. Bu ikili birlikte çok profesyonel ve şık işler çıkarır. Oğlak, Terazi'ye net karar vermeyi gösterir; Terazi de Oğlak'a hayatın biraz da keyif olduğunu hatırlatır. İkisi de kaliteli şeylere, güzel mekânlara ve düzgün davranışa önem verir. Oğlak'ın ciddiyeti Terazi'ye bazen soğuk gelse de Oğlak'ın sadakatini zamanla görür.",
+      "love": "Aşkta Terazi romantizm, Oğlak güven sunar. Oğlak biraz daha romantik, Terazi biraz daha kararlı olduğunda zarif ve sağlam bir ilişki kurarlar.",
+      "spark": "Şık restoranlar, kariyer planları, sanat ve iyi tasarlanmış mekânlar.",
+      "watch": "Oğlak'ın işe gömülmesi Terazi'yi yalnız bırakabilir. Terazi'nin kararsızlığı da Oğlak'ı sabırsızlandırabilir.",
+      "tip": "Oğlak takvimine Terazi ile bir 'güzel şeyler günü' eklesin."
+    },
+    "en": {
+      "short": "Libra brings grace and Capricorn brings resolve; both value quality and respect each other.",
+      "friendship": "Capricorn prepares for an important presentation, and Libra picks the colors and fonts for the slides. Together they turn out polished, stylish work. Capricorn shows Libra how to make clear decisions; Libra reminds Capricorn that life is also meant to be enjoyed. Both care about well-made things, beautiful places and good manners. Capricorn's seriousness can seem cold to Libra at first, but she comes to see Capricorn's loyalty over time.",
+      "love": "In love, Libra offers romance and Capricorn offers security. When Capricorn is a bit more romantic and Libra a bit more decisive, they build an elegant and solid relationship.",
+      "spark": "Nice restaurants, career plans, art and well-designed spaces.",
+      "watch": "Capricorn burying herself in work can leave Libra lonely. Libra's indecision can make Capricorn impatient.",
+      "tip": "Capricorn adds a day for lovely things with Libra to her calendar."
+    }
+  },
+  {
+    "a": "libra",
+    "b": "aquarius",
+    "score": 9,
+    "tr": {
+      "short": "Terazi ile Kova hava elementinin en uyumlu ikililerindendir; fikirler, sanat ve arkadaşlar etrafında buluşurlar.",
+      "friendship": "Kova bir kısa film festivali bulur, Terazi oraya kimlerin geleceğini ve ne giyeceklerini planlar. Bu ikili birlikte kültür ve sanat dünyasının içinde kaybolur. İkisi de sosyaldir, adaleti önemser ve farklı insanlara açıktır. Kova'nın sıra dışı fikirleri Terazi'yi heyecanlandırır, Terazi'nin zarafeti de Kova'nın fikirlerini herkese sevdirir. Birbirlerinin alanına saygı duyarlar ve uzun süre görüşmeseler de dostlukları hiç soğumaz.",
+      "love": "Aşkta bu ikili arkadaş gibi başlar ve öyle de kalır. Zihinsel uyumları çok güçlüdür. Duygusal konuları konuşmak ikisine de biraz zor gelebilir. Bunu denediklerinde ilişki çok dengeli ve özgür olur.",
+      "spark": "Film festivalleri, sergiler, sosyal projeler ve uzun fikir sohbetleri.",
+      "watch": "Kova'nın mesafeli tavrı Terazi'ye soğuk gelebilir. İkisi de zor konuları ertelemeye meyillidir.",
+      "tip": "Ayda bir kez telefonları kapatıp sadece birbirinizle ilgili konuşun."
+    },
+    "en": {
+      "short": "Libra and Aquarius are among the most harmonious air pairs; they bond over ideas, art and friends.",
+      "friendship": "Aquarius finds a short film festival, and Libra plans who is coming and what they will wear. These two happily lose themselves in the world of culture and art. Both are social, care about fairness and are open to all kinds of people. Aquarius's unusual ideas excite Libra, and Libra's grace makes those ideas easy for everyone to love. They respect each other's space, and even after long gaps their friendship never cools.",
+      "love": "In love, they start as friends and stay that way. Their minds click strongly. Talking about feelings can be a little hard for both. When they try, the relationship is very balanced and free.",
+      "spark": "Film festivals, exhibitions, social projects and long talks about ideas.",
+      "watch": "Aquarius's detachment can feel cold to Libra. Both tend to put off hard topics.",
+      "tip": "Once a month, put your phones away and talk only about the two of you."
+    }
+  },
+  {
+    "a": "libra",
+    "b": "pisces",
+    "score": 5,
+    "tr": {
+      "short": "Terazi ile Balık romantik ve naziktir; birlikte sanatın, müziğin ve hayalin peşinden giderler.",
+      "friendship": "Balık bir şarkı keşfeder, Terazi o şarkıya uygun bir akşam planlar: mumlar, güzel bir masa, yakın birkaç arkadaş. Bu ikili birlikte çok estetik ve duygusal anlar yaşar. İkisi de kavgadan kaçar, ikisi de başkalarını kırmamaya çalışır. Terazi, Balık'a sosyal ortamlarda cesaret verir; Balık da Terazi'ye duygularını dinlemeyi öğretir. Bazen ikisi de kararsız kaldığından planlar havada kalabilir, ama birlikte geçirdikleri zaman hep huzurludur.",
+      "love": "Aşkta bu ikili çok romantiktir. Şiirler, çiçekler ve uzun bakışmalar bu ilişkinin parçasıdır. İkisi de çatışmadan kaçtığı için sorunları erken konuşmayı öğrenmeleri gerekir.",
+      "spark": "Müzik, resim, romantik filmler ve sanat galerileri.",
+      "watch": "İkisi de karar vermekte zorlanabilir. Kırgınlıklar kibarlığın arkasına saklanabilir.",
+      "tip": "Bir şey sizi rahatsız ettiğinde nazikçe ama aynı gün söyleyin."
+    },
+    "en": {
+      "short": "Libra and Pisces are romantic and gentle; together they follow art, music and dreams.",
+      "friendship": "Pisces discovers a song, and Libra plans an evening to match it: candles, a pretty table, a few close friends. Together they share moments that are both beautiful and heartfelt. Both avoid fights and try hard not to hurt anyone. Libra gives Pisces courage in social settings, and Pisces teaches Libra to listen to her feelings. Since both can be indecisive, plans may hang in the air, but their time together always feels peaceful.",
+      "love": "In love, this pair is deeply romantic. Poems, flowers and long glances are part of it. Since both avoid conflict, they need to learn to raise problems early.",
+      "spark": "Music, painting, romantic films and art galleries.",
+      "watch": "Both can struggle to make decisions. Hurt can hide behind politeness.",
+      "tip": "When something bothers you, say it gently but on the same day."
+    }
+  },
+  {
+    "a": "scorpio",
+    "b": "scorpio",
+    "score": 7,
+    "tr": {
+      "short": "İki Akrep birbirini çok iyi anlar; bu dostluk derin, sadık ve gizlerle doludur.",
+      "friendship": "İki Akrep arkadaş bir kafede köşe masayı seçer ve saatlerce konuşur. Kimse onların ne konuştuğunu bilmez, zaten öyle olmasını isterler. Birbirlerinin en derin sırlarını taşırlar ve bunu bir onur sayarlar. Biri haksızlığa uğradığında öbürü sessizce ama kararlılıkla onun yanında durur. İkisi de kırgınlığı kolay unutmaz. Bu yüzden aralarında bir sorun çıktığında hemen konuşmaları çok önemlidir. Güvendikleri sürece bu dostluk ömür boyu sürebilir.",
+      "love": "Aşkta iki Akrep yoğun ve tutkuludur. Birbirlerini derinden anlarlar ama kıskançlık iki kat olabilir. Güven ve açıklık üzerine kurulduğunda çok güçlü bir bağ oluşur.",
+      "spark": "Gizem dizileri, gece yarısı sohbetleri, astroloji ve psikoloji kitapları.",
+      "watch": "İkisi de kin tutabilir ve geri adım atmakta zorlanır. Sessiz küslükler uzayabilir.",
+      "tip": "Aranızda bir şey olduğunda tahmin etmek yerine doğrudan sorun."
+    },
+    "en": {
+      "short": "Two Scorpios understand each other very well; this friendship is deep, loyal and full of secrets.",
+      "friendship": "Two Scorpio friends pick the corner table at a cafe and talk for hours. Nobody knows what they talk about, and that is how they like it. They carry each other's deepest secrets and treat it as an honor. When one is treated unfairly, the other stands by her quietly but firmly. Neither forgets a hurt easily, so it is important that they talk right away when something comes up. As long as the trust holds, this friendship can last a lifetime.",
+      "love": "In love, two Scorpios are intense and passionate. They understand each other deeply, but jealousy can double. Built on trust and openness, the bond is very strong.",
+      "spark": "Mystery series, midnight talks, astrology and psychology books.",
+      "watch": "Both can hold grudges and find it hard to back down. Silent standoffs can last too long.",
+      "tip": "When something is off between you, ask directly instead of guessing."
+    }
+  },
+  {
+    "a": "scorpio",
+    "b": "sagittarius",
+    "score": 6,
+    "tr": {
+      "short": "Akrep derinliği, Yay genişliği sever; birbirlerine dünyanın başka bir yüzünü gösterirler.",
+      "friendship": "Yay bir gezi hikâyesini kahkahalarla anlatır, Akrep ise o hikâyenin içindeki küçük bir ayrıntıyı yakalayıp asıl meseleyi bulur. Bu iki arkadaş birbirini çok şaşırtır. Yay, Akrep'i dışarı çıkarıp ona hafiflemenin keyfini yaşatır. Akrep de Yay'a bir konunun derinine inmeyi öğretir. Yay'ın her şeyi açıkça söylemesi bazen Akrep'in mahremiyetine dokunur. Ama ikisi de dürüstlüğe değer verir ve bu dostluğu besleyen de odur.",
+      "love": "Aşkta Akrep yoğunluk ve bağlılık, Yay özgürlük ve hafiflik ister. Bu fark heyecan verici olabilir. Beklentilerini açıkça konuştuklarında birbirlerini büyüten bir ilişki kurarlar.",
+      "spark": "Felsefe sohbetleri, geziler, belgeseller ve gizemli yerler keşfetmek.",
+      "watch": "Yay'ın açık sözlülüğü Akrep'i incitebilir. Akrep'in kıskançlığı da Yay'ı daraltabilir.",
+      "tip": "Yay, Akrep'in anlattıklarını kendine saklasın; Akrep de Yay'a alan tanısın."
+    },
+    "en": {
+      "short": "Scorpio loves depth and Sagittarius loves breadth; they show each other another side of the world.",
+      "friendship": "Sagittarius tells a travel story with big laughs, and Scorpio catches a small detail in it and finds what really matters. These two keep surprising each other. Sagittarius gets Scorpio out of the house and lets her feel how good it is to lighten up. Scorpio teaches Sagittarius to get to the bottom of things. Sagittarius saying everything out loud can brush against Scorpio's privacy. But both value honesty, and that is what keeps this friendship going.",
+      "love": "In love, Scorpio wants intensity and commitment, Sagittarius wants freedom and lightness. That difference can be exciting. When they talk openly about expectations, they help each other grow.",
+      "spark": "Talks about big questions, travel, documentaries and exploring mysterious places.",
+      "watch": "Sagittarius's bluntness can wound Scorpio. Scorpio's jealousy can feel tight to Sagittarius.",
+      "tip": "Sagittarius keeps what Scorpio tells her to herself, and Scorpio gives Sagittarius room."
+    }
+  },
+  {
+    "a": "scorpio",
+    "b": "capricorn",
+    "score": 8,
+    "tr": {
+      "short": "Akrep ile Oğlak birbirine çok güvenir; ikisi de kararlıdır ve birlikte sessiz ama güçlü bir ekip olurlar.",
+      "friendship": "Oğlak zor bir dönemden geçerken kimseye bir şey söylemez, ama Akrep bunu fark eder ve hiçbir şey sormadan onu bir akşam yemeğine götürür. Bu iki arkadaş az konuşur ama çok şey paylaşır. İkisi de hırslıdır, ikisi de sözünün eridir. Oğlak, Akrep'in yoğun duygularına sağlam bir zemin olur. Akrep de Oğlak'ı kimseye göstermediği duygularını açmaya cesaretlendirir. Yıllar içinde birbirlerinin en güvendiği danışmanı olurlar.",
+      "love": "Aşkta bu ikili derin ve sadıktır. Akrep tutku, Oğlak güven getirir. İkisi de bağlılığı ciddiye alır. Duygularını biraz daha açık gösterdiklerinde çok sağlam ve uzun soluklu bir ilişki kurarlar.",
+      "spark": "Ortak hedefler, uzun akşam yemekleri, belgeseller ve stratejik oyunlar.",
+      "watch": "İkisi de kırgınlığını içinde tutabilir. Kontrol isteği ikisinde de güçlü olduğu için çatışma çıkabilir.",
+      "tip": "Ayda bir kez 'bu ay seni ne yordu' diye sorun ve sözünü kesmeden dinleyin."
+    },
+    "en": {
+      "short": "Scorpio and Capricorn trust each other deeply; both are determined, and together they make a quiet but powerful team.",
+      "friendship": "When Capricorn goes through a hard time she tells no one, but Scorpio notices and takes her out to dinner without asking a thing. These two talk little and share a lot. Both are ambitious and both keep their word. Capricorn gives Scorpio's intense feelings solid ground. Scorpio encourages Capricorn to open up the feelings she shows no one. Over the years they become each other's most trusted adviser.",
+      "love": "In love, this pair is deep and loyal. Scorpio brings passion, Capricorn brings security. Both take commitment seriously. When they show their feelings a little more openly, they build something very solid and lasting.",
+      "spark": "Shared goals, long dinners, documentaries and strategy games.",
+      "watch": "Both can keep hurt inside. Since both like control, clashes can happen.",
+      "tip": "Once a month, ask what wore her out that month and listen without interrupting."
+    }
+  },
+  {
+    "a": "scorpio",
+    "b": "aquarius",
+    "score": 5,
+    "tr": {
+      "short": "Akrep duyguyla, Kova fikirle derinleşir; ikisi de kendine özgüdür ve birbirini merakla izler.",
+      "friendship": "Kova bir gece 'evrende yalnız mıyız' sorusunu açar, Akrep bu sohbeti sabaha kadar sürdürecek kişidir. Bu ikili birbirini zihinsel olarak çok çeker. Kova'nın sıra dışı bakışı Akrep'i şaşırtır, Akrep'in derin sezgileri de Kova'yı etkiler. İkisi de inatçıdır ve fikrinden kolay vazgeçmez. Kova'nın mesafeli tavrı Akrep'e soğuk gelebilir, Akrep'in yoğunluğu da Kova'ya fazla. Ama birbirlerine saygı duyduklarında çok ilginç bir dostluk çıkar.",
+      "love": "Aşkta Akrep yakınlık ve bağlılık, Kova özgürlük ve alan ister. Bu fark zorlayıcı olabilir ama ikisi de birbirine yeni bir dünya açar. Açık konuşmak bu ilişkinin anahtarıdır.",
+      "spark": "Bilim kurgu, uzay belgeselleri, gece yarısı tartışmaları ve gizemli konular.",
+      "watch": "İkisi de inatlaştığında kimse geri adım atmaz. Akrep yakınlık isterken Kova uzaklaşabilir.",
+      "tip": "Kova alana ihtiyaç duyduğunda bunu söylesin, Akrep de bunu kişisel almasın."
+    },
+    "en": {
+      "short": "Scorpio goes deep through feelings and Aquarius through ideas; both are one of a kind and watch each other with curiosity.",
+      "friendship": "One night Aquarius asks whether we are alone in the universe, and Scorpio is the one who keeps that talk going until morning. These two are drawn to each other's minds. Aquarius's unusual angle surprises Scorpio, and Scorpio's deep instincts impress Aquarius. Both are stubborn and do not let go of an opinion easily. Aquarius's detachment can feel cold to Scorpio, and Scorpio's intensity can feel like a lot to Aquarius. But with mutual respect, it is a fascinating friendship.",
+      "love": "In love, Scorpio wants closeness and commitment, Aquarius wants freedom and space. That gap can be challenging, yet each opens a new world for the other. Talking openly is the key.",
+      "spark": "Science fiction, space documentaries, midnight debates and mysteries.",
+      "watch": "When both dig in, nobody moves. Aquarius may pull away just as Scorpio wants closeness.",
+      "tip": "When Aquarius needs space, she says so, and Scorpio does not take it personally."
+    }
+  },
+  {
+    "a": "scorpio",
+    "b": "pisces",
+    "score": 9,
+    "tr": {
+      "short": "Akrep ile Balık su elementinin en derin uyumlarındandır; birbirlerini sözsüz anlar, sonuna kadar korurlar.",
+      "friendship": "Balık bir şey söylemeden önce Akrep onun yüzünden anlar. Bu iki arkadaşın arasında görünmez bir bağ vardır. Akrep, Balık'ı dünyanın sertliğinden koruyan bir kalkandır; Balık da Akrep'in kimseye göstermediği yumuşak yanını gören ve onu yargılamayan tek kişidir. Birlikte gece yarısı sahilde oturup saatlerce konuşabilir, aynı rüyayı gördüklerini iddia edip gülebilirler. Birbirlerinin sırlarını en güvenli yerde saklarlar.",
+      "love": "Aşkta bu ikili çok romantik ve derindir. Akrep tutkusuyla, Balık şefkatiyle sever. Birbirlerinin duygularını hemen sezerler. Akrep'in kıskançlığı ve Balık'ın belirsizliği dışında aralarında çok güçlü bir uyum vardır.",
+      "spark": "Deniz kenarı, müzik, gizemli filmler, rüya sohbetleri ve sanat.",
+      "watch": "Akrep'in yoğunluğu bazen Balık'ı bunaltabilir. Balık'ın kaçamak tavrı da Akrep'in güvenini sarsabilir.",
+      "tip": "Balık ne hissettiğini açıkça söylesin, Akrep de soru sormadan önce biraz beklesin."
+    },
+    "en": {
+      "short": "Scorpio and Pisces are one of the deepest water matches; they understand each other without words and protect each other to the end.",
+      "friendship": "Before Pisces says a word, Scorpio reads it on her face. There is an invisible thread between these two. Scorpio is the shield that protects Pisces from the harsh world; Pisces is the only one who sees Scorpio's hidden soft side and never judges it. They can sit on a beach at midnight talking for hours, or laugh about having dreamed the same dream. They keep each other's secrets in the safest place there is.",
+      "love": "In love, this pair is deeply romantic. Scorpio loves with passion, Pisces with tenderness. They sense each other's feelings instantly. Apart from Scorpio's jealousy and Pisces's vagueness, they are in very strong harmony.",
+      "spark": "The seaside, music, mysterious films, talking about dreams and art.",
+      "watch": "Scorpio's intensity can overwhelm Pisces. Pisces's evasiveness can shake Scorpio's trust.",
+      "tip": "Pisces says clearly what she feels, and Scorpio waits a moment before asking questions."
+    }
+  },
+  {
+    "a": "sagittarius",
+    "b": "sagittarius",
+    "score": 8,
+    "tr": {
+      "short": "İki Yay bir araya gelince bavul hazırdır; bu dostluk kahkaha, yol ve özgürlükle doludur.",
+      "friendship": "İki Yay arkadaş bir gece 'yarın sabah ilk otobüsle bir yere gidelim' der ve gerçekten giderler. Haritaya bakmadan bir kasabaya iner, orada tanıştıkları yaşlı bir teyzeden en iyi gözlemecinin yerini öğrenirler. İkisi de açık sözlü, ikisi de neşelidir. Birbirlerini kısıtlamazlar ve ayrı geçen aylardan sonra bile kaldıkları yerden devam ederler. Tek sorun, ikisinin de ayrıntıları unutmasıdır: biletler, şarj aletleri, dönüş tarihi.",
+      "love": "Aşkta iki Yay özgür ve eğlencelidir. Birlikte dünyayı gezer, yeni şeyler öğrenir ve çok gülerler. Duygusal derinlik zaman alabilir. Birbirlerine söz verdiklerinde o söze sadık kalmak ilişkiyi güçlendirir.",
+      "spark": "Geziler, kamp, yabancı diller, felsefe sohbetleri ve sokak yemekleri.",
+      "watch": "İkisi de düşünmeden konuşabilir ve ayrıntıları atlayabilir. Plansızlık bazen işleri zorlaştırır.",
+      "tip": "Her geziden önce birlikte beş maddelik bir kontrol listesi yapın."
+    },
+    "en": {
+      "short": "When two Sagittarians meet, the bags are already packed; this friendship is full of laughter, roads and freedom.",
+      "friendship": "Two Sagittarius friends say one night let's take the first bus somewhere tomorrow, and they actually do. They get off in a town without checking the map and learn from an old woman where to find the best flatbread. Both are frank and both are cheerful. They never hold each other back, and even after months apart they pick up where they left off. The only problem is that both forget the details: tickets, chargers, the return date.",
+      "love": "In love, two Sagittarians are free and fun. They travel the world, learn new things and laugh a lot. Emotional depth can take time. Keeping the promises they make each other makes the relationship stronger.",
+      "spark": "Travel, camping, foreign languages, big conversations and street food.",
+      "watch": "Both can speak without thinking and skip the details. Lack of planning can make things harder.",
+      "tip": "Before every trip, write a five-item checklist together."
+    }
+  },
+  {
+    "a": "sagittarius",
+    "b": "capricorn",
+    "score": 5,
+    "tr": {
+      "short": "Yay hayal eder, Oğlak inşa eder; birbirlerinin tarzını öğrendiklerinde çok şey başarırlar.",
+      "friendship": "Yay 'bir gün dünyayı gezeceğim' der, Oğlak ona bir tasarruf planı hazırlar. Yay bu plana güler ama iki yıl sonra uçağa binerken Oğlak'a teşekkür eder. Bu dostlukta Yay neşe ve cesaret, Oğlak sabır ve düzen getirir. Oğlak'ın kuru esprileri Yay'ı şaşırtıcı biçimde güldürür. Yay da Oğlak'ı masasından kaldırıp bir hafta sonu kaçamağına çıkaran tek kişidir. Farklı olsalar da birbirlerine çok şey öğretirler.",
+      "love": "Aşkta Yay özgürlük, Oğlak güven ister. Bu fark başta zorlayıcı olabilir. Yay biraz istikrar, Oğlak biraz macera kattığında birbirlerini büyüten bir ilişki kurarlar.",
+      "spark": "Uzun vadeli gezi planları, doğa yürüyüşleri ve birlikte yeni bir şey öğrenmek.",
+      "watch": "Yay'ın plansızlığı Oğlak'ı sinirlendirebilir. Oğlak'ın ciddiyeti de Yay'a sıkıcı gelebilir.",
+      "tip": "Hayali Yay kursun, takvimi Oğlak yapsın ve ikisi de buna uysun."
+    },
+    "en": {
+      "short": "Sagittarius dreams and Capricorn builds; once they learn each other's style, they achieve a lot.",
+      "friendship": "Sagittarius says she will travel the world one day, and Capricorn writes her a savings plan. Sagittarius laughs at it, but two years later she thanks Capricorn as she boards the plane. In this friendship Sagittarius brings cheer and courage, Capricorn brings patience and structure. Capricorn's dry humor makes Sagittarius laugh more than she expected. Sagittarius is the only one who can pull Capricorn away from her desk for a weekend getaway. Different as they are, they teach each other a lot.",
+      "love": "In love, Sagittarius wants freedom and Capricorn wants security. That can be challenging at first. When Sagittarius adds some stability and Capricorn adds some adventure, they help each other grow.",
+      "spark": "Long-term travel plans, nature hikes and learning something new together.",
+      "watch": "Sagittarius's lack of planning can annoy Capricorn. Capricorn's seriousness can bore Sagittarius.",
+      "tip": "Sagittarius dreams it up, Capricorn sets the schedule, and both stick to it."
+    }
+  },
+  {
+    "a": "sagittarius",
+    "b": "aquarius",
+    "score": 8,
+    "tr": {
+      "short": "Yay ile Kova özgür ruhlu iki dosttur; birlikte yeni fikirlerin ve yeni yerlerin peşine düşerler.",
+      "friendship": "Kova bir iklim yürüyüşü düzenler, Yay pankartı en önde taşır. Bu iki arkadaş dünyayı değiştirmeye meraklıdır. İkisi de bağımsızdır, birbirlerinin alanına karışmaz ve yeni şeyler denemeyi sever. Yay'ın neşesi Kova'yı rahatlatır, Kova'nın sıra dışı fikirleri de Yay'ı heyecanlandırır. Gece yarısı bir çatıda oturup yıldızları seyrederken hem çok saçma hem çok derin konuşmalar yapabilirler. Uzun süre ayrı kalsalar da dostlukları hiç değişmez.",
+      "love": "Aşkta bu ikili önce arkadaştır. Birbirlerine özgürlük tanır, birlikte gezer ve öğrenirler. Duygusal yakınlığı konuşmak ikisine de biraz zor gelebilir. Biraz açıldıklarında çok güçlü bir bağ kurarlar.",
+      "spark": "Gönüllülük, geziler, bilim ve felsefe, festivaller ve yıldız gözlemi.",
+      "watch": "İkisi de taahhütten kaçınabilir. Duygular konuşulmadan kalabilir.",
+      "tip": "Ortak bir hedef koyun ve birbirinize ondan ayda bir haber verin."
+    },
+    "en": {
+      "short": "Sagittarius and Aquarius are two free spirits; together they chase new ideas and new places.",
+      "friendship": "Aquarius organizes a climate march and Sagittarius carries the banner at the front. These two are eager to change the world. Both are independent, do not crowd each other and love trying new things. Sagittarius's cheer relaxes Aquarius, and Aquarius's unusual ideas excite Sagittarius. Sitting on a rooftop at midnight watching stars, they can have conversations that are both very silly and very deep. Even after long stretches apart, their friendship never changes.",
+      "love": "In love, they are friends first. They give each other freedom, travel and learn together. Talking about emotional closeness can feel a bit hard for both. When they open up a little, the bond is very strong.",
+      "spark": "Volunteering, travel, science and philosophy, festivals and stargazing.",
+      "watch": "Both can avoid commitment. Feelings may go unspoken.",
+      "tip": "Set a shared goal and check in with each other about it once a month."
+    }
+  },
+  {
+    "a": "sagittarius",
+    "b": "pisces",
+    "score": 6,
+    "tr": {
+      "short": "Yay ile Balık'ın ikisi de hayalperesttir; biri yola, öbürü iç dünyaya bakar ve birbirlerine ilham olurlar.",
+      "friendship": "Yay bir gezi fotoğrafını paylaşır, Balık o fotoğraf için küçük bir şiir yazar. Bu ikili birlikte çok yaratıcıdır. Yay, Balık'ı evden çıkarıp dünyayı göstermeye can atar. Balık da Yay'a durup bir anın tadını çıkarmayı, bir şarkıyı gerçekten dinlemeyi öğretir. İkisi de cömert ve iyi kalplidir. Yay'ın patavatsız bir şakası Balık'ı kırabilir, ama Yay bunu fark ettiğinde hemen gönlünü alır.",
+      "love": "Aşkta bu ikili romantik ve hayalperesttir. Birlikte gezer, birlikte hayal kurarlar. Yay'ın özgürlük isteği ile Balık'ın yakınlık ihtiyacı dengelendiğinde ilişki çok tatlı olur.",
+      "spark": "Sanat, müzik, geziler, deniz kenarı ve uzun hayal sohbetleri.",
+      "watch": "Yay'ın açık sözlülüğü Balık'ı incitebilir. İkisi de dağınık olduğu için planlar havada kalabilir.",
+      "tip": "Yay şaka yaparken Balık'ın yüzüne baksın; Balık da kırıldığında bunu hemen söylesin."
+    },
+    "en": {
+      "short": "Sagittarius and Pisces are both dreamers; one looks to the road, the other inward, and they inspire each other.",
+      "friendship": "Sagittarius posts a travel photo, and Pisces writes a little poem for it. Together they are very creative. Sagittarius can't wait to get Pisces out of the house and show her the world. Pisces teaches Sagittarius to stop and savor a moment, to really listen to a song. Both are generous and kind-hearted. A careless joke from Sagittarius can hurt Pisces, but once Sagittarius notices, she makes it right straight away.",
+      "love": "In love, this pair is romantic and dreamy. They travel and dream together. When Sagittarius's need for freedom and Pisces's need for closeness are in balance, it is very sweet.",
+      "spark": "Art, music, travel, the seaside and long daydreaming talks.",
+      "watch": "Sagittarius's bluntness can hurt Pisces. Both are scattered, so plans can hang in the air.",
+      "tip": "Sagittarius watches Pisces's face while joking, and Pisces says right away if she is hurt."
+    }
+  },
+  {
+    "a": "capricorn",
+    "b": "capricorn",
+    "score": 7,
+    "tr": {
+      "short": "İki Oğlak birbirine çok güvenir; bu dostluk sessiz, sağlam ve kuru esprilerle doludur.",
+      "friendship": "İki Oğlak arkadaş aynı kafede yan yana dizüstü bilgisayarlarıyla çalışır, saatlerce tek kelime etmeden. Sonra biri bir şey söyler ve ikisi de gülmekten kırılır. Birbirlerinin hedeflerini bilir ve destekler. Biri zor bir dönemden geçtiğinde öbürü ona bir çözüm planı sunar, ardından da en sevdiği tatlıyı ısmarlar. Tek sorun, ikisinin de fazla çalışıp dinlenmeyi unutmasıdır. Birbirlerine 'bugün yeter' diyebilmeleri çok değerlidir.",
+      "love": "Aşkta iki Oğlak güvenli ve kararlıdır. Birlikte gelecek planları yapmayı severler. Romantizmleri sakin ama derindir. Duygularını biraz daha açık gösterdiklerinde ilişki daha sıcak olur.",
+      "spark": "Ortak hedefler, kariyer sohbetleri, doğa yürüyüşleri ve sessiz kahve molaları.",
+      "watch": "İkisi de fazla ciddi olabilir ve eğlenceyi erteleyebilir. Duygular konuşulmadan kalabilir.",
+      "tip": "Ayda bir gün tamamen plansız geçirin ve o gün hiçbir hedef koymayın."
+    },
+    "en": {
+      "short": "Two Capricorns trust each other completely; this friendship is quiet, solid and full of dry humor.",
+      "friendship": "Two Capricorn friends work side by side on their laptops in the same cafe without a word for hours. Then one says something and both crack up. They know each other's goals and back them. When one goes through a hard time, the other offers a plan to fix it and then buys her favorite dessert. The only catch is that both overwork and forget to rest. Being able to tell each other that's enough for today is worth a lot.",
+      "love": "In love, two Capricorns are secure and steady. They love making plans for the future together. Their romance is quiet but deep. When they show feelings a little more openly, things grow warmer.",
+      "spark": "Shared goals, career talks, nature walks and quiet coffee breaks.",
+      "watch": "Both can be too serious and put off fun. Feelings can go unspoken.",
+      "tip": "Once a month, spend a completely unplanned day and set no goals for it."
+    }
+  },
+  {
+    "a": "capricorn",
+    "b": "aquarius",
+    "score": 6,
+    "tr": {
+      "short": "Oğlak geleneği, Kova geleceği temsil eder; birlikte hem sağlam hem yenilikçi işler çıkarırlar.",
+      "friendship": "Kova bir uygulama fikri ortaya atar, Oğlak onun iş planını yazar. Bu ikili birlikte çok yaratıcı ve verimli olur. Oğlak, Kova'nın uçuk fikirlerine gerçekçi bir yol çizer; Kova da Oğlak'a kuralların dışına çıkmanın bazen işe yaradığını gösterir. İkisi de bağımsızdır ve duygularını kolay açmaz, bu yüzden birbirlerini rahat bırakırlar. Ortak bir projede çalışırken aralarında derin bir saygı oluşur.",
+      "love": "Aşkta Oğlak güven ve süreklilik, Kova özgürlük ve sürpriz ister. İkisi de mesafeli olabilir. Birbirlerine biraz sıcaklık gösterdiklerinde beklenmedik derecede sağlam bir ilişki kurarlar.",
+      "spark": "Ortak projeler, girişim fikirleri, teknoloji ve bilim.",
+      "watch": "Oğlak'ın kuralları Kova'yı daraltabilir. Kova'nın plansızlığı da Oğlak'ı huzursuz edebilir.",
+      "tip": "Kova fikri getirsin, Oğlak ona bir tarih koysun, ikisi de o tarihe uysun."
+    },
+    "en": {
+      "short": "Capricorn stands for tradition and Aquarius for the future; together they make things that are both solid and new.",
+      "friendship": "Aquarius pitches an app idea and Capricorn writes the business plan. Together they are very creative and productive. Capricorn draws a realistic path for Aquarius's wild ideas, and Aquarius shows Capricorn that breaking the rules sometimes works. Both are independent and slow to open up, so they give each other plenty of room. Working on a shared project, they build deep respect for each other.",
+      "love": "In love, Capricorn wants trust and steadiness, Aquarius wants freedom and surprises. Both can be reserved. When they show each other a little warmth, they build a surprisingly solid relationship.",
+      "spark": "Shared projects, startup ideas, technology and science.",
+      "watch": "Capricorn's rules can feel tight to Aquarius. Aquarius's lack of planning can unsettle Capricorn.",
+      "tip": "Aquarius brings the idea, Capricorn gives it a date, and both stick to that date."
+    }
+  },
+  {
+    "a": "capricorn",
+    "b": "pisces",
+    "score": 8,
+    "tr": {
+      "short": "Oğlak sağlam bir zemin, Balık ise hayal gücü getirir; birbirlerine çok iyi gelen bir ikilidir.",
+      "friendship": "Balık bir çizim kitabı yapmayı hayal eder, Oğlak ona bir yayınevi listesi ve bir takvim hazırlar. Balık da Oğlak'ın stresli bir haftasında ona bir çalma listesi ve el yazısıyla bir not bırakır. Bu dostlukta Oğlak, Balık'ın hayallerini gerçeğe dönüştürmesine yardım eder. Balık da Oğlak'ın içindeki yumuşak tarafı ortaya çıkarır. İkisi de sadık ve özenlidir. Sessiz ama birbirine çok bağlı bir dostluktur.",
+      "love": "Aşkta Oğlak güven, Balık şefkat sunar. Oğlak, Balık'ı korur; Balık da Oğlak'a duygularını göstermenin güzelliğini öğretir. Birbirlerinin farklı dillerini öğrendiklerinde çok huzurlu bir ilişki kurarlar.",
+      "spark": "Sanat projeleri, müzik, sakin akşamlar ve birlikte bir hayali gerçekleştirmek.",
+      "watch": "Oğlak'ın pratikliği Balık'a soğuk gelebilir. Balık'ın belirsizliği de Oğlak'ı huzursuz edebilir.",
+      "tip": "Oğlak bir öneri vermeden önce Balık'ın hayalini sonuna kadar dinlesin."
+    },
+    "en": {
+      "short": "Capricorn brings solid ground and Pisces brings imagination; this pair is very good for each other.",
+      "friendship": "Pisces dreams of making an illustrated book, and Capricorn gives her a list of publishers and a timeline. In Capricorn's stressful week, Pisces leaves her a playlist and a handwritten note. In this friendship Capricorn helps Pisces turn dreams into reality. Pisces brings out the soft side inside Capricorn. Both are loyal and thoughtful. It is a quiet friendship, but a very close one.",
+      "love": "In love, Capricorn offers security and Pisces offers tenderness. Capricorn protects Pisces; Pisces teaches Capricorn the beauty of showing feelings. Once they learn each other's language, the relationship is very peaceful.",
+      "spark": "Art projects, music, quiet evenings and making a dream come true together.",
+      "watch": "Capricorn's practicality can feel cold to Pisces. Pisces's vagueness can unsettle Capricorn.",
+      "tip": "Before offering advice, Capricorn hears out Pisces's dream to the end."
+    }
+  },
+  {
+    "a": "aquarius",
+    "b": "aquarius",
+    "score": 7,
+    "tr": {
+      "short": "İki Kova birlikte sıra dışı ve özgür bir ikili olur; bu dostlukta tuhaf fikirler en çok sevilen şeydir.",
+      "friendship": "İki Kova arkadaş bir hafta sonunu eski bir radyoyu söküp yeniden takmaya çalışarak geçirebilir ve bunu harika bir gün olarak anlatır. İkisi de meraklıdır, ikisi de bağımsızdır. Birbirlerine asla 'normal ol' demezler. Birlikte gönüllü projelere katılır, garip belgeseller izler, saatlerce gelecek hakkında konuşurlar. Duygusal konular ikisine de biraz zor gelir, ama birbirlerine olan sadakatleri sessiz ve sağlamdır.",
+      "love": "Aşkta iki Kova önce arkadaştır. Birbirlerine çok alan tanır, birbirlerini şaşırtmayı severler. Duygularını konuşmayı ertelediklerinde mesafe oluşabilir. Biraz açıldıklarında çok özgün bir ilişki kurarlar.",
+      "spark": "Bilim, teknoloji, gönüllülük, garip hobiler ve gelecek hakkında sohbetler.",
+      "watch": "İkisi de duygularını konuşmaktan kaçabilir. Fazla bağımsızlık bazen uzaklık gibi hissedilebilir.",
+      "tip": "Arada bir fikir değil, his konuşun: 'bugün nasıl hissediyorsun' ile başlayın."
+    },
+    "en": {
+      "short": "Two Aquarians make an unusual, free-spirited pair; in this friendship, odd ideas are the favorite thing.",
+      "friendship": "Two Aquarius friends can spend a weekend taking apart an old radio and putting it back together, then describe it as a perfect day. Both are curious and both are independent. They never tell each other to act normal. They join volunteer projects, watch strange documentaries and talk about the future for hours. Emotional topics are a bit hard for both, but their loyalty is quiet and solid.",
+      "love": "In love, two Aquarians are friends first. They give each other lots of room and love surprising each other. When they put off talking about feelings, distance can grow. When they open up a little, it is a truly original relationship.",
+      "spark": "Science, technology, volunteering, odd hobbies and talks about the future.",
+      "watch": "Both may avoid talking about feelings. Too much independence can start to feel like distance.",
+      "tip": "Every so often, talk about feelings instead of ideas; start by asking how she feels today."
+    }
+  },
+  {
+    "a": "aquarius",
+    "b": "pisces",
+    "score": 6,
+    "tr": {
+      "short": "Kova fikirleriyle, Balık hayalleriyle dünyayı daha iyi bir yer yapmak ister; birlikte çok ilham vericidirler.",
+      "friendship": "Kova bir hayvan barınağı için bağış kampanyası başlatır, Balık kampanyanın afişini çizer. Bu ikili ortak bir iyilik etrafında çok güzel buluşur. Kova, Balık'a mantığın ve planın gücünü gösterir; Balık da Kova'ya duyguların da bir yol gösterici olduğunu öğretir. İkisi de farklı olanı sever ve kimseyi yargılamaz. Kova'nın mesafeli anları Balık'ı kırabilir, ama Kova'nın iyi niyeti zamanla kendini belli eder.",
+      "love": "Aşkta Kova bağımsızlık, Balık yakınlık ister. Bu fark başta zorlayıcı olabilir. Kova biraz sıcaklık, Balık biraz netlik kattığında birbirlerine çok ilham veren bir ilişki kurarlar.",
+      "spark": "Gönüllülük, sanat, bilim kurgu filmleri ve dünyayı değiştirme hayalleri.",
+      "watch": "Kova'nın soğuk görünmesi Balık'ı incitebilir. Balık'ın duygusallığı da Kova'yı şaşırtabilir.",
+      "tip": "Kova bir fikri tartışmadan önce Balık'a nasıl hissettiğini sorsun."
+    },
+    "en": {
+      "short": "Aquarius with her ideas and Pisces with her dreams both want a kinder world; together they are very inspiring.",
+      "friendship": "Aquarius launches a fundraiser for an animal shelter, and Pisces draws the poster. These two meet beautifully around a good cause. Aquarius shows Pisces the power of logic and planning; Pisces teaches Aquarius that feelings can be a guide too. Both love what is different and judge no one. Aquarius's distant moments can hurt Pisces, but Aquarius's good heart shows itself in time.",
+      "love": "In love, Aquarius wants independence and Pisces wants closeness. That can be tricky at first. When Aquarius adds some warmth and Pisces adds some clarity, they inspire each other a great deal.",
+      "spark": "Volunteering, art, science fiction films and dreams of changing the world.",
+      "watch": "Aquarius seeming cold can hurt Pisces. Pisces's emotions can catch Aquarius off guard.",
+      "tip": "Before debating an idea, Aquarius asks Pisces how she feels."
+    }
+  },
+  {
+    "a": "pisces",
+    "b": "pisces",
+    "score": 7,
+    "tr": {
+      "short": "İki Balık birbirini en iyi anlayan ikilidir; bu dostluk müzik, hayal ve sonsuz bir şefkatle doludur.",
+      "friendship": "İki Balık arkadaş aynı şarkıyı tekrar tekrar dinleyip ağlayabilir, sonra aynı şarkıyla dans edip gülebilir. Birbirlerinin duygularını anında sezerler. Biri kötü bir gün geçirdiğinde öbürü bir şey sormadan çay demler ve yanına oturur. Birlikte resim yapar, şiir yazar, saatlerce hayal kurarlar. Tek sorun, ikisinin de pratik işleri unutmasıdır: faturalar, randevular, buluşma saatleri. Ama birbirlerine olan sevgileri her şeyi telafi eder.",
+      "love": "Aşkta iki Balık çok romantiktir. Birbirlerini sözsüz anlar, birlikte hayal kurarlar. İkisi de hassas olduğu için zor günlerde sırayla birbirlerine güç olmayı öğrenirler.",
+      "spark": "Müzik, resim, şiir, deniz kenarı ve romantik filmler.",
+      "watch": "İkisi de aynı anda hüzünlendiğinde birbirlerini daha da aşağı çekebilir. Pratik işler ihmal edilebilir.",
+      "tip": "Ortak bir hatırlatma uygulaması kullanın ve önemli tarihleri oraya yazın."
+    },
+    "en": {
+      "short": "Two Pisces understand each other best of all; this friendship is full of music, dreams and endless tenderness.",
+      "friendship": "Two Pisces friends can play the same song on repeat and cry, then dance to it and laugh. They sense each other's feelings instantly. When one has a bad day, the other brews tea and sits beside her without asking. They paint, write poems and daydream together for hours. The only problem is that both forget practical things: bills, appointments, what time they agreed to meet. But their love for each other makes up for all of it.",
+      "love": "In love, two Pisces are deeply romantic. They understand each other without words and dream together. Since both are sensitive, they learn to be a little stronger for each other on hard days.",
+      "spark": "Music, painting, poetry, the seaside and romantic films.",
+      "watch": "When both feel low at once, they can pull each other further down. Practical things can slip.",
+      "tip": "Use a shared reminder app and put the important dates in it."
+    }
+  }
+]

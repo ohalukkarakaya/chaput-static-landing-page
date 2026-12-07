@@ -1,0 +1,1436 @@
+[
+  {
+    "id": "someone-dying",
+    "cat": "events",
+    "related": [
+      "own-death",
+      "attending-funeral",
+      "crying",
+      "being-born-again"
+    ],
+    "tr": {
+      "name": "Birinin ölmesi",
+      "title": "Rüyada birinin öldüğünü görmek",
+      "short": "Rüyada birinin öldüğünü görmek, eski tabirlerde o kişiye uzun ömre yorulur; çoğu zaman da onunla ilişkinde bir dönemin değiştiğini anlatır.",
+      "meaning": [
+        "Sevdiğin birinin öldüğünü görmek insanı çok korkutur, ama rüya tabirlerinde ölüm neredeyse hiçbir zaman gerçek bir ölüm olarak okunmaz. Eski kitaplarda rüyada ölen kişinin ömrünün uzayacağı, sağlığının yerinde olacağı söylenir. Ölüm burada bir sonu değil, bir değişimi anlatır.",
+        "Bu rüya genelde o kişiyle ilişkinin değiştiği dönemlerde gelir: biri taşınır, bir arkadaş uzaklaşır ya da bir büyüğün yaşlandığını fark edersin. Kaybetme korkusu, sevginin öbür yüzüdür. Uyandığında o kişiyi aramak ya da yanına gitmek, içindeki o ağırlığı en güzel şekilde hafifletir."
+      ],
+      "variants": [
+        [
+          "Rüyada annenin öldüğünü görmek",
+          "Annenin ölmesi, ona olan bağlılığını ve onu kaybetme korkunu anlatır. Eski tabirlerde annenin uzun ömrüne yorulur."
+        ],
+        [
+          "Rüyada babanın öldüğünü görmek",
+          "Babanın öldüğünü görmek, hayatında daha bağımsız kararlar alacağın bir döneme girdiğine işaret eder. Ona uzun ömür olarak okunur."
+        ],
+        [
+          "Rüyada arkadaşının ölmesi",
+          "Bir arkadaşının ölmesi, aranızdaki ilişkinin değiştiğini ya da bir süre uzak kalacağınızı anlatır."
+        ],
+        [
+          "Rüyada ölen birinin dirildiğini görmek",
+          "Ölen birinin geri gelmesi, bitti sandığın bir konunun yeniden canlanacağına ve sevindirici bir habere yorulur."
+        ],
+        [
+          "Rüyada tanımadığın birinin ölmesi",
+          "Yabancı birinin ölmesi, hayatındaki eski bir alışkanlığın ya da düşüncenin sona ermesine işaret eder."
+        ]
+      ],
+      "good": "Korkutucu görünse de kötüye yorulmaz. Uzun ömür ve değişim olarak okunur.",
+      "match": [
+        "öldü",
+        "ölmüştü",
+        "ölüyordu",
+        "öldüğünü gördüm",
+        "vefat etti",
+        "hayatını kaybetti",
+        "ölmesi",
+        "ölmüş"
+      ]
+    },
+    "en": {
+      "name": "Someone dying",
+      "title": "Dreaming of someone dying",
+      "short": "Dreaming that someone dies is traditionally read as long life for that person, and often as a change in your relationship with them.",
+      "meaning": [
+        "Seeing someone you love die in a dream is frightening, but dream books almost never read death literally. Old readings say the person who dies in your dream will live long and stay healthy. Death here stands for change, not for an ending.",
+        "This dream tends to come when something about the relationship is shifting: someone moves away, a friend drifts, or you notice an older relative getting older. The fear of losing someone is the other side of loving them. Calling or visiting them when you wake is the kindest way to ease that heavy feeling."
+      ],
+      "variants": [
+        [
+          "Your mother dying",
+          "Losing your mum in a dream reflects how attached you are and how much you fear losing her. It's read as long life for her."
+        ],
+        [
+          "Your father dying",
+          "Your dad dying points to a stage where you'll make more of your own decisions. Traditionally it means long life for him."
+        ],
+        [
+          "A friend dying",
+          "A friend's death suggests your friendship is changing, or you'll be apart for a while."
+        ],
+        [
+          "Someone dead coming back to life",
+          "Someone returning to life means something you thought was over will come back, along with good news."
+        ],
+        [
+          "A stranger dying",
+          "A stranger's death points to an old habit or way of thinking coming to an end."
+        ]
+      ],
+      "good": "Frightening but not a bad sign. It's read as long life and change.",
+      "match": [
+        "died",
+        "dying",
+        "dead",
+        "death of",
+        "passed away",
+        "was dead",
+        "someone died"
+      ]
+    }
+  },
+  {
+    "id": "own-death",
+    "cat": "events",
+    "related": [
+      "someone-dying",
+      "being-born-again",
+      "attending-funeral",
+      "falling-from-height"
+    ],
+    "tr": {
+      "name": "Kendi ölümün",
+      "title": "Rüyada kendi ölümünü görmek",
+      "short": "Rüyada kendi ölümünü görmek, hayatında bir dönemin kapanıp yenisinin başlamasına ve eski tabirlerde uzun bir ömre yorulur.",
+      "meaning": [
+        "Kendini ölmüş görmek çok ürkütücü bir rüya olabilir, ama tabirlerde en çok değişime yorulan rüyalardandır. Eski kitaplarda rüyada ölen kişinin ömrünün uzayacağı, bir sıkıntıdan kurtulacağı söylenir. Kendi cenazeni dışarıdan izlemek ise hayatına yeni bir gözle bakmaya başladığın şeklinde okunur.",
+        "Okul bitirmek, taşınmak, bir ilişkiyi bırakmak ya da kendinde bir şeyi değiştirmeye karar vermek gibi büyük geçişlerde bu rüya sık görülür. Eski halinle vedalaşıyorsun ve bu biraz hüzünlü ama sağlıklı bir şeydir. Rüyadan sonra kendine yeni dönemde ne istediğini sormak iyi gelir."
+      ],
+      "variants": [
+        [
+          "Rüyada öldüğünü ve sonra uyandığını görmek",
+          "Ölüp yeniden gözünü açmak, yeni bir başlangıca ve tazelenmeye yorulur."
+        ],
+        [
+          "Rüyada kendi cenazeni izlemek",
+          "Kendi cenazeni izlemek, çevrendekilerin seni ne kadar sevdiğini fark etmeye ve kendine dışarıdan bakmaya işaret eder."
+        ],
+        [
+          "Rüyada öldüğünü bilmek ama korkmamak",
+          "Ölümünü sakince karşılamak, bir değişime hazır olduğunu gösterir. Çok iyiye yorulur."
+        ],
+        [
+          "Rüyada kaza sonucu ölmek",
+          "Bir kazada ölmek, hayatındaki hızlı bir değişiklikten tedirgin olduğunu anlatır. Gerçek bir tehlikeye işaret etmez."
+        ]
+      ],
+      "good": "Kötüye yorulmaz. Yenilenme, bir sıkıntının bitmesi ve uzun ömür olarak okunur.",
+      "match": [
+        "öldüm",
+        "ölüyordum",
+        "ölmüşüm",
+        "kendi ölümüm",
+        "öldüğümü gördüm",
+        "ben ölmüştüm",
+        "kendi cenazem"
+      ]
+    },
+    "en": {
+      "name": "Your own death",
+      "title": "Dreaming of your own death",
+      "short": "Dreaming of your own death points to one chapter closing and another beginning, and old readings see it as long life.",
+      "meaning": [
+        "Seeing yourself dead can be one of the scariest dreams, yet dream books read it mostly as change. Old readings say the dreamer who dies will live long and be freed from a worry. Watching your own funeral from the outside is read as starting to see your life with fresh eyes.",
+        "It's common around big transitions: finishing school, moving, leaving a relationship or deciding to change something about yourself. You're saying goodbye to an older version of you, which is a little sad and also healthy. Asking yourself what you want from the new chapter is a good follow-up."
+      ],
+      "variants": [
+        [
+          "Dying and then waking up in the dream",
+          "Dying and opening your eyes again is read as a fresh start."
+        ],
+        [
+          "Watching your own funeral",
+          "Watching your funeral points to realising how loved you are and seeing yourself from the outside."
+        ],
+        [
+          "Knowing you're dead but not being afraid",
+          "Facing death calmly shows you're ready for a change. A very good sign."
+        ],
+        [
+          "Dying in an accident",
+          "An accidental death reflects unease about a fast change in your life, not real danger."
+        ]
+      ],
+      "good": "Not a bad sign. It's read as renewal, relief and long life.",
+      "match": [
+        "i died",
+        "i was dead",
+        "my own death",
+        "my funeral",
+        "i was dying",
+        "dreamt i died"
+      ]
+    }
+  },
+  {
+    "id": "attending-funeral",
+    "cat": "events",
+    "related": [
+      "someone-dying",
+      "own-death",
+      "crying",
+      "reunion"
+    ],
+    "tr": {
+      "name": "Cenazeye gitmek",
+      "title": "Rüyada cenazeye gitmek",
+      "short": "Rüyada cenazeye katılmak, bir dönemi geride bırakmaya, eski bir derdin kapanmasına ve tabirlerde çoğu zaman bir sevince yorulur.",
+      "meaning": [
+        "Cenaze rüyası ilk bakışta hüzünlüdür, ama eski tabirlerde sıkça tersine okunur. Cenazeye katılmak, kalabalık bir toplanmaya, uzak akrabalarla görüşmeye ve bitmek bilmeyen bir konunun nihayet kapanmasına yorulur. Bazı kitaplarda cenaze, yakında katılacağın bir düğünün ya da kutlamanın habercisi sayılır.",
+        "Hayatında bir şeyle vedalaşıyor olabilirsin: bir okul, bir ev, bir arkadaşlık ya da eski bir alışkanlık. Rüya, bu vedaya biraz yas tutmanın normal olduğunu söylüyor. Cenazede ağladıysan içindeki bir hüzün akıp gidiyor, sakinsen o değişimi zaten kabullenmişsin demektir."
+      ],
+      "variants": [
+        [
+          "Rüyada tanımadığın birinin cenazesi",
+          "Tanımadığın birinin cenazesi, hayatındaki önemsiz ama yorucu bir konunun kapanacağına yorulur."
+        ],
+        [
+          "Rüyada cenazede ağlamak",
+          "Cenazede ağlamak, tersine sevinç gözyaşına ve rahatlamaya işaret eder."
+        ],
+        [
+          "Rüyada yaşayan birinin cenazesi",
+          "Hâlâ hayatta olan birinin cenazesini görmek, o kişiyle ilişkinde bir dönemin değiştiğini anlatır. Ona uzun ömür olarak okunur."
+        ],
+        [
+          "Rüyada cenazede gülmek",
+          "Cenazede gülmek, bir sıkıntının beklediğinden çabuk biteceğine yorulur."
+        ]
+      ],
+      "good": "Kötüye yorulmaz. Bir dönemin kapanması ve çoğu zaman yaklaşan bir sevinç olarak okunur.",
+      "match": [
+        "cenaze",
+        "cenazeye gittim",
+        "cenazedeydim",
+        "cenaze töreni",
+        "taziye",
+        "mezarlıkta cenaze",
+        "cenazesine"
+      ]
+    },
+    "en": {
+      "name": "Funeral",
+      "title": "Dreaming of going to a funeral",
+      "short": "Going to a funeral in a dream points to leaving a chapter behind, closing an old worry and, in many old readings, a happy event ahead.",
+      "meaning": [
+        "A funeral dream feels sad at first, but old dream books often read it in reverse. Attending one is linked with a big gathering, seeing distant relatives and a long-running matter finally closing. Some say a funeral in a dream announces a wedding or celebration you'll soon attend.",
+        "You may be saying goodbye to something: a school, a home, a friendship or an old habit. The dream suggests it's fine to grieve that a little. If you cried at the funeral, a sadness is flowing out of you; if you were calm, you've already accepted the change."
+      ],
+      "variants": [
+        [
+          "A stranger's funeral",
+          "A stranger's funeral means a small but tiring issue will close."
+        ],
+        [
+          "Crying at a funeral",
+          "Crying at a funeral is read in reverse as tears of joy and relief."
+        ],
+        [
+          "The funeral of someone still alive",
+          "A living person's funeral shows your relationship with them is changing. It's read as long life for them."
+        ],
+        [
+          "Laughing at a funeral",
+          "Laughing at a funeral means a worry will end sooner than you expect."
+        ]
+      ],
+      "good": "Not a bad sign. It's about closing a chapter, often with joy ahead.",
+      "match": [
+        "funeral",
+        "funerals",
+        "attending a funeral",
+        "went to a funeral",
+        "burial",
+        "memorial service",
+        "condolences"
+      ]
+    }
+  },
+  {
+    "id": "being-born-again",
+    "cat": "events",
+    "related": [
+      "own-death",
+      "someone-dying",
+      "moving-house",
+      "taking-a-shower"
+    ],
+    "tr": {
+      "name": "Yeniden doğmak",
+      "title": "Rüyada yeniden doğmak",
+      "short": "Rüyada yeniden doğmak ya da kendini bebek olarak görmek, temiz bir sayfa açmaya ve hayatında taze bir başlangıca yorulur.",
+      "meaning": [
+        "Kendini yeniden doğarken, bebek olarak ya da bambaşka bir hayatta görmek, tabirlerde en umut veren rüyalardandır. Eski kitaplarda yeniden doğmak, bir sıkıntının tamamen geride kalmasına, sağlığın ve neşenin yerine gelmesine yorulur. Etrafındakilerin seni sevinçle karşılaması, yeni dönemde destek göreceğin şeklinde okunur.",
+        "Zor bir dönemi yeni atlattıysan ya da kendinde bir şeyi değiştirmeye karar verdiysen bu rüya o kararın içine sinmiş halidir. Yeni bir saç, yeni bir okul ya da yeni bir arkadaş çevresi gibi küçük değişimler de bu hissi uyandırabilir. Kendine sabırla ve şefkatle davranman için iyi bir zaman."
+      ],
+      "variants": [
+        [
+          "Rüyada kendini bebek olarak görmek",
+          "Kendini bebek görmek, biraz ilgiye ve şefkate ihtiyaç duyduğunu anlatır. Yenilenmeye de yorulur."
+        ],
+        [
+          "Rüyada başka biri olarak doğmak",
+          "Başka bir kişi olarak doğmak, kendinde denemek istediğin yeni bir yanın olduğunu gösterir."
+        ],
+        [
+          "Rüyada ölüp yeniden doğmak",
+          "Ölüp tekrar doğmak, bir dönemin tamamen kapanıp yenisinin başlayacağına işaret eder. Çok iyiye yorulur."
+        ],
+        [
+          "Rüyada başka bir ülkede doğmak",
+          "Bambaşka bir yerde doğmak, farklı bir hayatı merak ettiğine ve ufkunu genişletmek istediğine yorulur."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Yeni başlangıç, tazelenme ve umut olarak okunur.",
+      "match": [
+        "yeniden doğmak",
+        "yeniden doğdum",
+        "tekrar doğdum",
+        "yeniden doğuyordum",
+        "bebek olmuşum",
+        "yeni bir hayata başladım"
+      ]
+    },
+    "en": {
+      "name": "Being born again",
+      "title": "Dreaming of being reborn",
+      "short": "Being reborn, or seeing yourself as a baby, points to a clean slate and a fresh start in your life.",
+      "meaning": [
+        "Seeing yourself being born, as a newborn or in a completely different life is one of the most hopeful dreams. Old readings say rebirth means a hardship is fully behind you and health and good spirits return. People welcoming you happily means you'll have support in your new phase.",
+        "If you've just come through a hard time or decided to change something about yourself, this dream shows that decision settling in. Smaller changes, like a new haircut, a new school or a new circle of friends, can spark it too. It's a good time to be patient and kind with yourself."
+      ],
+      "variants": [
+        [
+          "Seeing yourself as a baby",
+          "Being a baby shows you need a bit of care and tenderness. It's also read as renewal."
+        ],
+        [
+          "Being born as someone else",
+          "Being born as another person shows there's a new side of you that you want to try out."
+        ],
+        [
+          "Dying and being reborn",
+          "Dying and being born again means one chapter fully closes and a new one opens. A very good sign."
+        ],
+        [
+          "Being born in another country",
+          "Being born somewhere far away means you're curious about a different life and want wider horizons."
+        ]
+      ],
+      "good": "A very good sign of new beginnings, renewal and hope.",
+      "match": [
+        "reborn",
+        "born again",
+        "rebirth",
+        "i was a baby again",
+        "new life",
+        "being born"
+      ]
+    }
+  },
+  {
+    "id": "drowning",
+    "cat": "events",
+    "related": [
+      "swimming",
+      "being-saved",
+      "saving-someone",
+      "falling"
+    ],
+    "tr": {
+      "name": "Boğulmak",
+      "title": "Rüyada suda boğulmak",
+      "short": "Rüyada suda boğulmak, duygularının ya da sorumluluklarının sana fazla geldiğini anlatır; kurtulmak ise bu yükten çıkacağına yorulur.",
+      "meaning": [
+        "Suyun altında nefes alamamak, rüyalar içinde en sıkıntılı hissettirenlerdendir. Eski tabirlerde su bolluk ve duygudur; suda boğulmak da bir işin ya da bir duygunun içine fazla dalmak olarak yorumlanır. Boğulmak üzereyken kurtulmak ise çok iyiye yorulur ve bir dertten ferahlığa çıkmak sayılır.",
+        "Ders, iş, aile ya da bir ilişki yüzünden başını kaldıramadığın bir dönemde olabilirsin. Rüya, biraz nefes almaya ihtiyacın olduğunu söylüyor. Yükünü biriyle paylaşmak ya da birkaç işi ertelemek, gerçek hayatta yüzeye çıkmanın en kolay yoludur."
+      ],
+      "variants": [
+        [
+          "Rüyada denizde boğulmak",
+          "Denizde boğulmak, büyük ve kontrol edemediğin bir konunun seni yorduğunu anlatır. Kıyıya çıkmak rahatlamaya işaret eder."
+        ],
+        [
+          "Rüyada boğulurken kurtarılmak",
+          "Boğulurken birinin seni çekip çıkarması, zor anında yanında olacak birine yorulur."
+        ],
+        [
+          "Rüyada birinin boğulduğunu görmek",
+          "Birinin boğulduğunu görmek, o kişinin yardıma ihtiyacı olabileceğini düşündürür."
+        ],
+        [
+          "Rüyada suyun altında nefes alabilmek",
+          "Suyun altında rahatça nefes almak, zor bir duruma uyum sağlayacağına ve sandığından güçlü olduğuna işaret eder."
+        ]
+      ],
+      "good": "Korkutucudur ama kurtulmak iyiye yorulur. Genelde bir yükün fazla geldiği dönemleri anlatır.",
+      "match": [
+        "boğulmak",
+        "boğuluyordum",
+        "boğuldum",
+        "boğuluyor",
+        "nefes alamıyordum",
+        "suyun altında kaldım",
+        "batıyordum"
+      ]
+    },
+    "en": {
+      "name": "Drowning",
+      "title": "Dreaming of drowning",
+      "short": "Drowning in a dream shows feelings or responsibilities have become too much; being pulled out is read as getting free of that weight.",
+      "meaning": [
+        "Being underwater and unable to breathe is one of the most distressing dream feelings. In old readings water means abundance and emotion, so drowning is read as being in too deep with a feeling or a task. Being saved just in time is a very good sign of moving from trouble to relief.",
+        "You might be in a stretch where school, work, family or a relationship leaves you no room to breathe. The dream says you need some air. Sharing the load with someone or putting a few things off is the easiest way to come up for air in real life."
+      ],
+      "variants": [
+        [
+          "Drowning in the sea",
+          "Drowning at sea points to a big, uncontrollable issue tiring you out. Reaching shore means relief."
+        ],
+        [
+          "Being rescued from drowning",
+          "Being pulled out means someone will be there for you when it's hard."
+        ],
+        [
+          "Seeing someone else drown",
+          "Watching someone drown suggests that person might need help."
+        ],
+        [
+          "Breathing underwater",
+          "Breathing easily underwater means you'll adapt to a tough situation and you're stronger than you think."
+        ]
+      ],
+      "good": "Scary, but being saved is a good sign. It mostly reflects carrying too much.",
+      "match": [
+        "drown",
+        "drowning",
+        "drowned",
+        "couldn't breathe underwater",
+        "sinking",
+        "going under"
+      ]
+    }
+  },
+  {
+    "id": "being-saved",
+    "cat": "events",
+    "related": [
+      "saving-someone",
+      "drowning",
+      "being-trapped",
+      "holding-hands"
+    ],
+    "tr": {
+      "name": "Kurtarılmak",
+      "title": "Rüyada kurtarılmak",
+      "short": "Rüyada birinin seni kurtarması, zor bir anda beklemediğin bir yerden destek geleceğine ve yalnız olmadığına yorulur.",
+      "meaning": [
+        "Düşmek, boğulmak ya da bir yerde mahsur kalmak üzereyken birinin elini uzatması, rüyada büyük bir ferahlık getirir. Eski tabirlerde kurtarılmak, bir dertten çıkmaya, bir borcun ödenmesine ve iyi bir dostun yardımına yorulur. Seni kurtaran kişi tanıdıksa, ona güvenebileceğin şeklinde okunur.",
+        "Her şeyi tek başına halletmeye çalıştığın bir dönemde olabilirsin. Bu rüya, yardım istemenin zayıflık olmadığını söylüyor. Rüyada seni kim kurtardıysa, belki de gerçekte konuşman gereken kişi odur. Tanımadığın biriyse, yeni bir arkadaşlık kapıda olabilir."
+      ],
+      "variants": [
+        [
+          "Rüyada annenin seni kurtarması",
+          "Annenin seni kurtarması, onun desteğine ve koruyucu sevgisine yorulur."
+        ],
+        [
+          "Rüyada yabancının seni kurtarması",
+          "Tanımadığın birinin yardımı, hayatına girecek iyi niyetli yeni birine işaret eder."
+        ],
+        [
+          "Rüyada son anda kurtulmak",
+          "Son anda kurtulmak, endişelendiğin bir işin tam zamanında çözüleceğine yorulur."
+        ],
+        [
+          "Rüyada kendi kendini kurtarmak",
+          "Kimseyi beklemeden kendini kurtarmak, gücünün farkına varacağın bir döneme işaret eder."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Destek, kurtuluş ve güven olarak okunur.",
+      "match": [
+        "kurtarılmak",
+        "beni kurtardı",
+        "kurtarıldım",
+        "kurtuldum",
+        "beni çekip çıkardı",
+        "yardımıma geldi",
+        "kurtarıyordu"
+      ]
+    },
+    "en": {
+      "name": "Being rescued",
+      "title": "Dreaming of being rescued",
+      "short": "Being rescued in a dream means support will come from an unexpected place when you need it, and that you're not alone.",
+      "meaning": [
+        "When you're about to fall, drown or get stuck and someone reaches out a hand, the relief in the dream is huge. Old readings link being saved with getting out of trouble, settling a debt and help from a good friend. If you knew your rescuer, it's read as a sign you can trust them.",
+        "You might be trying to handle everything on your own at the moment. The dream suggests asking for help isn't weakness. Whoever saved you could be the person you should talk to; if it was a stranger, a new friendship may be close."
+      ],
+      "variants": [
+        [
+          "Your mother rescuing you",
+          "Your mum saving you points to her support and protective love."
+        ],
+        [
+          "A stranger rescuing you",
+          "A stranger's help points to a kind new person entering your life."
+        ],
+        [
+          "Being saved at the last second",
+          "A last-second rescue means a worrying issue will be solved just in time."
+        ],
+        [
+          "Rescuing yourself",
+          "Saving yourself without waiting for anyone points to discovering your own strength."
+        ]
+      ],
+      "good": "A very good sign of support, relief and trust.",
+      "match": [
+        "rescued",
+        "being rescued",
+        "saved me",
+        "someone saved me",
+        "pulled me out",
+        "came to rescue me"
+      ]
+    }
+  },
+  {
+    "id": "saving-someone",
+    "cat": "events",
+    "related": [
+      "being-saved",
+      "drowning",
+      "fire-breaking-out",
+      "fighting"
+    ],
+    "tr": {
+      "name": "Birini kurtarmak",
+      "title": "Rüyada birini kurtarmak",
+      "short": "Rüyada birini kurtarmak, cesaretine ve çevrendekilere iyi geleceğine yorulur; o kişinin desteğine ihtiyacı olabileceğini de düşündürür.",
+      "meaning": [
+        "Sudan, ateşten ya da bir tehlikeden birini çekip çıkarmak, uyandığında insana güç veren bir rüyadır. Eski tabirlerde birini kurtarmak, bir iyiliğe vesile olmaya, saygınlık kazanmaya ve emeğinin karşılığını görmeye yorulur. Kurtardığın kişinin sana teşekkür etmesi, beklenmedik bir güzelliğe işaret eder.",
+        "Bu rüya genelde çevrende yardıma ihtiyacı olan birini fark ettiğinde ya da birine karşı sorumluluk hissettiğinde gelir. İyi kalpli olman güzel, ama herkesi kurtarmak zorunda değilsin. Kendi enerjini de korumayı unutmadan bir el uzatmak yeterli."
+      ],
+      "variants": [
+        [
+          "Rüyada boğulan birini kurtarmak",
+          "Boğulan birini kurtarmak, bir arkadaşının duygusal bir konuda sana ihtiyacı olabileceğine yorulur."
+        ],
+        [
+          "Rüyada çocuk kurtarmak",
+          "Bir çocuğu kurtarmak, kendi içindeki çocuksu ve saf yanı korumak istediğini gösterir."
+        ],
+        [
+          "Rüyada hayvan kurtarmak",
+          "Bir hayvanı kurtarmak, merhametine ve küçük ama anlamlı bir iyiliğe işaret eder."
+        ],
+        [
+          "Rüyada kurtarmaya çalışıp yetişememek",
+          "Kurtarmaya yetişememek, birinin derdini taşıyamayacak kadar yorulduğunu anlatır. Kendine de vakit ayırmalısın."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Cesaret, iyilik ve saygınlık olarak okunur.",
+      "match": [
+        "kurtardım",
+        "birini kurtarmak",
+        "kurtarmaya çalıştım",
+        "onu kurtardım",
+        "kurtarıyordum",
+        "çocuğu kurtardım"
+      ]
+    },
+    "en": {
+      "name": "Saving someone",
+      "title": "Dreaming of saving someone",
+      "short": "Saving someone in a dream points to your courage and the good you'll do for people around you; that person may also need your support.",
+      "meaning": [
+        "Pulling someone out of water, fire or danger is a dream that leaves you feeling strong. Old readings say saving someone means doing a real kindness, earning respect and seeing your efforts rewarded. If the person thanks you, something lovely is said to come your way.",
+        "This dream often comes when you've noticed someone around you is struggling, or you feel responsible for someone. Having a big heart is wonderful, but you don't have to save everyone. Offering a hand while protecting your own energy is enough."
+      ],
+      "variants": [
+        [
+          "Saving someone from drowning",
+          "Rescuing a drowning person suggests a friend may need you for something emotional."
+        ],
+        [
+          "Saving a child",
+          "Saving a child shows you want to protect your own innocent, playful side."
+        ],
+        [
+          "Saving an animal",
+          "Rescuing an animal points to compassion and a small but meaningful kindness."
+        ],
+        [
+          "Trying to save someone and failing",
+          "Not reaching them in time shows you're too tired to carry someone else's worries. Make time for yourself."
+        ]
+      ],
+      "good": "A very good sign of courage, kindness and respect.",
+      "match": [
+        "i saved",
+        "saving someone",
+        "rescued someone",
+        "i rescued",
+        "tried to save",
+        "saved a child"
+      ]
+    }
+  },
+  {
+    "id": "car-accident",
+    "cat": "events",
+    "related": [
+      "driving-a-car",
+      "plane-crash",
+      "getting-injured",
+      "being-saved"
+    ],
+    "tr": {
+      "name": "Araba kazası",
+      "title": "Rüyada araba kazası görmek",
+      "short": "Rüyada araba kazası görmek, bir planın hızına ya da yönüne dair kaygını anlatır; kazadan sağ çıkmak ise bir sıkıntıyı atlatmaya yorulur.",
+      "meaning": [
+        "Kaza rüyaları ani ve sarsıcıdır, ama eski tabirlerde kazadan sağ salim çıkmak çok iyiye yorulur. Araba hayattaki gidişatını temsil ettiği için, kaza bir planın beklenmedik şekilde değişmesi olarak okunur. Kaza sonrası kimsenin zarar görmemesi, korktuğun bir durumun hafif atlatılacağına işaret eder.",
+        "Hayatında işler çok hızlı ilerliyorsa ya da kontrolün başkasında olduğunu hissediyorsan bu rüya onu yansıtabilir. Biraz yavaşlamak, kararlarını acele etmeden vermek iyi gelir. Rüya gerçek bir kazanın habercisi sayılmaz, sadece dikkatli olmanı söyler."
+      ],
+      "variants": [
+        [
+          "Rüyada kaza yapıp kurtulmak",
+          "Kazadan yara almadan çıkmak, bir sıkıntıyı kolayca atlatacağına yorulur."
+        ],
+        [
+          "Rüyada yolcu olarak kaza geçirmek",
+          "Yolcu koltuğunda kaza geçirmek, başkasının kararlarından etkilendiğini anlatır. Kendi sözünü söylemen iyi olur."
+        ],
+        [
+          "Rüyada başkasının kaza yaptığını görmek",
+          "Başkasının kazasını görmek, o kişi için endişelendiğini gösterir. Ona destek olabilirsin."
+        ],
+        [
+          "Rüyada fren tutmaması",
+          "Frenin tutmaması, bir durumu durduramadığın hissine yorulur. Bir mola vermek iyi gelir."
+        ]
+      ],
+      "good": "Uyarıcı bir rüyadır ama kötüye yorulmaz. Sağ çıkmak iyiye işarettir.",
+      "match": [
+        "kaza",
+        "araba kazası",
+        "kaza yaptık",
+        "kaza yaptım",
+        "kaza geçirdim",
+        "trafik kazası",
+        "çarpıştık",
+        "araba çarptı"
+      ]
+    },
+    "en": {
+      "name": "Car accident",
+      "title": "Dreaming of a car accident",
+      "short": "A car accident in a dream reflects worry about the pace or direction of a plan; walking away unhurt is read as getting through a rough patch.",
+      "meaning": [
+        "Accident dreams are sudden and shaking, but old readings say surviving one is a very good sign. Because a car stands for the way your life is moving, a crash is read as a plan changing unexpectedly. Nobody getting hurt means something you fear will pass lightly.",
+        "If things are moving fast or you feel someone else is in control, this dream may reflect that. Slowing down and not rushing decisions helps. The dream isn't seen as predicting a real accident; it simply asks you to pay attention."
+      ],
+      "variants": [
+        [
+          "Having an accident and surviving",
+          "Walking away unhurt means you'll get past a problem easily."
+        ],
+        [
+          "Being a passenger in a crash",
+          "Crashing as a passenger shows you're affected by someone else's decisions. Speak up for yourself."
+        ],
+        [
+          "Seeing someone else crash",
+          "Watching another person crash shows you're worried about them and could offer support."
+        ],
+        [
+          "The brakes not working",
+          "Failing brakes reflect feeling unable to stop a situation. A break would help."
+        ]
+      ],
+      "good": "A warning dream, but not a bad sign. Surviving it is positive.",
+      "match": [
+        "car accident",
+        "car crash",
+        "crashed",
+        "accident",
+        "collision",
+        "crashed the car",
+        "hit by a car"
+      ]
+    }
+  },
+  {
+    "id": "fire-breaking-out",
+    "cat": "events",
+    "related": [
+      "saving-someone",
+      "being-trapped",
+      "moving-house",
+      "being-robbed"
+    ],
+    "tr": {
+      "name": "Yangın çıkması",
+      "title": "Rüyada yangın çıkması",
+      "short": "Rüyada yangın çıkması, içinde yükselen güçlü bir duyguyu anlatır; eski tabirlerde ise dumanı az bir yangın hareketli ve bereketli bir döneme yorulur.",
+      "meaning": [
+        "Ateş tabirlerde hem tutku hem de dönüşüm demektir. Eski kitaplarda dumanı az, kimseye zarar vermeyen bir yangın, hareketlenen işlere, kazanca ve gündemine gelecek heyecanlı bir habere yorulur. Yangını söndürmek ise bir tartışmayı ya da bir sorunu yatıştırmak olarak okunur.",
+        "Bu aralar öfke, heyecan ya da kıskançlık gibi güçlü bir duygu içinde büyüyor olabilir. Rüya, bu duyguyu fark etmeni ve kontrollü bir şekilde ifade etmeni öneriyor. Yangından sonra temiz bir alan kaldıysa, eskiyi bırakıp yeniye yer açacağın şeklinde de yorumlanır."
+      ],
+      "variants": [
+        [
+          "Rüyada evde yangın çıkması",
+          "Evinde yangın çıkması, aile içinde hareketli bir döneme ya da evde yapılacak bir değişikliğe yorulur."
+        ],
+        [
+          "Rüyada yangını söndürmek",
+          "Yangını söndürmek, bir gerginliği yatıştıracağına ve aklı başında davranacağına işaret eder."
+        ],
+        [
+          "Rüyada yangından kaçmak",
+          "Yangından kaçıp kurtulmak, büyük bir stresten sağ salim çıkacağına yorulur."
+        ],
+        [
+          "Rüyada uzakta yangın görmek",
+          "Uzaktaki bir yangını izlemek, çevrende yaşanan bir olayın sana dokunmadan geçeceğine işaret eder."
+        ]
+      ],
+      "good": "Karışık yorulur ama çoğu zaman hareket ve değişim anlamına gelir. Söndürmek ya da kurtulmak iyiye işarettir.",
+      "match": [
+        "yangın",
+        "yangın çıktı",
+        "yanıyordu",
+        "alev aldı",
+        "her yer yanıyordu",
+        "ev yandı",
+        "itfaiye",
+        "ateş sardı"
+      ]
+    },
+    "en": {
+      "name": "Fire",
+      "title": "Dreaming of a fire",
+      "short": "A fire breaking out in a dream reflects a strong feeling rising in you; old readings say a fire with little smoke means a lively, prosperous time.",
+      "meaning": [
+        "In dream lore fire means both passion and transformation. Old books say a fire with little smoke that harms nobody points to busy times, gains and some exciting news. Putting a fire out is read as calming an argument or a problem.",
+        "A strong feeling like anger, excitement or jealousy may be growing in you right now. The dream suggests noticing it and letting it out in a controlled way. If the fire left a clean space behind, it's also read as clearing out the old to make room for something new."
+      ],
+      "variants": [
+        [
+          "A fire at home",
+          "Fire in your home points to a lively period in the family or a change around the house."
+        ],
+        [
+          "Putting out a fire",
+          "Extinguishing a fire means you'll calm a tense situation with a clear head."
+        ],
+        [
+          "Escaping a fire",
+          "Getting out of a fire means you'll come through a stressful time safely."
+        ],
+        [
+          "Seeing a fire in the distance",
+          "A distant fire means something happening around you will pass without touching you."
+        ]
+      ],
+      "good": "Mixed, but mostly read as movement and change. Putting it out or escaping is positive.",
+      "match": [
+        "fire",
+        "on fire",
+        "burning",
+        "flames",
+        "house fire",
+        "caught fire",
+        "firefighters"
+      ]
+    }
+  },
+  {
+    "id": "being-robbed",
+    "cat": "events",
+    "related": [
+      "losing-bag",
+      "losing-phone",
+      "losing-money",
+      "being-chased"
+    ],
+    "tr": {
+      "name": "Soyulmak",
+      "title": "Rüyada soyulmak",
+      "short": "Rüyada soyulmak ya da evine hırsız girmesi, emeğinin ya da vaktinin elinden alındığı hissini anlatır; eski tabirlerde çoğu zaman tersine yorulur.",
+      "meaning": [
+        "Evine hırsız girdiğini ya da sokakta çantanın kapıldığını görmek, uyanınca kapıları kontrol ettiren bir rüyadır. Eski tabirlerde hırsızın gelip bir şey alamadan gitmesi, bir tehlikenin kapından döneceğine yorulur. Bazı yorumlarda çalınan şey, aslında senden gidecek bir dertmiş gibi tersine okunur.",
+        "Son zamanlarda birinin fikrini sahiplendiğini, vaktini fazla aldığını ya da sınırlarını aştığını hissediyorsan bu rüya onu yansıtır. Rüyada en çok neyin çalındığına bak, o şey şu an korumak istediğin alanı gösterir. Sınırlarını nazikçe ama net söylemek iyi gelir."
+      ],
+      "variants": [
+        [
+          "Rüyada eve hırsız girmesi",
+          "Evine hırsız girmesi, özel alanına birinin fazla karıştığını hissettiğine yorulur."
+        ],
+        [
+          "Rüyada hırsızı yakalamak",
+          "Hırsızı yakalamak, hakkını savunacağına ve bir haksızlığı düzelteceğine işaret eder."
+        ],
+        [
+          "Rüyada altınların çalınması",
+          "Altınların ya da takıların çalınması, değer verdiğin bir şeyi kaybetme korkusunu anlatır. Tersine, onların korunacağına yorulur."
+        ],
+        [
+          "Rüyada kendinin hırsızlık yapması",
+          "Bir şey çalmak, başkasında gördüğün bir şeye özendiğini ve kendine de onu vermek istediğini gösterir."
+        ]
+      ],
+      "good": "Genelde uyarıcı bir rüyadır. Tersine okunduğunda bir derdin gitmesine yorulur.",
+      "match": [
+        "soyulmak",
+        "soyuldum",
+        "hırsız",
+        "hırsız girdi",
+        "çaldılar",
+        "çalındı",
+        "gasp",
+        "kapkaç"
+      ]
+    },
+    "en": {
+      "name": "Being robbed",
+      "title": "Dreaming of being robbed",
+      "short": "Being robbed in a dream reflects feeling that your effort or time is being taken from you; old readings often read it in reverse.",
+      "meaning": [
+        "A burglar in your home or your bag being snatched on the street is the kind of dream that makes you check the locks in the morning. Old readings say a thief who leaves empty-handed means a danger will turn back from your door. Some read the stolen item in reverse, as a worry that's leaving you.",
+        "If someone has been taking credit for your ideas, using up your time or stepping over your boundaries, this dream may be reflecting it. Look at what was stolen; it often shows what you want to protect. Stating your limits kindly but clearly helps."
+      ],
+      "variants": [
+        [
+          "A burglar in your house",
+          "A break-in at home suggests someone is getting too involved in your private life."
+        ],
+        [
+          "Catching the thief",
+          "Catching the thief means you'll stand up for yourself and set an injustice right."
+        ],
+        [
+          "Your jewellery being stolen",
+          "Stolen gold or jewellery shows fear of losing something precious. It's read as it being kept safe."
+        ],
+        [
+          "Stealing something yourself",
+          "Stealing in a dream shows you envy something someone has and want to give it to yourself."
+        ]
+      ],
+      "good": "Mostly a warning. Read in reverse, it means a worry leaving you.",
+      "match": [
+        "robbed",
+        "robbery",
+        "burglar",
+        "burglary",
+        "thief",
+        "stolen",
+        "mugged",
+        "break-in"
+      ]
+    }
+  },
+  {
+    "id": "being-kidnapped",
+    "cat": "events",
+    "related": [
+      "being-trapped",
+      "being-chased",
+      "running-away",
+      "being-saved"
+    ],
+    "tr": {
+      "name": "Kaçırılmak",
+      "title": "Rüyada kaçırılmak",
+      "short": "Rüyada kaçırılmak, hayatında kontrolün başkasının elinde olduğu hissini anlatır; kaçıp kurtulmak ise kendi kararlarını geri almaya yorulur.",
+      "meaning": [
+        "Birinin seni zorla bir yere götürdüğünü görmek ürkütücü bir rüyadır, ama tabirlerde bir felakete yorulmaz. Eski kitaplarda kaçırılmak, istemediğin bir işe sürüklenmek ya da başkalarının planlarına uymak zorunda kalmak olarak okunur. Kaçırıldığın yerden kurtulmak çok iyiye ve özgürleşmeye yorulur.",
+        "Kararlarını başkalarının verdiğini, kendi sesinin duyulmadığını hissettiğin bir dönemde olabilirsin. Aile beklentileri, okul seçimleri ya da arkadaş baskısı bunu tetikleyebilir. Rüya, kendi isteklerini netleştirmeni ve onları dile getirmeni öneriyor."
+      ],
+      "variants": [
+        [
+          "Rüyada tanımadığın biri tarafından kaçırılmak",
+          "Yabancının seni kaçırması, adını koyamadığın bir baskının seni yorduğunu anlatır."
+        ],
+        [
+          "Rüyada kaçırılıp kurtulmak",
+          "Kaçırıldıktan sonra kurtulmak, kendi hayatının kontrolünü yeniden eline alacağına işaret eder."
+        ],
+        [
+          "Rüyada bir yakınının kaçırılması",
+          "Sevdiğin birinin kaçırılması, onu kaybetme korkusunu ve ona olan bağlılığını gösterir."
+        ],
+        [
+          "Rüyada uzaylılar tarafından kaçırılmak",
+          "Uzaylıların seni götürmesi, alışık olmadığın yeni bir ortama girdiğine yorulur. Biraz eğlenceli bir değişim sayılır."
+        ]
+      ],
+      "good": "Korkutucu ama kötüye yorulmaz. Kurtulmak özgürleşme olarak okunur.",
+      "match": [
+        "kaçırılmak",
+        "kaçırıldım",
+        "beni kaçırdılar",
+        "beni kaçırdı",
+        "rehin",
+        "rehin alındım",
+        "zorla götürdüler"
+      ]
+    },
+    "en": {
+      "name": "Being kidnapped",
+      "title": "Dreaming of being kidnapped",
+      "short": "Being kidnapped in a dream reflects feeling that someone else is in control; escaping is read as taking your own decisions back.",
+      "meaning": [
+        "Being taken somewhere against your will is a frightening dream, but it isn't read as a sign of disaster. Old readings link kidnapping with being dragged into something you don't want, or having to follow other people's plans. Escaping from your captors is a very good sign of freedom.",
+        "You might feel that others are making your decisions and your voice isn't being heard. Family expectations, school choices or pressure from friends can all set this off. The dream suggests getting clear on what you want and saying it out loud."
+      ],
+      "variants": [
+        [
+          "Being kidnapped by a stranger",
+          "An unknown kidnapper points to pressure you haven't named yet."
+        ],
+        [
+          "Being kidnapped and escaping",
+          "Escaping means you'll take back control of your life."
+        ],
+        [
+          "Someone you love being kidnapped",
+          "A loved one being taken shows fear of losing them and how attached you are."
+        ],
+        [
+          "Being abducted by aliens",
+          "Aliens whisking you away means you're stepping into a very unfamiliar new setting, a slightly fun kind of change."
+        ]
+      ],
+      "good": "Scary but not a bad sign. Escaping is read as freedom.",
+      "match": [
+        "kidnapped",
+        "kidnapping",
+        "abducted",
+        "taken hostage",
+        "hostage",
+        "kidnapper"
+      ]
+    }
+  },
+  {
+    "id": "being-trapped",
+    "cat": "events",
+    "related": [
+      "being-kidnapped",
+      "hiding",
+      "losing-keys",
+      "unable-to-run"
+    ],
+    "tr": {
+      "name": "Mahsur kalmak",
+      "title": "Rüyada bir yerde mahsur kalmak",
+      "short": "Rüyada bir yerde kapalı ya da mahsur kalmak, bir durumda sıkıştığını hissettiğini anlatır; çıkış bulmak ise bir çözüme yorulur.",
+      "meaning": [
+        "Asansörde, kilitli bir odada ya da çıkışı olmayan bir koridorda kalmak, tanıdık bir kaygı rüyasıdır. Eski tabirlerde kapalı bir yerden çıkmanın yolunu bulmak, uzun süren bir sıkıntının sona ermesine yorulur. Kapının birden açılması, beklemediğin bir yardım ya da fırsat olarak okunur.",
+        "Bir karar, bir ilişki ya da bir rutin içinde sıkışmış hissediyor olabilirsin. Rüya, seçeneklerinin sandığından fazla olduğunu hatırlatıyor. Uyandığında küçük bir şeyi değiştirmek, mesela farklı bir yoldan yürümek bile o sıkışmışlık hissini hafifletebilir."
+      ],
+      "variants": [
+        [
+          "Rüyada asansörde kalmak",
+          "Asansörde kalmak, bir konuda ilerleyemediğini ve beklemekten sıkıldığını gösterir. Kapının açılması işlerin yürüyeceğine yorulur."
+        ],
+        [
+          "Rüyada odaya kilitlenmek",
+          "Bir odaya kilitlenmek, biraz kendine kalma ihtiyacı ile dışarıdan kopma korkusu arasında kaldığını anlatır."
+        ],
+        [
+          "Rüyada enkaz altında kalmak",
+          "Enkaz altında kalıp kurtulmak, ağır bir yükten çıkacağına ve destek göreceğine işaret eder."
+        ],
+        [
+          "Rüyada mahsur kalıp çıkış bulmak",
+          "Sonunda çıkışı bulmak çok iyiye yorulur. Bir sorunun çözüleceği söylenir."
+        ]
+      ],
+      "good": "Sıkıntılı hissettirir ama çıkış bulunursa iyiye yorulur.",
+      "match": [
+        "mahsur kaldım",
+        "mahsur kalmak",
+        "kilitli kaldım",
+        "kapana kısıldım",
+        "asansörde kaldım",
+        "çıkamıyordum",
+        "hapsoldum",
+        "içeride kaldım"
+      ]
+    },
+    "en": {
+      "name": "Being trapped",
+      "title": "Dreaming of being trapped",
+      "short": "Being trapped in a dream shows you feel stuck in a situation; finding a way out is read as a solution coming.",
+      "meaning": [
+        "Getting stuck in a lift, a locked room or a hallway with no exit is a familiar anxiety dream. Old readings say finding your way out of a closed space means a long worry is ending. A door suddenly opening is read as help or an opportunity you didn't see coming.",
+        "You may feel stuck in a decision, a relationship or a routine. The dream suggests you have more options than you think. Changing something small when you wake, like walking a different route, can loosen that stuck feeling."
+      ],
+      "variants": [
+        [
+          "Being stuck in a lift",
+          "A stuck lift shows you're tired of waiting on something. The doors opening means things will start moving."
+        ],
+        [
+          "Being locked in a room",
+          "Being locked in a room reflects wanting time alone while fearing being cut off."
+        ],
+        [
+          "Being trapped under rubble",
+          "Being trapped and then freed from rubble means you'll come out from under a heavy load with support."
+        ],
+        [
+          "Being trapped and finding a way out",
+          "Finding the exit is a very good sign that a problem will be solved."
+        ]
+      ],
+      "good": "Uncomfortable, but finding a way out is a good sign.",
+      "match": [
+        "trapped",
+        "stuck",
+        "locked in",
+        "couldn't get out",
+        "stuck in a lift",
+        "stuck in an elevator",
+        "no way out"
+      ]
+    }
+  },
+  {
+    "id": "being-in-war",
+    "cat": "events",
+    "related": [
+      "fighting",
+      "running-away",
+      "hiding",
+      "being-saved"
+    ],
+    "tr": {
+      "name": "Savaş",
+      "title": "Rüyada savaşta olmak",
+      "short": "Rüyada savaşın içinde olmak, hayatında yoğun bir gerginlik ya da kendi içinde bir çatışma yaşadığını anlatır; savaşın bitmesi huzura yorulur.",
+      "meaning": [
+        "Savaş rüyaları gürültülü ve yorucudur, haberlerde gördüğümüz görüntüler de bu rüyaları sıklaştırabilir. Eski tabirlerde savaşta olmak, bir hakkı savunmaya ya da çetin bir işle uğraşmaya yorulur. Savaşın sona erdiğini görmek, uzun süren bir gerginliğin bitip yerini sakinliğe bırakacağı şeklinde okunur.",
+        "Evde, okulda ya da kendi içinde iki istek arasında kalmış olabilirsin. Bu rüya, o çatışmanın seni ne kadar yorduğunu gösterir. Çok fazla haber izliyorsan ara vermek, sakin bir şeyle uyumak bile rüyalarını yumuşatabilir."
+      ],
+      "variants": [
+        [
+          "Rüyada savaştan kaçmak",
+          "Savaştan kaçmak, bir gerginlikten uzaklaşıp kendine güvenli bir alan arayacağına yorulur."
+        ],
+        [
+          "Rüyada savaşın bitmesi",
+          "Savaşın bitmesi, bir anlaşmazlığın sona ereceğine ve huzurlu bir döneme işaret eder."
+        ],
+        [
+          "Rüyada askerlerle karşılaşmak",
+          "Asker görmek, disiplin ve düzen ihtiyacına ya da seni koruyacak birine yorulur."
+        ],
+        [
+          "Rüyada savaşta yaralılara yardım etmek",
+          "Yaralılara yardım etmek, merhametine ve zor zamanlarda insanlara güç verdiğine işaret eder."
+        ]
+      ],
+      "good": "Ağır bir rüya ama kötüye yorulmaz. Genelde bir iç çatışmayı anlatır, bitişi huzur demektir.",
+      "match": [
+        "savaş",
+        "savaşta",
+        "savaş çıktı",
+        "bomba",
+        "bombalar",
+        "askerler",
+        "çatışma",
+        "sığınak"
+      ]
+    },
+    "en": {
+      "name": "War",
+      "title": "Dreaming of war",
+      "short": "Being in a war in a dream reflects heavy tension around you or a conflict inside you; the war ending is read as peace returning.",
+      "meaning": [
+        "War dreams are loud and exhausting, and images from the news can make them more frequent. Old readings link being at war with standing up for your rights or working through a tough task. Seeing a war end means a long tension will give way to calm.",
+        "You may be caught between two wishes, or in a tense situation at home or school. The dream shows how much that struggle is tiring you. If you've been watching a lot of news, taking a break and falling asleep with something calm can soften these dreams."
+      ],
+      "variants": [
+        [
+          "Escaping a war",
+          "Fleeing a war means stepping away from tension to find a safe space."
+        ],
+        [
+          "A war ending",
+          "The end of a war means a disagreement will end and a peaceful stretch will follow."
+        ],
+        [
+          "Meeting soldiers",
+          "Soldiers point to a need for order, or to someone who will protect you."
+        ],
+        [
+          "Helping the wounded in a war",
+          "Caring for the wounded shows compassion and how you lift people up in hard times."
+        ]
+      ],
+      "good": "A heavy dream but not a bad sign. It's mostly about inner conflict, and its end means peace.",
+      "match": [
+        "war",
+        "at war",
+        "battle",
+        "bombs",
+        "soldiers",
+        "bombing",
+        "bomb shelter",
+        "warzone"
+      ]
+    }
+  },
+  {
+    "id": "unable-to-scream",
+    "cat": "events",
+    "related": [
+      "unable-to-run",
+      "being-chased",
+      "being-trapped",
+      "arguing"
+    ],
+    "tr": {
+      "name": "Bağıramamak",
+      "title": "Rüyada bağıramamak",
+      "short": "Rüyada bağırmak isteyip sesinin çıkmaması, söylemek istediğin bir şeyi içinde tuttuğunu anlatır; sesin sonunda çıkması rahatlamaya yorulur.",
+      "meaning": [
+        "Ağzını açıp bağırmak istediğin halde sesinin çıkmaması, birçok insanın tanıdığı bir rüyadır. Uyku sırasında vücudun gevşek olması bu hissi doğurabilir, yani çok doğal bir şeydir. Eski tabirlerde sesin sonunda çıkması, uzun süre içinde tuttuğun bir derdi anlatacağına ve hafifleyeceğine yorulur.",
+        "Gerçek hayatta da birine bir şey söylemek isteyip susuyor olabilirsin. Haksızlığa uğradığını hissettiğin ama itiraz edemediğin bir durum varsa rüya bunu yansıtır. Söyleyeceklerini önce yazmak, sonra sakin bir zamanda dile getirmek iyi gelir."
+      ],
+      "variants": [
+        [
+          "Rüyada yardım istemek ama sesinin çıkmaması",
+          "Yardım isteyememek, desteğe ihtiyacın olduğunu ama bunu dile getirmekte zorlandığını gösterir."
+        ],
+        [
+          "Rüyada fısıldayarak konuşabilmek",
+          "Sadece fısıldayabilmek, sesinin duyulmadığı hissine yorulur. Biraz daha kendinden emin konuşabilirsin."
+        ],
+        [
+          "Rüyada sonunda bağırabilmek",
+          "Sonunda sesinin çıkması, içindeki gerginliğin dışarı çıkacağına ve rahatlayacağına işaret eder."
+        ],
+        [
+          "Rüyada konuşamamak",
+          "Hiç konuşamamak, bir konuda ne söyleyeceğini henüz bilmediğini anlatır."
+        ]
+      ],
+      "good": "Kötüye yorulmaz. Genelde içte tutulan sözleri anlatır, sesin çıkması iyiye işarettir.",
+      "match": [
+        "bağıramıyordum",
+        "bağıramadım",
+        "sesim çıkmıyordu",
+        "sesim çıkmadı",
+        "konuşamıyordum",
+        "çığlık atamadım",
+        "sesimi duyuramadım"
+      ]
+    },
+    "en": {
+      "name": "Unable to scream",
+      "title": "Dreaming you can't scream",
+      "short": "Trying to scream with no sound coming out reflects something you're holding back; finally finding your voice is read as relief.",
+      "meaning": [
+        "Opening your mouth to scream and producing nothing is a dream many people know. Your body is relaxed during sleep, which can create that feeling, so it's completely natural. Old readings say that finding your voice at last means you'll speak about a worry you've kept inside and feel lighter.",
+        "In waking life you may want to tell someone something but keep quiet. If you feel treated unfairly and can't push back, the dream can mirror that. Writing down what you want to say and then saying it at a calm moment helps."
+      ],
+      "variants": [
+        [
+          "Calling for help with no voice",
+          "Not being able to call for help shows you need support but find it hard to ask."
+        ],
+        [
+          "Only being able to whisper",
+          "Whispering only reflects feeling unheard. You can speak with more confidence."
+        ],
+        [
+          "Finally being able to scream",
+          "Finding your voice means pent-up tension will come out and you'll feel relief."
+        ],
+        [
+          "Being unable to speak",
+          "Not speaking at all suggests you don't yet know what to say about something."
+        ]
+      ],
+      "good": "Not a bad sign. It's about words held in, and finding your voice is positive.",
+      "match": [
+        "couldn't scream",
+        "can't scream",
+        "no sound came out",
+        "couldn't speak",
+        "lost my voice",
+        "couldn't shout"
+      ]
+    }
+  },
+  {
+    "id": "being-arrested",
+    "cat": "events",
+    "related": [
+      "being-trapped",
+      "running-away",
+      "apologizing",
+      "being-chased"
+    ],
+    "tr": {
+      "name": "Tutuklanmak",
+      "title": "Rüyada tutuklanmak",
+      "short": "Rüyada tutuklanmak, bir konuda kendini suçlu hissettiğini ya da özgürlüğünün kısıtlandığını düşündüğünü anlatır; serbest kalmak rahatlamaya yorulur.",
+      "meaning": [
+        "Hiçbir şey yapmadığın halde polisin seni götürmesi, uyandığında da etkisi süren bir rüyadır. Eski tabirlerde tutuklanmak, bir sorumluluğun altına girmeye ve bir işte sözünü tutmak zorunda kalmaya yorulur. Kısa sürede serbest bırakılmak, bir sıkıntının çabuk geçeceği şeklinde okunur.",
+        "Küçük bir hatanın ya da bir sözün aklında takılı kalmış olabilir. Ya da kurallar, izinler ve beklentiler yüzünden özgürlüğünün kısıtlandığını hissediyorsun. Kendine bu kadar sert olmana gerek olmadığını, hatanın düzeltilebileceğini hatırlamak iyi gelir."
+      ],
+      "variants": [
+        [
+          "Rüyada suçsuz yere tutuklanmak",
+          "Suçsuz yere götürülmek, haksızlığa uğradığını hissettiğin bir durumu anlatır. Hakkının teslim edileceğine yorulur."
+        ],
+        [
+          "Rüyada hapse girmek",
+          "Hapse girmek, bir rutinde ya da kuralda sıkıştığını gösterir. Bu dönem geçicidir."
+        ],
+        [
+          "Rüyada hapisten çıkmak",
+          "Hapisten çıkmak, bir yükten kurtulup özgürleşeceğine ve yeni bir sayfa açacağına işaret eder."
+        ],
+        [
+          "Rüyada birinin tutuklandığını görmek",
+          "Bir tanıdığın tutuklanması, o kişinin bir zorlukla karşılaştığını ve senin anlayışına ihtiyaç duyduğunu anlatır."
+        ]
+      ],
+      "good": "Uyarıcıdır ama kötüye yorulmaz. Serbest kalmak iyiye işarettir.",
+      "match": [
+        "tutuklanmak",
+        "tutuklandım",
+        "polis götürdü",
+        "hapse girdim",
+        "hapisteydim",
+        "gözaltına alındım",
+        "kelepçe"
+      ]
+    },
+    "en": {
+      "name": "Being arrested",
+      "title": "Dreaming of being arrested",
+      "short": "Being arrested in a dream reflects guilt about something or feeling your freedom is limited; being released is read as relief.",
+      "meaning": [
+        "Being led away by police when you've done nothing wrong is a dream that lingers after waking. Old readings link an arrest with taking on a responsibility or being held to a promise. Being let go quickly means a worry will pass fast.",
+        "A small mistake or something you said might be stuck in your mind. Or rules, permissions and expectations are making you feel boxed in. It helps to remember you don't need to be so hard on yourself, and most mistakes can be put right."
+      ],
+      "variants": [
+        [
+          "Being arrested for nothing",
+          "A wrongful arrest reflects feeling treated unfairly. You'll be given your due."
+        ],
+        [
+          "Going to prison",
+          "Ending up in prison shows you feel stuck in a routine or set of rules. It's a passing phase."
+        ],
+        [
+          "Getting out of prison",
+          "Walking free means shaking off a burden and starting a new page."
+        ],
+        [
+          "Seeing someone else arrested",
+          "Someone you know being arrested means they're facing a hard time and could use your understanding."
+        ]
+      ],
+      "good": "A warning, not a bad sign. Being released is positive.",
+      "match": [
+        "arrested",
+        "being arrested",
+        "police took me",
+        "prison",
+        "jail",
+        "handcuffs",
+        "in custody"
+      ]
+    }
+  },
+  {
+    "id": "getting-injured",
+    "cat": "events",
+    "related": [
+      "car-accident",
+      "fighting",
+      "being-sick",
+      "being-saved"
+    ],
+    "tr": {
+      "name": "Yaralanmak",
+      "title": "Rüyada yaralanmak",
+      "short": "Rüyada yaralanmak, bir sözden ya da olaydan kırıldığını anlatır; yaranın iyileşmesi ise bu kırgınlığın geçeceğine yorulur.",
+      "meaning": [
+        "Bir yerini kesmek, düşüp dizini yaralamak ya da birinin seni incitmesi rüyada sık görülen sahnelerdir. Eski tabirlerde küçük bir yara, bir kazanca ya da emeğin karşılığına yorulur; kanın akması bile bazı kitaplarda bir sıkıntının akıp gitmesi olarak okunur. Yaranın sarılması, birinin sana destek olacağı şeklinde yorumlanır.",
+        "Son zamanlarda biri seni kırdıysa ya da bir olay içini acıttıysa, bu rüya o duygunun izini taşır. Yaralar zamanla kapanır, kırgınlıklar da öyle. Kendine iyi bakmak ve seni üzen kişiden biraz mesafe almak iyileşmeyi hızlandırır."
+      ],
+      "variants": [
+        [
+          "Rüyada elini kesmek",
+          "Elini kesmek, bir işte küçük bir aksilik yaşayacağına ama hemen toparlanacağına yorulur."
+        ],
+        [
+          "Rüyada birinin seni yaralaması",
+          "Birinin seni yaralaması, o kişiden bir söz ya da davranışla kırıldığını gösterir."
+        ],
+        [
+          "Rüyada yaranın iyileşmesi",
+          "Yaranın kapanması, bir kırgınlığın geçeceğine ve içinin rahatlayacağına işaret eder."
+        ],
+        [
+          "Rüyada başkasının yaralandığını görmek",
+          "Birinin yaralanması, o kişinin bir zorlukla karşılaştığını ve ona şefkat göstermen gerektiğini anlatır."
+        ]
+      ],
+      "good": "Kötüye yorulmaz. Kırgınlığın farkına varmak ve iyileşmek olarak okunur.",
+      "match": [
+        "yaralanmak",
+        "yaralandım",
+        "yaralanmıştım",
+        "yaralıydım",
+        "elimi kestim",
+        "yara aldım",
+        "kanıyordu",
+        "yaralandı"
+      ]
+    },
+    "en": {
+      "name": "Getting injured",
+      "title": "Dreaming of getting hurt",
+      "short": "Getting injured in a dream reflects being hurt by something said or done; the wound healing means that hurt will pass.",
+      "meaning": [
+        "Cutting yourself, scraping your knee or being hurt by someone are common dream scenes. Old readings say a small wound means gain or reward for your efforts, and some even read flowing blood as a worry flowing away. A wound being bandaged means someone will support you.",
+        "If someone has upset you or something has stung lately, this dream carries the trace of that feeling. Wounds close with time and so do hurts. Looking after yourself and taking a little distance from whoever upset you helps you heal faster."
+      ],
+      "variants": [
+        [
+          "Cutting your hand",
+          "A cut hand means a small setback at work or school that you'll quickly recover from."
+        ],
+        [
+          "Someone hurting you",
+          "Being hurt by someone shows their words or actions upset you."
+        ],
+        [
+          "A wound healing",
+          "A wound closing means a hurt will pass and you'll feel at ease."
+        ],
+        [
+          "Seeing someone else injured",
+          "Someone else getting hurt means they're facing a difficulty and could use your kindness."
+        ]
+      ],
+      "good": "Not a bad sign. It's about noticing a hurt and healing from it.",
+      "match": [
+        "injured",
+        "hurt",
+        "wounded",
+        "got hurt",
+        "cut myself",
+        "bleeding",
+        "injury"
+      ]
+    }
+  },
+  {
+    "id": "plane-crash",
+    "cat": "events",
+    "related": [
+      "car-accident",
+      "missing-a-flight",
+      "travelling",
+      "falling-from-height"
+    ],
+    "tr": {
+      "name": "Uçak düşmesi",
+      "title": "Rüyada uçak düşmesi",
+      "short": "Rüyada uçak düşmesi, büyük bir hedef ya da plan hakkındaki kaygını anlatır; uçaktan sağ çıkmak ise o planın sağlam olduğuna yorulur.",
+      "meaning": [
+        "Uçağın sallanıp düştüğünü görmek dramatik bir rüyadır, ama tabirlerde felakete yorulmaz. Uçak yüksek hedefleri ve uzak planları temsil eder, düşmesi de bu planlar hakkında içindeki şüpheyi anlatır. Eski kitaplarda düşen uçaktan sağ kurtulmak, korktuğun bir işin sonunda iyi bitmesine yorulur.",
+        "Büyük bir sınav, yurt dışı planı ya da yeni bir işe başlamak gibi heyecanlı ama ürkütücü bir dönemde olabilirsin. Rüya, beklentilerini biraz yere indirmenin seni rahatlatacağını söylüyor. Plan B düşünmek de kaygıyı azaltır, ama çoğu zaman plan A gayet iyi işler."
+      ],
+      "variants": [
+        [
+          "Rüyada uçak düşerken içinde olmak",
+          "Düşen uçağın içinde olmak, kontrolün elinde olmadığı bir durumdan tedirgin olduğunu anlatır. Sağ kalmak iyiye işarettir."
+        ],
+        [
+          "Rüyada uzaktan uçak düştüğünü görmek",
+          "Uzakta bir uçağın düştüğünü izlemek, başkasının yaşadığı bir aksaklığın sana ders olacağına yorulur."
+        ],
+        [
+          "Rüyada uçağın denize inmesi",
+          "Uçağın suya inmesi, büyük bir değişikliğin yumuşak bir şekilde sonuçlanacağına işaret eder."
+        ],
+        [
+          "Rüyada uçağın düşmeden kurtulması",
+          "Uçak sallanıp sonra düzelirse, endişelendiğin bir planın son anda yoluna gireceği söylenir."
+        ]
+      ],
+      "good": "Ürkütücü ama kötüye yorulmaz. Büyük planlarla ilgili kaygıyı anlatır, sağ çıkmak iyiye işarettir.",
+      "match": [
+        "uçak düştü",
+        "uçak düşmesi",
+        "uçak kazası",
+        "uçak düşüyordu",
+        "uçağımız düştü",
+        "düşen uçak"
+      ]
+    },
+    "en": {
+      "name": "Plane crash",
+      "title": "Dreaming of a plane crash",
+      "short": "A plane crash in a dream reflects worry about a big goal or plan; surviving it is read as that plan being sounder than you fear.",
+      "meaning": [
+        "Watching a plane shake and fall is dramatic, but dream books don't read it as disaster. Planes stand for high goals and far-off plans, so a crash shows doubt you feel about them. Old readings say surviving a crash means something you fear will end well.",
+        "You may be in an exciting but scary phase: a big exam, plans to study abroad or a new job. The dream suggests bringing your expectations down to earth a little will help you relax. Thinking of a backup plan eases the worry too, though plan A often works just fine."
+      ],
+      "variants": [
+        [
+          "Being on a crashing plane",
+          "Being on board reflects unease about something out of your control. Surviving is a good sign."
+        ],
+        [
+          "Seeing a plane crash from afar",
+          "Watching a distant crash means you'll learn from someone else's setback."
+        ],
+        [
+          "A plane landing on water",
+          "A water landing means a big change will turn out softly."
+        ],
+        [
+          "A plane recovering before it crashes",
+          "A plane that wobbles and steadies means a worrying plan will come right at the last moment."
+        ]
+      ],
+      "good": "Scary but not a bad sign. It's about worry over big plans, and surviving is positive.",
+      "match": [
+        "plane crash",
+        "plane crashed",
+        "plane was crashing",
+        "air crash",
+        "crashing plane",
+        "plane went down"
+      ]
+    }
+  }
+]

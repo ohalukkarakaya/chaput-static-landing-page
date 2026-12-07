@@ -1,0 +1,1632 @@
+[
+  {
+    "id": "wedding-hall",
+    "cat": "places",
+    "related": [
+      "restaurant",
+      "palace",
+      "hotel",
+      "living-room"
+    ],
+    "tr": {
+      "name": "Düğün salonu",
+      "title": "Rüyada düğün salonu görmek",
+      "short": "Rüyada düğün salonu görmek sevinçli bir toplanmaya, kutlamaya ve çevrende güzel haberlerin dolaşmasına yorumlanır.",
+      "meaning": [
+        "Düğün salonu, tabirlerde neşenin ve bir araya gelmenin yeridir. Süslü, ışıklı, müziği çalan bir salon görmek, yakında bir kutlamaya, akrabaların toplanacağı mutlu bir güne ya da beklediğin bir haberin gelmesine yorulur. Salonda oynamak, halay çekmek ise üzerindeki bir yükün kalkacağına işaret sayılır.",
+        "Bu rüya illa evlilikle ilgili değildir; bir başarıyı kutlama, emeğinin karşılığını alma isteğini de anlatır. Boş bir düğün salonu görmek ise bir şeyin hazırlığını yaptığını ama henüz zamanının gelmediğini gösterir. Biraz sabır, o salonu da dolduracaktır."
+      ],
+      "variants": [
+        [
+          "Rüyada düğün salonunda oynamak",
+          "Sıkıntının bitip neşeli günlerin başlayacağına yorulur."
+        ],
+        [
+          "Rüyada boş düğün salonu görmek",
+          "Bir hazırlığın sürdüğünü, sonucun biraz zaman alacağını anlatır."
+        ],
+        [
+          "Rüyada düğün salonunda misafir olmak",
+          "Yakın çevrende sevindirici bir haber ve kutlama habercisi sayılır."
+        ],
+        [
+          "Rüyada düğün salonunu süslemek",
+          "Başkalarının mutluluğuna katkı sağlayacağına ve takdir göreceğine yorulur."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Kutlama, neşe ve güzel haber anlamına gelir.",
+      "match": [
+        "düğün salonu",
+        "düğün salonunda",
+        "düğün salonuna",
+        "nikah salonu",
+        "kına gecesi",
+        "halay"
+      ]
+    },
+    "en": {
+      "name": "Wedding hall",
+      "title": "Dreaming of a wedding hall",
+      "short": "A wedding hall in a dream points to a happy gathering, a celebration and good news making the rounds among people you know.",
+      "meaning": [
+        "Dream books treat a wedding hall as a place of joy and togetherness. A decorated hall with lights and music is linked with a celebration coming up, a happy family get-together or news you have been hoping for. Dancing there, or joining the long line dance called halay at Turkish weddings, means a weight is about to lift.",
+        "The dream is not only about marriage. It can also show a wish to celebrate a success or be rewarded for your efforts. An empty wedding hall suggests you are preparing for something whose moment has not come yet. A little patience will fill that room too."
+      ],
+      "variants": [
+        [
+          "Dancing in a wedding hall",
+          "Worries ending and cheerful days beginning."
+        ],
+        [
+          "An empty wedding hall",
+          "Preparations are going on, and the result will take a little time."
+        ],
+        [
+          "Being a guest in a wedding hall",
+          "Happy news and a celebration in your close circle."
+        ],
+        [
+          "Decorating a wedding hall",
+          "You will add to someone else's happiness and be appreciated for it."
+        ]
+      ],
+      "good": "A very good sign. It means celebration, joy and good news.",
+      "match": [
+        "wedding hall",
+        "wedding venue",
+        "reception hall",
+        "banquet hall"
+      ]
+    }
+  },
+  {
+    "id": "hamam",
+    "cat": "places",
+    "related": [
+      "bathroom",
+      "swimming-pool",
+      "gym",
+      "old-house"
+    ],
+    "tr": {
+      "name": "Hamam",
+      "title": "Rüyada hamam görmek",
+      "short": "Rüyada hamam görmek arınmaya, yorgunluktan kurtulmaya ve kadınlar arasında sıcak bir dayanışmaya yorumlanır.",
+      "meaning": [
+        "Hamam, eski tabirlerde dertlerin, yorgunluğun ve sıkıntıların yıkanıp gittiği yer olarak okunur. Mermer kurnaları, buharı, sıcak taşıyla bir hamamda olmak; ferahlamaya, bir hastalığın ya da kaygının geçmesine yorulur. Kurnadan akan ılık su huzur, kese yapmak ise eski bir yükten kurtulmak demektir.",
+        "Hamam aynı zamanda kadınların bir araya gelip sohbet ettiği, birbirine destek olduğu bir yerdir. Rüyada hamamda arkadaşlarınla ya da ailenin kadınlarıyla olmak, onlarla bağının güçleneceğini gösterir. Kendine bir bakım günü ayırmak, uzun bir banyo yapmak da bu rüyanın güzel bir cevabıdır."
+      ],
+      "variants": [
+        [
+          "Rüyada hamamda yıkanmak",
+          "Üzerindeki yorgunluk ve sıkıntının gideceğine yorulur."
+        ],
+        [
+          "Rüyada hamamda kese yapmak",
+          "Eski bir alışkanlığı ya da kırgınlığı geride bırakacağına işaret sayılır."
+        ],
+        [
+          "Rüyada gelin hamamı görmek",
+          "Ailede bir kutlamaya ve kadınlar arasında neşeli bir toplanmaya yorulur."
+        ],
+        [
+          "Rüyada hamamda bunalmak",
+          "Biraz fazla yük aldığını, nefes alacak bir alana ihtiyacın olduğunu anlatır."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Arınma, ferahlama ve dayanışma anlamına gelir.",
+      "match": [
+        "hamam",
+        "hamamda",
+        "hamama",
+        "hamamdan",
+        "kurna",
+        "kese",
+        "göbek taşı",
+        "sauna"
+      ]
+    },
+    "en": {
+      "name": "Turkish bath",
+      "title": "Dreaming of a Turkish bath",
+      "short": "A hamam in a dream is read as cleansing, washing away tiredness and warm closeness among women.",
+      "meaning": [
+        "A hamam is a traditional Turkish bath with marble basins, steam and a heated stone slab in the middle. Old dream books read it as the place where worries and tiredness are washed away. Being in one is linked with relief and an illness or anxiety passing. Warm water from the basin means calm, and a scrub with the rough kese mitt means shedding an old burden.",
+        "The hamam is also where women have long gathered to chat and look after one another. Being there with friends or the women of your family suggests your bond with them will grow. Setting aside a pampering day or taking a long bath is a lovely answer to this dream."
+      ],
+      "variants": [
+        [
+          "Washing in a hamam",
+          "Tiredness and worries are about to wash away."
+        ],
+        [
+          "Being scrubbed in a hamam",
+          "You will leave an old habit or hurt behind."
+        ],
+        [
+          "A bridal hamam",
+          "A family celebration and a cheerful gathering of women. Brides traditionally visit the hamam with friends before the wedding."
+        ],
+        [
+          "Feeling overwhelmed in a hamam",
+          "You have taken on a bit too much and need room to breathe."
+        ]
+      ],
+      "good": "A very good sign. It means cleansing, relief and solidarity.",
+      "match": [
+        "hamam",
+        "turkish bath",
+        "steam bath",
+        "sauna",
+        "bathhouse"
+      ]
+    }
+  },
+  {
+    "id": "gym",
+    "cat": "places",
+    "related": [
+      "swimming-pool",
+      "school",
+      "hamam",
+      "office"
+    ],
+    "tr": {
+      "name": "Spor salonu",
+      "title": "Rüyada spor salonu görmek",
+      "short": "Rüyada spor salonu görmek kendine yatırım yapmaya, güçlenmeye ve bir hedef için disiplinle çalışmaya yorumlanır.",
+      "meaning": [
+        "Spor salonu, tabirlerde güç, sağlık ve kararlılık olarak okunur. Salonda keyifle çalışmak, hem bedenen hem zihnen toparlanacağın bir döneme yorulur. Ağırlık kaldırmak, üzerindeki bir sorumluluğu rahatça taşıyabileceğine; koşu bandında koşmak ise bir hedefe doğru istikrarla ilerlediğine işaret sayılır.",
+        "Bu rüya bazen kendine daha çok özen göstermek istediğin, bir alışkanlık edinmeye karar verdiğin günlerde gelir. Belki de bir konuda daha güçlü olmak istiyorsun. Salonda zorlandıysan kendine fazla yüklenme; küçük ve düzenli adımlar en sağlam ilerlemeyi getirir."
+      ],
+      "variants": [
+        [
+          "Rüyada spor salonunda çalışmak",
+          "Kendine yatırım yapacağına ve güçleneceğine yorulur."
+        ],
+        [
+          "Rüyada ağırlık kaldırmak",
+          "Bir yükü başarıyla taşıyacağına işaret sayılır."
+        ],
+        [
+          "Rüyada koşu bandında koşmak",
+          "Emek verdiğin bir konuda sabırla ilerlediğini anlatır. Sonuç yavaş ama kesin gelir."
+        ],
+        [
+          "Rüyada spor salonunda yorulmak",
+          "Kendine fazla yüklendiğini gösterir. Dinlenmek de antrenmanın parçasıdır."
+        ]
+      ],
+      "good": "İyiye yorulur. Güç, sağlık ve kararlılık anlamına gelir.",
+      "match": [
+        "spor salonu",
+        "spor salonunda",
+        "gym",
+        "fitness",
+        "koşu bandı",
+        "ağırlık",
+        "pilates",
+        "antrenman"
+      ]
+    },
+    "en": {
+      "name": "Gym",
+      "title": "Dreaming of a gym",
+      "short": "A gym in a dream points to investing in yourself, getting stronger and working steadily toward a goal.",
+      "meaning": [
+        "Dream books read the gym as strength, health and determination. Working out happily there is linked with a time of pulling yourself together in both body and mind. Lifting weights means you can carry a responsibility with ease, and running on a treadmill shows steady progress toward a goal.",
+        "This dream sometimes comes when you want to look after yourself more or have decided to build a new habit. Maybe you want to feel stronger about something in particular. If you were struggling in the gym, go easy on yourself, since small regular steps bring the sturdiest progress."
+      ],
+      "variants": [
+        [
+          "Working out at a gym",
+          "You will invest in yourself and grow stronger."
+        ],
+        [
+          "Lifting weights",
+          "You will carry a load successfully."
+        ],
+        [
+          "Running on a treadmill",
+          "Patient progress on something you care about. The result comes slowly but surely."
+        ],
+        [
+          "Getting exhausted at the gym",
+          "You are pushing yourself too hard. Rest is part of training too."
+        ]
+      ],
+      "good": "A good sign. It means strength, health and determination.",
+      "match": [
+        "gym",
+        "gyms",
+        "fitness",
+        "workout",
+        "working out",
+        "treadmill",
+        "lifting weights",
+        "pilates"
+      ]
+    }
+  },
+  {
+    "id": "swimming-pool",
+    "cat": "places",
+    "related": [
+      "hamam",
+      "gym",
+      "summer-house",
+      "hotel"
+    ],
+    "tr": {
+      "name": "Havuz",
+      "title": "Rüyada havuz görmek",
+      "short": "Rüyada havuz görmek duygularının dengesine, rahatlamaya ve keyifli, tatil havasında geçecek günlere yorumlanır.",
+      "meaning": [
+        "Havuz, tabirlerde temiz ve sakin duygular olarak okunur. Berrak, mavi bir havuz görmek gönül rahatlığına, huzurlu bir döneme ve bol keyifli anlara yorulur. Havuzda rahatça yüzmek, duygularını iyi yönettiğine ve işlerinin kolay ilerleyeceğine işaret sayılır.",
+        "Havuzun suyu bulanıksa ya da boşsa, son zamanlarda duygusal olarak biraz yorulduğunu düşünebilirsin. Havuza atlamakta tereddüt etmek ise yeni bir şeye başlamadan önceki küçük çekingenliği anlatır. Suyun sıcaklığına bak: ılık su rahatlık, soğuk su ise uyanış ve tazelenme demektir."
+      ],
+      "variants": [
+        [
+          "Rüyada havuzda yüzmek",
+          "Duygusal dengeye ve keyifli günlere yorulur."
+        ],
+        [
+          "Rüyada boş havuz görmek",
+          "Bir şeye hevesini kaybettiğini anlatır. Küçük bir yenilik heyecanı geri getirir."
+        ],
+        [
+          "Rüyada havuza atlamak",
+          "Bir konuda cesaretle ilk adımı atacağına işaret sayılır."
+        ],
+        [
+          "Rüyada bulanık havuz görmek",
+          "Kafanı karıştıran bir duyguyu netleştirme ihtiyacına yorulur."
+        ]
+      ],
+      "good": "Genelde iyiye yorulur. Berrak bir havuz huzur ve keyif anlamına gelir.",
+      "match": [
+        "havuz",
+        "havuzda",
+        "havuza",
+        "havuzdan",
+        "havuzu",
+        "yüzme havuzu"
+      ]
+    },
+    "en": {
+      "name": "Swimming pool",
+      "title": "Dreaming of a swimming pool",
+      "short": "A swimming pool in a dream reflects emotional balance, relaxation and easy, holiday-like days ahead.",
+      "meaning": [
+        "Dream books read a pool as clear, calm feelings. A clean blue pool is linked with peace of mind, a quiet period and plenty of pleasant moments. Swimming easily in it means you are handling your emotions well and things will move smoothly.",
+        "If the water was murky or the pool was empty, you may have been a little emotionally drained lately. Hesitating at the edge shows the small shyness before starting something new. Notice the temperature: warm water means comfort, cold water means waking up and feeling refreshed."
+      ],
+      "variants": [
+        [
+          "Swimming in a pool",
+          "Emotional balance and enjoyable days."
+        ],
+        [
+          "An empty pool",
+          "You have lost interest in something. A small change can bring the excitement back."
+        ],
+        [
+          "Jumping into a pool",
+          "You will bravely take the first step on something."
+        ],
+        [
+          "A murky pool",
+          "A feeling that confuses you needs sorting out."
+        ]
+      ],
+      "good": "Mostly a good sign. A clear pool means calm and enjoyment.",
+      "match": [
+        "swimming pool",
+        "pool",
+        "pools",
+        "swimming in a pool"
+      ]
+    }
+  },
+  {
+    "id": "summer-house",
+    "cat": "places",
+    "related": [
+      "house",
+      "swimming-pool",
+      "village",
+      "tent"
+    ],
+    "tr": {
+      "name": "Yazlık",
+      "title": "Rüyada yazlık görmek",
+      "short": "Rüyada yazlık görmek tatil isteğine, aileyle geçirilecek rahat günlere ve iş telaşından uzak bir molaya yorumlanır.",
+      "meaning": [
+        "Yazlık ev, tabirlerde dinlenme, neşe ve tasasız zamanlar olarak okunur. Denize yakın, bahçeli bir yazlıkta olmak; sıkıntılı bir dönemin ardından gelecek rahatlığa, aileyle ya da arkadaşlarla geçecek güzel günlere yorulur. Yazlığın kapısını açmak, uzun süredir beklediğin bir molanın yaklaştığına işaret sayılır.",
+        "Çocukken gittiğin bir yazlığı görmek, o yazların kokusunu, akşam sohbetlerini özlediğini gösterebilir. Belki bir süredir gerçekten tatil yapmadın. Uzun bir hafta sonu bile bu özlemi karşılayabilir. Yazlık kapalı ya da tozluysa, kendine dinlenme izni vermediğini düşünebilirsin."
+      ],
+      "variants": [
+        [
+          "Rüyada yazlığa gitmek",
+          "Yakın zamanda rahatlayacağın bir molaya yorulur."
+        ],
+        [
+          "Rüyada çocukluk yazlığını görmek",
+          "Tasasız günlere ve eski arkadaşlıklara duyulan özlemi anlatır."
+        ],
+        [
+          "Rüyada yazlık almak",
+          "Kendine dinlenme ve keyif alanı açacağına işaret sayılır."
+        ],
+        [
+          "Rüyada kışın yazlıkta olmak",
+          "Kalabalıktan uzaklaşıp kafa dinleme ihtiyacına yorulur."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Dinlenme, aile keyfi ve tatil anlamına gelir.",
+      "match": [
+        "yazlık",
+        "yazlıkta",
+        "yazlığa",
+        "yazlıktan",
+        "yazlık ev",
+        "site",
+        "sahil evi",
+        "deniz evi"
+      ]
+    },
+    "en": {
+      "name": "Summer house",
+      "title": "Dreaming of a summer house",
+      "short": "A summer house in a dream points to a wish for a holiday, relaxed days with family and a break from the rush of work.",
+      "meaning": [
+        "Many Turkish families have a yazlık, a simple summer home near the sea where they spend the hot months. Dream books read a place like this as rest, cheer and carefree time. Being in a summer house with a garden near the water is linked with relief after a stressful stretch and lovely days with family or friends.",
+        "Seeing a summer house from your childhood can show you miss the smell of those summers and the long evening chats. Maybe you have not had a real holiday in a while, and even a long weekend could help. If the house was shut up and dusty, you may not be giving yourself permission to rest."
+      ],
+      "variants": [
+        [
+          "Going to a summer house",
+          "A restful break is coming soon."
+        ],
+        [
+          "Your childhood summer house",
+          "You miss carefree days and old friends."
+        ],
+        [
+          "Buying a summer house",
+          "You will make room for rest and enjoyment in your life."
+        ],
+        [
+          "Being at a summer house in winter",
+          "A need to step away from the crowd and clear your head."
+        ]
+      ],
+      "good": "A very good sign. It means rest, family fun and holidays.",
+      "match": [
+        "summer house",
+        "beach house",
+        "holiday home",
+        "vacation home",
+        "seaside house"
+      ]
+    }
+  },
+  {
+    "id": "tent",
+    "cat": "places",
+    "related": [
+      "summer-house",
+      "village",
+      "house",
+      "road"
+    ],
+    "tr": {
+      "name": "Çadır",
+      "title": "Rüyada çadır görmek",
+      "short": "Rüyada çadır görmek özgürlüğe, sade yaşama ve geçici ama keyifli bir döneme yorumlanır.",
+      "meaning": [
+        "Çadır, tabirlerde hafif yük ve özgürlük olarak okunur. Doğada bir çadır kurmak, kısa süreli ama güzel bir değişikliğe, bir geziye ya da hayatında sade bir düzene geçeceğine yorulur. Kalabalık bir kamp alanında olmak ise yeni arkadaşlıklar ve neşeli günler demektir.",
+        "Bu rüya bazen ağır sorumluluklardan biraz sıyrılma isteğini gösterir. Az eşyayla, az kaygıyla yaşamanın nasıl olacağını merak ediyor olabilirsin. Çadırın rüzgarda sallanması, şu sıralar kendini biraz geçici ve dengesiz hissettiğini anlatabilir; sağlam bir rutin bu hissi yatıştırır."
+      ],
+      "variants": [
+        [
+          "Rüyada çadır kurmak",
+          "Yeni bir düzen kuracağına ve kendi başına bir işe girişeceğine yorulur."
+        ],
+        [
+          "Rüyada çadırda uyumak",
+          "Sadeleşme ve doğaya yakın olma isteğini anlatır."
+        ],
+        [
+          "Rüyada çadırın yıkılması",
+          "Geçici bir planın değişeceğine ama daha iyisinin geleceğine işaret sayılır."
+        ],
+        [
+          "Rüyada kamp yapmak",
+          "Arkadaşlarla neşeli bir gezi ve hafiflemiş günler habercisi sayılır."
+        ]
+      ],
+      "good": "İyiye yorulur. Özgürlük, sadelik ve keyifli değişiklik anlamına gelir.",
+      "match": [
+        "çadır",
+        "çadırda",
+        "çadıra",
+        "çadırdan",
+        "kamp",
+        "kampta",
+        "kamp yapmak",
+        "kamp alanı"
+      ]
+    },
+    "en": {
+      "name": "Tent",
+      "title": "Dreaming of a tent",
+      "short": "A tent in a dream points to freedom, simple living and a short but enjoyable phase of life.",
+      "meaning": [
+        "Dream books read a tent as travelling light and being free. Pitching a tent in nature is linked with a brief but pleasant change, a trip or a move toward a simpler routine. Being at a busy campsite means new friendships and cheerful days.",
+        "Sometimes the dream shows a wish to slip out from under heavy responsibilities for a while. You may be curious what it would be like to live with less stuff and fewer worries. A tent shaking in the wind can show you feel a bit unsettled right now, and a steady routine calms that feeling."
+      ],
+      "variants": [
+        [
+          "Pitching a tent",
+          "You will set up something new and strike out on your own."
+        ],
+        [
+          "Sleeping in a tent",
+          "A wish to simplify and be close to nature."
+        ],
+        [
+          "A tent collapsing",
+          "A temporary plan will change, and something better will follow."
+        ],
+        [
+          "Going camping",
+          "A fun trip with friends and lighter days."
+        ]
+      ],
+      "good": "A good sign. It means freedom, simplicity and a pleasant change.",
+      "match": [
+        "tent",
+        "tents",
+        "camping",
+        "campsite",
+        "camp"
+      ]
+    }
+  },
+  {
+    "id": "maze",
+    "cat": "places",
+    "related": [
+      "corridor",
+      "wall",
+      "road",
+      "tunnel"
+    ],
+    "tr": {
+      "name": "Labirent",
+      "title": "Rüyada labirent görmek",
+      "short": "Rüyada labirent görmek kafa karışıklığına, birden fazla seçenek arasında kalmaya ve sonunda çıkışı bulmaya yorumlanır.",
+      "meaning": [
+        "Labirent, tabirlerde karmaşık bir durum ve onun çözümü olarak okunur. İçinde dolaşmak, şu sıralar kafanı kurcalayan bir meseleyle uğraştığını gösterir. Çıkışı bulmak ise en sevilen işarettir: zor görünen bir işi akıl ve sabırla çözeceğine, bir sıkıntıdan kurtulacağına yorulur.",
+        "Labirentte kaybolmak sinir bozucu olabilir ama bu his gerçek hayatta bir karar öncesindeki doğal kararsızlıktır. Her yolu aynı anda düşünmek yerine bir tanesini seçip denemek işe yarar. Rüyada biri sana yol gösterdiyse, gerçekte de yardım istemek çözümü hızlandırır."
+      ],
+      "variants": [
+        [
+          "Rüyada labirentten çıkmak",
+          "Karışık bir durumu çözeceğine ve ferahlayacağına yorulur."
+        ],
+        [
+          "Rüyada labirentte kaybolmak",
+          "Seçenekler arasında kararsız kaldığını anlatır. Tek tek denemek yol açar."
+        ],
+        [
+          "Rüyada labirentte biriyle olmak",
+          "Bir sorunu o kişiyle birlikte çözeceğinize işaret sayılır."
+        ],
+        [
+          "Rüyada labirente yukarıdan bakmak",
+          "Bir konuyu bütünüyle görmeye başladığına ve çözümü bulacağına yorulur."
+        ]
+      ],
+      "good": "Çıkış bulunduysa çok iyiye yorulur. Kaybolmak bile çözüme yakın olmayı anlatır.",
+      "match": [
+        "labirent",
+        "labirentte",
+        "labirentten",
+        "labirente",
+        "içinden çıkamadım",
+        "çıkışı bulamadım"
+      ]
+    },
+    "en": {
+      "name": "Maze",
+      "title": "Dreaming of a maze",
+      "short": "A maze in a dream points to confusion, being stuck between several options and finally finding the way out.",
+      "meaning": [
+        "Dream books read a maze as a tangled situation and its solution. Wandering inside one shows you are dealing with something that keeps your mind busy. Finding the exit is a favourite sign: you will solve a hard-looking problem with patience and clear thinking, and be free of a worry.",
+        "Getting lost in a maze can be maddening, but in real life that feeling is just the natural hesitation before a decision. Rather than weighing every path at once, picking one and trying it helps. If someone showed you the way in the dream, asking for help in real life will speed things up too."
+      ],
+      "variants": [
+        [
+          "Finding your way out of a maze",
+          "You will untangle a messy situation and feel relief."
+        ],
+        [
+          "Getting lost in a maze",
+          "You are undecided between options. Trying them one at a time opens the way."
+        ],
+        [
+          "Being in a maze with someone",
+          "You and that person will solve a problem together."
+        ],
+        [
+          "Seeing a maze from above",
+          "You are starting to see the whole picture and will find the answer."
+        ]
+      ],
+      "good": "A very good sign if you find the exit. Even being lost means a solution is close.",
+      "match": [
+        "maze",
+        "mazes",
+        "labyrinth",
+        "couldn't find the way out"
+      ]
+    }
+  },
+  {
+    "id": "road",
+    "cat": "places",
+    "related": [
+      "highway",
+      "street",
+      "bridge",
+      "car"
+    ],
+    "tr": {
+      "name": "Yol",
+      "title": "Rüyada yol görmek",
+      "short": "Rüyada yol görmek hayatında gittiğin yöne, hedeflerine ve önündeki dönemin nasıl geçeceğine yorumlanır.",
+      "meaning": [
+        "Yol, tabirlerde kişinin hayattaki gidişatı olarak okunur. Düz, geniş ve aydınlık bir yol, işlerinin rahat ilerleyeceğine, hedefine engelsiz ulaşacağına yorulur. Ağaçlı, çiçekli bir yolda yürümek gönül huzuru, yeni açılmış bir yol ise önünde beklemediğin bir fırsat demektir.",
+        "Taşlı, çamurlu ya da virajlı bir yol, şu sıralar biraz zorlandığını gösterebilir. Ama tabirlerde yolun sonuna varmak her zaman iyiye yorulur. Yolda kiminle yürüdüğüne de bak; yanındaki kişi bu dönemde sana destek olacak biri olabilir. Yalnızsan, kendi kararlarını vermeye hazır olduğun düşünülür."
+      ],
+      "variants": [
+        [
+          "Rüyada düz ve geniş yol görmek",
+          "İşlerin engelsiz ilerleyeceğine yorulur."
+        ],
+        [
+          "Rüyada toprak yolda yürümek",
+          "Sade ama sağlam adımlarla ilerleyeceğine işaret sayılır."
+        ],
+        [
+          "Rüyada yolda kaybolmak",
+          "Bir konuda yön aradığını anlatır. Küçük bir plan yolu netleştirir."
+        ],
+        [
+          "Rüyada yolun kapanması",
+          "Bir planın gecikebileceğini ama başka bir yolun açılacağını gösterir."
+        ],
+        [
+          "Rüyada virajlı yol görmek",
+          "İnişli çıkışlı ama sonunda iyi biten bir döneme yorulur."
+        ]
+      ],
+      "good": "Genelde iyiye yorulur. Yol ne kadar düz ve aydınlıksa yorum o kadar güzeldir.",
+      "match": [
+        "yol",
+        "yolu",
+        "yolda",
+        "yola",
+        "yoldan",
+        "yollar",
+        "yolları",
+        "toprak yol",
+        "patika",
+        "patikada"
+      ]
+    },
+    "en": {
+      "name": "Road",
+      "title": "Dreaming of a road",
+      "short": "A road in a dream reflects the direction your life is taking, your goals and how the coming period may go.",
+      "meaning": [
+        "Dream books read a road as the course of your life. A straight, wide, well-lit road means things will move easily and you will reach your goal without hold-ups. Walking a road lined with trees and flowers is linked with peace of mind, and a freshly opened road with an opportunity you did not expect.",
+        "A rocky, muddy or winding road may show you are finding things a bit hard right now. Still, reaching the end of the road is always read as a good sign. Notice who was walking with you, since that person may support you in this period. If you were alone, you are ready to make your own choices."
+      ],
+      "variants": [
+        [
+          "A straight, wide road",
+          "Things will move forward without obstacles."
+        ],
+        [
+          "Walking down a dirt road",
+          "Simple but steady steps forward."
+        ],
+        [
+          "Getting lost on a road",
+          "You are looking for direction. A small plan makes the way clearer."
+        ],
+        [
+          "A blocked road",
+          "A plan may be delayed, but another route will open."
+        ],
+        [
+          "A winding road",
+          "A bumpy stretch that ends well."
+        ]
+      ],
+      "good": "Mostly a good sign. The straighter and brighter the road, the better the reading.",
+      "match": [
+        "road",
+        "roads",
+        "path",
+        "dirt road",
+        "country road",
+        "pathway"
+      ]
+    }
+  },
+  {
+    "id": "highway",
+    "cat": "places",
+    "related": [
+      "road",
+      "car",
+      "driving-a-car",
+      "truck"
+    ],
+    "tr": {
+      "name": "Otoyol",
+      "title": "Rüyada otoyol görmek",
+      "short": "Rüyada otoyol görmek hızlı ilerlemeye, hedefe kısa yoldan ulaşmaya ve hayatın temposunun artmasına yorumlanır.",
+      "meaning": [
+        "Otoyol, tabirlerde hız ve hedefe kararlılıkla gitmek olarak okunur. Açık, trafiksiz bir otoyolda ilerlemek, işlerinin beklediğinden hızlı yürüyeceğine, önündeki engellerin kalkacağına yorulur. Geniş şeritler, birden fazla seçeneğin olduğunu ve hepsinin seni bir yere götürebileceğini anlatır.",
+        "Otoyolda trafikte sıkışmak ya da çıkışı kaçırmak, son günlerde hızına yetişmekte zorlandığını gösterebilir. Bazen bir sonraki çıkışı beklemek yeterlidir. Çok hızlı gidiyorsan, biraz yavaşlayıp manzaraya bakmanın, yani anın tadını çıkarmanın zamanı gelmiş olabilir."
+      ],
+      "variants": [
+        [
+          "Rüyada boş otoyolda gitmek",
+          "Engelsiz ve hızlı bir ilerleme dönemine yorulur."
+        ],
+        [
+          "Rüyada otoyolda trafiğe takılmak",
+          "Bir konuda beklemek zorunda kalacağını ama yolun açılacağını anlatır."
+        ],
+        [
+          "Rüyada otoyol çıkışını kaçırmak",
+          "Bir fırsatı kaçırma kaygısına işaret eder. Başka çıkışlar da vardır."
+        ],
+        [
+          "Rüyada gece otoyolda olmak",
+          "Belirsiz görünen bir konuda yine de doğru yönde ilerlediğine yorulur."
+        ]
+      ],
+      "good": "Genelde iyiye yorulur. Hız, ilerleme ve kararlılık anlamına gelir.",
+      "match": [
+        "otoyol",
+        "otoyolda",
+        "otoyola",
+        "otoban",
+        "otobanda",
+        "çevre yolu",
+        "şerit",
+        "gişeler"
+      ]
+    },
+    "en": {
+      "name": "Highway",
+      "title": "Dreaming of a highway",
+      "short": "A highway in a dream points to fast progress, reaching a goal by the quickest route and life picking up speed.",
+      "meaning": [
+        "Dream books read a highway as speed and heading toward a goal with resolve. Cruising along an open, empty highway means things will move faster than you expected and obstacles will clear. Wide lanes suggest you have several options, and any of them could take you somewhere good.",
+        "Being stuck in traffic or missing your exit can show you are struggling to keep up lately. Sometimes simply waiting for the next exit is enough. If you were driving very fast, it may be time to slow down and look at the view, in other words to enjoy the moment a little."
+      ],
+      "variants": [
+        [
+          "Driving on an empty highway",
+          "A period of fast progress with nothing in the way."
+        ],
+        [
+          "Getting stuck in highway traffic",
+          "You will need to wait on something, but the road will clear."
+        ],
+        [
+          "Missing a highway exit",
+          "A fear of missing a chance. There are other exits."
+        ],
+        [
+          "Being on a highway at night",
+          "Even if things feel uncertain, you are moving in the right direction."
+        ]
+      ],
+      "good": "Mostly a good sign. It means speed, progress and determination.",
+      "match": [
+        "highway",
+        "highways",
+        "motorway",
+        "freeway",
+        "expressway"
+      ]
+    }
+  },
+  {
+    "id": "car",
+    "cat": "places",
+    "related": [
+      "driving-a-car",
+      "new-car",
+      "car-breaking-down",
+      "taxi"
+    ],
+    "tr": {
+      "name": "Araba",
+      "title": "Rüyada araba görmek",
+      "short": "Rüyada araba görmek hayatının kontrolüne, ilerleme hızına ve bir hedefe doğru kendi imkanlarınla gitmeye yorumlanır.",
+      "meaning": [
+        "Araba, tabirlerde kişinin hayatta ilerleme şekli olarak okunur. Temiz, güzel bir araba görmek, işlerinin yolunda gideceğine, saygınlığının artacağına ve bir hedefe kolayca ulaşacağına yorulur. Arabanın rengi de önemlidir: beyaz araba ferahlık, kırmızı araba heyecan, siyah araba ise ciddi bir iş anlamına gelir.",
+        "Rüyada arabanın neresinde oturduğuna bak. Direksiyondaysan hayatının kontrolünü elinde tutuyorsun demektir. Arka koltukta oturuyorsan, şu sıralar bazı kararları başkalarına bıraktığını düşünebilirsin. Bunun kötü bir yanı yok, ama ne istediğini söylemek seni daha rahat hissettirir."
+      ],
+      "variants": [
+        [
+          "Rüyada beyaz araba görmek",
+          "Ferah, temiz ve sorunsuz bir döneme yorulur."
+        ],
+        [
+          "Rüyada kırmızı araba görmek",
+          "Heyecanlı, hareketli ve cesaret isteyen bir dönemin habercisi sayılır."
+        ],
+        [
+          "Rüyada arabanın arka koltuğunda oturmak",
+          "Bazı kararları başkalarına bıraktığını anlatır. Sesini duyurmak iyi gelir."
+        ],
+        [
+          "Rüyada arabayla kaza yapmak",
+          "Fazla hızlı gittiğin bir konuda dikkat etmen gerektiğini hatırlatır. Genelde gerçek bir kazaya yorulmaz."
+        ],
+        [
+          "Rüyada arabanın çalınması",
+          "Emeğinin başkasına mal edilmesinden korktuğunu gösterir. Hakkını sakin bir şekilde savunabilirsin."
+        ]
+      ],
+      "good": "Genelde iyiye yorulur. İlerleme, bağımsızlık ve kontrol anlamına gelir.",
+      "match": [
+        "araba",
+        "arabası",
+        "arabada",
+        "arabaya",
+        "arabadan",
+        "arabam",
+        "araç",
+        "otomobil",
+        "oto"
+      ]
+    },
+    "en": {
+      "name": "Car",
+      "title": "Dreaming of a car",
+      "short": "A car in a dream is about control over your life, the pace of your progress and heading toward a goal under your own steam.",
+      "meaning": [
+        "Dream books read a car as the way you move through life. A clean, beautiful car means things will go well, your standing will rise and you will reach a goal easily. The colour matters too: a white car means ease, a red one excitement, and a black one a serious undertaking.",
+        "Notice where you were sitting. At the wheel, you are holding the reins of your life. In the back seat, you may be leaving some decisions to others right now. Nothing wrong with that, but saying what you want will make you feel more at ease."
+      ],
+      "variants": [
+        [
+          "A white car",
+          "A smooth, clear, trouble-free period."
+        ],
+        [
+          "A red car",
+          "An exciting, busy stretch that calls for courage."
+        ],
+        [
+          "Sitting in the back seat of a car",
+          "You are leaving decisions to others. Speaking up will help."
+        ],
+        [
+          "Having a car accident",
+          "A nudge to be careful where you are rushing. Not read as a real accident."
+        ],
+        [
+          "Your car being stolen",
+          "A worry that someone will take credit for your work. You can calmly stand up for yourself."
+        ]
+      ],
+      "good": "Mostly a good sign. It means progress, independence and control.",
+      "match": [
+        "car",
+        "cars",
+        "my car",
+        "automobile",
+        "vehicle"
+      ]
+    }
+  },
+  {
+    "id": "new-car",
+    "cat": "places",
+    "related": [
+      "car",
+      "driving-a-car",
+      "new-house",
+      "highway"
+    ],
+    "tr": {
+      "name": "Yeni araba",
+      "title": "Rüyada yeni araba görmek",
+      "short": "Rüyada yeni araba görmek yeni bir başlangıca, artan imkanlara ve hayatında daha hızlı ilerleyeceğin bir döneme yorumlanır.",
+      "meaning": [
+        "Yeni araba, tabirlerde yükselmenin ve yeniliğin işaretidir. Yeni bir araba almak ya da hediye edilmesi, işte terfiye, kazancın artmasına ya da hayatında yeni bir dönemin başlamasına yorulur. Parlak, temiz bir yeni araba ise itibarının artacağını ve çevrende takdir göreceğini anlatır.",
+        "Bu rüya çoğu zaman kendini yenilemek, hayatına yeni bir hız katmak istediğin günlerde gelir. Yeni bir iş, yeni bir hobi ya da yeni bir alışkanlık olabilir. Arabayı sürerken keyifliysen bu değişikliğe hazırsın. Arabayı kullanmakta zorlanıyorsan, yeni duruma alışmak için kendine biraz zaman tanı."
+      ],
+      "variants": [
+        [
+          "Rüyada yeni araba almak",
+          "Emeğinin karşılığını alıp bir adım öne çıkacağına yorulur."
+        ],
+        [
+          "Rüyada yeni araba hediye edilmesi",
+          "Birinin desteğiyle beklemediğin bir fırsat yakalayacağına işaret sayılır."
+        ],
+        [
+          "Rüyada yeni arabayı çizdirmek",
+          "Yeni bir şeyi korumak için fazla endişelendiğini anlatır. Biraz rahatla."
+        ],
+        [
+          "Rüyada lüks araba görmek",
+          "Bolluk ve takdir göreceğin parlak bir dönem habercisi sayılır."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Yenilik, yükselme ve fırsat anlamına gelir.",
+      "match": [
+        "yeni araba",
+        "yeni arabam",
+        "araba almak",
+        "araba aldım",
+        "araba aldık",
+        "lüks araba",
+        "sıfır araba"
+      ]
+    },
+    "en": {
+      "name": "New car",
+      "title": "Dreaming of a new car",
+      "short": "A new car in a dream points to a fresh start, growing means and a period where you move ahead faster.",
+      "meaning": [
+        "Dream books read a new car as a sign of rising and renewal. Buying one or being given one is linked with a promotion, more income or a new chapter starting. A shiny new car means your reputation will grow and people around you will appreciate you.",
+        "This dream often comes when you want to refresh yourself and add some speed to your life. It might be a new job, a new hobby or a new habit. If you enjoyed driving it, you are ready for the change. If you struggled to handle it, give yourself a little time to settle in."
+      ],
+      "variants": [
+        [
+          "Buying a new car",
+          "You will be rewarded for your efforts and move a step ahead."
+        ],
+        [
+          "Being given a new car",
+          "With someone's support you will catch a chance you did not expect."
+        ],
+        [
+          "Scratching a new car",
+          "You are worrying too much about protecting something new. Relax a little."
+        ],
+        [
+          "A luxury car",
+          "A bright period of plenty and recognition."
+        ]
+      ],
+      "good": "A very good sign. It means renewal, rising and opportunity.",
+      "match": [
+        "new car",
+        "buying a car",
+        "bought a car",
+        "luxury car",
+        "brand new car"
+      ]
+    }
+  },
+  {
+    "id": "car-breaking-down",
+    "cat": "places",
+    "related": [
+      "car",
+      "driving-a-car",
+      "road",
+      "taxi"
+    ],
+    "tr": {
+      "name": "Arabanın bozulması",
+      "title": "Rüyada arabanın bozulması",
+      "short": "Rüyada arabanın bozulması bir mola verme ihtiyacına, bir planın kısa süre gecikmesine ve enerjini toplamaya yorumlanır.",
+      "meaning": [
+        "Bozulan araba tabirlerde büyük bir kötülüğe yorulmaz; daha çok yolda kısa bir duraklama olarak okunur. Bir işin biraz gecikeceğini, planlarının gözden geçirilmesi gerektiğini anlatır. Arabayı tamir edip yola devam etmek ise sorunu kendi becerinle çözeceğine işaret sayılır.",
+        "Bu rüya çoğu zaman fazla yorulduğun, yakıtının bittiğini hissettiğin günlerde gelir. Bedenin ve zihnin biraz dinlenmek istiyor olabilir. Yolda biri yardıma geldiyse, gerçekte de destek isteyebileceğin insanlar olduğunu hatırla. Kısa bir mola, yolun geri kalanını daha keyifli yapar."
+      ],
+      "variants": [
+        [
+          "Rüyada arabanın benzininin bitmesi",
+          "Enerjinin azaldığını anlatır. Dinlenmek ve kendine vakit ayırmak iyi gelir."
+        ],
+        [
+          "Rüyada arabanın lastiğinin patlaması",
+          "Küçük ve çabuk çözülecek bir aksaklığa yorulur."
+        ],
+        [
+          "Rüyada bozulan arabayı tamir etmek",
+          "Bir sorunu kendi becerinle çözeceğine işaret sayılır."
+        ],
+        [
+          "Rüyada arabanın çalışmaması",
+          "Bir işe başlamak için doğru zamanı beklediğini anlatır."
+        ]
+      ],
+      "good": "Göründüğü kadar kötü değildir. Kısa bir gecikme ve mola ihtiyacı olarak okunur.",
+      "match": [
+        "araba bozuldu",
+        "arabanın bozulması",
+        "araba çalışmadı",
+        "araba çalışmıyordu",
+        "lastik patladı",
+        "benzin bitti",
+        "yolda kaldım",
+        "yolda kaldık"
+      ]
+    },
+    "en": {
+      "name": "Car breaking down",
+      "title": "Dreaming of your car breaking down",
+      "short": "A car breaking down in a dream points to needing a break, a plan running a little late and the chance to recharge.",
+      "meaning": [
+        "Dream books do not read a broken-down car as a disaster; it is more of a short stop by the roadside. It suggests something will be a little delayed and your plans may need a second look. Fixing the car and driving on means you will solve the problem with your own skills.",
+        "This dream often comes when you are worn out and feel your tank is empty. Your body and mind may be asking for rest. If someone stopped to help, remember there are people you can lean on in real life too. A short pause makes the rest of the drive more enjoyable."
+      ],
+      "variants": [
+        [
+          "Running out of petrol",
+          "Your energy is low. Resting and making time for yourself will help."
+        ],
+        [
+          "A flat tyre",
+          "A small hitch that will be fixed quickly."
+        ],
+        [
+          "Repairing a broken-down car",
+          "You will solve a problem with your own skill."
+        ],
+        [
+          "A car that will not start",
+          "You are waiting for the right moment to begin something."
+        ]
+      ],
+      "good": "Not as bad as it seems. Read as a short delay and a need for rest.",
+      "match": [
+        "car broke down",
+        "car breaking down",
+        "broken down car",
+        "car won't start",
+        "flat tyre",
+        "flat tire",
+        "ran out of gas",
+        "ran out of petrol"
+      ]
+    }
+  },
+  {
+    "id": "bus",
+    "cat": "places",
+    "related": [
+      "bus-stop",
+      "dolmus",
+      "metro",
+      "train"
+    ],
+    "tr": {
+      "name": "Otobüs",
+      "title": "Rüyada otobüs görmek",
+      "short": "Rüyada otobüs görmek başkalarıyla birlikte bir hedefe ilerlemeye, toplulukla uyuma ve sabırla gelecek sonuçlara yorumlanır.",
+      "meaning": [
+        "Otobüs, tabirlerde bir grupla birlikte ilerlemek olarak okunur. Rahat bir otobüste ilerlemek, okulda, işte ya da arkadaş çevrende uyum içinde bir hedefe yaklaşacağına yorulur. Otobüse binmek, beklediğin bir fırsatın geldiğine ve onu yakalayacağına işaret sayılır.",
+        "Kalabalık bir otobüste ayakta kalmak ya da yer bulamamak, son zamanlarda bir grup içinde kendine yer açmakta zorlandığını gösterebilir. Bu his geçicidir. Otobüsün nereye gittiğini bilmemek ise hayatında biraz akışa bıraktığın bir döneme işaret eder; arada bir durağı kontrol etmek iyi gelir."
+      ],
+      "variants": [
+        [
+          "Rüyada otobüse binmek",
+          "Bir fırsatı yakalayacağına ve ilerlemeye başlayacağına yorulur."
+        ],
+        [
+          "Rüyada kalabalık otobüs görmek",
+          "Bir grup içinde yerini bulmaya çalıştığını anlatır."
+        ],
+        [
+          "Rüyada otobüsten inmek",
+          "Bir dönemi tamamlayıp kendi yoluna devam edeceğine işaret sayılır."
+        ],
+        [
+          "Rüyada şehirlerarası otobüs görmek",
+          "Uzak bir yere gitmeye ya da uzaktan gelecek bir habere yorulur."
+        ]
+      ],
+      "good": "Genelde iyiye yorulur. Birlikte ilerleme ve yakalanan fırsatlar anlamına gelir.",
+      "match": [
+        "otobüs",
+        "otobüste",
+        "otobüse",
+        "otobüsten",
+        "otobüsü",
+        "şehirlerarası otobüs",
+        "otogar",
+        "metrobüs"
+      ]
+    },
+    "en": {
+      "name": "Bus",
+      "title": "Dreaming of a bus",
+      "short": "A bus in a dream points to moving toward a goal together with others, fitting into a group and results that come with patience.",
+      "meaning": [
+        "Dream books read a bus as moving forward along with a group. Riding a comfortable bus means you will get closer to a goal in harmony with people at school, at work or among friends. Getting on a bus suggests a chance you have been waiting for has arrived and you will take it.",
+        "Standing on a packed bus, or not finding a seat, can show you are finding it hard to make room for yourself in a group lately. That feeling passes. Not knowing where the bus is going points to a period where you are going with the flow, and checking the stops now and then helps."
+      ],
+      "variants": [
+        [
+          "Getting on a bus",
+          "You will catch a chance and start moving forward."
+        ],
+        [
+          "A crowded bus",
+          "You are trying to find your place in a group."
+        ],
+        [
+          "Getting off a bus",
+          "You will finish a chapter and continue on your own path."
+        ],
+        [
+          "A long-distance coach",
+          "A trip somewhere far, or news coming from far away."
+        ]
+      ],
+      "good": "Mostly a good sign. It means moving ahead together and catching chances.",
+      "match": [
+        "bus",
+        "buses",
+        "coach",
+        "on the bus",
+        "bus ride"
+      ]
+    }
+  },
+  {
+    "id": "dolmus",
+    "cat": "places",
+    "related": [
+      "bus",
+      "taxi",
+      "bus-stop",
+      "street"
+    ],
+    "tr": {
+      "name": "Dolmuş",
+      "title": "Rüyada dolmuş görmek",
+      "short": "Rüyada dolmuş görmek günlük hayatın akışına, küçük ama hızlı ilerlemelere ve yolda tanışacağın insanlara yorumlanır.",
+      "meaning": [
+        "Dolmuş ya da minibüs, tabirlerde gündelik işlerin kolayca halledilmesi olarak okunur. Dolmuşa binip rahatça yer bulmak, küçük işlerinin hızla yoluna gireceğine yorulur. Dolmuşta tanıdık biriyle karşılaşmak ise eski bir dostla tesadüfen görüşmeye ya da sohbetten çıkacak güzel bir habere işaret sayılır.",
+        "Dolmuşun dolmasını beklemek, bir işin başlaması için başkalarının da hazır olmasını beklediğini gösterebilir. Biraz sabır gerekir ama dolmuş sonunda hareket eder. Ön koltukta parayı uzatıp üstünü dağıtmak ise etrafındaki insanlar arasında köprü olduğunu, sana güvenildiğini anlatır."
+      ],
+      "variants": [
+        [
+          "Rüyada dolmuşa binmek",
+          "Günlük işlerin hızla halledileceğine yorulur."
+        ],
+        [
+          "Rüyada dolmuşun dolmasını beklemek",
+          "Bir işin başlaması için başkalarını beklediğini anlatır. Sabrın karşılığı gelir."
+        ],
+        [
+          "Rüyada dolmuşta para uzatmak",
+          "Çevrende güvenilen ve aracılık eden biri olacağına işaret sayılır."
+        ],
+        [
+          "Rüyada dolmuşu kaçırmak",
+          "Küçük bir gecikmeye yorulur. Bir sonraki hemen gelir."
+        ]
+      ],
+      "good": "İyiye yorulur. Kolaylaşan günlük işler ve tatlı karşılaşmalar anlamına gelir.",
+      "match": [
+        "dolmuş",
+        "dolmuşta",
+        "dolmuşa",
+        "dolmuştan",
+        "minibüs",
+        "minibüste",
+        "minibüse"
+      ]
+    },
+    "en": {
+      "name": "Dolmuş",
+      "title": "Dreaming of a dolmuş minibus",
+      "short": "A dolmuş in a dream points to the flow of everyday life, small but quick progress and people you will meet along the way.",
+      "meaning": [
+        "A dolmuş is the shared minibus of Turkish cities: it runs a set route, leaves when it fills up and passengers pass their fare forward hand to hand. Dream books read it as daily tasks getting done easily. Hopping on and finding a seat means small errands will sort themselves out quickly. Bumping into someone you know on board suggests a chance meeting with an old friend or good news from a chat.",
+        "Waiting for the dolmuş to fill up can show you are waiting for others to be ready before something can start. It takes a little patience, but it does leave in the end. Sitting at the front and passing fares and change along means you are the trusted link between people around you."
+      ],
+      "variants": [
+        [
+          "Getting on a dolmuş",
+          "Daily matters will be settled quickly."
+        ],
+        [
+          "Waiting for a dolmuş to fill up",
+          "You are waiting on others before you can start. Your patience will pay off."
+        ],
+        [
+          "Passing fares forward in a dolmuş",
+          "People around you trust you as the one who connects them."
+        ],
+        [
+          "Missing the dolmuş",
+          "A small delay. The next one comes right away."
+        ]
+      ],
+      "good": "A good sign. It means easier daily life and pleasant encounters.",
+      "match": [
+        "dolmus",
+        "dolmuş",
+        "minibus",
+        "shared taxi",
+        "minivan"
+      ]
+    }
+  },
+  {
+    "id": "taxi",
+    "cat": "places",
+    "related": [
+      "car",
+      "dolmus",
+      "street",
+      "city"
+    ],
+    "tr": {
+      "name": "Taksi",
+      "title": "Rüyada taksi görmek",
+      "short": "Rüyada taksi görmek bir konuda yardım almaya, hızlı bir çözüme ve kısa sürecek bir değişikliğe yorumlanır.",
+      "meaning": [
+        "Taksi, tabirlerde istediğin yere hızlıca ulaşmak ama bunu bir başkasının desteğiyle yapmak olarak okunur. Taksiye binmek, bir işin birinin yardımıyla kolaylaşacağına, beklediğin bir çözümün çabuk geleceğine yorulur. Sarı bir taksiyi hemen bulmak, şanslı ve hareketli bir döneme işaret sayılır.",
+        "Taksi bulamamak ya da şoförün yanlış yere gitmesi, son zamanlarda başkalarına güvenmekte biraz zorlandığını gösterebilir. Kontrolü tamamen bırakmak zor gelebilir. Nereye gitmek istediğini açıkça söylemek, rüyada olduğu gibi gerçekte de işleri hızlandırır."
+      ],
+      "variants": [
+        [
+          "Rüyada taksiye binmek",
+          "Birinin desteğiyle işlerinin hızlanacağına yorulur."
+        ],
+        [
+          "Rüyada taksi bulamamak",
+          "Bir konuda yardım beklediğini anlatır. İstemek ilk adımdır."
+        ],
+        [
+          "Rüyada taksi şoförünün yanlış yere gitmesi",
+          "Kararlarını başkasına bırakmaktan çekindiğini gösterir. Ne istediğini net söylemek iyi gelir."
+        ],
+        [
+          "Rüyada taksi parası ödemek",
+          "Bir hizmetin ya da yardımın karşılığını vereceğine, hesabın kapanacağına işaret sayılır."
+        ]
+      ],
+      "good": "Genelde iyiye yorulur. Hızlı çözüm ve gelen destek anlamına gelir.",
+      "match": [
+        "taksi",
+        "taksiye",
+        "takside",
+        "taksiden",
+        "taksici",
+        "sarı taksi",
+        "uber"
+      ]
+    },
+    "en": {
+      "name": "Taxi",
+      "title": "Dreaming of a taxi",
+      "short": "A taxi in a dream points to getting help with something, a quick solution and a change that will not last long.",
+      "meaning": [
+        "Dream books read a taxi as reaching where you want quickly, with someone else's help. Getting into a taxi means a matter will be made easier with someone's support and the solution you are waiting for will come fast. Hailing a yellow taxi straight away is linked with a lucky, busy stretch.",
+        "Not finding a taxi, or a driver heading the wrong way, may show you are finding it hard to rely on others lately. Letting go of control completely can feel tough. Saying clearly where you want to go speeds things up in real life, just like in the dream."
+      ],
+      "variants": [
+        [
+          "Getting into a taxi",
+          "Things will speed up with someone's help."
+        ],
+        [
+          "Not finding a taxi",
+          "You are waiting for help. Asking is the first step."
+        ],
+        [
+          "A taxi driver going the wrong way",
+          "You are wary of leaving decisions to others. Being clear about what you want helps."
+        ],
+        [
+          "Paying a taxi fare",
+          "You will repay a favour or settle an account."
+        ]
+      ],
+      "good": "Mostly a good sign. It means quick solutions and support arriving.",
+      "match": [
+        "taxi",
+        "taxis",
+        "cab",
+        "cabs",
+        "yellow cab",
+        "uber"
+      ]
+    }
+  },
+  {
+    "id": "train",
+    "cat": "places",
+    "related": [
+      "train-station",
+      "metro",
+      "bus",
+      "tunnel"
+    ],
+    "tr": {
+      "name": "Tren",
+      "title": "Rüyada tren görmek",
+      "short": "Rüyada tren görmek planlı ve istikrarlı bir ilerlemeye, belli bir hedefe doğru sabırla gitmeye yorumlanır.",
+      "meaning": [
+        "Tren, rayların üzerinde belli bir yönde ilerlediği için tabirlerde düzenli ve kararlı bir gidişat olarak okunur. Trene binmek, uzun vadeli bir planın yola çıkacağına, hedefine adım adım yaklaşacağına yorulur. Pencereden manzara izleyerek giden bir tren ise huzurlu, keyifli bir dönem demektir.",
+        "Trenle gitmek bazen hayatın seni belli bir yöne taşıdığını, senin de buna uyum sağladığını gösterir. Bu yön sana iyi geliyorsa güzel. İçinde bir huzursuzluk varsa, bir sonraki istasyonda inip başka bir hatta geçebileceğini hatırla; hiçbir rota değiştirilemez değildir."
+      ],
+      "variants": [
+        [
+          "Rüyada trene binmek",
+          "Uzun vadeli bir planın başlayacağına yorulur."
+        ],
+        [
+          "Rüyada treni kaçırmak",
+          "Bir fırsatı kaçırma kaygısına işaret eder. Arkasından yeni bir tren gelir."
+        ],
+        [
+          "Rüyada yük treni görmek",
+          "Ağır ama değerli bir sorumluluk alacağına işaret sayılır."
+        ],
+        [
+          "Rüyada trenden inmek",
+          "Bir dönemi tamamlayıp yeni bir yere adım atacağına yorulur."
+        ],
+        [
+          "Rüyada eski buharlı tren görmek",
+          "Geçmişten tatlı bir hatıraya ya da eski bir dostla buluşmaya yorulur."
+        ]
+      ],
+      "good": "İyiye yorulur. İstikrar, planlı ilerleme ve yeni yerler anlamına gelir.",
+      "match": [
+        "tren",
+        "trene",
+        "trende",
+        "trenden",
+        "treni",
+        "vagon",
+        "vagonda",
+        "hızlı tren",
+        "ray",
+        "raylar"
+      ]
+    },
+    "en": {
+      "name": "Train",
+      "title": "Dreaming of a train",
+      "short": "A train in a dream points to planned, steady progress and moving patiently toward a set goal.",
+      "meaning": [
+        "Because a train runs on rails in a set direction, dream books read it as an orderly, determined course in life. Boarding a train means a long-term plan is setting off and you will reach your goal step by step. A train gliding past lovely scenery is linked with a calm, pleasant period.",
+        "Riding a train sometimes shows that life is carrying you in a certain direction and you are going along with it. If that direction suits you, lovely. If something feels off, remember you can get off at the next station and switch lines. No route is set in stone."
+      ],
+      "variants": [
+        [
+          "Boarding a train",
+          "A long-term plan is about to begin."
+        ],
+        [
+          "Missing a train",
+          "A worry about missing a chance. Another train will come."
+        ],
+        [
+          "A freight train",
+          "You will take on a heavy but worthwhile responsibility."
+        ],
+        [
+          "Getting off a train",
+          "You will finish a chapter and step into a new place."
+        ],
+        [
+          "An old steam train",
+          "A sweet memory from the past, or a meeting with an old friend."
+        ]
+      ],
+      "good": "A good sign. It means stability, planned progress and new places.",
+      "match": [
+        "train",
+        "trains",
+        "railway",
+        "rail",
+        "carriage",
+        "on the train"
+      ]
+    }
+  },
+  {
+    "id": "plane",
+    "cat": "places",
+    "related": [
+      "airport",
+      "going-abroad",
+      "helicopter",
+      "hot-air-balloon"
+    ],
+    "tr": {
+      "name": "Uçak",
+      "title": "Rüyada uçak görmek",
+      "short": "Rüyada uçak görmek büyük hedeflere, hızlı yükselişe ve hayatında ufkunu genişletecek bir değişikliğe yorumlanır.",
+      "meaning": [
+        "Uçak, tabirlerde yükselmenin ve uzaklara ulaşmanın simgesidir. Gökyüzünde süzülen bir uçak görmek, hayallerinin gerçekleşmeye yaklaştığına, işte ya da okulda yükseleceğine yorulur. Uçağa binmek ise beklediğin bir değişikliğin kapıda olduğuna, belki de bir seyahate ya da yeni bir şehre işaret sayılır.",
+        "Uçakta rahatça oturup pencereden bulutlara bakmak, hayatına biraz yukarıdan bakmaya başladığını gösterir. Uçağın sallanması ya da türbülans, yeni bir duruma geçerken yaşadığın doğal gerginliği anlatır. Bu genelde kısa sürer ve uçak yine sakin bir şekilde yoluna devam eder."
+      ],
+      "variants": [
+        [
+          "Rüyada uçağa binmek",
+          "Büyük bir değişikliğin ya da yeni bir fırsatın kapıda olduğuna yorulur."
+        ],
+        [
+          "Rüyada gökyüzünde uçak görmek",
+          "Hayallerine yaklaştığına ve umutlu bir döneme işaret sayılır."
+        ],
+        [
+          "Rüyada uçakta türbülans yaşamak",
+          "Bir geçiş dönemindeki kısa süreli gerginliği anlatır. Kısa sürede sakinleşir."
+        ],
+        [
+          "Rüyada uçağın inmesi",
+          "Bir hedefe güvenle ulaşacağına ve bir işi tamamlayacağına yorulur."
+        ],
+        [
+          "Rüyada uçak kullanmak",
+          "Hayatının yönünü kendinin belirlediğine ve özgüvenine işaret sayılır."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Yükselme, hayallere yaklaşma ve yenilik anlamına gelir.",
+      "match": [
+        "uçak",
+        "uçağa",
+        "uçakta",
+        "uçaktan",
+        "uçağı",
+        "uçakla",
+        "türbülans",
+        "pilot"
+      ]
+    },
+    "en": {
+      "name": "Plane",
+      "title": "Dreaming of a plane",
+      "short": "A plane in a dream points to big goals, a quick rise and a change that will widen your horizons.",
+      "meaning": [
+        "Dream books treat the plane as a symbol of rising and reaching faraway places. Watching a plane glide across the sky means your dreams are getting closer and you will move up at work or school. Boarding a plane suggests a change you are waiting for is at the door, perhaps a trip or a move to a new city.",
+        "Sitting comfortably and watching the clouds through the window shows you are starting to see your life from a little higher up. Shaking or turbulence reflects the natural tension of moving into something new. It usually passes quickly, and the plane carries on calmly."
+      ],
+      "variants": [
+        [
+          "Boarding a plane",
+          "A big change or a new opportunity is close."
+        ],
+        [
+          "Seeing a plane in the sky",
+          "You are getting closer to your dreams, and the period ahead is hopeful."
+        ],
+        [
+          "Turbulence on a plane",
+          "Short-lived tension during a transition. It settles soon."
+        ],
+        [
+          "A plane landing",
+          "You will reach a goal safely and finish something."
+        ],
+        [
+          "Flying a plane",
+          "You are setting your own direction in life, with real confidence."
+        ]
+      ],
+      "good": "A very good sign. It means rising, getting closer to your dreams and renewal.",
+      "match": [
+        "plane",
+        "planes",
+        "airplane",
+        "aeroplane",
+        "aircraft",
+        "flight",
+        "on a plane",
+        "pilot"
+      ]
+    }
+  },
+  {
+    "id": "ship",
+    "cat": "places",
+    "related": [
+      "boat",
+      "ferry",
+      "sinking-boat",
+      "bridge"
+    ],
+    "tr": {
+      "name": "Gemi",
+      "title": "Rüyada gemi görmek",
+      "short": "Rüyada gemi görmek büyük bir işe girişmeye, güvenli bir ilerlemeye ve uzaktan gelecek güzel haberlere yorumlanır.",
+      "meaning": [
+        "Gemi, eski tabirlerde kurtuluşun ve bereketin işaretidir. Sakin denizde ilerleyen büyük bir gemi görmek, işlerinin güvenle yoluna gireceğine, bir sıkıntıdan kurtulacağına yorulur. Limana yanaşan bir gemi ise uzaktan gelecek bir habere, bir kavuşmaya ya da beklenen bir kazanca işaret sayılır.",
+        "Gemide olmak, bazen kendinden büyük bir şeyin parçası olduğunu gösterir: bir ekip, bir aile, bir proje. Geminin kaptanı sensen, sorumluluk almaya hazırsın demektir. Dalgalı bir denizde gemideysen, zorlu bir dönemi sağlam bir yapının içinde atlatacağın düşünülür."
+      ],
+      "variants": [
+        [
+          "Rüyada gemiye binmek",
+          "Büyük bir işe ya da yeni bir döneme güvenle başlayacağına yorulur."
+        ],
+        [
+          "Rüyada limana gemi gelmesi",
+          "Beklediğin bir haberin, kişinin ya da kazancın geleceğine işaret sayılır."
+        ],
+        [
+          "Rüyada gemi kaptanı olmak",
+          "Liderlik edeceğin ve sözünün dinleneceği bir döneme yorulur."
+        ],
+        [
+          "Rüyada dalgalı denizde gemi görmek",
+          "Zorluklara rağmen sağlam kalacağını anlatır."
+        ],
+        [
+          "Rüyada yolcu gemisinde tatil yapmak",
+          "Keyifli, bol vakitli ve neşeli günlerin habercisi sayılır."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Kurtuluş, bereket ve güvenli ilerleme anlamına gelir.",
+      "match": [
+        "gemi",
+        "gemiye",
+        "gemide",
+        "gemiden",
+        "gemisi",
+        "kruvaziyer",
+        "liman",
+        "limanda",
+        "kaptan"
+      ]
+    },
+    "en": {
+      "name": "Ship",
+      "title": "Dreaming of a ship",
+      "short": "A ship in a dream points to taking on something big, moving ahead safely and good news coming from far away.",
+      "meaning": [
+        "In old dream books the ship is a sign of rescue and plenty. A large ship sailing over calm water means your affairs will settle safely and you will get out of a difficulty. A ship docking at the harbour is linked with news from afar, a reunion or an awaited gain.",
+        "Being on board sometimes shows you are part of something bigger than yourself: a team, a family or a project. If you were the captain, you are ready to take responsibility. If you were on a ship in rough seas, you are said to come through a hard time inside a sturdy structure."
+      ],
+      "variants": [
+        [
+          "Boarding a ship",
+          "You will safely start something big or a new period."
+        ],
+        [
+          "A ship arriving in port",
+          "News, a person or a gain you are waiting for is on its way."
+        ],
+        [
+          "Being a ship's captain",
+          "A time when you lead and people listen to you."
+        ],
+        [
+          "A ship on rough seas",
+          "You will stay steady despite the difficulties."
+        ],
+        [
+          "A holiday on a cruise ship",
+          "Fun, unhurried and cheerful days ahead."
+        ]
+      ],
+      "good": "A very good sign. It means rescue, plenty and safe progress.",
+      "match": [
+        "ship",
+        "ships",
+        "cruise ship",
+        "ocean liner",
+        "harbour",
+        "harbor",
+        "captain"
+      ]
+    }
+  },
+  {
+    "id": "boat",
+    "cat": "places",
+    "related": [
+      "ship",
+      "sinking-boat",
+      "ferry",
+      "summer-house"
+    ],
+    "tr": {
+      "name": "Tekne",
+      "title": "Rüyada tekne görmek",
+      "short": "Rüyada tekne ya da kayık görmek duygularının dengesine, küçük ama keyifli adımlara ve sakin sularda ilerlemeye yorumlanır.",
+      "meaning": [
+        "Tekne ve kayık, tabirlerde kişinin duygular arasında nasıl ilerlediğini anlatır. Sakin bir denizde ya da gölde kayıkla gitmek, gönül rahatlığına ve huzurlu bir döneme yorulur. Küçük bir balıkçı teknesi emekle gelen düzenli bir kazanç olarak, yelkenli bir tekne ise özgürlük ve rüzgarı arkana almak olarak okunur.",
+        "Kürek çekmek, bir konuda kendi emeğinle ilerlediğini gösterir; biraz yorucu olsa da sonunda kıyıya ulaşırsın. Teknede sevdiklerinle olmak aranızdaki bağın güçlendiğini anlatır. Su dalgalıysa, şu sıralar duygularının biraz hareketli olduğunu düşünebilirsin; sakin kalmak tekneyi dengede tutar."
+      ],
+      "variants": [
+        [
+          "Rüyada kayıkta kürek çekmek",
+          "Kendi emeğinle bir hedefe ulaşacağına yorulur."
+        ],
+        [
+          "Rüyada yelkenli tekne görmek",
+          "Özgürlüğe ve işlerin kendiliğinden kolaylaşacağı bir döneme işaret sayılır."
+        ],
+        [
+          "Rüyada teknede sevdiklerinle olmak",
+          "Yakınlarınla keyifli günler geçireceğine yorulur."
+        ],
+        [
+          "Rüyada tekne almak",
+          "Kendine özgür bir alan açma ve bağımsızlık isteğini anlatır."
+        ]
+      ],
+      "good": "Genelde iyiye yorulur. Sakin sularda bir tekne huzur ve denge anlamına gelir.",
+      "match": [
+        "tekne",
+        "teknede",
+        "tekneye",
+        "tekneden",
+        "kayık",
+        "kayıkta",
+        "kayığa",
+        "sandal",
+        "yelkenli",
+        "kürek"
+      ]
+    },
+    "en": {
+      "name": "Boat",
+      "title": "Dreaming of a boat",
+      "short": "A boat in a dream reflects emotional balance, small but pleasant steps and moving ahead on calm water.",
+      "meaning": [
+        "Dream books read boats as the way you move through your feelings. Rowing across a calm sea or lake means peace of mind and a quiet period. A small fishing boat is linked with steady income earned through effort, and a sailing boat with freedom and having the wind at your back.",
+        "Rowing shows you are moving forward through your own effort; it may be tiring, but you will reach the shore. Being in a boat with people you love means your bond is growing. If the water was choppy, your feelings may be a bit stirred up these days, and staying calm keeps the boat steady."
+      ],
+      "variants": [
+        [
+          "Rowing a boat",
+          "You will reach a goal through your own effort."
+        ],
+        [
+          "A sailing boat",
+          "Freedom, and a period when things get easier on their own."
+        ],
+        [
+          "Being in a boat with loved ones",
+          "Lovely days ahead with people close to you."
+        ],
+        [
+          "Buying a boat",
+          "A wish for independence and a space where you feel free."
+        ]
+      ],
+      "good": "Mostly a good sign. A boat on calm water means peace and balance.",
+      "match": [
+        "boat",
+        "boats",
+        "rowing boat",
+        "rowboat",
+        "sailboat",
+        "sailing",
+        "canoe",
+        "rowing"
+      ]
+    }
+  }
+]

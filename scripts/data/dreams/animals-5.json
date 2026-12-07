@@ -1,0 +1,511 @@
+[
+  {
+    "id": "dead-animal",
+    "cat": "animals",
+    "related": ["dead-cat", "dead-dog", "injured-animal", "saving-animal"],
+    "tr": {
+      "name": "Ölü hayvan",
+      "title": "Rüyada ölü hayvan görmek",
+      "short": "Rüyada ölü hayvan görmek bir dönemin kapanmasına, bir alışkanlığı geride bırakmaya ve yeni bir sayfaya yorulur.",
+      "meaning": [
+        "Ölü bir hayvan görmek insanın içini burkar, ama tabirlerde çoğu zaman bir şeyin bitip yerini yenisine bırakması olarak okunur. Eski yorumlarda ölen hayvanın neyi temsil ettiğine bakılır: vahşi bir hayvansa bir tehlikenin geçmesi, evcil bir hayvansa bir alışkanlığın ya da ilişkinin değişmesi diye yorumlanır. Tanımadığın bir hayvansa sıkıntının sana ulaşmadan dağılacağı söylenir.",
+        "Hayatında bir şeylere veda ediyorsan, örneğin bir ev, bir iş ya da bir arkadaş grubu, bu rüya o vedanın hüznünü taşıyor olabilir. Gerçekte bir hayvanını kaybettiysen, rüya onu andığın bir yer de olabilir. Üzüntüne alan tanımak, yeni sayfaya daha hafif geçmeni sağlar."
+      ],
+      "variants": [
+        ["Rüyada yolda ölü hayvan görmek", "Yolda yatan ölü hayvan, önündeki bir engelin kalktığına ve yolunun açılacağına yorulur."],
+        ["Rüyada evde ölü hayvan bulmak", "Evde ölü bir hayvan bulmak, ev içinde uzun süredir konuşulmayan bir meselenin kapanacağına işaret sayılır."],
+        ["Rüyada çok sayıda ölü hayvan görmek", "Bir sürü ölü hayvan, birçok küçük derdin aynı anda bitmesine yorulur. Ferahlık getirir."],
+        ["Rüyada ölü hayvanın dirilmesi", "Ölü bir hayvanın canlanması, umudunu kestiğin bir işin yeniden hareketleneceğini anlatır."]
+      ],
+      "good": "Üzücü görünse de çoğu zaman iyiye yorulur. Ölü hayvan bir sıkıntının bitmesi ve yeni bir başlangıç demektir.",
+      "match": ["ölü hayvan", "hayvan ölüsü", "hayvan öldü", "leş"]
+    },
+    "en": {
+      "name": "Dead animal",
+      "title": "Dreaming of a dead animal",
+      "short": "A dead animal in a dream is read as a chapter closing, a habit left behind and a fresh page starting.",
+      "meaning": [
+        "Seeing a dead animal is upsetting, but dream books mostly read it as something ending to make room for something new. Older interpretations look at what the animal stood for: a wild animal means a danger has passed, a pet means a habit or relationship is changing. If you didn't recognise the animal, trouble is said to fade before it reaches you.",
+        "If you're saying goodbye to something in your life, like a home, a job or a group of friends, the dream may carry the sadness of that farewell. If you've actually lost a pet, the dream may simply be where you remember it. Giving your sadness some room helps you turn the page more lightly."
+      ],
+      "variants": [
+        ["A dead animal on the road", "An obstacle has been cleared and the way ahead opens."],
+        ["Finding a dead animal at home", "A long-unspoken issue in the household comes to a close."],
+        ["Many dead animals", "Several small worries ending at once. It brings relief."],
+        ["A dead animal coming back to life", "A plan you'd given up on starts moving again."]
+      ],
+      "good": "Sad to see, but usually a good sign. A dead animal means a worry ending and a new start.",
+      "match": ["dead animal", "dead animals", "animal died", "carcass", "roadkill"]
+    }
+  },
+  {
+    "id": "wild-animal",
+    "cat": "animals",
+    "related": ["lion", "bear", "wolf", "animal-attack", "caged-animal"],
+    "tr": {
+      "name": "Vahşi hayvan",
+      "title": "Rüyada vahşi hayvan görmek",
+      "short": "Rüyada vahşi hayvan görmek içindeki güçlü duygulara, cesaretine ve kontrol etmeyi öğrendiğin bir enerjiye yorulur.",
+      "meaning": [
+        "Aslan, kurt, ayı ya da kaplan gibi vahşi hayvanlar, tabirlerde güçlü duyguların ve dış dünyadaki zorlukların simgesidir. Eski yorumlarda sakin duran vahşi bir hayvan, korktuğun bir durumun üstesinden geleceğine işaret eder. Vahşi hayvanı ehlileştirmek ya da onunla dost olmak, rakiplerini bile kendi tarafına çekeceğin şeklinde okunur.",
+        "Son günlerde içinde öfke, heyecan ya da tutku gibi güçlü bir duygu kabarıyorsa vahşi hayvan onun resmi olabilir. Bu duyguyu bastırmak yerine nereye yönlendireceğini seçmek sana kalmış. Hayvandan korkmadıysan, kendi gücünle barışık bir dönemdesin demektir."
+      ],
+      "variants": [
+        ["Rüyada vahşi hayvanın kovalaması", "Peşinden gelen vahşi hayvan, kaçtığın bir duyguyla ya da konuyla yüzleşme vaktinin geldiğine yorulur."],
+        ["Rüyada vahşi hayvanı evcilleştirmek", "Vahşi bir hayvanı evcilleştirmek, zor birini ya da zor bir durumu yumuşatacağına işaret sayılır."],
+        ["Rüyada evde vahşi hayvan görmek", "Evdeki vahşi hayvan, ev içinde biriken bir gerginliğe yorulur. Konuşmak havayı yumuşatır."],
+        ["Rüyada vahşi hayvanla konuşmak", "Vahşi bir hayvanla konuşmak, içgüdülerinle iyi anlaştığın bir döneme işaret sayılır."]
+      ],
+      "good": "Genelde iyiye yorulur. Vahşi hayvan güç ve cesaret demektir; saldırgansa bir duyguyu dizginlemeni hatırlatır.",
+      "match": ["vahşi hayvan", "yabani hayvan", "yırtıcı hayvan"]
+    },
+    "en": {
+      "name": "Wild animal",
+      "title": "Dreaming of wild animals",
+      "short": "A wild animal in a dream points to strong emotions, courage and an energy you're learning to handle.",
+      "meaning": [
+        "Wild animals like lions, wolves, bears and tigers stand for powerful feelings and outside challenges in dream books. In older readings a calm wild animal means you'll overcome something you fear. Taming one or befriending it is read as winning over even your rivals.",
+        "If something strong like anger, excitement or passion has been rising in you lately, the wild animal may be its picture. Rather than pushing that feeling down, you get to choose where to direct it. If you weren't afraid of the animal, you're at peace with your own strength right now."
+      ],
+      "variants": [
+        ["A wild animal chasing you", "Time to face a feeling or issue you've been running from."],
+        ["Taming a wild animal", "Softening a difficult person or situation."],
+        ["A wild animal in your house", "Tension building at home. Talking eases it."],
+        ["Talking with a wild animal", "A time when you're in tune with your instincts."]
+      ],
+      "good": "Mostly a good sign. Wild animals mean strength and courage; an aggressive one asks you to rein in a feeling.",
+      "match": ["wild animal", "wild animals", "predator", "beast"]
+    }
+  },
+  {
+    "id": "animal-attack",
+    "cat": "animals",
+    "related": ["wild-animal", "dog-bite", "dog-chasing", "bear"],
+    "tr": {
+      "name": "Hayvan saldırısı",
+      "title": "Rüyada hayvanın saldırması",
+      "short": "Rüyada bir hayvanın saldırması, bastırdığın bir duyguya ya da seni zorlayan bir duruma karşı kendini korumana yorulur.",
+      "meaning": [
+        "Bir hayvanın üzerine atlaması korkutucu bir rüyadır, ama tabirlerde çoğu zaman bir uyarı ya da yüzleşme çağrısı olarak okunur. Eski yorumlarda saldıran hayvanın türüne bakılır: köpek bir dostla kırgınlığı, kedi küçük bir sürtüşmeyi, aslan ya da ayı güçlü bir rakibi anlatır. Saldırıyı savuşturduysan, o zorluğu da kolayca atlatacağın söylenir.",
+        "Son zamanlarda kendini köşeye sıkışmış hissediyorsan, ya da birine söyleyemediğin bir öfke birikiyorsa, rüya bunu dışa vuruyor olabilir. Rüyadaki korkunun büyüklüğü, gerçekteki sorunun büyüklüğünü göstermez. Gündüz sakin bir anda bu konuyu düşünmek ve küçük bir adım atmak çoğu zaman yeter."
+      ],
+      "variants": [
+        ["Rüyada hayvanın saldırıp kaçmak", "Saldırıdan kaçmak, şimdilik geri çekilip güç toplamayı seçtiğini gösterir."],
+        ["Rüyada saldıran hayvanı yenmek", "Saldıran hayvanı alt etmek, seni zorlayan bir rakibe ya da duruma karşı üstün geleceğine yorulur."],
+        ["Rüyada hayvanın başkasına saldırması", "Bir başkasına saldırı görmek, yakınındaki birinin desteğine ihtiyaç duyacağını anlatır."],
+        ["Rüyada evcil hayvanın saldırması", "Kendi evcil hayvanının saldırması, yakın birinden beklemediğin bir tepkiye işaret sayılır. Konuşulunca düzelir."]
+      ],
+      "good": "Korkutucu olsa da kötüye yorulmaz. Saldırı rüyası, yüzleşince hafifleyecek bir konuyu anlatır.",
+      "match": ["hayvan saldırdı", "saldırdı", "üstüme atladı", "hayvan saldırısı"]
+    },
+    "en": {
+      "name": "Animal attack",
+      "title": "Dreaming of being attacked by an animal",
+      "short": "An animal attacking you in a dream points to a feeling you've held down or a situation you need to protect yourself from.",
+      "meaning": [
+        "Being jumped by an animal is a frightening dream, but dream books mostly read it as a warning or a call to face something. Older readings look at the type of animal: a dog points to hurt with a friend, a cat to a minor scuffle, a lion or bear to a strong rival. If you fended the attack off, you're said to get past the difficulty easily.",
+        "If you've felt cornered lately or anger has been building toward someone, the dream may be letting it out. How scared you were in the dream doesn't measure how big the real problem is. Thinking it over during a calm moment and taking one small step is usually enough."
+      ],
+      "variants": [
+        ["Escaping an animal attack", "You're choosing to step back and gather strength for now."],
+        ["Fighting off an attacking animal", "You'll come out on top against a rival or situation that's been pushing you."],
+        ["An animal attacking someone else", "Someone near you will need your support."],
+        ["Your own pet attacking you", "An unexpected reaction from someone close. It improves once you talk."]
+      ],
+      "good": "Frightening, but not a bad sign. Attack dreams point to something that eases once faced.",
+      "match": ["animal attack", "attacked by", "attacked me", "lunged at me"]
+    }
+  },
+  {
+    "id": "baby-animals",
+    "cat": "animals",
+    "related": ["kitten", "puppy", "lamb", "animal-giving-birth"],
+    "tr": {
+      "name": "Hayvan yavrusu",
+      "title": "Rüyada hayvan yavrusu görmek",
+      "short": "Rüyada hayvan yavrusu görmek yeni başlangıçlara, şefkate ve büyümeye hazır küçük umutlara yorulur.",
+      "meaning": [
+        "Kedi, köpek, kuzu ya da tay fark etmeksizin hayvan yavruları tabirlerde hep iyiye yorulur. Eski yorumlarda yavru görmek, yeni bir işin, yeni bir ilişkinin ya da ailede bir doğumun habercisi sayılır. Yavrular ne kadar sağlıklı ve oyuncuysa, başladığın şeyin de o kadar güzel büyüyeceği söylenir.",
+        "Kendinde koruyucu ve şefkatli bir yanı daha çok hissettiğin dönemlerde yavru rüyaları sıklaşır. Belki birine destek oluyor ya da yeni bir şeyi sabırla büyütüyorsun. Yavruyu kucağına aldıysan, bu şefkati kendine de gösterebildiğin bir haftadasın."
+      ],
+      "variants": [
+        ["Rüyada çok sayıda hayvan yavrusu görmek", "Bir sürü yavru, birçok küçük fırsatın aynı anda kapını çalacağına yorulur."],
+        ["Rüyada annesiz yavru görmek", "Annesiz bir yavru, yardımına ihtiyaç duyan birini fark edeceğine işaret sayılır."],
+        ["Rüyada yavru beslemek", "Yavru beslemek, başladığın bir işi sevgiyle büyüteceğini anlatır."],
+        ["Rüyada vahşi hayvan yavrusu görmek", "Aslan ya da ayı yavrusu, şimdi küçük görünen ama zamanla güçlenecek bir yeteneğe yorulur."]
+      ],
+      "good": "Çok iyiye yorulur. Hayvan yavrusu yeni başlangıç ve şefkat demektir.",
+      "match": ["hayvan yavrusu", "yavru", "yavrular", "yavrusu"]
+    },
+    "en": {
+      "name": "Baby animals",
+      "title": "Dreaming of baby animals",
+      "short": "Baby animals in a dream point to new beginnings, tenderness and small hopes ready to grow.",
+      "meaning": [
+        "Whether kittens, puppies, lambs or foals, baby animals always get a kind reading in dream books. Older interpretations see them as the herald of a new job, a new relationship or a birth in the family. The healthier and more playful the babies, the better whatever you've begun is said to grow.",
+        "Dreams of baby animals often come when you feel your protective, caring side more strongly. Maybe you're supporting someone, or patiently nurturing something new. If you held the baby animal, you're in a week where you can give yourself that same tenderness."
+      ],
+      "variants": [
+        ["Lots of baby animals", "Several small opportunities knocking at once."],
+        ["An orphaned baby animal", "You'll notice someone who needs your help."],
+        ["Feeding a baby animal", "You'll grow something you've started with love."],
+        ["A baby wild animal", "A lion or bear cub points to a talent that's small now but will grow strong."]
+      ],
+      "good": "A very good sign. Baby animals mean new beginnings and tenderness.",
+      "match": ["baby animal", "baby animals", "cub", "cubs", "newborn animal"]
+    }
+  },
+  {
+    "id": "pet-animal",
+    "cat": "animals",
+    "related": ["adopting-pet", "lost-pet", "cat", "dog"],
+    "tr": {
+      "name": "Evcil hayvan",
+      "title": "Rüyada evcil hayvan görmek",
+      "short": "Rüyada evcil hayvan görmek sevgi dolu bir bağa, evinde huzura ve sana güvenen birine yorulur.",
+      "meaning": [
+        "Evcil hayvanlar tabirlerde koşulsuz sevginin ve sadakatin simgesidir. Eski yorumlarda sağlıklı ve mutlu bir evcil hayvan, evin huzurlu olduğuna, aile bağlarının güçlü durduğuna işaret eder. Kendi hayvanını rüyada görmek çoğu zaman ona duyduğun sevginin ve onunla ilgili günlük düşüncelerin yansımasıdır.",
+        "Gerçekte evcil hayvanın yoksa bu rüya, birine bakma ya da birinin sana bakmasını isteme duygusunu anlatıyor olabilir. Hayvanın sana bir şey anlatmaya çalışıyorduysa, ihmal ettiğin bir ihtiyacını hatırlatıyor olabilir. Onunla oynayıp güldüysen, bu hafta kendine küçük keyifler tanımak iyi gelir."
+      ],
+      "variants": [
+        ["Rüyada evcil hayvanının hasta olması", "Hasta evcil hayvan, ona ya da bir yakınına daha çok ilgi gösterme isteğine yorulur."],
+        ["Rüyada evcil hayvanının konuşması", "Konuşan evcil hayvan, içgüdülerinin sana önemli bir şey söylediğine işaret sayılır."],
+        ["Rüyada evcil hayvanınla oynamak", "Evcil hayvanınla oynamak, keyifli ve kaygısız bir döneme yorulur."],
+        ["Rüyada ölmüş evcil hayvanını görmek", "Kaybettiğin evcil hayvanını görmek, onu özlediğini ve iyi andığını anlatır. Huzur verici bir rüya sayılır."],
+        ["Rüyada yeni bir evcil hayvan almak", "Yeni bir evcil hayvan, hayatına girecek sevgi dolu bir bağa işaret sayılır."]
+      ],
+      "good": "Çok iyiye yorulur. Evcil hayvan sevgi, sadakat ve huzur demektir.",
+      "match": ["evcil hayvan", "evcil hayvanım", "kedim", "köpeğim"]
+    },
+    "en": {
+      "name": "Pet",
+      "title": "Dreaming of your pet",
+      "short": "A pet in a dream points to a loving bond, peace at home and someone who trusts you.",
+      "meaning": [
+        "Pets stand for unconditional love and loyalty in dream books. In older readings a healthy, happy pet means a calm home and strong family ties. Seeing your own pet in a dream is often simply a reflection of how much you love it and your everyday thoughts about it.",
+        "If you don't have a pet in real life, the dream may be about wanting to care for someone, or wanting someone to care for you. A pet trying to tell you something may be pointing at a need of yours you've been ignoring. If you played and laughed together, small treats for yourself this week would do you good."
+      ],
+      "variants": [
+        ["Your pet being sick", "A wish to give it, or someone close, more attention."],
+        ["Your pet talking", "Your instincts are telling you something important."],
+        ["Playing with your pet", "A fun, carefree stretch."],
+        ["Seeing a pet that has died", "You miss it and remember it fondly. A comforting dream."],
+        ["Getting a new pet", "A loving new bond coming into your life."]
+      ],
+      "good": "A very good sign. Pets mean love, loyalty and peace.",
+      "match": ["my pet", "pet", "pets", "my cat", "my dog"]
+    }
+  },
+  {
+    "id": "injured-animal",
+    "cat": "animals",
+    "related": ["saving-animal", "dead-animal", "stray-dog", "baby-animals"],
+    "tr": {
+      "name": "Yaralı hayvan",
+      "title": "Rüyada yaralı hayvan görmek",
+      "short": "Rüyada yaralı hayvan görmek iyileşmeye ihtiyacı olan bir yanına ya da yardım bekleyen birini fark etmene yorulur.",
+      "meaning": [
+        "Yaralı bir hayvan, tabirlerde kırılganlığın ve iyileşme ihtiyacının simgesidir. Eski yorumlarda yaralı hayvanı görüp yardım etmek, iyi kalpliliğinin karşılığını göreceğine ve zor durumdaki birine destek olacağına işaret eder. Hayvan iyileştiyse, senin ya da bir yakınının içindeki bir kırgınlığın da geçeceği söylenir.",
+        "Son zamanlarda incindiğin ama bunu kimseye söylemediğin bir şey varsa, yaralı hayvan onu temsil ediyor olabilir. Rüya, kendine de bir yaralı hayvana gösterdiğin şefkatle yaklaşmanı istiyor. Etrafında zor bir dönem geçiren biri varsa, küçük bir mesaj bile ona iyi gelebilir."
+      ],
+      "variants": [
+        ["Rüyada yaralı hayvanı tedavi etmek", "Yaralı hayvanı iyileştirmek, birinin derdine çare olacağına ve bunun sana da iyi geleceğine yorulur."],
+        ["Rüyada yaralı köpek görmek", "Yaralı köpek, bir dostunun desteğine ihtiyaç duyduğunu anlatır."],
+        ["Rüyada yaralı kedi görmek", "Yaralı kedi, kendi alanında incindiğin ve biraz dinlenmeye ihtiyaç duyduğun bir döneme işaret sayılır."],
+        ["Rüyada kanayan hayvan görmek", "Kanayan bir hayvan, bastırılmış bir üzüntünün dile gelmek istediğine yorulur. Paylaşmak hafifletir."]
+      ],
+      "good": "Hüzünlü ama iyiye açık bir rüyadır. Yaralı hayvan şefkat ve iyileşme demektir.",
+      "match": ["yaralı hayvan", "yaralı kedi", "yaralı köpek", "yaralanmış", "yaralıydı"]
+    },
+    "en": {
+      "name": "Injured animal",
+      "title": "Dreaming of an injured animal",
+      "short": "An injured animal in a dream points to a part of you that needs healing, or someone around you who needs help.",
+      "meaning": [
+        "An injured animal stands for vulnerability and the need to heal. In older readings helping a hurt animal means your kindness will be returned and you'll support someone going through a hard time. If the animal recovered, a hurt carried by you or someone close is said to pass as well.",
+        "If something has wounded you lately and you haven't told anyone, the injured animal may stand for it. The dream asks you to treat yourself with the same care you'd give a hurt animal. If someone around you is having a rough time, even a short message could mean a lot."
+      ],
+      "variants": [
+        ["Treating an injured animal", "You'll ease someone's trouble, and it will do you good too."],
+        ["An injured dog", "A friend needs your support."],
+        ["An injured cat", "You've been hurt in your own space and need some rest."],
+        ["A bleeding animal", "A sadness held inside wants to be said. Sharing it helps."]
+      ],
+      "good": "A tender dream that leans hopeful. An injured animal means compassion and healing.",
+      "match": ["injured animal", "hurt animal", "wounded animal", "injured", "wounded"]
+    }
+  },
+  {
+    "id": "saving-animal",
+    "cat": "animals",
+    "related": ["injured-animal", "feeding-animals", "adopting-pet", "feeding-stray-cat"],
+    "tr": {
+      "name": "Hayvan kurtarmak",
+      "title": "Rüyada hayvan kurtarmak",
+      "short": "Rüyada bir hayvanı kurtarmak iyiliğinin karşılık bulacağına, kendine güvenine ve birine umut olacağına yorulur.",
+      "meaning": [
+        "Bir hayvanı tehlikeden kurtarmak, tabirlerde en güzel rüyalardan biri sayılır. Eski yorumlarda sudan, ateşten ya da bir tuzaktan hayvan kurtaran kişi, zor durumdaki birine el uzatacağına ve bunun karşılığını fazlasıyla göreceğine işaret eder. Kurtardığın hayvan sana bağlandıysa, kalıcı bir dostluk kurulacağı söylenir.",
+        "Bu rüya bazen de kendi içindeki bir yanı kurtarma isteğini anlatır: bıraktığın bir hobiyi, ihmal ettiğin bir dostluğu ya da unuttuğun bir hayali. Cesur davrandığın bir rüya, gerçekte de sandığından daha cesur olduğunu gösterir. Kendine bu hafta biraz güvenmek iyi gelir."
+      ],
+      "variants": [
+        ["Rüyada sudan hayvan kurtarmak", "Boğulmak üzere olan bir hayvanı kurtarmak, duygusal olarak zorlanan birine destek olacağına yorulur."],
+        ["Rüyada yangından hayvan kurtarmak", "Ateşten hayvan kurtarmak, acil bir durumda soğukkanlı davranacağına işaret sayılır."],
+        ["Rüyada kapana kısılmış hayvanı kurtarmak", "Tuzaktan hayvan kurtarmak, sıkışmış hissettiğin bir durumdan çıkış yolu bulacağını anlatır."],
+        ["Rüyada kedi yavrusunu kurtarmak", "Yavru kedi kurtarmak, küçük ama değerli bir iyiliğin seni çok mutlu edeceğine yorulur."]
+      ],
+      "good": "Çok iyiye yorulur. Hayvan kurtarmak iyilik, cesaret ve geri dönen sevgi demektir.",
+      "match": ["hayvan kurtarmak", "kurtardım", "kurtarıyordum", "hayvanı kurtardım"]
+    },
+    "en": {
+      "name": "Rescuing an animal",
+      "title": "Dreaming of saving an animal",
+      "short": "Rescuing an animal in a dream means your kindness will be returned, your confidence will grow and you'll give someone hope.",
+      "meaning": [
+        "Saving an animal from danger is one of the loveliest dreams in the old books. In older readings someone who pulls an animal from water, fire or a trap will reach out to a person in trouble and be repaid generously. If the rescued animal grew attached to you, a lasting friendship is said to follow.",
+        "Sometimes this dream is about rescuing a part of yourself: a hobby you dropped, a friendship you neglected or a dream you forgot. Being brave in the dream suggests you're braver in real life than you think. Trusting yourself a bit more this week would do you good."
+      ],
+      "variants": [
+        ["Saving an animal from water", "You'll support someone who is struggling emotionally."],
+        ["Saving an animal from a fire", "You'll keep a cool head in an emergency."],
+        ["Freeing a trapped animal", "Finding a way out of a situation where you feel stuck."],
+        ["Rescuing a kitten", "A small but meaningful kindness that makes you very happy."]
+      ],
+      "good": "A very good sign. Rescuing an animal means kindness, courage and love coming back.",
+      "match": ["rescue an animal", "rescued", "rescuing", "saved a", "saving a"]
+    }
+  },
+  {
+    "id": "feeding-animals",
+    "cat": "animals",
+    "related": ["feeding-stray-cat", "stray-dog", "saving-animal", "pet-animal"],
+    "tr": {
+      "name": "Hayvan beslemek",
+      "title": "Rüyada hayvan beslemek",
+      "short": "Rüyada hayvan beslemek cömertliğinin karşılık bulacağına, kısmetinin açılacağına ve evine bereket gireceğine yorulur.",
+      "meaning": [
+        "Hayvanlara yem ya da mama vermek, tabirlerde verdikçe çoğalan bir bereketin resmidir. Eski yorumlarda aç hayvanları doyuran kişi, hiç ummadığı bir yerden destek ve kazanç görür. Hayvanlar etrafına toplanıp mutlulukla yiyorsa, çevrenin genişleyeceği ve sevileceğin söylenir.",
+        "Son zamanlarda başkalarına çok emek veriyorsan bu rüya, emeğinin boşa gitmediğini düşündürüyor. Ama kendini unutmamak da önemli; besleyen kişinin de beslenmeye ihtiyacı vardır. Rüyada hayvanlar yemeği kapışıyorduysa, kaynaklarını paylaşırken biraz düzen kurman iyi olabilir."
+      ],
+      "variants": [
+        ["Rüyada kuşları ve kedileri beslemek", "Birçok farklı hayvanı beslemek, farklı kaynaklardan gelecek küçük kısmetlere yorulur."],
+        ["Rüyada aç hayvanları doyurmak", "Aç hayvanları doyurmak, birinin derdine çare olacağına işaret sayılır."],
+        ["Rüyada elinden hayvan beslemek", "Elinden yem yiyen hayvan, sana güvenen birinin yakınlaşacağına yorulur."],
+        ["Rüyada hayvanın yemeği reddetmesi", "Yemeği reddeden hayvan, yardım etmek istediğin birinin şimdilik hazır olmadığını anlatır."]
+      ],
+      "good": "Çok iyiye yorulur. Hayvan beslemek bereket ve iyiliğin geri dönmesi demektir.",
+      "match": ["hayvan beslemek", "besledim", "besliyordum", "mama verdim", "yem verdim"]
+    },
+    "en": {
+      "name": "Feeding animals",
+      "title": "Dreaming of feeding animals",
+      "short": "Feeding animals in a dream means your generosity is returned, luck opens up and plenty comes into your home.",
+      "meaning": [
+        "Giving food to animals is a picture of abundance that grows the more you share. In older readings someone who feeds hungry animals receives support and income from places they never expected. If the animals gathered around you and ate happily, your circle is said to grow and you'll be well loved.",
+        "If you've been pouring a lot of effort into others lately, the dream suggests it isn't wasted. Don't forget yourself, though; the one who feeds others needs feeding too. If the animals were fighting over the food, it may help to bring some order to how you share your time and resources."
+      ],
+      "variants": [
+        ["Feeding birds and cats", "Small blessings from several different directions."],
+        ["Feeding hungry animals", "You'll ease someone's trouble."],
+        ["An animal eating from your hand", "Someone who trusts you will grow closer."],
+        ["An animal refusing the food", "Someone you want to help isn't ready yet."]
+      ],
+      "good": "A very good sign. Feeding animals means plenty and kindness returned.",
+      "match": ["feeding animals", "fed the", "feeding the", "feed the animals"]
+    }
+  },
+  {
+    "id": "caged-animal",
+    "cat": "animals",
+    "related": ["wild-animal", "saving-animal", "tiger", "lion"],
+    "tr": {
+      "name": "Kafeste hayvan",
+      "title": "Rüyada kafeste hayvan görmek",
+      "short": "Rüyada kafeste hayvan görmek kısıtlanmış hissettiğin bir alana ya da kontrol altına aldığın bir duyguya yorulur.",
+      "meaning": [
+        "Kafesteki hayvan, tabirlerde iki şekilde okunur. Eski yorumlarda kafese kapatılmış vahşi bir hayvan, sana zarar verebilecek bir durumun kontrol altına alındığına işaret eder. Öte yandan kafeste mutsuz görünen bir hayvan, kendi hayatında sıkışmış ya da kısıtlanmış hissettiğin bir alanı anlatır.",
+        "Bir işte, bir ilişkide ya da bir rutinde kendini dar bir alana sıkışmış gibi hissediyorsan rüya bunu yansıtıyor olabilir. Kafesi açıp hayvanı saldıysan, kendine biraz daha özgürlük tanımaya hazırsın demektir. Hayvan kafeste huzurluysa, belki de o sınırlar şu an sana güven veriyordur."
+      ],
+      "variants": [
+        ["Rüyada kafesteki hayvanı serbest bırakmak", "Hayvanı kafesten salmak, bir kısıtlamadan kurtulacağına ve rahatlayacağına yorulur."],
+        ["Rüyada kafesteki aslanı görmek", "Kafesteki aslan, gücünü kullanmana izin vermeyen bir ortamı ya da kontrol altına aldığın bir öfkeyi anlatır."],
+        ["Rüyada kafesten kaçan hayvan görmek", "Kafesten kaçan hayvan, bastırdığın bir duygunun dışarı çıkacağına işaret sayılır. Konuşmak iyi gelir."],
+        ["Rüyada kendini kafeste görmek", "Kendini kafeste görmek, sorumluluklar arasında sıkıştığını hissettiğin bir döneme yorulur. Küçük bir mola nefes aldırır."]
+      ],
+      "good": "Duruma göre değişir. Vahşi hayvan kafesteyse bir tehlikenin kontrol altında olduğu, mutsuz hayvan ise biraz özgürlük ihtiyacı demektir.",
+      "match": ["kafeste", "kafes", "kafesteki hayvan"]
+    },
+    "en": {
+      "name": "Caged animal",
+      "title": "Dreaming of a caged animal",
+      "short": "A caged animal in a dream points to a part of your life where you feel restricted, or a feeling you've brought under control.",
+      "meaning": [
+        "Dream books read a caged animal in two ways. In older readings a wild animal locked in a cage means something that could harm you has been brought under control. An unhappy animal in a cage, on the other hand, describes an area of your own life where you feel stuck or held back.",
+        "If you feel squeezed into too small a space at work, in a relationship or in a routine, the dream may reflect that. Opening the cage and letting the animal go means you're ready to give yourself a little more freedom. If the animal seemed calm inside, those limits may actually be giving you security right now."
+      ],
+      "variants": [
+        ["Freeing a caged animal", "Breaking free of a restriction and feeling relief."],
+        ["A lion in a cage", "A setting that won't let you use your strength, or anger you're keeping in check."],
+        ["An animal escaping its cage", "A held-down feeling is about to come out. Talking helps."],
+        ["Being in a cage yourself", "Feeling squeezed by responsibilities. A short break lets you breathe."]
+      ],
+      "good": "It depends. A caged wild animal means danger under control; an unhappy one means you need more freedom.",
+      "match": ["caged", "cage", "in a cage", "zoo animal"]
+    }
+  },
+  {
+    "id": "cat-and-dog",
+    "cat": "animals",
+    "related": ["cat", "dog", "pet-animal", "many-cats"],
+    "tr": {
+      "name": "Kedi ve köpek",
+      "title": "Rüyada kedi ile köpeği birlikte görmek",
+      "short": "Rüyada kedi ile köpeği birlikte görmek zıt yanlarını dengelemene ve çevrendeki farklı insanların uzlaşmasına yorulur.",
+      "meaning": [
+        "Kedi ile köpek, halk arasında anlaşamamanın simgesi olsa da tabirlerde birlikte görülmeleri ilginç yorumlara açıktır. Eski yorumlarda uyum içinde oynayan bir kedi ile köpek, ailede ya da arkadaş çevrende küslerin barışmasına işaret eder. Kavga eden kedi ile köpek ise çevrende kısa süreli bir tartışmaya yorulur.",
+        "Kedi bağımsızlığını, köpek ise bağlılığını temsil eder; ikisi birlikte senin içindeki bu iki ihtiyacı anlatıyor olabilir. Bir yandan kendi alanını isterken bir yandan da yakınlık arıyorsan, rüya ikisinin bir arada olabileceğini gösteriyor. Hayvanlar birlikte uyuyorduysa, bu dengeyi kurmayı başaracaksın."
+      ],
+      "variants": [
+        ["Rüyada kedi ile köpeğin kavga etmesi", "Kavga eden kedi ve köpek, çevrende iki farklı karakterin kısa bir anlaşmazlığına yorulur. Araya girmeden çözülür."],
+        ["Rüyada kedi ile köpeğin birlikte uyuması", "Birlikte uyuyan kedi ve köpek, evde huzura ve barışa işaret sayılır."],
+        ["Rüyada köpeğin kediyi kovalaması", "Kediyi kovalayan köpek, birinin senin alanına fazla karışmasına yorulur."],
+        ["Rüyada kedi ile köpeği beslemek", "İkisini birlikte beslemek, farklı insanları bir araya getirecek bir rol üstleneceğini anlatır."]
+      ],
+      "good": "Genelde iyiye yorulur. Uyum içindeki kedi ve köpek barış ve denge demektir.",
+      "match": ["kedi ve köpek", "kedi ile köpek", "kediyle köpek", "köpek ve kedi"]
+    },
+    "en": {
+      "name": "Cat and dog",
+      "title": "Dreaming of a cat and a dog together",
+      "short": "A cat and a dog together in a dream point to balancing opposite sides of yourself and people around you making peace.",
+      "meaning": [
+        "Cats and dogs are a byword for not getting along, so seeing them together invites interesting readings. In older interpretations a cat and dog playing happily mean people who've fallen out in your family or friend group will make up. A cat and dog fighting point to a brief argument nearby.",
+        "The cat stands for independence and the dog for devotion, so together they may describe both of those needs in you. If you want your own space but also crave closeness, the dream suggests the two can live side by side. If they were sleeping together, you'll manage to strike that balance."
+      ],
+      "variants": [
+        ["A cat and dog fighting", "Two different personalities clash briefly. It resolves without you."],
+        ["A cat and dog sleeping together", "Peace and harmony at home."],
+        ["A dog chasing a cat", "Someone getting too involved in your personal space."],
+        ["Feeding a cat and a dog", "You'll play a role in bringing different people together."]
+      ],
+      "good": "Mostly a good sign. A cat and dog in harmony mean peace and balance.",
+      "match": ["cat and dog", "dog and cat", "cats and dogs"]
+    }
+  },
+  {
+    "id": "animal-giving-birth",
+    "cat": "animals",
+    "related": ["cat-giving-birth", "baby-animals", "calf", "foal"],
+    "tr": {
+      "name": "Hayvanın doğurması",
+      "title": "Rüyada hayvanın doğurması",
+      "short": "Rüyada bir hayvanın doğurduğunu görmek bereketin artmasına, bir emeğin sonuç vermesine ve sevindirici bir habere yorulur.",
+      "meaning": [
+        "Doğum yapan bir hayvan, tabirlerde bolluğun ve yeniliğin en güçlü işaretlerinden biridir. Eski yorumlarda inek, koyun ya da at gibi bir hayvanın doğurması, evine gelecek kazanca ve uzun süredir beklediğin bir işin meyvesini vermesine yorulur. Kedi ya da köpek doğurduysa, evde sevinçli bir habere işaret sayılır.",
+        "İçinde uzun süredir büyüttüğün bir plan ya da fikir varsa, bu rüya onu hayata geçirme zamanının geldiğini düşündürüyor. Doğuma yardım ettiysen, birinin zor anında yanında olacağın bir dönem yaklaşıyor. Doğum kolay geçtiyse işlerin de beklediğinden rahat ilerler."
+      ],
+      "variants": [
+        ["Rüyada ineğin doğurması", "Doğuran inek, bolluk dolu bir döneme ve maddi rahatlamaya yorulur."],
+        ["Rüyada köpeğin doğurması", "Doğuran köpek, çevrenin genişleyeceğine ve yeni dostluklara işaret sayılır."],
+        ["Rüyada koyunun kuzulaması", "Kuzulayan koyun, ailede sevindirici bir habere yorulur."],
+        ["Rüyada hayvanın doğurmasına yardım etmek", "Doğuma yardım etmek, birine destek olacağına ve bunun karşılığını göreceğine işaret sayılır."]
+      ],
+      "good": "Çok iyiye yorulur. Hayvanın doğurması bereket ve yeni başlangıç demektir.",
+      "match": ["doğurdu", "doğuruyordu", "yavruladı", "doğum yaptı", "kuzuladı"]
+    },
+    "en": {
+      "name": "Animal giving birth",
+      "title": "Dreaming of an animal giving birth",
+      "short": "An animal giving birth in a dream points to growing abundance, effort paying off and happy news.",
+      "meaning": [
+        "An animal giving birth is one of the strongest signs of plenty and renewal in dream books. In older readings a cow, sheep or horse giving birth means income coming home and long-awaited work bearing fruit. A cat or dog giving birth is read as joyful news in the household.",
+        "If you've been quietly growing a plan or idea for a while, the dream suggests it's time to bring it to life. Helping with the birth means a time is coming when you'll stand by someone at a hard moment. If the birth was easy, things will move along more smoothly than you expect."
+      ],
+      "variants": [
+        ["A cow giving birth", "A time of plenty and financial relief."],
+        ["A dog giving birth", "A widening circle and new friendships."],
+        ["A sheep lambing", "Happy news in the family."],
+        ["Helping an animal give birth", "You'll support someone and it will come back to you."]
+      ],
+      "good": "A very good sign. An animal giving birth means abundance and a new beginning.",
+      "match": ["gave birth", "giving birth", "had babies", "had puppies", "lambing"]
+    }
+  },
+  {
+    "id": "wolf-pack",
+    "cat": "animals",
+    "related": ["wolf", "wild-animal", "jackal", "animal-attack"],
+    "tr": {
+      "name": "Kurt sürüsü",
+      "title": "Rüyada kurt sürüsü görmek",
+      "short": "Rüyada kurt sürüsü görmek güçlü bir dayanışmaya, ait olduğun bir topluluğa ve birlikte hareket etmenin gücüne yorulur.",
+      "meaning": [
+        "Kurt sürüsü, tabirlerde birlik olmanın ve dayanışmanın simgesidir. Eski yorumlarda sana zarar vermeden uzaktan geçen bir kurt sürüsü, güçlü bir topluluğun desteğini alacağına işaret eder. Sürü seni çevrelediyse ama saldırmadıysa, yeni girdiğin bir ortamda kabul göreceğin söylenir.",
+        "Bir gruba ait olma isteği ya da ekip hâlinde bir işe girişme heyecanı varsa kurt sürüsü bunu yansıtıyor olabilir. Sürü seni kovaladıysa, kalabalığın baskısını hissettiğin bir dönemdesin; kendi sesini korumak önemli. Sürünün önünde yürüdüysen, liderlik edeceğin bir rol seni bekliyor."
+      ],
+      "variants": [
+        ["Rüyada kurt sürüsünün kovalaması", "Peşinden gelen kurt sürüsü, grup baskısına ya da çok sayıda sorumluluğa yorulur. Tek tek ele alınca hafifler."],
+        ["Rüyada kurt sürüsüne katılmak", "Sürüye katılmak, seni kabul eden güçlü bir arkadaş çevresine işaret sayılır."],
+        ["Rüyada uluyan kurt sürüsü duymak", "Uluyan sürü, uzaktan gelecek bir habere ya da bir araya gelme çağrısına yorulur."],
+        ["Rüyada kurt sürüsüne liderlik etmek", "Sürünün başında olmak, bir grupta sözünün dinleneceğini anlatır."]
+      ],
+      "good": "Genelde iyiye yorulur. Kurt sürüsü dayanışma ve güç demektir; kovalayan sürü ise sadece kalabalığın baskısını anlatır.",
+      "match": ["kurt sürüsü", "kurtlar", "sürü"]
+    },
+    "en": {
+      "name": "Wolf pack",
+      "title": "Dreaming of a wolf pack",
+      "short": "A wolf pack in a dream points to strong solidarity, a group where you belong and the power of working together.",
+      "meaning": [
+        "In dream books a wolf pack is a symbol of unity and standing together. In older readings a pack passing by without harming you means you'll gain the backing of a strong community. If the pack surrounded you but didn't attack, you're said to be accepted in a new setting.",
+        "If you long to belong to a group, or you're excited about a team project, the wolf pack may reflect that. If the pack chased you, you may be feeling pressure from the crowd; keeping your own voice matters. Walking at the front of the pack means a leadership role is waiting for you."
+      ],
+      "variants": [
+        ["A wolf pack chasing you", "Peer pressure or too many responsibilities. Handling them one at a time makes them lighter."],
+        ["Joining a wolf pack", "A strong circle of friends who accept you."],
+        ["A pack howling", "News from far away, or a call to come together."],
+        ["Leading a wolf pack", "Your word will carry weight in a group."]
+      ],
+      "good": "Mostly a good sign. A wolf pack means solidarity and strength; a chasing pack only reflects pressure from a crowd.",
+      "match": ["wolf pack", "pack of wolves", "wolves"]
+    }
+  },
+  {
+    "id": "polar-bear",
+    "cat": "animals",
+    "related": ["bear", "reindeer", "panda", "wild-animal"],
+    "tr": {
+      "name": "Kutup ayısı",
+      "title": "Rüyada kutup ayısı görmek",
+      "short": "Rüyada kutup ayısı görmek zor koşullarda sakin kalabilmeye, içindeki güce ve yalnız kalınca toparlanmaya yorulur.",
+      "meaning": [
+        "Kutup ayısı, buzlu ve sert bir dünyada yaşamayı başaran güçlü bir hayvandır. Tabirlerde kutup ayısı görmek, zorlu bir dönemde soğukkanlılığını koruyarak işlerini yoluna koyacağına işaret eder. Bembeyaz postu nedeniyle bazı yorumlar onu temiz bir başlangıç ve gönül rahatlığıyla da bağdaştırır.",
+        "Bir süredir kendini yalnız ama güçlü hissediyorsan kutup ayısı bu hâlin resmi olabilir. Rüya, tek başına geçirdiğin zamanın seni toparladığını, ama sevdiklerine de kapıyı açık bırakman gerektiğini düşündürüyor. Kutup ayısını yavrusuyla gördüysen, koruyucu yanın öne çıkacak bir dönemdesin."
+      ],
+      "variants": [
+        ["Rüyada kutup ayısının saldırması", "Saldıran kutup ayısı, soğuk ve mesafeli biriyle yaşanacak bir gerginliğe yorulur. Sakin kalırsan çabuk geçer."],
+        ["Rüyada yavru kutup ayısı görmek", "Yavru kutup ayısı, tatlı bir sürprize ve korunan bir sevgiye işaret sayılır."],
+        ["Rüyada buzda kutup ayısı görmek", "Buz üstündeki kutup ayısı, zor bir durumda dengeni koruyacağını anlatır."],
+        ["Rüyada kutup ayısıyla yüzmek", "Kutup ayısıyla yüzmek, korkularının üstüne gidip onları küçülteceğine yorulur."]
+      ],
+      "good": "Genelde iyiye yorulur. Kutup ayısı dayanıklılık ve sakin bir güç demektir.",
+      "match": ["kutup ayısı", "beyaz ayı", "kutup ayıları"]
+    },
+    "en": {
+      "name": "Polar bear",
+      "title": "Dreaming of a polar bear",
+      "short": "A polar bear in a dream points to staying calm in hard conditions, inner strength and recharging when you're alone.",
+      "meaning": [
+        "The polar bear is a powerful animal that thrives in a harsh, icy world. Dream books read it as keeping a cool head through a tough period and getting things back on track. Because of its white coat, some readings also link it with a clean start and peace of mind.",
+        "If you've been feeling alone but strong for a while, the polar bear may be a picture of that. The dream suggests time on your own is helping you recover, though it's worth leaving the door open for the people you love. Seeing a polar bear with its cub means your protective side is coming to the fore."
+      ],
+      "variants": [
+        ["A polar bear attacking you", "Tension with someone cold and distant. Stay calm and it passes."],
+        ["A polar bear cub", "A sweet surprise and a love that's well protected."],
+        ["A polar bear on the ice", "Keeping your balance in a difficult situation."],
+        ["Swimming with a polar bear", "Facing your fears and shrinking them."]
+      ],
+      "good": "Mostly a good sign. Polar bears mean resilience and calm strength.",
+      "match": ["polar bear", "polar bears", "white bear"]
+    }
+  }
+]

@@ -1,0 +1,1605 @@
+[
+  {
+    "id": "airport",
+    "cat": "places",
+    "related": [
+      "plane",
+      "going-abroad",
+      "train-station",
+      "hotel"
+    ],
+    "tr": {
+      "name": "Havalimanı",
+      "title": "Rüyada havalimanı görmek",
+      "short": "Rüyada havalimanı görmek büyük bir değişikliğin eşiğinde olmaya, yeni hedeflere ve uzaklara açılan fırsatlara yorumlanır.",
+      "meaning": [
+        "Havalimanı, tabirlerde ayrılışların ve yeni başlangıçların yeridir. Işıklı, kalabalık bir havalimanında olmak; yakında bir seyahate, uzaktan gelecek bir habere ya da hayatında yeni bir sayfanın açılmasına yorulur. Uçağa binmek için sıra beklemek, istediğin bir şeyin zamanının yaklaştığına işaret sayılır.",
+        "Uçağı kaçırmak, pasaportu unutmak ya da kapıyı bulamamak havalimanı rüyalarının en bilinenleridir. Genelde önemli bir fırsatı kaçırma kaygısını gösterir. Bu his çok yaygındır ve çoğu zaman gerçekte her şey yolundadır. Hazırlıklarını gözden geçirmek, listeyi bir kez kontrol etmek içini rahatlatır."
+      ],
+      "variants": [
+        [
+          "Rüyada havalimanında uçak beklemek",
+          "Beklediğin bir değişikliğin kapıda olduğuna yorulur."
+        ],
+        [
+          "Rüyada uçağı kaçırmak",
+          "Bir fırsatı kaçırma korkusunu anlatır. Yeni fırsatlar da gelecektir."
+        ],
+        [
+          "Rüyada havalimanında birini karşılamak",
+          "Uzaktaki bir yakından güzel haber ya da bir kavuşma habercisi sayılır."
+        ],
+        [
+          "Rüyada havalimanında kaybolmak",
+          "Seçenekler arasında yön bulmaya çalıştığını gösterir. Tek bir hedef seçmek işini kolaylaştırır."
+        ]
+      ],
+      "good": "Genelde iyiye yorulur. Yenilik, seyahat ve fırsat anlamına gelir.",
+      "match": [
+        "havalimanı",
+        "havalimanında",
+        "havalimanına",
+        "havaalanı",
+        "havaalanında",
+        "terminal",
+        "pasaport",
+        "check-in"
+      ]
+    },
+    "en": {
+      "name": "Airport",
+      "title": "Dreaming of an airport",
+      "short": "An airport in a dream points to standing on the edge of a big change, new goals and chances that take you far.",
+      "meaning": [
+        "Dream books see the airport as a place of departures and fresh starts. Being in a busy, brightly lit airport is linked with a trip coming up, news from far away or a new page opening in your life. Queuing to board suggests the time for something you want is drawing near.",
+        "Missing the flight, forgetting your passport or not finding the gate are the classic airport dreams. They usually reflect a fear of missing an important chance. The feeling is very common, and in real life things are often fine. Going over your plans once, or checking a list, can settle your mind."
+      ],
+      "variants": [
+        [
+          "Waiting for a flight",
+          "A change you are waiting for is close."
+        ],
+        [
+          "Missing your flight",
+          "A fear of missing out on a chance. More chances will come."
+        ],
+        [
+          "Meeting someone at the airport",
+          "Good news from someone far away, or a happy reunion."
+        ],
+        [
+          "Getting lost in an airport",
+          "You are trying to find direction among options. Picking one goal makes it easier."
+        ]
+      ],
+      "good": "Mostly a good sign. It means change, travel and opportunity.",
+      "match": [
+        "airport",
+        "airports",
+        "terminal",
+        "boarding gate",
+        "passport",
+        "check-in"
+      ]
+    }
+  },
+  {
+    "id": "train-station",
+    "cat": "places",
+    "related": [
+      "train",
+      "airport",
+      "bus-stop",
+      "metro"
+    ],
+    "tr": {
+      "name": "Tren istasyonu",
+      "title": "Rüyada tren istasyonu görmek",
+      "short": "Rüyada tren istasyonu görmek bir karar anına, yeni bir yöne geçmeye ve beklenen birinin ya da haberin gelmesine yorumlanır.",
+      "meaning": [
+        "İstasyon, tabirlerde hayatta bir yönden ötekine geçilen nokta olarak okunur. Peronda tren beklemek, bir fırsatın ya da haberin yolda olduğuna yorulur. Eski, taş binalı bir istasyon ise geçmişten biriyle karşılaşmaya ya da uzun zamandır görmediğin bir yakınına kavuşmaya işaret sayılır.",
+        "İstasyonda hangi trene bineceğini bilememek, şu sıralar iki seçenek arasında kaldığını gösterebilir. Biraz beklemek, tabelalara bakmak, yani bilgi toplamak doğru seçimi kolaylaştırır. Treni kaçırdıysan üzülme; tabirlerde bir sonraki trenin daha uygun olacağı da söylenir."
+      ],
+      "variants": [
+        [
+          "Rüyada istasyonda tren beklemek",
+          "Beklediğin bir haberin ya da kişinin yakında geleceğine yorulur."
+        ],
+        [
+          "Rüyada istasyonda biriyle vedalaşmak",
+          "Bir dönemi tatlı bir hüzünle kapatacağını anlatır."
+        ],
+        [
+          "Rüyada boş istasyon görmek",
+          "Bir konuda zamanın henüz gelmediğine işaret eder. Sabırlı olmak iyi gelir."
+        ],
+        [
+          "Rüyada istasyonda birini karşılamak",
+          "Bir kavuşma ya da sevindirici bir ziyaret habercisi sayılır."
+        ]
+      ],
+      "good": "Genelde iyiye yorulur. Yeni yönler ve beklenen haberler anlamına gelir.",
+      "match": [
+        "istasyon",
+        "istasyonda",
+        "istasyona",
+        "tren istasyonu",
+        "gar",
+        "garda",
+        "peron",
+        "peronda"
+      ]
+    },
+    "en": {
+      "name": "Train station",
+      "title": "Dreaming of a train station",
+      "short": "A train station in a dream points to a moment of choice, a change of direction and someone or some news arriving.",
+      "meaning": [
+        "Dream books read a station as the point where you switch from one direction in life to another. Waiting on a platform means a chance or some news is on its way. An old stone station is linked with meeting someone from the past or seeing a relative you have missed for a long time.",
+        "Not knowing which train to take may show you are stuck between two choices. Waiting a little and reading the boards, which really means gathering information, makes the right pick easier. If you missed the train, do not worry, since old readings say the next one may suit you better."
+      ],
+      "variants": [
+        [
+          "Waiting for a train at a station",
+          "News or a person you are waiting for will arrive soon."
+        ],
+        [
+          "Saying goodbye at a station",
+          "You will close a chapter with a sweet kind of sadness."
+        ],
+        [
+          "An empty station",
+          "The time for something has not come yet. Patience helps."
+        ],
+        [
+          "Meeting someone at a station",
+          "A reunion or a happy visit is on the way."
+        ]
+      ],
+      "good": "Mostly a good sign. It speaks of new directions and awaited news.",
+      "match": [
+        "train station",
+        "station",
+        "stations",
+        "railway station",
+        "platform"
+      ]
+    }
+  },
+  {
+    "id": "bus-stop",
+    "cat": "places",
+    "related": [
+      "bus",
+      "dolmus",
+      "street",
+      "train-station"
+    ],
+    "tr": {
+      "name": "Otobüs durağı",
+      "title": "Rüyada otobüs durağı görmek",
+      "short": "Rüyada otobüs durağı görmek bir şeyin olmasını beklemeye, sabra ve yakında gelecek bir fırsata yorumlanır.",
+      "meaning": [
+        "Durak, tabirlerde bekleyişin sembolüdür. Durakta otobüs beklemek, bir işin ya da haberin biraz gecikse de geleceğine yorulur. Otobüs hemen geldiyse işlerin beklediğinden hızlı yürüyeceği söylenir. Durakta tanıdık biriyle karşılaşmak ise eski bir dostla yolların yeniden kesişmesi olarak okunur.",
+        "Uzun süre durakta bekleyip otobüsün gelmemesi, son zamanlarda bir konuda sabrının azaldığını gösterebilir. Belki bir cevap, bir sonuç ya da birinin adım atmasını bekliyorsun. Beklerken kendi elindeki küçük adımları atmak, beklemeyi daha kolay kılar."
+      ],
+      "variants": [
+        [
+          "Rüyada durakta otobüs beklemek",
+          "Bir haberin ya da fırsatın biraz sabır gerektirdiğine yorulur."
+        ],
+        [
+          "Rüyada duraktaki otobüsü kaçırmak",
+          "Bir fırsatı kaçırdığını düşünmene işaret eder. Arkasından yenisi gelir."
+        ],
+        [
+          "Rüyada durakta yalnız beklemek",
+          "Bir konuda kendi başına karar vermen gerektiğini anlatır."
+        ],
+        [
+          "Rüyada yanlış durakta inmek",
+          "Bir planda küçük bir sapma olacağına ama yolunu bulacağına yorulur."
+        ]
+      ],
+      "good": "Nötr ve umutlu bir rüyadır. Beklediğin şeyin geleceğine yorulur.",
+      "match": [
+        "durak",
+        "durakta",
+        "durağa",
+        "duraktan",
+        "otobüs durağı",
+        "otobüs bekliyordum"
+      ]
+    },
+    "en": {
+      "name": "Bus stop",
+      "title": "Dreaming of a bus stop",
+      "short": "A bus stop in a dream is about waiting for something to happen, patience and a chance that will arrive soon.",
+      "meaning": [
+        "In dream books the bus stop stands for waiting. Standing at a stop means something you are waiting for will come, even if a little late. If the bus turned up straight away, things are said to move faster than you expect. Running into someone you know at the stop is read as an old friend crossing your path again.",
+        "Waiting a long time while the bus never comes can show your patience running low about something. Maybe you are waiting for a reply, a result or for someone else to make a move. Taking the small steps that are in your own hands makes the waiting easier."
+      ],
+      "variants": [
+        [
+          "Waiting at a bus stop",
+          "News or a chance needs a little patience."
+        ],
+        [
+          "Missing the bus at the stop",
+          "You worry you missed a chance. Another will follow."
+        ],
+        [
+          "Waiting alone at a bus stop",
+          "You need to make a decision on your own."
+        ],
+        [
+          "Getting off at the wrong stop",
+          "A plan may veer off a little, but you will find your way."
+        ]
+      ],
+      "good": "Neutral and hopeful. What you are waiting for is said to be coming.",
+      "match": [
+        "bus stop",
+        "bus stops",
+        "waiting for the bus",
+        "bus shelter"
+      ]
+    }
+  },
+  {
+    "id": "street",
+    "cat": "places",
+    "related": [
+      "empty-street",
+      "city",
+      "road",
+      "cafe"
+    ],
+    "tr": {
+      "name": "Sokak",
+      "title": "Rüyada sokak görmek",
+      "short": "Rüyada sokak görmek günlük hayatına, çevrenle ilişkine ve önündeki yolu nasıl gördüğüne yorumlanır.",
+      "meaning": [
+        "Sokak, tabirlerde gündelik hayatın ve sosyal çevrenin aynasıdır. Temiz, ağaçlı, insanların gülüştüğü bir sokakta yürümek; çevrende sevildiğine, işlerinin rahat ilerleyeceğine yorulur. Tanıdık bir sokak, mahalleden ya da eski komşulardan güzel bir haber olarak okunur.",
+        "Dar ve kalabalık bir sokakta sıkışmak, son günlerde başkalarının fikirleri arasında kendi sesini duymakta zorlandığını gösterebilir. Biraz kenara çekilip ne istediğine bakmak iyi gelir. Yokuş yukarı bir sokak çabanı, aşağı inen bir sokak ise işlerin kolaylaşmasını anlatır."
+      ],
+      "variants": [
+        [
+          "Rüyada tanıdık bir sokakta yürümek",
+          "Eski bir çevreyle yeniden bağ kurmaya yorulur."
+        ],
+        [
+          "Rüyada çıkmaz sokak görmek",
+          "Bir konuda yön değiştirme vaktinin geldiğini anlatır. Başka bir yol mutlaka vardır."
+        ],
+        [
+          "Rüyada sokakta kaybolmak",
+          "Yeni bir ortama alışmaya çalıştığını gösterir. Biraz zamanla yolunu öğrenirsin."
+        ],
+        [
+          "Rüyada kalabalık sokak görmek",
+          "Hareketli bir sosyal döneme ve yeni tanışmalara işaret sayılır."
+        ],
+        [
+          "Rüyada yokuşlu sokak görmek",
+          "Çabanın karşılığını adım adım alacağına yorulur."
+        ]
+      ],
+      "good": "Genelde iyiye yorulur. Sokak ne kadar aydınlıksa günlerin de o kadar ferah geçeceği söylenir.",
+      "match": [
+        "sokak",
+        "sokakta",
+        "sokağa",
+        "sokaktan",
+        "sokağı",
+        "cadde",
+        "caddede",
+        "mahalle",
+        "mahallede",
+        "çıkmaz sokak"
+      ]
+    },
+    "en": {
+      "name": "Street",
+      "title": "Dreaming of a street",
+      "short": "A street in a dream mirrors your daily life, how you get on with people around you and how you see the road ahead.",
+      "meaning": [
+        "Dream books treat the street as a mirror of everyday life and your social world. Walking down a clean, tree-lined street with smiling people is linked with being liked and things moving easily. A familiar street is read as good news from your neighbourhood or old neighbours.",
+        "Getting stuck in a narrow, crowded street can show you are struggling to hear your own voice among other people's opinions. Stepping aside to think about what you want will help. An uphill street reflects your effort, while a street sloping down means things are about to get easier."
+      ],
+      "variants": [
+        [
+          "Walking down a familiar street",
+          "Reconnecting with an old circle of people."
+        ],
+        [
+          "A dead-end street",
+          "Time to change direction on something. There is always another way."
+        ],
+        [
+          "Getting lost in the streets",
+          "You are getting used to a new setting and will learn your way soon."
+        ],
+        [
+          "A crowded street",
+          "A lively social period and new people to meet."
+        ],
+        [
+          "A steep street",
+          "Your effort will pay off step by step."
+        ]
+      ],
+      "good": "Mostly a good sign. The brighter the street, the easier your days are said to be.",
+      "match": [
+        "street",
+        "streets",
+        "avenue",
+        "alley",
+        "neighbourhood",
+        "neighborhood",
+        "dead end"
+      ]
+    }
+  },
+  {
+    "id": "empty-street",
+    "cat": "places",
+    "related": [
+      "street",
+      "empty-house",
+      "city",
+      "road"
+    ],
+    "tr": {
+      "name": "Boş sokak",
+      "title": "Rüyada boş sokak görmek",
+      "short": "Rüyada bomboş bir sokak görmek sakinleşme ihtiyacına, kendi kararını kendin verme zamanına ve bazen hafif bir yalnızlık hissine yorumlanır.",
+      "meaning": [
+        "Kimsenin olmadığı bir sokak, tabirlerde iki şekilde okunur. Sakin ve aydınlıksa, kalabalıktan uzak, kafa dinleyeceğin huzurlu bir döneme yorulur; önünde seni durduracak bir engel yok demektir. Gece vakti ıssız bir sokak ise biraz yalnız kalmış hissettiğini anlatır.",
+        "Boş sokakta yürürken rahatsan, şu sıralar kendi yolunu kendin çiziyorsun ve bundan memnunsun. İçini bir tedirginlik kapladıysa, etrafındaki insanlardan biraz uzak düştüğünü düşünebilirsin. Bir arkadaşınla kısa bir yürüyüş planlamak o sessiz sokağı tekrar canlandırır."
+      ],
+      "variants": [
+        [
+          "Rüyada gece boş sokakta yürümek",
+          "Kararsız kaldığın bir konuda kendi sesini dinleme ihtiyacına yorulur."
+        ],
+        [
+          "Rüyada boş sokakta birini aramak",
+          "Birini özlediğini ya da ondan haber beklediğini anlatır."
+        ],
+        [
+          "Rüyada bildiğin sokağı boş görmek",
+          "Çevrende bir değişiklik olacağına, alıştığın düzenin biraz farklılaşacağına işaret eder."
+        ],
+        [
+          "Rüyada sabah vakti boş sokak görmek",
+          "Temiz bir başlangıç ve sakin, verimli bir dönem habercisi sayılır."
+        ]
+      ],
+      "good": "Karışık ama sakin bir rüyadır. Aydınlık bir boş sokak iyiye yorulur.",
+      "match": [
+        "boş sokak",
+        "ıssız sokak",
+        "issiz sokak",
+        "sokakta kimse yoktu",
+        "boş cadde",
+        "sessiz sokak"
+      ]
+    },
+    "en": {
+      "name": "Empty street",
+      "title": "Dreaming of an empty street",
+      "short": "An empty street in a dream points to a need for quiet, a time to make your own choices and sometimes a light sense of loneliness.",
+      "meaning": [
+        "A street with nobody in it has two readings. If it is calm and well lit, it is linked with a peaceful stretch away from the crowd, and nothing standing in your way. A deserted street at night suggests you have been feeling a bit on your own.",
+        "If you felt relaxed walking down it, you are drawing your own path these days and happy with it. If unease crept in, you may feel a little distant from the people around you. Planning a short walk with a friend brings that quiet street back to life."
+      ],
+      "variants": [
+        [
+          "Walking down an empty street at night",
+          "A need to listen to yourself about something you are undecided on."
+        ],
+        [
+          "Looking for someone in an empty street",
+          "You miss someone or are waiting to hear from them."
+        ],
+        [
+          "A familiar street gone empty",
+          "Something around you is about to change and your routine will shift a little."
+        ],
+        [
+          "An empty street in the early morning",
+          "A clean start and a calm, productive period."
+        ]
+      ],
+      "good": "Mixed but calm. A bright, empty street is read as a good sign.",
+      "match": [
+        "empty street",
+        "deserted street",
+        "empty streets",
+        "quiet street",
+        "no one on the street"
+      ]
+    }
+  },
+  {
+    "id": "city",
+    "cat": "places",
+    "related": [
+      "street",
+      "village",
+      "skyscraper",
+      "going-abroad"
+    ],
+    "tr": {
+      "name": "Şehir",
+      "title": "Rüyada şehir görmek",
+      "short": "Rüyada şehir görmek sosyal hayatına, hedeflerine ve hayatın hızına nasıl ayak uydurduğuna yorumlanır.",
+      "meaning": [
+        "Şehir, tabirlerde kalabalığın, fırsatların ve hareketin yeridir. Işıklı ve canlı bir şehir görmek, işlerinin açılacağına, yeni tanışmalara ve kazancın artmasına yorulur. Bilmediğin bir şehre gitmek ise hayatında yepyeni bir alana adım atacağına işaret sayılır.",
+        "Şehirde kaybolmak ya da trafikte sıkışmak, hayatın hızına yetişmeye çalışırken yorulduğunu gösterebilir. Bir günlüğüne yavaşlamak, sevdiğin sakin bir köşeye gitmek iyi gelir. Şehre yukarıdan bakıyorsan, bir konuda resmin tamamını görmeye başladığın düşünülür."
+      ],
+      "variants": [
+        [
+          "Rüyada yabancı bir şehirde olmak",
+          "Yeni bir başlangıca ve farklı insanlarla tanışmaya yorulur."
+        ],
+        [
+          "Rüyada şehirde kaybolmak",
+          "Seçenekler arasında yönünü aradığını anlatır. Küçük bir plan yolu netleştirir."
+        ],
+        [
+          "Rüyada şehre yukarıdan bakmak",
+          "Bir konuyu geniş açıdan görmeye başladığına işaret sayılır."
+        ],
+        [
+          "Rüyada yaşadığın şehri değişmiş görmek",
+          "Hayatında bir dönüşümün başladığına yorulur."
+        ],
+        [
+          "Rüyada gece şehir ışıkları görmek",
+          "Umutlu bir dönem ve parlayan fırsatlar habercisi sayılır."
+        ]
+      ],
+      "good": "Genelde iyiye yorulur. Fırsat, hareket ve yeni çevreler anlamına gelir.",
+      "match": [
+        "şehir",
+        "şehirde",
+        "şehre",
+        "şehirden",
+        "şehri",
+        "kent",
+        "kentte",
+        "istanbul",
+        "ankara",
+        "izmir"
+      ]
+    },
+    "en": {
+      "name": "City",
+      "title": "Dreaming of a city",
+      "short": "A city in a dream reflects your social life, your goals and how well you are keeping up with the pace of life.",
+      "meaning": [
+        "Dream books treat the city as a place of crowds, chances and movement. A lively, lit-up city is linked with doors opening at work, new people and growing income. Arriving in a city you do not know is read as stepping into a brand new area of life.",
+        "Getting lost in a city or stuck in traffic can show you are tired from trying to keep up. Slowing down for a day or going to a quiet spot you love helps. Looking down on a city from above suggests you are starting to see the whole picture of something."
+      ],
+      "variants": [
+        [
+          "Being in a strange city",
+          "A new start and meeting different kinds of people."
+        ],
+        [
+          "Getting lost in a city",
+          "You are searching for direction. A small plan makes the way clearer."
+        ],
+        [
+          "Looking down on a city",
+          "You are starting to see something from a wider angle."
+        ],
+        [
+          "Your own city looking different",
+          "A change in your life has begun."
+        ],
+        [
+          "City lights at night",
+          "A hopeful period with bright chances."
+        ]
+      ],
+      "good": "Mostly a good sign. It means opportunity, movement and new circles.",
+      "match": [
+        "city",
+        "cities",
+        "town",
+        "downtown",
+        "city lights"
+      ]
+    }
+  },
+  {
+    "id": "village",
+    "cat": "places",
+    "related": [
+      "city",
+      "childhood-home",
+      "bazaar",
+      "old-house"
+    ],
+    "tr": {
+      "name": "Köy",
+      "title": "Rüyada köy görmek",
+      "short": "Rüyada köy görmek sadeliğe, köklere, aileye ve şehrin telaşından uzak huzurlu bir döneme yorumlanır.",
+      "meaning": [
+        "Köy, tabirlerde bereket, sade hayat ve kökler olarak okunur. Yeşillikler içinde bir köy görmek, rızkın genişlemesine ve gönül rahatlığına yorulur. Ailenin köyüne gitmek ise büyüklerden güzel bir haber almak, akrabalarla yakınlaşmak ya da geçmişteki tatlı günleri hatırlamak demektir.",
+        "Kalabalıktan, ekrandan, gürültüden yorulduğun dönemlerde bu rüya sık görülür. Belki biraz toprağa basmak, sade bir sofraya oturmak istiyorsun. Hafta sonu bir doğa gezisi ya da büyüklerinle uzun bir telefon konuşması bu özlemi güzelce karşılar."
+      ],
+      "variants": [
+        [
+          "Rüyada ailenin köyüne gitmek",
+          "Akrabalarla yakınlaşmaya ve köklerine sahip çıkmaya yorulur."
+        ],
+        [
+          "Rüyada köyde yaşamak",
+          "Daha sade, daha sakin bir hayata duyulan özlemi anlatır."
+        ],
+        [
+          "Rüyada yeşil bir köy görmek",
+          "Bereketli, huzurlu bir dönem habercisi sayılır."
+        ],
+        [
+          "Rüyada köy düğünü görmek",
+          "Ailede sevinçli bir toplanmaya işaret eder."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Bereket, huzur ve aile bağları anlamına gelir.",
+      "match": [
+        "köy",
+        "köyü",
+        "köyde",
+        "köye",
+        "köyden",
+        "köyümüz",
+        "köyümüze",
+        "köylü",
+        "kasaba",
+        "kasabada"
+      ]
+    },
+    "en": {
+      "name": "Village",
+      "title": "Dreaming of a village",
+      "short": "A village in a dream points to simplicity, roots, family and a peaceful stretch away from the rush of the city.",
+      "meaning": [
+        "Dream books read a village as plenty, simple living and roots. A village set among green fields means growing provision and peace of mind. Going to your family's village is linked with good news from older relatives, getting closer to extended family or remembering sweet days from the past.",
+        "This dream often comes when you are tired of crowds, screens and noise. Maybe you want to feel earth under your feet and sit down at a simple table. A weekend trip into nature, or a long phone call with your grandparents, answers that longing nicely."
+      ],
+      "variants": [
+        [
+          "Visiting your family's village",
+          "Getting closer to relatives and honouring your roots."
+        ],
+        [
+          "Living in a village",
+          "A longing for a calmer, simpler life."
+        ],
+        [
+          "A green village",
+          "A generous, peaceful period ahead."
+        ],
+        [
+          "A village wedding",
+          "A joyful family gathering is on the way."
+        ]
+      ],
+      "good": "A very good sign. It means plenty, peace and family ties.",
+      "match": [
+        "village",
+        "villages",
+        "small town",
+        "countryside",
+        "hamlet"
+      ]
+    }
+  },
+  {
+    "id": "palace",
+    "cat": "places",
+    "related": [
+      "castle",
+      "big-house",
+      "museum",
+      "ruins"
+    ],
+    "tr": {
+      "name": "Saray",
+      "title": "Rüyada saray görmek",
+      "short": "Rüyada saray görmek itibara, bolluğa ve emeğinin hak ettiği değeri görmeye yorumlanır.",
+      "meaning": [
+        "Saray, tabirlerde yükselmenin ve şanın sembolüdür. Görkemli bir sarayı uzaktan görmek, hayallerine yaklaştığına; içeri girmek ise saygın bir çevreye kabul edilmeye, terfiye ya da büyük bir başarıya yorulur. Sarayda ağırlanmak, değer gördüğün ve sözünün dinlendiği bir döneme işaret sayılır.",
+        "Bu rüya kendine olan güveninin arttığı günlerde gelebilir. Belki emeğinin karşılığını almayı hak ettiğini hissediyorsun. Bu hissi küçümseme; istediğin şeyi açıkça dile getirmek için iyi bir zaman. Sarayda kendini yabancı hissettiysen, yeni bir çevreye alışırken biraz çekingen olabilirsin."
+      ],
+      "variants": [
+        [
+          "Rüyada sarayda yaşamak",
+          "Rahat ve bolluk içinde geçecek bir döneme yorulur."
+        ],
+        [
+          "Rüyada saray gezmek",
+          "Hayallerine ilham verecek biriyle ya da bir fikirle karşılaşacağına işaret sayılır."
+        ],
+        [
+          "Rüyada yıkık saray görmek",
+          "Eski bir gururu bırakıp daha sade ve gerçek bir hedefe yöneleceğini anlatır."
+        ],
+        [
+          "Rüyada sarayda balo görmek",
+          "Davet, kutlama ve neşeli bir sosyal ortam habercisi sayılır."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Saygınlık, başarı ve bolluk anlamına gelir.",
+      "match": [
+        "saray",
+        "sarayda",
+        "saraya",
+        "saraydan",
+        "sarayı",
+        "topkapı",
+        "dolmabahçe",
+        "yalı"
+      ]
+    },
+    "en": {
+      "name": "Palace",
+      "title": "Dreaming of a palace",
+      "short": "A palace in a dream points to respect, abundance and finally getting the recognition your effort deserves.",
+      "meaning": [
+        "Dream books treat the palace as a symbol of rising and prestige. Seeing a grand palace from afar means you are getting closer to your dreams. Going inside is linked with being welcomed into a respected circle, a promotion or a big success. Being hosted there points to a time when you are valued and listened to.",
+        "This dream can come when your confidence is growing. Maybe you feel you deserve to be rewarded for your work. Do not brush that feeling off, since it is a good time to say clearly what you want. If you felt out of place in the palace, you may be a little shy while settling into a new circle."
+      ],
+      "variants": [
+        [
+          "Living in a palace",
+          "A comfortable, generous period ahead."
+        ],
+        [
+          "Touring a palace",
+          "You will meet someone or something that inspires your dreams."
+        ],
+        [
+          "A ruined palace",
+          "You will drop an old pride and aim for something simpler and truer."
+        ],
+        [
+          "A ball in a palace",
+          "An invitation, a celebration and a cheerful social scene."
+        ]
+      ],
+      "good": "A very good sign. It means respect, success and plenty.",
+      "match": [
+        "palace",
+        "palaces",
+        "royal palace",
+        "throne room"
+      ]
+    }
+  },
+  {
+    "id": "castle",
+    "cat": "places",
+    "related": [
+      "palace",
+      "ruins",
+      "wall",
+      "bridge"
+    ],
+    "tr": {
+      "name": "Kale",
+      "title": "Rüyada kale görmek",
+      "short": "Rüyada kale görmek güçlü durmaya, korunmaya ve kendine sağlam bir yer edinmeye yorumlanır.",
+      "meaning": [
+        "Kale, tabirlerde güç, sağlamlık ve korunma demektir. Yüksek surları olan bir kaleyi görmek, seni koruyan güçlü insanların varlığına ya da sarsılmaz bir konuma geleceğine yorulur. Kalenin tepesine çıkmak, bir hedefe ulaşmak ve emeğinin meyvesini görmek olarak okunur.",
+        "Bazen kale, insanın kendini dış dünyaya karşı fazla koruduğunu da gösterir. Son zamanlarda kimseye açılmıyorsan, rüyadaki kale bu duvarları gösteriyor olabilir. Güvendiğin bir iki kişiye kapıyı aralamak sana iyi gelir. Kaleyi fethetmek ise zor bir hedefi başaracağın anlamına gelir."
+      ],
+      "variants": [
+        [
+          "Rüyada kaleye çıkmak",
+          "Bir hedefe ulaşmaya ve yükselmeye yorulur."
+        ],
+        [
+          "Rüyada kalede yaşamak",
+          "Kendini koruma isteğini anlatır. Biraz daha açık olmak ilişkilerini güçlendirir."
+        ],
+        [
+          "Rüyada yıkık kale görmek",
+          "Eski bir korkunun ya da engelin artık gücünü kaybettiğine işaret sayılır."
+        ],
+        [
+          "Rüyada kale kapısını açmak",
+          "Kapalı kalmış bir fırsatın senin için açılacağına yorulur."
+        ]
+      ],
+      "good": "İyiye yorulur. Güç, korunma ve başarı anlamına gelir.",
+      "match": [
+        "kale",
+        "kalede",
+        "kaleye",
+        "kaleden",
+        "kalesi",
+        "hisar",
+        "surlar",
+        "burç"
+      ]
+    },
+    "en": {
+      "name": "Castle",
+      "title": "Dreaming of a castle",
+      "short": "A castle in a dream stands for strength, protection and securing a solid place for yourself.",
+      "meaning": [
+        "Dream books read a castle as power, stability and protection. Seeing a castle with high walls is linked with strong people looking out for you, or reaching a position nobody can shake. Climbing to the top of a castle means reaching a goal and seeing the results of your work.",
+        "Sometimes a castle also shows you guarding yourself a little too well. If you have not been opening up to anyone lately, the castle may be those walls. Letting one or two people you trust come closer will do you good. Taking a castle, on the other hand, means you will achieve a hard goal."
+      ],
+      "variants": [
+        [
+          "Climbing up to a castle",
+          "Reaching a goal and rising."
+        ],
+        [
+          "Living in a castle",
+          "A wish to protect yourself. Opening up a bit will strengthen your relationships."
+        ],
+        [
+          "A ruined castle",
+          "An old fear or obstacle has lost its power."
+        ],
+        [
+          "Opening a castle gate",
+          "A chance that seemed closed will open for you."
+        ]
+      ],
+      "good": "A good sign. It means strength, protection and success.",
+      "match": [
+        "castle",
+        "castles",
+        "fortress",
+        "fort",
+        "citadel"
+      ]
+    }
+  },
+  {
+    "id": "ruins",
+    "cat": "places",
+    "related": [
+      "collapsing-house",
+      "castle",
+      "museum",
+      "old-house"
+    ],
+    "tr": {
+      "name": "Harabe",
+      "title": "Rüyada harabe görmek",
+      "short": "Rüyada harabe görmek geride kalan bir dönemi kabullenmeye ve geçmişten ders alıp yeniden kurmaya yorumlanır.",
+      "meaning": [
+        "Harabeler ve antik kalıntılar, tabirlerde geçmişin izleri olarak okunur. Yıkık dökük bir yer görmek kötüye yorulmaz; bir dönemin kapandığını ve yerine yeni bir şeyin kurulacağını anlatır. Antik bir şehrin kalıntılarında dolaşmak, eski bir bilgiyi ya da unutulmuş bir değeri yeniden keşfetmek demektir.",
+        "Bu rüya çoğu zaman bitmiş bir ilişki, kapanmış bir iş ya da değişen bir alışkanlığın ardından gelir. Geriye kalanlara bakmak biraz hüzünlü olabilir. Ama harabeler aynı zamanda sağlam kalan temelleri de gösterir. Neyin hala ayakta olduğuna bakmak, yeni planların için iyi bir başlangıç noktasıdır."
+      ],
+      "variants": [
+        [
+          "Rüyada antik kent kalıntıları görmek",
+          "Geçmişten öğreneceğin bir derse ya da eski bir bilgiye yorulur."
+        ],
+        [
+          "Rüyada harabeleri onarmak",
+          "Yıkılmış bir şeyi yeniden ayağa kaldıracak gücün olduğuna işaret sayılır."
+        ],
+        [
+          "Rüyada harabede yaşamak",
+          "Bir değişikliği kabullenmekte zorlandığını anlatır. Küçük bir yenilik iyi gelir."
+        ],
+        [
+          "Rüyada harabede değerli bir şey bulmak",
+          "Zor bir dönemden kazançla çıkacağına yorulur."
+        ]
+      ],
+      "good": "Göründüğünden iyidir. Eskiyi bırakıp yeniyi kurma anlamına gelir.",
+      "match": [
+        "harabe",
+        "harabede",
+        "harabeler",
+        "yıkıntı",
+        "kalıntı",
+        "kalıntılar",
+        "antik kent",
+        "ören yeri",
+        "enkaz"
+      ]
+    },
+    "en": {
+      "name": "Ruins",
+      "title": "Dreaming of ruins",
+      "short": "Ruins in a dream are about accepting that a chapter is over, learning from the past and building again.",
+      "meaning": [
+        "Dream books read ruins and ancient remains as traces of the past. A crumbling place is not taken as a bad sign; it shows a period closing so something new can be built. Wandering through the remains of an ancient city means rediscovering old wisdom or a value you had forgotten.",
+        "This dream often follows an ending: a relationship, a job or a habit that has changed. Looking at what remains can feel a little sad. Yet ruins also show which foundations held firm. Noticing what is still standing is a good place to start your new plans."
+      ],
+      "variants": [
+        [
+          "Ancient ruins",
+          "A lesson from the past, or old knowledge coming back to you."
+        ],
+        [
+          "Restoring ruins",
+          "You have the strength to rebuild something that fell apart."
+        ],
+        [
+          "Living in ruins",
+          "You are finding a change hard to accept. A small fresh start will help."
+        ],
+        [
+          "Finding something valuable in ruins",
+          "You will come out of a tough time with something gained."
+        ]
+      ],
+      "good": "Better than it looks. It means letting the old go and building the new.",
+      "match": [
+        "ruins",
+        "ruin",
+        "ancient ruins",
+        "rubble",
+        "remains"
+      ]
+    }
+  },
+  {
+    "id": "bridge",
+    "cat": "places",
+    "related": [
+      "road",
+      "tunnel",
+      "ferry",
+      "crossroads"
+    ],
+    "tr": {
+      "name": "Köprü",
+      "title": "Rüyada köprü görmek",
+      "short": "Rüyada köprü görmek bir dönemden ötekine geçişe, bir sorunun aşılmasına ve iki kişi arasında kurulan bağa yorumlanır.",
+      "meaning": [
+        "Köprü, tabirlerde geçişin ve kavuşmanın simgesidir. Sağlam bir köprüden karşıya geçmek, zor görünen bir durumu rahatlıkla aşacağına, bir sıkıntının geride kalacağına yorulur. Köprü kurmak ise arası açık iki kişiyi barıştırmak ya da insanları bir araya getirmek demektir.",
+        "Şu sıralar hayatında bir eşikte duruyor olabilirsin: okul bitiyor, iş değişiyor ya da bir ilişki yeni bir aşamaya geçiyor. Köprünün üzerinde durmak bu ara hali anlatır. Karşı kıyı aydınlıksa, gideceğin yer seni bekliyor demektir. Biraz cesaret, adımı atmak için yeterlidir."
+      ],
+      "variants": [
+        [
+          "Rüyada köprüden geçmek",
+          "Bir engeli aşıp yeni bir döneme geçeceğine yorulur."
+        ],
+        [
+          "Rüyada köprünün yıkılması",
+          "Bir planı gözden geçirme ihtiyacını anlatır. Başka bir geçiş yolu da vardır."
+        ],
+        [
+          "Rüyada köprüde beklemek",
+          "Bir karar öncesindeki kararsızlığına işaret eder. Acele etmene gerek yok."
+        ],
+        [
+          "Rüyada köprü kurmak",
+          "Küs olan iki tarafı barıştıracağına ya da yeni bir bağ kuracağına yorulur."
+        ],
+        [
+          "Rüyada Boğaz köprüsü görmek",
+          "İki farklı dünyayı birleştirmeye, büyük bir değişikliği kolayca atlatmaya işaret sayılır."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Geçiş, kavuşma ve engelleri aşma anlamına gelir.",
+      "match": [
+        "köprü",
+        "köprüden",
+        "köprüde",
+        "köprüye",
+        "köprüsü",
+        "boğaz köprüsü",
+        "asma köprü"
+      ]
+    },
+    "en": {
+      "name": "Bridge",
+      "title": "Dreaming of a bridge",
+      "short": "A bridge in a dream points to moving from one phase to the next, getting past a problem and a bond being built between people.",
+      "meaning": [
+        "Dream books treat the bridge as a symbol of passage and reunion. Crossing a solid bridge means you will get past something that seemed hard and leave a worry behind. Building a bridge is read as bringing together two people who fell out, or connecting people.",
+        "You may be standing at a threshold right now: school ending, a job changing or a relationship moving to a new stage. Standing on a bridge describes that in-between state. If the far bank looked bright, the place you are heading is waiting for you. A little courage is enough to take the step."
+      ],
+      "variants": [
+        [
+          "Crossing a bridge",
+          "You will get past an obstacle and move into a new phase."
+        ],
+        [
+          "A bridge collapsing",
+          "Time to rethink a plan. There is another way across."
+        ],
+        [
+          "Standing on a bridge",
+          "Hesitation before a decision. You do not need to rush."
+        ],
+        [
+          "Building a bridge",
+          "You will reconcile two sides or form a new bond."
+        ],
+        [
+          "The Bosphorus bridge",
+          "Istanbul's bridges link Europe and Asia, so this is read as joining two worlds and getting through a big change easily."
+        ]
+      ],
+      "good": "A very good sign. It means passage, reunion and getting past obstacles.",
+      "match": [
+        "bridge",
+        "bridges",
+        "crossing a bridge",
+        "suspension bridge"
+      ]
+    }
+  },
+  {
+    "id": "tunnel",
+    "cat": "places",
+    "related": [
+      "bridge",
+      "metro",
+      "basement",
+      "road"
+    ],
+    "tr": {
+      "name": "Tünel",
+      "title": "Rüyada tünel görmek",
+      "short": "Rüyada tünel görmek zorlu bir dönemden geçmeye ve sonunda aydınlığa çıkacağına yorumlanır.",
+      "meaning": [
+        "Tünel, tabirlerde bir sıkıntının içinden geçip çıkmak olarak okunur. Tünelin sonunda ışık görmek, en çok sevilen işaretlerdendir: zor bir dönem bitmek üzeredir, ferahlık yakındır. Tünelden çıkıp güneşe kavuşmak, bir dertten kurtulmaya ve yeni bir sayfa açmaya yorulur.",
+        "Uzun, karanlık bir tünelde yürümek, son zamanlarda önünü tam göremediğin bir konuyu gösterebilir. Bu his geçicidir. Bir adım daha atmak, yanına birini almak, küçük bir hedef koymak tüneli kısaltır. Rüyada yalnız değilsen, bu dönemi destekle atlatacağın düşünülür."
+      ],
+      "variants": [
+        [
+          "Rüyada tünelin sonunda ışık görmek",
+          "Sıkıntının bitmek üzere olduğuna ve ferahlığa yorulur."
+        ],
+        [
+          "Rüyada tünelde kaybolmak",
+          "Bir konuda yön aradığını anlatır. Yardım istemek yolu kısaltır."
+        ],
+        [
+          "Rüyada tünelden araba ile geçmek",
+          "Bir zorluğu hızlı ve kolay atlatacağına işaret sayılır."
+        ],
+        [
+          "Rüyada tünel kazmak",
+          "Kendi çabanla bir çıkış yolu bulacağına yorulur."
+        ]
+      ],
+      "good": "Genelde iyiye yorulur. Özellikle ışığa çıkılan tünel kurtuluş anlamına gelir.",
+      "match": [
+        "tünel",
+        "tünelde",
+        "tünele",
+        "tünelden",
+        "tüneli",
+        "yeraltı geçidi",
+        "dehliz"
+      ]
+    },
+    "en": {
+      "name": "Tunnel",
+      "title": "Dreaming of a tunnel",
+      "short": "A tunnel in a dream is about passing through a hard stretch and, in the end, coming out into the light.",
+      "meaning": [
+        "Dream books read a tunnel as moving through a difficulty and coming out the other side. Light at the end of the tunnel is one of the most loved signs: a hard time is nearly over and relief is close. Walking out into sunshine means being free of a worry and starting a new page.",
+        "Walking through a long, dark tunnel may reflect something where you cannot quite see what is ahead. That feeling passes. Taking one more step, bringing someone along or setting a small goal shortens the tunnel. If you were not alone in it, you are said to get through this time with support."
+      ],
+      "variants": [
+        [
+          "Light at the end of a tunnel",
+          "A difficulty is nearly over and relief is coming."
+        ],
+        [
+          "Getting lost in a tunnel",
+          "You are searching for direction. Asking for help shortens the way."
+        ],
+        [
+          "Driving through a tunnel",
+          "You will get past a challenge quickly and easily."
+        ],
+        [
+          "Digging a tunnel",
+          "You will find a way out through your own effort."
+        ]
+      ],
+      "good": "Mostly a good sign. A tunnel that leads into light means release.",
+      "match": [
+        "tunnel",
+        "tunnels",
+        "underpass",
+        "underground passage"
+      ]
+    }
+  },
+  {
+    "id": "park",
+    "cat": "places",
+    "related": [
+      "playground",
+      "street",
+      "cafe",
+      "city"
+    ],
+    "tr": {
+      "name": "Park",
+      "title": "Rüyada park görmek",
+      "short": "Rüyada park görmek dinlenmeye, keyifli bir mola vermeye ve sevdiklerinle geçireceğin rahat günlere yorumlanır.",
+      "meaning": [
+        "Park, tabirlerde huzur ve neşe yeridir. Yeşil, bakımlı bir parkta yürümek, gönül rahatlığına ve sıkıntılı günlerin ardından gelecek ferahlığa yorulur. Parkta bankta oturmak, bir konuyu sakin kafayla düşünüp doğru karar vereceğine işaret sayılır.",
+        "Bu rüya çoğu zaman şehrin ve işin temposundan biraz uzaklaşmak istediğinde gelir. Gerçekten de kısa bir yürüyüş, temiz hava ve biraz güneş iyi gelebilir. Parkta kiminle olduğuna bak; o kişiyle birlikte vakit geçirmek isteğin rüyana yansımış olabilir."
+      ],
+      "variants": [
+        [
+          "Rüyada parkta yürümek",
+          "Rahatlama ve sakin günler habercisi sayılır."
+        ],
+        [
+          "Rüyada parkta piknik yapmak",
+          "Aile ya da arkadaşlarla neşeli bir buluşmaya yorulur."
+        ],
+        [
+          "Rüyada bakımsız park görmek",
+          "Kendine yeterince vakit ayırmadığını anlatır."
+        ],
+        [
+          "Rüyada parkta bankta oturmak",
+          "Bir konuyu sakin kafayla düşünüp çözmeye işaret eder."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Dinlenme, huzur ve keyifli zamanlar anlamına gelir.",
+      "match": [
+        "park",
+        "parkta",
+        "parka",
+        "parktan",
+        "parkı",
+        "millet bahçesi",
+        "bank",
+        "bankta"
+      ]
+    },
+    "en": {
+      "name": "Park",
+      "title": "Dreaming of a park",
+      "short": "A park in a dream points to rest, a pleasant break and easy days spent with people you love.",
+      "meaning": [
+        "Dream books see a park as a place of calm and cheer. Walking through a green, well-kept park means peace of mind and relief after a stressful stretch. Sitting on a park bench is read as thinking something over calmly and making a good decision.",
+        "This dream often comes when you want a break from the pace of work and city life. A short walk, fresh air and a bit of sun really can help. Notice who was with you in the park, since a wish to spend time with that person may have slipped into the dream."
+      ],
+      "variants": [
+        [
+          "Walking in a park",
+          "Relief and calm days ahead."
+        ],
+        [
+          "Having a picnic in a park",
+          "A cheerful meet-up with family or friends."
+        ],
+        [
+          "A neglected park",
+          "You are not giving yourself enough time."
+        ],
+        [
+          "Sitting on a park bench",
+          "Thinking something through calmly and solving it."
+        ]
+      ],
+      "good": "A very good sign. It means rest, peace and good times.",
+      "match": [
+        "park",
+        "parks",
+        "public garden",
+        "park bench"
+      ]
+    }
+  },
+  {
+    "id": "playground",
+    "cat": "places",
+    "related": [
+      "park",
+      "school",
+      "amusement-park",
+      "childhood-home"
+    ],
+    "tr": {
+      "name": "Oyun parkı",
+      "title": "Rüyada oyun parkı görmek",
+      "short": "Rüyada oyun parkı görmek içindeki çocuğa, oyuna ve hayatın daha hafif yanına dönme isteğine yorumlanır.",
+      "meaning": [
+        "Salıncakları, kaydırakları olan bir oyun parkı, tabirlerde neşe, masumiyet ve tasasız günler olarak okunur. Çocukların oynadığı bir park görmek, evde sevinçli bir haber, ailede yeni bir bebek ya da yakın çevrede mutlu bir gelişme olarak yorulur. Kendin salıncakta sallanıyorsan, kafanın hafifleyeceği bir döneme giriyorsun demektir.",
+        "Bu rüya özellikle çok ciddi, çok yorgun geçen günlerin ardından gelir. İçinden bir yer biraz oyun, biraz kahkaha istiyor olabilir. Bir arkadaşla saçma bir şey yapmak, çocukken sevdiğin bir oyunu oynamak ya da bir kuzenle vakit geçirmek iyi gelir."
+      ],
+      "variants": [
+        [
+          "Rüyada salıncakta sallanmak",
+          "Rahatlama, hafifleme ve keyifli günler habercisi sayılır."
+        ],
+        [
+          "Rüyada kaydıraktan kaymak",
+          "İşlerin kolayca ve hızla yoluna gireceğine yorulur."
+        ],
+        [
+          "Rüyada boş oyun parkı görmek",
+          "Çocukluğa ya da eski neşeli günlere özlemi anlatır."
+        ],
+        [
+          "Rüyada çocuklarla parkta oynamak",
+          "Ailede sevinçli bir haber ya da yeni bir başlangıç işareti sayılır."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Neşe, hafiflik ve mutlu haberler anlamına gelir.",
+      "match": [
+        "oyun parkı",
+        "çocuk parkı",
+        "salıncak",
+        "salıncakta",
+        "kaydırak",
+        "kaydıraktan",
+        "tahterevalli"
+      ]
+    },
+    "en": {
+      "name": "Playground",
+      "title": "Dreaming of a playground",
+      "short": "A playground in a dream points to your inner child, play and a wish to get back to the lighter side of life.",
+      "meaning": [
+        "A playground with swings and slides is read as joy, innocence and carefree days. Seeing children playing there is linked with happy news at home, a new baby in the family or a cheerful development nearby. If you were on the swing yourself, you are heading into a time when your mind feels lighter.",
+        "This dream often comes after very serious, tiring days. Part of you may want some play and some laughter. Doing something silly with a friend, playing a game you loved as a kid or spending time with a younger cousin can do you good."
+      ],
+      "variants": [
+        [
+          "Swinging on a swing",
+          "Relief, lightness and fun days ahead."
+        ],
+        [
+          "Going down a slide",
+          "Things will fall into place quickly and easily."
+        ],
+        [
+          "An empty playground",
+          "A longing for childhood or for happier days."
+        ],
+        [
+          "Playing with children in a playground",
+          "Happy family news or a new beginning."
+        ]
+      ],
+      "good": "A very good sign. It means joy, lightness and happy news.",
+      "match": [
+        "playground",
+        "playgrounds",
+        "swing",
+        "swings",
+        "slide",
+        "seesaw"
+      ]
+    }
+  },
+  {
+    "id": "amusement-park",
+    "cat": "places",
+    "related": [
+      "playground",
+      "park",
+      "cinema",
+      "hot-air-balloon"
+    ],
+    "tr": {
+      "name": "Lunapark",
+      "title": "Rüyada lunapark görmek",
+      "short": "Rüyada lunapark görmek heyecana, hayatın inişli çıkışlı ama eğlenceli bir döneme girmesine ve biraz risk alma isteğine yorumlanır.",
+      "meaning": [
+        "Lunapark, tabirlerde eğlence, heyecan ve sürprizlerle dolu bir dönem olarak okunur. Rengarenk ışıklı bir lunaparkta gezmek, neşeli bir sosyal hayata ve beklenmedik güzel haberlere yorulur. Dönme dolaba binmek, hayatına biraz yukarıdan bakacağın ve işlerin yavaş ama sağlam ilerleyeceği bir döneme işaret sayılır.",
+        "Hız trenine binmek ya da korku tünelinde olmak, son zamanlarda duyguların biraz iniş çıkışlı olduğunu gösterebilir. Bunun içinde heyecan da var korku da. Rüyada eğlendiysen, değişikliklerden keyif almaya başlamışsın demektir. Korktuysan biraz yavaşlamak ve sakin bir gün planlamak iyi gelir."
+      ],
+      "variants": [
+        [
+          "Rüyada dönme dolaba binmek",
+          "Hayatına yukarıdan bakıp sakin kararlar vereceğine yorulur."
+        ],
+        [
+          "Rüyada hız trenine binmek",
+          "Hızlı ve heyecanlı değişikliklerin olacağı bir döneme işaret sayılır."
+        ],
+        [
+          "Rüyada kapalı lunapark görmek",
+          "Eğlenceye vakit ayırmadığını hatırlatır."
+        ],
+        [
+          "Rüyada lunaparkta arkadaşlarla olmak",
+          "Neşeli buluşmalar ve unutulmaz bir gün habercisi sayılır."
+        ]
+      ],
+      "good": "Genelde iyiye yorulur. Eğlence, heyecan ve sürpriz anlamına gelir.",
+      "match": [
+        "lunapark",
+        "lunaparkta",
+        "lunaparka",
+        "dönme dolap",
+        "hız treni",
+        "atlıkarınca",
+        "çarpışan araba"
+      ]
+    },
+    "en": {
+      "name": "Amusement park",
+      "title": "Dreaming of an amusement park",
+      "short": "An amusement park in a dream points to excitement, an up-and-down but fun stretch of life and a wish to take a few risks.",
+      "meaning": [
+        "Dream books read an amusement park as fun, thrills and a period full of surprises. Walking through a park of colourful lights is linked with a lively social life and unexpected good news. Riding a Ferris wheel means seeing life from higher up while things move slowly but surely.",
+        "Riding a roller coaster or a ghost train may show your feelings have been up and down lately, with both thrill and fear in the mix. If you had fun, you are starting to enjoy the changes. If you were scared, slowing down and planning a quiet day will help."
+      ],
+      "variants": [
+        [
+          "Riding a Ferris wheel",
+          "You will look at life from above and make calm decisions."
+        ],
+        [
+          "Riding a roller coaster",
+          "A fast, exciting period of changes."
+        ],
+        [
+          "A closed amusement park",
+          "A nudge that you are not making time for fun."
+        ],
+        [
+          "Being at an amusement park with friends",
+          "Cheerful meet-ups and a day to remember."
+        ]
+      ],
+      "good": "Mostly a good sign. It means fun, excitement and surprises.",
+      "match": [
+        "amusement park",
+        "theme park",
+        "funfair",
+        "fair",
+        "roller coaster",
+        "ferris wheel",
+        "carousel"
+      ]
+    }
+  },
+  {
+    "id": "cinema",
+    "cat": "places",
+    "related": [
+      "theatre",
+      "shopping-mall",
+      "cafe",
+      "amusement-park"
+    ],
+    "tr": {
+      "name": "Sinema",
+      "title": "Rüyada sinema görmek",
+      "short": "Rüyada sinema görmek hayatına biraz dışarıdan bakmaya, hayallerine ve keyifli bir dinlenmeye yorumlanır.",
+      "meaning": [
+        "Sinema, tabirlerde hayal gücünün ve eğlencenin yeridir. Sinemada film izlemek, hayatındaki olaylara biraz mesafe koyup onları daha net göreceğine yorulur. Sevdiklerinle sinemaya gitmek, keyifli bir buluşmaya ve yakınlaşmaya işaret sayılır.",
+        "Rüyada izlediğin filmin konusu ipucu verebilir. Komedi izliyorsan hafiflemiş bir ruh halindesin; dram izliyorsan belki içinde bir duyguyu biraz daha yaşaman gerekiyor. Perdede kendini görmek ise kendi hayatına izleyici gibi bakma, bir şeyi değerlendirme ihtiyacı olarak okunur."
+      ],
+      "variants": [
+        [
+          "Rüyada sinemada film izlemek",
+          "Olaylara dışarıdan bakıp daha sakin değerlendireceğine yorulur."
+        ],
+        [
+          "Rüyada sinemada yalnız olmak",
+          "Kendine ait keyifli bir vakit geçirme isteğini anlatır."
+        ],
+        [
+          "Rüyada perdede kendini görmek",
+          "Hayatını gözden geçirdiğin ve kendini daha iyi tanıdığın bir döneme işaret eder."
+        ],
+        [
+          "Rüyada sinemaya geç kalmak",
+          "Bir şeyin başını kaçırdığını düşünmene işaret eder. Sonrasına yine yetişirsin."
+        ]
+      ],
+      "good": "İyiye yorulur. Dinlenme, hayal gücü ve keyif anlamına gelir.",
+      "match": [
+        "sinema",
+        "sinemada",
+        "sinemaya",
+        "sinemadan",
+        "film izlemek",
+        "film izliyorduk",
+        "beyaz perde"
+      ]
+    },
+    "en": {
+      "name": "Cinema",
+      "title": "Dreaming of a cinema",
+      "short": "A cinema in a dream is about stepping back to look at your life, your daydreams and some pleasant down time.",
+      "meaning": [
+        "Dream books treat the cinema as a home for imagination and fun. Watching a film there is read as stepping back from your own life and seeing it more clearly. Going with people you love is linked with an enjoyable outing and getting closer.",
+        "The film itself may give you a clue. A comedy suggests a lighter mood, while a drama may mean there is a feeling you need to let yourself feel a bit more. Seeing yourself on the screen is read as needing to watch your own life like an audience and weigh something up."
+      ],
+      "variants": [
+        [
+          "Watching a film at the cinema",
+          "You will look at events from a distance and judge them calmly."
+        ],
+        [
+          "Being alone at the cinema",
+          "A wish for some enjoyable time all to yourself."
+        ],
+        [
+          "Seeing yourself on the screen",
+          "You are reviewing your life and getting to know yourself better."
+        ],
+        [
+          "Arriving late to the cinema",
+          "You feel you missed the start of something. You can still catch up."
+        ]
+      ],
+      "good": "A good sign. It means rest, imagination and enjoyment.",
+      "match": [
+        "cinema",
+        "cinemas",
+        "movie theater",
+        "movie theatre",
+        "movies",
+        "watching a movie",
+        "watching a film"
+      ]
+    }
+  },
+  {
+    "id": "theatre",
+    "cat": "places",
+    "related": [
+      "cinema",
+      "museum",
+      "palace",
+      "wedding-hall"
+    ],
+    "tr": {
+      "name": "Tiyatro",
+      "title": "Rüyada tiyatro görmek",
+      "short": "Rüyada tiyatro görmek kendini ifade etme isteğine, başkalarının önünde nasıl göründüğüne ve sahneye çıkma cesaretine yorumlanır.",
+      "meaning": [
+        "Tiyatro, tabirlerde hayatın sahnesi olarak okunur. Seyirci olarak bir oyun izlemek, çevrende olan bitene akıllıca bakacağına ve ders çıkaracağına yorulur. Sahnede alkışlanmak ise yeteneğinin görülmesine, takdir toplamaya ve sevindirici bir başarıya işaret sayılır.",
+        "Sahnede repliklerini unutmak çok yaygın bir rüyadır. Genelde bir sunum, bir sınav ya da önemli bir konuşma öncesindeki heyecanı gösterir. Bu heyecan hazırlıklı olmak istediğinin işaretidir. Biraz prova yapmak, güvendiğin birine anlatmak bu kaygıyı ciddi ölçüde azaltır."
+      ],
+      "variants": [
+        [
+          "Rüyada sahnede oynamak",
+          "Kendini göstermeye ve fark edilmeye hazır olduğuna yorulur."
+        ],
+        [
+          "Rüyada repliğini unutmak",
+          "Önemli bir an öncesindeki heyecanı anlatır. Hazırlık bu kaygıyı azaltır."
+        ],
+        [
+          "Rüyada tiyatroda alkışlanmak",
+          "Emeğinin takdir göreceğine işaret sayılır."
+        ],
+        [
+          "Rüyada boş tiyatro salonu görmek",
+          "Bir şeyi kimse görmese de kendin için yapman gerektiğini anlatır."
+        ]
+      ],
+      "good": "Genelde iyiye yorulur. Kendini ifade etme ve takdir görme anlamına gelir.",
+      "match": [
+        "tiyatro",
+        "tiyatroda",
+        "tiyatroya",
+        "sahne",
+        "sahnede",
+        "sahneye",
+        "oyuncu",
+        "perde"
+      ]
+    },
+    "en": {
+      "name": "Theatre",
+      "title": "Dreaming of a theatre",
+      "short": "A theatre in a dream points to a wish to express yourself, how you come across to others and the courage to step on stage.",
+      "meaning": [
+        "Dream books read the theatre as the stage of life. Watching a play from the audience means you will look wisely at what is going on around you and learn from it. Being applauded on stage is linked with your talent being seen, praise and a happy success.",
+        "Forgetting your lines on stage is a very common dream. It usually reflects nerves before a presentation, an exam or an important talk. Those nerves are a sign you want to be prepared. A little rehearsal, or running it past someone you trust, eases the worry a lot."
+      ],
+      "variants": [
+        [
+          "Acting on stage",
+          "You are ready to show yourself and be noticed."
+        ],
+        [
+          "Forgetting your lines",
+          "Nerves before an important moment. Preparing will calm them."
+        ],
+        [
+          "Being applauded in a theatre",
+          "Your effort will be recognised."
+        ],
+        [
+          "An empty theatre",
+          "Do something for yourself, even if no one else is watching."
+        ]
+      ],
+      "good": "Mostly a good sign. It means self-expression and recognition.",
+      "match": [
+        "theatre",
+        "theater",
+        "theatres",
+        "stage",
+        "on stage",
+        "play",
+        "actress",
+        "actor"
+      ]
+    }
+  },
+  {
+    "id": "museum",
+    "cat": "places",
+    "related": [
+      "library",
+      "ruins",
+      "palace",
+      "old-house"
+    ],
+    "tr": {
+      "name": "Müze",
+      "title": "Rüyada müze görmek",
+      "short": "Rüyada müze görmek geçmişe saygıya, bilgi edinmeye ve hayatındaki değerli anıları gözden geçirmeye yorumlanır.",
+      "meaning": [
+        "Müze, tabirlerde bilgi, kültür ve korunan değerler olarak okunur. Bir müzeyi gezmek, yeni bir şey öğreneceğine, ilham verecek biriyle tanışacağına ya da eski bir anıyı tatlılıkla hatırlayacağına yorulur. Müzede değerli bir eser görmek, sende de değerli bir yeteneğin olduğuna işaret sayılır.",
+        "Bu rüya bazen hayatını gözden geçirdiğin, neyin önemli olduğunu düşündüğün dönemlerde gelir. Hangi eserin önünde durduğuna bak; o sana neyi koruman, neyi bırakman gerektiğini anlatıyor olabilir. Müzede kaybolduysan, geçmişe biraz fazla takıldığını düşünebilirsin."
+      ],
+      "variants": [
+        [
+          "Rüyada müze gezmek",
+          "Yeni bir bilgi ve ilham alacağına yorulur."
+        ],
+        [
+          "Rüyada müzede kendi eşyanı görmek",
+          "Geçmişindeki bir başarının ya da anının değerini anlamaya işaret sayılır."
+        ],
+        [
+          "Rüyada kapalı müze görmek",
+          "Geçmişle ilgili bir konuyu artık kapatmaya hazır olduğunu anlatır."
+        ],
+        [
+          "Rüyada müzede çalışmak",
+          "Ailenin geleneklerini ve hatıralarını koruyacak kişi olduğuna yorulur."
+        ]
+      ],
+      "good": "İyiye yorulur. Bilgi, ilham ve değerli anılar anlamına gelir.",
+      "match": [
+        "müze",
+        "müzede",
+        "müzeye",
+        "müzeden",
+        "sergi",
+        "sergide",
+        "galeri",
+        "tablo"
+      ]
+    },
+    "en": {
+      "name": "Museum",
+      "title": "Dreaming of a museum",
+      "short": "A museum in a dream points to respect for the past, learning and looking back over memories that matter to you.",
+      "meaning": [
+        "Dream books read a museum as knowledge, culture and treasured things kept safe. Walking through one means you will learn something new, meet someone inspiring or recall an old memory fondly. Seeing a precious piece on display suggests you have a precious talent too.",
+        "This dream sometimes comes when you are taking stock of your life and thinking about what really matters. Notice which piece you stopped in front of, since it may say what to keep and what to let go. If you got lost in the museum, you may be holding on to the past a little too tightly."
+      ],
+      "variants": [
+        [
+          "Visiting a museum",
+          "New knowledge and inspiration are coming."
+        ],
+        [
+          "Seeing your own things in a museum",
+          "You are realising the value of a past success or memory."
+        ],
+        [
+          "A closed museum",
+          "You are ready to close an old chapter."
+        ],
+        [
+          "Working in a museum",
+          "You are the one who keeps the family's traditions and memories alive."
+        ]
+      ],
+      "good": "A good sign. It means knowledge, inspiration and treasured memories.",
+      "match": [
+        "museum",
+        "museums",
+        "exhibition",
+        "gallery",
+        "art gallery"
+      ]
+    }
+  },
+  {
+    "id": "library",
+    "cat": "places",
+    "related": [
+      "museum",
+      "university",
+      "classroom",
+      "cafe"
+    ],
+    "tr": {
+      "name": "Kütüphane",
+      "title": "Rüyada kütüphane görmek",
+      "short": "Rüyada kütüphane görmek bilgiye, bir soruya cevap aramaya ve sakin, verimli bir döneme yorumlanır.",
+      "meaning": [
+        "Kütüphane, tabirlerde akıl, bilgi ve sessiz çalışmanın yeridir. Rafları kitaplarla dolu bir kütüphane görmek, bir konuda aradığın cevabı bulacağına, sınavda ya da işte başarıya yorulur. Kütüphanede okumak, kendini geliştireceğin, bilginin artacağı bir döneme işaret sayılır.",
+        "Bu rüya çoğu zaman kafanda bir soru dönerken gelir. Belki bir karar vermeden önce daha fazla bilgiye ihtiyacın var. Raflar arasında aradığın kitabı bulduysan, çözümün yakında olduğunu düşünebilirsin. Sessiz bir kütüphane, kendine sakin bir çalışma köşesi kurma isteğini de anlatır."
+      ],
+      "variants": [
+        [
+          "Rüyada kütüphanede kitap okumak",
+          "Bilginin artacağına ve bir konuda ustalaşacağına yorulur."
+        ],
+        [
+          "Rüyada kütüphanede kitap aramak",
+          "Bir sorunun cevabını aradığını anlatır. Doğru kişiye sormak yolu kısaltır."
+        ],
+        [
+          "Rüyada evde kütüphane görmek",
+          "Kendi birikimine güvenmeye başladığına işaret sayılır."
+        ],
+        [
+          "Rüyada eski kütüphane görmek",
+          "Büyüklerden ya da eski bir kaynaktan değerli bir öğüt alacağına yorulur."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Bilgi, başarı ve doğru cevaplar anlamına gelir.",
+      "match": [
+        "kütüphane",
+        "kütüphanede",
+        "kütüphaneye",
+        "kitaplık",
+        "kitap rafı",
+        "raflar"
+      ]
+    },
+    "en": {
+      "name": "Library",
+      "title": "Dreaming of a library",
+      "short": "A library in a dream points to knowledge, searching for an answer and a calm, productive stretch.",
+      "meaning": [
+        "Dream books read a library as a place of good sense, learning and quiet work. Shelves full of books mean you will find the answer you are looking for and do well in an exam or at work. Reading in a library points to a time when your knowledge grows and you develop yourself.",
+        "This dream often comes when a question keeps going round in your head. Maybe you need more information before deciding something. If you found the book you wanted among the shelves, the solution may be close. A silent library can also show a wish to set up a calm corner for studying."
+      ],
+      "variants": [
+        [
+          "Reading in a library",
+          "Your knowledge will grow and you will master something."
+        ],
+        [
+          "Looking for a book in a library",
+          "You are hunting for an answer. Asking the right person shortens the search."
+        ],
+        [
+          "A library at home",
+          "You are starting to trust what you have learned."
+        ],
+        [
+          "An old library",
+          "Valuable advice from an older person or an old source."
+        ]
+      ],
+      "good": "A very good sign. It means knowledge, success and the right answers.",
+      "match": [
+        "library",
+        "libraries",
+        "bookshelf",
+        "bookshelves",
+        "bookcase"
+      ]
+    }
+  }
+]

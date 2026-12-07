@@ -1,0 +1,784 @@
+[
+  {
+    "id": "prayer-beads",
+    "cat": "objects",
+    "related": ["necklace", "pearls", "evil-eye-bead", "thread"],
+    "tr": {
+      "name": "Tespih",
+      "title": "Rüyada tespih görmek",
+      "short": "Rüyada tespih görmek sakinlik, sabır ve elini oyalarken kafanı dinlendirmek olarak yorumlanır.",
+      "meaning": [
+        "Tespih, bizde kahvehanelerden dede ceplerine kadar her yerde görülen, parmaklar arasında çevrilen bir boncuk dizisidir. Çoğu insan onu sadece elini oyalamak ve sakinleşmek için kullanır. Rüya tabirlerinde tespih görmek sabır, düzen ve sakin bir kafa diye yorumlanır. Kehribar ya da renkli taşlı bir tespih de güzel bir hediye ve aile büyüklerinden kalan sıcak bir anı olarak okunur.",
+        "Kafan çok doluysa tespih, biraz yavaşlama ve nefes alma isteğini anlatıyor olabilir. Boncukları tek tek çevirmek gibi, işlerini de birer birer halletmek sana iyi gelecek. Tespihin kopması ise dağılan düşüncelerini toparlama zamanı olarak yorumlanır."
+      ],
+      "variants": [
+        ["Rüyada tespih çekmek", "Tespihi parmaklarında çevirmek, sakinleşmek ve sabırla bir sonuca ulaşmak olarak yorumlanır."],
+        ["Rüyada tespihin kopması", "Tespihin kopup boncukların dağılması, kafandaki dağınıklığı toparlaman gerektiğini anlatır. Bir liste yapmak iyi gelir."],
+        ["Rüyada kehribar tespih görmek", "Kehribar tespih, değerli bir hediye ve aile büyüklerinden kalan güzel bir anı diye okunur."],
+        ["Rüyada tespih hediye almak", "Tespih hediye almak, sana huzur veren birinin yakınında olacağın şeklinde yorumlanır."]
+      ],
+      "good": "İyiye yorulur. Sakinlik, sabır ve düzen anlamına gelir.",
+      "match": ["tespih", "tespihi", "kehribar", "tespihler"]
+    },
+    "en": {
+      "name": "Worry beads",
+      "title": "Dreaming of worry beads",
+      "short": "Worry beads in a dream point to calm, patience and resting your mind while your hands stay busy.",
+      "meaning": [
+        "Tespih is a string of beads you see everywhere in Turkey, from tea-house tables to grandfathers' pockets. Most people simply click through them to keep their hands busy and settle their nerves. Dream books read them as patience, order and a calm head. An amber or colourful set is read as a lovely present or a warm keepsake from an older relative.",
+        "If your head is crowded, worry beads may show a wish to slow down and breathe. Just as the beads pass one at a time, taking your tasks one by one will help. A string snapping is read as time to gather your scattered thoughts."
+      ],
+      "variants": [
+        ["Clicking worry beads", "Running the beads through your fingers is read as calming down and reaching a result through patience."],
+        ["Beads snapping and scattering", "A broken string shows you need to pull scattered thoughts together. Writing a list may help."],
+        ["Amber beads", "Amber beads point to a precious gift or a fond memory of an older family member."],
+        ["Being given worry beads", "Receiving a set suggests you will be near someone who calms you."]
+      ],
+      "good": "A good sign: calm, patience and order.",
+      "match": ["worry beads", "prayer beads", "tespih", "rosary", "amber beads"]
+    }
+  },
+  {
+    "id": "tea-glass",
+    "cat": "objects",
+    "related": ["coffee-cup", "table", "breaking-glass"],
+    "tr": {
+      "name": "Çay bardağı",
+      "title": "Rüyada çay bardağı görmek",
+      "short": "Rüyada çay bardağı görmek sohbet, misafir, dostlarla geçen sıcak bir an ve evde huzur olarak yorumlanır.",
+      "meaning": [
+        "İnce belli çay bardağı bizde sohbetin ta kendisidir. Eski tabirlerde dolu bir çay bardağı görmek misafir gelmesi, güzel bir sohbet ve gönül ferahlığı diye yorumlanır. Tavşan kanı demli bir çay ikram etmek de çevrende sevilen ve aranan biri olduğun şeklinde okunur.",
+        "Son zamanlarda biriyle oturup uzun uzun konuşmayı özlediysen bu rüya gelebilir. Bir arkadaşını çaya çağırmak sana sandığından iyi gelebilir. Çay bardağının kırılması ise halk arasında nazarın gitmesi olarak bilinir, kötüye yorulmaz."
+      ],
+      "variants": [
+        ["Rüyada çay bardağının kırılması", "Çay bardağının kırılması halk arasında nazarın gitmesi diye bilinir ve ferahlık olarak yorumlanır."],
+        ["Rüyada boş çay bardağı görmek", "Boş bardak, yeni bir sohbetin ya da yeni bir dostluğun başlayacağı diye okunur."],
+        ["Rüyada birine çay ikram etmek", "Çay ikram etmek, cömertliğin ve evine gelecek sevindirici bir misafir olarak yorumlanır."],
+        ["Rüyada çayın dökülmesi", "Çayın dökülmesi, küçük bir aksilik ya da telaşlı bir sohbet olarak okunur. Kolayca toparlanır."]
+      ],
+      "good": "İyiye yorulur. Sohbet, misafir ve huzur anlamına gelir.",
+      "match": ["çay bardağı", "çay", "çaydanlık", "demlik", "ince belli bardak"]
+    },
+    "en": {
+      "name": "Tea glass",
+      "title": "Dreaming of a Turkish tea glass",
+      "short": "A tea glass in a dream points to conversation, guests, warm time with friends and peace at home.",
+      "meaning": [
+        "The small tulip-shaped tea glass is at the heart of every Turkish chat. Older readings take a full glass of tea as guests on the way, a good conversation and an easy heart. Offering someone strong, ruby-coloured tea is read as being liked and sought after.",
+        "If you have been missing a long sit-down talk with someone, this dream may appear. Inviting a friend over for tea could do you more good than you think. A tea glass breaking is, in Turkish folk belief, the evil eye leaving, so it isn't read as bad."
+      ],
+      "variants": [
+        ["A tea glass breaking", "A breaking tea glass is believed to carry away envy and is read as relief."],
+        ["An empty tea glass", "An empty glass suggests a new conversation or friendship about to begin."],
+        ["Serving tea to someone", "Offering tea is read as generosity and a welcome guest coming."],
+        ["Spilling tea", "Spilled tea points to a small mishap or a flustered chat, easily put right."]
+      ],
+      "good": "A good sign: conversation, guests and calm.",
+      "match": ["tea", "tea glass", "teapot", "cup of tea", "turkish tea"]
+    }
+  },
+  {
+    "id": "coffee-cup",
+    "cat": "objects",
+    "related": ["tea-glass", "table", "envelope"],
+    "tr": {
+      "name": "Kahve fincanı",
+      "title": "Rüyada kahve fincanı görmek",
+      "short": "Rüyada kahve fincanı görmek keyifli bir sohbet, merak ettiğin bir haber ve dostlarla paylaşılan bir an olarak yorumlanır.",
+      "meaning": [
+        "Türk kahvesi fincanı, bizde hem ikramın hem de sohbetin simgesidir. Halk arasında köpüklü bir kahve fincanı görmek misafir, güzel haber ve neşeli bir buluşma diye yorumlanır. Fincanı kapatıp fal baktırmak da merak ettiğin bir konuya cevap arama isteği olarak okunur. Rüyadaki fal tabii ki bir kehanet değil, aklındaki sorunun yansımasıdır.",
+        "Bir konuda ne olacağını merak ediyorsan fincan rüyası çok doğal. Rüyada fala bakan kişinin söyledikleri çoğu zaman senin içinden geçenleri anlatır. Kırk yıl hatırı olan bir kahveyi bir arkadaşınla içmek de sana iyi gelecektir."
+      ],
+      "variants": [
+        ["Rüyada kahve falı bakmak", "Kahve falı, merak ettiğin bir konuyu düşündüğünü gösterir. Fincandaki şekiller kendi umutlarını yansıtır."],
+        ["Rüyada fincanın kırılması", "Fincanın kırılması halk arasında nazarın gitmesi olarak bilinir, ferahlık diye yorumlanır."],
+        ["Rüyada birine kahve ikram etmek", "Kahve ikram etmek, bir dostlukla arandaki bağın güçleneceği diye okunur."],
+        ["Rüyada köpüklü kahve görmek", "Bol köpüklü kahve, keyifli günler ve güzel haberler olarak yorumlanır."]
+      ],
+      "good": "İyiye yorulur. Sohbet, haber ve dostluk anlamına gelir.",
+      "match": ["kahve fincanı", "fincan", "kahve falı", "türk kahvesi", "fal"]
+    },
+    "en": {
+      "name": "Coffee cup",
+      "title": "Dreaming of a Turkish coffee cup",
+      "short": "A coffee cup in a dream points to a cosy chat, news you are curious about and time shared with friends.",
+      "meaning": [
+        "The little Turkish coffee cup stands for hospitality and conversation. Older readings take a cup with thick foam as guests, good news and a cheerful meet-up. Turning the cup over to have your fortune read from the grounds, a light-hearted Turkish custom, is read as looking for an answer to something on your mind. A dream fortune isn't a forecast, only a reflection of that question.",
+        "If you are wondering how something will turn out, a coffee cup dream is very natural. Whatever the fortune-teller says in your dream mostly mirrors your own hopes. A slow coffee with a friend would do you good."
+      ],
+      "variants": [
+        ["Reading coffee grounds", "A coffee reading shows a question on your mind. The shapes reflect your own hopes."],
+        ["A coffee cup breaking", "A broken cup is, in folk belief, the evil eye leaving, so it is read as relief."],
+        ["Serving coffee", "Offering coffee suggests a friendship growing stronger."],
+        ["Coffee with lots of foam", "Thick foam points to pleasant days and good news."]
+      ],
+      "good": "A good sign: conversation, news and friendship.",
+      "match": ["coffee cup", "turkish coffee", "coffee grounds", "fortune telling", "coffee reading"]
+    }
+  },
+  {
+    "id": "kilim",
+    "cat": "objects",
+    "related": ["carpet", "thread", "blanket"],
+    "tr": {
+      "name": "Kilim",
+      "title": "Rüyada kilim görmek",
+      "short": "Rüyada kilim görmek köklere bağlılık, emekle gelen güzellik ve aile sıcaklığı olarak yorumlanır.",
+      "meaning": [
+        "Kilim, el emeğiyle dokunan ve her deseni bir anlam taşıyan bir sanattır. Eski tabirlerde renkli bir kilim görmek bereket, aile içinde birlik ve kuşaktan kuşağa geçen güzellikler diye yorumlanır. Kilim dokumak da sabırla, ilmek ilmek güzel bir şey kurmak olarak okunur.",
+        "Kilim, bazen köklerini ve büyüklerinden öğrendiklerini hatırlatır. Rüyada anneannenden kalma bir kilim gördüysen onları özlüyor olabilirsin. Desenlere dikkat ettiysen, hayatındaki küçük ayrıntıların bir bütün oluşturmaya başladığı düşünülür."
+      ],
+      "variants": [
+        ["Rüyada kilim dokumak", "Kilim dokumak, sabırla ve emekle kalıcı bir şey yaratacağın olarak yorumlanır."],
+        ["Rüyada eski kilim görmek", "Eski bir kilim, aile büyüklerinden kalan bir anı ve köklerine duyduğun bağ diye okunur."],
+        ["Rüyada kilim sermek", "Kilim sermek, misafir ağırlamak ve evde sıcak bir düzen kurmak olarak yorumlanır."],
+        ["Rüyada yırtık kilim görmek", "Yırtık kilim, onarılmayı bekleyen bir aile bağını ya da eski bir dostluğu anlatır."]
+      ],
+      "good": "İyiye yorulur. Bereket, aile bağı ve emeğin güzelliği anlamına gelir.",
+      "match": ["kilim", "kilimi", "kilimler", "dokuma", "cicim"]
+    },
+    "en": {
+      "name": "Kilim",
+      "title": "Dreaming of a kilim rug",
+      "short": "A kilim in a dream points to your roots, beauty that comes from effort and family warmth.",
+      "meaning": [
+        "A kilim is a flat-woven Anatolian rug, made by hand, where every motif carries a meaning. Older readings take a colourful kilim as plenty, family unity and good things passed down through the generations. Weaving one is read as patiently building something lovely, knot by knot.",
+        "A kilim can bring back your roots and what you learned from older relatives. If you saw one from your grandmother's house, you may be missing her. If you noticed the patterns, the small pieces of your life may be starting to form a whole."
+      ],
+      "variants": [
+        ["Weaving a kilim", "Weaving a kilim suggests you will patiently create something lasting."],
+        ["An old kilim", "An old kilim is read as a keepsake from older relatives and a bond with your roots."],
+        ["Laying out a kilim", "Spreading a kilim points to welcoming guests and making home feel warm."],
+        ["A torn kilim", "A torn kilim points to a family tie or old friendship waiting to be mended."]
+      ],
+      "good": "A good sign: plenty, family ties and the beauty of hard work.",
+      "match": ["kilim", "woven rug", "turkish rug", "anatolian rug"]
+    }
+  },
+  {
+    "id": "doll",
+    "cat": "objects",
+    "related": ["toys", "teddy-bear", "cradle"],
+    "tr": {
+      "name": "Oyuncak bebek",
+      "title": "Rüyada oyuncak bebek görmek",
+      "short": "Rüyada oyuncak bebek görmek çocukluk anıları, şefkat ihtiyacı ve hayal gücü olarak yorumlanır.",
+      "meaning": [
+        "Oyuncak bebek, rüyada çocukluğun en sıcak anılarını geri getirir. Eski tabirlerde güzel bir bebek görmek neşe, aile içinde sevinç ve masum mutluluklar diye yorumlanır. Bir bebeği giydirmek ya da saçını taramak da sevdiklerine gösterdiğin özen olarak okunur.",
+        "Kendini yorgun hissettiğin bir dönemde oyuncak bebek görmek, birinin sana da çocukken olduğu gibi şefkat göstermesini istediğini anlatabilir. Bebeğinle oynadıysan, içindeki oyunbaz yan hâlâ yerinde demektir. Kırık bebek ise eski bir kırgınlığın izi olarak yorumlanır."
+      ],
+      "variants": [
+        ["Rüyada çocukluktaki bebeğini görmek", "Kendi eski bebeğini görmek, çocukluğundaki güveni ve rahatlığı özlediğini anlatır."],
+        ["Rüyada bez bebek görmek", "Bez bebek, sade ve içten bir mutluluk ya da el emeği bir hediye diye okunur."],
+        ["Rüyada kırık oyuncak bebek görmek", "Kırık bebek, geçmişten kalan küçük bir kırgınlığı onarma isteği olarak yorumlanır."],
+        ["Rüyada bebeğin konuşması", "Oyuncak bebeğin konuşması, içinde söylenmeyi bekleyen bir duygunun ses bulması diye okunur."]
+      ],
+      "good": "Genelde iyiye yorulur. Neşe, şefkat ve güzel anılar anlamına gelir.",
+      "match": ["oyuncak bebek", "bez bebek", "barbie", "bebeğim", "porselen bebek"]
+    },
+    "en": {
+      "name": "Doll",
+      "title": "Dreaming of a doll",
+      "short": "A doll in a dream points to childhood memories, a need for tenderness and your imagination.",
+      "meaning": [
+        "A doll brings back some of the warmest memories of childhood. Older readings take a pretty doll as cheerfulness, family happiness and simple joys. Dressing a doll or brushing its hair is read as the care you show the people you love.",
+        "In a tired stretch, a doll may show you want someone to care for you the way they did when you were small. If you played with it, your playful side is alive and well. A broken doll is read as the trace of an old hurt."
+      ],
+      "variants": [
+        ["Your childhood doll", "Seeing your own old doll shows you miss the safety and ease of childhood."],
+        ["A rag doll", "A rag doll is read as simple, sincere happiness or a handmade gift."],
+        ["A broken doll", "A broken doll suggests a wish to mend a small old hurt."],
+        ["A doll that talks", "A talking doll is read as a feeling inside you finally finding its voice."]
+      ],
+      "good": "Mostly a good sign: cheer, tenderness and happy memories.",
+      "match": ["doll", "dolls", "barbie", "rag doll", "porcelain doll"]
+    }
+  },
+  {
+    "id": "teddy-bear",
+    "cat": "objects",
+    "related": ["toys", "doll", "pillow", "gift"],
+    "tr": {
+      "name": "Oyuncak ayı",
+      "title": "Rüyada oyuncak ayı görmek",
+      "short": "Rüyada oyuncak ayı görmek şefkat, güven ve sarılacak birine duyulan ihtiyaç olarak yorumlanır.",
+      "meaning": [
+        "Peluş ayıcık, rüyada güvenin ve sıcaklığın sembolüdür. Rüya tabirlerinde oyuncak ayı görmek ya da hediye almak, seni seven ve koruyan biriyle yakınlaşmak diye yorumlanır. Ayıcığa sarılmak da kaygılı bir dönemin ardından gelecek rahatlama olarak okunur.",
+        "Son günlerde kendini biraz yalnız ya da gergin hissettiysen bu rüya, sarılmaya ve sevilmeye ihtiyacın olduğunu anlatabilir. Yakınlarınla vakit geçirmek iyi gelir. Ayıcığı birine verdiysen de sen birilerine güven veren bir insansın."
+      ],
+      "variants": [
+        ["Rüyada oyuncak ayıya sarılmak", "Ayıcığa sarılmak, şefkat ihtiyacı ve kısa sürede gelecek rahatlama olarak yorumlanır."],
+        ["Rüyada oyuncak ayı hediye almak", "Ayıcık hediye almak, birinin sana sevgisini göstereceği diye okunur."],
+        ["Rüyada büyük oyuncak ayı görmek", "Kocaman bir ayıcık, büyük bir sevinç ya da güçlü bir destek olarak yorumlanır."],
+        ["Rüyada yırtık oyuncak ayı görmek", "Yırtık ayıcık, eskiden sana güven veren bir şeyin değiştiğini anlatır. Yeni bir güven kaynağı bulacaksın."]
+      ],
+      "good": "İyiye yorulur. Şefkat, güven ve sevgi anlamına gelir.",
+      "match": ["oyuncak ayı", "ayıcık", "peluş", "peluş ayı", "pelüş"]
+    },
+    "en": {
+      "name": "Teddy bear",
+      "title": "Dreaming of a teddy bear",
+      "short": "A teddy bear in a dream points to tenderness, safety and a wish for someone to hug.",
+      "meaning": [
+        "A plush teddy is a symbol of safety and warmth in dreams. Older readings take seeing or being given one as growing closer to someone who loves and protects you. Hugging a teddy is read as relief arriving after an anxious stretch.",
+        "If you have felt lonely or tense lately, this dream may show you need some hugs and affection. Time with people close to you will help. If you gave the teddy to someone, you are a person who makes others feel safe."
+      ],
+      "variants": [
+        ["Hugging a teddy bear", "Cuddling a teddy points to a need for tenderness and comfort soon to come."],
+        ["Being given a teddy bear", "Receiving one suggests someone will show you their affection."],
+        ["A giant teddy bear", "A huge teddy is read as great joy or strong support."],
+        ["A torn teddy bear", "A torn teddy shows something that once comforted you has changed. You'll find a new source of comfort."]
+      ],
+      "good": "A good sign: tenderness, safety and love.",
+      "match": ["teddy bear", "teddy", "stuffed animal", "plush", "soft toy"]
+    }
+  },
+  {
+    "id": "balloon",
+    "cat": "objects",
+    "related": ["gift-box", "toys", "gift"],
+    "tr": {
+      "name": "Balon",
+      "title": "Rüyada balon görmek",
+      "short": "Rüyada balon görmek neşe, kutlama, umut ve hafiflemek olarak yorumlanır.",
+      "meaning": [
+        "Balon, rüyalarda neşenin ve kutlamanın sembolüdür. Eski tabirlerde renkli balonlar görmek doğum günü, düğün ya da bir başarı kutlaması gibi sevindirici bir olay diye yorumlanır. Balonun yükselmesi de umutlarının ve hayallerinin büyümesi olarak okunur.",
+        "Elinden kaçan bir balon, bir dileğin ya da bir şeyin kontrolünü bırakmayı anlatır. Bu bazen hüzünlü, bazen de rahatlatıcıdır. Balonun patlaması ise beklentinin biraz fazla şiştiğini ve daha gerçekçi bir plan yapman gerektiğini söyler."
+      ],
+      "variants": [
+        ["Rüyada balonun uçup gitmesi", "Balonun elinden kaçması, bir şeyi bırakıp hafiflemek olarak yorumlanır."],
+        ["Rüyada balon patlaması", "Balonun patlaması, fazla büyüttüğün bir beklentiyi dengelemen gerektiği diye okunur. Kısa bir şaşkınlıktır."],
+        ["Rüyada balon şişirmek", "Balon şişirmek, bir kutlamaya hazırlanmak ya da bir plana heyecan katmak olarak yorumlanır."],
+        ["Rüyada sıcak hava balonuna binmek", "Sıcak hava balonu, ufkunun genişleyeceği ve olaylara yukarıdan bakacağın bir dönem olarak okunur."]
+      ],
+      "good": "İyiye yorulur. Neşe, kutlama ve umut anlamına gelir.",
+      "match": ["balon", "balonlar", "balonu", "uçan balon", "sıcak hava balonu"]
+    },
+    "en": {
+      "name": "Balloon",
+      "title": "Dreaming of balloons",
+      "short": "Balloons in a dream point to fun, celebration, hope and feeling lighter.",
+      "meaning": [
+        "Balloons are a symbol of fun and celebration in dreams. Older readings take colourful balloons as a birthday, a wedding or a success worth celebrating. A balloon rising is read as your hopes and dreams growing.",
+        "A balloon slipping out of your hand shows letting go of a wish or of control. That can feel a little sad or quite freeing. A balloon popping suggests an expectation got a bit too inflated and needs a more realistic plan."
+      ],
+      "variants": [
+        ["A balloon floating away", "Letting a balloon go is read as releasing something and feeling lighter."],
+        ["A balloon popping", "A popped balloon suggests scaling back a hope that grew too big. It is only a brief surprise."],
+        ["Blowing up balloons", "Inflating balloons points to getting ready for a party or adding excitement to a plan."],
+        ["Riding in a hot-air balloon", "A hot-air balloon ride suggests your horizons widening and seeing things from above."]
+      ],
+      "good": "A good sign: fun, celebration and hope.",
+      "match": ["balloon", "balloons", "hot air balloon", "party balloons"]
+    }
+  },
+  {
+    "id": "gun",
+    "cat": "objects",
+    "related": ["sword", "knife", "lock"],
+    "tr": {
+      "name": "Silah",
+      "title": "Rüyada silah görmek",
+      "short": "Rüyada silah görmek kendini korumak, sınır koymak ve bir konuda güçlü durma isteği olarak yorumlanır.",
+      "meaning": [
+        "Silah görmek ilk anda insanı tedirgin eder ama rüya tabirleri onu çoğunlukla güç ve kararlılık olarak okur. Eski tabirlerde elinde silah tutmak bir konuda sözünü geçirmek, kendini savunabilecek kadar güçlü olmak diye yorumlanır. Silahın ateş almaması da gerginliğin kendiliğinden yatışacağı şeklinde okunur.",
+        "Bu rüya genelde biriyle yaşadığın bir gerginlik ya da sınırlarının zorlandığını hissettiğin dönemlerde gelir. Gerçek bir tehlike anlatmaz. Kendini korumak için sesini yükseltmen değil, net ve sakin konuşman yeterli olabilir."
+      ],
+      "variants": [
+        ["Rüyada silah taşımak", "Silah taşımak, kendini korumaya ve güçlü görünmeye ihtiyaç duyduğun bir dönemi anlatır."],
+        ["Rüyada silah sesi duymak", "Silah sesi duymak, ani bir haber ya da seni şaşırtacak bir gelişme olarak yorumlanır. Çoğu zaman sadece bir gürültüdür."],
+        ["Rüyada silahı bırakmak", "Silahı bırakmak, bir küslüğü bitirmek ve barışmaya hazır olmak diye okunur."],
+        ["Rüyada oyuncak silah görmek", "Oyuncak silah, büyüttüğün bir tartışmanın sandığından küçük olduğunu gösterir."]
+      ],
+      "good": "Korkutucu bir haber değildir. Çoğunlukla güç, sınır koymak ya da barışma isteği olarak okunur.",
+      "match": ["silah", "silahı", "tabanca", "tüfek", "silah sesi", "kurşun"]
+    },
+    "en": {
+      "name": "Gun",
+      "title": "Dreaming of a gun",
+      "short": "A gun in a dream points to protecting yourself, setting boundaries and wanting to stand firm.",
+      "meaning": [
+        "A gun can feel alarming at first, but dream readings mostly treat it as strength and resolve. Holding one is read as making your voice count and being strong enough to stand up for yourself. A gun that won't fire is read as tension fading on its own.",
+        "This dream often comes during friction with someone or when your boundaries feel pushed. It doesn't point to real danger. Protecting yourself may simply mean speaking clearly and calmly, not loudly."
+      ],
+      "variants": [
+        ["Carrying a gun", "Carrying a gun shows a stretch when you feel a need to protect yourself and look strong."],
+        ["Hearing a gunshot", "A gunshot sound is read as sudden news or a surprising turn. Often it is just noise."],
+        ["Putting a gun down", "Laying a gun down suggests ending a quarrel and being ready to make peace."],
+        ["A toy gun", "A toy gun shows an argument you have blown up is really quite small."]
+      ],
+      "good": "Not bad news. Mostly it is about strength, boundaries or wanting to make peace.",
+      "match": ["gun", "guns", "pistol", "rifle", "gunshot", "bullet"]
+    }
+  },
+  {
+    "id": "sword",
+    "cat": "objects",
+    "related": ["gun", "knife", "crown", "flag"],
+    "tr": {
+      "name": "Kılıç",
+      "title": "Rüyada kılıç görmek",
+      "short": "Rüyada kılıç görmek cesaret, adalet duygusu ve bir konuda net bir karar vermek olarak yorumlanır.",
+      "meaning": [
+        "Kılıç, eski tabirlerde güç, itibar ve haklı çıkmanın sembolüdür. Rüyada kılıç taşımak saygı gören bir konuma gelmek, bir tartışmada haklılığını kanıtlamak diye yorumlanır. Parlak bir kılıç, kararlılığın ve aklının keskinliği olarak okunur.",
+        "Bir konuda uzun süredir kararsızsan kılıç, artık net bir karar vermeye hazır olduğunu anlatıyor olabilir. Kılıcı kınına koymak ise kavgadan uzak durmak ve sakin kalmak diye yorumlanır. Güçlü olmak her zaman savaşmak demek değildir."
+      ],
+      "variants": [
+        ["Rüyada kılıç kuşanmak", "Kılıç kuşanmak, yeni bir sorumluluk ve saygın bir konum olarak yorumlanır."],
+        ["Rüyada kılıcın kırılması", "Kılıcın kırılması, bir tartışmayı bırakıp başka bir yol denemen gerektiği diye okunur."],
+        ["Rüyada kılıcı kınına koymak", "Kılıcı kınına koymak, barış ve sakinlik dönemi olarak yorumlanır."],
+        ["Rüyada eski bir kılıç bulmak", "Eski bir kılıç, aileden gelen bir güç ya da unuttuğun bir cesaret olarak okunur."]
+      ],
+      "good": "Genelde iyiye yorulur. Cesaret, itibar ve net karar anlamına gelir.",
+      "match": ["kılıç", "kılıcı", "kılıçlar", "kın", "pala"]
+    },
+    "en": {
+      "name": "Sword",
+      "title": "Dreaming of a sword",
+      "short": "A sword in a dream points to courage, a sense of fairness and making a clear decision.",
+      "meaning": [
+        "In older dream books a sword stands for strength, standing and being proved right. Carrying one is read as reaching a respected position or winning an argument fairly. A gleaming blade is read as determination and a sharp mind.",
+        "If you have been undecided for a while, the sword may say you are ready to choose. Putting it back in its sheath is read as staying out of fights and keeping calm. Being strong doesn't always mean fighting."
+      ],
+      "variants": [
+        ["Wearing a sword", "Buckling on a sword points to new responsibility and a respected position."],
+        ["A sword breaking", "A broken sword suggests dropping an argument and trying another approach."],
+        ["Sheathing a sword", "Putting a sword away is read as a time of peace and calm."],
+        ["Finding an old sword", "An old sword is read as strength from your family or a courage you had forgotten."]
+      ],
+      "good": "Mostly a good sign: courage, respect and clear decisions.",
+      "match": ["sword", "swords", "blade", "sabre", "saber"]
+    }
+  },
+  {
+    "id": "flag",
+    "cat": "objects",
+    "related": ["passport", "id-card", "crown"],
+    "tr": {
+      "name": "Bayrak",
+      "title": "Rüyada bayrak görmek",
+      "short": "Rüyada bayrak görmek aidiyet, gurur, birlik ve özgürce sahip çıktığın değerler olarak yorumlanır.",
+      "meaning": [
+        "Bayrak, rüyalarda aidiyetin ve ortak değerlerin sembolüdür. Rüyada dalgalanan bir Türk bayrağı görmek, Cumhuriyet'e ve bu topraklara duyulan gurur, birlik duygusu ve kendini güçlü hissetmek diye yorumlanır. Bayramlarda balkonlara asılan bayraklar gibi, neşeli bir kutlama ve sevinçli bir haber olarak da okunur.",
+        "Bir gruba, bir ekibe ya da bir ideale bağlı olduğunu hissettiğin dönemlerde bayrak görmek doğaldır. Bayrağı sen taşıyorsan, sorumluluk almaya ve öne çıkmaya hazırsın demektir. Bu rüya, inandığın şeylerin arkasında durmanın sana güç verdiğini anlatır."
+      ],
+      "variants": [
+        ["Rüyada Türk bayrağı görmek", "Dalgalanan Türk bayrağı, Cumhuriyet'e duyulan gurur, birlik ve kendine güven olarak yorumlanır."],
+        ["Rüyada bayrak taşımak", "Bayrak taşımak, bir işte öne çıkacağın ve insanlara örnek olacağın bir dönem diye okunur."],
+        ["Rüyada balkona bayrak asmak", "Balkona bayrak asmak, bir bayram coşkusu ve sevinçli bir kutlama olarak yorumlanır."],
+        ["Rüyada yabancı bayrak görmek", "Başka bir ülkenin bayrağı, yurt dışına bir seyahat ya da yeni bir kültürü tanıma isteği olarak okunur."]
+      ],
+      "good": "İyiye yorulur. Gurur, aidiyet ve birlik anlamına gelir.",
+      "match": ["bayrak", "türk bayrağı", "bayrağı", "bayraklar", "ay yıldız", "flama"]
+    },
+    "en": {
+      "name": "Flag",
+      "title": "Dreaming of a flag",
+      "short": "A flag in a dream points to belonging, pride, unity and the values you openly stand for.",
+      "meaning": [
+        "Flags in dreams stand for belonging and shared values. A Turkish flag flying in a dream is read as pride in the Republic and the country, a sense of unity and feeling strong. Like the flags hung from balconies on national holidays in Turkey, it is also read as a cheerful celebration and happy news.",
+        "Dreaming of flags is natural when you feel part of a group, a team or an ideal. If you were carrying the flag, you are ready to take responsibility and step forward. The dream suggests that standing by what you believe gives you strength."
+      ],
+      "variants": [
+        ["A Turkish flag", "A Turkish flag waving is read as pride in the Republic, unity and self-confidence."],
+        ["Carrying a flag", "Carrying a flag points to stepping forward and setting an example."],
+        ["Hanging a flag from a balcony", "Hanging out a flag suggests holiday spirit and a joyful celebration."],
+        ["A foreign flag", "Another country's flag is read as a trip abroad or a wish to get to know a new culture."]
+      ],
+      "good": "A good sign: pride, belonging and unity.",
+      "match": ["flag", "flags", "turkish flag", "banner"]
+    }
+  },
+  {
+    "id": "crown",
+    "cat": "objects",
+    "related": ["gold", "diamond", "hat", "sword"],
+    "tr": {
+      "name": "Taç",
+      "title": "Rüyada taç görmek",
+      "short": "Rüyada taç görmek başarı, takdir görmek ve kendi hayatının kontrolünü eline almak olarak yorumlanır.",
+      "meaning": [
+        "Taç, rüyalarda başarının ve onurlandırılmanın sembolüdür. Eski rüya kitaplarında başına taç takmak emeğinin karşılığını almak, bir işte yükselmek ve çevrende takdir görmek diye yorumlanır. Çiçekten bir taç ise neşeli bir kutlama ve masum bir mutluluk olarak okunur.",
+        "Rüyada taç takıp kendini güçlü hissettiysen, kendi hayatının kararlarını almaya hazırsın demektir. Taç ağır geldiyse, üstlendiğin sorumlulukların biraz fazla olduğunu düşünüyor olabilirsin. İkisi de kendini ne kadar önemsediğini gösterir."
+      ],
+      "variants": [
+        ["Rüyada başına taç takmak", "Başına taç takmak, başarı ve emeğinin görüleceği bir dönem olarak yorumlanır."],
+        ["Rüyada çiçekten taç görmek", "Çiçek taç, neşeli bir kutlama, düğün ya da doğum günü diye okunur."],
+        ["Rüyada tacın düşmesi", "Tacın düşmesi, kendinden kusursuzluk beklediğini gösterir. Küçük hatalar başarını silmez."],
+        ["Rüyada gelin tacı görmek", "Gelin tacı, ailede sevinçli bir haber ve yeni bir başlangıç olarak yorumlanır."]
+      ],
+      "good": "Çok iyiye yorulur. Başarı, takdir ve öz güven anlamına gelir.",
+      "match": ["taç", "tacı", "taca", "taçlar", "gelin tacı", "tacını"]
+    },
+    "en": {
+      "name": "Crown",
+      "title": "Dreaming of a crown",
+      "short": "A crown in a dream points to success, being appreciated and taking charge of your own life.",
+      "meaning": [
+        "A crown stands for success and honour in dreams. Older readings take wearing one as getting your due, rising at work and being admired by people around you. A crown of flowers is read as a cheerful celebration and simple happiness.",
+        "If you felt powerful wearing the crown, you are ready to make your own decisions. If it felt heavy, you may feel you have taken on a bit too much. Both show how seriously you take yourself, which is no bad thing."
+      ],
+      "variants": [
+        ["Wearing a crown", "Wearing a crown suggests success and your work being recognised."],
+        ["A flower crown", "A flower crown is read as a happy celebration, a wedding or a birthday."],
+        ["A crown falling off", "A crown slipping off shows you expect perfection from yourself. Small mistakes don't cancel success."],
+        ["A bridal tiara", "A bridal tiara points to happy family news and a new beginning."]
+      ],
+      "good": "A very good sign: success, appreciation and confidence.",
+      "match": ["crown", "crowns", "tiara", "flower crown", "crowned"]
+    }
+  },
+  {
+    "id": "passport",
+    "cat": "objects",
+    "related": ["ticket", "id-card", "suitcase", "flag"],
+    "tr": {
+      "name": "Pasaport",
+      "title": "Rüyada pasaport görmek",
+      "short": "Rüyada pasaport görmek yeni yerlere açılmak, ufkunu genişletmek ve hayatında yeni bir döneme geçmek olarak yorumlanır.",
+      "meaning": [
+        "Pasaport, rüyada sınırları aşmanın ve yeni deneyimlerin sembolüdür. Eski tabirlere göre pasaport almak ya da çıkarmak bir seyahat, yurt dışından bir haber ya da yeni bir iş fırsatı diye yorumlanır. Pasaportta yeni bir vize görmek de önünde açılan bir kapı olarak okunur.",
+        "Pasaport kimliğini de taşıdığı için, kendini nerede ve nasıl tanımladığınla ilgilidir. Pasaportunu kaybetmek, yeni bir ortamda kendini biraz yabancı hissettiğini anlatabilir. Yeni bir pasaport ise kendine yeni bir alan açmaya hazır olduğunu gösterir."
+      ],
+      "variants": [
+        ["Rüyada pasaport çıkarmak", "Pasaport çıkarmak, yeni bir döneme ya da uzaklara açılan bir fırsata hazırlık olarak yorumlanır."],
+        ["Rüyada pasaportu kaybetmek", "Pasaportu kaybetmek, yeni bir ortamda kendini tam ait hissetmediğin kaygısını anlatır. Zamanla geçer."],
+        ["Rüyada pasaporta damga vurulması", "Pasaporta damga vurulması, bir planın onaylanacağı ve yola çıkacağın diye okunur."],
+        ["Rüyada pasaportun süresinin dolması", "Süresi dolmuş pasaport, ertelediğin bir hayali yeniden canlandırma zamanı olarak yorumlanır."]
+      ],
+      "good": "İyiye yorulur. Yeni ufuklar ve fırsatlar anlamına gelir.",
+      "match": ["pasaport", "pasaportum", "pasaportumu", "vize", "gümrük"]
+    },
+    "en": {
+      "name": "Passport",
+      "title": "Dreaming of a passport",
+      "short": "A passport in a dream points to opening up to new places, widening your horizons and moving into a new stage.",
+      "meaning": [
+        "A passport stands for crossing borders and new experiences. Older readings take getting a passport as a trip, news from abroad or a new job opportunity. A fresh visa stamp is read as a door opening in front of you.",
+        "Because a passport carries your identity, it is also about how you define yourself. Losing it may show you feel a bit like an outsider somewhere new. A new passport suggests you are ready to make room for a new version of yourself."
+      ],
+      "variants": [
+        ["Getting a passport", "Applying for a passport points to preparing for a new stage or a chance far away."],
+        ["Losing your passport", "Losing it reflects worry about not belonging in a new setting. That feeling passes."],
+        ["Getting a passport stamped", "A stamp suggests a plan being approved and you setting off."],
+        ["An expired passport", "An expired passport is read as time to revive a dream you put off."]
+      ],
+      "good": "A good sign: new horizons and opportunities.",
+      "match": ["passport", "passports", "visa", "customs", "border control"]
+    }
+  },
+  {
+    "id": "ticket",
+    "cat": "objects",
+    "related": ["passport", "suitcase", "envelope"],
+    "tr": {
+      "name": "Bilet",
+      "title": "Rüyada bilet görmek",
+      "short": "Rüyada bilet görmek bir fırsatı yakalamak, yeni bir yere gitmek ya da beklediğin bir etkinlik olarak yorumlanır.",
+      "meaning": [
+        "Bilet, rüyada bir yere girişin ya da bir yere gidişin anahtarıdır. Eski tabirlerde elinde bilet olması bir fırsatın sana açıldığı, yakında bir seyahat ya da bir davet olacağı diye yorumlanır. Konser ya da tiyatro bileti de keyifli bir zaman ve sevdiklerinle buluşma olarak okunur.",
+        "Bileti kaybetmek ya da yanlış bilete sahip olmak, bir fırsatı kaçırma kaygısını anlatır. Bu genelde yoğun bir haftanın yansımasıdır. Elinde bilet varsa ve heyecanlıysan, yeni bir şeye başlamaya hazırsın demektir."
+      ],
+      "variants": [
+        ["Rüyada uçak bileti almak", "Uçak bileti almak, uzaklara uzanan bir plan ya da hayatında hızlı bir değişim olarak yorumlanır."],
+        ["Rüyada bileti kaybetmek", "Bileti kaybetmek, bir fırsatı kaçırma korkusudur. Çoğu zaman yeni bir fırsat kapıdadır."],
+        ["Rüyada konser bileti görmek", "Konser bileti, eğlenceli bir buluşma ve keyifli günler diye okunur."],
+        ["Rüyada piyango bileti görmek", "Piyango bileti, şansını denemek istediğin bir konu olarak yorumlanır. Rüya bir kazanç vaadi değildir, umudunu anlatır."]
+      ],
+      "good": "İyiye yorulur. Fırsat, seyahat ve keyifli bir buluşma anlamına gelir.",
+      "match": ["bilet", "bileti", "biletim", "uçak bileti", "otobüs bileti", "piyango bileti"]
+    },
+    "en": {
+      "name": "Ticket",
+      "title": "Dreaming of a ticket",
+      "short": "A ticket in a dream points to grabbing a chance, heading somewhere new or an event you look forward to.",
+      "meaning": [
+        "A ticket is your way in, or your way out. Older readings take holding a ticket as an opportunity opening up, a trip or an invitation soon. A concert or theatre ticket is read as a fun time with people you love.",
+        "Losing a ticket or holding the wrong one reflects fear of missing a chance, usually the echo of a busy week. If you held a ticket and felt excited, you are ready to begin something new."
+      ],
+      "variants": [
+        ["Buying a plane ticket", "A plane ticket suggests far-reaching plans or a fast change in your life."],
+        ["Losing your ticket", "A lost ticket is fear of missing out. Often a new chance is right around the corner."],
+        ["A concert ticket", "A concert ticket points to a fun meet-up and enjoyable days."],
+        ["A lottery ticket", "A lottery ticket reflects something you want to try your luck at. It isn't a promise of winnings, just your hope."]
+      ],
+      "good": "A good sign: chances, travel and good times.",
+      "match": ["ticket", "tickets", "plane ticket", "boarding pass", "lottery ticket"]
+    }
+  },
+  {
+    "id": "id-card",
+    "cat": "objects",
+    "related": ["passport", "wallet", "credit-card", "photograph"],
+    "tr": {
+      "name": "Kimlik kartı",
+      "title": "Rüyada kimlik görmek",
+      "short": "Rüyada kimlik görmek kendini tanımak, kim olduğunu hatırlamak ve yeni bir statü kazanmak olarak yorumlanır.",
+      "meaning": [
+        "Kimlik kartı, rüyada kendini nasıl tanımladığını anlatır. Eski tabirlere göre yeni bir kimlik almak hayatında bir statü değişikliği, yeni bir iş ya da yeni bir rol diye yorumlanır. Kimlikteki fotoğrafın güzel çıkması da kendinle barışık olduğun bir dönem olarak okunur.",
+        "Kimliğini kaybetmek, hayatında bir şeyler değişirken kendini biraz kaybolmuş hissetmeyi anlatır. Yeni bir şehir, yeni bir iş ya da büyük bir karar sonrası gelebilir. Kim olduğunu ve neyi sevdiğini hatırlamak sana iyi gelecek."
+      ],
+      "variants": [
+        ["Rüyada kimliği kaybetmek", "Kimliği kaybetmek, bir değişim döneminde kendini yeniden tanımlama ihtiyacı olarak yorumlanır."],
+        ["Rüyada yeni kimlik çıkarmak", "Yeni kimlik çıkarmak, yeni bir statü ve kendine yeni bir sayfa açmak diye okunur."],
+        ["Rüyada başkasının kimliğini görmek", "Başkasının kimliğini görmek, o kişiyi daha iyi tanıma isteği ya da onun hayatına merak olarak yorumlanır."],
+        ["Rüyada kimlikte yanlış isim görmek", "Kimlikte yanlış bilgi görmek, başkalarının seni tam anlamadığı hissini anlatır."]
+      ],
+      "good": "Genelde iyiye yorulur. Kendini tanımak ve yeni bir statü anlamına gelir.",
+      "match": ["kimlik", "kimliğimi", "kimlik kartı", "nüfus cüzdanı", "ehliyet"]
+    },
+    "en": {
+      "name": "ID card",
+      "title": "Dreaming of an ID card",
+      "short": "An ID card in a dream points to knowing yourself, remembering who you are and taking on a new status.",
+      "meaning": [
+        "An ID card shows how you define yourself. Older readings take getting a new ID as a change in status, a new job or a new role. A nice photo on the card suggests a time when you feel at peace with yourself.",
+        "Losing your ID reflects feeling a little lost while things around you change. It may show up after moving cities, starting a job or making a big decision. Remembering who you are and what you love will help."
+      ],
+      "variants": [
+        ["Losing your ID", "A lost ID is read as a need to redefine yourself during a time of change."],
+        ["Getting a new ID", "A new ID points to a new status and a fresh page."],
+        ["Seeing someone else's ID", "Another person's ID suggests wanting to know them better or curiosity about their life."],
+        ["A wrong name on your ID", "Wrong details on your card reflect a feeling that people don't fully get you."]
+      ],
+      "good": "Mostly a good sign: self-knowledge and a new status.",
+      "match": ["id card", "identity card", "id", "driving licence", "driver's license"]
+    }
+  },
+  {
+    "id": "credit-card",
+    "cat": "objects",
+    "related": ["wallet", "money", "id-card"],
+    "tr": {
+      "name": "Kredi kartı",
+      "title": "Rüyada kredi kartı görmek",
+      "short": "Rüyada kredi kartı görmek imkânlarını kullanmak, güven ve harcamalarınla ilgili düşüncelerin olarak yorumlanır.",
+      "meaning": [
+        "Kredi kartı modern bir rüya sembolüdür ve genelde güven ile imkânlarla ilgilidir. Rüyada kartla rahatça ödeme yapmak işlerinin yolunda gittiği, birinin sana güvendiği diye yorumlanır. Yeni bir kart almak da maddi konularda bir rahatlama ya da yeni bir düzen olarak okunur.",
+        "Kartın geçmemesi ya da limitin dolması, harcadığın enerji ve zamanla ilgili bir yorgunluğu anlatabilir. Sadece paradan değil, kendine ayırdığın vakitten de söz ediyor olabilir. Biraz denge kurmak iyi gelir."
+      ],
+      "variants": [
+        ["Rüyada kredi kartının geçmemesi", "Kartın reddedilmesi, kendini fazla harcadığın, dinlenmen gereken bir dönemi anlatır."],
+        ["Rüyada kredi kartını kaybetmek", "Kartını kaybetmek, harcamalarını ve önceliklerini gözden geçirme isteği olarak yorumlanır."],
+        ["Rüyada yeni kredi kartı almak", "Yeni kart almak, maddi konularda yeni bir düzen ve güven diye okunur."],
+        ["Rüyada kartla alışveriş yapmak", "Kartla rahatça alışveriş yapmak, kendine bir şey ısmarlamak ve keyifli bir dönem olarak yorumlanır."]
+      ],
+      "good": "Nötr yorumlanır. Çoğunlukla imkânlar, güven ve harcama dengesiyle ilgilidir.",
+      "match": ["kredi kartı", "banka kartı", "kart", "kartım", "kartımı"]
+    },
+    "en": {
+      "name": "Credit card",
+      "title": "Dreaming of a credit card",
+      "short": "A credit card in a dream is about using what you have, trust and how you feel about your spending.",
+      "meaning": [
+        "Credit cards are a modern dream symbol, mostly about trust and resources. Paying smoothly with a card is read as things going well and someone trusting you. Getting a new card suggests relief around money or a new system.",
+        "A declined card or a maxed-out limit may mirror tiredness about how much energy and time you are spending. It can be about your time as much as your money. A bit of balance will help."
+      ],
+      "variants": [
+        ["A card being declined", "A declined card points to a time when you have overspent yourself and need rest."],
+        ["Losing your credit card", "A lost card is read as wanting to review your spending and priorities."],
+        ["Getting a new credit card", "A new card suggests a new financial routine and a sense of security."],
+        ["Shopping with a card", "Shopping freely with a card suggests treating yourself and an enjoyable time."]
+      ],
+      "good": "Neutral. Mostly it is about resources, trust and spending balance.",
+      "match": ["credit card", "debit card", "bank card", "card declined"]
+    }
+  },
+  {
+    "id": "gift",
+    "cat": "objects",
+    "related": ["gift-box", "flowers", "perfume", "jewellery-box"],
+    "tr": {
+      "name": "Hediye",
+      "title": "Rüyada hediye almak",
+      "short": "Rüyada hediye almak ya da vermek sevgi, takdir görmek ve insanlarla arandaki bağın güçlenmesi olarak yorumlanır.",
+      "meaning": [
+        "Hediye, eski tabirlerde sevginin ve iyi niyetin en açık işaretidir. Rüyada hediye almak beklenmedik bir güzellik, emeğinin takdir edilmesi ya da biriyle aranın düzelmesi diye yorumlanır. Hediyenin ne olduğu da önemlidir: takı değer görmek, kitap iyi bir öğüt, çiçek ise sevgi olarak okunur.",
+        "Rüyada hediye veriyorsan, birine duyduğun sevgiyi göstermek ya da bir kırgınlığı gidermek istiyor olabilirsin. Hediyeyi kimden aldığına ve nasıl hissettiğine dikkat et. O kişiyle aranda güzel bir şey filizleniyor olabilir."
+      ],
+      "variants": [
+        ["Rüyada hediye vermek", "Hediye vermek, cömertliğin ve birine sevgini göstereceğin olarak yorumlanır."],
+        ["Rüyada tanımadığın birinden hediye almak", "Tanımadığın birinden hediye almak, beklemediğin bir yerden gelen fırsat diye okunur."],
+        ["Rüyada hediyeyi beğenmemek", "Hediyeyi beğenmemek, birinin seni tam anlamadığı hissini anlatır. Açıkça konuşmak iyi gelir."],
+        ["Rüyada eski bir arkadaştan hediye almak", "Eski bir arkadaşın hediyesi, kapanmış bir dönemin güzel anılarını hatırlamak olarak yorumlanır."],
+        ["Rüyada çok hediye almak", "Bir sürü hediye almak, kutlama ve çevrenden göreceğin yoğun ilgi olarak okunur."]
+      ],
+      "good": "Çok iyiye yorulur. Sevgi, takdir ve güçlenen bağlar anlamına gelir.",
+      "match": ["hediye", "hediyeler", "hediyesi", "hediye almak", "hediye vermek", "armağan"]
+    },
+    "en": {
+      "name": "Gift",
+      "title": "Dreaming of receiving a gift",
+      "short": "Getting or giving a gift in a dream points to love, appreciation and a closer bond with someone.",
+      "meaning": [
+        "In older dream books a gift is the clearest sign of affection and goodwill. Receiving one is read as an unexpected good thing, your effort being appreciated or making up with someone. What the gift was matters too: jewellery means being valued, a book good advice, flowers love.",
+        "If you were the one giving, you may want to show someone you care or smooth over a hurt. Notice who the gift came from and how you felt. Something good may be growing between you."
+      ],
+      "variants": [
+        ["Giving a gift", "Giving a gift points to generosity and showing someone your love."],
+        ["A gift from a stranger", "A present from a stranger is read as a chance coming from an unexpected place."],
+        ["Not liking a gift", "Disliking a present reflects a feeling that someone doesn't quite get you. Saying so kindly helps."],
+        ["A gift from an old friend", "A present from an old friend is read as recalling good memories from a closed chapter."],
+        ["Lots of gifts", "A pile of presents points to celebration and plenty of attention from those around you."]
+      ],
+      "good": "A very good sign: love, appreciation and closer ties.",
+      "match": ["gift", "gifts", "receiving a gift", "giving a gift"]
+    }
+  },
+  {
+    "id": "wristwatch",
+    "cat": "objects",
+    "related": ["clock", "stopped-clock", "gold", "gift"],
+    "tr": {
+      "name": "Kol saati",
+      "title": "Rüyada kol saati görmek",
+      "short": "Rüyada kol saati görmek zamanını iyi kullanmak, bir randevu ya da sana değer veren birinden gelen bir jest olarak yorumlanır.",
+      "meaning": [
+        "Kol saati, zamanı hep yanında taşımak demektir. Eski tabirlerde kol saati takmak düzenli bir hayat, işlerini zamanında bitirmek ve güvenilir biri olmak diye yorumlanır. Altın ya da şık bir saat hediye almak da birinin sana değer verdiği ve seninle vakit geçirmek istediği şeklinde okunur.",
+        "Saate sık sık baktığın bir rüya, bir şeyi beklediğini ya da yetiştirmeye çalıştığını anlatır. Saatin geri kalması, kendine biraz daha zaman tanıman gerektiğini söyler. Herkesin kendi temposu vardır."
+      ],
+      "variants": [
+        ["Rüyada kol saati hediye almak", "Kol saati hediye almak, birinin seninle daha çok vakit geçirmek istediği olarak yorumlanır."],
+        ["Rüyada kol saatini kaybetmek", "Saatini kaybetmek, bir süre zamanı unutup dinlenme isteği diye okunur."],
+        ["Rüyada altın kol saati görmek", "Altın kol saati, değerli zamanlar ve emeğinin karşılığını alacağın bir dönem olarak yorumlanır."],
+        ["Rüyada kol saatinin camının kırılması", "Saat camının kırılması, sıkışık bir programın biraz gevşeyeceği anlamına gelir."]
+      ],
+      "good": "İyiye yorulur. Düzen, güven ve değer görmek anlamına gelir.",
+      "match": ["kol saati", "saatimi", "saatim", "akıllı saat"]
+    },
+    "en": {
+      "name": "Wristwatch",
+      "title": "Dreaming of a wristwatch",
+      "short": "A wristwatch in a dream points to using your time well, an appointment or a gesture from someone who values you.",
+      "meaning": [
+        "A wristwatch means carrying time with you everywhere. Older readings take wearing one as an orderly life, getting things done on time and being dependable. Being given a gold or elegant watch is read as someone valuing you and wanting to spend time with you.",
+        "Checking your watch over and over in a dream suggests you are waiting for something or racing a deadline. A watch running slow says to give yourself a little more time. Everyone has their own pace."
+      ],
+      "variants": [
+        ["Being given a watch", "Receiving a watch suggests someone wants to spend more time with you."],
+        ["Losing your watch", "Losing your watch is read as a wish to forget the clock and rest for a while."],
+        ["A gold watch", "A gold watch points to precious time and a period of being rewarded."],
+        ["A watch face cracking", "A cracked watch face suggests a tight schedule will ease up."]
+      ],
+      "good": "A good sign: order, trust and being valued.",
+      "match": ["watch", "wristwatch", "smartwatch", "my watch"]
+    }
+  },
+  {
+    "id": "necklace",
+    "cat": "objects",
+    "related": ["gold-necklace", "pearls", "earrings", "chain"],
+    "tr": {
+      "name": "Kolye",
+      "title": "Rüyada kolye görmek",
+      "short": "Rüyada kolye görmek sevgi bağları, kendini güzel hissetmek ve değer görmek olarak yorumlanır.",
+      "meaning": [
+        "Kolye, kalbin hemen üstünde durduğu için rüyalarda sevgi bağlarıyla ilişkilendirilir. Halk arasında güzel bir kolye takmak sevilen biri tarafından onurlandırılmak, aile içinde mutluluk ve kendini beğenmek diye yorumlanır. Taşlı bir kolye neşe, sade bir kolye de huzurlu bir dönem olarak okunur.",
+        "Kolyenin ucunda ne olduğu, rüyanın mesajını belirler. Bir harf ya da isim gördüysen o kişiyi düşünüyor olabilirsin. Kolyenin kopması, bir ilişkide küçük bir kırgınlığı anlatır ama kolayca onarılabilir bir şeydir."
+      ],
+      "variants": [
+        ["Rüyada kolye hediye almak", "Kolye hediye almak, biriyle arandaki bağın güçleneceği olarak yorumlanır."],
+        ["Rüyada kolyenin kopması", "Kolyenin kopması, kısa süren bir kırgınlık ya da bir sözün ertelenmesi diye okunur."],
+        ["Rüyada harfli kolye görmek", "Harf ya da isim kolyesi, o harfle ilgili birini düşündüğünü anlatır."],
+        ["Rüyada boncuk kolye görmek", "Boncuk kolye, neşeli ve renkli bir dönem olarak yorumlanır."]
+      ],
+      "good": "İyiye yorulur. Sevgi, değer ve güzellik anlamına gelir.",
+      "match": ["kolye", "kolyeyi", "kolyem", "gerdanlık", "boncuk kolye"]
+    },
+    "en": {
+      "name": "Necklace",
+      "title": "Dreaming of a necklace",
+      "short": "A necklace in a dream points to bonds of love, feeling beautiful and being valued.",
+      "meaning": [
+        "A necklace rests just above the heart, so dreams link it with bonds of love. Older readings take wearing a lovely necklace as being honoured by someone dear, family happiness and liking yourself. A necklace with stones suggests cheer, a plain one a calm stretch.",
+        "The pendant tells you most. An initial or a name may point to someone on your mind. A necklace snapping reflects a small hurt in a relationship, the kind that is easily fixed."
+      ],
+      "variants": [
+        ["Being given a necklace", "Receiving a necklace suggests a bond growing stronger."],
+        ["A necklace breaking", "A snapped necklace is read as a passing hurt or a promise postponed."],
+        ["A letter necklace", "An initial or name pendant shows someone linked to that letter is on your mind."],
+        ["A beaded necklace", "A bead necklace points to a cheerful, colourful time."]
+      ],
+      "good": "A good sign: love, worth and beauty.",
+      "match": ["necklace", "necklaces", "choker", "beaded necklace"]
+    }
+  },
+  {
+    "id": "button",
+    "cat": "objects",
+    "related": ["needle", "thread", "coat", "clothes"],
+    "tr": {
+      "name": "Düğme",
+      "title": "Rüyada düğme görmek",
+      "short": "Rüyada düğme görmek küçük ama önemli ayrıntılar, bir işi toparlamak ve düzen olarak yorumlanır.",
+      "meaning": [
+        "Düğme küçücük bir şeydir ama koptuğunda bütün kıyafetin düzeni bozulur. Eski tabirlerde düğme dikmek bir işi toparlamak, bir ilişkideki küçük bir sorunu çözmek diye yorumlanır. Parlak ya da yeni düğmeler de düzenli ve rahat bir dönem olarak okunur.",
+        "Düğmenin kopması, gözden kaçırdığın küçük bir ayrıntının seni rahatsız ettiğini anlatabilir. Düğmeyi yanlış iliklemek ise acele ettiğin bir işte biraz yavaşlaman gerektiğini söyler. İkisi de kolayca düzeltilecek şeylerdir."
+      ],
+      "variants": [
+        ["Rüyada düğme dikmek", "Düğme dikmek, yarım kalmış bir işi tamamlamak ya da bir arayı onarmak olarak yorumlanır."],
+        ["Rüyada düğmenin kopması", "Düğmenin kopması, küçük bir aksilik diye okunur. Biraz dikkatle hemen toparlanır."],
+        ["Rüyada düğmeleri yanlış iliklemek", "Düğmeleri yanlış iliklemek, aceleyle verilen bir kararı gözden geçirme isteği olarak yorumlanır."],
+        ["Rüyada bir kutu dolusu düğme görmek", "Kutu kutu düğme, önündeki birçok küçük fırsat ve ev içinde bereket olarak okunur."]
+      ],
+      "good": "Nötr ya da iyiye yorulur. Düzen ve ayrıntılara özen anlamına gelir.",
+      "match": ["düğme", "düğmesi", "düğmeler", "düğmeyi", "ilik"]
+    },
+    "en": {
+      "name": "Button",
+      "title": "Dreaming of buttons",
+      "short": "Buttons in a dream point to small but important details, pulling a task together and order.",
+      "meaning": [
+        "A button is tiny, yet when one comes off the whole outfit falls apart. Older readings take sewing on a button as pulling something together or fixing a small problem in a relationship. Shiny new buttons suggest an orderly, easy stretch.",
+        "A button popping off may show a small detail you missed is nagging at you. Buttoning up wrong says to slow down on something you are rushing. Both are easy to put right."
+      ],
+      "variants": [
+        ["Sewing on a button", "Sewing on a button points to finishing a loose end or mending a rift."],
+        ["A button coming off", "A lost button is read as a small mishap that care will quickly fix."],
+        ["Buttoning up wrong", "Misaligned buttons suggest reviewing a decision made in a hurry."],
+        ["A tin full of buttons", "A box of buttons points to lots of small chances ahead and plenty at home."]
+      ],
+      "good": "Neutral to good: order and care for details.",
+      "match": ["button", "buttons", "buttonhole", "unbuttoned"]
+    }
+  },
+  {
+    "id": "towel",
+    "cat": "objects",
+    "related": ["dirty-laundry", "bucket", "blanket"],
+    "tr": {
+      "name": "Havlu",
+      "title": "Rüyada havlu görmek",
+      "short": "Rüyada havlu görmek ferahlamak, yorgunluğu atmak ve kendine bakım zamanı ayırmak olarak yorumlanır.",
+      "meaning": [
+        "Havlu, banyodan ya da denizden çıktıktan sonra seni saran yumuşak bir rahatlıktır. Eski tabirlerde temiz ve yumuşak bir havlu görmek sıkıntıların geride kalması, gönül ferahlığı ve sağlık diye yorumlanır. Çeyiz havluları ise ev içinde düzen ve yeni bir başlangıç olarak okunur.",
+        "Yorucu bir haftanın ardından havlu görmek, biraz kendine bakmak ve dinlenmek istediğini anlatabilir. Islak ya da kirli bir havlu, yorgunluğunun henüz geçmediğini söyler. Kendine sakin bir akşam ayırmak iyi gelir."
+      ],
+      "variants": [
+        ["Rüyada temiz havlu görmek", "Temiz havlu, ferahlık ve yeni bir sayfa olarak yorumlanır."],
+        ["Rüyada havluya sarınmak", "Havluya sarınmak, bir yorgunluğun ardından gelecek rahatlama diye okunur."],
+        ["Rüyada kirli havlu görmek", "Kirli havlu, üstünde biriken yorgunluğu atmak için biraz vakit ayırman gerektiğini söyler."],
+        ["Rüyada plaj havlusu görmek", "Plaj havlusu, yaklaşan bir tatil ya da güneşli, keyifli günler olarak yorumlanır."]
+      ],
+      "good": "İyiye yorulur. Ferahlık ve kendine bakım anlamına gelir.",
+      "match": ["havlu", "havluyu", "havlular", "bornoz", "plaj havlusu"]
+    },
+    "en": {
+      "name": "Towel",
+      "title": "Dreaming of a towel",
+      "short": "A towel in a dream points to feeling refreshed, shaking off tiredness and making time for self-care.",
+      "meaning": [
+        "A towel is the soft comfort that wraps around you after a bath or a swim. Older readings take a clean, fluffy towel as worries left behind, a light heart and good health. Embroidered towels from a trousseau are read as order at home and a new beginning.",
+        "Dreaming of a towel after a tiring week may show you want to look after yourself and rest. A damp or dirty towel says the tiredness hasn't gone yet. A quiet evening to yourself will help."
+      ],
+      "variants": [
+        ["A clean towel", "A fresh towel is read as relief and a clean page."],
+        ["Wrapping yourself in a towel", "Wrapping up in a towel suggests comfort coming after a tiring stretch."],
+        ["A dirty towel", "A dirty towel says to set aside time to shake off built-up fatigue."],
+        ["A beach towel", "A beach towel points to a holiday coming or sunny, easy days."]
+      ],
+      "good": "A good sign: freshness and self-care.",
+      "match": ["towel", "towels", "bathrobe", "beach towel"]
+    }
+  }
+]

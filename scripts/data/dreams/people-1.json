@@ -1,0 +1,792 @@
+[
+  {
+    "id": "mother",
+    "cat": "people",
+    "related": ["father", "deceased-mother", "mother-crying", "grandmother"],
+    "tr": {
+      "name": "Anne",
+      "title": "Rüyada anneni görmek",
+      "short": "Rüyada anneni görmek huzur, korunma ve yakında gelecek bir iç rahatlığı olarak yorumlanır.",
+      "meaning": [
+        "Eski tabirlerde anne, rüyada görülebilecek en uğurlu kişilerden biri sayılır. Güler yüzlü bir anne bereket, evde huzur ve dileklerin gerçekleşmesi gibi okunur. Anneyle sohbet etmek, uzun süredir beklediğin bir haberin tatlıya bağlanacağına yorulur.",
+        "Son zamanlarda kendini biraz yorgun ya da yalnız hissediyorsan annenin rüyana gelmesi çok doğal. Zihnin, bir yerde şefkat ve destek aradığını hatırlatıyor olabilir. Annenle aran iyiyse ona bir telefon açmak, değilse kendine biraz annelik yapmak bu hafta iyi gelir."
+      ],
+      "variants": [
+        ["Rüyada annenle konuşmak", "Annenle sakin sakin konuşmak, kafandaki bir soruya cevap bulacağın ya da doğru bir tavsiye alacağın şeklinde yorumlanır."],
+        ["Rüyada annenin sana kızması", "Annenin kızması kötüye yorulmaz. Ertelediğin bir işi ya da kendine verdiğin bir sözü hatırlaman gerektiği anlamına gelir."],
+        ["Rüyada anneni gülerken görmek", "Gülen bir anne, evine ve ailene ferahlık gelmesi diye tabir edilir. Küçük de olsa sevindiren bir gelişme beklenir."],
+        ["Rüyada annenle sarılmak", "Annene sarıldığını görmek, bir süredir eksikliğini hissettiğin güven duygusunun geri geleceğine işaret sayılır."],
+        ["Rüyada anneni genç görmek", "Anneni gençleşmiş görmek, ailende eski güzel günlerin tadını hatırlatacak bir buluşma ya da sevinç olarak yorumlanır."]
+      ],
+      "good": "Çok uğurlu sayılır. Anne rüyası çoğunlukla huzur, bereket ve destek görmekle yorumlanır.",
+      "match": ["anne", "annem", "anneciğim", "ana", "anam", "validem"]
+    },
+    "en": {
+      "name": "Mother",
+      "title": "Dreaming of your mother",
+      "short": "Dreaming of your mother usually stands for comfort, protection and a sense of calm that's on its way back to you.",
+      "meaning": [
+        "In most dream books a mother is one of the luckiest people to see. A smiling mother is read as peace at home and plenty on the table, and a long talk with her is said to bring good news you've been waiting for. Even a stern mother is rarely a bad sign.",
+        "If you've been running on empty lately, it makes sense that your mind went looking for her. The dream may be asking where your support is coming from right now. Call her if you can, and if that isn't possible, give yourself the kind of care she would have pushed on you."
+      ],
+      "variants": [
+        ["Talking with your mother", "A calm conversation with her is read as finding the answer to something that has been on your mind, or getting good advice soon."],
+        ["Your mother being angry with you", "Not a bad omen. It usually points to a promise or task you've been putting off and already feel a little guilty about."],
+        ["Your mother laughing", "A laughing mother is said to bring lightness to the whole family. Expect a small piece of happy news."],
+        ["Hugging your mother", "Holding her in a dream suggests a feeling of safety you've missed is coming back."],
+        ["Seeing your mother young again", "A younger version of your mother hints at a family get-together that brings back good old memories."]
+      ],
+      "good": "A very good sign. Mother dreams are almost always read as comfort, support and steady times.",
+      "match": ["mother", "mom", "mum", "mommy", "mummy", "mama", "my mother"]
+    }
+  },
+  {
+    "id": "father",
+    "cat": "people",
+    "related": ["mother", "deceased-father", "grandfather", "boss"],
+    "tr": {
+      "name": "Baba",
+      "title": "Rüyada babanı görmek",
+      "short": "Rüyada babanı görmek güven, sırtını yaslayabileceğin bir destek ve işlerinde düzen olarak yorumlanır.",
+      "meaning": [
+        "Rüya tabirlerinde baba, koruyan ve yol gösteren kişi olarak görülür. Babanı sağlıklı ve neşeli görmek işlerinin rayına oturacağına, maddi konularda bir rahatlama olacağına yorulur. Babanın sana bir şey vermesi, bir fırsatın ya da sorumluluğun sana geçeceği şeklinde okunur.",
+        "Bu aralar bir karar vermen gerekiyorsa babanın rüyana girmesi, içinden birinin onayını ya da fikrini almak istediğini gösterebilir. Kendi kurallarını koyma, sınır çizme ihtiyacı da bu rüyayı getirir. Kime danışacağını düşün, ama son sözün sende olduğunu da bil."
+      ],
+      "variants": [
+        ["Rüyada babanla konuşmak", "Babanla konuşmak, önemli bir konuda doğru kişiden destek alacağın ya da içine sinen bir karar vereceğin diye yorumlanır."],
+        ["Rüyada babanın kızması", "Babanın kızgın olması, bir konuda kendini fazla serbest bıraktığını ya da bir sorumluluğu ihmal ettiğini düşündüğünü gösterir."],
+        ["Rüyada babanın para vermesi", "Babandan para almak bereket, işte bir ilerleme ya da beklemediğin bir yardım olarak tabir edilir."],
+        ["Rüyada babanı hasta görmek", "Eski tabirlerde bunun tersine, babanın sağlığının iyi olacağına yorulur. Çoğu zaman sadece onun için duyduğun özeni gösterir."],
+        ["Rüyada babanla barışmak", "Babanla barıştığını görmek, ailede ya da kendi içinde uzun süredir çözülmeyen bir meselenin yumuşayacağına işaret sayılır."]
+      ],
+      "good": "Genelde iyiye yorulur. Baba rüyası güven, düzen ve işlerde toparlanma demektir.",
+      "match": ["baba", "babam", "babacığım", "peder", "pederim"]
+    },
+    "en": {
+      "name": "Father",
+      "title": "Dreaming of your father",
+      "short": "Dreaming of your father often points to security, guidance and things falling into order in your work or money matters.",
+      "meaning": [
+        "Old dream books treat the father as the protector and the one who shows the way. Seeing him healthy and cheerful is read as your affairs settling down and money worries easing. If he hands you something, a chance or a responsibility is said to be coming your way.",
+        "If you're facing a decision, your father showing up may mean part of you wants someone's approval before you move. It can also come up when you need to set rules or boundaries of your own. Think about whose advice you trust, then let yourself have the final word."
+      ],
+      "variants": [
+        ["Talking with your father", "A good talk with him suggests getting the right support on something important, or making a choice you'll feel settled about."],
+        ["Your father being angry", "Usually a sign you feel you've let something slide, a duty or a plan, and want to get back on track."],
+        ["Your father giving you money", "Read as a small windfall, progress at work or help arriving from where you didn't expect it."],
+        ["Seeing your father ill", "Traditionally this is read the other way round, as good health for him. Mostly it shows how much you care."],
+        ["Making up with your father", "Reconciling with him points to an old family knot, or an inner one, finally loosening."]
+      ],
+      "good": "Mostly a good sign: stability, guidance and things getting sorted.",
+      "match": ["father", "dad", "daddy", "papa", "my father"]
+    }
+  },
+  {
+    "id": "deceased-mother",
+    "cat": "people",
+    "related": ["mother", "deceased-father", "deceased-relative-talking", "deceased-alive"],
+    "tr": {
+      "name": "Ölmüş anne",
+      "title": "Rüyada ölmüş anneni görmek",
+      "short": "Rüyada ölmüş anneni görmek çoğunlukla onun huzurda olduğuna ve senin de bir sıkıntıdan kurtulacağına yorulur.",
+      "meaning": [
+        "Halk arasında vefat etmiş annenin rüyaya gelmesi uğurlu sayılır. Güler yüzlü ya da sakin görünmesi, onun huzurlu olduğuna ve seni gözettiğine yorulur. Bir şey söylüyorsa bu söz, eski tabirlere göre dikkat edilmesi gereken güzel bir öğüt kabul edilir.",
+        "Özlem bazen en beklemediğin günlerde gelir. Bir yıldönümü, onun sevdiği bir yemek ya da zor bir hafta annenin rüyana girmesine yol açabilir. Uyanınca içinin ısındığını hissettiysen bu iyi bir rüya. Hüzünlendiysen onu anmak için küçük bir şey yapmak, bir fotoğrafına bakmak bile iyi gelir."
+      ],
+      "variants": [
+        ["Rüyada ölmüş annenin konuşması", "Ölmüş annenin seninle konuşması, söylediği sözün doğru çıkacağına ve sana yol göstereceğine yorulur."],
+        ["Rüyada ölmüş annenin ağlaması", "Ağlayan bir anne, onu daha sık anmak istediğini ya da senin bir derdine üzüldüğünü düşündüğünü gösterir. Kötüye yorulmaz."],
+        ["Rüyada ölmüş annenin yemek yapması", "Annenin mutfakta olması bereket ve evde bolluk demektir. Ailenin bir araya geleceğine de işaret sayılır."],
+        ["Rüyada ölmüş annenle sarılmak", "Ona sarılmak, uzun ömür ve içindeki bir yasın hafiflemesi olarak tabir edilir."],
+        ["Rüyada ölmüş annenin bir şey istemesi", "Bir şey istemesi, onu güzel bir sözle ya da küçük bir iyilikle anmanın iyi geleceği şeklinde yorumlanır."]
+      ],
+      "good": "Uğurlu sayılır. Huzurlu bir anne görmek, senin için de rahatlama ve güzel haber demektir.",
+      "match": ["ölmüş annem", "rahmetli annem", "ölen annem", "merhum annem", "vefat eden annem"]
+    },
+    "en": {
+      "name": "Late mother",
+      "title": "Dreaming of your deceased mother",
+      "short": "Dreaming of your mother who has passed is usually read as a sign she's at peace and that a worry of yours is about to lift.",
+      "meaning": [
+        "In Turkish folk tradition a late mother visiting your dream is a good thing. If she looks calm or smiles, people say she is at rest and still watching over you. Anything she says is treated as a gentle piece of advice worth remembering.",
+        "Missing someone doesn't follow a calendar. An anniversary, a dish she used to make or a hard week can all bring her back at night. If you woke up feeling warm, keep that. If it left you sad, do something small in her memory, even just looking at an old photo."
+      ],
+      "variants": [
+        ["Your late mother talking to you", "Her words are traditionally taken to heart: they're said to come true or to point you in a good direction."],
+        ["Your late mother crying", "Not a bad sign. It often means you'd like to remember her more, or that you sense she'd worry about something you're going through."],
+        ["Your late mother cooking", "Her in the kitchen stands for plenty at home and a family gathering coming up."],
+        ["Hugging your late mother", "Read as long life for you and a grief that's slowly becoming lighter."],
+        ["Your late mother asking for something", "People say it means a kind deed or a few words in her memory would be welcome."]
+      ],
+      "good": "A good sign. A peaceful mother in a dream is read as relief and good news for you too.",
+      "match": ["late mother", "dead mother", "deceased mother", "mother who died", "mom who passed"]
+    }
+  },
+  {
+    "id": "deceased-father",
+    "cat": "people",
+    "related": ["father", "deceased-mother", "deceased-relative-talking", "deceased-alive"],
+    "tr": {
+      "name": "Ölmüş baba",
+      "title": "Rüyada ölmüş babanı görmek",
+      "short": "Rüyada ölmüş babanı görmek huzur, işlerinde bir kolaylık ve onun hâlâ sana arka çıktığı hissi olarak yorumlanır.",
+      "meaning": [
+        "Vefat etmiş babanın rüyada görülmesi eski tabirlerde iyiye yorulur. Sağlıklı ve güler yüzlü bir baba, onun rahat olduğu ve senin işlerinin açılacağı şeklinde okunur. Baban sana bir şey uzatıyorsa bunun bir fırsat ya da miras gibi bir kazanç olduğu söylenir.",
+        "Babaların en çok kendi hayatımızda bir karar vermemiz gerektiğinde rüyaya girdiği anlatılır. Belki şu sıralar onun fikrini sormak isteyeceğin bir konu var. Onun ne diyeceğini düşünmek bile sana yön verebilir. Rüya hüzün bıraktıysa onu tanıyanlarla bir anısını paylaşmak iyi gelir."
+      ],
+      "variants": [
+        ["Rüyada ölmüş babanın konuşması", "Babanın söyledikleri, eski inanışa göre doğru söz sayılır ve bir uyarı ya da müjde gibi dinlenir."],
+        ["Rüyada ölmüş babanın para vermesi", "Ondan para almak, bolluk ve beklemediğin bir yerden gelecek yardım olarak tabir edilir."],
+        ["Rüyada ölmüş babanın kızması", "Kızgın bir baba, ertelediğin bir sorumluluğu hatırlatır. Ailenle ilgili bir işi tamamlaman gerektiği anlamına gelebilir."],
+        ["Rüyada ölmüş babanın eve gelmesi", "Babanın eve gelmesi, evine huzur ve bereket gelmesi diye yorumlanır."]
+      ],
+      "good": "İyiye yorulur. Huzurlu bir baba, senin için de güven ve işlerde açılma demektir.",
+      "match": ["ölmüş babam", "rahmetli babam", "ölen babam", "merhum babam", "vefat eden babam"]
+    },
+    "en": {
+      "name": "Late father",
+      "title": "Dreaming of your deceased father",
+      "short": "Dreaming of your late father is usually read as reassurance, an easing in your affairs and a feeling that he still has your back.",
+      "meaning": [
+        "Traditional readings are kind here. A healthy, smiling father who has passed is said to be at rest, and his visit is taken as your path clearing. If he hands you something, people read it as an opportunity or an unexpected gain.",
+        "Many people say their father appears when they're about to make a big call on their own. Maybe there's something you'd love to ask him right now. Imagining what he would say can steady you. If the dream left you heavy, sharing a story about him with someone who knew him helps."
+      ],
+      "variants": [
+        ["Your late father talking to you", "His words are traditionally treated as true, either good news or a gentle warning worth listening to."],
+        ["Your late father giving you money", "Read as plenty and help arriving from an unexpected place."],
+        ["Your late father being angry", "Points to a responsibility you've postponed, often something to do with family."],
+        ["Your late father coming home", "Said to bring peace and blessing into your home."]
+      ],
+      "good": "A good sign: a calm father means security and doors opening for you.",
+      "match": ["late father", "dead father", "deceased father", "father who died", "dad who passed", "late dad"]
+    }
+  },
+  {
+    "id": "deceased-relative-talking",
+    "cat": "people",
+    "related": ["deceased-mother", "deceased-father", "someone-who-died", "deceased-alive"],
+    "tr": {
+      "name": "Ölmüş birinin konuşması",
+      "title": "Rüyada ölmüş birinin konuşması",
+      "short": "Rüyada ölmüş bir yakınının seninle konuşması, söylediklerinin doğru çıkacağına ve bir konuda yol bulacağına yorulur.",
+      "meaning": [
+        "Eski bir inanışa göre ölüler rüyada yalan söylemez. Bu yüzden vefat etmiş bir yakınının sana söylediği söz, dikkatle dinlenecek bir öğüt ya da güzel bir haber kabul edilir. Konuşma sakin ve tatlıysa bu, ailende ve hayatında huzur olarak yorumlanır.",
+        "Bu tür rüyalar çoğu zaman o kişiye söyleyemediğin bir şey kaldığında gelir. Ya da onun bakış açısına ihtiyaç duyduğun bir dönemdesin. Uyanınca aklında kalan cümleyi bir yere yaz. Ona veda edemediğini düşünüyorsan bir mektup yazmak bile içini hafifletebilir."
+      ],
+      "variants": [
+        ["Rüyada ölmüş birinin seni çağırması", "Halk arasında korkutucu sanılır ama tabirlerde genelde uzun ömür ve onu daha çok anma isteği olarak okunur."],
+        ["Rüyada ölmüş birinin isim söylemesi", "Söylenen isim, yakında haber alacağın ya da yardımına koşacağın bir kişiyi işaret eder."],
+        ["Rüyada ölmüş biriyle telefonda konuşmak", "Telefonla konuşmak, uzaktan gelecek bir haber ve eskiyle barışma olarak yorumlanır."],
+        ["Rüyada ölmüş birinin selam vermesi", "Selam vermesi onun huzurda olduğunu ve senden memnun olduğunu gösterir. Çok uğurlu sayılır."]
+      ],
+      "good": "Genellikle iyiye yorulur. Sakin bir konuşma huzur, öğüt ve güzel haber demektir.",
+      "match": ["ölmüş biri konuştu", "ölü konuştu", "rahmetli konuştu", "ölmüş biriyle konuşmak", "ölüyle konuşmak", "rahmetli bana söyledi"]
+    },
+    "en": {
+      "name": "Talking with the dead",
+      "title": "Dreaming of a deceased relative talking to you",
+      "short": "When someone who has passed speaks to you in a dream, their words are traditionally treated as true advice or good news.",
+      "meaning": [
+        "An old belief says the dead don't lie in dreams. So whatever a late relative tells you is taken seriously, either as a bit of guidance or as news that will turn out well. A calm, friendly conversation is read as peace in your family and in your own life.",
+        "Dreams like this often come when something was left unsaid, or when you could use that person's way of seeing things. Write down the sentence you remember when you wake up. If you never got to say goodbye, a short letter to them can lift more weight than you'd think."
+      ],
+      "variants": [
+        ["A deceased person calling you", "Often feared, but traditional readings see it as long life and a wish to remember them more."],
+        ["A deceased person saying a name", "The name is said to point to someone you'll hear from or help soon."],
+        ["Talking to a deceased person on the phone", "Read as news from far away and making peace with the past."],
+        ["A deceased person greeting you", "A simple greeting means they're at rest and pleased with you, one of the kindest versions of this dream."]
+      ],
+      "good": "Usually a good sign: peace, advice and good news.",
+      "match": ["dead person talking", "deceased talking", "talking to the dead", "dead relative spoke", "ghost talking"]
+    }
+  },
+  {
+    "id": "grandmother",
+    "cat": "people",
+    "related": ["grandfather", "mother", "old-woman", "deceased-grandmother"],
+    "tr": {
+      "name": "Anneanne, babaanne",
+      "title": "Rüyada anneanneni görmek",
+      "short": "Rüyada anneanneni ya da babaanneni görmek bereket, aile sıcaklığı ve iyi dileklerin karşılık bulması olarak yorumlanır.",
+      "meaning": [
+        "Nineler, rüya tabirlerinde evin bereketini ve aile köklerini temsil eder. Anneanneni ya da babaanneni güler yüzlü görmek, ailenden güzel bir haber alacağına ve uzun süredir beklediğin bir işin iyi bir sonuca bağlanacağına yorulur. Ninenin elinden bir şey yemek bolluk demektir.",
+        "Belki şu sıralar her şeyin daha basit olduğu zamanları özlüyorsun. Ninelerin rüyaya geldiği dönemler genelde biraz şımartılmaya, dinlenmeye ihtiyaç duyduğumuz dönemlerdir. Hayattaysa onu aramak, değilse onun bir tarifini denemek içini ısıtır."
+      ],
+      "variants": [
+        ["Rüyada babaanneni görmek", "Babaanne, baba tarafından gelecek bir destek ya da aile içinde bir buluşma olarak yorumlanır."],
+        ["Rüyada ninenle konuşmak", "Nineyle sohbet, işine yarayacak eski usul bir tavsiye alacağına işaret sayılır."],
+        ["Rüyada ninenin yemek yapması", "Mutfaktaki bir nine, evde bolluk ve kalabalık, neşeli bir sofra demektir."],
+        ["Rüyada ninenin hasta olması", "Tersine yorulur. Ninenin sağlığına ve senin onu düşündüğüne işaret eder."],
+        ["Rüyada ninenin sana hediye vermesi", "Ondan hediye almak, aileden kalacak güzel bir şey ya da sevindirici bir gelişme olarak tabir edilir."]
+      ],
+      "good": "Çok uğurlu sayılır. Nine rüyası bereket, aile desteği ve gönül rahatlığı demektir.",
+      "match": ["anneanne", "babaanne", "nine", "ninem", "büyükanne", "nene", "nenem"]
+    },
+    "en": {
+      "name": "Grandmother",
+      "title": "Dreaming of your grandmother",
+      "short": "Dreaming of your grandmother usually points to family warmth, plenty at home and good wishes coming true.",
+      "meaning": [
+        "Grandmothers in dreams stand for the roots of the family and the good luck of a home. A smiling grandmother is read as good news from relatives and a long-awaited matter ending well. Eating something she made means plenty, in the most literal way.",
+        "Maybe you're missing a time when life was simpler. Grandmothers tend to show up when we need a bit of spoiling and rest. If she's alive, give her a call. If she isn't, try one of her recipes this week."
+      ],
+      "variants": [
+        ["Your father's mother", "In Turkish, babaanne is your father's mother and anneanne your mother's. Seeing your father's side is read as support coming from that side of the family."],
+        ["Talking with your grandmother", "A chat with her suggests old-fashioned advice that will turn out to be useful."],
+        ["Your grandmother cooking", "A full kitchen and a crowded, cheerful table are on the way."],
+        ["Your grandmother being ill", "Read the other way round: good health for her, and a sign you're thinking of her."],
+        ["Your grandmother giving you a gift", "Something precious passed down, or a happy development in the family."]
+      ],
+      "good": "A very good sign: blessings, family support and a lighter heart.",
+      "match": ["grandmother", "grandma", "granny", "nana", "nan", "grandmom"]
+    }
+  },
+  {
+    "id": "grandfather",
+    "cat": "people",
+    "related": ["grandmother", "father", "old-man", "wise-old-man"],
+    "tr": {
+      "name": "Dede",
+      "title": "Rüyada dedeni görmek",
+      "short": "Rüyada dedeni görmek akıl, sabır ve uzun süredir beklediğin bir işin olgunlaşması olarak yorumlanır.",
+      "meaning": [
+        "Rüya tabirlerinde dede, tecrübe ve sağlam bir arka demektir. Dedeni sağlıklı ve neşeli görmek, uzun ömre ve işlerinde güvenilir bir zemine yorulur. Dedenin sana öğüt vermesi, karşına çıkacak bir seçimde doğru yolu bulacağın anlamına gelir.",
+        "Dedeler rüyaya genelde acele etmek istediğimiz zamanlarda gelir. Belki bir konuda sonucu hemen görmek istiyorsun. Dedenin sakinliği, bazı şeylerin zamanla oturacağını hatırlatıyor olabilir. Bu hafta bir kararı bir gün bekletmek sana iyi gelebilir."
+      ],
+      "variants": [
+        ["Rüyada dedenle konuşmak", "Dedeyle sohbet, işine yarayacak bir tavsiye ve aileden gelecek bir destek olarak tabir edilir."],
+        ["Rüyada dedenin sana para vermesi", "Dededen para almak bereket ve küçük ama sevindirici bir kazanç demektir."],
+        ["Rüyada dedeni genç görmek", "Genç bir dede, ailede yeni bir başlangıç ya da eski bir neşenin geri gelmesi diye yorumlanır."],
+        ["Rüyada dedenin evini görmek", "Dedenin evi, köklerine dönme isteğini ve aile içinde bir buluşmayı anlatır."]
+      ],
+      "good": "İyiye yorulur. Dede rüyası uzun ömür, akıl ve sağlam bir destek demektir.",
+      "match": ["dede", "dedem", "büyükbaba", "dedeciğim"]
+    },
+    "en": {
+      "name": "Grandfather",
+      "title": "Dreaming of your grandfather",
+      "short": "Dreaming of your grandfather stands for wisdom, patience and something you've waited on finally coming good.",
+      "meaning": [
+        "A grandfather in a dream usually means experience and solid ground under your feet. Seeing him healthy and cheerful is read as long life and steady footing in your plans. If he gives you advice, you're expected to choose well when a decision comes up.",
+        "Grandfathers tend to appear when we're in a hurry. Maybe you want results on something right now. His calm might be telling you some things settle on their own time. Letting one decision sit for a day this week could serve you well."
+      ],
+      "variants": [
+        ["Talking with your grandfather", "Read as useful advice and support from the family."],
+        ["Your grandfather giving you money", "A small, cheering gain and a bit of luck."],
+        ["Seeing your grandfather young", "A fresh start in the family or an old kind of happiness coming back."],
+        ["Your grandfather's house", "A wish to reconnect with your roots and a family reunion of some kind."]
+      ],
+      "good": "A good sign: long life, wisdom and dependable support.",
+      "match": ["grandfather", "grandpa", "granddad", "grandad", "gramps"]
+    }
+  },
+  {
+    "id": "sister",
+    "cat": "people",
+    "related": ["brother", "best-friend", "mother", "cousin"],
+    "tr": {
+      "name": "Kız kardeş",
+      "title": "Rüyada kız kardeşini görmek",
+      "short": "Rüyada kız kardeşini görmek dayanışma, sırdaşlık ve yakında paylaşacağın güzel bir haber olarak yorumlanır.",
+      "meaning": [
+        "Kız kardeş, rüya tabirlerinde yanında duran, derdini paylaşan kişi olarak görülür. Onu mutlu görmek ailede sevinç ve ikinizin arasında güçlenen bir bağ diye okunur. Kız kardeşinle bir şey yapmak, ortak bir işte başarı ya da birlikte gidilecek bir yer olarak tabir edilir.",
+        "Kardeşler rüyada çoğu zaman kendimizin bir yüzünü taşır. Kız kardeşinin rüyadaki hâli, senin şu an hissettiğin bir şeyi gösterebilir. Ayrıca ona bir süredir yazmadıysan küçük bir mesaj atmak için iyi bir bahane bu. Kız kardeşin yoksa rüya, yakın bir arkadaşlığa duyduğun ihtiyacı anlatıyor olabilir."
+      ],
+      "variants": [
+        ["Rüyada kız kardeşinle kavga etmek", "Kavga, tabirlerde tersine yorulur. Aranızdaki sevginin artacağına ve bir yanlış anlaşılmanın düzeleceğine işaret eder."],
+        ["Rüyada kız kardeşini ağlarken görmek", "Ağlayan kardeş, bir sıkıntısının biteceğine yorulur. Ona destek olman gerektiğini de hatırlatabilir."],
+        ["Rüyada abla görmek", "Abla, yol gösteren ve koruyan biridir. Ablayı görmek, güvenilir bir tavsiye alacağına işaret sayılır."],
+        ["Rüyada olmayan bir kız kardeş görmek", "Hiç olmayan bir kız kardeş, hayatına girecek yakın bir dost ya da kendine yeni bir destek bulman olarak yorumlanır."]
+      ],
+      "good": "İyiye yorulur. Kız kardeş rüyası dayanışma ve sevindirici bir paylaşım demektir.",
+      "match": ["kız kardeş", "kız kardeşim", "abla", "ablam", "bacım"]
+    },
+    "en": {
+      "name": "Sister",
+      "title": "Dreaming of your sister",
+      "short": "Dreaming of your sister points to solidarity, shared secrets and some good news you'll soon be passing on.",
+      "meaning": [
+        "Sisters in dream books are the ones who stand next to you and listen. A happy sister is read as joy in the family and a bond that's getting stronger. Doing something together suggests a shared plan working out or a trip you'll take side by side.",
+        "Siblings in dreams often carry a piece of ourselves. How she felt in the dream might be how you feel right now. It's also a good excuse to send her a message if it's been a while. If you don't have a sister, the dream may be about wanting a closer friendship."
+      ],
+      "variants": [
+        ["Fighting with your sister", "Read in reverse: more affection between you and a misunderstanding clearing up."],
+        ["Your sister crying", "Said to mean a worry of hers will soon end. It may also nudge you to check on her."],
+        ["Your older sister", "Turkish has its own word for an older sister, abla. She stands for guidance, and seeing her means trustworthy advice."],
+        ["A sister you don't have", "A new close friend coming into your life, or finding support in a new place."]
+      ],
+      "good": "A good sign: closeness, support and happy news to share.",
+      "match": ["sister", "sis", "older sister", "younger sister", "sisters"]
+    }
+  },
+  {
+    "id": "brother",
+    "cat": "people",
+    "related": ["sister", "father", "cousin", "best-friend"],
+    "tr": {
+      "name": "Erkek kardeş",
+      "title": "Rüyada erkek kardeşini görmek",
+      "short": "Rüyada erkek kardeşini ya da abini görmek güç, arka çıkılmak ve işlerinde bir yardım olarak yorumlanır.",
+      "meaning": [
+        "Erkek kardeş eski tabirlerde kuvvet ve kol kanat germe olarak görülür. Onu sağlıklı ve neşeli görmek, bir işte destek bulacağına, yalnız kalmayacağına yorulur. Kardeşinle birlikte yürümek ya da yolculuğa çıkmak ortak bir hedefe ulaşmak diye okunur.",
+        "Belki şu sıralar biri sana arka çıksın istiyorsun. Ya da sen birine arka çıkmak zorundasın ve bu seni biraz yoruyor. Erkek kardeşin rüyadaki hâline bak: rahat görünüyorsa sen de düşündüğünden daha güçlüsün. Telaşlıysa onu bir arayıp hâlini sormak iyi olur."
+      ],
+      "variants": [
+        ["Rüyada abini görmek", "Abi, sözü dinlenen ve koruyan biri olarak yorumlanır. Abini görmek, güvenilir birinden yardım alacağına işaret eder."],
+        ["Rüyada küçük erkek kardeşini görmek", "Küçük kardeş, sorumluluk ve şefkat demektir. Bakmakla yükümlü olduğun bir işin iyi gideceğine yorulur."],
+        ["Rüyada erkek kardeşinle kavga etmek", "Kavga tersine yorulur, aranızdaki bağın güçleneceği ve bir konuda anlaşacağınız söylenir."],
+        ["Rüyada erkek kardeşini evlenirken görmek", "Kardeşinin düğünü ailede sevinç, yeni bir dönem ve kalabalık bir kutlama olarak tabir edilir."]
+      ],
+      "good": "Genelde iyiye yorulur. Erkek kardeş rüyası destek ve güç demektir.",
+      "match": ["erkek kardeş", "erkek kardeşim", "abi", "abim", "ağabey", "ağabeyim", "kardeşim"]
+    },
+    "en": {
+      "name": "Brother",
+      "title": "Dreaming of your brother",
+      "short": "Dreaming of your brother is usually read as strength, someone having your back, and help with a task.",
+      "meaning": [
+        "Old dream readings link a brother with strength and protection. Seeing him well and cheerful suggests you'll find support when you need it and won't be left alone with a problem. Walking or travelling with him is read as reaching a shared goal.",
+        "Maybe you want someone in your corner right now, or you're the one holding someone else up and it's tiring. Notice how he looked. If he was relaxed, you're stronger than you think. If he seemed anxious, a quick call to check in wouldn't hurt."
+      ],
+      "variants": [
+        ["Your older brother", "Turkish calls an older brother abi. He stands for protection, and seeing him means help from someone you trust."],
+        ["Your younger brother", "Care and responsibility. Something you're looking after is expected to go well."],
+        ["Fighting with your brother", "Read in reverse: your bond gets stronger and you'll agree on something soon."],
+        ["Your brother getting married", "A family celebration, joy and a new chapter for everyone."]
+      ],
+      "good": "Mostly a good sign: support and strength.",
+      "match": ["brother", "bro", "older brother", "younger brother", "brothers"]
+    }
+  },
+  {
+    "id": "aunt-hala",
+    "cat": "people",
+    "related": ["aunt-teyze", "uncle-amca", "cousin", "father"],
+    "tr": {
+      "name": "Hala",
+      "title": "Rüyada halanı görmek",
+      "short": "Rüyada halanı görmek baba tarafından gelecek bir haber, aile içinde bir buluşma ve ufak bir sevinç olarak yorumlanır.",
+      "meaning": [
+        "Hala, babanın kız kardeşi olduğu için tabirlerde baba tarafının sesi sayılır. Halanı güler yüzlü görmek, akrabalardan gelecek güzel bir haber ya da bir davet olarak okunur. Halanın sana bir şey ikram etmesi, evine bereket geleceğine yorulur.",
+        "Akraba rüyaları çoğu zaman bayramlar, düğünler ya da aile grubunda dönen bir konuşmadan sonra gelir. Halanla aran nasılsa rüyadaki duygu da onu yansıtır. Bir süredir görüşmüyorsanız bu, ufak bir hal hatır sormanın zamanı geldiğini düşündürebilir."
+      ],
+      "variants": [
+        ["Rüyada halanla konuşmak", "Halanla sohbet etmek, aile içinde bir konunun tatlıya bağlanacağına işaret sayılır."],
+        ["Rüyada halanın evine gitmek", "Halanın evine gitmek bir davet, kalabalık bir sofra ve neşeli bir buluşma demektir."],
+        ["Rüyada halanın kızması", "Kızgın bir hala, akrabalar arasındaki küçük bir kırgınlığa dikkat etmen gerektiğini anlatır. Konuşunca çözülür."],
+        ["Rüyada ölmüş halanı görmek", "Vefat etmiş halayı huzurlu görmek, onun rahat olduğuna ve aile içinde barışa yorulur."]
+      ],
+      "good": "İyiye yorulur. Hala rüyası akraba sevgisi ve güzel bir haber demektir.",
+      "match": ["hala", "halam", "halacığım"]
+    },
+    "en": {
+      "name": "Paternal aunt",
+      "title": "Dreaming of your aunt (hala)",
+      "short": "Dreaming of your father's sister, your hala, is read as news from that side of the family and a small happy gathering.",
+      "meaning": [
+        "Turkish has separate words for aunts: hala is your father's sister. In dream readings she speaks for your father's side of the family. A smiling hala suggests good news or an invitation from relatives, and if she offers you food, blessings are said to come into your home.",
+        "Family dreams often follow holidays, weddings or a busy family group chat. How you feel about her in real life usually colours the dream. If you haven't spoken in a while, it might be a gentle hint to check in."
+      ],
+      "variants": [
+        ["Talking with your aunt", "A family matter is expected to end sweetly."],
+        ["Visiting your aunt's house", "An invitation, a busy table and a cheerful get-together."],
+        ["Your aunt being angry", "A small grudge among relatives needs attention. It clears up once you talk."],
+        ["Your late aunt", "Seeing her calm means she's at peace and the family will stay close."]
+      ],
+      "good": "A good sign: affection among relatives and some nice news.",
+      "match": ["hala", "aunt", "auntie", "father's sister", "dad's sister"]
+    }
+  },
+  {
+    "id": "aunt-teyze",
+    "cat": "people",
+    "related": ["aunt-hala", "uncle-dayi", "mother", "cousin"],
+    "tr": {
+      "name": "Teyze",
+      "title": "Rüyada teyzeni görmek",
+      "short": "Rüyada teyzeni görmek şefkat, anne tarafından bir destek ve sana iyi gelecek bir sohbet olarak yorumlanır.",
+      "meaning": [
+        "Teyze, annenin kız kardeşi olduğu için tabirlerde ikinci anne gibi görülür. Teyzeni güler yüzlü görmek, sıkıştığın bir konuda yanında olacak birini bulacağına yorulur. Teyzenle yemek yemek ya da çay içmek, ailede huzur ve bereket demektir.",
+        "Teyzeler çoğumuz için annemize söyleyemediklerimizi söylediğimiz kişilerdir. Rüyana gelmesi, içini dökebileceğin biri aradığını gösterebilir. Bu hafta seni yargılamadan dinleyecek biriyle oturup konuşmak iyi gelecek gibi."
+      ],
+      "variants": [
+        ["Rüyada teyzenle konuşmak", "Teyzenle konuşmak, içindeki bir sıkıntıyı anlatıp rahatlayacağına işaret sayılır."],
+        ["Rüyada teyzenin evine gitmek", "Teyzenin evi sıcak bir misafirlik, ikram ve dinlenme olarak yorumlanır."],
+        ["Rüyada teyzenin ağlaması", "Ağlayan teyze, onun bir derdinin hafifleyeceğine yorulur. Ona bir telefon açmak iyi olabilir."],
+        ["Rüyada ölmüş teyzeni görmek", "Vefat etmiş teyzeni huzurlu görmek, onun rahat olduğuna ve seni sevgiyle hatırladığına işaret eder."]
+      ],
+      "good": "Uğurlu sayılır. Teyze rüyası şefkat ve destek demektir.",
+      "match": ["teyze", "teyzem", "teyzeciğim"]
+    },
+    "en": {
+      "name": "Maternal aunt",
+      "title": "Dreaming of your aunt (teyze)",
+      "short": "Dreaming of your mother's sister, your teyze, points to tenderness, support from your mother's side and a heart-to-heart that does you good.",
+      "meaning": [
+        "Teyze is your mother's sister, and Turkish dream readings treat her almost like a second mother. A smiling teyze suggests you'll find someone on your side when you feel cornered. Sharing tea or a meal with her is read as peace and plenty in the family.",
+        "For many of us, an aunt is the person we tell what we can't tell our mother. Her showing up may mean you're looking for someone to open up to. A long talk with someone who listens without judging would probably help this week."
+      ],
+      "variants": [
+        ["Talking with your aunt", "You'll get something off your chest and feel lighter."],
+        ["Visiting your aunt", "Warm hospitality, good food and some proper rest."],
+        ["Your aunt crying", "Read as one of her worries easing. A phone call to her might be welcome."],
+        ["Your late aunt", "Seeing her at peace means she remembers you kindly."]
+      ],
+      "good": "A good sign: tenderness and support.",
+      "match": ["teyze", "aunt", "auntie", "mother's sister", "mom's sister"]
+    }
+  },
+  {
+    "id": "uncle-amca",
+    "cat": "people",
+    "related": ["uncle-dayi", "aunt-hala", "father", "cousin"],
+    "tr": {
+      "name": "Amca",
+      "title": "Rüyada amcanı görmek",
+      "short": "Rüyada amcanı görmek baba tarafından gelecek bir yardım, işlerde destek ve ailede bir toplantı olarak yorumlanır.",
+      "meaning": [
+        "Amca, babanın erkek kardeşi olarak tabirlerde babaya yakın bir güç sayılır. Amcanı sağlıklı ve güler yüzlü görmek, bir işinde arka çıkacak birini bulacağına ya da aileden maddi bir destek geleceğine yorulur. Amcanın evinde olmak, aile içinde bir kutlamaya işaret eder.",
+        "Amcalar genelde aile işlerinde, büyük kararlarda sesi çıkan kişilerdir. Rüyana gelmesi, aileni ilgilendiren bir konuyu düşündüğünü gösterebilir. Kendi fikrini söylemekten çekinme, ama dinlemeyi de ihmal etme."
+      ],
+      "variants": [
+        ["Rüyada amcanla konuşmak", "Amcayla konuşmak, iş ya da para konusunda işine yarayacak bir tavsiye alacağına yorulur."],
+        ["Rüyada amcanın kızması", "Kızgın bir amca, ailede bir konuda sorumluluk alman gerektiğini düşündüğünü gösterir."],
+        ["Rüyada ölmüş amcanı görmek", "Vefat etmiş amcanı huzurlu görmek, onun rahat olduğuna ve ailenin bir arada kalacağına işaret sayılır."],
+        ["Rüyada amcanın sana hediye vermesi", "Amcadan hediye almak, aileden gelecek bir kazanç ya da sevindirici bir haber olarak tabir edilir."]
+      ],
+      "good": "İyiye yorulur. Amca rüyası destek ve aile içinde güç demektir.",
+      "match": ["amca", "amcam", "amcacığım"]
+    },
+    "en": {
+      "name": "Paternal uncle",
+      "title": "Dreaming of your uncle (amca)",
+      "short": "Dreaming of your father's brother, your amca, is read as help from that side of the family and backing for your plans.",
+      "meaning": [
+        "Amca means your father's brother, and in dream readings he carries some of a father's strength. Seeing him healthy and friendly suggests someone will back you in a project, or that family may help out with money. Being at his house points to a family celebration.",
+        "Uncles are often the voices that weigh in on big family decisions. His appearance may show you're thinking about something that affects the whole family. Say what you think, and listen too."
+      ],
+      "variants": [
+        ["Talking with your uncle", "Useful advice on work or money."],
+        ["Your uncle being angry", "You feel you should take more responsibility in a family matter."],
+        ["Your late uncle", "Seeing him at peace means the family will stick together."],
+        ["Your uncle giving you a gift", "A gain or some happy news through family."]
+      ],
+      "good": "A good sign: backing and family strength.",
+      "match": ["amca", "uncle", "father's brother", "dad's brother"]
+    }
+  },
+  {
+    "id": "uncle-dayi",
+    "cat": "people",
+    "related": ["uncle-amca", "aunt-teyze", "mother", "cousin"],
+    "tr": {
+      "name": "Dayı",
+      "title": "Rüyada dayını görmek",
+      "short": "Rüyada dayını görmek anne tarafından bir destek, şans ve beklemediğin bir kapının açılması olarak yorumlanır.",
+      "meaning": [
+        "Dayı, annenin erkek kardeşidir ve halk arasında kollayan, kayıran kişi olarak bilinir. Rüyada dayını güler yüzlü görmek, bir işinde torpil gibi gelen bir şans ya da beklemediğin bir yardım olarak tabir edilir. Dayınla sofraya oturmak bereket demektir.",
+        "Belki şu sıralar biraz şansın yaver gitmesini istiyorsun. Dayının rüyana girmesi, bir konuda yardım istemekten çekindiğini gösterebilir. Utanma, bazen bir kişiye sormak, haftalarca tek başına uğraşmaktan çok daha kısa sürer."
+      ],
+      "variants": [
+        ["Rüyada dayınla konuşmak", "Dayınla konuşmak, sana yol açacak bir tanıdık ya da bağlantı bulacağına yorulur."],
+        ["Rüyada dayının evine gitmek", "Dayının evine gitmek, misafirlik, güzel bir sofra ve anne tarafıyla yakınlaşma olarak okunur."],
+        ["Rüyada ölmüş dayını görmek", "Vefat etmiş dayını huzurlu görmek, onun rahat olduğuna ve senin bir işinin kolaylaşacağına işaret eder."],
+        ["Rüyada dayının para vermesi", "Dayıdan para almak, kısa sürede gelecek bir kazanç ya da yardım olarak yorumlanır."]
+      ],
+      "good": "İyiye yorulur. Dayı rüyası şans ve yardım demektir.",
+      "match": ["dayı", "dayım", "dayıcığım"]
+    },
+    "en": {
+      "name": "Maternal uncle",
+      "title": "Dreaming of your uncle (dayı)",
+      "short": "Dreaming of your mother's brother, your dayı, points to luck, support from your mother's side and an unexpected door opening.",
+      "meaning": [
+        "Dayı is your mother's brother. In Turkish, having a dayı is even slang for having someone who pulls strings for you. So seeing him smile in a dream is read as a lucky break or help from where you didn't expect it. Eating with him means plenty.",
+        "Maybe you'd like luck to be on your side right now. Dreaming of him can also show you're hesitating to ask for help. Asking one person often takes far less time than struggling alone for weeks."
+      ],
+      "variants": [
+        ["Talking with your uncle", "You'll find a useful connection or contact."],
+        ["Visiting your uncle's house", "Hospitality, a good meal and getting closer to your mother's side."],
+        ["Your late uncle", "Seeing him at peace means a task of yours will get easier."],
+        ["Your uncle giving you money", "A gain or help arriving soon."]
+      ],
+      "good": "A good sign: luck and support.",
+      "match": ["dayi", "uncle", "mother's brother", "mom's brother"]
+    }
+  },
+  {
+    "id": "cousin",
+    "cat": "people",
+    "related": ["aunt-teyze", "uncle-amca", "sister", "childhood-friend"],
+    "tr": {
+      "name": "Kuzen",
+      "title": "Rüyada kuzenini görmek",
+      "short": "Rüyada kuzenini görmek eğlence, çocukluk anıları ve aileden gelecek tatlı bir haber olarak yorumlanır.",
+      "meaning": [
+        "Kuzenler, rüya tabirlerinde akrabalığın neşeli tarafını temsil eder. Kuzenini mutlu görmek, aile içinde bir düğün, nişan ya da kutlama gibi sevindirici bir gelişmeye yorulur. Kuzenle oyun oynamak ya da gezmek, rahat ve keyifli günler demektir.",
+        "Kuzenler çoğu zaman yaz tatillerini, bayram sabahlarını hatırlatır. Rüyana gelmesi biraz o hafifliği özlediğini gösterebilir. Bu hafta seni güldüren insanlarla vakit geçirmek için bir fırsat yarat."
+      ],
+      "variants": [
+        ["Rüyada kuzeninle konuşmak", "Kuzenle sohbet, aileden haber almak ya da bir dedikodunun tatlıya bağlanması olarak yorumlanır."],
+        ["Rüyada kuzeninle kavga etmek", "Kavga tersine yorulur, aranızdaki muhabbetin artacağına işaret sayılır."],
+        ["Rüyada kuzenini evlenirken görmek", "Kuzenin düğünü ailede gerçek bir kutlama ya da güzel bir haber olarak tabir edilir."],
+        ["Rüyada kuzeninin bebeğini görmek", "Kuzeninin bebeği ailede yeni bir başlangıç ve bereket demektir."]
+      ],
+      "good": "İyiye yorulur. Kuzen rüyası neşe ve aileden güzel haber demektir.",
+      "match": ["kuzen", "kuzenim", "teyze kızı", "amca kızı", "dayı kızı", "hala kızı", "teyze oğlu", "amca oğlu", "dayı oğlu", "hala oğlu"]
+    },
+    "en": {
+      "name": "Cousin",
+      "title": "Dreaming of your cousin",
+      "short": "Dreaming of a cousin is usually read as fun, childhood memories and a bit of sweet family news.",
+      "meaning": [
+        "Cousins stand for the cheerful side of family in dream books. A happy cousin is read as an engagement, a wedding or some other celebration among relatives. Playing or going out with a cousin points to easy, enjoyable days ahead.",
+        "Cousins often bring back summer holidays and noisy family meals. Your dream may simply be missing that lightness. Make time this week for people who make you laugh without trying."
+      ],
+      "variants": [
+        ["Talking with your cousin", "News from the family, or some gossip that turns out sweet."],
+        ["Fighting with your cousin", "Read in reverse: you'll get along better than before."],
+        ["Your cousin getting married", "A real celebration or happy news in the family."],
+        ["Your cousin's baby", "A new beginning and good fortune in the family."]
+      ],
+      "good": "A good sign: fun and happy family news.",
+      "match": ["cousin", "cousins"]
+    }
+  },
+  {
+    "id": "husband",
+    "cat": "people",
+    "related": ["wife", "ex-spouse", "groom", "mother-in-law"],
+    "tr": {
+      "name": "Koca, eş",
+      "title": "Rüyada kocanı görmek",
+      "short": "Rüyada kocanı ya da eşini görmek evde huzur, güven ve birlikte verilecek bir kararın doğru çıkması olarak yorumlanır.",
+      "meaning": [
+        "Evli bir kadının rüyasında eşini görmesi genelde evin düzeni ve ikili arasındaki bağla ilgili okunur. Eşini güler yüzlü ve sakin görmek, evde huzur, işlerinde bir ilerleme ve ortak bir planın tutması diye tabir edilir. Evli değilsen koca görmek, hayatına girecek bir sorumluluk ya da ortaklık olarak yorumlanır.",
+        "Gün boyu birlikte olduğun birini rüyada görmek, aranızda konuşulmamış bir konuyu düşündüğünü gösterebilir. Rüyadaki duyguya bak: rahatladıysan güvende hissediyorsun. Gerildiysen kafana takılan şeyi sakin bir akşam açmak iyi olur."
+      ],
+      "variants": [
+        ["Rüyada kocanın seni terk etmesi", "Çok korkutur ama tabirlerde tersine, bağınızın güçleneceğine yorulur. Çoğu zaman sadece kaybetme korkusunu yansıtır."],
+        ["Rüyada kocanla kavga etmek", "Kavga, aranızdaki bir gerginliğin konuşularak çözüleceğine işaret sayılır."],
+        ["Rüyada kocanın hediye getirmesi", "Hediye, evinize gelecek bir bolluk ya da sevindirici bir sürpriz olarak yorumlanır."],
+        ["Rüyada evli olmadığın halde koca görmek", "Bekar biri için koca görmek, yeni bir sorumluluk ya da önemli bir iş ortaklığı olarak tabir edilir."],
+        ["Rüyada kocanı başka biriyle görmek", "Bu rüya genelde gerçek bir şeyi değil, ilgi ve vakit görmeye duyduğun ihtiyacı anlatır."]
+      ],
+      "good": "Genelde iyiye yorulur. Eş rüyası evde huzur ve güven demektir.",
+      "match": ["koca", "kocam", "eşim", "beyim", "kocamı"]
+    },
+    "en": {
+      "name": "Husband",
+      "title": "Dreaming of your husband",
+      "short": "Dreaming of your husband is usually read as peace at home, trust and a shared decision turning out well.",
+      "meaning": [
+        "When a married woman dreams of her husband, dream books usually read it as a picture of the home and the bond between you. A calm, smiling husband means a peaceful house and a joint plan working out. If you aren't married, a husband in a dream is read as a new responsibility or partnership.",
+        "Dreaming of someone you see every day often means there's something between you that hasn't been talked about yet. Notice how you felt. If you were at ease, you feel safe. If you were tense, raise what's on your mind on a quiet evening."
+      ],
+      "variants": [
+        ["Your husband leaving you", "Frightening, but traditionally read in reverse as a stronger bond. Mostly it reflects a fear of losing him."],
+        ["Arguing with your husband", "Tension that will be talked through and settled."],
+        ["Your husband bringing a gift", "Plenty coming into your home or a pleasant surprise."],
+        ["A husband when you're single", "A new responsibility or an important partnership, often at work."],
+        ["Your husband with someone else", "This rarely says anything about reality. It usually shows you want more of his attention and time."]
+      ],
+      "good": "Mostly a good sign: harmony and trust at home.",
+      "match": ["husband", "hubby", "spouse", "my husband"]
+    }
+  },
+  {
+    "id": "wife",
+    "cat": "people",
+    "related": ["husband", "ex-spouse", "bride", "mother-in-law"],
+    "tr": {
+      "name": "Karı, eş",
+      "title": "Rüyada karını görmek",
+      "short": "Rüyada eşini, karını görmek evde bereket, düzen ve birlikte kurulan hayatın sağlamlaşması olarak yorumlanır.",
+      "meaning": [
+        "Eski tabirlerde eş, evin bereketi ve kişinin dünyalık işleri olarak görülür. Eşini güzel ve neşeli görmek, evde bolluk, işlerde rahatlık ve aile içinde huzur diye okunur. Eşinin sana bir şey ikram etmesi, sevindirici bir haberin evinize gireceğine yorulur.",
+        "Rüyayı kim görürse görsün, bu rüya bir eşin hayatındaki yerini düşünmekle ilgilidir. Ortak bir kararın ya da evdeki iş bölümünün kafanı kurcalaması mümkün. Rüyadaki duygu sana neye ihtiyacın olduğunu söyler, onu sakin bir anda paylaşmak işe yarar."
+      ],
+      "variants": [
+        ["Rüyada eşinle kavga etmek", "Kavga, evde birikmiş küçük bir konunun konuşularak hafifleyeceğine işaret sayılır."],
+        ["Rüyada eşinin seni terk etmesi", "Tersine yorulur: bağın güçlenmesi ve kaybetme korkusunun dile gelmesi demektir."],
+        ["Rüyada eşini hamile görmek", "Eşini hamile görmek bereket, yeni bir iş ya da büyüyen bir plan olarak tabir edilir."],
+        ["Rüyada eşini gelinlikle görmek", "Eşini gelinlikle görmek, ilişkide tazelenen bir dönem ve sevinç olarak yorumlanır."]
+      ],
+      "good": "İyiye yorulur. Eş rüyası evde bereket ve huzur demektir.",
+      "match": ["karım", "hanımım", "eşim", "zevcem"]
+    },
+    "en": {
+      "name": "Wife",
+      "title": "Dreaming of your wife",
+      "short": "Dreaming of your wife points to blessings at home, order in daily life and a shared life growing steadier.",
+      "meaning": [
+        "Traditional dream books see a wife as the good fortune of the household and a person's everyday affairs. A cheerful, well-looking wife is read as plenty at home, ease at work and family peace. If she offers you something, happy news is said to be on its way into the house.",
+        "For any dreamer this is about the place a spouse or partner holds in your life. A shared decision or the split of chores at home may be on your mind. Whatever you felt in the dream points to what you need, and saying it calmly usually helps."
+      ],
+      "variants": [
+        ["Arguing with your wife", "A small issue that has piled up will ease once it's talked about."],
+        ["Your wife leaving", "Read in reverse: a stronger bond, and a fear of loss finally said out loud."],
+        ["Your wife being pregnant", "Growth, a new project or a plan getting bigger."],
+        ["Your wife in a wedding dress", "A refreshed, happy phase in the relationship."]
+      ],
+      "good": "A good sign: plenty and harmony at home.",
+      "match": ["wife", "my wife", "missus"]
+    }
+  },
+  {
+    "id": "daughter",
+    "cat": "people",
+    "related": ["son", "baby-girl", "child", "mother"],
+    "tr": {
+      "name": "Kız evlat",
+      "title": "Rüyada kızını görmek",
+      "short": "Rüyada kızını görmek sevinç, evde neşe ve bir dileğinin gerçekleşmesi olarak yorumlanır.",
+      "meaning": [
+        "Eski tabirlerde kız evlat, bolluk ve ferahlık olarak görülür. Kızını mutlu ve sağlıklı görmek, evine bir sevinç gireceğine ve beklediğin bir haberin geleceğine yorulur. Kızınla birlikte gülmek ya da gezmek, rahat ve keyifli günler demektir.",
+        "Annesen rüyada çocuğunu görmek, gün içinde ona dair taşıdığın düşüncelerin devamıdır. Onun bir derdi, okulu ya da büyümesi aklındaysa rüya bunu işler. Kızın yoksa rüyadaki kız çocuk, senin içindeki yumuşak ve yaratıcı tarafı ya da büyüttüğün bir projeyi anlatabilir."
+      ],
+      "variants": [
+        ["Rüyada kızını ağlarken görmek", "Ağlayan bir kız evlat, onun bir sıkıntısının biteceğine yorulur. Onunla biraz baş başa vakit geçirmek iyi gelebilir."],
+        ["Rüyada kızını kaybetmek", "Çok korkutur ama tabirlerde ona dair kaygılarının yersiz çıkacağına işaret eder."],
+        ["Rüyada kızını gelin olarak görmek", "Kızını gelinlikle görmek, aile için yeni bir dönem ve sevinç olarak yorumlanır."],
+        ["Rüyada kızın yokken kız evlat görmek", "Olmayan bir kızı görmek, yeni bir başlangıç ya da yaratıcı bir işin doğması olarak tabir edilir."]
+      ],
+      "good": "Uğurlu sayılır. Kız evlat rüyası sevinç ve ferahlık demektir.",
+      "match": ["kızım", "kızımı", "kızımla", "kızımın", "kız evlat"]
+    },
+    "en": {
+      "name": "Daughter",
+      "title": "Dreaming of your daughter",
+      "short": "Dreaming of your daughter is read as joy, a cheerful home and a wish of yours coming true.",
+      "meaning": [
+        "Old dream books treat a daughter as blessings and relief. Seeing her happy and healthy suggests joy entering your home and news you've been waiting for. Laughing or going out with her points to easy, pleasant days.",
+        "If you're a mother, dreaming of your child usually carries on whatever you've been thinking about her during the day: school, a worry, how fast she's growing. If you don't have a daughter, the girl in your dream may stand for your own softer, creative side or a project you're nurturing."
+      ],
+      "variants": [
+        ["Your daughter crying", "Read as a worry of hers coming to an end. Some one-on-one time could do you both good."],
+        ["Losing your daughter", "Scary, but traditionally it means your worries about her will prove unfounded."],
+        ["Your daughter as a bride", "A new chapter and a happy time for the family."],
+        ["A daughter you don't have", "A fresh start or a creative project being born."]
+      ],
+      "good": "A good sign: joy and relief.",
+      "match": ["daughter", "my daughter", "daughters"]
+    }
+  },
+  {
+    "id": "son",
+    "cat": "people",
+    "related": ["daughter", "baby-boy", "child", "father"],
+    "tr": {
+      "name": "Erkek evlat",
+      "title": "Rüyada oğlunu görmek",
+      "short": "Rüyada oğlunu görmek güç, emeğinin karşılığını almak ve gurur duyacağın bir gelişme olarak yorumlanır.",
+      "meaning": [
+        "Rüya tabirlerinde oğul, emeğin meyvesi ve güç olarak yorumlanır. Oğlunu sağlıklı ve başarılı görmek, uğraştığın bir işin karşılığını alacağına, seni gururlandıracak bir haber geleceğine işaret sayılır. Oğlunla birlikte çalışmak, ortak bir işte bereket demektir.",
+        "Annesen oğlunla ilgili gün içindeki düşüncelerin rüyaya taşınabilir: sınavları, işi, arkadaşları. Rüyada nasıl göründüğüne dikkat et, çoğu zaman senin ona dair hissettiğini yansıtır. Oğlun yoksa rüya, büyüttüğün ve sahiplendiğin bir planı anlatıyor olabilir."
+      ],
+      "variants": [
+        ["Rüyada oğlunu küçük görmek", "Büyümüş oğlunu küçük görmek, eski güzel günlere özlem ve ona olan şefkatin olarak yorumlanır."],
+        ["Rüyada oğlunu kaybetmek", "Korkutucu olsa da tabirlerde tersine yorulur, onunla ilgili kaygıların hafifleyecek demektir."],
+        ["Rüyada oğlunu evlenirken görmek", "Oğlunun düğünü ailede genişleme, sevinç ve yeni bir dönem olarak tabir edilir."],
+        ["Rüyada oğlunun hasta olması", "Tersine yorulur, onun sağlığına ve senin ona gösterdiğin özene işaret eder."]
+      ],
+      "good": "İyiye yorulur. Oğul rüyası güç ve emeğin karşılığı demektir.",
+      "match": ["oğlum", "oğlumu", "oğlumla", "oğlumun", "erkek evlat"]
+    },
+    "en": {
+      "name": "Son",
+      "title": "Dreaming of your son",
+      "short": "Dreaming of your son points to strength, effort paying off and news that will make you proud.",
+      "meaning": [
+        "In dream readings a son stands for the fruit of your work and for strength. A healthy, successful son suggests your efforts will be rewarded and something will make you proud soon. Working alongside him means a shared venture doing well.",
+        "If you're a mother, your daytime thoughts about him, exams, work or friends, often carry over into the night. How he looked usually mirrors how you feel about him. If you don't have a son, the dream may be about a plan you're raising and feel protective of."
+      ],
+      "variants": [
+        ["Seeing your grown son as a child", "Nostalgia for earlier days and a wave of tenderness toward him."],
+        ["Losing your son", "Read in reverse: your worries about him will ease."],
+        ["Your son getting married", "The family growing, joy and a new chapter."],
+        ["Your son being ill", "Read in reverse: good health for him and a sign of how closely you look after him."]
+      ],
+      "good": "A good sign: strength and effort rewarded.",
+      "match": ["son", "my son", "sons"]
+    }
+  },
+  {
+    "id": "mother-in-law",
+    "cat": "people",
+    "related": ["father-in-law", "sister-in-law-gorumce", "husband", "mother"],
+    "tr": {
+      "name": "Kaynana",
+      "title": "Rüyada kaynananı görmek",
+      "short": "Rüyada kaynananı görmek aile içinde bir yumuşama, evde düzen ve beklemediğin bir yerden gelen destek olarak yorumlanır.",
+      "meaning": [
+        "Kaynana fıkralara konu olsa da rüya tabirlerinde çoğunlukla iyiye yorulur. Güler yüzlü bir kaynana, eşinin ailesiyle arandaki ilişkinin tatlılaşacağına ve evde huzura işaret sayılır. Kaynananın sana bir şey vermesi, aileden gelecek bir yardım ya da miras gibi bir kazanç demektir.",
+        "Kaynana rüyası çoğu zaman bir aile ziyaretinden, telefonda geçen bir konuşmadan sonra gelir. Aranızda söylenmemiş küçük bir kırgınlık varsa rüyada su yüzüne çıkabilir. Sınırlarını koruyup nazik kalmak, bu ilişkide genelde en iyi sonucu verir."
+      ],
+      "variants": [
+        ["Rüyada kaynananla kavga etmek", "Kavga tersine yorulur. Aranızdaki gerginliğin azalacağına ve bir konuda anlaşacağınıza işaret sayılır."],
+        ["Rüyada kaynananın evine gitmek", "Kaynananın evine gitmek, aile içinde bir davet ve bir araya gelme olarak yorumlanır."],
+        ["Rüyada kaynananın ağlaması", "Ağlayan kaynana, onun bir derdinin hafifleyeceğine ve sana yakınlaşacağına yorulur."],
+        ["Rüyada evli değilken kaynana görmek", "Bekar biri için kaynana, yeni bir çevreye ya da aileye dahil olmak olarak tabir edilir."]
+      ],
+      "good": "Çoğunlukla iyiye yorulur. Kaynana rüyası aile içinde yumuşama ve destek demektir.",
+      "match": ["kaynana", "kaynanam", "kayınvalide", "kayınvalidem"]
+    },
+    "en": {
+      "name": "Mother-in-law",
+      "title": "Dreaming of your mother-in-law",
+      "short": "Dreaming of your mother-in-law is usually read as family tension softening, order at home and support from an unexpected place.",
+      "meaning": [
+        "Mothers-in-law are the butt of plenty of jokes, but dream readings are mostly kind to them. A smiling mother-in-law suggests things with your partner's family are about to get sweeter and your home will be calm. If she gives you something, help or an inheritance-like gain is said to come through the family.",
+        "These dreams often follow a family visit or a phone call. A small unspoken grudge can surface at night. Keeping your boundaries while staying polite usually works best in this relationship."
+      ],
+      "variants": [
+        ["Arguing with your mother-in-law", "Read in reverse: tension easing and agreement on something."],
+        ["Visiting her house", "A family invitation and time spent together."],
+        ["Your mother-in-law crying", "Her worries easing and the two of you growing closer."],
+        ["A mother-in-law when you're single", "Joining a new circle or family."]
+      ],
+      "good": "Mostly a good sign: softer family ties and support.",
+      "match": ["mother-in-law", "mother in law"]
+    }
+  },
+  {
+    "id": "father-in-law",
+    "cat": "people",
+    "related": ["mother-in-law", "father", "husband", "boss"],
+    "tr": {
+      "name": "Kayınpeder",
+      "title": "Rüyada kayınpederini görmek",
+      "short": "Rüyada kayınpederini görmek işlerde destek, sağlam bir arka ve aile içinde saygı görmek olarak yorumlanır.",
+      "meaning": [
+        "Kayınpeder, rüya tabirlerinde eşinin ailesinden gelen güç olarak görülür. Onu sağlıklı ve güler yüzlü görmek, maddi işlerinde bir rahatlamaya ve aile içinde sözünün dinleneceğine yorulur. Kayınpederinle sofrada oturmak bereket ve huzur demektir.",
+        "Bu rüya bazen yeni bir ailenin parçası olmaya alışma sürecini yansıtır. Onların gözünde nasıl göründüğünü düşünüyor olabilirsin. Kendin olarak kalmak, uzun vadede herkesin en çok saygı duyduğu şeydir."
+      ],
+      "variants": [
+        ["Rüyada kayınpederinle konuşmak", "Kayınpederinle konuşmak, iş ya da evle ilgili akıllıca bir tavsiye alacağına işaret sayılır."],
+        ["Rüyada kayınpederinin kızması", "Kızgın bir kayınpeder, aile içinde bir konuda dikkatli konuşman gerektiğini anlatır."],
+        ["Rüyada ölmüş kayınpederini görmek", "Vefat etmiş kayınpederini huzurlu görmek, ailenin bir arada kalacağına ve bereketine yorulur."],
+        ["Rüyada kayınpederinin hediye vermesi", "Ondan hediye almak, eşinin ailesinden gelecek bir destek ya da kazanç olarak tabir edilir."]
+      ],
+      "good": "İyiye yorulur. Kayınpeder rüyası destek ve saygı demektir.",
+      "match": ["kayınpeder", "kayınpederim", "kayınbaba", "kayınbabam"]
+    },
+    "en": {
+      "name": "Father-in-law",
+      "title": "Dreaming of your father-in-law",
+      "short": "Dreaming of your father-in-law points to support with practical matters, solid backing and being respected in the family.",
+      "meaning": [
+        "Dream readings see a father-in-law as strength coming from your partner's family. Seeing him healthy and friendly is read as money matters easing and your word carrying weight in the family. Sitting at a table with him means plenty and peace.",
+        "Sometimes this dream reflects getting used to being part of a new family. You might be wondering how you come across to them. Staying yourself is what people end up respecting most."
+      ],
+      "variants": [
+        ["Talking with your father-in-law", "Sensible advice about work or home."],
+        ["Your father-in-law being angry", "Choose your words carefully in a family matter."],
+        ["Your late father-in-law", "A calm father-in-law means the family stays together and does well."],
+        ["Your father-in-law giving you a gift", "Support or a gain through your partner's family."]
+      ],
+      "good": "A good sign: support and respect.",
+      "match": ["father-in-law", "father in law"]
+    }
+  }
+]

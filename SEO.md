@@ -156,11 +156,22 @@ Run before every release:
 
 ```bash
 node scripts/build-content-pages.mjs
+node scripts/data/validate-dreams.mjs
+node scripts/build-dreams.mjs
+node scripts/build-zodiac.mjs
 node scripts/build-sitemap.mjs
 node scripts/seo-smoke-test.mjs
 ```
 
 Only update `lastmod` when the corresponding public content changed materially. Do not change every timestamp solely because a build ran.
+
+## Dreams and zodiac
+
+The two homepages link to the localized dictionary, interpreter, zodiac profiles and compatibility picker. Each symbol has a single page per language with its scene variations on that page. Search and calculations use local assets. Use Node 22 for the build and SEO checks. After editing a figure or the discovery cards, also run the existing homepage build with the site's support address.
+
+For acquisition reporting, group the existing landing views and store clicks by language, tool path and platform. Compare clicks per landing visit for dream articles, the interpreter, sign profiles and compatibility results. Measure confirmed installs separately in the store consoles.
+
+The [App Store listing](https://apps.apple.com/tr/app/chaput/id6777180189) describes the profile tree and women-led community. The [Google Play listing](https://play.google.com/store/apps/details?id=com.goktigin.chaput) opens with shared discussions. For a store listing experiment, pair a profile-tree screenshot showing a short question on a branch with “Bir arkadaşının ağacına ilk satırı sen bırak” / “Leave the first line on a friend’s tree”. Compare store visits that lead to first-time downloads within the same locale and platform.
 
 ## Measurement
 

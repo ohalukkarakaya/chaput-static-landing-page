@@ -1,0 +1,1579 @@
+[
+  {
+    "id": "picking-flowers",
+    "cat": "food",
+    "related": [
+      "flowers",
+      "flower-bouquet",
+      "garden"
+    ],
+    "tr": {
+      "name": "Çiçek toplamak",
+      "title": "Rüyada çiçek toplamak",
+      "short": "Rüyada çiçek toplamak güzel fırsatları değerlendirmek, mutlu anlar biriktirmek ve emeğin tatlı karşılığı olarak yorumlanır.",
+      "meaning": [
+        "Çiçek toplamak, tabirlerde hayatın sana sunduğu güzellikleri fark edip toplamaya yorulur. Kırda ya da bahçede çiçek topladığını görmek, yakında birden fazla sevindirici gelişme yaşayacağın, güzel anları bir araya getireceğin şeklinde okunur. Kucağının çiçekle dolması bolluğa ve neşeye işaret eder.",
+        "Topladığın çiçekleri kime götürdüğün bu rüyada önemlidir. Bir sevdiğine götürüyorsan ona duyduğun yakınlığı, kendine saklıyorsan kendine özen gösterme isteğini anlatır. Son günlerde küçük güzellikleri kaçırdığını hissediyorsan, gözünü açıp onları toplamanın zamanı gelmiş."
+      ],
+      "variants": [
+        [
+          "Rüyada kırda çiçek toplamak",
+          "Kırda çiçek toplamak, özgür ve kaygısız hissedeceğin günlere yorulur."
+        ],
+        [
+          "Rüyada bahçeden çiçek koparmak",
+          "Bahçeden çiçek koparmak, emek verdiğin bir şeyin güzel sonucunu alacağın şeklinde okunur."
+        ],
+        [
+          "Rüyada topladığın çiçekleri birine vermek",
+          "Topladığın çiçekleri birine vermek, ona duyduğun sevgiyi göstereceğin anlamına gelir."
+        ],
+        [
+          "Rüyada çiçek toplarken dikene batmak",
+          "Çiçek toplarken dikene batmak, güzel bir şeyin küçük bir zahmetle geleceğini anlatır."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Mutlu anlar ve değerlendirilen fırsatlar demektir.",
+      "match": [
+        "çiçek toplamak",
+        "çiçek topladım",
+        "çiçek topluyordum",
+        "çiçek koparmak",
+        "çiçek kopardım"
+      ]
+    },
+    "en": {
+      "name": "Picking flowers",
+      "title": "Dreaming of picking flowers",
+      "short": "Dreaming of picking flowers is read as making the most of good chances, collecting happy moments and a sweet reward.",
+      "meaning": [
+        "Picking flowers is linked to noticing the good things life offers and gathering them up. Picking flowers in a meadow or garden suggests several happy developments soon, and good moments coming together. Arms full of flowers point to plenty and cheer.",
+        "Who you were picking them for matters. If they were for someone you love, the dream reflects your closeness to them; if they were for you, a wish to look after yourself. If you feel you have been missing small joys lately, it is time to notice and gather them."
+      ],
+      "variants": [
+        [
+          "Picking wildflowers",
+          "Picking wildflowers points to free, carefree days."
+        ],
+        [
+          "Picking flowers from a garden",
+          "Picking from a garden means getting a lovely result from something you tended."
+        ],
+        [
+          "Giving picked flowers to someone",
+          "Giving someone the flowers you picked means showing them your love."
+        ],
+        [
+          "Pricked while picking flowers",
+          "A prick while picking means something nice comes with a small effort."
+        ]
+      ],
+      "good": "A very good sign of happy moments and chances well used.",
+      "match": [
+        "picking flowers",
+        "picked flowers",
+        "pick flowers",
+        "gathering flowers"
+      ]
+    }
+  },
+  {
+    "id": "garden",
+    "cat": "food",
+    "related": [
+      "flowers",
+      "vegetable-garden",
+      "tree",
+      "fruit-tree"
+    ],
+    "tr": {
+      "name": "Bahçe",
+      "title": "Rüyada bahçe görmek",
+      "short": "Rüyada bahçe görmek huzur, emekle büyüyen güzellikler ve kendine ait güvenli bir alan olarak yorumlanır.",
+      "meaning": [
+        "Bahçe, tabirlerde insanın kendi hayatına, emek verip büyüttüğü şeylere yorulur. Yeşil, bakımlı ve çiçekli bir bahçe görmek, işlerinin yolunda gideceğine, evinde huzur ve bolluk olacağına işaret eder. Meyve ağaçlarıyla dolu bir bahçe, uzun süredir verdiğin emeğin karşılığını toplayacağın bir dönem sayılır.",
+        "Rüyandaki bahçenin hali, şu sıralar kendini nasıl hissettiğini anlatabilir. Bakımsız bir bahçe kötü bir işaret değildir, sadece kendine ve sevdiğin şeylere biraz zaman ayırman gerektiğini söyler. Bahçede çalışmak ise hayatını kendi ellerinle güzelleştireceğin bir dönemi anlatır."
+      ],
+      "variants": [
+        [
+          "Rüyada çiçekli bahçe görmek",
+          "Çiçeklerle dolu bir bahçe, neşeli ve huzurlu günlere yorulur."
+        ],
+        [
+          "Rüyada bakımsız bahçe görmek",
+          "Bakımsız bahçe, ihmal ettiğin bir konuyu hatırlatır. Biraz ilgiyle hemen toparlanır."
+        ],
+        [
+          "Rüyada bahçede çalışmak",
+          "Bahçe işleriyle uğraşmak, hayatını kendi emeğinle düzene sokacağın şeklinde okunur."
+        ],
+        [
+          "Rüyada başkasının bahçesine girmek",
+          "Başka birinin bahçesinde dolaşmak, yeni insanlar ve yeni bakış açılarıyla tanışacağına işaret eder."
+        ],
+        [
+          "Rüyada bahçe kapısı görmek",
+          "Bahçe kapısı, önüne açılacak yeni bir fırsata ya da yeni bir döneme işaret eder."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Bahçe, huzur ve emekle büyüyen güzellikler demektir.",
+      "match": [
+        "bahçe",
+        "bahçesi",
+        "bahçeler",
+        "bahçede",
+        "çiçek bahçesi",
+        "bahçıvan"
+      ]
+    },
+    "en": {
+      "name": "Garden",
+      "title": "Dreaming of a garden",
+      "short": "Dreaming of a garden is read as peace, beautiful things you grow through effort and a safe space of your own.",
+      "meaning": [
+        "In dream books a garden stands for your own life and the things you nurture. A green, well-kept garden full of flowers points to things going well and a peaceful home with enough of everything. A garden full of fruit trees suggests a time when long effort is finally rewarded.",
+        "The state of the garden can reflect how you feel right now. An overgrown garden is not a bad sign; it just says you need to give yourself and the things you love a bit of time. Working in a garden means you will make your life lovelier with your own hands."
+      ],
+      "variants": [
+        [
+          "A garden full of flowers",
+          "A flowering garden points to cheerful, calm days."
+        ],
+        [
+          "An overgrown garden",
+          "An untended garden points to something neglected. A little care fixes it quickly."
+        ],
+        [
+          "Gardening",
+          "Gardening means putting your life in order through your own effort."
+        ],
+        [
+          "Someone else's garden",
+          "Wandering in someone else's garden means meeting new people and new ideas."
+        ],
+        [
+          "A garden gate",
+          "A garden gate points to a new opening or a new chapter."
+        ]
+      ],
+      "good": "A very good sign of peace and growth.",
+      "match": [
+        "garden",
+        "gardens",
+        "gardening",
+        "backyard",
+        "gardener"
+      ]
+    }
+  },
+  {
+    "id": "tree",
+    "cat": "food",
+    "related": [
+      "big-old-tree",
+      "fruit-tree",
+      "wish-tree",
+      "leaves"
+    ],
+    "tr": {
+      "name": "Ağaç",
+      "title": "Rüyada ağaç görmek",
+      "short": "Rüyada ağaç görmek sağlam kökler, büyüme ve uzun ömürlü bir huzur olarak yorumlanır.",
+      "meaning": [
+        "Ağaç, tabirlerde insanın kendisine, ailesine ve hayatına yorulur. Kökleri toprağa sağlam tutunmuş, dalları gökyüzüne uzanan yeşil bir ağaç görmek, güçlü bir duruşa, büyümeye ve uzun soluklu bir huzura işaret eder. Yaprakları gür bir ağaç, çevrende seni seven ve destekleyen pek çok insan olduğunu anlatır.",
+        "Rüyandaki ağacın hali, kendini nasıl hissettiğine dair bir ipucu verebilir. Yeşil ve canlıysa güçlü bir dönemdesin. Çıplak ya da kuru bir ağaç ise kışın ardından gelecek baharı bekleyen bir dinlenme zamanını anlatır. Bir ağacın altında oturmak, gölgesinde huzur bulacağın birinin ya da bir yerin varlığına işaret eder."
+      ],
+      "variants": [
+        [
+          "Rüyada ağaca çıkmak",
+          "Ağaca tırmanmak, bir hedefe adım adım yükseleceğin ve başaracağın şeklinde yorumlanır."
+        ],
+        [
+          "Rüyada yeşil ağaç görmek",
+          "Yemyeşil bir ağaç, sağlık, büyüme ve güçlü bir dönem olarak okunur."
+        ],
+        [
+          "Rüyada kuru ağaç görmek",
+          "Kuru ağaç, dinlenmeye ihtiyaç duyduğun bir dönemi anlatır. Her kışın ardından bahar gelir."
+        ],
+        [
+          "Rüyada ağaç dikmek",
+          "Ağaç dikmek, geleceğe dönük güzel ve kalıcı bir adım atacağına işaret eder."
+        ],
+        [
+          "Rüyada ağacın gölgesinde oturmak",
+          "Ağaç gölgesinde dinlenmek, sana güven veren biri ya da bir yer olduğunu anlatır."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Ağaç, sağlam kökler, büyüme ve huzur demektir.",
+      "match": [
+        "ağaç",
+        "ağacı",
+        "ağaçlar",
+        "ağaca",
+        "ağaçta",
+        "orman ağacı",
+        "ağaç dikmek"
+      ]
+    },
+    "en": {
+      "name": "Tree",
+      "title": "Dreaming of trees",
+      "short": "Dreaming of a tree is read as strong roots, growth and long-lasting peace.",
+      "meaning": [
+        "In dream books a tree stands for you, your family and your life. A green tree with firm roots and branches reaching up points to a strong stance, growth and lasting calm. A tree with thick leaves suggests many people around you who love and support you.",
+        "The tree's condition can hint at how you feel. Green and lively means you are in a strong phase. A bare or dry tree suggests a resting time, like winter waiting for spring. Sitting under a tree points to a person or place whose shade gives you peace."
+      ],
+      "variants": [
+        [
+          "Climbing a tree",
+          "Climbing a tree means rising towards a goal step by step and getting there."
+        ],
+        [
+          "A green tree",
+          "A lush green tree points to health, growth and a strong period."
+        ],
+        [
+          "A dead tree",
+          "A dry tree points to a time for rest. Spring always comes after winter."
+        ],
+        [
+          "Planting a tree",
+          "Planting a tree means taking a lasting step for your future."
+        ],
+        [
+          "Sitting in a tree's shade",
+          "Resting in the shade means there is someone or somewhere that makes you feel safe."
+        ]
+      ],
+      "good": "A very good sign of strong roots, growth and peace.",
+      "match": [
+        "tree",
+        "trees",
+        "climbing a tree",
+        "planting a tree",
+        "tree trunk"
+      ]
+    }
+  },
+  {
+    "id": "big-old-tree",
+    "cat": "food",
+    "related": [
+      "tree",
+      "olive-tree",
+      "wish-tree"
+    ],
+    "tr": {
+      "name": "Ulu ağaç",
+      "title": "Rüyada büyük ağaç görmek",
+      "short": "Rüyada büyük ve yaşlı bir ağaç görmek aile büyüklerinin desteği, köklü bağlar ve sarsılmaz bir güven olarak yorumlanır.",
+      "meaning": [
+        "Köy meydanındaki çınarlar, avlulardaki koca dutlar ve yüzyıllık meşeler Anadolu'da hep bir buluşma yeri, bir gölge ve bir güven olmuştur. Tabirlerde ulu bir ağaç görmek, aile büyüklerinin desteğine, köklü dostluklara ve sana güç veren bir geçmişe yorulur. Gövdesi kalın, dalları geniş bir ağaç uzun ömür ve sağlamlık sayılır.",
+        "Kendini yalnız ya da savrulmuş hissediyorsan bu rüya, arkanda seni tutan köklerin olduğunu hatırlatıyor olabilir. Bir büyüğünü aramak, eski bir dostla görüşmek ya da memleketine gitmek iyi gelecek. Ulu ağacın gölgesinde oturmak, sakin bir bilgeliğe ve doğru bir karara işaret eder."
+      ],
+      "variants": [
+        [
+          "Rüyada çınar ağacı görmek",
+          "Çınar ağacı, uzun ömre, sağlamlığa ve topluluk içinde saygın bir yere yorulur."
+        ],
+        [
+          "Rüyada büyük ağacın köklerini görmek",
+          "Toprağın üstüne çıkmış kalın kökler, ailene ve geçmişine dair güçlü bir bağı anlatır."
+        ],
+        [
+          "Rüyada yaşlı ağaca sarılmak",
+          "Ulu bir ağaca sarılmak, güvende hissetme isteğine ve sana destek olacak bir büyüğe işaret eder."
+        ],
+        [
+          "Rüyada ağaç kovuğu görmek",
+          "Ağaç kovuğu, saklı bir sırrı ya da korunaklı bir sığınağı simgeler."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Ulu ağaç, köklü bağlar, destek ve uzun ömür demektir.",
+      "match": [
+        "ulu ağaç",
+        "büyük ağaç",
+        "yaşlı ağaç",
+        "koca ağaç",
+        "çınar",
+        "meşe",
+        "kök",
+        "kökler"
+      ]
+    },
+    "en": {
+      "name": "Big old tree",
+      "title": "Dreaming of a big old tree",
+      "short": "Dreaming of a huge old tree is read as support from your elders, deep roots and trust that does not waver.",
+      "meaning": [
+        "In Anatolia the great plane tree in the village square, the giant mulberry in the courtyard and the centuries-old oak have always been meeting places, shade and shelter. Dream books link a big old tree to the support of older relatives, long friendships and a past that gives you strength. A thick trunk and wide branches mean long life and stability.",
+        "If you have been feeling alone or unmoored, this dream may remind you that you have roots holding you. Calling an older relative, meeting an old friend or visiting your hometown would help. Sitting in the shade of a great tree points to calm wisdom and a good decision."
+      ],
+      "variants": [
+        [
+          "A plane tree",
+          "A great plane tree points to long life, strength and a respected place among people."
+        ],
+        [
+          "Huge roots",
+          "Thick roots above the ground point to a strong bond with your family and past."
+        ],
+        [
+          "Hugging an old tree",
+          "Hugging a big old tree reflects a wish to feel safe and an elder who will support you."
+        ],
+        [
+          "A hollow in a tree",
+          "A hollow in an old trunk stands for a kept secret or a cosy hiding place."
+        ]
+      ],
+      "good": "A very good sign of deep roots, support and long life.",
+      "match": [
+        "old tree",
+        "big tree",
+        "huge tree",
+        "ancient tree",
+        "oak",
+        "plane tree",
+        "roots"
+      ]
+    }
+  },
+  {
+    "id": "cutting-a-tree",
+    "cat": "food",
+    "related": [
+      "tree",
+      "big-old-tree",
+      "leaves"
+    ],
+    "tr": {
+      "name": "Ağaç kesmek",
+      "title": "Rüyada ağaç kesmek",
+      "short": "Rüyada ağaç kesmek bir dönemi kapatıp yer açmak, alışkanlıkları budamak ve yeni bir başlangıca hazırlanmak olarak yorumlanır.",
+      "meaning": [
+        "Ağaç kesmek ilk bakışta üzücü görünse de tabirlerde çoğu zaman bir dönemi kapatmaya ve yeniye yer açmaya yorulur. Kuru ya da yolu kapatan bir ağacı kesmek, seni yoran bir alışkanlıktan ya da ilişkiden kurtulacağın şeklinde okunur. Dal budamak ise hayatını sadeleştirip daha verimli hale getireceğin anlamına gelir.",
+        "Sağlıklı bir ağacı kestiğini gördüysen ve bu seni üzdüyse, bir kararı aceleyle almamak gerektiğini, köklü bir şeyi bırakmadan önce iyice düşünmen gerektiğini anlatıyor olabilir. Kesilen ağaçtan çıkan odun, geçmişteki deneyimlerinin seni ısıtacağına, bir işe yarayacağına işaret eder."
+      ],
+      "variants": [
+        [
+          "Rüyada kuru ağaç kesmek",
+          "Kuru ağacı kesmek, işine yaramayan bir şeyi bırakıp rahatlayacağın diye yorumlanır."
+        ],
+        [
+          "Rüyada dal budamak",
+          "Dal budamak, hayatını sadeleştirip daha güçlü büyüyeceğin bir dönemi anlatır."
+        ],
+        [
+          "Rüyada kesilmiş ağaç kütüğü görmek",
+          "Kütükten filiz çıkması, bittiğini sandığın bir şeyin yeniden canlanacağına işaret eder."
+        ],
+        [
+          "Rüyada ağacın devrilmesi",
+          "Ağacın kendiliğinden devrilmesi, bir değişikliğin kendi kendine gerçekleşeceği şeklinde okunur. Sonrasında ortalık ferahlar."
+        ]
+      ],
+      "good": "Karışık ama çoğunlukla iyiye yorulur. Eskiyi bırakıp yeniye yer açmayı anlatır.",
+      "match": [
+        "ağaç kesmek",
+        "ağaç kestim",
+        "ağaç kesiyordum",
+        "dal budamak",
+        "kütük",
+        "balta",
+        "ağaç devrilmesi"
+      ]
+    },
+    "en": {
+      "name": "Cutting a tree",
+      "title": "Dreaming of cutting down a tree",
+      "short": "Dreaming of cutting down a tree is read as closing a chapter, pruning old habits and making room for something new.",
+      "meaning": [
+        "Cutting a tree may look sad at first, but dream books often read it as closing one period and clearing space for the next. Cutting a dead tree or one blocking the path suggests freeing yourself from a habit or situation that wears you out. Pruning branches means simplifying life and becoming more productive.",
+        "If you cut down a healthy tree and it upset you, the dream may advise against a rushed decision: think carefully before letting go of something deep-rooted. The firewood from a felled tree suggests your past experiences will keep you warm and prove useful."
+      ],
+      "variants": [
+        [
+          "Cutting a dead tree",
+          "Cutting down a dry tree means letting go of something useless and feeling relieved."
+        ],
+        [
+          "Pruning branches",
+          "Pruning means simplifying your life so you can grow stronger."
+        ],
+        [
+          "A tree stump",
+          "A stump sprouting new shoots means something you thought was over will come back to life."
+        ],
+        [
+          "A tree falling down",
+          "A tree falling on its own means a change will happen by itself, and things will feel more open afterwards."
+        ]
+      ],
+      "good": "Mixed but mostly positive. It is about letting go of the old to make room for the new.",
+      "match": [
+        "cutting a tree",
+        "cut down a tree",
+        "chopping a tree",
+        "pruning",
+        "stump",
+        "axe",
+        "fallen tree"
+      ]
+    }
+  },
+  {
+    "id": "fruit-tree",
+    "cat": "food",
+    "related": [
+      "tree",
+      "apple",
+      "harvest",
+      "garden"
+    ],
+    "tr": {
+      "name": "Meyve ağacı",
+      "title": "Rüyada meyve ağacı görmek",
+      "short": "Rüyada meyve ağacı görmek emeğin karşılığı, aile içinde bolluk ve olgunlaşan fırsatlar olarak yorumlanır.",
+      "meaning": [
+        "Meyve ağacı, tabirlerde emeğin ve sabrın en güzel karşılığı sayılır. Dalları meyveyle eğilmiş bir ağaç görmek, uzun süredir uğraştığın bir işin bol bir sonuç vereceğine ve evinde bolluk olacağına yorulur. Çiçek açmış bir meyve ağacı ise henüz başında olduğun ama umut vadeden bir döneme işaret eder.",
+        "Hangi meyvenin ağacını gördüğün yorumu inceltir: elma dilek, nar bolluk, kiraz çabuk gelen sevinç olarak okunur. Bu rüya ayrıca ailenle ve sevdiklerinle aranızdaki bağın meyve verdiğini, birlikte kurduğunuz şeylerin büyüdüğünü de anlatabilir."
+      ],
+      "variants": [
+        [
+          "Rüyada meyve dolu ağaç görmek",
+          "Meyveyle dolu bir ağaç, emeğinin bol karşılığını alacağın bir döneme yorulur."
+        ],
+        [
+          "Rüyada çiçek açmış meyve ağacı görmek",
+          "Çiçekli meyve ağacı, umut veren yeni bir başlangıca işaret eder."
+        ],
+        [
+          "Rüyada ağaçtan meyve koparmak",
+          "Dalından meyve koparmak, fırsatı tam zamanında yakalayacağın şeklinde okunur."
+        ],
+        [
+          "Rüyada meyve vermeyen ağaç görmek",
+          "Meyve vermeyen ağaç, biraz daha sabır ve ilgi isteyen bir konuyu anlatır."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Meyve ağacı, emeğin karşılığı ve bolluk demektir.",
+      "match": [
+        "meyve ağacı",
+        "meyve ağaçları",
+        "meyveli ağaç",
+        "meyve bahçesi",
+        "meyve",
+        "meyveler"
+      ]
+    },
+    "en": {
+      "name": "Fruit tree",
+      "title": "Dreaming of a fruit tree",
+      "short": "Dreaming of a fruit tree is read as effort rewarded, plenty in the family and opportunities ripening.",
+      "meaning": [
+        "A fruit tree is the finest reward of effort and patience in dream books. Branches bending under the weight of fruit suggest long work producing a generous result and plenty at home. A fruit tree in blossom points to a period that has only just begun but looks promising.",
+        "The kind of fruit shades the meaning: apple for wishes, pomegranate for plenty, cherry for quick joy. The dream can also say that your bond with family and loved ones is bearing fruit, and what you have built together is growing."
+      ],
+      "variants": [
+        [
+          "A tree full of fruit",
+          "A heavily laden tree means a generous return on your effort."
+        ],
+        [
+          "A fruit tree in blossom",
+          "A blossoming fruit tree points to a hopeful new start."
+        ],
+        [
+          "Picking fruit from a tree",
+          "Picking fruit means catching an opportunity at the right moment."
+        ],
+        [
+          "A fruit tree with no fruit",
+          "A bare fruit tree points to something that needs more patience and care."
+        ]
+      ],
+      "good": "A very good sign of rewarded effort and plenty.",
+      "match": [
+        "fruit tree",
+        "fruit trees",
+        "orchard",
+        "fruit"
+      ]
+    }
+  },
+  {
+    "id": "wish-tree",
+    "cat": "food",
+    "related": [
+      "big-old-tree",
+      "tree",
+      "seeds"
+    ],
+    "tr": {
+      "name": "Dilek ağacı",
+      "title": "Rüyada dilek ağacı görmek",
+      "short": "Rüyada dilek ağacına çaput bağlamak, içinden geçen bir dileğin kabul göreceği ve umudunu taze tuttuğun şeklinde yorumlanır.",
+      "meaning": [
+        "Anadolu'da insanlar yüzyıllardır yaşlı bir ağacın dalına bir bez parçası, yani çaput bağlayıp dilek tutar. Rengarenk çaputlarla süslenmiş bir dilek ağacı, tabirlerde en umut verici rüyalardan biri sayılır. Rüyada böyle bir ağaç görmek, içinden geçen bir dileğin yerine gelmeye yaklaştığına ve hayatında sevindirici bir dönemin başlayacağına yorulur.",
+        "Bu rüya çoğu zaman bir şeyi gerçekten istediğin, ama belki yüksek sesle söylemediğin dönemlerde görülür. Dalda sallanan her çaput birinin umudunu taşır. Senin çaputun da orada, rüzgarla birlikte sabırla bekliyor. Dileğine bir adım yaklaşmak için bugün küçük bir şey yapmak, belki bir telefon ya da bir başvuru, iyi gelecek."
+      ],
+      "variants": [
+        [
+          "Rüyada dilek ağacına çaput bağlamak",
+          "Kendi elinle çaput bağlamak, bir dileğini netleştirdiğine ve onun için harekete geçeceğine işaret eder. Çok güzel bir rüyadır."
+        ],
+        [
+          "Rüyada çaputlarla dolu bir ağaç görmek",
+          "Yüzlerce çaputla süslü bir ağaç, çevrende seninle aynı umudu paylaşan pek çok insan olduğunu anlatır."
+        ],
+        [
+          "Rüyada birinin senin için çaput bağlaması",
+          "Birinin senin için dilek tutup çaput bağlaması, o kişinin seni içtenlikle sevdiğine ve iyiliğini istediğine yorulur."
+        ],
+        [
+          "Rüyada rüzgarda uçuşan çaputlar görmek",
+          "Rüzgarda dalgalanan çaputlar, dileklerinin yola çıktığına ve hareketlenen bir döneme işaret eder."
+        ],
+        [
+          "Rüyada dilek ağacının çiçek açması",
+          "Çaputlarla süslü ağacın çiçek açması, dileğinin beklediğinden de güzel bir şekilde gerçekleşeceği şeklinde okunur."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Dilek ağacı, umut, kabul olan dilekler ve sevgi demektir.",
+      "match": [
+        "dilek ağacı",
+        "çaput",
+        "çaputu",
+        "çaputlar",
+        "çaput bağlamak",
+        "bez bağlamak",
+        "dilek tutmak",
+        "dilek tuttum"
+      ]
+    },
+    "en": {
+      "name": "Wish tree",
+      "title": "Dreaming of a wish tree",
+      "short": "Dreaming of tying a cloth strip to a wish tree is read as a heartfelt wish moving closer and a hope you are keeping alive.",
+      "meaning": [
+        "For centuries people in Anatolia have tied a small strip of cloth, called a çaput, to the branch of an old tree and made a wish. A tree covered in colourful çaputs is one of the most hopeful images a dream can hold. Seeing one suggests a wish you carry is getting closer and a happy chapter is about to begin.",
+        "This dream often comes when you truly want something but have not said it out loud. Every strip on the branch carries someone's hope, and yours is there too, waiting patiently in the wind. Doing one small thing today towards that wish, a call or an application, would feel good."
+      ],
+      "variants": [
+        [
+          "Tying a strip of cloth to a wish tree",
+          "Tying your own çaput means you have made your wish clear and will act on it. A lovely dream."
+        ],
+        [
+          "A tree covered in cloth strips",
+          "A tree full of çaputs shows many people around you share your hope."
+        ],
+        [
+          "Someone tying a wish for you",
+          "Someone tying a çaput for you means they love you sincerely and want good things for you."
+        ],
+        [
+          "Strips fluttering in the wind",
+          "Cloth strips dancing in the wind mean your wishes are on their way and things are starting to move."
+        ],
+        [
+          "A wish tree in bloom",
+          "A wish tree bursting into blossom means your wish may come true even better than you hoped."
+        ]
+      ],
+      "good": "A very good sign of hope, wishes coming true and love.",
+      "match": [
+        "wish tree",
+        "wishing tree",
+        "making a wish",
+        "tying a ribbon",
+        "cloth strip",
+        "ribbons on a tree",
+        "chaput"
+      ]
+    }
+  },
+  {
+    "id": "leaves",
+    "cat": "food",
+    "related": [
+      "tree",
+      "falling-leaves",
+      "grass"
+    ],
+    "tr": {
+      "name": "Yaprak",
+      "title": "Rüyada yaprak görmek",
+      "short": "Rüyada yeşil yaprak görmek tazelik, umut ve hayatında filizlenen yeni şeyler olarak yorumlanır.",
+      "meaning": [
+        "Yaprak, ağacın nefesi ve canlılığıdır. Tabirlerde taze yeşil yapraklar görmek, sağlığa, umuda ve yeni filizlenen fırsatlara yorulur. Gür yapraklı dallar, çevrendeki insanların çokluğuna ve sana destek olacak bir topluluğa işaret eder. Rüzgarda hışırdayan yapraklar ise kulağına gelecek güzel bir haber olarak okunur.",
+        "Kendini yenilenmiş ve hafiflemiş hissettiğin bir dönemdeysen yaprak bunu yansıtıyor olabilir. Bir yaprağı elinde tutup incelemek, ayrıntılara dikkat ettiğin ve küçük şeylerde güzellik bulduğun bir dönemi anlatır. Bir kitabın arasında saklanmış kuru yaprak ise tatlı bir anıya duyulan özlemdir."
+      ],
+      "variants": [
+        [
+          "Rüyada yeşil yaprak görmek",
+          "Taze yeşil yapraklar, sağlık ve yeni başlangıçlar olarak yorumlanır."
+        ],
+        [
+          "Rüyada yaprak hışırtısı duymak",
+          "Yaprak hışırtısı, yakında duyacağın güzel bir söze ya da habere işaret eder."
+        ],
+        [
+          "Rüyada kitap arasında kuru yaprak bulmak",
+          "Kitap arasındaki kuru yaprak, tatlı bir anıyı ve geçmişe duyulan sevgiyi anlatır."
+        ],
+        [
+          "Rüyada dolma yaprağı sarmak",
+          "Asma yaprağı sarmak, sabırla ve özenle yaptığın bir işin takdir göreceği şeklinde okunur."
+        ]
+      ],
+      "good": "İyiye yorulur. Yeşil yaprak, tazelik ve umut demektir.",
+      "match": [
+        "yaprak",
+        "yaprağı",
+        "yapraklar",
+        "yeşil yaprak",
+        "asma yaprağı",
+        "yaprak sarma"
+      ]
+    },
+    "en": {
+      "name": "Leaves",
+      "title": "Dreaming of leaves",
+      "short": "Dreaming of green leaves is read as freshness, hope and new things sprouting in your life.",
+      "meaning": [
+        "Leaves are a tree's breath and life. Fresh green leaves are linked to health, hope and new chances sprouting. Branches thick with leaves point to many people around you and a community that will back you up. Leaves rustling in the wind are read as good news about to reach your ears.",
+        "If you feel refreshed and lighter lately, leaves may reflect that. Holding a single leaf and studying it suggests a period when you notice details and find beauty in small things. A dried leaf pressed in a book is a fond longing for a sweet memory."
+      ],
+      "variants": [
+        [
+          "Green leaves",
+          "Fresh green leaves point to health and new beginnings."
+        ],
+        [
+          "Rustling leaves",
+          "The sound of rustling leaves suggests kind words or news coming soon."
+        ],
+        [
+          "A pressed leaf in a book",
+          "A dried leaf in a book points to a sweet memory you treasure."
+        ],
+        [
+          "Rolling vine leaves",
+          "Rolling stuffed vine leaves, a patient Turkish kitchen task, means careful work that will be appreciated."
+        ]
+      ],
+      "good": "A good sign of freshness and hope.",
+      "match": [
+        "leaf",
+        "leaves",
+        "green leaves",
+        "vine leaves",
+        "foliage"
+      ]
+    }
+  },
+  {
+    "id": "falling-leaves",
+    "cat": "food",
+    "related": [
+      "leaves",
+      "tree",
+      "chestnut"
+    ],
+    "tr": {
+      "name": "Dökülen yapraklar",
+      "title": "Rüyada yaprak dökümü görmek",
+      "short": "Rüyada dökülen yapraklar görmek bir dönemin sakince kapanması, yük atmak ve yeni bir mevsime hazırlanmak olarak yorumlanır.",
+      "meaning": [
+        "Sonbaharda yaprak dökmek, ağacın kışa hazırlanmasının ve dinlenmesinin bir parçasıdır. Tabirlerde de dökülen yapraklar, bir dönemin doğal şekilde kapanmasına ve seni yoran şeylerden kurtulmaya yorulur. Sarı, turuncu ve kırmızı yapraklarla kaplı bir yol, olgun ve sakin bir döneme işaret eder.",
+        "Bu rüya hüzünlü görünebilir ama aslı umut doludur: yaprağını döken ağaç baharda yeniden yeşerir. Hayatında bir şeyleri geride bırakıyorsan bu rüya bunun sağlıklı bir değişim olduğunu anlatır. Yaprakların üstünde yürümek ise geçmişi hafiflikle anıp yoluna devam ettiğini gösterir."
+      ],
+      "variants": [
+        [
+          "Rüyada sarı yapraklar görmek",
+          "Sarı yapraklar, olgunluğa ve geçmişe sakin bir bakışa yorulur."
+        ],
+        [
+          "Rüyada yaprakların üstünde yürümek",
+          "Hışırdayan yaprakların üstünde yürümek, geride bıraktığın şeylerden hafiflediğine işaret eder."
+        ],
+        [
+          "Rüyada yaprak süpürmek",
+          "Yaprak süpürmek, hayatında düzen kuracağın ve yeniye yer açacağın şeklinde okunur."
+        ],
+        [
+          "Rüyada üstüne yaprak yağması",
+          "Üstüne yaprakların yağması, beklemediğin bir anda gelecek küçük güzelliklere işaret eder."
+        ]
+      ],
+      "good": "İyiye yorulur. Sakin bir kapanış ve yeni bir mevsime hazırlık demektir.",
+      "match": [
+        "yaprak dökümü",
+        "dökülen yaprak",
+        "dökülen yapraklar",
+        "sonbahar yaprağı",
+        "sarı yaprak",
+        "kuru yaprak"
+      ]
+    },
+    "en": {
+      "name": "Falling leaves",
+      "title": "Dreaming of falling leaves",
+      "short": "Dreaming of falling leaves is read as a chapter closing gently, shedding a load and getting ready for a new season.",
+      "meaning": [
+        "Shedding leaves in autumn is part of how a tree rests and prepares for winter. Dream books read falling leaves as a period ending naturally and letting go of what tires you. A path covered in yellow, orange and red leaves points to a mature, calm stage of life.",
+        "The image can feel wistful, but it is hopeful at heart: a tree that loses its leaves turns green again in spring. If you are leaving something behind, the dream says it is a healthy change. Walking over fallen leaves shows you can look back lightly and keep going."
+      ],
+      "variants": [
+        [
+          "Yellow leaves",
+          "Yellow leaves point to maturity and a calm look at the past."
+        ],
+        [
+          "Walking on fallen leaves",
+          "Crunching through leaves means feeling lighter about what you have left behind."
+        ],
+        [
+          "Raking leaves",
+          "Raking leaves means tidying up your life and making room for the new."
+        ],
+        [
+          "Leaves falling on you",
+          "Leaves drifting down on you point to small, unexpected joys."
+        ]
+      ],
+      "good": "A good sign of a gentle ending and a new season.",
+      "match": [
+        "falling leaves",
+        "fallen leaves",
+        "autumn leaves",
+        "fall leaves",
+        "dry leaves"
+      ]
+    }
+  },
+  {
+    "id": "grass",
+    "cat": "food",
+    "related": [
+      "garden",
+      "leaves",
+      "daisy"
+    ],
+    "tr": {
+      "name": "Çimen",
+      "title": "Rüyada çimen görmek",
+      "short": "Rüyada yeşil çimen görmek huzur, sağlık ve rahat bir nefes alacağın günler olarak yorumlanır.",
+      "meaning": [
+        "Yemyeşil çimen, tabirlerde huzura, sağlığa ve kaygısız günlere yorulur. Geniş bir çimenlik görmek, önünde açık ve ferah bir dönem olduğunu, işlerinin rahat ilerleyeceğini anlatır. Çimenlere uzanmak ise uzun zamandır ihtiyaç duyduğun dinlenmeye ve kafa rahatlığına işaret eder.",
+        "Şehir hayatının ya da yoğun bir dönemin içindeysen bu rüya doğaya, toprağa ve yavaşlığa duyduğun özlemi anlatıyor olabilir. Bir parkta yürümek, çimene çıplak ayakla basmak sana sandığından iyi gelecek. Sarı ya da kurumuş çimen ise biraz ilgiye ve suya, yani dinlenmeye ihtiyacın olduğunu söyler."
+      ],
+      "variants": [
+        [
+          "Rüyada çimenlere uzanmak",
+          "Çimene uzanmak, uzun zamandır beklediğin bir dinlenmeye ve rahatlığa yorulur."
+        ],
+        [
+          "Rüyada çimende çıplak ayakla yürümek",
+          "Çıplak ayakla çimende yürümek, kendinle barışık ve hafif hissedeceğin günlere işaret eder."
+        ],
+        [
+          "Rüyada çimen biçmek",
+          "Çimen biçmek, hayatında düzen kuracağın ve dağınıklığı toparlayacağın şeklinde okunur."
+        ],
+        [
+          "Rüyada kurumuş çimen görmek",
+          "Kurumuş çimen, kendine biraz bakım ve dinlenme ayırman gerektiğini anlatır."
+        ]
+      ],
+      "good": "İyiye yorulur. Çimen, huzur ve ferahlık demektir.",
+      "match": [
+        "çimen",
+        "çimenler",
+        "çimenlik",
+        "çim",
+        "çimi",
+        "çime",
+        "ot",
+        "otu",
+        "otlar",
+        "çayır"
+      ]
+    },
+    "en": {
+      "name": "Grass",
+      "title": "Dreaming of grass",
+      "short": "Dreaming of green grass is read as peace, good health and days when you can finally breathe easy.",
+      "meaning": [
+        "Lush green grass is linked to calm, health and carefree days. A wide lawn suggests an open, easy stretch ahead and things moving along smoothly. Lying on the grass points to the rest and peace of mind you have needed for a while.",
+        "If you are caught up in city life or a busy period, the dream may reflect a longing for nature, soil and a slower pace. A walk in a park or stepping barefoot on grass would do you more good than you think. Dry, yellow grass suggests you need a bit of care and rest."
+      ],
+      "variants": [
+        [
+          "Lying on the grass",
+          "Lying on grass points to long-awaited rest and comfort."
+        ],
+        [
+          "Walking barefoot on grass",
+          "Walking barefoot on grass suggests feeling light and at ease with yourself."
+        ],
+        [
+          "Mowing the lawn",
+          "Mowing grass means putting things in order and clearing up clutter."
+        ],
+        [
+          "Dry grass",
+          "Dry grass says to give yourself some care and rest."
+        ]
+      ],
+      "good": "A good sign of peace and ease.",
+      "match": [
+        "grass",
+        "lawn",
+        "meadow",
+        "green grass",
+        "mowing"
+      ]
+    }
+  },
+  {
+    "id": "cactus",
+    "cat": "food",
+    "related": [
+      "flowers",
+      "garden",
+      "rose"
+    ],
+    "tr": {
+      "name": "Kaktüs",
+      "title": "Rüyada kaktüs görmek",
+      "short": "Rüyada kaktüs görmek dayanıklılık, kendini koruma ve zor koşullarda bile açabilen bir güzellik olarak yorumlanır.",
+      "meaning": [
+        "Kaktüs, susuz ve sıcak topraklarda bile yaşayabilen bir bitkidir. Modern tabirlerde bu yüzden dayanıklılığa, kendi kendine yetebilmeye ve zor koşullara uyum sağlamaya yorulur. Dikenleri ise insanın kendini koruma biçimini anlatır. Çiçek açmış bir kaktüs, zorlu bir dönemin ardından gelecek güzel bir sürprize işaret eder.",
+        "Son zamanlarda kendini korumak için biraz mesafeli davrandıysan kaktüs bunu yansıtıyor olabilir. Bu kötü bir şey değildir, sınır koymak sağlıklıdır. Ama güvendiğin insanlara biraz daha yaklaşmak da iyi gelebilir. Kaktüs eline battıysa, birinin sert görünen tavrının altında incelik olduğunu anlatır."
+      ],
+      "variants": [
+        [
+          "Rüyada çiçek açmış kaktüs görmek",
+          "Çiçekli kaktüs, zor bir dönemin sonunda gelecek güzel bir sürprize yorulur."
+        ],
+        [
+          "Rüyada kaktüs dikeni batması",
+          "Kaktüs dikeninin batması, sert görünen birinin aslında incelikli olduğunu anlatır."
+        ],
+        [
+          "Rüyada saksıda kaktüs görmek",
+          "Saksıda kaktüs, kendi kendine yetebildiğin, sağlam ve düzenli bir döneme işaret eder."
+        ],
+        [
+          "Rüyada kaktüs sulamak",
+          "Kaktüsü sulamak, az ilgiyle çok şey veren bir ilişkinin ya da işin kıymetini bildiğin şeklinde okunur."
+        ]
+      ],
+      "good": "İyiye yorulur. Kaktüs, dayanıklılık ve sağlıklı sınırlar demektir.",
+      "match": [
+        "kaktüs",
+        "kaktüsü",
+        "kaktüsler",
+        "sukulent",
+        "diken"
+      ]
+    },
+    "en": {
+      "name": "Cactus",
+      "title": "Dreaming of a cactus",
+      "short": "Dreaming of a cactus is read as resilience, protecting yourself and beauty that can bloom even in hard conditions.",
+      "meaning": [
+        "A cactus survives in dry, hot ground, so modern dream reading links it to resilience, self-reliance and adapting to tough conditions. Its spines describe how you protect yourself. A cactus in bloom points to a lovely surprise after a demanding period.",
+        "If you have kept people at arm's length lately to protect yourself, the cactus may reflect that. That is not a bad thing; boundaries are healthy. Still, letting trusted people a little closer could feel good. If a spine pricked you, it suggests someone who seems prickly is gentler underneath."
+      ],
+      "variants": [
+        [
+          "A flowering cactus",
+          "A cactus in flower means a lovely surprise after a hard stretch."
+        ],
+        [
+          "Pricked by a cactus",
+          "A cactus prick means someone who seems tough is actually tender."
+        ],
+        [
+          "A potted cactus",
+          "A cactus in a pot points to a steady, self-sufficient period."
+        ],
+        [
+          "Watering a cactus",
+          "Watering a cactus means valuing something that gives a lot for very little care."
+        ]
+      ],
+      "good": "A good sign of resilience and healthy boundaries.",
+      "match": [
+        "cactus",
+        "cacti",
+        "succulent",
+        "succulents"
+      ]
+    }
+  },
+  {
+    "id": "mushrooms",
+    "cat": "food",
+    "related": [
+      "rotten-food",
+      "grass",
+      "leaves"
+    ],
+    "tr": {
+      "name": "Mantar",
+      "title": "Rüyada mantar görmek",
+      "short": "Rüyada mantar görmek birden ortaya çıkan bir fırsat, hızlı gelen bir kazanç ve biraz dikkat isteyen bir seçim olarak yorumlanır.",
+      "meaning": [
+        "Mantar, bir yağmurun ardından bir gecede yerden biter. Tabirlerde bu yüzden beklenmedik anda ortaya çıkan fırsatlara ve hızlı gelen kazançlara yorulur. Ormanda mantar toplamak, gözü açık olanın bulacağı güzel şeylere işaret eder. Yemeklik mantar ise ev içinde rahatlık ve bolluk sayılır.",
+        "Mantar toplarken hangisinin yenir hangisinin yenmez olduğunu bilmek gerekir. Bu rüya da önüne çıkan fırsatları seçerken biraz dikkatli olman gerektiğini anlatabilir. Her parlayan şey iyi değildir, ama dikkatli bakarsan en lezzetlisini bulursun. Mantar yemeği pişirmek, sabırla ortaya çıkan bir başarıya yorulur."
+      ],
+      "variants": [
+        [
+          "Rüyada mantar toplamak",
+          "Mantar toplamak, dikkatli bakınca bulacağın fırsatlara ve küçük kazançlara yorulur."
+        ],
+        [
+          "Rüyada mantar yemek",
+          "Mantar yemek, ev içinde rahatlık ve sevindirici bir gelişme olarak okunur."
+        ],
+        [
+          "Rüyada zehirli mantar görmek",
+          "Zehirli mantar, bir teklifi kabul etmeden önce iyice düşünmen gerektiğini söyler. Dikkatli olursan sorun çıkmaz."
+        ],
+        [
+          "Rüyada yerden biten mantarlar görmek",
+          "Bir anda çıkan mantarlar, beklenmedik ve hızlı gelecek fırsatlara işaret eder."
+        ]
+      ],
+      "good": "Genelde iyiye yorulur. Mantar, ani fırsatlar ve dikkatli seçimler demektir.",
+      "match": [
+        "mantar",
+        "mantarı",
+        "mantarlar",
+        "mantar toplamak",
+        "zehirli mantar"
+      ]
+    },
+    "en": {
+      "name": "Mushrooms",
+      "title": "Dreaming of mushrooms",
+      "short": "Dreaming of mushrooms is read as an opportunity that pops up suddenly, a quick gain and a choice that needs some care.",
+      "meaning": [
+        "Mushrooms spring up overnight after rain, so dream books link them to sudden opportunities and gains that come quickly. Foraging for mushrooms in a forest suggests good things for those who keep their eyes open. Cooking mushrooms point to comfort and plenty at home.",
+        "When foraging you need to know which mushrooms are safe. The dream may say the same about the chances in front of you: choose with a little care. Not everything shiny is good, but if you look closely you will find the best one. Cooking a mushroom dish suggests success that comes out of patience."
+      ],
+      "variants": [
+        [
+          "Picking mushrooms",
+          "Foraging for mushrooms points to chances and small gains you find by paying attention."
+        ],
+        [
+          "Eating mushrooms",
+          "Eating mushrooms points to comfort at home and a pleasant development."
+        ],
+        [
+          "Poisonous mushrooms",
+          "Poisonous mushrooms say to think an offer over before accepting. With care, all is well."
+        ],
+        [
+          "Mushrooms springing up",
+          "Mushrooms popping up everywhere mean sudden, quick opportunities."
+        ]
+      ],
+      "good": "Mostly a good sign of sudden chances and careful choices.",
+      "match": [
+        "mushroom",
+        "mushrooms",
+        "toadstool",
+        "fungi",
+        "foraging"
+      ]
+    }
+  },
+  {
+    "id": "seeds",
+    "cat": "food",
+    "related": [
+      "planting-seeds",
+      "harvest",
+      "wheat"
+    ],
+    "tr": {
+      "name": "Tohum",
+      "title": "Rüyada tohum görmek",
+      "short": "Rüyada tohum görmek henüz küçük ama büyüme gücü taşıyan bir fikir, umut ve geleceğe dair bir başlangıç olarak yorumlanır.",
+      "meaning": [
+        "Tohum, içinde koca bir ağacı ya da bir tarlayı taşıyan küçücük bir başlangıçtır. Tabirlerde tohum görmek, aklındaki bir fikrin, bir planın ya da bir umudun büyüme gücünü taşıdığına yorulur. Avuç dolusu tohum, önünde pek çok seçenek ve fırsat olduğunu anlatır.",
+        "Bir şeye başlamak isteyip de cesaret edemiyorsan tohum, küçük bir adımın bile yeterli olduğunu söylüyor olabilir. Tohum hemen filizlenmez, toprağın altında sessizce kök salar. Şu sıralar emeklerin görünmüyorsa bu rüya, onların yerin altında işlemeye devam ettiğini hatırlatır."
+      ],
+      "variants": [
+        [
+          "Rüyada avuçta tohum görmek",
+          "Avucunda tohum tutmak, geleceğin büyük ölçüde senin elinde olduğuna yorulur."
+        ],
+        [
+          "Rüyada tohumun filizlenmesi",
+          "Tohumun filiz vermesi, beklediğin bir şeyin nihayet görünür hale geleceğine işaret eder."
+        ],
+        [
+          "Rüyada kuşların tohum yemesi",
+          "Kuşların tohum yemesi, emeğini paylaşacağın ya da başkalarına faydalı olacağın şeklinde okunur."
+        ],
+        [
+          "Rüyada tohum saklamak",
+          "Tohum saklamak, bir fikri doğru zamanı gelene kadar bekleteceğin ve bunun akıllıca olacağı anlamına gelir."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Tohum, umut ve büyüyecek başlangıçlar demektir.",
+      "match": [
+        "tohum",
+        "tohumu",
+        "tohumlar",
+        "filiz",
+        "fide"
+      ]
+    },
+    "en": {
+      "name": "Seeds",
+      "title": "Dreaming of seeds",
+      "short": "Dreaming of seeds is read as a small idea with the power to grow, hope and a beginning for the future.",
+      "meaning": [
+        "A seed is a tiny start that holds a whole tree or field inside it. Dream books link seeds to an idea, plan or hope of yours that has real potential. A handful of seeds suggests many options and opportunities in front of you.",
+        "If you want to start something but have not dared, seeds suggest that one small step is enough. Seeds do not sprout straight away; they quietly put down roots underground first. If your efforts feel invisible right now, the dream says they are still working beneath the surface."
+      ],
+      "variants": [
+        [
+          "Holding seeds in your hand",
+          "Holding seeds means much of your future is in your own hands."
+        ],
+        [
+          "A seed sprouting",
+          "A seed sprouting means something you waited for is finally becoming visible."
+        ],
+        [
+          "Birds eating seeds",
+          "Birds eating seeds means sharing your effort or being useful to others."
+        ],
+        [
+          "Saving seeds",
+          "Storing seeds means wisely keeping an idea until the right moment."
+        ]
+      ],
+      "good": "A very good sign of hope and beginnings that will grow.",
+      "match": [
+        "seed",
+        "seeds",
+        "sprout",
+        "sprouting",
+        "seedling"
+      ]
+    }
+  },
+  {
+    "id": "planting-seeds",
+    "cat": "food",
+    "related": [
+      "seeds",
+      "vegetable-garden",
+      "harvest"
+    ],
+    "tr": {
+      "name": "Tohum ekmek",
+      "title": "Rüyada tohum ekmek",
+      "short": "Rüyada tohum ekmek geleceğe yatırım yapmak, yeni bir işe başlamak ve sabırla büyüyecek bir emek olarak yorumlanır.",
+      "meaning": [
+        "Tohum ekmek, tabirlerde geleceğe dönük atılan sağlam bir adıma yorulur. Toprağı hazırlayıp tohum serptiğini görmek, yeni bir işe, bir eğitime ya da bir ilişkiye emek vermeye başlayacağın ve bunun zamanla güzel sonuç vereceği şeklinde okunur. Yumuşak ve nemli toprak, koşulların senden yana olduğunu anlatır.",
+        "Ektiğini biçersin sözü bu rüyaya çok yakışır. Şu sıralar yaptığın küçük iyilikler, öğrendiğin şeyler ve kurduğun bağlar ileride sana bol bir karşılık olarak dönecek. Sonuç hemen görünmese de sabırla sulamaya devam etmek gerekir."
+      ],
+      "variants": [
+        [
+          "Rüyada tarlaya tohum ekmek",
+          "Tarlaya tohum ekmek, büyük ve uzun soluklu bir işe başlayacağına yorulur."
+        ],
+        [
+          "Rüyada saksıya tohum ekmek",
+          "Saksıya tohum ekmek, küçük ama kişisel bir başlangıca ve kendine yatırım yapmaya işaret eder."
+        ],
+        [
+          "Rüyada ekilen tohumu sulamak",
+          "Ektiğin tohumu sulamak, bir işe ya da ilişkiye ilgi göstermeyi sürdüreceğin ve karşılığını alacağın şeklinde okunur."
+        ],
+        [
+          "Rüyada birlikte tohum ekmek",
+          "Biriyle birlikte tohum ekmek, o kişiyle ortak bir geleceği ya da işi kuracağınızı anlatır."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Tohum ekmek, geleceğe yatırım ve sabırla gelen bolluk demektir.",
+      "match": [
+        "tohum ekmek",
+        "tohum ektim",
+        "tohum ekiyordum",
+        "ekin ekmek",
+        "fide dikmek",
+        "toprak kazmak"
+      ]
+    },
+    "en": {
+      "name": "Planting seeds",
+      "title": "Dreaming of planting seeds",
+      "short": "Dreaming of planting seeds is read as investing in your future, starting something new and effort that will grow with patience.",
+      "meaning": [
+        "Planting seeds is linked to a solid step towards the future. Preparing the soil and scattering seeds suggests you will start putting effort into new work, study or a relationship, and it will pay off over time. Soft, damp soil means conditions are on your side.",
+        "You reap what you sow, as the saying goes, and it fits this dream well. The small kindnesses you do now, the things you learn and the bonds you build will come back to you generously. Results may not show at once, so keep watering patiently."
+      ],
+      "variants": [
+        [
+          "Sowing a field",
+          "Sowing a field means starting something big and long-term."
+        ],
+        [
+          "Planting seeds in a pot",
+          "Planting in a pot points to a small, personal start and investing in yourself."
+        ],
+        [
+          "Watering seeds you planted",
+          "Watering what you planted means keeping up your care and being rewarded."
+        ],
+        [
+          "Planting with someone",
+          "Planting together means building a shared future or project with that person."
+        ]
+      ],
+      "good": "A very good sign of investing in the future and patient plenty.",
+      "match": [
+        "planting seeds",
+        "planted seeds",
+        "sowing",
+        "sowed",
+        "planting"
+      ]
+    }
+  },
+  {
+    "id": "vegetable-garden",
+    "cat": "food",
+    "related": [
+      "garden",
+      "tomato",
+      "planting-seeds",
+      "harvest"
+    ],
+    "tr": {
+      "name": "Sebze bahçesi",
+      "title": "Rüyada bostan görmek",
+      "short": "Rüyada sebze bahçesi ya da bostan görmek kendi emeğinle kurduğun bolluk, sağlık ve sade bir mutluluk olarak yorumlanır.",
+      "meaning": [
+        "Bostan, insanın kendi eliyle ekip biçtiği, emeğinin karşılığını doğrudan sofrasında gördüğü yerdir. Tabirlerde yemyeşil bir sebze bahçesi görmek, kendi gücünle kuracağın bir bolluğa, sağlığa ve evde eksiksiz bir rahatlığa yorulur. Sıra sıra domatesler, biberler ve fasulyeler, düzenli ve verimli bir döneme işaret eder.",
+        "Bu rüya çoğu zaman daha sade, toprağa yakın bir hayat isteğini anlatır. Balkonda birkaç saksı yetiştirmek ya da hafta sonu bir köy ziyareti iyi gelebilir. Bostanı sulamak ise küçük ama düzenli emeklerinin büyük bir fark yaratacağını söyler."
+      ],
+      "variants": [
+        [
+          "Rüyada bostan sulamak",
+          "Bostan sulamak, düzenli emeğinin bol karşılık vereceğine yorulur."
+        ],
+        [
+          "Rüyada bostandan sebze toplamak",
+          "Bahçeden sebze toplamak, emeğinin meyvesini bizzat alacağın şeklinde okunur."
+        ],
+        [
+          "Rüyada balkonda sebze yetiştirmek",
+          "Balkonda sebze yetiştirmek, küçük alanlarda bile büyük mutluluk bulabileceğini anlatır."
+        ],
+        [
+          "Rüyada bostan bozmak",
+          "Sezon sonunda bostanı toplamak, bir dönemi başarıyla kapatıp dinleneceğine işaret eder."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Bostan, emekle gelen bolluk ve sağlık demektir.",
+      "match": [
+        "bostan",
+        "bostanı",
+        "sebze bahçesi",
+        "sebze",
+        "sebzeler",
+        "sebze yetiştirmek"
+      ]
+    },
+    "en": {
+      "name": "Vegetable garden",
+      "title": "Dreaming of a vegetable garden",
+      "short": "Dreaming of a vegetable garden is read as plenty you create yourself, good health and simple happiness.",
+      "meaning": [
+        "A vegetable patch is where you plant and harvest with your own hands and see your effort straight on the table. Dream books link a lush vegetable garden to plenty built on your own strength, good health and a home that lacks nothing. Rows of tomatoes, peppers and beans point to an orderly, productive time.",
+        "This dream often reflects a wish for a simpler life closer to the soil. Growing a few pots on the balcony or a weekend in the countryside might help. Watering the garden says that small, regular efforts make a big difference."
+      ],
+      "variants": [
+        [
+          "Watering a vegetable garden",
+          "Watering the patch means steady effort with a generous return."
+        ],
+        [
+          "Picking vegetables",
+          "Picking vegetables means collecting the fruit of your own work."
+        ],
+        [
+          "Growing vegetables on a balcony",
+          "Growing vegetables on a balcony means finding big happiness even in a small space."
+        ],
+        [
+          "Clearing the garden at season's end",
+          "Clearing the patch after the season means closing a chapter well and getting some rest."
+        ]
+      ],
+      "good": "A very good sign of earned plenty and health.",
+      "match": [
+        "vegetable garden",
+        "vegetable patch",
+        "vegetables",
+        "allotment",
+        "growing vegetables"
+      ]
+    }
+  },
+  {
+    "id": "harvest",
+    "cat": "food",
+    "related": [
+      "wheat",
+      "fruit-tree",
+      "planting-seeds",
+      "grapes"
+    ],
+    "tr": {
+      "name": "Hasat",
+      "title": "Rüyada hasat görmek",
+      "short": "Rüyada hasat görmek emeğinin karşılığını toplu halde alacağın, kutlanacak bolluk dolu bir dönem olarak yorumlanır.",
+      "meaning": [
+        "Hasat, aylarca süren emeğin sonunda ürünün toplandığı ve sevincin paylaşıldığı zamandır. Tabirlerde hasat görmek, uzun süredir uğraştığın bir işin meyvesini alacağına, bolluğa ve kutlamaya yorulur. Tarlada çalışan kalabalık bir topluluk, dayanışmayla gelen bir başarıya işaret eder.",
+        "Son aylarda çok çalıştıysan bu rüya, sonucun yaklaştığını ve dinlenip keyfini çıkarmayı hak ettiğini söylüyor olabilir. Hasattan sonra tarlalar dinlenir, sen de bir başarının ardından kendine mola vermeyi unutma. Ürününü paylaştığın insanlar, hayatında gerçekten değer verdiğin kişileri gösterir."
+      ],
+      "variants": [
+        [
+          "Rüyada hasat yapmak",
+          "Hasat yapmak, emeğinin karşılığını bol bol alacağın bir döneme yorulur."
+        ],
+        [
+          "Rüyada bereketli bir tarla görmek",
+          "Ürünle dolu bir tarla, bolluk ve rahat günler olarak okunur."
+        ],
+        [
+          "Rüyada hasat şenliği görmek",
+          "Hasat şenliği, toplu bir sevince ve kutlanacak bir başarıya işaret eder."
+        ],
+        [
+          "Rüyada ambar doldurmak",
+          "Ambarı doldurmak, kenara koyduğun birikimlerin seni uzun süre rahat ettireceğini anlatır."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Hasat, emeğin karşılığı, bolluk ve kutlama demektir.",
+      "match": [
+        "hasat",
+        "hasadı",
+        "ürün toplamak",
+        "harman",
+        "biçerdöver",
+        "ambar",
+        "tarla"
+      ]
+    },
+    "en": {
+      "name": "Harvest",
+      "title": "Dreaming of a harvest",
+      "short": "Dreaming of a harvest is read as a time of plenty when you collect the rewards of your work all at once and celebrate.",
+      "meaning": [
+        "Harvest is when months of work end with crops gathered in and joy shared. Dream books link it to finally reaping the fruit of long effort, to plenty and celebration. A crowd working together in a field points to a success built on teamwork.",
+        "If you have worked very hard in recent months, this dream may say the result is near and you deserve to rest and enjoy it. Fields rest after the harvest, and you should take a break after a success too. The people you share your harvest with show who truly matters to you."
+      ],
+      "variants": [
+        [
+          "Harvesting crops",
+          "Bringing in a harvest means a generous reward for your effort."
+        ],
+        [
+          "A rich field",
+          "A field full of crops points to plenty and comfortable days."
+        ],
+        [
+          "A harvest festival",
+          "A harvest festival points to shared joy and a success worth celebrating."
+        ],
+        [
+          "Filling a barn",
+          "Filling a barn means your savings will keep you comfortable for a long time."
+        ]
+      ],
+      "good": "A very good sign of rewarded effort, plenty and celebration.",
+      "match": [
+        "harvest",
+        "harvesting",
+        "crops",
+        "barn",
+        "reaping",
+        "field"
+      ]
+    }
+  },
+  {
+    "id": "sofra",
+    "cat": "food",
+    "related": [
+      "eating-with-family",
+      "pilaf",
+      "bread"
+    ],
+    "tr": {
+      "name": "Sofra",
+      "title": "Rüyada dolu sofra görmek",
+      "short": "Rüyada dolu bir sofra görmek bolluk, kalabalık bir sevinç ve sevdiklerinle bir araya geleceğin güzel günler olarak yorumlanır.",
+      "meaning": [
+        "Türk kültüründe sofra, yemekten çok daha fazlasıdır: paylaşmanın, misafirperverliğin ve bir arada olmanın yeridir. Tabirlerde çeşit çeşit yemeklerle donatılmış bir sofra görmek, evine bolluk gireceğine, kutlanacak bir olaya ve kalabalık, neşeli bir buluşmaya yorulur. Uzun bir sofra, geniş ve güçlü bir sosyal çevreye işaret eder.",
+        "Sofrada kimlerin oturduğuna dikkat et. Çoğu zaman bu rüya, bir araya gelmek istediğin insanları ya da özlediğin bir aile havasını gösterir. Sofrayı sen kuruyorsan, ev sahipliği yapacağın ve insanları bir araya getireceğin bir döneme giriyor olabilirsin."
+      ],
+      "variants": [
+        [
+          "Rüyada sofra kurmak",
+          "Sofra kurmak, insanları bir araya getireceğin ve misafir ağırlayacağın bir döneme yorulur."
+        ],
+        [
+          "Rüyada kalabalık sofrada yemek yemek",
+          "Kalabalık bir sofrada yemek, neşeli bir kutlamaya ve güçlü dostluklara işaret eder."
+        ],
+        [
+          "Rüyada yer sofrası görmek",
+          "Yerde kurulan sofra, sade, samimi ve köklerine bağlı bir mutluluğu anlatır."
+        ],
+        [
+          "Rüyada boş sofra görmek",
+          "Boş sofra, biraz daha paylaşmaya ve insanlarla bir araya gelmeye ihtiyaç duyduğunu söyler."
+        ],
+        [
+          "Rüyada sofrayı toplamak",
+          "Sofrayı toplamak, güzel bir dönemi tamamlayıp düzene sokacağın şeklinde okunur."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Dolu bir sofra, bolluk, misafir ve sevinç demektir.",
+      "match": [
+        "sofra",
+        "sofrası",
+        "sofrayı",
+        "dolu sofra",
+        "yer sofrası",
+        "ziyafet",
+        "kahvaltı sofrası",
+        "masa"
+      ]
+    },
+    "en": {
+      "name": "Full table",
+      "title": "Dreaming of a table full of food",
+      "short": "Dreaming of a table full of food is read as plenty, a crowded celebration and happy days with the people you love.",
+      "meaning": [
+        "In Turkish culture the sofra, the laid table, is much more than a meal: it is where people share, welcome guests and simply be together. A table loaded with dishes points to plenty coming into your home, something to celebrate and a lively gathering. A long table suggests a wide and strong circle of people around you.",
+        "Notice who was sitting at the table. The dream often shows the people you want to gather or a family atmosphere you miss. If you were the one setting the table, you may be entering a time when you host and bring people together."
+      ],
+      "variants": [
+        [
+          "Setting the table",
+          "Laying a table means bringing people together and hosting guests."
+        ],
+        [
+          "Eating at a crowded table",
+          "A busy table points to a cheerful celebration and strong friendships."
+        ],
+        [
+          "A meal on the floor",
+          "A sofra laid on a cloth on the floor, the old Anatolian way, points to simple, heartfelt happiness."
+        ],
+        [
+          "An empty table",
+          "An empty table suggests you could use more sharing and company."
+        ],
+        [
+          "Clearing the table",
+          "Clearing the table means wrapping up a good period and tidying things up."
+        ]
+      ],
+      "good": "A very good sign of plenty, guests and joy.",
+      "match": [
+        "feast",
+        "banquet",
+        "table full of food",
+        "dinner table",
+        "dinner party",
+        "spread"
+      ]
+    }
+  },
+  {
+    "id": "eating-with-family",
+    "cat": "food",
+    "related": [
+      "sofra",
+      "pilaf",
+      "soup"
+    ],
+    "tr": {
+      "name": "Aileyle yemek",
+      "title": "Rüyada ailece yemek yemek",
+      "short": "Rüyada ailenle yemek yemek huzur, birlik ve evde süren sıcak bir dönem olarak yorumlanır.",
+      "meaning": [
+        "Ailecek aynı sofraya oturmak, tabirlerde ev içindeki uyumun ve birliğin en güzel işareti sayılır. Rüyada ailenle neşe içinde yemek yemek, aranızdaki bağın güçleneceğine, evde huzurlu günler geçeceğine ve birlikte sevineceğiniz bir gelişmeye yorulur. Uzun zamandır görmediğin akrabaların sofrada olması, yakında bir araya geleceğiniz şeklinde okunur.",
+        "Ailenden uzakta yaşıyorsan bu rüya onları özlediğini anlatıyor olabilir. Bir telefon ya da kısa bir ziyaret sana çok iyi gelecek. Sofrada artık hayatta olmayan bir büyüğünü görmek de korkulacak bir şey değildir, onu sevgiyle andığını ve onun izinin seninle olduğunu gösterir."
+      ],
+      "variants": [
+        [
+          "Rüyada annenle yemek yemek",
+          "Annenle yemek yemek, şefkat, destek ve içini ısıtacak bir ilgi olarak yorumlanır."
+        ],
+        [
+          "Rüyada bayram sofrasında oturmak",
+          "Bayram sofrası, aile içinde neşeli bir buluşmaya ve barışmalara işaret eder."
+        ],
+        [
+          "Rüyada vefat etmiş biriyle sofraya oturmak",
+          "Kaybettiğin bir büyüğünle aynı sofrada olmak, onu sevgiyle andığını ve hatırasının sana güç verdiğini anlatır."
+        ],
+        [
+          "Rüyada aileyle sofrada tartışmak",
+          "Sofrada çıkan küçük bir tartışma, konuşulmayı bekleyen bir konunun açılıp rahatlatacağına işaret eder."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Ailecek yemek, huzur, birlik ve sevgi demektir.",
+      "match": [
+        "ailecek yemek",
+        "aileyle yemek",
+        "ailemle yemek",
+        "aile sofrası",
+        "bayram sofrası",
+        "akşam yemeği",
+        "annemle yemek"
+      ]
+    },
+    "en": {
+      "name": "Family meal",
+      "title": "Dreaming of eating with family",
+      "short": "Dreaming of eating with your family is read as peace, togetherness and a warm stretch at home.",
+      "meaning": [
+        "Sitting down at the same table as your family is one of the best signs of harmony at home. Eating happily with your family in a dream points to stronger bonds, peaceful days and something you will all be glad about together. Relatives you have not seen for ages at the table suggest you will meet again soon.",
+        "If you live far from your family, this dream may show you miss them. A phone call or a short visit would do you good. Seeing a relative who has passed away at the table is nothing to fear; it shows you remember them with love and carry something of them with you."
+      ],
+      "variants": [
+        [
+          "Eating with your mother",
+          "Eating with your mother points to tenderness, support and warm attention."
+        ],
+        [
+          "A holiday family meal",
+          "A big holiday meal points to a happy family reunion and making up."
+        ],
+        [
+          "Eating with a relative who has died",
+          "Sharing a table with a lost loved one means you remember them fondly and their memory gives you strength."
+        ],
+        [
+          "Arguing at the family table",
+          "A small argument at the table means a topic that needs airing will come out and bring relief."
+        ]
+      ],
+      "good": "A very good sign of peace, togetherness and love.",
+      "match": [
+        "family dinner",
+        "eating with family",
+        "family meal",
+        "dinner with my family",
+        "holiday dinner"
+      ]
+    }
+  },
+  {
+    "id": "rotten-food",
+    "cat": "food",
+    "related": [
+      "being-hungry",
+      "mushrooms",
+      "raw-meat"
+    ],
+    "tr": {
+      "name": "Bozuk yiyecek",
+      "title": "Rüyada çürük meyve görmek",
+      "short": "Rüyada çürük ya da bozulmuş yiyecek görmek ertelenmiş bir işi, değiştirilmesi gereken bir alışkanlığı ve temizlik isteğini anlatır.",
+      "meaning": [
+        "Çürük meyve ya da bozulmuş yemek, tabirlerde fazla bekletilen bir konuya yorulur. Bu rüya bir felaket haberi değildir. Daha çok, ertelediğin bir işin, açıklığa kavuşmamış bir meselenin ya da sana artık iyi gelmeyen bir alışkanlığın ilgi beklediğini anlatır. Bozuk yiyeceği atmak ise o yükten kurtulacağın şeklinde okunur.",
+        "Buzdolabını temizlemek gibi, hayatında da ara sıra eskiyi ayıklamak iyi gelir. Seni yoran bir ilişkiyi, gereksiz bir kaygıyı ya da bitmiş bir planı bırakmak yeni şeylere yer açar. Rüyada çürüğü fark etmen bile, sezgilerinin güçlü olduğunu ve neyin sana iyi gelmediğini bildiğini gösterir."
+      ],
+      "variants": [
+        [
+          "Rüyada çürük elma görmek",
+          "Çürük elma, bir ortamda seni etkileyen olumsuz bir şeyi fark edeceğin şeklinde yorumlanır."
+        ],
+        [
+          "Rüyada bozuk yemek yemek",
+          "Bozuk yemek yemek, sana iyi gelmeyen bir şeyi fazla tolere ettiğini anlatır. Sınır koymak iyi gelir."
+        ],
+        [
+          "Rüyada küflü ekmek görmek",
+          "Küflü ekmek, unuttuğun bir işin ya da bekleyen bir sorumluluğun seni beklediğini söyler."
+        ],
+        [
+          "Rüyada çürük yiyecekleri atmak",
+          "Bozulmuş yiyecekleri atmak, seni yoran şeylerden arınıp ferahlayacağına işaret eder."
+        ]
+      ],
+      "good": "Korkutucu değildir. Ertelenmiş işlere ve temizlenmeye işaret eder, çürüğü atmak iyiye yorulur.",
+      "match": [
+        "çürük",
+        "çürümüş",
+        "bozuk yemek",
+        "bozulmuş",
+        "küflü",
+        "küf",
+        "kokmuş",
+        "çürük meyve"
+      ]
+    },
+    "en": {
+      "name": "Rotten food",
+      "title": "Dreaming of rotten food",
+      "short": "Dreaming of rotten or spoiled food points to something left too long, a habit that needs changing and a wish to clear things out.",
+      "meaning": [
+        "Rotten fruit or spoiled food is linked in dream books to a matter that has been left waiting too long. It is not a warning of disaster. It usually means a postponed task, an unresolved issue or a habit that no longer suits you needs attention. Throwing the bad food away means you will be rid of that weight.",
+        "Like clearing out the fridge, it helps to sort through old things in life now and then. Letting go of a draining situation, a needless worry or a finished plan makes room for new things. Noticing the rot in the dream shows your instincts are sharp and you know what is not good for you."
+      ],
+      "variants": [
+        [
+          "A rotten apple",
+          "A rotten apple means you will spot something negative affecting your surroundings."
+        ],
+        [
+          "Eating spoiled food",
+          "Eating spoiled food suggests you are putting up with something that does not suit you. Boundaries help."
+        ],
+        [
+          "Mouldy bread",
+          "Mouldy bread points to a forgotten task or a responsibility that is waiting."
+        ],
+        [
+          "Throwing out rotten food",
+          "Throwing out rotten food means clearing out what drains you and feeling fresher."
+        ]
+      ],
+      "good": "Nothing to fear. It points to postponed things and a clear-out, and throwing the rot away is a good sign.",
+      "match": [
+        "rotten",
+        "rotting",
+        "spoiled",
+        "spoilt",
+        "mouldy",
+        "moldy",
+        "rotten food",
+        "rotten fruit"
+      ]
+    }
+  }
+]

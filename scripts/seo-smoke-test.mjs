@@ -99,13 +99,20 @@ for (const file of pageFiles) {
   const html = await readFile(file, 'utf8');
   const scope = relative(root, file) || 'index.html';
   const generated = html.includes('/assets/content.css');
-  if (file !== join(root, 'index.html') && !generated) continue;
+  const toolPage = html.includes('/assets/tools/tools.css');
+  if (file !== join(root, 'index.html') && file !== join(root, 'en', 'index.html') && !generated && !toolPage) continue;
+  if (toolPage) {
+    for (const match of html.matchAll(/<link rel="alternate" hreflang="[^"]+" href="([^"]+)"|<meta property="og:image" content="([^"]+)"/g)) {
+      const target = canonicalToLocal(match[1] || match[2]);
+      if (!target || !await exists(target)) fail(scope, 'missing translation or share image');
+    }
+  }
 
   const h1Count = (html.match(/<h1\b/gi) || []).length;
   if (h1Count !== 1) fail(scope, `expected exactly one H1, found ${h1Count}`);
 
   const title = matchOne(html, /<title>([\s\S]*?)<\/title>/i);
-  const description = matchOne(html, /<meta\s+name=["']description["']\s+content=["']([^"']*)["']/i);
+  const description = matchOne(html, /<meta\s+name=["']description["']\s+content="([^"]*)"/i);
   const canonical = matchOne(html, /<link\s+rel=["']canonical["']\s+href=["']([^"']+)["']/i);
   if (!title) fail(scope, 'missing title');
   if (!description) fail(scope, 'missing meta description');
@@ -180,7 +187,7 @@ for (const file of pageFiles) {
     }
   }
 
-  pages.push({ file, scope, html, canonical, generated });
+  pages.push({ scope, canonical, generated });
 }
 
 const sitemap = await readFile(join(root, 'sitemap.xml'), 'utf8');

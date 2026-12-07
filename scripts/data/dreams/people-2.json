@@ -1,0 +1,788 @@
+[
+  {
+    "id": "sister-in-law-gorumce",
+    "cat": "people",
+    "related": ["sister-in-law-elti", "mother-in-law", "husband", "sister"],
+    "tr": {
+      "name": "Görümce",
+      "title": "Rüyada görümceni görmek",
+      "short": "Rüyada görümceni görmek eşinin ailesiyle arada bir yakınlaşma ve evine gelecek bir haber olarak yorumlanır.",
+      "meaning": [
+        "Görümce, kocanın kız kardeşidir ve tabirlerde aile içindeki dengeleri temsil eder. Görümceni güler yüzlü görmek, eşinin ailesiyle aranın ısınacağına ve bir aile toplantısında keyifli vakit geçireceğine yorulur. Ondan bir şey almak, beklemediğin bir destek olarak okunur.",
+        "Görümce ilişkisi kimi zaman tatlı, kimi zaman hassastır. Rüyana girmesi, onunla ilgili bir konuşmayı ya da bir ziyareti kafanda evirip çevirdiğini gösterebilir. Ufak bir jest, bir mesaj ya da bir ikram, aranızdaki havayı düşündüğünden çabuk değiştirir."
+      ],
+      "variants": [
+        ["Rüyada görümcenle kavga etmek", "Kavga tersine yorulur. Aranızdaki soğukluğun kalkacağına ve bir konuda uzlaşacağınıza işaret eder."],
+        ["Rüyada görümcenin evine gitmek", "Görümcenin evine gitmek bir davet ve aile içinde birlikte geçirilecek güzel bir gün demektir."],
+        ["Rüyada görümceni hamile görmek", "Hamile bir görümce, aileye gelecek bereket ve yeni bir başlangıç olarak tabir edilir."],
+        ["Rüyada görümcenle dertleşmek", "Onunla dertleşmek, beklemediğin bir yerden anlayış göreceğine yorulur."]
+      ],
+      "good": "Çoğunlukla iyiye yorulur. Görümce rüyası aile içinde yakınlaşma demektir.",
+      "match": ["görümce", "görümcem", "görümceler"]
+    },
+    "en": {
+      "name": "Husband's sister",
+      "title": "Dreaming of your sister-in-law (görümce)",
+      "short": "Dreaming of your husband's sister, your görümce, is read as warming ties with his family and news reaching your home.",
+      "meaning": [
+        "Turkish has a specific word, görümce, for a husband's sister, and the relationship has its own reputation. In dream readings she stands for the balance inside the family. A smiling görümce means things with his side are getting warmer and a family gathering will be pleasant.",
+        "This relationship can be sweet or delicate, sometimes both. Dreaming of her may show you've been turning over a conversation or a visit. A small gesture, a message or a plate of something homemade can shift the mood between you faster than you'd think."
+      ],
+      "variants": [
+        ["Arguing with her", "Read in reverse: coolness lifting and agreement on something."],
+        ["Visiting her home", "An invitation and a nice day spent with the family."],
+        ["Your sister-in-law pregnant", "Blessings and a fresh start for the family."],
+        ["Confiding in her", "Understanding from a place you didn't expect."]
+      ],
+      "good": "Mostly a good sign: getting closer within the family.",
+      "match": ["sister-in-law", "sister in law", "husband's sister"]
+    }
+  },
+  {
+    "id": "sister-in-law-elti",
+    "cat": "people",
+    "related": ["sister-in-law-gorumce", "mother-in-law", "cousin", "neighbour"],
+    "tr": {
+      "name": "Elti",
+      "title": "Rüyada eltini görmek",
+      "short": "Rüyada eltini görmek aile içinde dayanışma, ortak bir işte uyum ve küçük bir rekabetin tatlıya bağlanması olarak yorumlanır.",
+      "meaning": [
+        "Elti, kocanın erkek kardeşinin eşidir. Aynı aileye gelin olmuş iki kadın olduğunuz için tabirlerde ortaklık ve paylaşım olarak görülür. Eltini güler yüzlü görmek, aile içinde birlikte üstleneceğiniz bir işin güzel geçeceğine yorulur.",
+        "Eltiler arasında zaman zaman bir kıyaslama hissi olur, rüya bunu da yansıtabilir. Kendini onunla karşılaştırdığın bir konu varsa rüya bunu yumuşatmaya çalışıyor olabilir. Herkesin kendi evinde kendi düzeni var, bunu hatırlamak içini rahatlatır."
+      ],
+      "variants": [
+        ["Rüyada eltinle kavga etmek", "Kavga tersine yorulur, aranızdaki rekabetin yerini dostluğa bırakacağına işaret sayılır."],
+        ["Rüyada eltinle yemek yapmak", "Birlikte mutfakta olmak bayram, düğün gibi bir aile toplanmasında uyum demektir."],
+        ["Rüyada eltinin bebeğini görmek", "Eltinin bebeği, aileye gelecek bereket ve sevinç olarak tabir edilir."],
+        ["Rüyada eltinin ağlaması", "Ağlayan elti, onun bir derdinin geçeceğine ve sana içini açacağına yorulur."]
+      ],
+      "good": "İyiye yorulur. Elti rüyası dayanışma ve uyum demektir.",
+      "match": ["elti", "eltim", "eltiler"]
+    },
+    "en": {
+      "name": "Elti",
+      "title": "Dreaming of your elti (husband's brother's wife)",
+      "short": "Dreaming of your elti, the wife of your husband's brother, points to teamwork in the family and a small rivalry turning friendly.",
+      "meaning": [
+        "Elti is the Turkish word for the women who married brothers. Since you both joined the same family, dream readings link her with sharing and partnership. A smiling elti suggests a family task you take on together will go smoothly.",
+        "There can be a quiet sense of comparison between eltis, and dreams pick up on it. If you've been measuring yourself against her, the dream may be trying to ease that. Every home runs its own way, and remembering it takes a weight off."
+      ],
+      "variants": [
+        ["Arguing with your elti", "Read in reverse: rivalry giving way to friendship."],
+        ["Cooking with your elti", "Harmony at a family gathering such as a holiday or a wedding."],
+        ["Your elti's baby", "Blessings and joy coming to the family."],
+        ["Your elti crying", "Her trouble passing and her opening up to you."]
+      ],
+      "good": "A good sign: solidarity and harmony.",
+      "match": ["elti", "brother-in-law's wife"]
+    }
+  },
+  {
+    "id": "deceased-grandmother",
+    "cat": "people",
+    "related": ["grandmother", "deceased-mother", "deceased-relative-talking", "old-woman"],
+    "tr": {
+      "name": "Ölmüş nine",
+      "title": "Rüyada ölmüş anneanneni görmek",
+      "short": "Rüyada ölmüş anneanneni ya da babaanneni görmek bereket, aile içinde huzur ve onun seni hâlâ gözettiği hissi olarak yorumlanır.",
+      "meaning": [
+        "Vefat etmiş ninenin rüyada görülmesi halk arasında çok uğurlu kabul edilir. Güler yüzlü bir nine, onun rahat olduğuna ve evine bereket geleceğine yorulur. Elinden bir şey yemek ya da bir eşya almak, aileden sana geçecek güzel bir şey olarak okunur.",
+        "Nineler, çocukluğun en güvenli köşelerinden biridir. Zor bir hafta geçiriyorsan ya da onun evini, kokusunu özlediysen rüyana gelmesi çok doğal. Onun sık söylediği bir sözü hatırla, belki bugün tam ihtiyacın olan şeydir."
+      ],
+      "variants": [
+        ["Rüyada ölmüş ninenin konuşması", "Ninenin söyledikleri, eski inanışa göre doğru çıkacak bir öğüt ya da müjde sayılır."],
+        ["Rüyada ölmüş ninenin yemek vermesi", "Ondan yemek almak, bolluk ve doyurucu günler olarak tabir edilir."],
+        ["Rüyada ölmüş ninenin evini görmek", "Ninenin evi, köklerine duyduğun özlemi ve aile içinde bir buluşmayı anlatır."],
+        ["Rüyada ölmüş ninenin ağlaması", "Ağlayan nine kötüye yorulmaz. Onu daha sık anman gerektiğini düşündüğünü gösterir."]
+      ],
+      "good": "Çok uğurlu sayılır. Huzurlu bir nine bereket ve gönül rahatlığı demektir.",
+      "match": ["ölmüş ninem", "rahmetli ninem", "rahmetli anneannem", "rahmetli babaannem", "ölmüş anneannem", "ölmüş babaannem"]
+    },
+    "en": {
+      "name": "Late grandmother",
+      "title": "Dreaming of your deceased grandmother",
+      "short": "Dreaming of your grandmother who has passed is read as blessings, family peace and a sense that she's still looking out for you.",
+      "meaning": [
+        "In Turkish folk belief a late grandmother in your dream is a very good sign. If she smiles, she's said to be at rest and your home is about to be blessed with plenty. Eating from her hand or receiving one of her things means something good is being handed down to you.",
+        "Grandmothers are often the safest corner of childhood. If your week has been hard, or you've been missing her house and its smell, it's natural she'd visit. Think of a phrase she used to say. It might be exactly what you need today."
+      ],
+      "variants": [
+        ["Your late grandmother talking", "Her words are taken as advice or good news that will prove true."],
+        ["Your late grandmother feeding you", "Plenty and daily bread, in the old sense."],
+        ["Her house", "A longing for your roots and a family gathering ahead."],
+        ["Your late grandmother crying", "Not a bad sign. It suggests you'd like to remember her more often."]
+      ],
+      "good": "A very good sign: blessings and peace of mind.",
+      "match": ["late grandmother", "dead grandmother", "deceased grandma", "grandma who passed", "late granny"]
+    }
+  },
+  {
+    "id": "deceased-grandfather",
+    "cat": "people",
+    "related": ["grandfather", "deceased-father", "deceased-relative-talking", "wise-old-man"],
+    "tr": {
+      "name": "Ölmüş dede",
+      "title": "Rüyada ölmüş dedeni görmek",
+      "short": "Rüyada ölmüş dedeni görmek uzun ömür, sağlam bir arka ve işlerinde bir kapının açılması olarak yorumlanır.",
+      "meaning": [
+        "Vefat etmiş dedenin rüyaya gelmesi eski tabirlerde iyiye yorulur. Sakin ve güler yüzlü bir dede, onun huzurlu olduğuna, senin de ömrünün bereketli geçeceğine işaret sayılır. Sana bir şey vermesi, bir fırsatın ya da aileden kalan bir değerin sana ulaşacağı şeklinde okunur.",
+        "Dedeler rüyada çoğu zaman bir karar anında belirir. Onun sakin aklı, acele etmemen gereken bir konuya işaret ediyor olabilir. Aklına gelen bir hatıra varsa onu bir kardeşinle ya da kuzeninle paylaş, eski anılar insanı toparlar."
+      ],
+      "variants": [
+        ["Rüyada ölmüş dedenin konuşması", "Dedenin sözü, eski inanışa göre doğru çıkacak bir yol göstericidir."],
+        ["Rüyada ölmüş dedenin para vermesi", "Ondan para almak bereket ve beklenmedik bir kazanç olarak yorumlanır."],
+        ["Rüyada ölmüş dedenin gülmesi", "Gülen bir dede, onun senden memnun olduğuna ve ailede sevince işaret sayılır."],
+        ["Rüyada ölmüş dedeyi hasta görmek", "Hasta görünmesi onu anma isteğini anlatır. Onun adına küçük bir iyilik yapmak iyi gelir."]
+      ],
+      "good": "İyiye yorulur. Huzurlu bir dede uzun ömür ve destek demektir.",
+      "match": ["ölmüş dedem", "rahmetli dedem", "ölen dedem", "merhum dedem"]
+    },
+    "en": {
+      "name": "Late grandfather",
+      "title": "Dreaming of your deceased grandfather",
+      "short": "Dreaming of your late grandfather is read as long life, solid backing and a door opening in your affairs.",
+      "meaning": [
+        "Old dream books take a late grandfather's visit kindly. If he looks calm and smiles, he's said to be at peace and your own years ahead are blessed. If he hands you something, an opportunity or a family keepsake is expected to reach you.",
+        "Grandfathers often appear when there's a decision to make. His unhurried way might be pointing at something you shouldn't rush. If a memory of him came back, share it with a sibling or cousin. Old stories have a way of steadying people."
+      ],
+      "variants": [
+        ["Your late grandfather talking", "His words are traditionally seen as true guidance."],
+        ["Your late grandfather giving you money", "Plenty and an unexpected gain."],
+        ["Your late grandfather laughing", "He's pleased with you and joy is coming to the family."],
+        ["Your late grandfather looking ill", "A wish to remember him. A small kindness in his name feels right."]
+      ],
+      "good": "A good sign: long life and support.",
+      "match": ["late grandfather", "dead grandfather", "deceased grandpa", "grandpa who passed", "late granddad"]
+    }
+  },
+  {
+    "id": "partner",
+    "cat": "people",
+    "related": ["fiance", "ex-partner", "crush", "husband"],
+    "tr": {
+      "name": "Sevgili",
+      "title": "Rüyada sevgilini görmek",
+      "short": "Rüyada sevgilini görmek ilişkide güven, aranızdaki bağın güçlenmesi ya da konuşulması gereken bir konu olarak yorumlanır.",
+      "meaning": [
+        "Rüyada sevgiliyi mutlu ve yakın görmek, eski tabirlerde ilişkinin sağlam bir zemine oturacağına yorulur. Birlikte gülmek, gezmek ya da sakin bir sohbet, önünüzdeki günlerin keyifli geçeceğine işaret sayılır. Uzak duran ya da sessiz bir sevgili ise aradaki küçük bir mesafeyi anlatır.",
+        "Gün içinde en çok düşündüğün kişiyi rüyada görmek şaşırtıcı değil. Önemli olan rüyadaki his: rahattıysan güvende hissediyorsun. Kaygılıysan belki ona söylemek istediğin ama ertelediğin bir şey var. Bunu sakin bir anda açmak, kafanda büyütmekten iyidir."
+      ],
+      "variants": [
+        ["Rüyada sevgilinin seni terk etmesi", "Tabirlerde tersine yorulur, bağınızın güçleneceğine işaret eder. Çoğu zaman sadece kaybetme korkusunun rüyaya yansımasıdır."],
+        ["Rüyada sevgilinle kavga etmek", "Kavga, aranızdaki bir gerginliğin konuşulup çözüleceğine yorulur."],
+        ["Rüyada sevgilinin ağlaması", "Ağlayan sevgili, onun bir derdinin hafifleyeceğine ve sana açılacağına işaret sayılır."],
+        ["Rüyada sevgilinin başkasıyla olması", "Bu rüya gerçeği değil, ilgi görmeye ve emin olmaya duyduğun ihtiyacı anlatır."],
+        ["Rüyada sevgilinin hediye vermesi", "Hediye, ilişkide tatlı bir sürpriz ya da güzel bir haber olarak tabir edilir."]
+      ],
+      "good": "Genelde iyiye yorulur. Sevgili rüyası güven ve yakınlık demektir.",
+      "match": ["sevgili", "sevgilim", "erkek arkadaşım", "kız arkadaşım", "flörtüm"]
+    },
+    "en": {
+      "name": "Partner",
+      "title": "Dreaming of your boyfriend or girlfriend",
+      "short": "Dreaming of your partner usually reflects trust, a bond getting stronger, or something between you that wants talking about.",
+      "meaning": [
+        "Seeing your partner happy and close in a dream is traditionally read as the relationship settling onto firm ground. Laughing together, going out or a calm talk suggests the coming days will be easy. A distant or silent partner points to a small gap you can feel between you.",
+        "It's no surprise to dream of the person you think about most. What matters is the feeling. If you were relaxed, you feel safe. If you were anxious, there may be something you want to say and keep putting off. Raising it calmly beats letting it grow in your head."
+      ],
+      "variants": [
+        ["Your partner leaving you", "Read in reverse as a stronger bond. Usually it's just a fear of losing them showing up at night."],
+        ["Arguing with your partner", "A tension that will be talked through and settled."],
+        ["Your partner crying", "A worry of theirs easing and them opening up to you."],
+        ["Your partner with someone else", "Rarely about reality. It reflects a need for attention and reassurance."],
+        ["Your partner giving you a gift", "A sweet surprise or good news in the relationship."]
+      ],
+      "good": "Mostly a good sign: trust and closeness.",
+      "match": ["boyfriend", "girlfriend", "partner", "my boyfriend", "my girlfriend", "bf", "gf"]
+    }
+  },
+  {
+    "id": "fiance",
+    "cat": "people",
+    "related": ["partner", "groom", "bride", "husband"],
+    "tr": {
+      "name": "Nişanlı",
+      "title": "Rüyada nişanlını görmek",
+      "short": "Rüyada nişanlını görmek planlarının yolunda gitmesi, heyecan ve önündeki yeni döneme hazırlık olarak yorumlanır.",
+      "meaning": [
+        "Nişanlıyı rüyada güler yüzlü görmek, eski tabirlerde birlikte kurulan planların güzel bir şekilde tamamlanacağına yorulur. Nişanlınla bir şey seçmek, ev bakmak ya da hazırlık yapmak işlerin yolunda gideceğine işaret sayılır. Nişanlı değilsen bu rüya, hayatında bir söz verme ya da bağlanma anını anlatır.",
+        "Nişanlılık dönemi tatlı ama yoğundur: listeler, aileler, bütçeler. Rüya bu yükün bir kısmını gece işliyor olabilir. Bir hafta boyunca düğün konusunu bir akşam tamamen kapatıp sadece ikiniz vakit geçirmek iyi gelir."
+      ],
+      "variants": [
+        ["Rüyada nişanın atılması", "Nişanın atılması korkutur ama tabirlerde tersine, bağın güçlenmesi ve kaygının yersiz çıkması olarak okunur."],
+        ["Rüyada nişanlınla kavga etmek", "Kavga, hazırlık stresinin konuşularak hafifleyeceğine işaret eder."],
+        ["Rüyada nişanlı değilken nişanlı görmek", "Bekar biri için nişanlı görmek, yeni bir taahhüt ya da önemli bir söz vermek olarak yorumlanır."],
+        ["Rüyada nişan yüzüğü takmak", "Yüzük takmak, verilen sözlerin tutulacağına ve güvenli bir döneme yorulur."]
+      ],
+      "good": "İyiye yorulur. Nişanlı rüyası tutulan sözler ve güzel planlar demektir.",
+      "match": ["nişanlı", "nişanlım", "nişanlımı", "müstakbel eşim"]
+    },
+    "en": {
+      "name": "Fiancé",
+      "title": "Dreaming of your fiancé",
+      "short": "Dreaming of your fiancé points to plans on track, excitement and getting ready for a new chapter.",
+      "meaning": [
+        "A smiling fiancé in a dream is traditionally read as plans you're making together ending well. Choosing things, house-hunting or preparing side by side suggests everything is moving in the right direction. If you aren't engaged, the dream is about a promise or commitment in your life.",
+        "Engagements are sweet and busy at once: lists, families, budgets. Part of that load gets processed at night. Try one evening this week where wedding talk is off the table and it's just the two of you."
+      ],
+      "variants": [
+        ["The engagement being called off", "Scary, but read in reverse: a stronger bond and worries that won't come true."],
+        ["Arguing with your fiancé", "Planning stress easing once you talk it out."],
+        ["A fiancé when you're single", "A new commitment or an important promise ahead."],
+        ["Putting on an engagement ring", "Promises kept and a secure period."]
+      ],
+      "good": "A good sign: kept promises and good plans.",
+      "match": ["fiance", "fiancé", "fiancee", "fiancée", "engaged"]
+    }
+  },
+  {
+    "id": "ex-partner",
+    "cat": "people",
+    "related": ["ex-partner-meeting", "ex-spouse", "partner", "someone-who-hurt-you"],
+    "tr": {
+      "name": "Eski sevgili",
+      "title": "Rüyada eski sevgiliyi görmek",
+      "short": "Rüyada eski sevgiliyi görmek çoğu zaman geçmişle barışmayı, kapanan bir sayfayı ve yeni bir başlangıca hazır olmayı anlatır.",
+      "meaning": [
+        "Eski sevgiliyi rüyada görmek en çok merak edilen rüyalardan biri ve genelde onunla değil, o dönemle ilgilidir. Eski tabirlerde eski sevgilinin güler yüzle görülmesi geçmişteki bir kırgınlığın kapanmasına, uzakta durması ise artık sayfayı çevirdiğine yorulur. Onunla sakin konuşmak, içindeki bir düğümün çözüleceğine işaret sayılır.",
+        "Bu rüya geri dönme isteği anlamına gelmez. Daha çok o ilişkide hissettiğin bir duyguyu, mesela heyecanı, rahatlığı ya da kırgınlığı şu an tekrar yaşadığını gösterir. Kendine sor: o günlerden neyi özlüyorsun, neyi asla geri istemiyorsun. Cevap sana kişiden çok kendinle ilgili bir şey söyler."
+      ],
+      "variants": [
+        ["Rüyada eski sevgilinle konuşmak", "Konuşmak, geçmişle ilgili kafanda kalan bir sorunun cevabını bulacağına ve rahatlayacağına yorulur."],
+        ["Rüyada eski sevgilinin seni özlemesi", "Bu rüya genelde değer görme isteğini anlatır. Kendine gösterdiğin ilgiyi artırmanın zamanı olabilir."],
+        ["Rüyada eski sevgilinin evlendiğini görmek", "Onun evlenmesi, senin için o sayfanın tamamen kapanacağına ve yeni bir döneme geçeceğine işaret eder."],
+        ["Rüyada eski sevgiliyle barışmak", "Barışmak, eski bir kırgınlığı içinde affetmen ve hafiflemen olarak yorumlanır."],
+        ["Rüyada eski sevgilinin ağlaması", "Ağlayan eski sevgili, o dönemle ilgili pişmanlıkların ya da sitemlerin yatışacağına yorulur."]
+      ],
+      "good": "Kötüye yorulmaz. Eski sevgili rüyası genelde geçmişle barışmak ve rahatlamak demektir.",
+      "match": ["eski sevgili", "eski sevgilim", "ex", "eski erkek arkadaşım", "eski kız arkadaşım", "eskimi"]
+    },
+    "en": {
+      "name": "Ex",
+      "title": "Dreaming about your ex",
+      "short": "Dreaming about your ex usually has more to do with making peace with the past and being ready for something new than with the person.",
+      "meaning": [
+        "Ex dreams are among the most searched, and they're rarely about the ex. In dream readings a smiling ex means an old hurt is closing up, while an ex who keeps their distance means you've turned the page. A calm conversation suggests a knot inside you is loosening.",
+        "The dream doesn't mean you want them back. It usually shows a feeling from that time, excitement, ease or hurt, is active in your life again. Ask yourself what you miss from those days and what you'd never want back. The answer tells you more about you than about them."
+      ],
+      "variants": [
+        ["Talking with your ex", "You'll find an answer to an old question and feel lighter."],
+        ["Your ex missing you", "Usually reflects your wish to feel valued. Time to give yourself more of that attention."],
+        ["Your ex getting married", "That chapter closing for good and a new one opening for you."],
+        ["Getting back together with your ex", "Forgiving an old hurt in your own heart."],
+        ["Your ex crying", "Regrets or old blame from that time settling down."]
+      ],
+      "good": "Not a bad sign. Mostly about making peace with the past and feeling lighter.",
+      "match": ["ex", "my ex", "ex-boyfriend", "ex-girlfriend", "ex boyfriend", "ex girlfriend", "former partner"]
+    }
+  },
+  {
+    "id": "ex-partner-meeting",
+    "cat": "people",
+    "related": ["ex-partner", "old-friend", "lost-touch", "stranger"],
+    "tr": {
+      "name": "Eski sevgiliyle karşılaşmak",
+      "title": "Rüyada eski sevgiliyle karşılaşmak",
+      "short": "Rüyada eski sevgiliyle karşılaşmak, geçmişten kalan bir duygunun bugün başka bir kılıkta karşına çıktığını gösterir.",
+      "meaning": [
+        "Eski sevgiliye beklenmedik bir yerde rastlamak, tabirlerde geçmişten gelen bir haber ya da eski bir konunun yeniden açılması olarak yorumlanır. Karşılaşma sakin geçtiyse o konunun tatlıya bağlanacağına, tuhaf geçtiyse artık tamamen geride bırakman gerektiğine işaret sayılır.",
+        "Bu rüya çoğu zaman yeni bir duruma girerken gelir: yeni iş, yeni şehir, yeni insanlar. Zihnin eski bir tecrübeyle bugünü karşılaştırıyor. O ilişkiden öğrendiğin bir şeyi hatırla, şimdi işine yarayacak."
+      ],
+      "variants": [
+        ["Rüyada eski sevgilinin seni görmezden gelmesi", "Seni görmemesi, senin o dönemi geride bıraktığına ve ondan bağımsızlaştığına yorulur."],
+        ["Rüyada eski sevgilinin sana bakması", "Uzun uzun bakması, geçmişte yarım kalan bir konuşmayı içinde tamamlamak istediğini gösterir."],
+        ["Rüyada eski sevgiliyi kalabalıkta görmek", "Kalabalıkta görmek, artık sıradan bir hatıraya dönüştüğüne ve yükünün hafiflediğine işaret eder."],
+        ["Rüyada eski sevgiliyi yeni biriyle görmek", "Onu başka biriyle görmek, senin de yeni şeylere yer açtığını anlatır."]
+      ],
+      "good": "Kötüye yorulmaz. Karşılaşma rüyası çoğunlukla geçmişi kapatmak demektir.",
+      "match": ["eski sevgiliyle karşılaştım", "eski sevgilimi gördüm", "eskimle karşılaştım", "eski sevgilime rastladım"]
+    },
+    "en": {
+      "name": "Running into your ex",
+      "title": "Dreaming of running into your ex",
+      "short": "Running into an ex in a dream shows an old feeling turning up in your present life wearing different clothes.",
+      "meaning": [
+        "Bumping into an ex somewhere unexpected is traditionally read as news from the past or an old topic coming back up. If the meeting was calm, the matter ends well. If it felt awkward, it's a sign to leave it behind completely.",
+        "This dream often comes when you're stepping into something new: a job, a city, new people. Your mind is comparing an old experience with today. Think of one thing that relationship taught you. It's likely useful right now."
+      ],
+      "variants": [
+        ["Your ex ignoring you", "You've moved past that time and stand on your own."],
+        ["Your ex staring at you", "You want to finish an old conversation, at least in your own head."],
+        ["Seeing your ex in a crowd", "They've become an ordinary memory and the weight is lifting."],
+        ["Seeing your ex with someone new", "You're making room for new things too."]
+      ],
+      "good": "Not a bad sign. Mostly about closing the past.",
+      "match": ["ran into my ex", "saw my ex", "bumped into my ex", "met my ex"]
+    }
+  },
+  {
+    "id": "crush",
+    "cat": "people",
+    "related": ["partner", "classmates", "coworker", "celebrity"],
+    "tr": {
+      "name": "Hoşlandığın kişi",
+      "title": "Rüyada hoşlandığın kişiyi görmek",
+      "short": "Rüyada hoşlandığın kişiyi görmek heyecanı, umudu ve kendinde beğendiğin bir özelliği o kişide görmeyi anlatır.",
+      "meaning": [
+        "Hoşlandığın birini rüyada görmek eski tabirlerde sevindirici bir haberin ya da beklenen bir mesajın geleceğine yorulur. Onun sana gülümsemesi, karşılıklı bir sıcaklığa ve rahat bir döneme işaret sayılır. Rüyada onunla sohbet etmek, kendini ifade etme cesaretinin arttığını gösterir.",
+        "Gün boyu aklından çıkmayan biri gece de çıkmaz, bu çok normal. Rüya bazen o kişiden çok, onda gördüğün bir özelliği anlatır: neşesi, rahatlığı, kendine güveni. Belki o özellik senin de geliştirmek istediğin bir şey. Rüyayı bir işaret gibi değil, hoş bir his olarak taşı."
+      ],
+      "variants": [
+        ["Rüyada hoşlandığın kişinin seni sevmesi", "Bu rüya en çok değer görme isteğini anlatır. Tabirlerde güzel bir haber ya da iltifat olarak yorumlanır."],
+        ["Rüyada hoşlandığın kişinin seni görmezden gelmesi", "Görmezden gelinmek, kendini kanıtlamak için fazla uğraştığın bir dönemi yansıtır. Biraz rahatlamak iyi gelir."],
+        ["Rüyada hoşlandığın kişiyle konuşmak", "Onunla rahatça konuşmak, çekindiğin bir adımı atma cesaretine yorulur."],
+        ["Rüyada hoşlandığın kişiyi başkasıyla görmek", "Bu rüya kıyaslama ve güvensizlik hissini anlatır. Kendi değerini başkasıyla ölçmemek gerekir."]
+      ],
+      "good": "İyiye yorulur. Hoşlandığın kişiyi görmek umut ve tatlı bir heyecan demektir.",
+      "match": ["hoşlandığım kişi", "hoşlandığım çocuk", "hoşlandığım biri", "platonik aşkım", "beğendiğim kişi", "crush"]
+    },
+    "en": {
+      "name": "Crush",
+      "title": "Dreaming about your crush",
+      "short": "Dreaming about your crush reflects excitement and hope, and often a quality you admire in them that you'd like more of yourself.",
+      "meaning": [
+        "Old dream books read seeing someone you like as good news or a message on its way. If they smile at you, it's taken as warmth on both sides and an easy-going stretch ahead. Chatting with them in the dream suggests you're getting braver at saying what you think.",
+        "Someone who's on your mind all day tends to stay there at night, and that's perfectly normal. The dream is often less about them than about something you see in them: their humour, their ease, their confidence. Maybe that's something you're growing into too. Take the dream as a nice feeling, not a prophecy."
+      ],
+      "variants": [
+        ["Your crush liking you back", "Mostly about wanting to feel valued. Traditionally read as a compliment or good news coming."],
+        ["Your crush ignoring you", "Reflects a phase where you're working hard to prove yourself. Easing off a little helps."],
+        ["Talking with your crush", "Courage to take a step you've been hesitant about."],
+        ["Your crush with someone else", "About comparison and insecurity. Your worth isn't measured against anyone."]
+      ],
+      "good": "A good sign: hope and a sweet kind of excitement.",
+      "match": ["crush", "my crush", "someone i like", "guy i like", "girl i like"]
+    }
+  },
+  {
+    "id": "best-friend",
+    "cat": "people",
+    "related": ["old-friend", "childhood-friend", "fighting-with-friend", "sister"],
+    "tr": {
+      "name": "En yakın arkadaş",
+      "title": "Rüyada en yakın arkadaşını görmek",
+      "short": "Rüyada en yakın arkadaşını görmek sadakat, birlikte gülünecek günler ve ihtiyaç duyduğun desteğin yanında olduğu anlamına gelir.",
+      "meaning": [
+        "Kankanı ya da en yakın arkadaşını rüyada mutlu görmek, tabirlerde dostluğun güçleneceğine ve birlikte sevineceğiniz bir habere yorulur. Onunla gezmek, gülmek ya da sır paylaşmak rahat ve keyifli günler demektir. Arkadaşının sana yardım etmesi, sıkıştığın bir konuda yalnız kalmayacağına işaret sayılır.",
+        "En yakın arkadaşlar rüyada çoğu zaman aynamız gibidir. Onun rüyadaki hâli, senin şu an hissettiğin bir şeyi gösterebilir. Bir süredir konuşmadıysanız kısa bir sesli mesaj bile aradaki havayı tazeler. Belki o da seni düşünüyordur."
+      ],
+      "variants": [
+        ["Rüyada en yakın arkadaşının ağlaması", "Ağlayan arkadaş, onun bir derdinin geçeceğine yorulur. Hâlini sormak iyi bir fikir olabilir."],
+        ["Rüyada en yakın arkadaşının seni terk etmesi", "Bu rüya kaybetme korkusunu anlatır. Tabirlerde tersine, dostluğunuzun sağlamlaşacağına işaret eder."],
+        ["Rüyada en yakın arkadaşının evlenmesi", "Arkadaşının düğünü sevinç, yeni bir dönem ve birlikte kutlanacak bir haber olarak yorumlanır."],
+        ["Rüyada en yakın arkadaşının ölmesi", "Korkutucu görünse de tabirlerde ona uzun ömür ve ilişkinizde yeni bir evre olarak okunur."],
+        ["Rüyada en yakın arkadaşınla gülmek", "Birlikte kahkaha atmak, yakında neşeli bir buluşma ya da ortak bir sevinç olacağına işaret eder."]
+      ],
+      "good": "Çok iyiye yorulur. En yakın arkadaş rüyası destek ve neşe demektir.",
+      "match": ["en yakın arkadaşım", "kankam", "kanka", "can dostum", "bff", "kardeşim gibi arkadaşım"]
+    },
+    "en": {
+      "name": "Best friend",
+      "title": "Dreaming of your best friend",
+      "short": "Dreaming of your best friend means loyalty, laughter ahead and the support you need being right there.",
+      "meaning": [
+        "Seeing your best friend happy in a dream is read as the friendship growing stronger and good news you'll celebrate together. Going out, laughing or sharing secrets points to easy, fun days. If your friend helps you, you won't be left alone with a problem.",
+        "Best friends often act like mirrors in dreams. How she seemed might show how you're feeling. If you haven't talked in a while, even a short voice note freshens things up. She may well be thinking of you too."
+      ],
+      "variants": [
+        ["Your best friend crying", "Her trouble is expected to pass. Checking in would be kind."],
+        ["Your best friend leaving you", "A fear of losing her. Read in reverse as a friendship getting more solid."],
+        ["Your best friend getting married", "Joy, a new chapter and something to celebrate together."],
+        ["Your best friend dying", "Frightening, but traditionally read as long life for her and a new stage in your friendship."],
+        ["Laughing with your best friend", "A cheerful meet-up or shared happy news is on the way."]
+      ],
+      "good": "A very good sign: support and joy.",
+      "match": ["best friend", "bestie", "bff", "best mate", "closest friend"]
+    }
+  },
+  {
+    "id": "old-friend",
+    "cat": "people",
+    "related": ["childhood-friend", "lost-touch", "best-friend", "classmates"],
+    "tr": {
+      "name": "Eski arkadaş",
+      "title": "Rüyada eski bir arkadaşı görmek",
+      "short": "Rüyada eski bir arkadaşı görmek geçmişten gelecek bir haber, tatlı bir hatıra ya da eski bir yeteneğini hatırlaman olarak yorumlanır.",
+      "meaning": [
+        "Uzun zamandır görmediğin bir arkadaşı rüyada görmek, eski tabirlerde ondan ya da o dönemden gelecek bir haber olarak okunur. Güler yüzlü bir eski arkadaş, eski bir dostluğun yeniden canlanacağına işaret sayılır. Onunla birlikte bir yere gitmek, ertelediğin bir planın yeniden gündeme geleceğini anlatır.",
+        "Eski arkadaşlar rüyada çoğu zaman o zamanki seni temsil eder. O dönemde daha cesur, daha rahat ya da daha meraklıysan rüya bu yanını özlediğini söylüyor olabilir. Bu hafta o eski hobini ya da sevdiğin şarkıları bir kez daha aç."
+      ],
+      "variants": [
+        ["Rüyada eski arkadaşla barışmak", "Barışmak, içinde taşıdığın eski bir kırgınlığın hafifleyeceğine yorulur."],
+        ["Rüyada eski arkadaşla konuşmak", "Sohbet, geçmişten işine yarayacak bir bağlantı ya da bilgi bulacağına işaret eder."],
+        ["Rüyada eski arkadaşı ağlarken görmek", "Ağlayan eski arkadaş, ona dair merak ettiğin bir şeyi öğreneceğine yorulur."],
+        ["Rüyada eski arkadaşın evine gitmek", "Eski bir arkadaşın evi, rahat ve güvenli hissettiğin bir döneme dönme isteğini anlatır."]
+      ],
+      "good": "İyiye yorulur. Eski arkadaş rüyası güzel anılar ve geçmişten uğurlu haber demektir.",
+      "match": ["eski arkadaş", "eski arkadaşım", "eski bir arkadaş", "eski dostum"]
+    },
+    "en": {
+      "name": "Old friend",
+      "title": "Dreaming of an old friend",
+      "short": "Dreaming of an old friend points to news from the past, a sweet memory or remembering a side of yourself you'd shelved.",
+      "meaning": [
+        "Seeing a friend you haven't seen in years is traditionally read as news from them or from that period of your life. A smiling old friend suggests an old friendship might come back to life. Going somewhere together hints that a plan you dropped will come up again.",
+        "Old friends in dreams often stand for who you were back then. If you were braver, more relaxed or more curious in those days, the dream may be telling you that you miss that part. Pick up that old hobby or put on the songs you used to love this week."
+      ],
+      "variants": [
+        ["Making up with an old friend", "An old grudge you carry getting lighter."],
+        ["Talking with an old friend", "A useful contact or piece of information from the past."],
+        ["An old friend crying", "You'll hear something you've wondered about them."],
+        ["Going to an old friend's house", "A wish to return to a time when you felt safe and relaxed."]
+      ],
+      "good": "A good sign: happy memories and good news from the past.",
+      "match": ["old friend", "former friend", "friend from years ago", "old mate"]
+    }
+  },
+  {
+    "id": "childhood-friend",
+    "cat": "people",
+    "related": ["old-friend", "younger-self", "classmates", "cousin"],
+    "tr": {
+      "name": "Çocukluk arkadaşı",
+      "title": "Rüyada çocukluk arkadaşını görmek",
+      "short": "Rüyada çocukluk arkadaşını görmek içindeki çocuğun sesini, saf bir sevinci ve kaygısız günlere duyulan özlemi anlatır.",
+      "meaning": [
+        "Çocukluk arkadaşını rüyada görmek, tabirlerde temiz bir kalp ve yakında yaşayacağın içten bir sevinç olarak yorumlanır. Onunla sokakta oynamak, eski mahallede dolaşmak, işlerinin kolaylaşacağına ve dertlerinin hafifleyeceğine işaret sayılır.",
+        "Bu rüya genelde sorumlulukların arttığı, her şeyin ciddileştiği dönemlerde gelir. İçindeki çocuk biraz oyun, biraz da hiçbir şey düşünmeden geçen bir öğleden sonra istiyor olabilir. Bu hafta sırf eğlence için bir şey yap, hiçbir amacı olmasın."
+      ],
+      "variants": [
+        ["Rüyada çocukluk arkadaşınla oynamak", "Birlikte oynamak, kaygılarını bir süre bırakıp rahatlayacağın günlere yorulur."],
+        ["Rüyada çocukluk arkadaşını büyümüş görmek", "Onu yetişkin görmek, senin de ne kadar yol aldığını fark etmen olarak okunur."],
+        ["Rüyada çocukluk arkadaşının evine gitmek", "Eski bir evi görmek, köklerine ve aile sıcaklığına duyduğun özlemi anlatır."],
+        ["Rüyada çocukluk arkadaşınla küs olmak", "Küslük, çocukken kalmış küçük bir kırgınlığı artık bırakabileceğine işaret eder."]
+      ],
+      "good": "İyiye yorulur. Çocukluk arkadaşı rüyası saf sevinç ve hafiflik demektir.",
+      "match": ["çocukluk arkadaşım", "çocukluk arkadaşı", "mahalle arkadaşım", "çocukken arkadaşım"]
+    },
+    "en": {
+      "name": "Childhood friend",
+      "title": "Dreaming of a childhood friend",
+      "short": "Dreaming of a childhood friend brings up your inner child, simple joy and a longing for carefree days.",
+      "meaning": [
+        "Dream books read a childhood friend as a clean heart and a moment of real, uncomplicated happiness coming your way. Playing in the street or wandering the old neighbourhood together suggests things getting easier and worries growing smaller.",
+        "This one tends to show up when life gets serious and responsibilities pile up. Your inner child may be asking for some play and an afternoon with no agenda. Do one thing this week purely for fun, with no point to it at all."
+      ],
+      "variants": [
+        ["Playing with a childhood friend", "Days when you set your worries down and properly relax."],
+        ["Seeing them grown up", "Noticing how far you've come yourself."],
+        ["Their family home", "A longing for your roots and family warmth."],
+        ["Being cross with a childhood friend", "A small hurt from childhood you're finally ready to let go."]
+      ],
+      "good": "A good sign: simple joy and lightness.",
+      "match": ["childhood friend", "friend from childhood", "friend from when i was little", "school friend from childhood"]
+    }
+  },
+  {
+    "id": "fighting-with-friend",
+    "cat": "people",
+    "related": ["best-friend", "ex-friend", "enemy", "old-friend"],
+    "tr": {
+      "name": "Arkadaşla kavga",
+      "title": "Rüyada arkadaşınla kavga etmek",
+      "short": "Rüyada arkadaşınla kavga etmek tabirlerde tersine yorulur ve aranızdaki bağın güçleneceğine, söylenmemiş bir şeyin dile geleceğine işaret eder.",
+      "meaning": [
+        "Eski tabirlerde rüyadaki kavga çoğu zaman barışın ve muhabbetin habercisi sayılır. Arkadaşınla tartışmak, aranızdaki bir yanlış anlaşılmanın gerçek hayatta tatlıya bağlanacağına yorulur. Kavganın sonunda barışmak ise dostluğunuzun eskisinden sağlam olacağı şeklinde okunur.",
+        "Rüyada patlayan şey genelde gündüz yuttuğun bir cümledir. O arkadaşa söyleyemediğin küçük bir sitem varsa rüya onu dışarı vurmuş olabilir. Kavga etmeden, sakin bir dille söylemek ilişkiyi korur. Hiçbir sorun yoksa rüya sadece yorgun bir haftanın gerginliğidir."
+      ],
+      "variants": [
+        ["Rüyada arkadaşınla bağırarak kavga etmek", "Bağırmak, içinde birikmiş bir şeyi söyleme ihtiyacını anlatır. Söylediğinde rahatlayacaksın."],
+        ["Rüyada arkadaşına vurmak", "Vurmak tabirlerde ona fayda sağlayacağın ya da bir konuda yardım edeceğin şeklinde yorumlanır."],
+        ["Rüyada arkadaşınla kavga edip barışmak", "Barışla biten kavga, gerçekte de aranızdaki havanın ısınacağına işaret eder."],
+        ["Rüyada arkadaşının sana küsmesi", "Küsmesi, ona biraz daha ilgi göstermen gerektiğini düşündüğünü gösterebilir."]
+      ],
+      "good": "Kötüye yorulmaz. Arkadaşla kavga rüyası genelde barış ve açık konuşma demektir.",
+      "match": ["arkadaşımla kavga", "arkadaşımla tartıştım", "arkadaşımla kavga ettim", "arkadaşıma kızdım", "arkadaşımla küstük"]
+    },
+    "en": {
+      "name": "Fight with a friend",
+      "title": "Dreaming of fighting with a friend",
+      "short": "Fighting with a friend in a dream is read in reverse: a stronger bond and something unspoken finally being said.",
+      "meaning": [
+        "In traditional readings a dream fight usually announces peace and warmth. Arguing with a friend means a misunderstanding will be smoothed out in real life. Making up at the end of the fight suggests the friendship will be sturdier than before.",
+        "What explodes in a dream is often a sentence you swallowed during the day. If there's a small complaint you never voiced to this friend, the dream let it out. Saying it calmly protects the friendship. If nothing's wrong at all, it's probably just a tiring week talking."
+      ],
+      "variants": [
+        ["Shouting at a friend", "Something has built up that you need to say. You'll feel better once you do."],
+        ["Hitting a friend", "Traditionally read as you helping them or doing them some good."],
+        ["Fighting and then making up", "Things between you warming up in real life too."],
+        ["A friend giving you the silent treatment", "You feel you could be giving them a bit more attention."]
+      ],
+      "good": "Not a bad sign: usually peace and honest talk.",
+      "match": ["fight with my friend", "fought with my friend", "argued with my friend", "argument with a friend", "fighting with a friend"]
+    }
+  },
+  {
+    "id": "ex-friend",
+    "cat": "people",
+    "related": ["fighting-with-friend", "old-friend", "someone-who-hurt-you", "lost-touch"],
+    "tr": {
+      "name": "Küs olduğun arkadaş",
+      "title": "Rüyada küs olduğun arkadaşı görmek",
+      "short": "Rüyada küs olduğun arkadaşı görmek kırgınlığın yumuşadığını, barışma ya da içinde sayfayı kapatma zamanının geldiğini anlatır.",
+      "meaning": [
+        "Küs olduğun ya da artık görüşmediğin bir arkadaşı rüyada görmek, eski tabirlerde aradaki buzların erimesine yorulur. Onunla güler yüzle karşılaşmak barışmaya, selamlaşmak ise kırgınlığın kalbinde hafiflediğine işaret sayılır.",
+        "Bu rüya illa barışman gerektiği anlamına gelmez. Bazen sadece o insanla ilgili duygunu bırakmaya hazır olduğunu gösterir. Barışmak istiyorsan küçük bir mesaj yeter. İstemiyorsan da ona içinden iyi dilekler gönderip yoluna devam edebilirsin."
+      ],
+      "variants": [
+        ["Rüyada küs olduğun arkadaşla barışmak", "Barışmak, gerçek hayatta da bir adımın karşılık bulacağına ya da içindeki öfkenin dineceğine yorulur."],
+        ["Rüyada küs olduğun arkadaşın seni görmezden gelmesi", "Görmezden gelinmek, onun onayına artık ihtiyacın olmadığını fark etmen olarak okunur."],
+        ["Rüyada küs olduğun arkadaşın ağlaması", "Ağlaması, aranızdaki meselede onun da üzüldüğünü düşündüğünü gösterir."],
+        ["Rüyada küs olduğun arkadaşla konuşmak", "Konuşmak, yarım kalan şeyleri en azından kendi içinde tamamlayacağına işaret eder."]
+      ],
+      "good": "İyiye yorulur. Küs arkadaş rüyası kırgınlığın hafiflemesi demektir.",
+      "match": ["küs olduğum arkadaş", "küs olduğum arkadaşım", "küstüğüm arkadaş", "eski arkadaşımla küsüz", "görüşmediğim arkadaş"]
+    },
+    "en": {
+      "name": "Ex-friend",
+      "title": "Dreaming of an ex-friend",
+      "short": "Dreaming of a friend you fell out with shows the hurt softening and the time coming to make up or quietly close that chapter.",
+      "meaning": [
+        "Dreaming of a friend you're no longer speaking to is traditionally read as the ice beginning to melt. Meeting with a smile points to making up, and simply saying hello means the hurt has eased in your heart.",
+        "It doesn't mean you have to reconcile. Sometimes it shows you're ready to put the feelings down. If you'd like to make peace, a short message is enough. If not, wish them well in your head and carry on."
+      ],
+      "variants": [
+        ["Making up with an ex-friend", "A step toward them being welcomed, or your anger settling."],
+        ["An ex-friend ignoring you", "You no longer need their approval."],
+        ["An ex-friend crying", "You sense they were hurt by what happened too."],
+        ["Talking with an ex-friend", "Finishing what was left unsaid, at least inside yourself."]
+      ],
+      "good": "A good sign: the hurt getting lighter.",
+      "match": ["ex-friend", "ex friend", "former friend", "friend i fell out with", "friend i don't talk to"]
+    }
+  },
+  {
+    "id": "lost-touch",
+    "cat": "people",
+    "related": ["old-friend", "ex-friend", "childhood-friend", "someone-who-died"],
+    "tr": {
+      "name": "Uzun zamandır görmediğin biri",
+      "title": "Rüyada uzun zamandır görmediğin birini görmek",
+      "short": "Rüyada uzun zamandır görmediğin birini görmek beklenmedik bir haber, bir tekrar buluşma ya da geçmişten bir dersin hatırlanması olarak yorumlanır.",
+      "meaning": [
+        "Yıllardır görmediğin birinin rüyana girmesi, eski tabirlerde ondan ya da onun çevresinden haber alacağına yorulur. Halk arasında bu kişinin yakında gerçekten karşına çıkabileceği de söylenir. Sağlıklı ve neşeli görünmesi, onunla ilgili güzel şeyler duyacağına işaret sayılır.",
+        "Bazen bir koku, bir şarkı ya da sosyal medyada gördüğün bir fotoğraf bu kişiyi zihnine geri getirir. Rüya onunla ilgili tamamlanmamış bir duyguyu da gösterebilir. Merak ediyorsan bir selam göndermek zararsızdır. Etmiyorsan bu sadece güzel bir hatıranın uğrayışıdır."
+      ],
+      "variants": [
+        ["Rüyada görmediğin birinin seni araması", "Seni araması, gerçekten ondan ya da ortak bir tanıdıktan haber geleceğine yorulur."],
+        ["Rüyada görmediğin biriyle sarılmak", "Sarılmak, o kişiyle ilgili içinde kalan bir özlemin dile gelmesi ve hafiflemesidir."],
+        ["Rüyada görmediğin birini değişmiş görmek", "Onu çok değişmiş görmek, senin de o zamandan bu yana değiştiğini fark ettiğini anlatır."],
+        ["Rüyada görmediğin birini evinde görmek", "Evinde misafir etmek, hayatına yeniden girecek eski bir bağlantıya işaret sayılır."]
+      ],
+      "good": "İyiye yorulur. Uzun zamandır görmediğin birini görmek haber ve tatlı bir buluşma demektir.",
+      "match": ["uzun zamandır görmediğim", "yıllardır görmediğim", "görüşmediğim biri", "uzun süredir görmediğim"]
+    },
+    "en": {
+      "name": "Someone you lost touch with",
+      "title": "Dreaming of someone you haven't seen in years",
+      "short": "Dreaming of someone you've lost touch with is read as unexpected news, a reunion or an old lesson coming back to mind.",
+      "meaning": [
+        "When someone from years ago walks into your dream, old dream books say you'll hear from them or from people around them. Folk belief even says they may turn up in real life soon. If they look healthy and cheerful, the news will be good.",
+        "A smell, a song or a photo you scrolled past can bring someone back into your head. The dream may also point to an unfinished feeling about them. If you're curious, sending a hello does no harm. If not, it's simply a nice memory dropping by."
+      ],
+      "variants": [
+        ["Them calling you", "News from them or from someone you both know."],
+        ["Hugging them", "A buried longing being voiced and getting lighter."],
+        ["Seeing them very changed", "Noticing how much you've changed since then too."],
+        ["Them visiting your home", "An old connection coming back into your life."]
+      ],
+      "good": "A good sign: news and a sweet reunion.",
+      "match": ["haven't seen in years", "lost touch", "someone from my past", "haven't spoken to in years"]
+    }
+  },
+  {
+    "id": "stranger",
+    "cat": "people",
+    "related": ["unknown-man", "unknown-woman", "crowd", "guest"],
+    "tr": {
+      "name": "Tanımadığın biri",
+      "title": "Rüyada tanımadığın birini görmek",
+      "short": "Rüyada tanımadığın birini görmek hayatına girecek yeni bir insan, yeni bir fırsat ya da kendinde henüz tanımadığın bir yön olarak yorumlanır.",
+      "meaning": [
+        "Rüyada tanımadığın biriyle karşılaşmak eski tabirlerde yeni bir tanışıklık, bir haber ya da yeni bir işin habercisi sayılır. Yüzü güler ve tavrı dost canlısıysa bu tanışıklık iyi gelir. Seninle konuşup bir şey anlatması, bir konuda beklemediğin bir yerden bilgi alacağına yorulur.",
+        "Rüyalarda tanımadığımız insanlar çoğu zaman kendimizin bilmediğimiz bir yanını taşır. O kişide dikkatini çeken neydi: rahatlığı mı, cesareti mi, sessizliği mi? Belki şu sıralar o özelliğe ihtiyacın var. Yeni ortamlara biraz daha açık olmak bu hafta iyi gelir."
+      ],
+      "variants": [
+        ["Rüyada tanımadığın birinin seni takip etmesi", "Takip edilmek, kaçtığın bir konunun peşini bırakmadığını anlatır. Onu ele aldığında rahatlayacaksın."],
+        ["Rüyada tanımadığın biriyle konuşmak", "Yabancıyla sohbet, yeni bir fikir ya da işine yarayacak bir tavsiye olarak yorumlanır."],
+        ["Rüyada tanımadığın birinin evine girmesi", "Evine yabancı girmesi, hayatına yeni bir insan ya da yeni bir düzen gireceğine işaret sayılır."],
+        ["Rüyada tanımadığın birinin sana hediye vermesi", "Yabancıdan hediye almak, beklenmedik bir şans ya da sürpriz olarak tabir edilir."]
+      ],
+      "good": "Genelde iyiye yorulur. Tanımadığın biri yeni insanlar ve yeni fırsatlar demektir.",
+      "match": ["tanımadığım biri", "yabancı biri", "yabancı", "tanımadığım kişi", "hiç tanımadığım"]
+    },
+    "en": {
+      "name": "Stranger",
+      "title": "Dreaming of a stranger",
+      "short": "Dreaming of a stranger points to a new person entering your life, a new opportunity, or a side of yourself you haven't met yet.",
+      "meaning": [
+        "Meeting someone you don't know in a dream is traditionally read as a new acquaintance, a piece of news or new work on the way. If they're friendly and smiling, the connection will be a good one. If they tell you something, you may learn a useful thing from an unexpected source.",
+        "Strangers in dreams often carry a part of us we don't recognise yet. What stood out about them: their ease, their nerve, their quiet? Maybe that's what you need right now. Being a little more open to new places and people this week will do you good."
+      ],
+      "variants": [
+        ["A stranger following you", "Something you're avoiding won't go away. Facing it will bring relief."],
+        ["Talking with a stranger", "A fresh idea or advice that turns out to be useful."],
+        ["A stranger entering your home", "A new person or a new routine coming into your life."],
+        ["A stranger giving you a gift", "Unexpected luck or a nice surprise."]
+      ],
+      "good": "Mostly a good sign: new people and new chances.",
+      "match": ["stranger", "strangers", "someone i didn't know", "unknown person", "a person i don't know"]
+    }
+  },
+  {
+    "id": "unknown-man",
+    "cat": "people",
+    "related": ["stranger", "unknown-woman", "old-man", "police-officer"],
+    "tr": {
+      "name": "Tanımadığın erkek",
+      "title": "Rüyada tanımadığın bir erkek görmek",
+      "short": "Rüyada tanımadığın bir erkek görmek tabirlerde bir düşman değil, işlerinde güç, karar ve harekete geçme cesareti olarak yorumlanır.",
+      "meaning": [
+        "Eski rüya tabirlerinde yabancı bir erkek, kişinin iş hayatındaki gücünü ve önündeki fırsatları temsil eder. Genç, temiz giyimli ve güler yüzlü bir erkek, bir işin açılacağına ve beklediğin bir haberin geleceğine yorulur. Asık suratlı biri ise dikkat etmen gereken bir rekabeti anlatır.",
+        "Bu figür çoğu zaman senin içindeki kararlı, harekete geçen tarafı simgeler. Belki bir konuda inisiyatif alman gerekiyor ve rüyan bunu bir yabancının kılığında gösteriyor. Rüyada korktuysan, bu genelde yeni bir sorumluluk öncesindeki doğal tedirginliktir."
+      ],
+      "variants": [
+        ["Rüyada tanımadığın bir erkeğin peşinden gelmesi", "Peşinden gelmesi, ertelediğin bir kararın seni beklediğini anlatır. Karar verince bu his geçer."],
+        ["Rüyada tanımadığın bir erkekle konuşmak", "Konuşmak, iş ya da okul hayatında işine yarayacak yeni bir bağlantıya işaret sayılır."],
+        ["Rüyada siyah giyimli bir erkek görmek", "Siyahlı bir yabancı, ciddiyet isteyen bir konuyu temsil eder. Sakin kalırsan iyi sonuçlanır."],
+        ["Rüyada tanımadığın bir erkeğin evinde olması", "Evde yabancı bir erkek, eve gelecek bir yardım ya da tamir edilecek bir işin çözülmesi olarak yorumlanır."]
+      ],
+      "good": "Çoğunlukla iyiye yorulur. Tanımadığın erkek güç ve yeni fırsat demektir.",
+      "match": ["tanımadığım bir erkek", "tanımadığım adam", "yabancı bir adam", "yabancı erkek", "bir adam vardı"]
+    },
+    "en": {
+      "name": "Unknown man",
+      "title": "Dreaming of a man you don't know",
+      "short": "An unknown man in a dream is rarely a threat in dream readings. He usually stands for drive, decisions and the courage to act.",
+      "meaning": [
+        "In old dream books an unfamiliar man represents your strength in work and the openings in front of you. A young, neat, friendly man is read as a door opening and news you've been waiting for. A grim-faced one points to a bit of competition worth keeping an eye on.",
+        "He often stands for the decisive, get-things-done part of you. Maybe something needs you to take the lead and your mind dressed it up as a stranger. If you felt scared, it's usually the normal jitters that come before taking on something new."
+      ],
+      "variants": [
+        ["An unknown man following you", "A decision you've postponed is waiting. The feeling fades once you decide."],
+        ["Talking with an unknown man", "A new useful connection at work or school."],
+        ["A man dressed in black", "Something that needs seriousness. Stay calm and it ends well."],
+        ["An unknown man in your home", "Help arriving at home or a nagging repair finally getting sorted."]
+      ],
+      "good": "Mostly a good sign: strength and a new opening.",
+      "match": ["unknown man", "a man i didn't know", "strange man", "a man i don't know", "random man"]
+    }
+  },
+  {
+    "id": "unknown-woman",
+    "cat": "people",
+    "related": ["stranger", "unknown-man", "old-woman", "future-self"],
+    "tr": {
+      "name": "Tanımadığın kadın",
+      "title": "Rüyada tanımadığın bir kadın görmek",
+      "short": "Rüyada tanımadığın bir kadın görmek bereket, yeni bir dönem ve içindeki sezgilere kulak vermen gerektiği şeklinde yorumlanır.",
+      "meaning": [
+        "Eski tabirlerde yabancı bir kadın, dünyalık işler ve bolluk olarak görülür. Güzel, bakımlı ve güler yüzlü bir kadın, önündeki günlerin bereketli geçeceğine ve yeni bir döneme gireceğine işaret sayılır. Sana bir şey söylüyorsa bu sözü dikkate değer bir sezgi olarak okumak gerekir.",
+        "Kadınların rüyasında tanımadıkları bir kadın, çoğu zaman olmak istedikleri ya da zamanla dönüştükleri kişinin yansımasıdır. Rüyadaki kadının tavrına, giyimine, ses tonuna dikkat et. Ona özendiysen bu, kendinde geliştirmek istediğin bir şeyi gösteriyor."
+      ],
+      "variants": [
+        ["Rüyada tanımadığın bir kadınla konuşmak", "Onunla konuşmak, bir konuda içinden gelen sesi dinlemen gerektiğine yorulur."],
+        ["Rüyada yaşlı tanımadığın bir kadın görmek", "Yaşlı bir yabancı kadın, tecrübeli birinden alacağın akıllıca bir tavsiye olarak tabir edilir."],
+        ["Rüyada tanımadığın bir kadının ağlaması", "Ağlayan bir kadın, içinde tuttuğun bir duygunun dışarı çıkmak istediğini anlatır."],
+        ["Rüyada tanımadığın bir kadının evine gelmesi", "Evine gelen bir kadın, bereket ve evde sevindirici bir gelişme olarak yorumlanır."]
+      ],
+      "good": "İyiye yorulur. Tanımadığın kadın bereket ve yeni bir başlangıç demektir.",
+      "match": ["tanımadığım bir kadın", "yabancı bir kadın", "tanımadığım kadın", "bir kadın vardı"]
+    },
+    "en": {
+      "name": "Unknown woman",
+      "title": "Dreaming of a woman you don't know",
+      "short": "An unknown woman in a dream is read as plenty, a new phase in life and a nudge to trust your instincts.",
+      "meaning": [
+        "Traditional dream books link an unfamiliar woman with worldly affairs and abundance. A lovely, well-kept, friendly woman suggests good days ahead and a new chapter starting. If she tells you something, treat it as an instinct worth listening to.",
+        "For a woman dreamer, an unknown woman is often a reflection of who she wants to become or is growing into. Notice her manner, her clothes, her voice. If you admired her, she's showing you something you'd like to build in yourself."
+      ],
+      "variants": [
+        ["Talking with an unknown woman", "Listen to your gut on something."],
+        ["An older unknown woman", "Sensible advice from someone with experience."],
+        ["An unknown woman crying", "A feeling you've held in wants out."],
+        ["An unknown woman coming to your home", "Plenty and a happy development at home."]
+      ],
+      "good": "A good sign: plenty and a fresh start.",
+      "match": ["unknown woman", "a woman i didn't know", "strange woman", "a woman i don't know", "random woman"]
+    }
+  },
+  {
+    "id": "crowd",
+    "cat": "people",
+    "related": ["stranger", "classmates", "celebrity", "guest"],
+    "tr": {
+      "name": "Kalabalık",
+      "title": "Rüyada kalabalık görmek",
+      "short": "Rüyada kalabalık görmek hareketli günler, sosyal bir dönem ve çevrenin genişlemesi olarak yorumlanır.",
+      "meaning": [
+        "Eski tabirlerde kalabalık, rızkın ve haberlerin çoğalması olarak görülür. Neşeli bir kalabalık düğün, kutlama ya da sevinçli bir toplanmaya işaret eder. Kalabalığın içinde rahatça dolaşmak, çevrende sevildiğine ve sözünün dinleneceğine yorulur.",
+        "Kalabalık rüyası bazen sosyal bir yorgunluğu, bazen de görünür olma isteğini anlatır. Rüyada kendini kaybolmuş hissettiysen herkesin isteklerine yetişmeye çalıştığın bir dönemde olabilirsin. Kendine sessiz bir akşam ayırmak bu hafta çok iyi gelebilir."
+      ],
+      "variants": [
+        ["Rüyada kalabalıkta kaybolmak", "Kaybolmak, çok fazla şeye aynı anda yetişmeye çalıştığını anlatır. Biraz yavaşlamak iyi gelir."],
+        ["Rüyada evde kalabalık görmek", "Evin kalabalık olması misafir, kutlama ya da aileye gelecek bir sevinç olarak yorumlanır."],
+        ["Rüyada kalabalığın önünde konuşmak", "Kalabalığa konuşmak, sesini duyuracağın ve takdir göreceğin bir duruma işaret sayılır."],
+        ["Rüyada kalabalıktan kaçmak", "Kalabalıktan kaçmak, biraz yalnız kalma ve kafa dinleme ihtiyacını gösterir."]
+      ],
+      "good": "Genelde iyiye yorulur. Kalabalık rüyası hareketli ve bereketli günler demektir.",
+      "match": ["kalabalık", "insan kalabalığı", "bir sürü insan", "çok insan", "izdiham"]
+    },
+    "en": {
+      "name": "Crowd",
+      "title": "Dreaming of a crowd of people",
+      "short": "Dreaming of a crowd points to busy days, a sociable stretch and your circle getting wider.",
+      "meaning": [
+        "Old dream books read a crowd as more of everything: more news, more chances, more coming in. A cheerful crowd points to a wedding or a celebration. Moving through a crowd easily suggests people around you like you and listen to you.",
+        "Crowd dreams can show social tiredness, or a wish to be seen. If you felt lost in the crowd, you may be trying to keep up with everyone's needs at once. A quiet evening on your own would likely do you a lot of good this week."
+      ],
+      "variants": [
+        ["Getting lost in a crowd", "Trying to keep up with too much at once. Slowing down helps."],
+        ["A crowded house", "Guests, a celebration or happy family news."],
+        ["Speaking in front of a crowd", "Getting your voice heard and being appreciated."],
+        ["Running away from a crowd", "A need for some time alone and quiet."]
+      ],
+      "good": "Mostly a good sign: lively, productive days.",
+      "match": ["crowd", "crowds", "lots of people", "a lot of people", "crowded"]
+    }
+  },
+  {
+    "id": "classmates",
+    "cat": "people",
+    "related": ["teacher", "old-friend", "childhood-friend", "crush"],
+    "tr": {
+      "name": "Sınıf arkadaşları",
+      "title": "Rüyada sınıf arkadaşlarını görmek",
+      "short": "Rüyada eski sınıf arkadaşlarını görmek kendini ölçme, geçmişe tatlı bir bakış ve yeni bir şey öğrenme dönemi olarak yorumlanır.",
+      "meaning": [
+        "Okul arkadaşlarını rüyada görmek, eski tabirlerde öğrenmeye açık bir dönemin ve yeni bir başlangıcın işareti sayılır. Onlarla gülüp eğlenmek, sosyal çevrende neşeli günlere yorulur. Eski sınıfında oturduğunu görmek ise yarım kalan bir işi tamamlama fırsatı olarak okunur.",
+        "Okul rüyaları genelde kendimizi biriyle kıyasladığımızda gelir. Eski sınıf arkadaşlarının hayatlarını sosyal medyada görmek bile bu rüyayı tetikleyebilir. Herkesin hızı farklı, sen kendi yerinde iyi bir noktadasın. O dönemden sana iyi gelen bir şeyi hayatına geri koymayı düşün."
+      ],
+      "variants": [
+        ["Rüyada sınıf arkadaşlarınla buluşmak", "Buluşma, eski bir çevreyle yeniden bağ kuracağına ve keyifli bir toplantıya işaret eder."],
+        ["Rüyada sınıf arkadaşlarının seninle dalga geçmesi", "Dalga geçilmek, kendini değerlendirilmiş hissettiğin bir ortamı anlatır. Kendine daha yumuşak davranmak iyi gelir."],
+        ["Rüyada eski sınıfında olmak", "Sınıfta oturmak, öğrenmen gereken yeni bir konu ya da ikinci bir şans olarak yorumlanır."],
+        ["Rüyada sınıf arkadaşının evlenmesi", "Sınıf arkadaşının düğünü, akranlarından gelecek güzel bir haber ve sevinç olarak tabir edilir."]
+      ],
+      "good": "İyiye yorulur. Sınıf arkadaşları rüyası güzel anılar ve öğrenme demektir.",
+      "match": ["sınıf arkadaşım", "sınıf arkadaşlarım", "okul arkadaşım", "okul arkadaşlarım", "sıra arkadaşım", "lise arkadaşım"]
+    },
+    "en": {
+      "name": "Classmates",
+      "title": "Dreaming of old classmates",
+      "short": "Dreaming of classmates is read as measuring yourself, looking back fondly and a fresh period of learning.",
+      "meaning": [
+        "Old school friends in a dream are traditionally a sign of a period open to learning and a new start. Laughing with them points to cheerful days socially. Sitting in your old classroom is read as a chance to finish something you left half done.",
+        "School dreams often come when we're comparing ourselves to others. Scrolling past your classmates' lives online is enough to set one off. Everyone moves at their own speed, and you're in a good place on yours. Think about one thing from that time that did you good, and bring it back."
+      ],
+      "variants": [
+        ["A class reunion", "Reconnecting with an old circle and a fun get-together."],
+        ["Classmates making fun of you", "You feel judged somewhere. Be a little gentler with yourself."],
+        ["Sitting in your old classroom", "Something new to learn, or a second chance."],
+        ["A classmate getting married", "Happy news from people your age."]
+      ],
+      "good": "A good sign: fond memories and learning.",
+      "match": ["classmate", "classmates", "school friends", "old classmates", "high school friends"]
+    }
+  }
+]

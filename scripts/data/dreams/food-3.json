@@ -1,0 +1,786 @@
+[
+  {
+    "id": "pear",
+    "cat": "food",
+    "related": ["apple", "fruit-tree", "peach"],
+    "tr": {
+      "name": "Armut",
+      "title": "Rüyada armut görmek",
+      "short": "Rüyada armut görmek tatlı bir rahatlık, olgunlaşan bir iş ve evde huzurlu günler olarak yorumlanır.",
+      "meaning": [
+        "Armut, sulu ve yumuşak dokusuyla tabirlerde kolay gelen rahatlığa ve olgunlaşan işlere yorulur. Rüyada sarı, olgun bir armut görmek, uğraştığın bir konunun kıvamına geldiğini ve tadını çıkarabileceğini anlatır. Ağaç dolusu armut, aile içinde bolluk ve neşe sayılır.",
+        "Armut, 'armut piş ağzıma düş' sözünü de akla getirir. Rüyada armudun kendiliğinden eline düşmesi hoş bir şans olarak okunur, ama çoğu zaman biraz da harekete geçmen gerektiğini hatırlatır. Sabırla beklediğin bir şey varsa, artık ona uzanmanın zamanı gelmiş olabilir."
+      ],
+      "variants": [
+        ["Rüyada armut yemek", "Armut yemek, tatlı ve rahat bir dönem ve sağlıkla geçen günler olarak yorumlanır."],
+        ["Rüyada ağaçtan armut düşmesi", "Ağaçtan önüne armut düşmesi, beklemediğin anda gelen küçük bir şansa işaret eder."],
+        ["Rüyada ham armut görmek", "Ham armut, bir işin henüz hazır olmadığını söyler. Biraz zaman, sonucu tatlandırır."],
+        ["Rüyada armut toplamak", "Armut toplamak, emeğinin karşılığını toplu halde alacağın bir döneme yorulur."]
+      ],
+      "good": "İyiye yorulur. Armut, olgunlaşan işler ve tatlı bir rahatlık demektir.",
+      "match": ["armut", "armudu", "armutlar", "armut ağacı"]
+    },
+    "en": {
+      "name": "Pear",
+      "title": "Dreaming of pears",
+      "short": "Dreaming of pears is read as sweet comfort, a plan ripening nicely and peaceful days at home.",
+      "meaning": [
+        "Pears are juicy and soft, so dream books tie them to comfort that comes easily and to things reaching the right moment. A ripe yellow pear suggests something you have worked on is ready to enjoy. A tree full of pears is read as plenty and cheer in the family.",
+        "Turks have a saying about waiting for a pear to ripen and fall into your mouth, mocking people who wait instead of acting. A pear dropping into your hand in a dream is a bit of luck, but it may also nudge you to reach for what you want. If you have been waiting patiently, it might be time to move."
+      ],
+      "variants": [
+        ["Eating a pear", "Eating a pear points to a sweet, comfortable time and good health."],
+        ["A pear falling from a tree", "A pear dropping in front of you suggests luck arriving when you least expect it."],
+        ["An unripe pear", "A hard, unripe pear says something is not ready yet. Give it time."],
+        ["Picking pears", "Picking pears means collecting the rewards of your work all at once."]
+      ],
+      "good": "A good sign of things ripening and easy comfort.",
+      "match": ["pear", "pears", "pear tree"]
+    }
+  },
+  {
+    "id": "cherry",
+    "cat": "food",
+    "related": ["sour-cherry", "strawberry", "fruit-tree"],
+    "tr": {
+      "name": "Kiraz",
+      "title": "Rüyada kiraz görmek",
+      "short": "Rüyada kiraz görmek kısa sürede gelecek bir sevinç, neşeli günler ve tatlı bir ilgi olarak yorumlanır.",
+      "meaning": [
+        "Kiraz, yazın ilk müjdecisi olan, kısa süre bulunan bir meyvedir. Bu yüzden tabirlerde çabuk gelen ve tadı uzun süre hatırlanan sevinçlere yorulur. Kırmızı, parlak kirazlar neşeli günlere, sevdiklerinden göreceğin ilgiye ve keyifli buluşmalara işaret eder. Çift kiraz ise güzel bir dostluk ya da iki kişilik bir mutluluk sayılır.",
+        "Kirazın mevsimi kısa olduğu gibi, bu rüya da elindeki güzel anı ertelememeni söylüyor olabilir. Bir davete katılmak, bir arkadaşını görmek ya da kendine bir gün ayırmak için doğru zaman. Çocukken kulağına kiraz takıp oynadığın günler aklına geldiyse, içindeki neşe biraz yer istiyor."
+      ],
+      "variants": [
+        ["Rüyada kiraz yemek", "Kiraz yemek, kısa sürede gelecek tatlı bir sevinç ve neşeli bir buluşma olarak yorumlanır."],
+        ["Rüyada kiraz ağacı görmek", "Kirazla dolu bir ağaç, ailede ve arkadaş çevresinde bolluk ve neşe olarak okunur."],
+        ["Rüyada kulağa kiraz takmak", "Kulağına kiraz küpe takmak, çocuksu bir neşeye ve kendini güzel hissedeceğin günlere işaret eder."],
+        ["Rüyada kiraz toplamak", "Kiraz toplamak, fırsatları zamanında değerlendireceğin bir dönemi anlatır."]
+      ],
+      "good": "Çok iyiye yorulur. Kiraz, neşe ve çabuk gelen sevinç demektir.",
+      "match": ["kiraz", "kirazı", "kirazlar", "kiraz ağacı"]
+    },
+    "en": {
+      "name": "Cherry",
+      "title": "Dreaming of cherries",
+      "short": "Dreaming of cherries is read as a joy that arrives quickly, cheerful days and sweet attention from someone.",
+      "meaning": [
+        "Cherries are the first sign of summer and their season is short, so dream books link them to joys that come fast and are remembered for a long time. Shiny red cherries point to happy days, affection from people you love and fun meet-ups. A pair of cherries joined at the stem is read as a lovely friendship or shared happiness.",
+        "Just as cherry season does not last, this dream may ask you not to put off a good moment. Say yes to an invitation, see a friend, take a day for yourself. If it reminded you of hanging cherries over your ears as a child, your playful side wants a bit of room."
+      ],
+      "variants": [
+        ["Eating cherries", "Eating cherries points to a sweet joy soon and a cheerful get-together."],
+        ["A cherry tree", "A tree heavy with cherries is read as plenty and fun among family and friends."],
+        ["Cherry earrings", "Hanging cherries over your ears suggests childlike joy and feeling pretty."],
+        ["Picking cherries", "Picking cherries means using opportunities while they are in season."]
+      ],
+      "good": "A very good sign of joy that arrives quickly.",
+      "match": ["cherry", "cherries", "cherry tree"]
+    }
+  },
+  {
+    "id": "sour-cherry",
+    "cat": "food",
+    "related": ["cherry", "fruit-juice", "fruit-tree"],
+    "tr": {
+      "name": "Vişne",
+      "title": "Rüyada vişne görmek",
+      "short": "Rüyada vişne görmek tatlı ile ekşinin dengesi, hareketli bir dönem ve sonunda güzelleşen bir konu olarak yorumlanır.",
+      "meaning": [
+        "Vişne, kirazın ekşi kardeşi olarak tabirlerde biraz uğraş isteyen ama sonunda tatlanan işlere yorulur. Koyu kırmızı vişneler, hayatına renk katacak bir hareketliliğe ve canlılığa işaret eder. Vişne reçeli ya da şerbeti ise zahmetle hazırlanan, uzun süre keyfini süreceğin bir kazanç sayılır.",
+        "Son günlerde iyi ve can sıkıcı şeyler bir arada geliyorsa vişne bu dengeyi anlatıyor olabilir. Ekşi tarafa takılmadan tadın tamamına bakmak iyi gelir. Biraz şeker eklenince vişnenin değiştiği gibi, küçük bir anlayış da bir ilişkiyi yumuşatabilir."
+      ],
+      "variants": [
+        ["Rüyada vişne yemek", "Vişne yemek, önce biraz zorlayan ama sonra güzelleşen bir durum olarak yorumlanır."],
+        ["Rüyada vişne reçeli yapmak", "Vişne reçeli kaynatmak, bugün verdiğin emeğin uzun süre işine yarayacağını anlatır."],
+        ["Rüyada vişne ağacı görmek", "Vişne ağacı, aile büyüklerinin bahçesini ve köklü, sıcak bağları hatırlatır."],
+        ["Rüyada elinin vişneyle boyanması", "Ellerin vişne suyuyla boyanması, bir işe gönülden dalacağın ve iz bırakacağın şeklinde okunur."]
+      ],
+      "good": "İyiye yorulur. Vişne, sonunda tatlanan işler ve canlı günler demektir.",
+      "match": ["vişne", "vişnesi", "vişneler", "vişne reçeli", "vişne ağacı"]
+    },
+    "en": {
+      "name": "Sour cherry",
+      "title": "Dreaming of sour cherries",
+      "short": "Dreaming of sour cherries points to a mix of sweet and sour, a lively stretch and something that turns out well in the end.",
+      "meaning": [
+        "Sour cherries, vişne in Turkish, are the tart cousin of sweet cherries. Dream books read them as matters that take a bit of work but get sweeter in the end. Dark red sour cherries point to liveliness and colour in your days. Sour cherry jam or juice stands for effort now that you will enjoy for a long time.",
+        "If good and annoying things have been arriving together lately, sour cherry reflects that balance. Try not to fixate on the sour part. Just as a little sugar changes sour cherries completely, a bit of understanding can soften a tense relationship."
+      ],
+      "variants": [
+        ["Eating sour cherries", "Eating sour cherries suggests something that is tough at first, then turns pleasant."],
+        ["Making sour cherry jam", "Making jam means today's work will serve you for a long time."],
+        ["A sour cherry tree", "A sour cherry tree brings to mind grandparents' gardens and deep family bonds."],
+        ["Hands stained with cherry juice", "Stained hands mean throwing yourself into something and leaving your mark."]
+      ],
+      "good": "A good sign of things that sweeten over time.",
+      "match": ["sour cherry", "sour cherries", "morello", "cherry jam"]
+    }
+  },
+  {
+    "id": "strawberry",
+    "cat": "food",
+    "related": ["cherry", "red-apple", "vegetable-garden"],
+    "tr": {
+      "name": "Çilek",
+      "title": "Rüyada çilek görmek",
+      "short": "Rüyada çilek görmek tatlı bir sevgi, küçük sürprizler ve kendini güzel hissedeceğin günler olarak yorumlanır.",
+      "meaning": [
+        "Çilek, kırmızı rengi ve kalp gibi şekliyle tabirlerde sevgiye, ilgiye ve tatlı sürprizlere yorulur. Olgun ve parlak çilekler görmek, sevdiklerinden göreceğin yakınlığa, kendini değerli hissedeceğin anlara işaret eder. Sepet dolusu çilek, birbiri ardına gelecek küçük mutluluklar sayılır.",
+        "Çilek toprağa yakın büyür ve toplamak için eğilmek gerekir. Bu yüzden rüyada çilek, küçük şeylerin değerini bilmen gerektiğini de anlatır. Gündelik hayattaki ufak jestler, bir mesaj ya da bir kahve davetiyle gelen sıcaklık, şu sıralar sana sandığından iyi gelecek."
+      ],
+      "variants": [
+        ["Rüyada çilek yemek", "Çilek yemek, tatlı bir ilgi ve gönlünü hoş edecek bir sürpriz olarak yorumlanır."],
+        ["Rüyada çilek toplamak", "Bahçeden çilek toplamak, küçük ama sürekli gelen mutluluklara işaret eder."],
+        ["Rüyada çikolatalı çilek görmek", "Çikolatalı çilek, kendini şımartacağın keyifli bir kutlamaya yorulur."],
+        ["Rüyada çürük çilek görmek", "Çürümüş çilek, bir fırsatı fazla beklettiğini söyler. Bir dahakine daha hızlı davranırsın."]
+      ],
+      "good": "Çok iyiye yorulur. Çilek, sevgi ve tatlı sürprizler demektir.",
+      "match": ["çilek", "çileği", "çilekler", "çilek tarlası"]
+    },
+    "en": {
+      "name": "Strawberry",
+      "title": "Dreaming of strawberries",
+      "short": "Dreaming of strawberries is read as sweet affection, small surprises and days when you feel good about yourself.",
+      "meaning": [
+        "With their red colour and heart-like shape, strawberries are linked in dream books to love, care and sweet surprises. Ripe, glossy strawberries point to closeness with people you love and moments when you feel truly valued. A basket of strawberries means small joys arriving one after another.",
+        "Strawberries grow low to the ground, and you have to bend down to pick them. So the dream can also be about noticing small things. Little gestures, a message, an invitation for coffee, will warm you more than you expect right now."
+      ],
+      "variants": [
+        ["Eating strawberries", "Eating strawberries points to sweet attention and a surprise that cheers you up."],
+        ["Picking strawberries", "Picking strawberries suggests small, steady happiness."],
+        ["Chocolate-covered strawberries", "Chocolate strawberries point to treating yourself at a fun celebration."],
+        ["Rotten strawberries", "Spoiled strawberries hint that you waited too long on a chance. Next time you will be quicker."]
+      ],
+      "good": "A very good sign of affection and sweet surprises.",
+      "match": ["strawberry", "strawberries"]
+    }
+  },
+  {
+    "id": "watermelon",
+    "cat": "food",
+    "related": ["melon", "harvest", "sofra"],
+    "tr": {
+      "name": "Karpuz",
+      "title": "Rüyada karpuz görmek",
+      "short": "Rüyada karpuz görmek ferahlık, bol kazanç ve sevdiklerle paylaşılan neşeli yaz günleri olarak yorumlanır.",
+      "meaning": [
+        "Karpuz, iri ve sulu yapısıyla tabirlerde bolluğa ve ferahlamaya yorulur. Kırmızı içi görünen, olgun bir karpuz, içini serinletecek bir habere ve kalabalık, neşeli bir sofraya işaret eder. Bir yığın karpuz ise beklenenden fazla gelecek bir kazanç sayılır.",
+        "Karpuz yalnız yenmez, kesilip paylaşılır. Bu yüzden rüyada karpuz, sevdiklerinle bir araya gelme isteğini anlatır. 'Karpuz seçer gibi' sözündeki gibi, bir konuda sonucu tam bilemeden karar vermen gerekiyorsa da içgüdülerine güvenmenin işe yarayacağını söyler."
+      ],
+      "variants": [
+        ["Rüyada karpuz kesmek", "Karpuz kesmek, bir sonucu ya da müjdeyi sevdiklerinle paylaşacağın diye yorumlanır."],
+        ["Rüyada karpuz yemek", "Karpuz yemek, gerginliğin geçeceği, ferah ve keyifli günler olarak okunur."],
+        ["Rüyada kelek karpuz çıkması", "Karpuzun kelek çıkması, bir beklentinin biraz farklı sonuçlanacağını ama telafi edileceğini anlatır."],
+        ["Rüyada karpuz taşımak", "Kucağında karpuz taşımak, üstlendiğin bir işin biraz ağır ama karşılığı tatlı olacağına işaret eder."]
+      ],
+      "good": "İyiye yorulur. Karpuz, ferahlık, bolluk ve paylaşılan neşe demektir.",
+      "match": ["karpuz", "karpuzu", "karpuzlar", "karpuz kesmek"]
+    },
+    "en": {
+      "name": "Watermelon",
+      "title": "Dreaming of watermelon",
+      "short": "Dreaming of watermelon is read as relief, generous gains and cheerful summer days with people you love.",
+      "meaning": [
+        "Big and full of juice, watermelon is tied in dream books to plenty and to cooling down after stress. A ripe one cut open to show its red inside points to refreshing news and a lively, crowded table. A pile of watermelons suggests a gain bigger than you expected.",
+        "Nobody eats a watermelon alone; it gets sliced and shared. So the dream often reflects a wish to be with your people. Choosing a watermelon is always a bit of a gamble, so if you have to decide without knowing the outcome, the dream suggests trusting your instincts."
+      ],
+      "variants": [
+        ["Cutting a watermelon", "Slicing a watermelon means sharing news or a result with loved ones."],
+        ["Eating watermelon", "Eating watermelon points to tension easing and light, happy days."],
+        ["An unripe watermelon", "A pale, unripe watermelon means an expectation turns out differently, but it can be made up for."],
+        ["Carrying a watermelon", "Carrying a big watermelon suggests a heavy task with a sweet payoff."]
+      ],
+      "good": "A good sign of relief, plenty and shared fun.",
+      "match": ["watermelon", "watermelons"]
+    }
+  },
+  {
+    "id": "melon",
+    "cat": "food",
+    "related": ["watermelon", "peach", "harvest"],
+    "tr": {
+      "name": "Kavun",
+      "title": "Rüyada kavun görmek",
+      "short": "Rüyada kavun görmek tatlı bir haber, olgunlaşan bir kazanç ve keyifli sohbetler olarak yorumlanır.",
+      "meaning": [
+        "Kavun, kokusu ve tatlılığıyla tabirlerde olgunlaşmış, tadına varılacak bir kazanca yorulur. Sarı, mis kokulu bir kavun görmek, sevindirici bir habere ve beklediğin bir işin güzel sonuçlanmasına işaret eder. Yaz akşamlarında kavunla kurulan sofralar, dostlarla uzun ve keyifli sohbetler sayılır.",
+        "Bir işin ya da ilişkinin kıvamını bekliyorsan kavun, artık olgunlaştığını ve tadını çıkarabileceğini söylüyor olabilir. Kokusu rüyanda belirgin olduysa, yakında içini ısıtacak bir haber alacağın diye de yorumlanır. Kavunu dilimleyip dağıtmak, paylaştıkça artan bir mutluluğu anlatır."
+      ],
+      "variants": [
+        ["Rüyada kavun yemek", "Kavun yemek, tatlı bir haber ve keyifli bir yaz günü olarak yorumlanır."],
+        ["Rüyada kavun koklamak", "Kavunu koklayıp seçmek, bir konuda sağduyunla doğru tercihi yapacağına işaret eder."],
+        ["Rüyada ham kavun görmek", "Ham kavun, bir işin olgunlaşması için biraz daha zamana ihtiyaç olduğunu söyler."],
+        ["Rüyada kavun tarlası görmek", "Kavun tarlası, emeğin bol bir karşılık vereceği bereketli bir dönemi anlatır."]
+      ],
+      "good": "İyiye yorulur. Kavun, olgunlaşan kazanç ve tatlı haber demektir.",
+      "match": ["kavun", "kavunu", "kavunlar", "kavun tarlası"]
+    },
+    "en": {
+      "name": "Melon",
+      "title": "Dreaming of melons",
+      "short": "Dreaming of melons is read as sweet news, a gain that has ripened and long, happy conversations.",
+      "meaning": [
+        "With its scent and sweetness, melon is linked in dream books to a gain that has fully ripened and is ready to enjoy. A fragrant yellow melon points to good news and something you waited on ending well. Summer evenings with melon on the table stand for long, easy chats with friends.",
+        "If you have been waiting for a plan or relationship to reach the right point, melon suggests it has. If the smell stood out in the dream, warm news may be close. Cutting a melon and passing slices around points to happiness that grows when shared."
+      ],
+      "variants": [
+        ["Eating melon", "Eating melon points to sweet news and a lovely summer day."],
+        ["Smelling a melon", "Sniffing a melon to choose one means good judgment will lead you to the right choice."],
+        ["An unripe melon", "An unripe melon says something needs more time."],
+        ["A melon field", "A melon field points to a period when effort pays back generously."]
+      ],
+      "good": "A good sign of ripe rewards and sweet news.",
+      "match": ["melon", "melons", "cantaloupe", "honeydew"]
+    }
+  },
+  {
+    "id": "grapes",
+    "cat": "food",
+    "related": ["harvest", "fruit-tree", "alcohol"],
+    "tr": {
+      "name": "Üzüm",
+      "title": "Rüyada üzüm görmek",
+      "short": "Rüyada üzüm görmek bolluk, salkım salkım gelen güzellikler ve emeğin bol karşılığı olarak yorumlanır.",
+      "meaning": [
+        "Üzüm, salkımlarıyla tabirlerde çoğalan bolluğa ve art arda gelen güzel haberlere yorulur. Asmadan sarkan dolgun salkımlar, emeğinin karşılığını bol bol alacağın bir dönemi anlatır. Siyah üzüm biraz daha sabırla gelecek bir kazanca, beyaz ya da yeşil üzüm ise çabuk gelen bir sevince işaret sayılır.",
+        "Üzüm bağları, bağ bozumu ve asma altında kurulan sofralar, kalabalık ve neşeli bir topluluğu da hatırlatır. Yakında aile ya da arkadaşlarınla güzel bir buluşma olabilir. 'Üzüm üzüme baka baka kararır' sözündeki gibi, çevrendeki insanların sana nasıl iyi geldiğine de dikkat etmek iyi olur."
+      ],
+      "variants": [
+        ["Rüyada siyah üzüm görmek", "Siyah üzüm, sabırla beklenen ve geç ama bol gelecek bir kazanca yorulur."],
+        ["Rüyada yeşil üzüm görmek", "Yeşil üzüm, kısa sürede gelecek bir sevinç ve tazelik olarak okunur."],
+        ["Rüyada üzüm yemek", "Üzüm yemek, art arda gelen küçük mutluluklara ve bolluğa işaret eder."],
+        ["Rüyada bağ bozumu görmek", "Bağ bozumu, uzun süren emeğin topluca hasat edileceği, kutlanacak bir dönemi anlatır."],
+        ["Rüyada asma görmek", "Asma ve gölgesi, sana huzur veren bir yeri ya da insanı simgeler."]
+      ],
+      "good": "Çok iyiye yorulur. Üzüm, bolluk ve art arda gelen güzellikler demektir.",
+      "match": ["üzüm", "üzümü", "üzümler", "salkım", "asma", "bağ bozumu", "üzüm bağı"]
+    },
+    "en": {
+      "name": "Grapes",
+      "title": "Dreaming of grapes",
+      "short": "Dreaming of grapes is read as plenty, good things arriving in bunches and a generous return on your work.",
+      "meaning": [
+        "Grapes grow in clusters, so dream books link them to plenty that multiplies and good news arriving one after another. Full bunches hanging from the vine suggest a period when your effort is paid back generously. Black grapes point to a gain that takes a little patience, green or white ones to a quicker joy.",
+        "Vineyards, the grape harvest and tables set under a vine also bring to mind lively, crowded gatherings. A happy meet-up with family or friends may be coming. A Turkish saying holds that grapes ripen by looking at each other, so notice how the people around you help you grow too."
+      ],
+      "variants": [
+        ["Black grapes", "Black grapes point to a gain that comes later but in abundance."],
+        ["Green grapes", "Green grapes suggest a quick joy and a fresh feeling."],
+        ["Eating grapes", "Eating grapes points to small happinesses arriving one after another."],
+        ["A grape harvest", "A grape harvest means long effort gathered in at once and celebrated."],
+        ["A grapevine", "A vine and its shade stand for a place or person that brings you peace."]
+      ],
+      "good": "A very good sign of plenty and good things in a row.",
+      "match": ["grape", "grapes", "vineyard", "grapevine", "vine"]
+    }
+  },
+  {
+    "id": "fig",
+    "cat": "food",
+    "related": ["olive", "fruit-tree", "walnut"],
+    "tr": {
+      "name": "İncir",
+      "title": "Rüyada incir görmek",
+      "short": "Rüyada incir görmek tatlı bir kazanç, aile içinde bolluk ve emeğin çoğalarak geri dönmesi olarak yorumlanır.",
+      "meaning": [
+        "İncir, içindeki sayısız küçük çekirdekle tabirlerde çoğalan bolluğa ve aile bereketine yorulur. Olgun, bal gibi bir incir görmek, beklediğin bir kazancın tatlı bir şekilde geleceğine işaret eder. Ege'nin ve Akdeniz'in simgesi olan incir ağacı ise sıcak, güneşli ve huzurlu günler sayılır.",
+        "İncir çabuk olgunlaşır ve dalında fazla beklemez. Bu yüzden rüyada incir, bir fırsatın tam zamanında geldiğini ve hemen değerlendirilmesi gerektiğini anlatabilir. Kuru incir ise biriktirdiğin şeylerin uzun süre işine yarayacağı, zor zamanlar için sağlam bir dayanağın olduğu şeklinde okunur."
+      ],
+      "variants": [
+        ["Rüyada incir yemek", "İncir yemek, tatlı ve beklenen bir kazanca ya da sevindirici bir habere yorulur."],
+        ["Rüyada kuru incir görmek", "Kuru incir, kenara koyduğun birikimin ve sabrının seni rahat ettireceğini anlatır."],
+        ["Rüyada incir ağacı görmek", "İncir ağacı, güneşli ve huzurlu günlere, köklerine ve memleketine işaret eder."],
+        ["Rüyada incir toplamak", "İncir toplamak, olgunlaşan bir fırsatı tam zamanında yakalayacağın diye yorumlanır."]
+      ],
+      "good": "Çok iyiye yorulur. İncir, tatlı kazanç ve aile içinde bolluk demektir.",
+      "match": ["incir", "inciri", "incirler", "kuru incir", "incir ağacı"]
+    },
+    "en": {
+      "name": "Fig",
+      "title": "Dreaming of figs",
+      "short": "Dreaming of figs is read as sweet gains, plenty in the family and effort coming back multiplied.",
+      "meaning": [
+        "A fig holds countless tiny seeds, so dream books link it to growing plenty and a thriving family. A ripe, honey-sweet fig points to a gain that arrives in a pleasant way. The fig tree, a symbol of Turkey's Aegean and Mediterranean coast, is read as warm, sunny and peaceful days.",
+        "Figs ripen fast and do not wait long on the branch, so a fig dream can mean an opportunity has arrived right on time and should be used now. Dried figs suggest that what you have saved will last, and that you have something solid to lean on."
+      ],
+      "variants": [
+        ["Eating figs", "Eating figs points to a sweet, long-awaited gain or happy news."],
+        ["Dried figs", "Dried figs mean your savings and patience will keep you comfortable."],
+        ["A fig tree", "A fig tree points to sunny, peaceful days and your roots or hometown."],
+        ["Picking figs", "Picking figs means catching a ripe chance at exactly the right time."]
+      ],
+      "good": "A very good sign of sweet gains and family plenty.",
+      "match": ["fig", "figs", "fig tree", "dried figs"]
+    }
+  },
+  {
+    "id": "pomegranate",
+    "cat": "food",
+    "related": ["fruit-juice", "red-apple", "seeds"],
+    "tr": {
+      "name": "Nar",
+      "title": "Rüyada nar görmek",
+      "short": "Rüyada nar görmek bolluk, çoğalan güzellikler ve ailede sevindirici bir gelişme olarak yorumlanır.",
+      "meaning": [
+        "Nar, Anadolu'da bolluğun ve çoğalmanın en eski simgelerinden biridir. Yüzlerce tanesiyle tabirlerde art arda gelecek güzelliklere, artan kazanca ve kalabalık bir aileye yorulur. Yeni evlere nar kırma geleneği de bundandır. Kırmızı, dolgun bir nar görmek, evine neşe ve bolluk gireceği şeklinde okunur.",
+        "Nar tanelemek sabır ister, ama sonunda bir kase dolusu yakut gibi tane çıkar. Rüyada nar, şu sıralar uğraştığın ayrıntılı bir işin bu şekilde güzel bir sonuca varacağını anlatabilir. Narı biriyle paylaşmak ise o kişiyle aranızdaki bağın çoğalarak güçleneceğine işaret eder."
+      ],
+      "variants": [
+        ["Rüyada nar yemek", "Nar yemek, art arda gelecek küçük mutluluklara ve sağlığa yorulur."],
+        ["Rüyada nar tanelemek", "Nar tanelemek, sabırla yaptığın bir işin bol bir karşılık vereceğini anlatır."],
+        ["Rüyada nar kırmak", "Nar kırmak, yeni bir eve, yeni bir işe ya da yeni bir başlangıca uğur getireceği şeklinde okunur."],
+        ["Rüyada nar ağacı görmek", "Çiçekli ya da meyveli bir nar ağacı, ailede neşeli bir gelişmeye işaret eder."],
+        ["Rüyada çatlamış nar görmek", "Dalında çatlamış nar, içinde tuttuğun bir duygunun dile gelme vaktinin geldiğini söyler."]
+      ],
+      "good": "Çok iyiye yorulur. Nar, bolluk, çoğalma ve aile neşesi demektir.",
+      "match": ["nar", "narı", "nara", "narlar", "nar tanesi", "nar ağacı", "nar kırmak"]
+    },
+    "en": {
+      "name": "Pomegranate",
+      "title": "Dreaming of pomegranates",
+      "short": "Dreaming of pomegranates is read as plenty, good things multiplying and happy news in the family.",
+      "meaning": [
+        "In Anatolia the pomegranate is one of the oldest symbols of plenty and growth. Its hundreds of seeds are linked to good things arriving one after another, rising income and a big, lively family. That is why people break a pomegranate at the door of a new home for luck. A plump red pomegranate suggests cheer coming into your house.",
+        "Getting the seeds out takes patience, but you end up with a bowl of ruby-red jewels. The dream may say that fiddly work you are doing now will end the same way. Sharing a pomegranate with someone points to a bond that will keep growing."
+      ],
+      "variants": [
+        ["Eating pomegranate", "Eating pomegranate points to small joys in a row and good health."],
+        ["Seeding a pomegranate", "Taking out the seeds means patient work that gives a generous return."],
+        ["Breaking a pomegranate", "Breaking a pomegranate brings luck to a new home, job or beginning."],
+        ["A pomegranate tree", "A pomegranate tree in flower or fruit points to happy news in the family."],
+        ["A split pomegranate", "A pomegranate split open on the branch suggests a feeling you have held in is ready to be said."]
+      ],
+      "good": "A very good sign of plenty, growth and family joy.",
+      "match": ["pomegranate", "pomegranates", "pomegranate seeds"]
+    }
+  },
+  {
+    "id": "orange",
+    "cat": "food",
+    "related": ["lemon", "fruit-juice", "fruit-tree"],
+    "tr": {
+      "name": "Portakal",
+      "title": "Rüyada portakal görmek",
+      "short": "Rüyada portakal görmek neşe, enerji ve güneşli günler olarak yorumlanır.",
+      "meaning": [
+        "Portakal, parlak rengiyle tabirlerde neşeye, canlılığa ve gelecek güzel günlere yorulur. Olgun portakallar görmek, enerjinin artacağı, sağlığının yerinde olacağı ve çevrende sevilen biri olacağın şeklinde okunur. Bahçede dalları portakal dolu bir ağaç, bolluk ve aile içinde mutluluk sayılır.",
+        "Kış ortasında güneş gibi gelen bir meyve olduğu için portakal, durgun ya da kasvetli hissettiğin bir dönemde ihtiyaç duyduğun aydınlığı anlatabilir. Yakında içini açacak bir haber ya da bir insan çıkabilir karşına. Portakal soyup paylaşmak, sevdiklerinle samimi ve rahat bir yakınlığa işaret eder."
+      ],
+      "variants": [
+        ["Rüyada portakal yemek", "Portakal yemek, enerjinin ve neşenin geri geleceği canlı bir dönem olarak yorumlanır."],
+        ["Rüyada portakal soymak", "Portakal soymak, bir konunun içyüzünü göreceğin ve işleri kolaylaştıracağın şeklinde okunur."],
+        ["Rüyada portakal ağacı görmek", "Portakal ağacı, güneşli ve verimli günlere, aile içinde bolluğa işaret eder."],
+        ["Rüyada portakal toplamak", "Portakal toplamak, emeğinin karşılığını neşe içinde alacağın bir dönemi anlatır."]
+      ],
+      "good": "İyiye yorulur. Portakal, neşe, sağlık ve enerji demektir.",
+      "match": ["portakal", "portakalı", "portakallar", "mandalina", "greyfurt", "portakal ağacı"]
+    },
+    "en": {
+      "name": "Orange",
+      "title": "Dreaming of oranges",
+      "short": "Dreaming of oranges is read as cheerfulness, energy and sunny days ahead.",
+      "meaning": [
+        "With its bright colour, the orange is tied to cheer, energy and good days ahead. Seeing ripe oranges suggests your energy will rise, your health will be good and people around you will enjoy your company. A tree full of oranges stands for plenty and happiness at home.",
+        "Oranges arrive in the middle of winter like a bit of sunshine, so the dream may show you need some brightness during a flat or grey stretch. News or a person that lifts your mood may appear soon. Peeling and sharing an orange points to easy, relaxed closeness with people you love."
+      ],
+      "variants": [
+        ["Eating an orange", "Eating an orange points to energy and good mood coming back."],
+        ["Peeling an orange", "Peeling an orange means seeing what is really going on and making things easier."],
+        ["An orange tree", "An orange tree points to sunny, fruitful days and plenty at home."],
+        ["Picking oranges", "Picking oranges means enjoying the rewards of your work with a light heart."]
+      ],
+      "good": "A good sign of cheer, health and energy.",
+      "match": ["orange", "oranges", "tangerine", "mandarin", "orange tree", "grapefruit"]
+    }
+  },
+  {
+    "id": "lemon",
+    "cat": "food",
+    "related": ["orange", "fruit-juice", "salt"],
+    "tr": {
+      "name": "Limon",
+      "title": "Rüyada limon görmek",
+      "short": "Rüyada limon görmek tazelenme, kafanın netleşmesi ve küçük bir ekşiliğin ardından gelen ferahlık olarak yorumlanır.",
+      "meaning": [
+        "Limon, ekşi ama ferahlatıcı tadıyla tabirlerde iki yönlü yorumlanır. Bir yandan küçük bir kırgınlığa ya da sıkıntıya işaret eder, öte yandan bu sıkıntının seni tazeleyip kendine getireceğini anlatır. Sarı, parlak limonlar sağlığa ve yenilenmiş bir enerjiye yorulur.",
+        "Son günlerde kafan karışıksa limon, berraklık isteğini anlatıyor olabilir. Biraz mesafe almak, bir yürüyüş ya da açık bir konuşma işleri netleştirir. 'Hayat sana limon verirse limonata yap' sözü bu rüyaya iyi uyar: canını sıkan bir şeyden beklemediğin bir fayda çıkabilir."
+      ],
+      "variants": [
+        ["Rüyada limon sıkmak", "Limon sıkmak, bir işten en iyi sonucu çıkaracağın ya da bir konuyu netleştireceğin diye yorumlanır."],
+        ["Rüyada limon yemek", "Limon yemek, kısa süren bir ekşiliğin ardından ferahlayacağın şeklinde okunur."],
+        ["Rüyada limon ağacı görmek", "Limon ağacı, taze bir başlangıca ve sağlığın güçlenmesine işaret eder."],
+        ["Rüyada limonata içmek", "Limonata içmek, sıkıntılı bir durumu kendi lehine çevireceğini anlatır."]
+      ],
+      "good": "Genelde iyiye yorulur. Küçük bir ekşiliğin ardından gelen tazelenme demektir.",
+      "match": ["limon", "limonu", "limonlar", "limonata", "limon ağacı"]
+    },
+    "en": {
+      "name": "Lemon",
+      "title": "Dreaming of lemons",
+      "short": "Dreaming of lemons points to feeling refreshed, a clearer head and relief after a slightly sour moment.",
+      "meaning": [
+        "Sour but refreshing, the lemon gets a two-sided reading in dream books. It may hint at a small hurt or annoyance, yet it also says that annoyance will wake you up and refresh you. Bright yellow lemons are linked to health and renewed energy.",
+        "If your thoughts feel muddled, lemon may reflect a wish for clarity. A bit of distance, a walk or an honest conversation will help. The old line about making lemonade when life gives you lemons fits well here: something that irritates you may turn out useful."
+      ],
+      "variants": [
+        ["Squeezing a lemon", "Squeezing a lemon means getting the best out of something or clearing it up."],
+        ["Eating a lemon", "Eating a lemon suggests a brief sour moment followed by relief."],
+        ["A lemon tree", "A lemon tree points to a fresh start and stronger health."],
+        ["Drinking lemonade", "Drinking lemonade means turning a tricky situation to your advantage."]
+      ],
+      "good": "Mostly a good sign of refreshment after a small sour moment.",
+      "match": ["lemon", "lemons", "lemon tree", "lime"]
+    }
+  },
+  {
+    "id": "banana",
+    "cat": "food",
+    "related": ["orange", "apple", "being-hungry"],
+    "tr": {
+      "name": "Muz",
+      "title": "Rüyada muz görmek",
+      "short": "Rüyada muz görmek kolay gelen bir kazanç, enerji ve hayatına katılacak hafif bir neşe olarak yorumlanır.",
+      "meaning": [
+        "Muz, kolayca soyulup yenen bir meyve olduğu için modern tabirlerde zahmetsiz gelen kazanca ve pratik çözümlere yorulur. Sarı, olgun bir muz görmek, enerjinin yerinde olacağı ve işlerinin rahat ilerleyeceği bir dönemi anlatır. Bir salkım muz, arka arkaya gelecek küçük kazançlar sayılır.",
+        "Muz biraz komik ve oyunbaz bir semboldür de. Rüyanda muz kabuğuna basıp kaydıysan, ciddiye aldığın bir konunun sandığın kadar büyük olmadığını, gülüp geçebileceğini söylüyor olabilir. Yoğun bir dönemdeysen gün içinde kendine küçük molalar vermek iyi gelir."
+      ],
+      "variants": [
+        ["Rüyada muz yemek", "Muz yemek, enerjinin artacağı ve işlerin kolay ilerleyeceği bir döneme yorulur."],
+        ["Rüyada muz kabuğuna basmak", "Muz kabuğuna basıp kaymak, ufak bir aksiliğin seni güldüreceğini ve çabuk geçeceğini anlatır."],
+        ["Rüyada kararmış muz görmek", "Kararmış muz, bir işi fazla beklettiğini ama hâlâ değerlendirilebileceğini söyler."],
+        ["Rüyada salkım muz görmek", "Salkım salkım muz, art arda gelecek küçük kazançlara ve bolluğa işaret eder."]
+      ],
+      "good": "İyiye yorulur. Muz, kolay kazanç ve hafif bir neşe demektir.",
+      "match": ["muz", "muzu", "muzlar", "muz kabuğu", "salkım muz"]
+    },
+    "en": {
+      "name": "Banana",
+      "title": "Dreaming of bananas",
+      "short": "Dreaming of bananas is read as easy gains, good energy and a bit of light-hearted fun.",
+      "meaning": [
+        "Bananas peel easily and are quick to eat, so modern dream readings link them to effortless gains and practical fixes. A ripe yellow banana points to good energy and things moving along smoothly. A whole bunch suggests several small gains in a row.",
+        "The banana is also a slightly comic symbol. If you slipped on a banana peel in your dream, it may be telling you that something you take very seriously is smaller than it seems, and you can laugh it off. If you are busy, short breaks during the day will help."
+      ],
+      "variants": [
+        ["Eating a banana", "Eating a banana points to more energy and things going smoothly."],
+        ["Slipping on a banana peel", "Slipping on a peel suggests a small mishap you will laugh about soon."],
+        ["Overripe bananas", "Brown bananas hint that you let something wait too long, but it can still be used."],
+        ["A bunch of bananas", "A bunch of bananas points to several small gains and plenty."]
+      ],
+      "good": "A good sign of easy gains and light fun.",
+      "match": ["banana", "bananas", "banana peel"]
+    }
+  },
+  {
+    "id": "peach",
+    "cat": "food",
+    "related": ["apricot", "pear", "fruit-tree"],
+    "tr": {
+      "name": "Şeftali",
+      "title": "Rüyada şeftali görmek",
+      "short": "Rüyada şeftali görmek tatlı bir yakınlık, güzel bir yaz ve kendini iyi hissedeceğin günler olarak yorumlanır.",
+      "meaning": [
+        "Şeftali, yumuşak kabuğu ve sulu tadıyla tabirlerde tatlı bir yakınlığa, sevgiye ve rahat bir döneme yorulur. Olgun, kokulu bir şeftali görmek, gönlünü hoş edecek bir ilgiye ve keyifli yaz günlerine işaret eder. Ağaç dolusu şeftali, ailede ve çevrende bolluk sayılır.",
+        "Şeftalinin kabuğu ince, içi yumuşaktır, bu yüzden bu rüya şu sıralar biraz hassas olduğunu da anlatabilir. Kendine nazik davranman ve seni yoran insanlardan biraz uzak durman iyi gelir. Şeftaliyi biriyle paylaşmak, o kişiyle aranızda içten ve sıcak bir bağ olduğunu gösterir."
+      ],
+      "variants": [
+        ["Rüyada şeftali yemek", "Şeftali yemek, tatlı bir ilgi ve rahat, keyifli günler olarak yorumlanır."],
+        ["Rüyada şeftali ağacı görmek", "Şeftali ağacı, çiçek açtıysa yeni bir başlangıca, meyve verdiyse emeğin karşılığına işaret eder."],
+        ["Rüyada ezilmiş şeftali görmek", "Ezilmiş şeftali, kırılgan hissettiğini ve kendine biraz daha özen göstermen gerektiğini anlatır."],
+        ["Rüyada şeftali toplamak", "Şeftali toplamak, beklediğin güzel günlerin geldiği şeklinde okunur."]
+      ],
+      "good": "İyiye yorulur. Şeftali, sevgi ve rahat günler demektir.",
+      "match": ["şeftali", "şeftalisi", "şeftaliler", "nektarin", "şeftali ağacı"]
+    },
+    "en": {
+      "name": "Peach",
+      "title": "Dreaming of peaches",
+      "short": "Dreaming of peaches is read as sweet closeness, a lovely summer and days when you feel good.",
+      "meaning": [
+        "Soft-skinned and juicy, peaches are linked in dream books to tender closeness, affection and an easy time. A ripe, fragrant peach points to attention that warms your heart and pleasant summer days. A tree full of peaches stands for plenty around you.",
+        "A peach has a thin skin and a soft inside, so the dream may also show you are feeling a bit sensitive. Be gentle with yourself and keep a little distance from people who wear you out. Sharing a peach with someone points to a warm, sincere bond."
+      ],
+      "variants": [
+        ["Eating a peach", "Eating a peach points to sweet attention and relaxed, happy days."],
+        ["A peach tree", "A peach tree in blossom means a new start; in fruit, effort rewarded."],
+        ["A bruised peach", "A bruised peach shows you feel fragile and could use some extra care."],
+        ["Picking peaches", "Picking peaches means the good days you were waiting for have arrived."]
+      ],
+      "good": "A good sign of affection and easy days.",
+      "match": ["peach", "peaches", "nectarine", "peach tree"]
+    }
+  },
+  {
+    "id": "apricot",
+    "cat": "food",
+    "related": ["peach", "fruit-tree", "walnut"],
+    "tr": {
+      "name": "Kayısı",
+      "title": "Rüyada kayısı görmek",
+      "short": "Rüyada kayısı görmek kısa sürede gelen bir kazanç, sağlık ve güneşli, verimli günler olarak yorumlanır.",
+      "meaning": [
+        "Kayısı, Malatya'nın güneşinde olgunlaşan turuncu rengiyle tabirlerde sağlığa ve emeğin tatlı karşılığına yorulur. Dalında olgun kayısılar görmek, kısa sürede gelecek bir kazanca ve canlı, verimli bir döneme işaret eder. Kuru kayısı ise biriktirdiğin şeylerin seni uzun süre rahat ettireceği şeklinde okunur.",
+        "Kayısının mevsimi kısadır ve ağaçta çabuk olgunlaşır. Bu yüzden rüyada kayısı, önüne çıkan fırsatı bekletmemeni söylüyor olabilir. Kayısının çekirdeğini kırmak ise bir konunun özüne ineceğin ve beklemediğin bir değeri bulacağın diye yorumlanır."
+      ],
+      "variants": [
+        ["Rüyada kayısı yemek", "Kayısı yemek, sağlıklı ve keyifli günlere, tatlı bir kazanca yorulur."],
+        ["Rüyada kuru kayısı görmek", "Kuru kayısı, birikimlerinin ve sabrının seni rahat ettireceğini anlatır."],
+        ["Rüyada kayısı ağacı görmek", "Kayısı ağacı, çiçekliyse taze bir başlangıca, meyveliyse bolluğa işaret eder."],
+        ["Rüyada kayısı çekirdeği kırmak", "Çekirdek kırmak, bir işin içinde saklı bir fırsatı bulacağın şeklinde okunur."]
+      ],
+      "good": "İyiye yorulur. Kayısı, sağlık ve çabuk gelen kazanç demektir.",
+      "match": ["kayısı", "kayısıyı", "kayısılar", "kuru kayısı", "zerdali", "kayısı ağacı"]
+    },
+    "en": {
+      "name": "Apricot",
+      "title": "Dreaming of apricots",
+      "short": "Dreaming of apricots is read as a gain that comes soon, good health and sunny, fruitful days.",
+      "meaning": [
+        "Turkey grows more apricots than anywhere else, most of them sun-ripened around the city of Malatya. In dream books their orange colour is linked to health and a sweet reward for your work. Ripe apricots on the branch point to a gain coming soon and a lively, productive time. Dried apricots suggest your savings will keep you comfortable for a long while.",
+        "Apricot season is short, so the dream may say not to keep a good chance waiting. Cracking an apricot stone to get at the kernel is read as getting to the heart of something and finding unexpected value inside."
+      ],
+      "variants": [
+        ["Eating apricots", "Eating apricots points to good health and a sweet gain."],
+        ["Dried apricots", "Dried apricots mean your savings and patience will keep you comfortable."],
+        ["An apricot tree", "An apricot tree in blossom is a fresh start; full of fruit, it is plenty."],
+        ["Cracking an apricot stone", "Cracking the stone means finding a hidden opportunity inside a task."]
+      ],
+      "good": "A good sign of health and a quick gain.",
+      "match": ["apricot", "apricots", "dried apricots", "apricot tree"]
+    }
+  },
+  {
+    "id": "mulberry",
+    "cat": "food",
+    "related": ["fruit-tree", "big-old-tree", "cherry"],
+    "tr": {
+      "name": "Dut",
+      "title": "Rüyada dut görmek",
+      "short": "Rüyada dut görmek tatlı bir çocukluk anısı, kolay gelen bir mutluluk ve paylaşılan neşe olarak yorumlanır.",
+      "meaning": [
+        "Dut, köy bahçelerinin, avlu ortasındaki koca ağaçların ve çarşaf serilip silkelenen dalların meyvesidir. Tabirlerde dut görmek, bol ve kolay gelen bir mutluluğa, aile içinde neşeye ve sade günlerin tadına yorulur. Beyaz dut gönül rahatlığına, kara dut ise tadı uzun süre hatırlanacak bir sevince işaret sayılır.",
+        "Dut rüyası çoğu zaman çocukluğa, büyüklerinin evine ve yaz tatillerine duyulan özlemi anlatır. Eski bir arkadaşını aramak ya da ailenin büyükleriyle vakit geçirmek iyi gelebilir. Elinin dut lekesiyle boyanması, bir anıdan kolay kolay kopamadığını gösterir ve bu kötü bir şey değildir."
+      ],
+      "variants": [
+        ["Rüyada dut silkelemek", "Ağaçtan dut silkelemek, toplu halde gelecek bir bolluğa ve neşeli bir aile gününe yorulur."],
+        ["Rüyada kara dut yemek", "Kara dut yemek, tadı uzun süre hatırlanacak güzel bir an olarak okunur."],
+        ["Rüyada beyaz dut görmek", "Beyaz dut, gönül rahatlığına ve sade bir huzura işaret eder."],
+        ["Rüyada dut ağacı görmek", "Koca bir dut ağacı, aile büyüklerine ve sana güven veren köklere işaret eder."]
+      ],
+      "good": "İyiye yorulur. Dut, kolay gelen mutluluk ve aile neşesi demektir.",
+      "match": ["dut", "dutu", "dutlar", "kara dut", "beyaz dut", "dut ağacı", "pekmez"]
+    },
+    "en": {
+      "name": "Mulberry",
+      "title": "Dreaming of mulberries",
+      "short": "Dreaming of mulberries is read as a sweet childhood memory, happiness that comes easily and shared fun.",
+      "meaning": [
+        "In Turkey mulberries grow on big old trees in village courtyards, and families shake the branches over a sheet laid on the ground. Dream books link them to easy, plentiful happiness, cheer in the family and the taste of simple days. White mulberries point to peace of mind, black ones to a joy you will remember for a long time.",
+        "A mulberry dream often reflects missing childhood, grandparents' homes and summer holidays. Calling an old friend or spending time with older relatives may do you good. Hands stained purple with mulberry juice show a memory you cannot quite let go of, and that is fine."
+      ],
+      "variants": [
+        ["Shaking a mulberry tree", "Shaking mulberries down points to plenty arriving at once and a happy family day."],
+        ["Eating black mulberries", "Black mulberries point to a moment you will remember fondly."],
+        ["White mulberries", "White mulberries suggest simple peace and an easy mind."],
+        ["A mulberry tree", "A huge mulberry tree stands for older relatives and roots that make you feel safe."]
+      ],
+      "good": "A good sign of easy happiness and family warmth.",
+      "match": ["mulberry", "mulberries", "mulberry tree"]
+    }
+  },
+  {
+    "id": "walnut",
+    "cat": "food",
+    "related": ["hazelnut", "chestnut", "big-old-tree"],
+    "tr": {
+      "name": "Ceviz",
+      "title": "Rüyada ceviz görmek",
+      "short": "Rüyada ceviz görmek emekle gelen kazanç, sağlam bir birikim ve çözülen bir mesele olarak yorumlanır.",
+      "meaning": [
+        "Ceviz, sert kabuğunun içinde değerli bir öz saklar. Tabirlerde bu yüzden biraz uğraş gerektiren ama sonunda karşılığını veren işlere yorulur. Bir torba ceviz, sağlam bir birikime ve evde bolluğa işaret eder. Ceviz kırıp içini bütün çıkarmak, zor bir meseleyi çözeceğin şeklinde okunur.",
+        "Şu sıralar kabuğunu bir türlü kıramadığın bir konu varsa ceviz, doğru yöntemle onun da açılacağını söyler. Bazen de dışarıdan sert görünen birinin içinin yumuşak olduğunu anlatır. Koca bir ceviz ağacı ise uzun ömürlü bir aile bağına ve sana gölge eden büyüklere işaret eder."
+      ],
+      "variants": [
+        ["Rüyada ceviz kırmak", "Ceviz kırmak, zor görünen bir işin üstesinden geleceğin ve karşılığını alacağın diye yorumlanır."],
+        ["Rüyada ceviz yemek", "Ceviz yemek, emeğinin özünü yiyeceğin, aklının ve işinin açık olacağı bir döneme işaret eder."],
+        ["Rüyada ceviz ağacı görmek", "Ceviz ağacı, uzun süren bir güvenceye ve köklü aile bağlarına yorulur."],
+        ["Rüyada içi boş ceviz görmek", "Boş çıkan ceviz, bir beklentiyi gözden geçirmen gerektiğini söyler. Emeğini doğru yere yönlendirirsin."]
+      ],
+      "good": "İyiye yorulur. Ceviz, emekle gelen kazanç ve çözülen işler demektir.",
+      "match": ["ceviz", "cevizi", "cevizler", "ceviz kırmak", "ceviz ağacı"]
+    },
+    "en": {
+      "name": "Walnut",
+      "title": "Dreaming of walnuts",
+      "short": "Dreaming of walnuts is read as gains you earn through effort, solid savings and a problem finally cracked.",
+      "meaning": [
+        "A walnut hides something valuable inside a hard shell, so dream books tie it to work that takes effort but pays off. A bag of walnuts points to solid savings and plenty at home. Cracking a walnut and getting the kernel out whole is read as solving a tough problem.",
+        "If there is something you have not managed to crack yet, the walnut says the right approach will open it. Sometimes it points to a person who seems tough but is soft inside. A huge walnut tree stands for long-lasting family ties and older relatives who look out for you."
+      ],
+      "variants": [
+        ["Cracking walnuts", "Cracking walnuts means getting through something hard and being rewarded."],
+        ["Eating walnuts", "Eating walnuts points to a clear head and enjoying the core of your work."],
+        ["A walnut tree", "A walnut tree points to lasting security and deep family roots."],
+        ["An empty walnut", "An empty shell suggests rethinking an expectation and putting effort where it counts."]
+      ],
+      "good": "A good sign of earned gains and solved problems.",
+      "match": ["walnut", "walnuts", "walnut tree", "cracking nuts", "nuts"]
+    }
+  },
+  {
+    "id": "hazelnut",
+    "cat": "food",
+    "related": ["walnut", "chestnut", "chocolate"],
+    "tr": {
+      "name": "Fındık",
+      "title": "Rüyada fındık görmek",
+      "short": "Rüyada fındık görmek küçük küçük biriken kazanç, emek isteyen bir iş ve sonunda gelen bolluk olarak yorumlanır.",
+      "meaning": [
+        "Fındık, Karadeniz'in yamaçlarında el emeğiyle toplanan küçük ama değerli bir yemiştir. Tabirlerde fındık görmek, küçük küçük biriken ama sonunda azımsanmayacak bir kazanca yorulur. Çuvallar dolusu fındık, emeğinin karşılığını topluca alacağın bir dönemi anlatır.",
+        "Fındık toplamak sabır ve dayanışma ister, bu yüzden bu rüya şu sıralar birlikte çalıştığın insanların değerini de anlatıyor olabilir. Gündelik küçük adımlarını küçümseme. Fındık kırıp içini yemek, küçük bir fırsatın içinde güzel bir şey bulacağın diye de yorumlanır."
+      ],
+      "variants": [
+        ["Rüyada fındık toplamak", "Fındık toplamak, ekip halinde yapılan bir işin bol karşılık vereceği şeklinde yorumlanır."],
+        ["Rüyada fındık kırmak", "Fındık kırmak, küçük bir sorunu kolayca çözüp işini rahatlatacağına işaret eder."],
+        ["Rüyada fındık yemek", "Fındık yemek, küçük ama sürekli gelen kazançların tadını çıkaracağın bir dönemi anlatır."],
+        ["Rüyada çuval dolusu fındık görmek", "Çuval dolusu fındık, birikimlerinin büyüyeceği ve rahat edeceğin şeklinde okunur."]
+      ],
+      "good": "İyiye yorulur. Fındık, sabırla biriken kazanç demektir.",
+      "match": ["fındık", "fındığı", "fındıklar", "fındık toplamak", "fındık bahçesi"]
+    },
+    "en": {
+      "name": "Hazelnut",
+      "title": "Dreaming of hazelnuts",
+      "short": "Dreaming of hazelnuts is read as small gains adding up, work that takes effort and plenty in the end.",
+      "meaning": [
+        "Hazelnuts are picked by hand on the steep Black Sea hillsides of Turkey. Dream books link these small but valuable nuts to income that builds up little by little and ends up being substantial. Sacks full of hazelnuts suggest a time when you collect the rewards of your work all at once.",
+        "Harvesting hazelnuts takes patience and teamwork, so the dream may also point to the value of the people you work alongside. Do not underestimate your small daily steps. Cracking a hazelnut and eating it means finding something good inside a small opportunity."
+      ],
+      "variants": [
+        ["Picking hazelnuts", "Picking hazelnuts points to teamwork that pays off generously."],
+        ["Cracking hazelnuts", "Cracking hazelnuts means solving a small problem easily."],
+        ["Eating hazelnuts", "Eating hazelnuts points to enjoying small, steady gains."],
+        ["Sacks of hazelnuts", "Sacks of hazelnuts mean your savings will grow and you will feel secure."]
+      ],
+      "good": "A good sign of patient, growing gains.",
+      "match": ["hazelnut", "hazelnuts", "filbert"]
+    }
+  },
+  {
+    "id": "chestnut",
+    "cat": "food",
+    "related": ["walnut", "hazelnut", "falling-leaves"],
+    "tr": {
+      "name": "Kestane",
+      "title": "Rüyada kestane görmek",
+      "short": "Rüyada kestane görmek dikenli bir kabuğun ardındaki güzel bir sonuç, kış sıcaklığı ve keyifli sohbetler olarak yorumlanır.",
+      "meaning": [
+        "Kestane, dikenli kabuğunun içinde parlak ve lezzetli bir meyve saklar. Tabirlerde bu, başta zorlayan ama sonunda tatlı çıkan işlere yorulur. Közde pişen kestane, kış akşamlarına, sokakta yürürken alınan sıcak bir küçük keyfe ve samimi sohbetlere işaret eder.",
+        "Dikenli bir durumla uğraşıyorsan kestane, sabırla açtığında içinden güzel bir şey çıkacağını söyler. Soğuk ve yorgun hissettiğin bir dönemde ise küçük sıcaklıkların sana iyi geleceğini hatırlatır. Kestane şekeri, emeğin incelikle işlenip değerli bir şeye dönüşeceği şeklinde okunur."
+      ],
+      "variants": [
+        ["Rüyada kestane kebap yemek", "Közde kestane yemek, kış sıcaklığına ve sevdiklerle keyifli bir akşama yorulur."],
+        ["Rüyada dikenli kestane kabuğu görmek", "Dikenli kabuk, başta zorlayan ama sonu güzel bir işe işaret eder."],
+        ["Rüyada kestane şekeri yemek", "Kestane şekeri, incelikle hazırlanan bir işin takdir göreceği şeklinde okunur."],
+        ["Rüyada kestane toplamak", "Kestane toplamak, sonbahar gibi sakin ve verimli bir dönemi anlatır."]
+      ],
+      "good": "İyiye yorulur. Kestane, sabırla tatlanan işler ve sıcak buluşmalar demektir.",
+      "match": ["kestane", "kestanesi", "kestaneler", "kestane kebap", "kestane şekeri", "közde kestane"]
+    },
+    "en": {
+      "name": "Chestnut",
+      "title": "Dreaming of chestnuts",
+      "short": "Dreaming of chestnuts points to a good result behind a prickly start, winter warmth and cosy conversations.",
+      "meaning": [
+        "A chestnut hides a glossy, tasty nut inside a spiky shell, so dream books link it to matters that are hard at first and sweet in the end. Chestnuts roasting over coals, sold from street carts in Turkish cities in winter, point to cold evenings, a small warm treat and friendly conversation.",
+        "If you are dealing with a prickly situation, chestnuts say there is something good inside once you open it patiently. If you feel cold and tired, they remind you that small comforts help. Candied chestnuts are read as effort refined into something precious."
+      ],
+      "variants": [
+        ["Roasted chestnuts", "Roasted chestnuts point to winter warmth and a cosy evening with loved ones."],
+        ["A spiky chestnut shell", "The spiky husk means something difficult at first that ends well."],
+        ["Candied chestnuts", "Candied chestnuts suggest careful work that will be appreciated."],
+        ["Gathering chestnuts", "Gathering chestnuts points to a calm, fruitful autumn-like period."]
+      ],
+      "good": "A good sign of things that sweeten with patience.",
+      "match": ["chestnut", "chestnuts", "roasted chestnuts"]
+    }
+  },
+  {
+    "id": "olive",
+    "cat": "food",
+    "related": ["olive-tree", "cheese", "bread"],
+    "tr": {
+      "name": "Zeytin",
+      "title": "Rüyada zeytin görmek",
+      "short": "Rüyada zeytin görmek huzur, uzun süren bolluk ve sağlam bir sağlık olarak yorumlanır.",
+      "meaning": [
+        "Zeytin, binlerce yıldır Akdeniz sofralarının vazgeçilmezi ve barışın simgesidir. Tabirlerde zeytin görmek, uzun soluklu bir huzura, sağlığa ve evde eksik olmayan bir bolluğa yorulur. Siyah zeytin olgunlaşmış bir kazanca, yeşil zeytin ise taze bir başlangıca işaret sayılır.",
+        "Zeytin, kahvaltı sofralarının en sade ama en sadık parçasıdır. Rüyada zeytin, hayatındaki sakin ve güvenilir şeylerin değerini anlatıyor olabilir. Biriyle arası bozuk olan için zeytin, barışmanın ve sakin bir konuşmanın zamanının geldiğini de söyler."
+      ],
+      "variants": [
+        ["Rüyada siyah zeytin görmek", "Siyah zeytin, olgunlaşmış bir kazanca ve oturmuş bir düzene yorulur."],
+        ["Rüyada yeşil zeytin görmek", "Yeşil zeytin, taze bir başlangıca ve umut veren bir habere işaret eder."],
+        ["Rüyada zeytin yemek", "Zeytin yemek, sağlıkla ve huzurla geçecek sakin günler olarak okunur."],
+        ["Rüyada zeytinyağı görmek", "Zeytinyağı, emeğin özünün çıkarılacağı, uzun süre işine yarayacak bir kazancı anlatır."]
+      ],
+      "good": "Çok iyiye yorulur. Zeytin, huzur, sağlık ve süren bolluk demektir.",
+      "match": ["zeytin", "zeytini", "zeytinler", "zeytinyağı", "siyah zeytin", "yeşil zeytin"]
+    },
+    "en": {
+      "name": "Olive",
+      "title": "Dreaming of olives",
+      "short": "Dreaming of olives is read as peace, lasting plenty and sound health.",
+      "meaning": [
+        "Olives have been on Mediterranean tables for thousands of years and are an old symbol of peace. Dream books link them to long-lasting calm, good health and a home that never goes short. Black olives point to a gain that has matured, green ones to a fresh start.",
+        "On a Turkish breakfast table, olives are the plainest and most faithful item. So the dream may be about valuing the steady, reliable things in your life. If you have fallen out with someone, olives suggest it is time for calm words and making peace."
+      ],
+      "variants": [
+        ["Black olives", "Black olives point to a ripened gain and a settled routine."],
+        ["Green olives", "Green olives suggest a fresh start and hopeful news."],
+        ["Eating olives", "Eating olives points to calm, healthy days."],
+        ["Olive oil", "Olive oil means the essence of your work will serve you for a long time."]
+      ],
+      "good": "A very good sign of peace, health and lasting plenty.",
+      "match": ["olive", "olives", "olive oil", "black olives", "green olives"]
+    }
+  },
+  {
+    "id": "olive-tree",
+    "cat": "food",
+    "related": ["olive", "big-old-tree", "tree"],
+    "tr": {
+      "name": "Zeytin ağacı",
+      "title": "Rüyada zeytin ağacı görmek",
+      "short": "Rüyada zeytin ağacı görmek uzun ömür, sarsılmaz bir huzur ve kuşaklar boyu süren bolluk olarak yorumlanır.",
+      "meaning": [
+        "Zeytin ağacı yüzlerce, hatta binlerce yıl yaşayabilir ve kuraklıkta bile meyve vermeyi sürdürür. Tabirlerde bu yüzden uzun ömre, dayanıklılığa ve kuşaktan kuşağa geçen bir bolluğa yorulur. Gümüşi yapraklı, meyve dolu bir zeytin ağacı, ailede huzur ve sağlam bir geleceğe işaret eder.",
+        "Zor bir dönemden geçiyorsan zeytin ağacı, senin de ondan farklı olmadığını, kökün sağlamsa her şeye rağmen yeşerebileceğini anlatır. Büyüklerinden kalan bir değeri, bir alışkanlığı ya da bir toprağı sahiplenme isteği de bu rüyada kendini gösterebilir. Zeytin ağacı dikmek, uzun vadeli ve sabırlı bir yatırımın güzel sonuç vereceği diye yorumlanır."
+      ],
+      "variants": [
+        ["Rüyada zeytin ağacı dikmek", "Zeytin ağacı dikmek, uzun vadede meyvesini toplayacağın sağlam bir adım olarak yorumlanır."],
+        ["Rüyada yaşlı zeytin ağacı görmek", "Çok yaşlı bir zeytin ağacı, köklü aile bağlarına ve sana güç veren büyüklere işaret eder."],
+        ["Rüyada zeytin toplamak", "Zeytin hasadı, uzun süren emeğin topluca karşılık vereceği bir dönemi anlatır."],
+        ["Rüyada zeytin dalı görmek", "Zeytin dalı, barışa ve bir anlaşmazlığın sakinlikle çözüleceğine işaret eder."]
+      ],
+      "good": "Çok iyiye yorulur. Zeytin ağacı, uzun ömür, dayanıklılık ve huzur demektir.",
+      "match": ["zeytin ağacı", "zeytinlik", "zeytin dalı", "zeytin hasadı", "zeytin toplamak"]
+    },
+    "en": {
+      "name": "Olive tree",
+      "title": "Dreaming of an olive tree",
+      "short": "Dreaming of an olive tree is read as long life, steady peace and plenty that lasts for generations.",
+      "meaning": [
+        "Olive trees can live for hundreds, even thousands of years, and keep bearing fruit through drought. So dream books link them to long life, resilience and wealth passed down the generations. A silvery-leaved tree full of fruit points to peace in the family and a secure future.",
+        "If you are going through a hard time, the olive tree says you are like it: with strong roots you can keep growing no matter what. A wish to hold on to something inherited, a family habit or a piece of land may also surface here. Planting an olive tree is read as a patient, long-term investment that pays off."
+      ],
+      "variants": [
+        ["Planting an olive tree", "Planting one means a solid step whose fruit you will gather in the long run."],
+        ["An ancient olive tree", "A very old olive tree points to deep family ties and elders who give you strength."],
+        ["Harvesting olives", "The olive harvest means long effort rewarded all at once."],
+        ["An olive branch", "An olive branch points to peace and a disagreement settled calmly."]
+      ],
+      "good": "A very good sign of long life, resilience and peace.",
+      "match": ["olive tree", "olive trees", "olive grove", "olive branch", "olive harvest"]
+    }
+  }
+]

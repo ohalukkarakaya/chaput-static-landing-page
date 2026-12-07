@@ -1,0 +1,1650 @@
+[
+  {
+    "id": "baby",
+    "cat": "people",
+    "related": [
+      "baby-girl",
+      "baby-boy",
+      "newborn",
+      "crying-baby",
+      "twins"
+    ],
+    "tr": {
+      "name": "Bebek",
+      "title": "Rüyada bebek görmek",
+      "short": "Rüyada bebek görmek yeni bir başlangıç, temiz bir sayfa ve hayatına girecek sevindirici bir gelişme olarak yorumlanır.",
+      "meaning": [
+        "Bebek, rüya tabirlerinde en sevilen sembollerden biridir. Sağlıklı, güler yüzlü bir bebek yeni bir işin, yeni bir fikrin ya da hayatında açılacak temiz bir sayfanın habercisi sayılır. Eski tabirlerde bebek görmek rızkın artmasına, evde neşeye ve beklenen bir haberin gelmesine yorulur.",
+        "Bebek rüyası illa çocuk sahibi olmakla ilgili değildir. Çoğu zaman yeni başladığın, henüz küçük ama özenle büyüttüğün bir şeyi anlatır: bir proje, bir alışkanlık, bir arkadaşlık. Ona sabırla emek verirsen büyüdüğünü göreceksin. Rüyada bebeğe bakmakta zorlandıysan bu sadece yeni sorumlulukların getirdiği doğal telaştır."
+      ],
+      "variants": [
+        [
+          "Rüyada gülen bebek görmek",
+          "Gülen bebek, en uğurlu rüyalardan sayılır. Yakında içini ferahlatacak bir haber alacağına yorulur."
+        ],
+        [
+          "Rüyada bebek emzirmek",
+          "Bebek emzirmek, emek verdiğin bir şeyin büyüyeceğine ve bereketine işaret eder."
+        ],
+        [
+          "Rüyada bebeği kaybetmek",
+          "Bebeği kaybetmek, yeni bir işte her şeyi kontrol edememe kaygısını anlatır. Tabirlerde kötüye yorulmaz."
+        ],
+        [
+          "Rüyada bebek bezi değiştirmek",
+          "Bez değiştirmek, bir sorunu temizleyip işleri düzene sokacağına yorulur."
+        ],
+        [
+          "Rüyada konuşan bebek görmek",
+          "Konuşan bebek, beklenmedik bir yerden gelecek akıllıca bir söz ya da şaşırtıcı bir haber olarak tabir edilir."
+        ]
+      ],
+      "good": "Çok uğurlu sayılır. Bebek rüyası yeni başlangıç ve sevinç demektir.",
+      "match": [
+        "bebek",
+        "bebeğim",
+        "bebe",
+        "bebekler"
+      ]
+    },
+    "en": {
+      "name": "Baby",
+      "title": "Dreaming of a baby",
+      "short": "Dreaming of a baby usually means a fresh start, a clean page and something happy coming into your life.",
+      "meaning": [
+        "Babies are among the best-loved dream symbols. A healthy, smiling baby is read as a new job, a new idea or a fresh chapter opening up. Old dream books link babies with more coming in, laughter at home and news you've been waiting for.",
+        "A baby dream isn't necessarily about having children. Most often it's about something you've just started and are carefully growing: a project, a habit, a friendship. Give it patient attention and it will grow. If you struggled to care for the baby, that's just the normal flutter of new responsibility."
+      ],
+      "variants": [
+        [
+          "A laughing baby",
+          "One of the luckiest versions. News that will lift your mood is close."
+        ],
+        [
+          "Breastfeeding a baby",
+          "Something you're putting effort into will grow and pay off."
+        ],
+        [
+          "Losing a baby",
+          "Worry about not being able to control everything in something new. Not read as a bad omen."
+        ],
+        [
+          "Changing a nappy",
+          "Clearing up a problem and putting things in order."
+        ],
+        [
+          "A talking baby",
+          "Wise words from an unlikely source, or surprising news."
+        ]
+      ],
+      "good": "A very good sign: new beginnings and joy.",
+      "match": [
+        "baby",
+        "babies",
+        "infant"
+      ]
+    }
+  },
+  {
+    "id": "baby-girl",
+    "cat": "people",
+    "related": [
+      "baby",
+      "baby-boy",
+      "daughter",
+      "newborn"
+    ],
+    "tr": {
+      "name": "Kız bebek",
+      "title": "Rüyada kız bebek görmek",
+      "short": "Rüyada kız bebek görmek ferahlık, bereket ve hayatına girecek yumuşak, neşeli bir dönem olarak yorumlanır.",
+      "meaning": [
+        "Halk arasında kız bebek, bolluk ve ferahlık olarak bilinir. Rüyada sağlıklı bir kız bebek görmek, sıkıntılı bir dönemin ardından gelecek rahatlamaya ve evine girecek bir sevince yorulur. Kız bebeği sevmek ya da giydirmek, işlerinde güzel bir düzene işaret sayılır.",
+        "Kız bebek rüyası çoğu zaman içindeki yumuşak, yaratıcı ve şefkatli tarafın uyandığı dönemlerde görülür. Belki yeni bir hobiye, el işine ya da kendine daha nazik davranmaya ihtiyacın var. Rüyadaki o huzurlu hissi gün içinde de korumaya çalış."
+      ],
+      "variants": [
+        [
+          "Rüyada kız bebek doğurmak",
+          "Kız bebek doğurmak, bir sıkıntının bitip rahat bir döneme geçeceğine yorulur."
+        ],
+        [
+          "Rüyada kucağında kız bebek görmek",
+          "Kucağında kız bebek tutmak, yakında sevineceğin bir haber ve bereket olarak tabir edilir."
+        ],
+        [
+          "Rüyada sarışın kız bebek görmek",
+          "Sarışın bir kız bebek, aydınlık günler ve içini açacak bir gelişme olarak yorumlanır."
+        ],
+        [
+          "Rüyada ağlayan kız bebek görmek",
+          "Ağlayan kız bebek, ilgi bekleyen küçük bir işin olduğunu anlatır. Halledince rahatlarsın."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Kız bebek ferahlık ve sevinç demektir.",
+      "match": [
+        "kız bebek",
+        "kız bebeği",
+        "kız çocuğu doğurdum",
+        "bebek kız"
+      ]
+    },
+    "en": {
+      "name": "Baby girl",
+      "title": "Dreaming of a baby girl",
+      "short": "Dreaming of a baby girl is read as relief, plenty and a soft, cheerful period coming into your life.",
+      "meaning": [
+        "In Turkish folk belief a baby girl stands for blessings and relief. A healthy baby girl in your dream suggests easing after a hard stretch and some happiness entering your home. Cuddling or dressing her points to things falling nicely into place.",
+        "This dream often appears when your gentle, creative, caring side is waking up. Maybe you need a new hobby, something made with your hands, or simply to be kinder to yourself. Try to carry that calm feeling from the dream into your day."
+      ],
+      "variants": [
+        [
+          "Giving birth to a baby girl",
+          "A worry ending and a relaxed time beginning."
+        ],
+        [
+          "Holding a baby girl",
+          "Happy news and plenty close by."
+        ],
+        [
+          "A blonde baby girl",
+          "Bright days and a development that cheers you up."
+        ],
+        [
+          "A crying baby girl",
+          "A small task wants your attention. Sort it and you'll feel lighter."
+        ]
+      ],
+      "good": "A very good sign: relief and joy.",
+      "match": [
+        "baby girl",
+        "little girl baby",
+        "infant girl"
+      ]
+    }
+  },
+  {
+    "id": "baby-boy",
+    "cat": "people",
+    "related": [
+      "baby",
+      "baby-girl",
+      "son",
+      "newborn"
+    ],
+    "tr": {
+      "name": "Erkek bebek",
+      "title": "Rüyada erkek bebek görmek",
+      "short": "Rüyada erkek bebek görmek yeni bir sorumluluk, güçlenen bir iş ve emeğinin büyüyeceği bir dönem olarak yorumlanır.",
+      "meaning": [
+        "Eski tabirlerde erkek bebek, başta biraz yorucu olsa da sonunda güç ve kazanç getiren bir iş olarak okunur. Sağlıklı ve güler yüzlü bir erkek bebek, uğraştığın bir konunun meyvesini vereceğine yorulur. Onu sevmek ya da beslemek, sabrının karşılığını alacağına işaret eder.",
+        "Bu rüya çoğu zaman yeni bir sorumluluk üstlendiğinde ya da üstlenmeyi düşündüğünde gelir. Yeni bir iş, taşınma ya da büyük bir karar olabilir. İlk adımlar zor gelebilir ama bebek büyüdükçe kolaylaşır, işler de öyle."
+      ],
+      "variants": [
+        [
+          "Rüyada erkek bebek doğurmak",
+          "Erkek bebek doğurmak, emek isteyen ama sonunda gurur duyacağın bir başarı olarak yorumlanır."
+        ],
+        [
+          "Rüyada kucağında erkek bebek görmek",
+          "Kucakta erkek bebek, bir sorumluluğu güvenle taşıdığına ve takdir göreceğine yorulur."
+        ],
+        [
+          "Rüyada erkek bebeği emzirmek",
+          "Emzirmek, emek verdiğin bir işin büyüyüp güçleneceğine işaret eder."
+        ],
+        [
+          "Rüyada gülen erkek bebek görmek",
+          "Gülen erkek bebek, bir işin beklediğinden kolay çözüleceğine yorulur."
+        ]
+      ],
+      "good": "İyiye yorulur. Erkek bebek, büyüyen bir iş ve emeğin karşılığı demektir.",
+      "match": [
+        "erkek bebek",
+        "erkek bebeği",
+        "oğlan bebek",
+        "erkek çocuğu doğurdum"
+      ]
+    },
+    "en": {
+      "name": "Baby boy",
+      "title": "Dreaming of a baby boy",
+      "short": "Dreaming of a baby boy points to a new responsibility, a project gaining strength and your effort growing into something.",
+      "meaning": [
+        "Traditional readings see a baby boy as a task that's a bit tiring at first but brings strength and gain in the end. A healthy, smiling baby boy suggests something you're working on will bear fruit. Cuddling or feeding him means your patience will be rewarded.",
+        "This dream often comes when you take on, or are thinking of taking on, a new responsibility: a job, a move, a big choice. The first steps can feel heavy, but as the baby grows things get easier, and so will this."
+      ],
+      "variants": [
+        [
+          "Giving birth to a baby boy",
+          "An achievement that takes work but makes you proud."
+        ],
+        [
+          "Holding a baby boy",
+          "You're carrying a responsibility well and it will be noticed."
+        ],
+        [
+          "Feeding a baby boy",
+          "Something you're investing in will grow stronger."
+        ],
+        [
+          "A laughing baby boy",
+          "A problem will turn out easier to solve than you expect."
+        ]
+      ],
+      "good": "A good sign: growth and effort paying off.",
+      "match": [
+        "baby boy",
+        "little boy baby",
+        "infant boy"
+      ]
+    }
+  },
+  {
+    "id": "twins",
+    "cat": "people",
+    "related": [
+      "baby",
+      "seeing-yourself",
+      "sister",
+      "brother"
+    ],
+    "tr": {
+      "name": "İkiz",
+      "title": "Rüyada ikiz bebek görmek",
+      "short": "Rüyada ikiz görmek bereketin ikiye katlanması, iki seçenek arasında kalmak ya da çifte sevinç olarak yorumlanır.",
+      "meaning": [
+        "İkizler, eski tabirlerde bolluğun ve sevincin katlanması olarak görülür. Rüyada sağlıklı ikiz bebekler görmek, aynı anda iki güzel haber alacağına ya da bir işin beklediğinden fazla kazandıracağına yorulur. Birbirine çok benzeyen ikizler, uyum içinde ilerleyen bir ortaklık demektir.",
+        "İkiz rüyası bazen iki seçenek, iki şehir, iki iş arasında gidip geldiğin dönemlerde de gelir. Rüya sana ikisinin de değerli olduğunu, belki ikisini birden taşıyabileceğini söylüyor olabilir. Kararı aceleye getirme, ikisinin de artısını eksisini yaz."
+      ],
+      "variants": [
+        [
+          "Rüyada ikiz doğurmak",
+          "İkiz doğurmak, çifte sevinç ve emeğinin bol karşılığı olarak tabir edilir."
+        ],
+        [
+          "Rüyada kız ve erkek ikiz görmek",
+          "Kız erkek ikiz, hayatında denge ve birbirini tamamlayan iki iyi gelişme olarak yorumlanır."
+        ],
+        [
+          "Rüyada kendi ikizini görmek",
+          "Kendi ikizini görmek, kendinde fark etmediğin bir yeteneği ya da yönü keşfedeceğine işaret eder."
+        ],
+        [
+          "Rüyada üçüz görmek",
+          "Üçüzler, bereketin çok daha bol gelmesine ve kalabalık, neşeli bir döneme yorulur."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. İkiz rüyası çifte bereket demektir.",
+      "match": [
+        "ikiz",
+        "ikizler",
+        "ikiz bebek",
+        "ikizim",
+        "üçüz"
+      ]
+    },
+    "en": {
+      "name": "Twins",
+      "title": "Dreaming of twins",
+      "short": "Dreaming of twins is read as double blessings, being torn between two options, or twice the happiness.",
+      "meaning": [
+        "Old dream books see twins as joy and plenty doubled. Healthy twin babies suggest two pieces of good news arriving together, or something paying off more than expected. Twins who look exactly alike point to a partnership moving in step.",
+        "Twin dreams also show up when you're going back and forth between two choices, two cities or two jobs. The dream may be telling you both have value and you might even manage both. Don't rush it. Write down the pros and cons of each."
+      ],
+      "variants": [
+        [
+          "Giving birth to twins",
+          "Double joy and a generous return on your effort."
+        ],
+        [
+          "Boy and girl twins",
+          "Balance, and two good developments that complete each other."
+        ],
+        [
+          "Meeting your own twin",
+          "Discovering a talent or side of yourself you hadn't noticed."
+        ],
+        [
+          "Triplets",
+          "Even more plenty and a busy, cheerful season."
+        ]
+      ],
+      "good": "A very good sign: double blessings.",
+      "match": [
+        "twins",
+        "twin",
+        "twin babies",
+        "triplets"
+      ]
+    }
+  },
+  {
+    "id": "child",
+    "cat": "people",
+    "related": [
+      "baby",
+      "younger-self",
+      "daughter",
+      "son"
+    ],
+    "tr": {
+      "name": "Çocuk",
+      "title": "Rüyada çocuk görmek",
+      "short": "Rüyada çocuk görmek umut, merak ve hayatına girecek tatlı bir yenilik olarak yorumlanır.",
+      "meaning": [
+        "Rüya tabirlerinde çocuk, saflık ve yeni filizlenen umutlar olarak görülür. Oyun oynayan, gülen çocuklar görmek, dertlerin hafifleyeceğine ve önünde neşeli günler olduğuna yorulur. Bir çocuğun elinden tutmak, birine yol göstereceğin ya da yeni bir işi sahipleneceğin şeklinde okunur.",
+        "Çocuklar rüyada çoğu zaman içindeki çocuğu, yani merak eden, oyun isteyen ve kolay sevinen tarafını temsil eder. Son zamanlarda her şeyi çok ciddiye aldıysan rüya sana biraz gevşemeyi hatırlatıyor olabilir. Küçük bir şeye çocuk gibi sevinmek için bu hafta bir fırsat kolla."
+      ],
+      "variants": [
+        [
+          "Rüyada oynayan çocuklar görmek",
+          "Oynayan çocuklar, evde ve çevrende huzur ve neşe olarak yorumlanır."
+        ],
+        [
+          "Rüyada kaybolmuş çocuk görmek",
+          "Kayıp çocuk, unuttuğun bir isteği ya da hayalini hatırlaman gerektiğini anlatır."
+        ],
+        [
+          "Rüyada ağlayan çocuk görmek",
+          "Ağlayan çocuk, ihmal ettiğin küçük bir ihtiyacın olduğunu gösterir. İlgilenince geçer."
+        ],
+        [
+          "Rüyada çocuğun elinden tutmak",
+          "Çocuğun elinden tutmak, birine destek olacağına ve bunun sana da iyi geleceğine işaret eder."
+        ],
+        [
+          "Rüyada çocuk sahibi olmak",
+          "Çocuk sahibi olmak, hayatında yeni bir sorumluluk ve büyüyen bir mutluluk olarak tabir edilir."
+        ]
+      ],
+      "good": "İyiye yorulur. Çocuk rüyası umut ve neşe demektir.",
+      "match": [
+        "çocuk",
+        "çocuklar",
+        "küçük çocuk",
+        "ufaklık",
+        "çocuğum"
+      ]
+    },
+    "en": {
+      "name": "Child",
+      "title": "Dreaming of a child",
+      "short": "Dreaming of a child stands for hope, curiosity and a sweet new development entering your life.",
+      "meaning": [
+        "Dream books treat children as innocence and hopes just starting to sprout. Children playing or laughing suggest worries getting lighter and cheerful days ahead. Holding a child's hand is read as guiding someone or taking charge of something new.",
+        "Children in dreams often stand for your own inner child: the curious, playful part that's easily delighted. If you've been taking everything very seriously, the dream might be telling you to loosen up. Look for a chance this week to get childishly excited about something small."
+      ],
+      "variants": [
+        [
+          "Children playing",
+          "Peace and laughter at home and around you."
+        ],
+        [
+          "A lost child",
+          "A wish or dream you've forgotten wants remembering."
+        ],
+        [
+          "A crying child",
+          "A small need of yours has been ignored. Tend to it and it passes."
+        ],
+        [
+          "Holding a child's hand",
+          "Supporting someone, and finding it does you good too."
+        ],
+        [
+          "Having a child",
+          "A new responsibility and a happiness that grows."
+        ]
+      ],
+      "good": "A good sign: hope and cheer.",
+      "match": [
+        "child",
+        "children",
+        "kid",
+        "kids",
+        "little kid"
+      ]
+    }
+  },
+  {
+    "id": "crawling-baby",
+    "cat": "people",
+    "related": [
+      "baby",
+      "child",
+      "newborn",
+      "baby-in-arms"
+    ],
+    "tr": {
+      "name": "Emekleyen bebek",
+      "title": "Rüyada emekleyen bebek görmek",
+      "short": "Rüyada emekleyen bebek görmek küçük ama sağlam adımlarla ilerleyen bir iş ve sabrın karşılığı olarak yorumlanır.",
+      "meaning": [
+        "Emekleyen ya da yeni yürümeye başlayan bir bebek, tabirlerde yavaş ama emin adımlarla gelen ilerlemenin işareti sayılır. Başladığın bir işin ilk zor kısmını geride bıraktığına ve artık kendi ayakları üzerinde durmaya başlayacağına yorulur.",
+        "Belki bir konuda istediğin kadar hızlı ilerlemediğini düşünüyorsun. Bu rüya, emeklemenin de bir ilerleme olduğunu hatırlatır. Her gün küçük bir adım atman yeter. Düşüp kalkmak da işin parçası, bebekler de öyle öğreniyor."
+      ],
+      "variants": [
+        [
+          "Rüyada ilk adımını atan bebek görmek",
+          "İlk adım, uzun süredir hazırlandığın bir işe başlayacağına ve bunun iyi gideceğine yorulur."
+        ],
+        [
+          "Rüyada bebeğin düşmesi",
+          "Bebeğin düşüp kalkması, küçük aksiliklerin seni yolundan alıkoymayacağına işaret eder."
+        ],
+        [
+          "Rüyada emekleyen bebeğin sana gelmesi",
+          "Sana doğru emekleyen bebek, beklediğin bir haberin ya da kişinin yavaş yavaş sana ulaşacağına yorulur."
+        ],
+        [
+          "Rüyada evde emekleyen bebek görmek",
+          "Evde emekleyen bebek, eve neşe ve hareket gelmesi olarak tabir edilir."
+        ]
+      ],
+      "good": "İyiye yorulur. Emekleyen bebek sabırla gelen ilerleme demektir.",
+      "match": [
+        "emekleyen bebek",
+        "emekliyordu",
+        "yürümeye başlayan bebek",
+        "ilk adım"
+      ]
+    },
+    "en": {
+      "name": "Crawling baby",
+      "title": "Dreaming of a crawling baby or toddler",
+      "short": "A crawling baby or toddler in a dream points to slow but steady progress and patience paying off.",
+      "meaning": [
+        "A baby crawling or just learning to walk is read as progress that comes slowly but surely. It suggests you've got through the hardest early part of something you started, and it's beginning to stand on its own feet.",
+        "Maybe you feel you're not moving as fast as you'd like on something. This dream says crawling counts as progress too. One small step a day is enough. Falling over and getting back up is part of it, which is exactly how babies learn."
+      ],
+      "variants": [
+        [
+          "A baby taking its first steps",
+          "Starting something you've prepared for a long time, and it going well."
+        ],
+        [
+          "A toddler falling",
+          "Small setbacks won't knock you off course."
+        ],
+        [
+          "A baby crawling toward you",
+          "News or a person slowly making their way to you."
+        ],
+        [
+          "A baby crawling around your home",
+          "Liveliness and laughter coming into the house."
+        ]
+      ],
+      "good": "A good sign: patient, steady progress.",
+      "match": [
+        "crawling baby",
+        "toddler",
+        "toddlers",
+        "first steps",
+        "baby crawling"
+      ]
+    }
+  },
+  {
+    "id": "newborn",
+    "cat": "people",
+    "related": [
+      "baby",
+      "baby-girl",
+      "baby-boy",
+      "pregnant-woman"
+    ],
+    "tr": {
+      "name": "Yeni doğmuş bebek",
+      "title": "Rüyada yeni doğmuş bebek görmek",
+      "short": "Rüyada yeni doğmuş bebek görmek sıfırdan bir başlangıç, taze bir fikir ve sevindirici bir haber olarak yorumlanır.",
+      "meaning": [
+        "Yeni doğmuş bebek, rüya tabirlerinde tamamen taze bir başlangıcın sembolüdür. Bir derdin bitip yeni bir sayfanın açılacağına, hayatına beklenmedik bir güzelliğin gireceğine yorulur. Bebeğin sağlıklı ve sakin olması, bu yeni dönemin huzurlu geçeceğine işaret sayılır.",
+        "Yeni doğmuş bebek rüyası genelde bir şeyin bittiği ve yerine başka bir şeyin geldiği dönemlerde görülür. Yeni bir iş, yeni bir ev ya da yeni bir kararın eşiğinde olabilirsin. İlk günler kırılgandır, kendine ve bu yeni şeye nazik davran."
+      ],
+      "variants": [
+        [
+          "Rüyada hastanede yeni doğmuş bebek görmek",
+          "Hastanede bebek görmek, bir sıkıntının ardından gelecek rahatlamaya yorulur."
+        ],
+        [
+          "Rüyada başkasının yeni doğmuş bebeğini görmek",
+          "Başkasının bebeği, çevrenden gelecek sevindirici bir haber olarak yorumlanır."
+        ],
+        [
+          "Rüyada yeni doğmuş bebeği yıkamak",
+          "Bebeği yıkamak, eski bir yükü temizleyip yeni bir başlangıca hazırlandığına işaret eder."
+        ],
+        [
+          "Rüyada yeni doğmuş bebeğe isim koymak",
+          "İsim koymak, yeni bir işe ya da plana kendi damganı vuracağına yorulur."
+        ]
+      ],
+      "good": "Çok uğurlu sayılır. Yeni doğmuş bebek taze bir başlangıç demektir.",
+      "match": [
+        "yeni doğmuş bebek",
+        "yenidoğan",
+        "yeni doğan bebek",
+        "lohusa"
+      ]
+    },
+    "en": {
+      "name": "Newborn",
+      "title": "Dreaming of a newborn baby",
+      "short": "Dreaming of a newborn is read as a brand-new start, a fresh idea and happy news on the way.",
+      "meaning": [
+        "A newborn is the purest symbol of a fresh start in dream books. It's read as a worry ending, a new page turning and something unexpectedly lovely entering your life. If the baby is healthy and calm, the new chapter is said to be a peaceful one.",
+        "Newborn dreams tend to come when one thing ends and another takes its place. You may be on the edge of a new job, a new home or a new decision. Early days are fragile, so be gentle with yourself and with this new thing."
+      ],
+      "variants": [
+        [
+          "A newborn in a hospital",
+          "Relief after a difficult stretch."
+        ],
+        [
+          "Someone else's newborn",
+          "Happy news from people around you."
+        ],
+        [
+          "Bathing a newborn",
+          "Washing off an old weight and getting ready for something new."
+        ],
+        [
+          "Naming a newborn",
+          "Putting your own stamp on a new plan."
+        ]
+      ],
+      "good": "A very good sign: a fresh beginning.",
+      "match": [
+        "newborn",
+        "new born",
+        "newborn baby",
+        "just born"
+      ]
+    }
+  },
+  {
+    "id": "pregnant-friend",
+    "cat": "people",
+    "related": [
+      "pregnant-woman",
+      "best-friend",
+      "baby",
+      "newborn"
+    ],
+    "tr": {
+      "name": "Hamile arkadaş",
+      "title": "Rüyada arkadaşını hamile görmek",
+      "short": "Rüyada arkadaşını hamile görmek onun ya da senin hayatında büyüyen bir plan, yaklaşan bir müjde olarak yorumlanır.",
+      "meaning": [
+        "Arkadaşını hamile görmek, eski tabirlerde ona ve dolayısıyla sana gelecek bir bereket olarak okunur. Arkadaşının hayatında güzel bir gelişme, yeni bir iş ya da uzun süredir beklediği bir haber olacağına yorulur. Onun mutlu görünmesi, bu sevinci birlikte yaşayacağınıza işaret sayılır.",
+        "Bu rüya arkadaşının gerçekten hamile olacağı anlamına gelmez. Çoğu zaman onunla ilgili bir değişimi sezdiğini ya da kendi içinde büyüyen bir planı onun üzerinden gördüğünü gösterir. Arkadaşınla bir süredir konuşmadıysan hâlini sormak için güzel bir bahane."
+      ],
+      "variants": [
+        [
+          "Rüyada en yakın arkadaşını hamile görmek",
+          "En yakın arkadaşının hamileliği, ikinizin birlikte sevineceği bir habere yorulur."
+        ],
+        [
+          "Rüyada bekar arkadaşını hamile görmek",
+          "Bekar arkadaşın hamile görünmesi, onun yeni bir işe ya da maceraya atılacağı şeklinde okunur."
+        ],
+        [
+          "Rüyada arkadaşının doğum yapması",
+          "Doğum, arkadaşının bir sıkıntıdan kurtulacağına ve rahat bir döneme gireceğine işaret eder."
+        ],
+        [
+          "Rüyada arkadaşının hamileliğini sana söylemesi",
+          "Sana müjde vermesi, gerçekten de çevrenden güzel bir haber alacağına yorulur."
+        ]
+      ],
+      "good": "İyiye yorulur. Hamile arkadaş rüyası müjde ve bereket demektir.",
+      "match": [
+        "arkadaşım hamile",
+        "hamile arkadaşım",
+        "arkadaşımı hamile",
+        "arkadaşım hamileydi"
+      ]
+    },
+    "en": {
+      "name": "Pregnant friend",
+      "title": "Dreaming of a friend being pregnant",
+      "short": "Dreaming that a friend is pregnant is read as a plan growing, in her life or yours, and good news on the way.",
+      "meaning": [
+        "Seeing a friend pregnant is traditionally read as blessings coming to her and, through her, to you. Expect a nice development in her life: a new job or news she's been waiting for. If she looks happy, you're likely to share that joy together.",
+        "It doesn't mean she'll actually be pregnant. Usually you're sensing a change in her life, or seeing a plan of your own reflected through her. If you haven't spoken in a while, it's a lovely excuse to check in."
+      ],
+      "variants": [
+        [
+          "Your best friend pregnant",
+          "News the two of you will celebrate together."
+        ],
+        [
+          "A single friend pregnant",
+          "She's about to throw herself into a new project or adventure."
+        ],
+        [
+          "Your friend giving birth",
+          "Her worries ending and an easier time beginning."
+        ],
+        [
+          "Your friend telling you she's pregnant",
+          "You'll genuinely hear good news from your circle."
+        ]
+      ],
+      "good": "A good sign: good news and blessings.",
+      "match": [
+        "pregnant friend",
+        "friend was pregnant",
+        "friend is pregnant",
+        "my friend pregnant"
+      ]
+    }
+  },
+  {
+    "id": "crying-baby",
+    "cat": "people",
+    "related": [
+      "baby",
+      "baby-in-arms",
+      "child",
+      "newborn"
+    ],
+    "tr": {
+      "name": "Ağlayan bebek",
+      "title": "Rüyada ağlayan bebek görmek",
+      "short": "Rüyada ağlayan bebek görmek ilgi bekleyen bir işi ya da ihmal ettiğin küçük bir ihtiyacını anlatır, tabirlerde kötüye yorulmaz.",
+      "meaning": [
+        "Ağlayan bebek eski tabirlerde ertelenmiş bir işin ya da yarım kalmış bir sözün hatırlatıcısı sayılır. Bebeği susturmak ve sakinleştirmek, o konuyu kolayca çözeceğine, evine huzur geleceğine yorulur. Bebeğin ağlayıp sonra gülmesi, sıkıntının sevince dönüşmesi demektir.",
+        "Bu rüya çoğu zaman yorgun düştüğün, kendine vakit ayıramadığın haftalarda gelir. Ağlayan bebek bazen senin dinlenme, uyuma ya da biraz şımartılma ihtiyacındır. Ne istediğini söylemek, onu yutmaktan çok daha az yorucudur."
+      ],
+      "variants": [
+        [
+          "Rüyada ağlayan bebeği susturmak",
+          "Bebeği susturmak, kafandaki bir sorunu çözeceğine ve rahatlayacağına yorulur."
+        ],
+        [
+          "Rüyada ağlayan bebeği bulamamak",
+          "Sesi duyup bebeği bulamamak, neyin seni rahatsız ettiğini henüz tam adlandıramadığını anlatır."
+        ],
+        [
+          "Rüyada başkasının bebeğinin ağlaması",
+          "Başkasının bebeği, çevrende yardımına ihtiyaç duyan biri olduğunu gösterebilir."
+        ],
+        [
+          "Rüyada bebeğin ağlayıp gülmesi",
+          "Ağlayıp gülmesi, sıkıntılı bir durumun kısa sürede sevince dönüşeceğine işaret eder."
+        ]
+      ],
+      "good": "Kötüye yorulmaz. Ağlayan bebek, ilgilenince çözülecek bir işi anlatır.",
+      "match": [
+        "ağlayan bebek",
+        "bebek ağlıyordu",
+        "bebeğin ağlaması",
+        "bebek ağlıyor"
+      ]
+    },
+    "en": {
+      "name": "Crying baby",
+      "title": "Dreaming of a crying baby",
+      "short": "A crying baby in a dream points to a task or small need of yours that wants attention. It isn't read as a bad sign.",
+      "meaning": [
+        "Old dream books see a crying baby as a reminder of something postponed or a promise half kept. Soothing the baby means you'll solve that matter easily and calm will settle at home. A baby who cries and then laughs means trouble turning into joy.",
+        "This dream often comes in weeks when you're exhausted and haven't had a moment for yourself. Sometimes the crying baby is your own need for rest, sleep or a bit of spoiling. Asking for what you need is far less tiring than swallowing it."
+      ],
+      "variants": [
+        [
+          "Soothing a crying baby",
+          "Solving something that's been bothering you and feeling relief."
+        ],
+        [
+          "Hearing a baby you can't find",
+          "You haven't quite named what's bothering you yet."
+        ],
+        [
+          "Someone else's baby crying",
+          "Someone around you may need your help."
+        ],
+        [
+          "A baby crying then laughing",
+          "A tense situation soon turns into a happy one."
+        ]
+      ],
+      "good": "Not a bad sign: something that resolves once you tend to it.",
+      "match": [
+        "crying baby",
+        "baby crying",
+        "baby was crying",
+        "baby cried"
+      ]
+    }
+  },
+  {
+    "id": "baby-in-arms",
+    "cat": "people",
+    "related": [
+      "baby",
+      "crying-baby",
+      "newborn",
+      "mother"
+    ],
+    "tr": {
+      "name": "Kucakta bebek",
+      "title": "Rüyada kucağında bebek tutmak",
+      "short": "Rüyada kucağında bebek tutmak sorumluluğu güvenle taşımak, şefkat ve yakında sevineceğin bir haber olarak yorumlanır.",
+      "meaning": [
+        "Bebeği kucakta tutmak, tabirlerde değerli bir şeyin ya da güzel bir işin eline geçeceğine yorulur. Bebek kucağında huzurla uyuyorsa işlerinin yoluna girdiğine, rahat bir döneme geçtiğine işaret sayılır. Kucağındaki bebeğe ninni söylemek, evde huzur demektir.",
+        "Bu rüya, birini ya da bir şeyi korumak istediğin dönemlerde gelir. Bir arkadaşına, ailene ya da yeni bir işe sahip çıkıyor olabilirsin. Taşıdığın şey ne kadar değerliyse bazen o kadar ağır gelir. Yük paylaşıldıkça hafifler, yardım istemekten çekinme."
+      ],
+      "variants": [
+        [
+          "Rüyada kucağındaki bebeğin uyuması",
+          "Kucakta uyuyan bebek, endişelendiğin bir konunun sakinleşeceğine yorulur."
+        ],
+        [
+          "Rüyada kucağındaki bebeği düşürmek",
+          "Düşürmek, bir sorumluluğu kaçırma korkusunu anlatır. Tabirlerde kötüye yorulmaz, dikkatini artırman yeter."
+        ],
+        [
+          "Rüyada başkasının bebeğini kucağına almak",
+          "Başkasının bebeğini tutmak, birinin sana güvenip önemli bir şey emanet edeceğine işaret eder."
+        ],
+        [
+          "Rüyada kucağındaki bebeğin ağır olması",
+          "Ağır bir bebek, şu an taşıdığın yükün biraz fazla olduğunu gösterebilir."
+        ]
+      ],
+      "good": "İyiye yorulur. Kucakta bebek, şefkat ve eline geçecek güzel bir iş demektir.",
+      "match": [
+        "kucağımda bebek",
+        "kucağımda bir bebek",
+        "bebeği kucağıma",
+        "bebek tutuyordum"
+      ]
+    },
+    "en": {
+      "name": "Holding a baby",
+      "title": "Dreaming of holding a baby",
+      "short": "Holding a baby in a dream points to carrying a responsibility well, tenderness and happy news on its way.",
+      "meaning": [
+        "Holding a baby is traditionally read as something precious or a good opportunity landing in your hands. If the baby sleeps peacefully in your arms, things are settling and an easier time is starting. Singing a lullaby to it means peace at home.",
+        "This dream shows up when you feel protective of someone or something: a friend, family, a new venture. The more precious the thing you carry, the heavier it can feel. A load gets lighter when it's shared, so don't be shy about asking for help."
+      ],
+      "variants": [
+        [
+          "The baby sleeping in your arms",
+          "A worry calming down."
+        ],
+        [
+          "Dropping the baby",
+          "A fear of slipping up on a responsibility. Not a bad omen, just a cue to pay attention."
+        ],
+        [
+          "Holding someone else's baby",
+          "Someone will trust you with something important."
+        ],
+        [
+          "A very heavy baby",
+          "What you're carrying right now may be a bit too much."
+        ]
+      ],
+      "good": "A good sign: tenderness and a good thing coming into your hands.",
+      "match": [
+        "holding a baby",
+        "baby in my arms",
+        "held a baby",
+        "carrying a baby"
+      ]
+    }
+  },
+  {
+    "id": "teacher",
+    "cat": "people",
+    "related": [
+      "classmates",
+      "boss",
+      "wise-old-man",
+      "younger-self"
+    ],
+    "tr": {
+      "name": "Öğretmen",
+      "title": "Rüyada öğretmen görmek",
+      "short": "Rüyada öğretmen görmek öğrenilecek bir ders, iyi bir tavsiye ve yeni bir beceri kazanma dönemi olarak yorumlanır.",
+      "meaning": [
+        "Öğretmen, rüya tabirlerinde bilgi ve yol gösterme olarak görülür. Eski bir öğretmenini güler yüzlü görmek, bir konuda doğru tavsiyeyi alacağına ve işlerinin düzene gireceğine yorulur. Öğretmenin seni övmesi, yakında emeğinin takdir edileceğine işaret sayılır.",
+        "Öğretmen rüyası genelde kendini sınandığın ya da yeni bir şey öğrendiğin dönemlerde gelir. Belki bir kursa başladın, belki işte yeni bir sistem var. Rüyadaki öğretmenin tavrı, kendine ne kadar yüklendiğini gösterir. Sert idiyse kendine biraz daha anlayışlı davran."
+      ],
+      "variants": [
+        [
+          "Rüyada öğretmenin kızması",
+          "Kızan öğretmen, kendi kendine koyduğun yüksek bir çıtayı anlatır. Biraz esnetmek iyi gelir."
+        ],
+        [
+          "Rüyada eski öğretmenini görmek",
+          "Eski öğretmenini görmek, geçmişte öğrendiğin bir şeyin şimdi işine yarayacağına yorulur."
+        ],
+        [
+          "Rüyada öğretmen olmak",
+          "Kendini öğretmen olarak görmek, bildiklerini paylaşacağın ve sözünün dinleneceği bir döneme işaret eder."
+        ],
+        [
+          "Rüyada öğretmenin seni övmesi",
+          "Övgü, emeğinin fark edileceğine ve takdir göreceğine yorulur."
+        ]
+      ],
+      "good": "İyiye yorulur. Öğretmen rüyası öğrenme ve doğru yol demektir.",
+      "match": [
+        "öğretmen",
+        "öğretmenim",
+        "hoca",
+        "hocam",
+        "öğretmenler"
+      ]
+    },
+    "en": {
+      "name": "Teacher",
+      "title": "Dreaming of a teacher",
+      "short": "Dreaming of a teacher points to a lesson to learn, good advice and a period of picking up new skills.",
+      "meaning": [
+        "Dream books treat a teacher as knowledge and guidance. Seeing an old teacher smile is read as getting the right advice and your affairs falling into order. A teacher praising you means your effort will soon be recognised.",
+        "Teacher dreams usually come when you feel tested or are learning something new: a course, a new system at work. The teacher's manner shows how hard you're pushing yourself. If they were strict, try being a bit more understanding with yourself."
+      ],
+      "variants": [
+        [
+          "An angry teacher",
+          "A high bar you've set for yourself. Loosening it a little helps."
+        ],
+        [
+          "An old teacher of yours",
+          "Something you learned long ago will come in handy now."
+        ],
+        [
+          "Being a teacher",
+          "Sharing what you know and being listened to."
+        ],
+        [
+          "A teacher praising you",
+          "Your hard work will be noticed and appreciated."
+        ]
+      ],
+      "good": "A good sign: learning and the right direction.",
+      "match": [
+        "teacher",
+        "teachers",
+        "professor",
+        "tutor"
+      ]
+    }
+  },
+  {
+    "id": "boss",
+    "cat": "people",
+    "related": [
+      "coworker",
+      "teacher",
+      "father",
+      "president"
+    ],
+    "tr": {
+      "name": "Patron",
+      "title": "Rüyada patronunu görmek",
+      "short": "Rüyada patronunu görmek işte bir gelişme, değerlendirilme hissi ve yeni bir sorumluluk olarak yorumlanır.",
+      "meaning": [
+        "Patron ya da müdür, rüya tabirlerinde iş hayatındaki otoriteyi temsil eder. Patronunu güler yüzlü ve memnun görmek, işinde takdir göreceğine, belki bir terfi ya da zam gibi bir ilerlemeye yorulur. Patronunla rahatça konuşmak, sesini duyurabileceğin bir döneme işaret sayılır.",
+        "İşle ilgili rüyalar çoğu zaman yoğun ya da stresli bir haftanın ardından gelir. Patronunun rüyaya girmesi, işten eve tam çıkamadığını gösterebilir. Akşamları ekran saatini biraz kısmak ve iş mesajlarına sınır koymak uykunu da rahatlatır."
+      ],
+      "variants": [
+        [
+          "Rüyada patronunun kızması",
+          "Kızgın bir patron, işte bir konuda kendini eksik hissettiğini anlatır. Gerçekte çoğu zaman göründüğü kadar büyük değildir."
+        ],
+        [
+          "Rüyada patronunun seni övmesi",
+          "Övgü, emeğinin karşılığını alacağına ve takdir göreceğine yorulur."
+        ],
+        [
+          "Rüyada işten kovulmak",
+          "Kovulmak tabirlerde tersine, işte konumunun sağlamlaşacağına ya da yeni bir kapının açılacağına işaret eder."
+        ],
+        [
+          "Rüyada patron olmak",
+          "Kendini patron olarak görmek, sorumluluk alma ve liderlik etme isteğini anlatır."
+        ]
+      ],
+      "good": "Genelde iyiye yorulur. Patron rüyası işte ilerleme ve takdir demektir.",
+      "match": [
+        "patron",
+        "patronum",
+        "müdür",
+        "müdürüm",
+        "yönetici",
+        "yöneticim",
+        "şefim"
+      ]
+    },
+    "en": {
+      "name": "Boss",
+      "title": "Dreaming of your boss",
+      "short": "Dreaming of your boss points to progress at work, a feeling of being evaluated, and a new responsibility.",
+      "meaning": [
+        "A boss or manager in a dream represents authority in your working life. A pleased, smiling boss is read as recognition at work, maybe a promotion or a raise. Talking to them easily suggests a period when your voice will be heard.",
+        "Work dreams usually follow a busy or stressful week. Dreaming of your boss can mean you never quite clocked out. Cutting screen time in the evening and putting limits on work messages will help you sleep better too."
+      ],
+      "variants": [
+        [
+          "Your boss being angry",
+          "You feel you're falling short somewhere. In reality it's usually smaller than it seems."
+        ],
+        [
+          "Your boss praising you",
+          "Your effort will be rewarded and noticed."
+        ],
+        [
+          "Getting fired",
+          "Read in reverse: your position getting stronger, or a new door opening."
+        ],
+        [
+          "Being the boss",
+          "A wish to take charge and lead."
+        ]
+      ],
+      "good": "Mostly a good sign: progress and recognition at work.",
+      "match": [
+        "boss",
+        "my boss",
+        "manager",
+        "supervisor",
+        "ceo"
+      ]
+    }
+  },
+  {
+    "id": "coworker",
+    "cat": "people",
+    "related": [
+      "boss",
+      "classmates",
+      "best-friend",
+      "crush"
+    ],
+    "tr": {
+      "name": "İş arkadaşı",
+      "title": "Rüyada iş arkadaşını görmek",
+      "short": "Rüyada iş arkadaşını görmek işte uyum, ortak bir projenin ilerlemesi ya da iş yerindeki bir ilişkiyi düşünmek olarak yorumlanır.",
+      "meaning": [
+        "İş arkadaşlarını rüyada görmek, tabirlerde iş hayatındaki dengelerle ilgili okunur. Neşeli ve yardımsever bir iş arkadaşı, ekip içinde uyuma ve birlikte yürüttüğünüz bir işin başarıyla sonuçlanacağına yorulur. Onunla yemek yemek ya da çay içmek, işte rahat bir döneme işaret sayılır.",
+        "Günün büyük kısmını birlikte geçirdiğimiz insanlar rüyaya girmekte gecikmez. Rüya, iş yerindeki küçük bir gerginliği ya da birine duyduğun takdiri işliyor olabilir. Bir iş arkadaşına içten bir teşekkür etmek, ortamı düşündüğünden fazla yumuşatır."
+      ],
+      "variants": [
+        [
+          "Rüyada iş arkadaşınla kavga etmek",
+          "Kavga, işte birikmiş bir konunun konuşularak çözüleceğine yorulur."
+        ],
+        [
+          "Rüyada iş arkadaşının evine gitmek",
+          "Evine gitmek, iş dışındaki bir dostluğun güçleneceğine işaret eder."
+        ],
+        [
+          "Rüyada iş arkadaşının işten ayrılması",
+          "Ayrılması, işte bir düzen değişikliği ve sana yeni sorumluluklar düşeceği şeklinde okunur."
+        ],
+        [
+          "Rüyada eski iş arkadaşını görmek",
+          "Eski iş arkadaşı, geçmiş bir tecrübenin şimdi işine yarayacağına ya da eski bir bağlantıdan haber geleceğine yorulur."
+        ]
+      ],
+      "good": "İyiye yorulur. İş arkadaşı rüyası uyum ve ortak başarı demektir.",
+      "match": [
+        "iş arkadaşım",
+        "iş arkadaşı",
+        "çalışma arkadaşım",
+        "ofisteki arkadaşım",
+        "meslektaşım"
+      ]
+    },
+    "en": {
+      "name": "Coworker",
+      "title": "Dreaming of a coworker",
+      "short": "Dreaming of a coworker points to teamwork, a shared project moving forward, or a work relationship on your mind.",
+      "meaning": [
+        "Coworkers in dreams are read in terms of the balance in your working life. A cheerful, helpful colleague suggests harmony in the team and a shared task ending well. Having lunch or tea with them points to a relaxed spell at work.",
+        "The people we spend most of our day with show up at night sooner or later. The dream might be working through a small tension at the office, or appreciation you feel for someone. A sincere thank-you to a colleague softens things more than you'd expect."
+      ],
+      "variants": [
+        [
+          "Arguing with a coworker",
+          "Something that's built up at work will be talked through and solved."
+        ],
+        [
+          "Visiting a coworker's home",
+          "A friendship outside work growing stronger."
+        ],
+        [
+          "A coworker quitting",
+          "Changes at work and new responsibilities landing on you."
+        ],
+        [
+          "A former coworker",
+          "Past experience paying off now, or news from an old contact."
+        ]
+      ],
+      "good": "A good sign: harmony and shared success.",
+      "match": [
+        "coworker",
+        "co-worker",
+        "colleague",
+        "colleagues",
+        "workmate"
+      ]
+    }
+  },
+  {
+    "id": "doctor",
+    "cat": "people",
+    "related": [
+      "nurse",
+      "teacher",
+      "wise-old-man",
+      "police-officer"
+    ],
+    "tr": {
+      "name": "Doktor",
+      "title": "Rüyada doktor görmek",
+      "short": "Rüyada doktor görmek bir derde çare bulmak, iyileşme ve güvenilir birinden yardım almak olarak yorumlanır.",
+      "meaning": [
+        "Doktor, rüya tabirlerinde şifa ve çözüm olarak görülür. Güler yüzlü bir doktor, uzun süredir kafanı kurcalayan bir meseleye çare bulunacağına yorulur. Doktorun sana bir şey yazması ya da tavsiye vermesi, doğru kişiden doğru yardımı alacağına işaret sayılır.",
+        "Doktor rüyası illa sağlıkla ilgili değildir. Çoğu zaman düzeltmek istediğin bir durumu, bir ilişkiyi ya da bir alışkanlığı anlatır. Yine de bir süredir ertelediğin bir kontrol varsa rüya bunu hatırlatıyor olabilir. Kendine iyi bakmak her zaman iyi bir fikir."
+      ],
+      "variants": [
+        [
+          "Rüyada doktora gitmek",
+          "Doktora gitmek, bir sorunu çözmek için adım atacağına ve rahatlayacağına yorulur."
+        ],
+        [
+          "Rüyada doktor olmak",
+          "Kendini doktor olarak görmek, çevrendekilere yardım edeceğin ve sözüne güvenileceği bir döneme işaret eder."
+        ],
+        [
+          "Rüyada beyaz önlüklü doktor görmek",
+          "Beyaz önlük, temiz ve açık bir çözüm olarak yorumlanır."
+        ],
+        [
+          "Rüyada doktorun iyi haber vermesi",
+          "İyi haber, endişelendiğin bir konunun iyi bir sonuca bağlanacağına yorulur."
+        ]
+      ],
+      "good": "İyiye yorulur. Doktor rüyası çözüm ve iyileşme demektir.",
+      "match": [
+        "doktor",
+        "doktoru",
+        "hekim",
+        "doktora gittim",
+        "doktorum"
+      ]
+    },
+    "en": {
+      "name": "Doctor",
+      "title": "Dreaming of a doctor",
+      "short": "Dreaming of a doctor points to finding a remedy, things getting better and help from someone you can trust.",
+      "meaning": [
+        "Dream books treat a doctor as healing and solutions. A friendly doctor suggests a fix for something that's been bothering you for a while. If the doctor gives you advice or a prescription, you'll get the right help from the right person.",
+        "This dream isn't necessarily about health. Often it's about something you want to fix: a situation, a relationship, a habit. That said, if there's a check-up you've been putting off, the dream may be a nudge. Looking after yourself is always a good idea."
+      ],
+      "variants": [
+        [
+          "Going to the doctor",
+          "Taking a step to solve a problem and feeling relief."
+        ],
+        [
+          "Being a doctor",
+          "Helping people around you and being trusted."
+        ],
+        [
+          "A doctor in a white coat",
+          "A clean, clear solution."
+        ],
+        [
+          "A doctor giving good news",
+          "A worry ending well."
+        ]
+      ],
+      "good": "A good sign: solutions and recovery.",
+      "match": [
+        "doctor",
+        "doctors",
+        "physician",
+        "gp"
+      ]
+    }
+  },
+  {
+    "id": "police-officer",
+    "cat": "people",
+    "related": [
+      "soldier",
+      "thief",
+      "judge",
+      "doctor"
+    ],
+    "tr": {
+      "name": "Polis",
+      "title": "Rüyada polis görmek",
+      "short": "Rüyada polis görmek güvende olmak, bir konunun düzene girmesi ve hakkının korunması olarak yorumlanır.",
+      "meaning": [
+        "Polis, rüya tabirlerinde düzen ve güvenlik demektir. Polisi sakin ya da yardım ederken görmek, bir sorunun yoluna gireceğine ve hakkını alacağına yorulur. Polisin seni koruması, zor bir durumda yanında birinin olacağına işaret sayılır.",
+        "Polis rüyası bazen kurallarla ve sınırlarla ilgili bir iç sesi anlatır. Kendine koyduğun bir kuralı çiğnediğini düşünüyor ya da başkasının sınırını aştığını hissediyor olabilirsin. Ya da tam tersine, kendi sınırlarını korumaya ihtiyacın var. Rüyadaki duygun hangisi olduğunu söyler."
+      ],
+      "variants": [
+        [
+          "Rüyada polisin seni yakalaması",
+          "Yakalanmak, vicdanında kalan küçük bir konuyu düzeltme isteğini anlatır. Tabirlerde ferahlamaya yorulur."
+        ],
+        [
+          "Rüyada polisten kaçmak",
+          "Kaçmak, yüzleşmek istemediğin bir sorumluluğu gösterir. Üstüne gidince hafifler."
+        ],
+        [
+          "Rüyada polisten yardım istemek",
+          "Yardım istemek, gerçekten de destek bulacağına ve haklı çıkacağına işaret eder."
+        ],
+        [
+          "Rüyada polis olmak",
+          "Kendini polis olarak görmek, bir konuda düzeni sağlayacağın ve sözünün geçeceğine yorulur."
+        ]
+      ],
+      "good": "Genelde iyiye yorulur. Polis rüyası güven ve düzen demektir.",
+      "match": [
+        "polis",
+        "polisler",
+        "polisi",
+        "komiser",
+        "polis memuru"
+      ]
+    },
+    "en": {
+      "name": "Police officer",
+      "title": "Dreaming of the police",
+      "short": "Dreaming of a police officer stands for safety, a situation being put in order and your rights being protected.",
+      "meaning": [
+        "Police in dreams mean order and security. A calm officer, or one helping out, is read as a problem being sorted and you getting what's fair. Being protected by the police suggests someone will stand by you in a tough spot.",
+        "Police dreams can also voice an inner sense of rules and limits. You might feel you broke a rule you set for yourself, or overstepped with someone. Or the opposite: you need to guard your own boundaries better. The feeling in the dream tells you which."
+      ],
+      "variants": [
+        [
+          "Being caught by the police",
+          "A wish to set right a small thing on your conscience. Traditionally read as relief afterward."
+        ],
+        [
+          "Running from the police",
+          "A responsibility you'd rather not face. Facing it makes it lighter."
+        ],
+        [
+          "Asking the police for help",
+          "You'll find support and be proved right."
+        ],
+        [
+          "Being a police officer",
+          "You'll bring order to something and your word will count."
+        ]
+      ],
+      "good": "Mostly a good sign: safety and order.",
+      "match": [
+        "police",
+        "policeman",
+        "policewoman",
+        "police officer",
+        "cop",
+        "cops"
+      ]
+    }
+  },
+  {
+    "id": "soldier",
+    "cat": "people",
+    "related": [
+      "police-officer",
+      "brother",
+      "king",
+      "enemy"
+    ],
+    "tr": {
+      "name": "Asker",
+      "title": "Rüyada asker görmek",
+      "short": "Rüyada asker görmek disiplin, korunmak ve zor bir işin üstesinden gelecek gücün olması olarak yorumlanır.",
+      "meaning": [
+        "Asker, rüya tabirlerinde güç, düzen ve vatan bekçiliği olarak görülür. Rüyada asker görmek, bir konuda arkanın sağlam olduğuna ve zorlukların üstesinden geleceğine yorulur. Askerden dönen birini görmek, hasretin bitmesi ve evde bayram havası demektir.",
+        "Asker rüyası çoğu zaman disiplin ve kararlılık isteyen dönemlerde gelir. Sınav, yoğun bir proje ya da zorlu bir süreç içindeysen rüya sana dayanıklılığını hatırlatıyor olabilir. Ailende ya da çevrende askerde biri varsa onu özlediğini de gösterir."
+      ],
+      "variants": [
+        [
+          "Rüyada askerden dönen birini görmek",
+          "Askerden dönüş, bir bekleyişin bitmesi ve sevinçli bir kavuşma olarak yorumlanır."
+        ],
+        [
+          "Rüyada asker uğurlamak",
+          "Asker uğurlamak, bir sorumluluğun başlaması ve aile içinde dayanışma olarak tabir edilir."
+        ],
+        [
+          "Rüyada asker olmak",
+          "Kendini asker olarak görmek, disiplinli bir döneme gireceğine ve hedefine ulaşacağına yorulur."
+        ],
+        [
+          "Rüyada askerlerin yürüdüğünü görmek",
+          "Düzenli yürüyen askerler, işlerinin bir sıraya gireceğine işaret eder."
+        ]
+      ],
+      "good": "İyiye yorulur. Asker rüyası güç ve dayanıklılık demektir.",
+      "match": [
+        "asker",
+        "askerler",
+        "askerim",
+        "askerlik"
+      ]
+    },
+    "en": {
+      "name": "Soldier",
+      "title": "Dreaming of a soldier",
+      "short": "Dreaming of a soldier stands for discipline, protection and having the strength to get through something hard.",
+      "meaning": [
+        "Soldiers in dream books stand for strength, order and protection. Seeing one suggests you have solid backing and will get past a difficulty. In Turkey military service is common for young men, and seeing someone come home from it is read as an end to missing them and a festive mood at home.",
+        "Soldier dreams often come in periods that need discipline: exams, an intense project, a tough stretch. The dream may be reminding you how resilient you are. If someone close to you is serving, it also shows you miss them."
+      ],
+      "variants": [
+        [
+          "Someone returning from the army",
+          "A wait ending and a happy reunion."
+        ],
+        [
+          "Seeing a soldier off",
+          "A responsibility beginning and the family pulling together."
+        ],
+        [
+          "Being a soldier",
+          "A disciplined phase and reaching your goal."
+        ],
+        [
+          "Soldiers marching",
+          "Your affairs falling into a neat order."
+        ]
+      ],
+      "good": "A good sign: strength and endurance.",
+      "match": [
+        "soldier",
+        "soldiers",
+        "army",
+        "military"
+      ]
+    }
+  },
+  {
+    "id": "bride",
+    "cat": "people",
+    "related": [
+      "groom",
+      "fiance",
+      "wife",
+      "sister-in-law-gorumce"
+    ],
+    "tr": {
+      "name": "Gelin",
+      "title": "Rüyada gelin görmek",
+      "short": "Rüyada gelin görmek sevinç, yeni bir dönem ve hayatına girecek güzel bir değişiklik olarak yorumlanır.",
+      "meaning": [
+        "Gelin, rüya tabirlerinde yeni bir hayata adım atmak ve sevinç olarak görülür. Güler yüzlü, beyazlar içinde bir gelin görmek, aile içinde bir kutlamaya, işlerinde açılmaya ya da beklediğin bir haberin gelmesine yorulur. Kendini gelin olarak görmek, yeni bir dönemin eşiğinde olduğuna işaret sayılır.",
+        "Gelin rüyası evlilikten çok bir geçişi anlatır: yeni bir iş, yeni bir şehir, yeni bir sen. Biraz heyecan, biraz tedirginlik birlikte gelir. Rüyada gelinlik sana yakıştıysa bu yeni döneme hazırsın demektir."
+      ],
+      "variants": [
+        [
+          "Rüyada kendini gelin olarak görmek",
+          "Kendini gelin görmek, hayatında yeni ve sevindirici bir sayfanın açılacağına yorulur."
+        ],
+        [
+          "Rüyada gelinliğin olmaması",
+          "Gelinliği bulamamak, yeni bir işe başlarken kendini hazır hissetmediğini anlatır. Düşündüğünden hazırsın."
+        ],
+        [
+          "Rüyada arkadaşını gelin görmek",
+          "Arkadaşını gelin görmek, onunla birlikte sevineceğin bir haber olarak tabir edilir."
+        ],
+        [
+          "Rüyada ağlayan gelin görmek",
+          "Ağlayan gelin, bir değişimin getirdiği doğal duygusallığı anlatır. Sonrası ferahlıktır."
+        ],
+        [
+          "Rüyada gelin almaya gitmek",
+          "Gelin almaya gitmek, aileye katılacak yeni biri ya da bir kutlama olarak yorumlanır."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Gelin rüyası sevinç ve yeni bir başlangıç demektir.",
+      "match": [
+        "gelin",
+        "gelinlik",
+        "gelin oldum",
+        "gelinler"
+      ]
+    },
+    "en": {
+      "name": "Bride",
+      "title": "Dreaming of a bride",
+      "short": "Dreaming of a bride points to joy, a new phase and a lovely change coming into your life.",
+      "meaning": [
+        "A bride in a dream stands for stepping into a new life and for celebration. A smiling bride in white is read as a family celebration, things opening up for you or long-awaited news. Seeing yourself as the bride suggests you're on the threshold of a new chapter.",
+        "This dream is less about marriage than about transition: a new job, a new city, a new version of you. Excitement and nerves come as a pair. If the dress suited you in the dream, you're ready for what's next."
+      ],
+      "variants": [
+        [
+          "Being the bride yourself",
+          "A new and happy page opening in your life."
+        ],
+        [
+          "Having no wedding dress",
+          "Feeling unprepared for something new. You're more ready than you think."
+        ],
+        [
+          "A friend as a bride",
+          "News you'll celebrate together."
+        ],
+        [
+          "A crying bride",
+          "The natural emotion of a big change. Relief follows."
+        ],
+        [
+          "Going to fetch the bride",
+          "A Turkish wedding custom. Someone new joining the family, or a celebration."
+        ]
+      ],
+      "good": "A very good sign: joy and a new start.",
+      "match": [
+        "bride",
+        "brides",
+        "wedding dress",
+        "bridal"
+      ]
+    }
+  },
+  {
+    "id": "groom",
+    "cat": "people",
+    "related": [
+      "bride",
+      "fiance",
+      "husband",
+      "partner"
+    ],
+    "tr": {
+      "name": "Damat",
+      "title": "Rüyada damat görmek",
+      "short": "Rüyada damat görmek bir sözün tutulması, aileye katılacak bir güç ve sevindirici bir haber olarak yorumlanır.",
+      "meaning": [
+        "Damat, rüya tabirlerinde verilen sözlerin yerine gelmesi ve yeni bir ortaklık olarak okunur. Güler yüzlü, şık giyimli bir damat görmek, bir işin anlaşmayla sonuçlanacağına ve aile içinde bir kutlamaya yorulur. Tanıdığın birini damat olarak görmek, ona gelecek bir sevince işaret sayılır.",
+        "Bu rüya genelde bağlılık ve güven temalarını işler. Bir işte, bir arkadaşlıkta ya da ailede birine söz verdiysen ya da senden söz bekleniyorsa damat bu konuyu temsil edebilir. Tutabileceğin sözleri vermek seni de rahatlatır."
+      ],
+      "variants": [
+        [
+          "Rüyada damadın gelmemesi",
+          "Damadın gelmemesi, beklediğin bir şeyin gecikeceği kaygısını anlatır. Tabirlerde gecikse de geleceğine yorulur."
+        ],
+        [
+          "Rüyada damat tıraşı görmek",
+          "Damat tıraşı, Anadolu düğünlerinin neşeli bir geleneğidir. Yakında katılacağın bir kutlamaya işaret eder."
+        ],
+        [
+          "Rüyada kardeşini damat olarak görmek",
+          "Kardeşini damat görmek, ailede sevinç ve genişleme olarak yorumlanır."
+        ],
+        [
+          "Rüyada damatla dans etmek",
+          "Damatla dans etmek, bir kutlamada eğlenceli vakit geçireceğine yorulur."
+        ]
+      ],
+      "good": "İyiye yorulur. Damat rüyası tutulan sözler ve kutlama demektir.",
+      "match": [
+        "damat",
+        "damadı",
+        "damadın",
+        "damatlık"
+      ]
+    },
+    "en": {
+      "name": "Groom",
+      "title": "Dreaming of a groom",
+      "short": "Dreaming of a groom points to a promise being kept, someone new joining the family and happy news.",
+      "meaning": [
+        "Dream books read a groom as promises fulfilled and a new partnership. A smiling, well-dressed groom suggests a deal being agreed and a family celebration. Seeing someone you know as a groom means joy is on its way to them.",
+        "This dream usually works through commitment and trust. If you've promised something to someone at work, in a friendship or in the family, or someone expects a promise from you, the groom may stand for that. Making promises you can keep takes pressure off you too."
+      ],
+      "variants": [
+        [
+          "The groom not showing up",
+          "Worry that something you're waiting for will be late. It's traditionally read as arriving anyway, just later."
+        ],
+        [
+          "The groom's shave",
+          "A cheerful Anatolian wedding custom where friends gather to shave the groom. A celebration you'll attend soon."
+        ],
+        [
+          "Your brother as the groom",
+          "Joy and the family growing."
+        ],
+        [
+          "Dancing with the groom",
+          "A fun time at a celebration."
+        ]
+      ],
+      "good": "A good sign: promises kept and celebrations.",
+      "match": [
+        "groom",
+        "bridegroom",
+        "grooms"
+      ]
+    }
+  },
+  {
+    "id": "celebrity",
+    "cat": "people",
+    "related": [
+      "famous-singer",
+      "crush",
+      "president",
+      "crowd",
+      "marrying-a-celebrity",
+      "celebrity-friend",
+      "being-on-tv"
+    ],
+    "tr": {
+      "name": "Ünlü biri",
+      "title": "Rüyada ünlü birini görmek",
+      "short": "Rüyada ünlü birini görmek fark edilme isteği, yükselen bir dönem ve o kişide beğendiğin bir özelliği kendinde aramak olarak yorumlanır.",
+      "meaning": [
+        "Rüyada ünlü biriyle karşılaşmak, tabirlerde itibar kazanmak ve çevrende adının iyi anılması olarak okunur. Ünlü birinin seninle samimi konuşması, emeğinin görüleceğine ve sesini duyuracağın bir döneme yorulur. Onunla fotoğraf çekinmek, kısa sürede gurur duyacağın bir an yaşayacağına işaret sayılır.",
+        "Ünlüler rüyada çoğu zaman temsil ettikleri şeyle gelir: cesaret, yetenek, rahatlık, stil. Rüyandaki ünlüyü sevdiren şey neyse belki şu an kendinde onu büyütmek istiyorsun. Gün içinde fazla izlediğin bir dizi ya da video da bu rüyayı getirmiş olabilir, ki bu da gayet masum."
+      ],
+      "variants": [
+        [
+          "Rüyada ünlü biriyle arkadaş olmak",
+          "Ünlüyle arkadaşlık, sosyal çevrenin genişleyeceğine ve yeni insanlarla tanışacağına yorulur."
+        ],
+        [
+          "Rüyada ünlü biriyle fotoğraf çekinmek",
+          "Fotoğraf çekinmek, gurur duyacağın ve paylaşmak isteyeceğin bir an olarak yorumlanır."
+        ],
+        [
+          "Rüyada ünlü birinin evine gelmesi",
+          "Ünlünün evine gelmesi, evine itibar ve sevindirici bir misafir geleceğine işaret eder."
+        ],
+        [
+          "Rüyada kendini ünlü olarak görmek",
+          "Kendini ünlü görmek, takdir edilme isteğini ve yeteneğini göstereceğin bir fırsatı anlatır."
+        ],
+        [
+          "Rüyada ünlü birinin seni tanımaması",
+          "Tanınmamak, emeğinin görülmediği hissini anlatır. Kendini biraz daha öne çıkarmanın zamanı olabilir."
+        ],
+        [
+          "Rüyada ünlüyle fotoğraf çekilmek",
+          "Bir başarını başkalarıyla paylaşacağına ve gurur duyacağına yorulur."
+        ],
+        [
+          "Rüyada ünlünün seni tanıması",
+          "Emeklerinin fark edileceğine işaret sayılır."
+        ],
+        [
+          "Rüyada ünlünün evine gelmesi",
+          "Evine güzel bir haber ya da sevindirici bir misafir geleceği şeklinde yorumlanır."
+        ]
+      ],
+      "good": "Genelde iyiye yorulur. Ünlü rüyası itibar ve fark edilmek demektir.",
+      "match": [
+        "ünlü",
+        "ünlü biri",
+        "meşhur",
+        "oyuncu",
+        "aktör",
+        "aktris",
+        "fenomen",
+        "influencer",
+        "ünlüyle tanıştım",
+        "şarkıcı",
+        "meşhur biri"
+      ]
+    },
+    "en": {
+      "name": "Celebrity",
+      "title": "Dreaming of a celebrity",
+      "short": "Dreaming of a celebrity reflects a wish to be seen, a rising period and a quality in them you'd like more of.",
+      "meaning": [
+        "Meeting someone famous in a dream is traditionally read as gaining standing and being well spoken of. If they talk to you warmly, your work will be noticed and you'll get a chance to speak up. A photo with them suggests a proud moment coming soon.",
+        "Celebrities usually show up carrying whatever they stand for: courage, talent, ease, style. Whatever you love about them may be the thing you want to grow in yourself right now. Or you simply binged their show before bed, which is perfectly innocent too."
+      ],
+      "variants": [
+        [
+          "Becoming friends with a celebrity",
+          "Your social circle widening and new people coming in."
+        ],
+        [
+          "Taking a photo with a celebrity",
+          "A moment you'll be proud of and want to share."
+        ],
+        [
+          "A celebrity visiting your home",
+          "Prestige and a welcome guest coming to your door."
+        ],
+        [
+          "Being famous yourself",
+          "Wanting recognition, and a chance to show what you can do."
+        ],
+        [
+          "A celebrity not recognising you",
+          "Feeling unseen. It may be time to put yourself forward a bit more."
+        ],
+        [
+          "A celebrity recognising you",
+          "Your work is about to be noticed."
+        ],
+        [
+          "A celebrity coming to your house",
+          "Good news or a welcome visitor is on the way."
+        ],
+        [
+          "A celebrity ignoring you",
+          "You're hoping for some recognition. Start by giving yourself credit."
+        ]
+      ],
+      "good": "Mostly a good sign: recognition and being noticed.",
+      "match": [
+        "celebrity",
+        "celebrities",
+        "famous person",
+        "famous",
+        "actor",
+        "actress",
+        "influencer",
+        "movie star",
+        "met a celebrity",
+        "famous singer"
+      ]
+    }
+  },
+  {
+    "id": "famous-singer",
+    "cat": "people",
+    "related": [
+      "celebrity",
+      "crowd",
+      "crush",
+      "classmates"
+    ],
+    "tr": {
+      "name": "Ünlü şarkıcı",
+      "title": "Rüyada ünlü şarkıcı görmek",
+      "short": "Rüyada ünlü bir şarkıcı görmek neşe, kendini ifade etme isteği ve hayatına girecek keyifli günler olarak yorumlanır.",
+      "meaning": [
+        "Şarkıcılar rüya tabirlerinde sevinç, eğlence ve güzel haber olarak görülür. Sevdiğin bir şarkıcıyı rüyada görmek, yakında seni çok mutlu edecek bir olay yaşayacağına yorulur. Onu sahnede dinlemek, kalabalık ve neşeli bir buluşmaya işaret sayılır.",
+        "Şarkıcı rüyası çoğu zaman kendini ifade etme isteğini anlatır. Söylemek isteyip söyleyemediğin bir şey ya da ortaya koymak istediğin bir yeteneğin olabilir. Bu hafta sevdiğin şarkıları yüksek sesle söyle, içindekini dışarı çıkarmanın en kolay yollarından biri bu."
+      ],
+      "variants": [
+        [
+          "Rüyada ünlü şarkıcıyla konuşmak",
+          "Sevdiğin bir şarkıcıyla sohbet, beklenmedik bir yerden gelecek iltifat ya da sevinçli bir haber olarak yorumlanır."
+        ],
+        [
+          "Rüyada konserde şarkıcı görmek",
+          "Konser, arkadaşlarla neşeli bir buluşmaya ve ferahlamaya işaret eder."
+        ],
+        [
+          "Rüyada ünlü şarkıcıyla düet yapmak",
+          "Düet, biriyle uyum içinde çalışacağın bir işe ya da güzel bir ortaklığa yorulur."
+        ],
+        [
+          "Rüyada şarkıcının sana şarkı söylemesi",
+          "Sana şarkı söylemesi, değer göreceğin ve içinin ısınacağı bir ana işaret eder."
+        ]
+      ],
+      "good": "İyiye yorulur. Şarkıcı rüyası neşe ve güzel haber demektir.",
+      "match": [
+        "şarkıcı",
+        "ünlü şarkıcı",
+        "şarkıcıyı",
+        "sanatçı",
+        "rapçi",
+        "pop yıldızı"
+      ]
+    },
+    "en": {
+      "name": "Famous singer",
+      "title": "Dreaming of a famous singer",
+      "short": "Dreaming of a famous singer points to joy, a wish to express yourself and some genuinely fun days ahead.",
+      "meaning": [
+        "Singers in dream books stand for happiness, fun and good news. Seeing a singer you love suggests something will make you very happy soon. Watching them perform points to a big, cheerful get-together.",
+        "A singer dream often reflects a wish to express yourself. There might be something you want to say, or a talent you'd like to show. Sing your favourite songs out loud this week. It's one of the easiest ways to let things out."
+      ],
+      "variants": [
+        [
+          "Talking with a famous singer",
+          "A compliment or happy news from an unexpected place."
+        ],
+        [
+          "Seeing a singer at a concert",
+          "A fun night out with friends and some real relief."
+        ],
+        [
+          "Singing a duet with them",
+          "Working in harmony with someone or a good partnership."
+        ],
+        [
+          "A singer singing to you",
+          "Feeling valued and warmed by someone."
+        ]
+      ],
+      "good": "A good sign: joy and good news.",
+      "match": [
+        "singer",
+        "pop star",
+        "famous singer",
+        "rapper",
+        "rock star",
+        "concert"
+      ]
+    }
+  }
+]

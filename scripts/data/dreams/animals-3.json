@@ -1,0 +1,792 @@
+[
+  {
+    "id": "lion",
+    "cat": "animals",
+    "related": ["tiger", "leopard", "cheetah", "wild-animal"],
+    "tr": {
+      "name": "Aslan",
+      "title": "Rüyada aslan görmek",
+      "short": "Rüyada aslan görmek özgüvene, güçlü bir duruşa ve hak ettiğin saygıyı göreceğin bir döneme yorulur.",
+      "meaning": [
+        "Aslan, tabirlerde gücün ve cesaretin en bilinen simgesidir. Eski yorumlarda sakin ve heybetli bir aslan, iş hayatında yükselmeye, sözü geçen biriyle tanışmaya ya da kendi otoriteni kurmaya işaret eder. Yeleli bir erkek aslan koruyucu bir figür, dişi aslan ise kararlı ve becerikli bir kadın diye okunur.",
+        "İçinde bir konuda sesini yükseltme isteği varsa aslan bu cesaretin resmi olabilir. Aslandan korkup kaçtıysan, karşındaki güçlü birinden çekiniyor olabilirsin; rüya ona göründüğü kadar yenilmez olmadığını düşündürüyor. Aslanı sevdiysen ya da yanında yürüdüysen, kendi gücünle barıştığın bir dönemdesin."
+      ],
+      "variants": [
+        ["Rüyada aslanın saldırması", "Saldıran aslan, güçlü bir rakiple karşılaşacağına yorulur. Kendinden emin durursan bu karşılaşmadan kazançlı çıkarsın."],
+        ["Rüyada aslan yavrusu görmek", "Aslan yavrusu, küçük ama büyük potansiyeli olan bir işe ya da cesur bir çocuğa işaret sayılır."],
+        ["Rüyada dişi aslan görmek", "Dişi aslan, içindeki koruyucu ve kararlı kadını anlatır. Sevdiklerin için güçlü duracağın bir döneme yorulur."],
+        ["Rüyada aslan sevmek", "Aslanı okşamak, korktuğun bir durumu ya da kişiyi yumuşatacağına ve kontrolü ele alacağına işaret sayılır."],
+        ["Rüyada aslan kükremesi duymak", "Kükreme sesi, yakında duyacağın önemli bir habere ya da sesini duyurma ihtiyacına yorulur."]
+      ],
+      "good": "Çoğunlukla iyiye yorulur. Aslan güç ve saygınlık demektir; saldıran aslan bile cesaretini toplaman gerektiğini söyler.",
+      "match": ["aslan", "aslanlar", "arslan", "dişi aslan"]
+    },
+    "en": {
+      "name": "Lion",
+      "title": "Dreaming of a lion",
+      "short": "A lion in a dream points to self-confidence, a strong presence and a time when you get the respect you deserve.",
+      "meaning": [
+        "The lion is the best-known symbol of strength and courage in dream books. In older readings a calm, majestic lion means rising at work, meeting someone influential or establishing your own authority. A maned male lion is read as a protective figure, a lioness as a determined, capable woman.",
+        "If part of you wants to speak up about something, the lion may be that courage. Running from it can mean you're wary of someone powerful; the dream hints they aren't as unbeatable as they look. If you petted the lion or walked beside it, you're at peace with your own strength right now."
+      ],
+      "variants": [
+        ["A lion attacking you", "You'll face a strong rival. Stand your ground and you come out ahead."],
+        ["A lion cub", "Something small with huge potential, or a brave child."],
+        ["A lioness", "The protective, determined woman in you, standing strong for the people you love."],
+        ["Petting a lion", "You'll soften a scary person or situation and take control."],
+        ["Hearing a lion roar", "Important news soon, or a need to make yourself heard."]
+      ],
+      "good": "Mostly a good sign. A lion means strength and respect; even an attacking one tells you to gather your courage.",
+      "match": ["lion", "lions", "lioness", "roar", "roaring"]
+    }
+  },
+  {
+    "id": "tiger",
+    "cat": "animals",
+    "related": ["lion", "leopard", "cheetah", "lynx"],
+    "tr": {
+      "name": "Kaplan",
+      "title": "Rüyada kaplan görmek",
+      "short": "Rüyada kaplan görmek içindeki tutkuya, cesur bir adıma ve kendi gücünü fark etmene yorulur.",
+      "meaning": [
+        "Kaplan, tabirlerde hem güzelliğin hem de tehlikenin birlikte durduğu bir semboldür. Eski yorumlarda sakin bir kaplan, zor bir durumu cesaretle yöneteceğine ve rakiplerinin karşısında dimdik duracağına işaret eder. Çizgili, parlak tüylü bir kaplan, dikkat çekeceğin ve göz önünde olacağın bir döneme yorulur.",
+        "Kaplan rüyası çoğu zaman bastırılmış bir enerjiyle ilgilidir. Bir işte ya da bir ilişkide kendini fazla küçültüyorsan, rüya içindeki o güçlü tarafı hatırlatıyor olabilir. Kaplan seni kovaladıysa, uzun süredir ertelediğin bir cesaret gerektiren adım artık seni bekliyor demektir."
+      ],
+      "variants": [
+        ["Rüyada kaplanın kovalaması", "Peşinden koşan kaplan, kaçtığın bir fırsatın ya da yüzleşmenin artık ertelenemeyeceğine yorulur."],
+        ["Rüyada beyaz kaplan görmek", "Beyaz kaplan, nadir görülen bir şansa ve beklenmedik bir başarıya işaret sayılır."],
+        ["Rüyada kafeste kaplan görmek", "Kafesteki kaplan, kendini kısıtlanmış hissettiğin bir ortamı ya da kontrol altına aldığın bir öfkeyi anlatır."],
+        ["Rüyada kaplan yavrusu görmek", "Kaplan yavrusu, sevimli görünen ama zamanla güçlenecek bir yeteneğine yorulur."]
+      ],
+      "good": "Genelde iyiye yorulur. Kaplan cesaret ve güç demektir; saldıran kaplan ise bir konuyla yüzleşme vaktinin geldiğini söyler.",
+      "match": ["kaplan", "kaplanlar"]
+    },
+    "en": {
+      "name": "Tiger",
+      "title": "Dreaming of a tiger",
+      "short": "A tiger in a dream points to inner passion, a bold step and noticing how strong you really are.",
+      "meaning": [
+        "In dream books the tiger is where beauty and danger sit side by side. In older readings a calm tiger means you'll handle a tough situation with courage and stand tall in front of rivals. A tiger with bright, striped fur is read as a time when people notice you and you're in the spotlight.",
+        "Tiger dreams are often about energy you've been holding back. If you've been making yourself smaller at work or in a relationship, the dream may be reminding you of your fierce side. A tiger chasing you suggests a brave step you've been postponing is now waiting for you."
+      ],
+      "variants": [
+        ["A tiger chasing you", "An opportunity or confrontation you've avoided can't be put off any longer."],
+        ["A white tiger", "Rare luck and an unexpected success."],
+        ["A tiger in a cage", "A place where you feel restricted, or anger you're keeping under control."],
+        ["A tiger cub", "A talent that looks cute now and will grow powerful."]
+      ],
+      "good": "Mostly a good sign. A tiger means courage and power; an attacking one says it's time to face something.",
+      "match": ["tiger", "tigers", "tigress"]
+    }
+  },
+  {
+    "id": "leopard",
+    "cat": "animals",
+    "related": ["tiger", "cheetah", "lion", "lynx"],
+    "tr": {
+      "name": "Leopar",
+      "title": "Rüyada leopar görmek",
+      "short": "Rüyada leopar görmek zekâna, doğru anı bekleyebilme sabrına ve dikkat çekici bir çıkışa yorulur.",
+      "meaning": [
+        "Leopar ya da pars, tabirlerde sessiz ama keskin bir gücü anlatır. Eski yorumlarda leopar, fırsatı kollayan ve zamanı geldiğinde hızla harekete geçen birine işaret eder. Benekli postu nedeniyle zarafet ve göz alıcılıkla da bağdaştırılır; bazı tabirlerde yakında dikkat çekeceğin bir ortama gireceğine yorulur.",
+        "Bir konuda acele etmeden, doğru zamanı kollayarak ilerliyorsan leopar bu tavrını onaylıyor gibi okunabilir. Ağaçta seni izleyen bir leopar, çevrende sessizce seni gözlemleyen birini düşündürebilir; bu her zaman kötü niyet anlamına gelmez, belki sadece hayranlıktır. Leoparla göz göze gelip korkmadıysan kendine güvenin yerinde."
+      ],
+      "variants": [
+        ["Rüyada leoparın saldırması", "Saldıran leopar, beklemediğin bir anda gelen bir eleştiriye yorulur. Sakin kalırsan çabuk geçer."],
+        ["Rüyada kara panter görmek", "Kara panter, gizemli ve çekici biriyle tanışmaya ya da kendi sakladığın bir yeteneği ortaya çıkarmaya işaret sayılır."],
+        ["Rüyada leopar sevmek", "Leoparı okşamak, ürkek ya da mesafeli biriyle aranızda güven oluşacağına yorulur."],
+        ["Rüyada ağaçta leopar görmek", "Ağaçtaki leopar, bir fırsatı yukarıdan, sakin bir gözle değerlendirmeni anlatır."]
+      ],
+      "good": "Genelde iyiye yorulur. Leopar zekâ ve doğru zamanlama demektir.",
+      "match": ["leopar", "pars", "panter", "kara panter", "jaguar"]
+    },
+    "en": {
+      "name": "Leopard",
+      "title": "Dreaming of a leopard",
+      "short": "A leopard in a dream points to sharp wits, the patience to wait for the right moment and a striking entrance.",
+      "meaning": [
+        "In dream books the leopard stands for quiet but sharp strength. Older readings link it to someone who watches for a chance and moves fast when it comes. Its spotted coat also ties it to grace and allure; some readings say you're about to walk into a room where you'll be noticed.",
+        "If you're moving carefully and waiting for the right time on something, the leopard reads like a nod of approval. A leopard watching you from a tree can hint at someone quietly observing you, which isn't always bad and may simply be admiration. If you met its eyes without fear, your confidence is in a good place."
+      ],
+      "variants": [
+        ["A leopard attacking you", "Criticism that catches you off guard. Stay calm and it passes."],
+        ["A black panther", "Meeting someone mysterious and magnetic, or bringing out a talent you've kept hidden."],
+        ["Petting a leopard", "Trust growing with someone shy or distant."],
+        ["A leopard in a tree", "Looking at an opportunity calmly, from a bit of distance."]
+      ],
+      "good": "Mostly a good sign. A leopard means cleverness and good timing.",
+      "match": ["leopard", "leopards", "panther", "black panther", "jaguar"]
+    }
+  },
+  {
+    "id": "cheetah",
+    "cat": "animals",
+    "related": ["leopard", "tiger", "lion", "deer"],
+    "tr": {
+      "name": "Çita",
+      "title": "Rüyada çita görmek",
+      "short": "Rüyada çita görmek hızla gelişecek bir işe, çabuk karar vermene ve fırsatı kaçırmamaya yorulur.",
+      "meaning": [
+        "Çita dünyanın en hızlı kara hayvanıdır ve tabirlerde de hızın simgesi olarak okunur. Rüyada çita görmek, uzun süredir yerinde sayan bir işin bir anda hareketleneceğine işaret eder. Koşan bir çita, kısa sürede alınacak güzel bir sonuca yorulur.",
+        "Çitalar uzun mesafe koşamaz; kısa ve güçlü bir atak yapıp dinlenirler. Bu yüzden rüya, kendini sürekli tam gaz zorlamak yerine enerjini doğru ana saklamanı da hatırlatıyor olabilir. Bir fırsat için hızlı karar vermen gerekiyorsa çita, içgüdülerine güvenebileceğini söylüyor."
+      ],
+      "variants": [
+        ["Rüyada koşan çita görmek", "Hızla koşan çita, beklediğin bir haberin ya da sonucun çabucak geleceğine yorulur."],
+        ["Rüyada çitanın kovalaması", "Peşinden gelen çita, yetişmen gereken bir son tarihi ya da hızlı karar isteyen bir durumu anlatır."],
+        ["Rüyada çita yavrusu görmek", "Çita yavrusu, hızla gelişecek yeni bir becerine işaret sayılır."],
+        ["Rüyada dinlenen çita görmek", "Gölgede dinlenen çita, yoğun bir dönemin ardından hak ettiğin bir molaya yorulur."]
+      ],
+      "good": "İyiye yorulur. Çita hız ve fırsat demektir.",
+      "match": ["çita", "çitalar"]
+    },
+    "en": {
+      "name": "Cheetah",
+      "title": "Dreaming of a cheetah",
+      "short": "A cheetah in a dream points to something about to speed up, quick decisions and not missing your chance.",
+      "meaning": [
+        "The cheetah is the fastest land animal, and dream books read it as a symbol of speed. Seeing one suggests that something stuck for a while is suddenly going to move. A running cheetah is read as a good result arriving in a short time.",
+        "Cheetahs can't run long distances; they sprint hard and then rest. So the dream may also be telling you to save your energy for the moment that counts instead of pushing at full speed all the time. If you need to decide quickly on an opportunity, the cheetah says your instincts can be trusted."
+      ],
+      "variants": [
+        ["A running cheetah", "Expected news or results arrive quickly."],
+        ["A cheetah chasing you", "A deadline to meet or a situation that needs a fast decision."],
+        ["A cheetah cub", "A new skill that will develop fast."],
+        ["A cheetah resting", "A well-earned break after a busy stretch."]
+      ],
+      "good": "A good sign. Cheetahs mean speed and opportunity.",
+      "match": ["cheetah", "cheetahs"]
+    }
+  },
+  {
+    "id": "bear",
+    "cat": "animals",
+    "related": ["panda", "wolf", "wild-animal", "koala"],
+    "tr": {
+      "name": "Ayı",
+      "title": "Rüyada ayı görmek",
+      "short": "Rüyada ayı görmek güce, korunma ihtiyacına ve bazen de dinlenip kendine dönme isteğine yorulur.",
+      "meaning": [
+        "Ayı, tabirlerde hem korkutucu hem koruyucu bir hayvan olarak okunur. Eski yorumlarda sakin bir ayı, güçlü ve sözü geçen bir dosta ya da ailedeki koruyucu bir büyüğe işaret eder. Kış uykusuna yatan bir hayvan olduğu için ayı, dinlenme, içe dönme ve enerji toplama dönemini de anlatır.",
+        "Son zamanlarda çok yorulduysan ve biraz kendi inine çekilmek istiyorsan, ayı bu ihtiyacın resmi olabilir. Ayı sana saldırdıysa, sert davranan biriyle ilgili bir gerginlik yaşıyor olabilirsin. Ayıdan kurtulduysan ya da onu uzaklaştırdıysan, bu gerginliği atlatacak gücün olduğu şeklinde yorumlanır."
+      ],
+      "variants": [
+        ["Rüyada ayının saldırması", "Saldıran ayı, kaba ya da öfkeli biriyle yaşanacak bir tartışmaya yorulur. Mesafeni korursan zarar görmezsin."],
+        ["Rüyada ayı yavrusu görmek", "Ayı yavrusu, sevimli ve korunmaya ihtiyaç duyan bir yakınını ya da yeni bir başlangıcı anlatır."],
+        ["Rüyada beyaz ayı görmek", "Kutup ayısı, zor koşullarda bile dayanabileceğin bir döneme ve sakin bir güce işaret sayılır."],
+        ["Rüyada ayıdan kaçmak", "Ayıdan kaçmak, baskı hissettiğin bir durumdan uzaklaşma isteğini gösterir. Kaçabildiysen rahatlarsın."],
+        ["Rüyada evde ayı görmek", "Evdeki ayı, ev halkından birinin sert ama koruyucu tavrına yorulur."]
+      ],
+      "good": "Duruma göre değişir. Sakin ayı güç ve koruma demektir; saldıran ayı ise sert birine karşı mesafeli olmanı söyler.",
+      "match": ["ayı", "ayıyı", "ayılar", "ayının", "ayıdan", "boz ayı", "kutup ayısı"]
+    },
+    "en": {
+      "name": "Bear",
+      "title": "Dreaming of a bear",
+      "short": "A bear in a dream points to strength, a need for protection and sometimes a wish to rest and turn inward.",
+      "meaning": [
+        "Dream books see the bear as both frightening and protective. In older readings a calm bear means a strong, influential friend or a protective elder in the family. Because bears hibernate, they also stand for rest, turning inward and gathering your energy.",
+        "If you've been exhausted and want to retreat to your own den for a while, the bear may be that need. A bear attacking you can point to tension with someone who's been harsh. Escaping it or driving it away means you have what it takes to get through that tension."
+      ],
+      "variants": [
+        ["A bear attacking you", "An argument with someone rude or angry. Keeping your distance keeps you safe."],
+        ["A bear cub", "A sweet, vulnerable loved one, or a fresh start."],
+        ["A polar bear", "Calm strength and the ability to cope in tough conditions."],
+        ["Running from a bear", "A wish to get away from pressure. If you got away, relief follows."],
+        ["A bear in your house", "Someone at home who is gruff but protective."]
+      ],
+      "good": "It depends. A calm bear means strength and protection; an aggressive one tells you to keep a harsh person at arm's length.",
+      "match": ["bear", "bears", "grizzly", "polar bear"]
+    }
+  },
+  {
+    "id": "wolf",
+    "cat": "animals",
+    "related": ["wolf-pack", "fox", "jackal", "dog"],
+    "tr": {
+      "name": "Kurt",
+      "title": "Rüyada kurt görmek",
+      "short": "Rüyada kurt görmek sezgilerine, bağımsızlığına ve kendi yolunu çizme cesaretine yorulur.",
+      "meaning": [
+        "Kurt, Türk kültüründe özel bir yeri olan, efsanelerde yol gösteren bir hayvandır. Tabirlerde tek başına duran sakin bir kurt, güçlü sezgilere ve kimseye boyun eğmeyen bir duruşa işaret eder. Bazı eski yorumlar kurdu kurnaz bir rakip diye de okur; kurdun tavrı hangisinin geçerli olduğunu gösterir.",
+        "Kendi kararlarını kendin vermek, kalabalıktan ayrılmak istediğin bir dönemdeysen kurt bu isteği temsil ediyor olabilir. Kurt seni izliyorsa, çevrendeki birinin niyetini tam okuyamadığın için tetiktesin. Kurtla yan yana yürüdüysen, içgüdülerine güvenmeyi öğrendiğin bir döneme giriyorsun."
+      ],
+      "variants": [
+        ["Rüyada kurdun saldırması", "Saldıran kurt, seni kıskanan birinin yapacağı küçük bir hamleye yorulur. Dikkatli olursan sana dokunmaz."],
+        ["Rüyada beyaz kurt görmek", "Beyaz kurt, sana yol gösterecek bilge birine ya da doğru çıkacak bir önseziye işaret sayılır."],
+        ["Rüyada kurt uluması duymak", "Uluyan kurt, uzaktaki birinin seni özlediğine ya da yalnızlık hissine yorulur."],
+        ["Rüyada kurt yavrusu görmek", "Kurt yavrusu, sadık ve cesur bir dostluğun başlangıcını anlatır."],
+        ["Rüyada kurt sevmek", "Kurdu okşamak, vahşi görünen bir durumu ya da kişiyi kendi tarafına çekeceğine yorulur."]
+      ],
+      "good": "Çoğunlukla iyiye yorulur. Kurt sezgi ve bağımsızlık demektir; saldıran kurt ise dikkatli olmanı hatırlatır.",
+      "match": ["kurt", "kurtlar", "bozkurt", "uluma", "uluyordu"]
+    },
+    "en": {
+      "name": "Wolf",
+      "title": "Dreaming of a wolf",
+      "short": "A wolf in a dream points to strong instincts, independence and the courage to make your own way.",
+      "meaning": [
+        "The wolf has a special place in Turkish culture, where old legends cast it as a guide. In dream books a calm, lone wolf stands for sharp instincts and refusing to bow to anyone. Some older readings see the wolf as a cunning rival instead; the wolf's behaviour tells you which reading fits.",
+        "If you're in a phase of making your own decisions and stepping away from the crowd, the wolf may represent that wish. A wolf watching you can mean you're on alert because you can't quite read someone's intentions. Walking side by side with a wolf suggests you're learning to trust your gut."
+      ],
+      "variants": [
+        ["A wolf attacking you", "A small move by someone who envies you. If you're careful, it won't touch you."],
+        ["A white wolf", "A wise person who will guide you, or a hunch that proves right."],
+        ["Hearing a wolf howl", "Someone far away misses you, or you've been feeling lonely."],
+        ["A wolf cub", "The start of a loyal, brave friendship."],
+        ["Petting a wolf", "You'll win over a person or situation that seemed wild."]
+      ],
+      "good": "Mostly a good sign. Wolves mean instinct and independence; an attacking wolf reminds you to stay alert.",
+      "match": ["wolf", "wolves", "howling", "howl"]
+    }
+  },
+  {
+    "id": "fox",
+    "cat": "animals",
+    "related": ["wolf", "jackal", "raccoon", "squirrel"],
+    "tr": {
+      "name": "Tilki",
+      "title": "Rüyada tilki görmek",
+      "short": "Rüyada tilki görmek zekâya, pratik çözümlere ve çevrendeki kurnaz birine karşı uyanık olmaya yorulur.",
+      "meaning": [
+        "Tilki, masallardan tanıdığımız kurnazlığıyla tabirlerde iki yönlü okunur. Eski yorumlarda tilki, tatlı dilli ama çıkarcı birine işaret edebilir; sana yaklaşan bir tilki, dostça görünen bir teklife dikkat etmen gerektiğini anlatır. Öte yandan tilki, zor bir durumdan zekânla sıyrılacağın şeklinde de yorumlanır.",
+        "Bir konuda yaratıcı bir çözüm arıyorsan tilki, içindeki pratik zekâyı temsil ediyor olabilir. Biri sana gerçekte olduğundan farklı görünüyorsa, rüya bu sezgini doğruluyor olabilir. Tilkiyi yakaladıysan ya da kovaladıysan, bir oyunu fark edip boşa çıkaracağın söylenir."
+      ],
+      "variants": [
+        ["Rüyada kırmızı tilki görmek", "Kızıl tilki, çekici ve akıllı biriyle tanışmaya, aynı zamanda ona hemen güvenmemeye yorulur."],
+        ["Rüyada beyaz tilki görmek", "Beyaz tilki, zekânla kazanacağın küçük bir zafere işaret sayılır."],
+        ["Rüyada tilkinin evine girmesi", "Eve giren tilki, yakın çevrende senin işlerinle fazla ilgilenen birine yorulur. Bilgilerini kendine saklamak iyi olur."],
+        ["Rüyada tilki yavrusu görmek", "Tilki yavrusu, oyunbaz ve zeki bir çocuğa ya da eğlenceli yeni bir fikre işaret sayılır."]
+      ],
+      "good": "Duruma göre değişir. Tilki zekâ ve pratiklik demektir; sana yaklaşan tilki ise biraz temkinli olmanı söyler.",
+      "match": ["tilki", "tilkiler"]
+    },
+    "en": {
+      "name": "Fox",
+      "title": "Dreaming of a fox",
+      "short": "A fox in a dream points to cleverness, practical solutions and staying alert to someone sly around you.",
+      "meaning": [
+        "Known from fables for its cunning, the fox is read two ways in dream books. In older readings it can stand for someone smooth-talking but self-serving; a fox coming close says to look carefully at a friendly-seeming offer. On the other hand, it can mean you'll talk or think your way out of a tight spot.",
+        "If you're looking for a creative fix, the fox may be your own practical cleverness. If someone seems different from how they appear, the dream may be confirming that hunch. Catching or chasing the fox is said to mean you'll spot a game and spoil it."
+      ],
+      "variants": [
+        ["A red fox", "Meeting someone clever and charming, and not trusting them straight away."],
+        ["A white fox", "A small victory won with your wits."],
+        ["A fox getting into your house", "Someone close is too interested in your business. Keep some things to yourself."],
+        ["A fox cub", "A playful, clever child, or a fun new idea."]
+      ],
+      "good": "It depends. The fox means cleverness and resourcefulness; one coming close asks for a little caution.",
+      "match": ["fox", "foxes", "vixen"]
+    }
+  },
+  {
+    "id": "elephant",
+    "cat": "animals",
+    "related": ["giraffe", "rhino", "hippo", "camel"],
+    "tr": {
+      "name": "Fil",
+      "title": "Rüyada fil görmek",
+      "short": "Rüyada fil görmek büyük bir başarıya, sağlam bir desteğe ve uzun süre hatırlanacak güzel günlere yorulur.",
+      "meaning": [
+        "Fil, tabirlerde büyüklüğün, bilgeliğin ve sağlamlığın simgesidir. Eski yorumlarda sakin bir fil, önemli bir işin başarıyla sonuçlanmasına, güçlü bir kişiden destek görmeye ve maddi rahatlığa işaret eder. Filin uzun hafızası nedeniyle eski bir dostun ya da eski bir iyiliğin geri döneceği de söylenir.",
+        "Önünde büyük görünen bir karar ya da iş varsa fil, bunu taşıyacak gücün olduğunu hatırlatıyor olabilir. Fil ailesi gördüysen, aile bağlarının seni ayakta tuttuğu bir dönemdesin. Fil sana hortumuyla dokunduysa, yakında sıcak bir sürprizle karşılaşacağın şeklinde yorumlanır."
+      ],
+      "variants": [
+        ["Rüyada yavru fil görmek", "Yavru fil, küçük ama önemli bir başlangıca ve aileye gelecek bir sevince yorulur."],
+        ["Rüyada beyaz fil görmek", "Beyaz fil, nadir bulunan bir fırsata ve şansa işaret sayılır."],
+        ["Rüyada file binmek", "File binmek, saygın bir konuma yükseleceğine ve işlerini yukarıdan, rahat bir gözle yöneteceğine yorulur."],
+        ["Rüyada filin saldırması", "Saldıran fil, büyüyen bir sorumluluğun seni yorduğunu anlatır. Yardım istemek iyi gelir."],
+        ["Rüyada fil sürüsü görmek", "Fil sürüsü, güçlü bir topluluğun ya da ailenin desteğine işaret sayılır."]
+      ],
+      "good": "Çok iyiye yorulur. Fil başarı, destek ve bolluk demektir.",
+      "match": ["fil", "fili", "filler", "filin", "filden", "file"]
+    },
+    "en": {
+      "name": "Elephant",
+      "title": "Dreaming of an elephant",
+      "short": "An elephant in a dream points to a big success, solid support and good times you'll remember for years.",
+      "meaning": [
+        "The elephant stands for greatness, wisdom and steadiness in dream books. In older readings a calm elephant means an important task ending in success, support from someone powerful and financial comfort. Because elephants never forget, it's also said an old friend or an old favour will come back to you.",
+        "If a decision or task looks huge right now, the elephant may be reminding you that you're strong enough to carry it. Seeing an elephant family suggests family ties are holding you up at the moment. An elephant touching you with its trunk is read as a warm surprise coming soon."
+      ],
+      "variants": [
+        ["A baby elephant", "A small but meaningful beginning and joy for the family."],
+        ["A white elephant", "A rare opportunity and good luck."],
+        ["Riding an elephant", "Rising to a respected position and running things with ease."],
+        ["An elephant charging", "A growing responsibility is wearing you out. Asking for help would do you good."],
+        ["A herd of elephants", "Strong backing from a community or family."]
+      ],
+      "good": "A very good sign. Elephants mean success, support and plenty.",
+      "match": ["elephant", "elephants"]
+    }
+  },
+  {
+    "id": "giraffe",
+    "cat": "animals",
+    "related": ["elephant", "zebra", "deer"],
+    "tr": {
+      "name": "Zürafa",
+      "title": "Rüyada zürafa görmek",
+      "short": "Rüyada zürafa görmek olaylara geniş açıdan bakmana, hedeflerini yüksek tutmana ve öne çıkacağın bir döneme yorulur.",
+      "meaning": [
+        "Zürafa, boyu sayesinde herkesten önce uzağı görebilen bir hayvandır; tabirlerde de ileri görüşlülükle bağdaştırılır. Zürafa görmek, yaklaşan bir değişikliği önceden sezeceğine ve doğru hazırlığı yapacağına işaret eder. Sakin ve zarif bir zürafa, kalabalık içinde kendine özgü duruşunla fark edileceğin şeklinde yorumlanır.",
+        "Günlük ayrıntılara gömüldüysen zürafa, biraz geri çekilip resmin bütününe bakmanı istiyor olabilir. Hedeflerini kendinden çok yüksek bulup çekiniyorsan, rüya ulaşabileceğini düşündürüyor. Zürafaya yaprak yedirdiysen, iyi niyetli bir jestinin karşılık bulacağı söylenir."
+      ],
+      "variants": [
+        ["Rüyada yavru zürafa görmek", "Yavru zürafa, büyümekte olan bir hayalin yakında ayağa kalkacağına yorulur."],
+        ["Rüyada zürafa beslemek", "Zürafayı beslemek, ulaşılması zor görünen biriyle yakınlık kuracağına işaret sayılır."],
+        ["Rüyada koşan zürafa görmek", "Koşan zürafa, uzaktan gelecek bir haberin beklenenden çabuk ulaşacağını anlatır."],
+        ["Rüyada evde zürafa görmek", "Evin içine sığmayan zürafa, mevcut ortamından büyüdüğünü ve yeni bir alana ihtiyaç duyduğunu gösterir."]
+      ],
+      "good": "İyiye yorulur. Zürafa ileri görüşlülük ve yüksek hedefler demektir.",
+      "match": ["zürafa", "zürafalar"]
+    },
+    "en": {
+      "name": "Giraffe",
+      "title": "Dreaming of a giraffe",
+      "short": "A giraffe in a dream points to seeing the bigger picture, aiming high and a time when you stand out.",
+      "meaning": [
+        "Thanks to its height, the giraffe sees far ahead before anyone else, so dream books link it with foresight. Seeing one suggests you'll sense an upcoming change early and prepare well. A calm, graceful giraffe is read as being noticed for your own particular way of carrying yourself.",
+        "If you've been buried in small details, the giraffe may be asking you to step back and look at the whole picture. If your goals feel too lofty, the dream hints they're within reach. Feeding a giraffe leaves is said to mean a kind gesture of yours will be returned."
+      ],
+      "variants": [
+        ["A baby giraffe", "A dream you've been nurturing is about to stand on its own legs."],
+        ["Feeding a giraffe", "Getting close to someone who seemed hard to reach."],
+        ["A running giraffe", "News from far away arrives sooner than expected."],
+        ["A giraffe inside your house", "You've outgrown your current setting and need more room."]
+      ],
+      "good": "A good sign. Giraffes mean foresight and high goals.",
+      "match": ["giraffe", "giraffes"]
+    }
+  },
+  {
+    "id": "monkey",
+    "cat": "animals",
+    "related": ["gorilla", "sloth", "fox"],
+    "tr": {
+      "name": "Maymun",
+      "title": "Rüyada maymun görmek",
+      "short": "Rüyada maymun görmek neşeye, oyunbazlığa ve bazen de çevrendeki taklitçi ya da sözüne güvenilmez birine yorulur.",
+      "meaning": [
+        "Maymun, tabirlerde çok yönlü okunan bir hayvandır. Eski yorumlarda maymun, şakacı ama sözünde durmayan birine ya da etrafında dönen küçük dedikodulara işaret edebilir. Sevimli ve oyuncu bir maymun ise eğlenceli bir dönemi, kahkahalı bir buluşmayı ve hafif bir kafa rahatlığını anlatır.",
+        "Son günlerde çok ciddi ve gergin geçtiyse maymun, biraz oyun ve neşeye ihtiyacın olduğunu hatırlatıyor olabilir. Maymun seni taklit ediyorduysa, biri senin fikirlerini ya da tarzını benimsiyor olabilir; bunu bir iltifat olarak da görebilirsin. Maymunun eşyalarını çalması ise dağınık bir düzene dikkat etmeni söyler."
+      ],
+      "variants": [
+        ["Rüyada maymunun saldırması", "Saldıran maymun, laf taşıyan birinin seni bir tartışmaya çekmeye çalışmasına yorulur. Uzak durmak yeter."],
+        ["Rüyada maymun yavrusu görmek", "Yavru maymun, neşeli bir çocuğa ya da eğlenceli bir habere işaret sayılır."],
+        ["Rüyada maymun beslemek", "Maymunu muz ile beslemek, şakacı ama güvenilmez birine fazla emek vermemen gerektiğini anlatır."],
+        ["Rüyada ağaçta maymun görmek", "Daldan dala atlayan maymun, aklının birçok iş arasında gidip geldiğini gösterir."]
+      ],
+      "good": "Duruma göre değişir. Oyuncu maymun neşe demektir; yaramazlık yapan maymun ise dedikoduya karşı dikkatli olmanı söyler.",
+      "match": ["maymun", "maymunlar", "şempanze"]
+    },
+    "en": {
+      "name": "Monkey",
+      "title": "Dreaming of a monkey",
+      "short": "A monkey in a dream points to fun and playfulness, or sometimes to a copycat or unreliable person nearby.",
+      "meaning": [
+        "Dream books read the monkey in several ways. In older readings it can stand for someone jokey who doesn't keep their word, or small gossip swirling around you. A cute, playful monkey, on the other hand, means a fun stretch, a meetup full of laughter and a lighter mind.",
+        "If the past few days have been serious and tense, the monkey may be reminding you that you need some play. A monkey imitating you can mean someone is adopting your ideas or style, which you could take as a compliment. A monkey stealing your things asks you to tidy up something that's gotten messy."
+      ],
+      "variants": [
+        ["A monkey attacking you", "A gossip trying to drag you into an argument. Staying away is enough."],
+        ["A baby monkey", "A cheerful child or a fun bit of news."],
+        ["Feeding a monkey", "Don't pour too much effort into someone fun but unreliable."],
+        ["A monkey in a tree", "Your mind is jumping between too many things."]
+      ],
+      "good": "It depends. A playful monkey means cheer; a mischievous one suggests steering clear of gossip.",
+      "match": ["monkey", "monkeys", "chimpanzee", "chimp"]
+    }
+  },
+  {
+    "id": "gorilla",
+    "cat": "animals",
+    "related": ["monkey", "bear", "elephant"],
+    "tr": {
+      "name": "Goril",
+      "title": "Rüyada goril görmek",
+      "short": "Rüyada goril görmek güçlü bir koruyucuya, sakin ama kararlı bir duruşa ve kendi sınırlarını korumaya yorulur.",
+      "meaning": [
+        "Goril, iri cüssesine rağmen çoğu zaman sakin ve ailesine düşkün bir hayvandır; tabirlerde de güçlü bir koruyucu olarak okunur. Rüyada goril görmek, hayatında sana arka çıkacak güçlü birinin varlığına ya da kendi içindeki sağlam duruşa işaret eder. Göğsünü yumruklayan bir goril ise sesini yükseltmen gereken bir durumu anlatır.",
+        "Birilerinin sınırlarını zorladığını hissediyorsan goril, kendini korumayı hatırlatıyor olabilir. Goril seni korkuttuysa, otoriter biriyle ilgili bir gerginlik yaşıyor olabilirsin. Gorille sakin bir şekilde vakit geçirdiysen, güçlü ve şefkatli olmanın bir arada mümkün olduğunu keşfediyorsun."
+      ],
+      "variants": [
+        ["Rüyada gorilin saldırması", "Saldıran goril, baskıcı biriyle bir yüzleşmeye yorulur. Kararlı durursan geri adım atan o olur."],
+        ["Rüyada yavru goril görmek", "Yavru goril, sevgiyle korunan bir aile bağına işaret sayılır."],
+        ["Rüyada gorilin göğsünü yumruklaması", "Göğsünü döven goril, birinin seni etkilemek için gösteriş yapacağını ya da senin sesini duyurman gerektiğini anlatır."],
+        ["Rüyada kafeste goril görmek", "Kafesteki goril, gücünü kullanmana izin vermeyen bir ortama yorulur."]
+      ],
+      "good": "Genelde iyiye yorulur. Goril koruma ve sağlam bir duruş demektir.",
+      "match": ["goril", "goriller"]
+    },
+    "en": {
+      "name": "Gorilla",
+      "title": "Dreaming of a gorilla",
+      "short": "A gorilla in a dream points to a strong protector, a calm but firm stance and guarding your own limits.",
+      "meaning": [
+        "Despite its size, the gorilla is usually calm and devoted to its family, so dream books read it as a strong protector. Seeing one points to someone powerful who has your back, or to your own steady inner strength. A gorilla beating its chest describes a situation where you need to raise your voice.",
+        "If someone has been pushing your limits, the gorilla may be reminding you to protect yourself. Being scared of it can mean tension with an authority figure. Spending calm time with a gorilla suggests you're learning that being strong and gentle can go together."
+      ],
+      "variants": [
+        ["A gorilla attacking you", "A confrontation with someone controlling. Hold firm and they'll back down."],
+        ["A baby gorilla", "A family bond protected with love."],
+        ["A gorilla beating its chest", "Someone showing off to impress you, or a sign you should make yourself heard."],
+        ["A gorilla in a cage", "A setting that doesn't let you use your strength."]
+      ],
+      "good": "Mostly a good sign. Gorillas mean protection and a firm footing.",
+      "match": ["gorilla", "gorillas", "ape", "apes"]
+    }
+  },
+  {
+    "id": "deer",
+    "cat": "animals",
+    "related": ["giraffe", "lamb", "rabbit", "cheetah"],
+    "tr": {
+      "name": "Geyik",
+      "title": "Rüyada geyik görmek",
+      "short": "Rüyada geyik görmek zarafete, gönül huzuruna ve nazik bir kalple kazanılan sevgiye yorulur.",
+      "meaning": [
+        "Geyik ve ceylan, Türk şiirinde ve halk kültüründe güzelliğin ve inceliğin simgesidir. Tabirlerde geyik görmek, sevilip sayılacağın bir döneme, kırgınlıkların yumuşamasına ve güzel bir dostluğa işaret eder. Boynuzları gösterişli bir erkek geyik ise saygınlık ve yükselme diye okunur.",
+        "Kendini kırılgan ve hassas hissettiğin günlerde geyik rüyası görmek yaygındır. Geyik senden kaçtıysa, birine yaklaşırken biraz daha sabırlı ve nazik olman gerektiğini düşündürüyor olabilir. Geyikle yakın durabildiysen, güven duyduğun bir ortamda kendin olabildiğin bir haftadasın."
+      ],
+      "variants": [
+        ["Rüyada ceylan görmek", "Ceylan, zarif ve güzel bir kadına ya da senin kendi güzelliğini fark etmene yorulur."],
+        ["Rüyada yavru geyik görmek", "Yavru geyik, masum bir sevgiye ve korunmaya ihtiyaç duyan yeni bir başlangıca işaret sayılır."],
+        ["Rüyada geyik sevmek", "Geyiği okşamak, ürkek ya da mesafeli birinin güvenini kazanacağına yorulur."],
+        ["Rüyada boynuzlu geyik görmek", "Büyük boynuzlu geyik, saygınlığının artacağına ve sözünün dinleneceğine işaret sayılır."],
+        ["Rüyada kaçan geyik görmek", "Kaçan geyik, kaçırmaktan korktuğun bir fırsata yorulur. Acele etmeden yaklaşmak en iyisidir."]
+      ],
+      "good": "Çok iyiye yorulur. Geyik zarafet, huzur ve sevgi demektir.",
+      "match": ["geyik", "geyikler", "ceylan", "karaca", "ahu"]
+    },
+    "en": {
+      "name": "Deer",
+      "title": "Dreaming of a deer",
+      "short": "A deer in a dream points to grace, peace of mind and love won through a gentle heart.",
+      "meaning": [
+        "In Turkish poetry and folklore the deer and the gazelle stand for beauty and delicacy. In dream books a deer means a time when you'll be loved and appreciated, hurt feelings softening and a lovely friendship. A stag with impressive antlers is read as respect and rising in the world.",
+        "Deer dreams are common when you feel tender and a little fragile. If the deer ran from you, the dream may suggest being more patient and gentle when approaching someone. If you could stand close to it, you're in a week where you feel safe enough to be yourself."
+      ],
+      "variants": [
+        ["A gazelle", "A graceful, beautiful woman, or you noticing your own beauty."],
+        ["A fawn", "Innocent love and a new beginning that needs protecting."],
+        ["Petting a deer", "Winning the trust of someone shy or distant."],
+        ["A stag with antlers", "Growing respect and people listening to you."],
+        ["A deer running away", "An opportunity you fear missing. Approach it slowly."]
+      ],
+      "good": "A very good sign. Deer mean grace, peace and love.",
+      "match": ["deer", "fawn", "stag", "doe", "gazelle", "roe deer"]
+    }
+  },
+  {
+    "id": "zebra",
+    "cat": "animals",
+    "related": ["horse", "giraffe", "donkey"],
+    "tr": {
+      "name": "Zebra",
+      "title": "Rüyada zebra görmek",
+      "short": "Rüyada zebra görmek hayatındaki zıtlıkları dengelemene, kendine özgü tarzına ve iniş çıkışlı ama iyi biten bir döneme yorulur.",
+      "meaning": [
+        "Zebra, siyah ve beyaz çizgileriyle tabirlerde dengenin ve zıtlıkların bir arada durmasının simgesidir. Zebra görmek, iyi ve zor günlerin peş peşe geldiği ama toplamda kazançlı geçecek bir döneme işaret eder. Bazı yorumlarda zebra, kalabalık içinde kendi tarzıyla fark edilmeyi anlatır.",
+        "İki seçenek arasında kaldıysan ya da duyguların bir o yana bir bu yana gidip geliyorsa, zebra bu hâli yansıtıyor olabilir. Rüya, her şeyin ya tamamen iyi ya tamamen kötü olmak zorunda olmadığını düşündürüyor. Zebra sürüsü gördüysen, farklı insanların bir arada uyum içinde olacağı bir ortama gireceksin."
+      ],
+      "variants": [
+        ["Rüyada zebra sürüsü görmek", "Zebra sürüsü, farklı karakterlerden oluşan ama iyi anlaşan bir gruba yorulur."],
+        ["Rüyada zebraya binmek", "Zebraya binmek, alışılmadık bir yöntemle bir hedefe ulaşacağına işaret sayılır."],
+        ["Rüyada yavru zebra görmek", "Yavru zebra, kendine özgü yanlarını keşfetmeye başladığın bir döneme yorulur."],
+        ["Rüyada koşan zebra görmek", "Koşan zebra, iniş çıkışlı bir işin hızla sonuçlanacağını anlatır."]
+      ],
+      "good": "İyiye yorulur. Zebra denge ve kendine özgü olmak demektir.",
+      "match": ["zebra", "zebralar"]
+    },
+    "en": {
+      "name": "Zebra",
+      "title": "Dreaming of a zebra",
+      "short": "A zebra in a dream points to balancing opposites, your own distinctive style and a bumpy stretch that ends well.",
+      "meaning": [
+        "With its black and white stripes, the zebra is a symbol of balance and contrasts living side by side. Seeing one points to a period where good and hard days alternate but which comes out ahead overall. Some readings link it to standing out in a crowd with your own style.",
+        "If you're torn between two options, or your feelings keep swinging back and forth, the zebra may mirror that. The dream suggests that not everything has to be entirely good or entirely bad. A herd of zebras points to a group of very different people getting along well around you."
+      ],
+      "variants": [
+        ["A herd of zebras", "A mix of personalities who get along well."],
+        ["Riding a zebra", "Reaching a goal in an unusual way."],
+        ["A baby zebra", "You're starting to discover what makes you different."],
+        ["A running zebra", "A bumpy situation wraps up quickly."]
+      ],
+      "good": "A good sign. Zebras mean balance and being yourself.",
+      "match": ["zebra", "zebras"]
+    }
+  },
+  {
+    "id": "hippo",
+    "cat": "animals",
+    "related": ["rhino", "elephant", "water-buffalo"],
+    "tr": {
+      "name": "Su aygırı",
+      "title": "Rüyada su aygırı görmek",
+      "short": "Rüyada su aygırı görmek sakin görünen ama derinde güçlü duygulara ve maddi bir rahatlamaya yorulur.",
+      "meaning": [
+        "Su aygırı ya da hipopotam, suyun içinde sakin görünen ama çok güçlü bir hayvandır. Tabirlerde bu, dışarıdan durgun görünen bir durumun içinde büyük bir potansiyel olduğuna işaret eder. Eski yorumlar iri ve besili bir su aygırını bolluk ve maddi rahatlama diye okur.",
+        "Duygularını uzun süredir yüzeyin altında tutuyorsan su aygırı bunun resmi olabilir. Bir gün hepsi birden çıkmasın diye küçük küçük paylaşmak iyi gelir. Su aygırı suda keyifle yüzüyorduysa, sen de rahatlamayı hak ettiğin bir döneme giriyorsun."
+      ],
+      "variants": [
+        ["Rüyada su aygırının saldırması", "Saldıran su aygırı, sakin sandığın birinin beklenmedik tepkisine yorulur. Bastırılmış bir kırgınlık olabilir."],
+        ["Rüyada yavru su aygırı görmek", "Yavru su aygırı, tatlı ve sakin bir döneme, küçük bir sevince işaret sayılır."],
+        ["Rüyada su aygırının ağzını açması", "Kocaman ağzını açan su aygırı, söylenmeyi bekleyen büyük bir sözü anlatır."],
+        ["Rüyada çamurda su aygırı görmek", "Çamurda yatan su aygırı, rahatına düşkün bir dönemin keyfini çıkardığını gösterir."]
+      ],
+      "good": "Genelde iyiye yorulur. Su aygırı bolluk ve gizli güç demektir.",
+      "match": ["su aygırı", "hipopotam"]
+    },
+    "en": {
+      "name": "Hippo",
+      "title": "Dreaming of a hippo",
+      "short": "A hippo in a dream points to strong feelings beneath a calm surface and some financial relief.",
+      "meaning": [
+        "The hippopotamus looks calm in the water but is enormously strong. Dream books read this as hidden potential inside a situation that seems still from the outside. Older interpretations see a large, well-fed hippo as plenty and money worries easing.",
+        "If you've kept your feelings under the surface for a while, the hippo may be a picture of that. Letting them out bit by bit is easier than having them all come out at once. If the hippo was happily swimming, you're heading into a time when you deserve to relax."
+      ],
+      "variants": [
+        ["A hippo attacking you", "An unexpected reaction from someone who seemed calm. There may be a buried hurt."],
+        ["A baby hippo", "A sweet, easy stretch and a small joy."],
+        ["A hippo opening its mouth wide", "Something big that's waiting to be said."],
+        ["A hippo in mud", "You're enjoying a comfortable, lazy time."]
+      ],
+      "good": "Mostly a good sign. Hippos mean plenty and hidden strength.",
+      "match": ["hippo", "hippos", "hippopotamus"]
+    }
+  },
+  {
+    "id": "rhino",
+    "cat": "animals",
+    "related": ["hippo", "elephant", "bull", "boar"],
+    "tr": {
+      "name": "Gergedan",
+      "title": "Rüyada gergedan görmek",
+      "short": "Rüyada gergedan görmek dayanıklılığa, kendini koruma gücüne ve engelleri tek başına aşabilmeye yorulur.",
+      "meaning": [
+        "Gergedan, kalın derisi ve boynuzuyla tabirlerde korunmanın ve dayanıklılığın simgesidir. Rüyada gergedan görmek, kimsenin sözünden kolay etkilenmeyeceğin bir döneme ve engelleri kararlılıkla aşacağına işaret eder. Sakin bir gergedan, sağlam temellere oturan bir işe yorulur.",
+        "Son zamanlarda eleştirilere karşı kendini fazla korumaya aldıysan gergedan bu kalın kabuğu anlatıyor olabilir. Bazen o kabuk iyi gelir, bazen de sevdiklerinin sana ulaşmasını zorlaştırır. Gergedan üstüne koştuysa, aceleyle verilmiş bir karara karşı biraz yavaşlamak iyi olur."
+      ],
+      "variants": [
+        ["Rüyada gergedanın saldırması", "Saldıran gergedan, inatçı birinin kararından dönmeyeceğine yorulur. Etrafından dolaşmak en kolayıdır."],
+        ["Rüyada yavru gergedan görmek", "Yavru gergedan, küçük ama sağlam bir başlangıca işaret sayılır."],
+        ["Rüyada beyaz gergedan görmek", "Beyaz gergedan, nadir bir fırsata ve kalıcı bir başarıya yorulur."],
+        ["Rüyada gergedandan kaçmak", "Gergedandan kaçmak, kaba bir tartışmadan uzak durmayı seçeceğin anlamına gelir."]
+      ],
+      "good": "Genelde iyiye yorulur. Gergedan dayanıklılık ve kararlılık demektir.",
+      "match": ["gergedan", "gergedanlar"]
+    },
+    "en": {
+      "name": "Rhino",
+      "title": "Dreaming of a rhino",
+      "short": "A rhino in a dream points to resilience, the power to protect yourself and pushing through obstacles on your own.",
+      "meaning": [
+        "With its thick hide and horn, the rhinoceros stands for protection and toughness in dream books. Seeing one suggests a period where other people's opinions won't easily sway you and you'll clear obstacles with determination. A calm rhino is read as a project built on solid foundations.",
+        "If you've been shielding yourself heavily from criticism lately, the rhino may describe that thick skin. Sometimes it helps, and sometimes it makes it harder for the people you love to reach you. A rhino charging at you suggests slowing down before a hasty decision."
+      ],
+      "variants": [
+        ["A rhino charging you", "A stubborn person won't change their mind. Going around them is easiest."],
+        ["A baby rhino", "A small but solid beginning."],
+        ["A white rhino", "A rare opportunity and lasting success."],
+        ["Running from a rhino", "You'll choose to stay out of a rough argument."]
+      ],
+      "good": "Mostly a good sign. Rhinos mean resilience and determination.",
+      "match": ["rhino", "rhinos", "rhinoceros"]
+    }
+  },
+  {
+    "id": "jackal",
+    "cat": "animals",
+    "related": ["wolf", "hyena", "fox", "stray-dog"],
+    "tr": {
+      "name": "Çakal",
+      "title": "Rüyada çakal görmek",
+      "short": "Rüyada çakal görmek çevrendeki fırsatçı birine karşı uyanık olmaya ve kendi emeğine sahip çıkmaya yorulur.",
+      "meaning": [
+        "Çakal, Türkçede de fırsatçılıkla anılan bir hayvandır ve tabirlerde bu anlamıyla okunur. Eski yorumlarda çakal görmek, başkasının emeğinden pay kapmaya çalışan birine ya da ufak hilelere işaret eder. Çakal uzakta duruyor ve sana yaklaşmıyorsa, bu kişinin sana bir etkisinin olmayacağı söylenir.",
+        "Bir işte emeğinin başkasına mal edildiğini hissediyorsan çakal rüyası bu kırgınlığı yansıtıyor olabilir. Rüya, hakkını nazik ama açık bir şekilde savunmanı hatırlatıyor. Çakalı kovaladıysan ya da uzaklaştırdıysan, sınırlarını koymayı başaracağın şeklinde yorumlanır."
+      ],
+      "variants": [
+        ["Rüyada çakal ulumasını duymak", "Çakal uluması, arkandan konuşulan ama sana dokunmayacak sözlere yorulur."],
+        ["Rüyada çakalın saldırması", "Saldıran çakal, küçük bir hileyle karşılaşacağına işaret sayılır. Belgelerini ve paranı kontrol etmek iyi olur."],
+        ["Rüyada çakal sürüsü görmek", "Çakal sürüsü, dedikodulu bir ortama yorulur. Kendi işine odaklanmak seni korur."],
+        ["Rüyada çakalı kovalamak", "Çakalı kovalamak, fırsatçı birini hayatından uzaklaştıracağını anlatır."]
+      ],
+      "good": "Hafif bir uyarı olarak yorumlanır. Çakal, emeğine sahip çıkmanı ve uyanık kalmanı söyler.",
+      "match": ["çakal", "çakallar"]
+    },
+    "en": {
+      "name": "Jackal",
+      "title": "Dreaming of a jackal",
+      "short": "A jackal in a dream suggests staying alert to an opportunist around you and standing up for your own work.",
+      "meaning": [
+        "In Turkish, calling someone a jackal means they're an opportunist, and dream books read the animal the same way. In older readings a jackal points to someone trying to profit from other people's work, or to small tricks. If the jackal stayed at a distance, this person is said to have no real effect on you.",
+        "If you feel someone has taken credit for your effort, the jackal may reflect that frustration. The dream reminds you to defend what's yours, kindly but clearly. Chasing a jackal off is read as successfully setting your boundaries."
+      ],
+      "variants": [
+        ["Hearing jackals howl", "Talk behind your back that won't harm you."],
+        ["A jackal attacking you", "A small trick heading your way. Double-check papers and money."],
+        ["A pack of jackals", "A gossipy environment. Focusing on your own work protects you."],
+        ["Chasing a jackal away", "You'll get an opportunist out of your life."]
+      ],
+      "good": "A mild warning. The jackal asks you to stay alert and protect your effort.",
+      "match": ["jackal", "jackals", "coyote"]
+    }
+  },
+  {
+    "id": "hyena",
+    "cat": "animals",
+    "related": ["jackal", "wolf", "lion"],
+    "tr": {
+      "name": "Sırtlan",
+      "title": "Rüyada sırtlan görmek",
+      "short": "Rüyada sırtlan görmek çevrendeki alaycı ya da fırsatçı tavırlara dikkat etmene ve kendi değerini korumana yorulur.",
+      "meaning": [
+        "Sırtlan, tabirlerde gülüşe benzeyen sesi ve leş peşinde koşmasıyla bilinir. Eski yorumlarda sırtlan, başkalarının zor anından faydalanmak isteyen birine ya da alaycı sözlere işaret eder. Sırtlan senden uzak duruyor ya da kaçıyorsa, bu tür insanların etkisinden kurtulduğun söylenir.",
+        "Bir ortamda hakkında şaka adı altında kırıcı sözler söyleniyorsa sırtlan rüyası bunu yansıtıyor olabilir. Rüya, bu sözleri içselleştirmemen gerektiğini düşündürüyor. Kendini değerli hissettiğin insanların yanında daha çok vakit geçirmek iyi gelir."
+      ],
+      "variants": [
+        ["Rüyada sırtlan gülüşü duymak", "Sırtlanın gülme sesi, arkandan yapılan alaycı yorumlara yorulur. Ciddiye alınacak bir şey değildir."],
+        ["Rüyada sırtlanın saldırması", "Saldıran sırtlan, zayıf anını kollayan birine karşı dikkatli olman gerektiğini anlatır."],
+        ["Rüyada sırtlan sürüsü görmek", "Sırtlan sürüsü, kalabalık bir grubun baskısına yorulur. Kendi kararını vermek seni korur."],
+        ["Rüyada sırtlanı kovalamak", "Sırtlanı uzaklaştırmak, seni küçümseyen birine sınır koyacağını gösterir."]
+      ],
+      "good": "Hafif bir uyarı olarak yorumlanır. Sırtlan, kendine değer vermeni ve alaycı sözleri dert etmemeni söyler.",
+      "match": ["sırtlan", "sırtlanlar"]
+    },
+    "en": {
+      "name": "Hyena",
+      "title": "Dreaming of a hyena",
+      "short": "A hyena in a dream suggests watching out for mocking or opportunistic behaviour around you and holding on to your worth.",
+      "meaning": [
+        "The hyena is known for its laugh-like call and for scavenging. In older readings it stands for someone who wants to profit from other people's hard times, or for mocking remarks. If the hyena kept its distance or ran off, you're said to be free of that kind of influence.",
+        "If people around you have been making hurtful comments dressed up as jokes, the hyena may reflect that. The dream suggests not taking those words to heart. Spending more time with people who make you feel valued would do you good."
+      ],
+      "variants": [
+        ["Hearing a hyena laugh", "Mocking comments behind your back. Nothing worth taking seriously."],
+        ["A hyena attacking you", "Be careful of someone waiting for a weak moment."],
+        ["A pack of hyenas", "Pressure from a group. Making your own decision protects you."],
+        ["Chasing a hyena away", "You'll set a limit with someone who looks down on you."]
+      ],
+      "good": "A mild warning. The hyena asks you to value yourself and shrug off mockery.",
+      "match": ["hyena", "hyenas"]
+    }
+  },
+  {
+    "id": "boar",
+    "cat": "animals",
+    "related": ["pig", "bear", "rhino"],
+    "tr": {
+      "name": "Yaban domuzu",
+      "title": "Rüyada yaban domuzu görmek",
+      "short": "Rüyada yaban domuzu görmek aceleci bir çıkışa, sert bir rakibe ya da öfkeni dizginleme ihtiyacına yorulur.",
+      "meaning": [
+        "Yaban domuzu, ani hücumlarıyla bilinen sert bir hayvandır. Eski tabirlerde yaban domuzu, düşünmeden hareket eden, sözünü sakınmayan bir rakibe ya da beklenmedik bir tartışmaya işaret eder. Yaban domuzunu atlattıysan ya da uzaklaştırdıysan, bu zorluktan kolayca sıyrılacağın söylenir.",
+        "Yaban domuzu bazen de senin içindeki aceleciliği anlatır. Son günlerde öfkeyle karar veriyor ya da bir konuya kafa kafaya dalıyorsan, rüya biraz durup nefes almanı istiyor olabilir. Ormanda sakin duran bir yaban domuzu ise kendi alanında güçlü olduğunu gösterir."
+      ],
+      "variants": [
+        ["Rüyada yaban domuzunun saldırması", "Saldıran yaban domuzu, ani bir tartışmaya yorulur. Sakin kalırsan çabuk biter."],
+        ["Rüyada yaban domuzu yavrusu görmek", "Yavrular, küçük ama sürekli dikkat isteyen işlere işaret sayılır."],
+        ["Rüyada yaban domuzundan kaçmak", "Kaçmak, gereksiz bir çatışmadan uzak durmayı seçeceğini anlatır."],
+        ["Rüyada yaban domuzu avlamak", "Yaban domuzunu alt etmek, seni zorlayan bir rakibe karşı üstün geleceğine yorulur."]
+      ],
+      "good": "Hafif bir uyarı olarak yorumlanır. Yaban domuzu, acele etmeden ve sakin kalarak kazanacağını söyler.",
+      "match": ["yaban domuzu", "yabani domuz", "domuz sürüsü"]
+    },
+    "en": {
+      "name": "Wild boar",
+      "title": "Dreaming of a wild boar",
+      "short": "A wild boar in a dream points to a hasty outburst, a tough rival or a need to keep your temper in check.",
+      "meaning": [
+        "The wild boar is a rough animal known for sudden charges. In older dream books it points to a rival who acts without thinking and speaks bluntly, or to an unexpected argument. If you dodged the boar or drove it off, you're said to slip out of the trouble easily.",
+        "Sometimes the boar is your own impatience. If you've been making decisions in anger or charging head-first into things, the dream may be asking you to pause and breathe. A boar standing calmly in the forest shows you're strong in your own territory."
+      ],
+      "variants": [
+        ["A boar charging at you", "A sudden argument. Keep calm and it ends quickly."],
+        ["Boar piglets", "Small tasks that keep demanding attention."],
+        ["Running from a boar", "You'll choose to avoid a pointless fight."],
+        ["Hunting a boar", "You'll come out on top against a rival who's been pushing you."]
+      ],
+      "good": "A mild warning. The boar says you'll win by staying calm and not rushing.",
+      "match": ["boar", "wild boar", "boars"]
+    }
+  },
+  {
+    "id": "lynx",
+    "cat": "animals",
+    "related": ["leopard", "cat", "fox", "tiger"],
+    "tr": {
+      "name": "Vaşak",
+      "title": "Rüyada vaşak görmek",
+      "short": "Rüyada vaşak görmek keskin sezgilere, gizli olanı fark etmene ve sessizce elde edilen bir başarıya yorulur.",
+      "meaning": [
+        "Vaşak, kulaklarındaki püskülleri ve keskin gözleriyle tanınan, ormanda nadiren görünen bir yaban kedisidir. Tabirlerde vaşak, başkalarının göremediğini görmeye, bir sırrı çözmeye ya da sezgilerinin doğru çıkmasına işaret eder. Sessizce yürüyen bir vaşak, kimseye duyurmadan sürdürdüğün bir işin başarıyla sonuçlanacağına yorulur.",
+        "Çevrende bir şeylerin söylenmediğini hissediyorsan vaşak bu sezgini destekliyor olabilir. Rüya, acele etmeden gözlemlemeni ve zamanı gelince konuşmanı öneriyor. Vaşakla göz göze geldiysen, kendi içindeki sessiz bilgeliğe güvenmeye başladığın bir dönemdesin."
+      ],
+      "variants": [
+        ["Rüyada vaşağın saldırması", "Saldıran vaşak, gizli tutulan bir konunun aniden ortaya çıkmasına yorulur. Hazırlıklı olursan seni etkilemez."],
+        ["Rüyada vaşak yavrusu görmek", "Vaşak yavrusu, yeni fark ettiğin bir yeteneğe işaret sayılır."],
+        ["Rüyada karda vaşak görmek", "Karda yürüyen vaşak, zor bir dönemde bile soğukkanlı kalacağını anlatır."],
+        ["Rüyada vaşak sevmek", "Vaşağı okşamak, ulaşılması zor birinin güvenini kazanacağına yorulur."]
+      ],
+      "good": "İyiye yorulur. Vaşak sezgi ve sessiz başarı demektir.",
+      "match": ["vaşak", "vaşaklar", "karakulak"]
+    },
+    "en": {
+      "name": "Lynx",
+      "title": "Dreaming of a lynx",
+      "short": "A lynx in a dream points to sharp intuition, noticing what's hidden and quiet success.",
+      "meaning": [
+        "The lynx is a rarely seen wild cat known for its tufted ears and piercing eyes. In dream books it stands for seeing what others miss, solving a secret or a hunch proving right. A lynx moving silently is read as something you've worked on quietly ending in success.",
+        "If you sense something is being left unsaid around you, the lynx may back up that feeling. The dream suggests watching without rushing and speaking when the time is right. Meeting the lynx's gaze means you're starting to trust your own quiet wisdom."
+      ],
+      "variants": [
+        ["A lynx attacking you", "Something kept secret suddenly comes out. If you're prepared, it won't shake you."],
+        ["A lynx kitten", "A talent you've only just noticed."],
+        ["A lynx in the snow", "Staying cool-headed even in a hard period."],
+        ["Petting a lynx", "Winning the trust of someone hard to reach."]
+      ],
+      "good": "A good sign. The lynx means intuition and quiet success.",
+      "match": ["lynx", "bobcat", "caracal"]
+    }
+  },
+  {
+    "id": "kangaroo",
+    "cat": "animals",
+    "related": ["koala", "rabbit", "deer"],
+    "tr": {
+      "name": "Kanguru",
+      "title": "Rüyada kanguru görmek",
+      "short": "Rüyada kanguru görmek büyük bir ileri atılıma, anne şefkatine ve sevdiklerini koruma isteğine yorulur.",
+      "meaning": [
+        "Kanguru, güçlü bacaklarıyla tek sıçrayışta uzun mesafe alan bir hayvandır. Tabirlerde kanguru görmek, işlerinde ani ve büyük bir ilerleme kaydedeceğine işaret eder. Yavrusunu kesesinde taşıyan bir kanguru ise anneliği, sevdiklerini yanında taşımayı ve aile içindeki sıcak bağı anlatır.",
+        "Bir konuda küçük adımlar yerine cesur bir sıçrayış yapmayı düşünüyorsan kanguru buna yeşil ışık gibi okunabilir. Kendini birine karşı çok koruyucu hissettiğin bir dönemde de bu rüya görülebilir. Kanguru seninle boks yapmaya kalktıysa, şakayla karışık bir rekabete hazırlıklı ol."
+      ],
+      "variants": [
+        ["Rüyada yavrusunu taşıyan kanguru görmek", "Kesesinde yavru taşıyan kanguru, aileye gelecek bir sevince ya da birini koruma isteğine yorulur."],
+        ["Rüyada zıplayan kanguru görmek", "Zıplayan kanguru, işlerinde hızlı ve büyük bir adım atacağına işaret sayılır."],
+        ["Rüyada kanguru ile boks yapmak", "Kanguruyla boks yapmak, eğlenceli ama ciddiye alınacak bir rekabete yorulur."],
+        ["Rüyada yavru kanguru görmek", "Yavru kanguru, güvende hissettiğin bir ortama ve tatlı bir bağımlılığa işaret sayılır."]
+      ],
+      "good": "İyiye yorulur. Kanguru ilerleme ve koruyucu sevgi demektir.",
+      "match": ["kanguru", "kangurular"]
+    },
+    "en": {
+      "name": "Kangaroo",
+      "title": "Dreaming of a kangaroo",
+      "short": "A kangaroo in a dream points to a big leap forward, motherly care and wanting to protect the people you love.",
+      "meaning": [
+        "With its powerful legs, the kangaroo covers huge distances in a single bound. Dream books read it as sudden, significant progress in your plans. A kangaroo carrying a joey in its pouch stands for motherhood, keeping loved ones close and warm family bonds.",
+        "If you're thinking about a bold leap instead of small steps, the kangaroo reads like a green light. The dream can also come when you feel very protective of someone. If the kangaroo wanted to box with you, get ready for a playful but real bit of competition."
+      ],
+      "variants": [
+        ["A kangaroo carrying a joey", "Joy coming to the family, or a wish to protect someone."],
+        ["A hopping kangaroo", "A quick, big step forward in your plans."],
+        ["Boxing with a kangaroo", "A fun rivalry that's still worth taking seriously."],
+        ["A baby kangaroo", "Feeling safe and sweetly dependent on someone."]
+      ],
+      "good": "A good sign. Kangaroos mean progress and protective love.",
+      "match": ["kangaroo", "kangaroos", "joey"]
+    }
+  }
+]

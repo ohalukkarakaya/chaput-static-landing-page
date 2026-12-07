@@ -1,0 +1,1605 @@
+[
+  {
+    "id": "tornado",
+    "cat": "nature",
+    "related": [
+      "wind",
+      "storm",
+      "sandstorm",
+      "dark-clouds"
+    ],
+    "tr": {
+      "name": "Hortum",
+      "title": "Rüyada hortum görmek",
+      "short": "Rüyada hortum görmek hızla gelişen bir durumun, dağınık hissettiren bir dönemin ve sonrasında gelecek yeni düzenin işareti olarak yorumlanır.",
+      "meaning": [
+        "Hortum, eski tabirlerde kısa sürede her şeyi yerinden oynatan olaylara yorulur. Uzakta dönen bir hortum, çevrende yaşanan bir karışıklığın sana gelmeden dağılacağı şeklinde okunur. Hortumun geçip gittiğini ve ortalığın yeniden toplandığını görmek, ani bir değişikliğin sonunda işlerin daha derli toplu hâle geleceğini anlatır.",
+        "Aynı anda birçok şeyi yetiştirmeye çalışıyorsan, kafan bir o yana bir bu yana savruluyorsa hortum bu hissin resmidir. Bir liste yapmak ve her güne yalnızca birkaç işi koymak o dönen havayı yavaşlatır. Rüyada saklanacak yer bulduysan, zor anlarda neye tutunacağını bildiğini gösterir."
+      ],
+      "variants": [
+        [
+          "Rüyada hortumdan kaçmak",
+          "Hortumdan kaçıp kurtulmak, karmaşık bir durumu soğukkanlılıkla atlatacağına yorulur."
+        ],
+        [
+          "Rüyada hortumun evi alması",
+          "Hortumun eve dokunması, evde bir düzen değişikliğine işaret eder. Taşınma, yeni biri ya da yenilenme olabilir."
+        ],
+        [
+          "Rüyada denizde hortum görmek",
+          "Deniz üstünde yükselen hortum, duygularının yoğunlaştığı ama sana zarar vermeyeceği bir zamana yorulur."
+        ],
+        [
+          "Rüyada birden fazla hortum görmek",
+          "Birkaç hortum, aynı anda gelen birkaç küçük gelişmeyi anlatır. Sırayla ele alınca hepsi çözülür."
+        ]
+      ],
+      "good": "Karışık bir rüya. Hortum geçip gittiyse yorum iyiye döner.",
+      "match": [
+        "hortum",
+        "kasırga",
+        "tornado",
+        "girdap"
+      ]
+    },
+    "en": {
+      "name": "Tornado",
+      "title": "Dreaming of a tornado",
+      "short": "A tornado in a dream points to things changing fast, a scattered feeling and a new order that settles in afterwards.",
+      "meaning": [
+        "Dream lore reads a tornado as events that shake everything loose in a short time. A twister spinning far away suggests chaos around you will break up before it reaches you. Watching it pass and things being put back together says a sudden change will leave life tidier than before.",
+        "If you are trying to keep too many plates spinning and your mind keeps getting pulled in different directions, the tornado is a picture of that. Writing a list and giving each day only a few tasks slows the whirl. If you found a place to hide in the dream, you know what to hold on to when things get rough."
+      ],
+      "variants": [
+        [
+          "Escaping a tornado",
+          "Getting away is read as handling a messy situation with a cool head."
+        ],
+        [
+          "A tornado hitting your house",
+          "A twister touching your home points to a change in how home life is arranged: a move, a new person or a refresh."
+        ],
+        [
+          "A waterspout over the sea",
+          "A tornado over water hints at strong feelings that will not harm you."
+        ],
+        [
+          "Several tornadoes",
+          "More than one twister stands for a few small things happening at once, all solvable one by one."
+        ]
+      ],
+      "good": "Mixed. If the tornado passed you by, the reading turns positive.",
+      "match": [
+        "tornado",
+        "tornadoes",
+        "twister",
+        "whirlwind",
+        "cyclone"
+      ]
+    }
+  },
+  {
+    "id": "fog",
+    "cat": "nature",
+    "related": [
+      "clouds",
+      "darkness",
+      "smoke",
+      "path"
+    ],
+    "tr": {
+      "name": "Sis",
+      "title": "Rüyada sis görmek",
+      "short": "Rüyada sis görmek henüz netleşmemiş bir konunun, bekleme döneminin ve yakında açılacak bir yolun işareti olarak yorumlanır.",
+      "meaning": [
+        "Sis eski tabirlerde belirsizlikle bir tutulur, ama sis kalıcı değildir; güneş çıkınca dağılır. Bu yüzden sisli bir rüya, kısa süren bir kararsızlığa ve ardından gelecek açıklığa yorulur. Sisin içinden bir ışık ya da tanıdık bir yüz çıktıysa, yol gösterecek birinin yakında belireceği söylenir.",
+        "Bir konuda nereye gittiğini tam göremiyorsan, iş, okul ya da bir ilişki olabilir, sis bu hissi çok iyi anlatır. Her şeyi bir anda çözmek zorunda değilsin; sisli havada da yavaş yavaş yürünür. Önündeki birkaç adımı görebiliyorsan bu şimdilik yeterli."
+      ],
+      "variants": [
+        [
+          "Rüyada siste kaybolmak",
+          "Siste yolunu bulamamak, seçenekler arasında kaldığını anlatır. Acele etmezsen doğru yön kendini gösterir."
+        ],
+        [
+          "Rüyada sisin dağılması",
+          "Sisin açıldığını görmek, kafanı kurcalayan bir konunun netleşeceğine yorulur."
+        ],
+        [
+          "Rüyada denizde sis görmek",
+          "Deniz üstündeki sis, duygularının biraz karıştığı ama sakinleşeceği bir döneme işaret sayılır."
+        ],
+        [
+          "Rüyada siste araba kullanmak",
+          "Siste dikkatle ilerlemek, belirsiz bir durumda temkinli davrandığını ve doğru yaptığını anlatır."
+        ]
+      ],
+      "good": "Karışık ama geçici. Sis dağıldığında yorum iyiye döner.",
+      "match": [
+        "sis",
+        "sisli",
+        "siste",
+        "pus",
+        "duman gibi sis"
+      ]
+    },
+    "en": {
+      "name": "Fog",
+      "title": "Dreaming of fog",
+      "short": "Fog in a dream points to something not yet clear, a spell of waiting and a path that will open up soon.",
+      "meaning": [
+        "Dream books link fog to uncertainty, but fog never stays: it burns off when the sun comes out. A foggy dream is therefore read as short-lived indecision followed by clarity. If a light or a familiar face came out of the mist, someone who can guide you is said to appear soon.",
+        "If you cannot quite see where something is heading, work, school or a relationship, fog captures that feeling well. You do not have to solve it all at once; people walk through fog slowly. Seeing the next few steps in front of you is enough for now."
+      ],
+      "variants": [
+        [
+          "Getting lost in fog",
+          "Losing your way shows you are torn between options. Without rushing, the right direction will show itself."
+        ],
+        [
+          "Fog lifting",
+          "Watching fog clear is read as a nagging issue becoming plain."
+        ],
+        [
+          "Fog over the sea",
+          "Mist on the water points to slightly muddled feelings that will settle."
+        ],
+        [
+          "Driving in fog",
+          "Driving carefully through fog means you are handling uncertainty sensibly."
+        ]
+      ],
+      "good": "Mixed but temporary. When the fog lifts, the reading turns good.",
+      "match": [
+        "fog",
+        "foggy",
+        "mist",
+        "misty",
+        "haze"
+      ]
+    }
+  },
+  {
+    "id": "rainbow",
+    "cat": "nature",
+    "related": [
+      "rain",
+      "sun",
+      "sky",
+      "waterfall"
+    ],
+    "tr": {
+      "name": "Gökkuşağı",
+      "title": "Rüyada gökkuşağı görmek",
+      "short": "Rüyada gökkuşağı görmek umudun, bir sıkıntının bitmesinin ve sevindirici bir haberin işareti olarak yorumlanır.",
+      "meaning": [
+        "Gökkuşağı, rüya tabirlerinde en sevilen sembollerden biridir. Yağmurdan sonra çıktığı için zor bir dönemin bitip güzel günlerin başlayacağına yorulur. Renkleri canlı ve net bir gökkuşağı, dileklerin kabul olacağı, evde ve işte neşenin artacağı şeklinde yorumlanır.",
+        "Bir süredir yorgun ya da hevesiz hissettiysen gökkuşağı, o hâlin yavaş yavaş geride kaldığını anlatıyor olabilir. Önümüzdeki günlerde küçük şeylerden keyif almaya daha açık olursun. Sevdiğin biriyle bir plan yapmak ya da uzun süredir ertelediğin bir şeye başlamak için güzel bir zaman."
+      ],
+      "variants": [
+        [
+          "Rüyada çift gökkuşağı görmek",
+          "İki gökkuşağını birden görmek, sevincin ikiye katlanacağına, iki ayrı güzel habere yorulur."
+        ],
+        [
+          "Rüyada gece gökkuşağı görmek",
+          "Gece beliren gökkuşağı, hiç beklemediğin bir yerden gelecek bir müjdeye işaret sayılır."
+        ],
+        [
+          "Rüyada gökkuşağının altından geçmek",
+          "Gökkuşağının altından geçmek, hayatında yeni ve neşeli bir sayfa açmana yorulur."
+        ],
+        [
+          "Rüyada soluk gökkuşağı görmek",
+          "Rengi soluk bir gökkuşağı, iyi bir şeyin yolda olduğunu ama biraz sabır gerektiğini anlatır."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Umut ve sevinç anlatır.",
+      "match": [
+        "gökkuşağı",
+        "gökkuşağını",
+        "alkım",
+        "ebem kuşağı"
+      ]
+    },
+    "en": {
+      "name": "Rainbow",
+      "title": "Dreaming of a rainbow",
+      "short": "A rainbow in a dream is read as hope, the end of a hard time and happy news on its way.",
+      "meaning": [
+        "The rainbow is one of the best-loved dream symbols. Because it shows up after rain, it is tied to a tough period ending and good days beginning. A rainbow with bright, sharp colours is read as wishes coming true and more joy at home and at work.",
+        "If you have felt tired or flat for a while, the rainbow may say that mood is slowly fading. You may find yourself enjoying small things more in the coming days. It is a nice time to make plans with someone you love or start something you have kept postponing."
+      ],
+      "variants": [
+        [
+          "A double rainbow",
+          "Two rainbows at once are linked to doubled happiness or two separate pieces of good news."
+        ],
+        [
+          "A rainbow at night",
+          "A rainbow in the dark points to good news from a direction you never expected."
+        ],
+        [
+          "Walking under a rainbow",
+          "Passing beneath it is read as opening a new, cheerful chapter."
+        ],
+        [
+          "A faint rainbow",
+          "A pale rainbow says something good is on its way but needs a little patience."
+        ]
+      ],
+      "good": "A very good sign. It speaks of hope and joy.",
+      "match": [
+        "rainbow",
+        "rainbows",
+        "double rainbow"
+      ]
+    }
+  },
+  {
+    "id": "sun",
+    "cat": "nature",
+    "related": [
+      "sunrise",
+      "sunset",
+      "light",
+      "summer",
+      "eclipse"
+    ],
+    "tr": {
+      "name": "Güneş",
+      "title": "Rüyada güneş görmek",
+      "short": "Rüyada güneş görmek başarının, aydınlık günlerin, sağlık ve neşenin işareti olarak yorumlanır.",
+      "meaning": [
+        "Güneş, eski rüya tabirlerinde en uğurlu göksel sembollerden biri sayılır. Parlak ve ılık bir güneş; işlerin açılmasına, itibar kazanmaya ve evde neşeye yorulur. Güneşin yüzüne vurduğunu hissetmek, emeğinin görüleceği ve takdir edileceği şeklinde yorumlanır.",
+        "Bir süredir gölgede kaldığını hissediyorsan güneş rüyası, kendini göstermeye hazır olduğunu anlatabilir. Bir fikrini paylaşmak, bir işe başvurmak ya da sevdiklerine daha açık olmak için uygun bir zaman olabilir. Güneşin sıcaklığı hoşuna gittiyse enerjin de yerine geliyor demektir."
+      ],
+      "variants": [
+        [
+          "Rüyada parlak güneş görmek",
+          "Göz alıcı bir güneş, başarıya ve sevindirici bir habere yorulur."
+        ],
+        [
+          "Rüyada güneşin batması",
+          "Güneşin batışı, bir işin huzurla tamamlanmasına işaret sayılır."
+        ],
+        [
+          "Rüyada iki güneş görmek",
+          "Gökyüzünde iki güneş görmek, iki ayrı kaynaktan gelecek desteğe ya da çifte sevince yorulur."
+        ],
+        [
+          "Rüyada güneşin evine girmesi",
+          "Güneş ışığının içeri dolması, eve bereket ve huzur girmesi olarak yorumlanır."
+        ],
+        [
+          "Rüyada bulutların arkasından güneş çıkması",
+          "Güneşin bulutları yarması, bir sıkıntının bitip işlerin yeniden açılmasına işaret eder."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Güneş başarı ve aydınlık anlatır.",
+      "match": [
+        "güneş",
+        "güneşi",
+        "güneşli",
+        "güneş ışığı"
+      ]
+    },
+    "en": {
+      "name": "Sun",
+      "title": "Dreaming of the sun",
+      "short": "Dreaming of the sun is read as success, bright days ahead, good health and a cheerful home.",
+      "meaning": [
+        "In traditional dream readings the sun is one of the luckiest things in the sky. A bright, warm sun is tied to work opening up, earning respect and a happy household. Feeling sunlight on your face is read as your effort being noticed and appreciated.",
+        "If you have felt overlooked for a while, a sun dream may say you are ready to step forward. It could be a good time to share an idea, apply for something or be more open with people you love. If you enjoyed the warmth, your energy is coming back."
+      ],
+      "variants": [
+        [
+          "A blazing bright sun",
+          "A dazzling sun is linked to success and happy news."
+        ],
+        [
+          "The sun going down",
+          "Watching it set suggests something wrapping up peacefully."
+        ],
+        [
+          "Two suns in the sky",
+          "Two suns point to support from two directions or double the joy."
+        ],
+        [
+          "Sunlight filling your home",
+          "Light pouring indoors is read as plenty and peace entering the house."
+        ],
+        [
+          "The sun breaking through clouds",
+          "Sun bursting out of cloud means a worry ends and things open up again."
+        ]
+      ],
+      "good": "A very good sign. The sun speaks of success and brightness.",
+      "match": [
+        "sun",
+        "sunny",
+        "sunshine",
+        "sunlight"
+      ]
+    }
+  },
+  {
+    "id": "sunrise",
+    "cat": "nature",
+    "related": [
+      "sun",
+      "sunset",
+      "light",
+      "horizon",
+      "sky"
+    ],
+    "tr": {
+      "name": "Gün doğumu",
+      "title": "Rüyada güneşin doğuşunu görmek",
+      "short": "Rüyada güneşin doğuşunu görmek yeni bir başlangıcın, umudun ve uzun bir bekleyişin sona ermesinin işareti olarak yorumlanır.",
+      "meaning": [
+        "Güneşin ufuktan yükselişi eski tabirlerde yeni bir dönemin açılışı sayılır. Geceyi bitirip günü başlattığı için bir sıkıntının sona ermesine ve taze bir fırsatın gelişine yorulur. Gün doğumunu birileriyle birlikte izlemek, o insanlarla güzel bir işe başlayacağın şeklinde yorumlanır.",
+        "Bir şeyi bitirip yenisine hazırlanıyorsan, mezuniyet, taşınma ya da yeni bir alışkanlık, gün doğumu tam o eşiği anlatır. İçinde tatlı bir heyecan varsa ona güvenebilirsin. Sabahları biraz erken kalkıp güne sakin başlamak bu hissi gerçek hayatta da besler."
+      ],
+      "variants": [
+        [
+          "Rüyada denizden güneş doğduğunu görmek",
+          "Denizin üstünden doğan güneş, bereketli ve ferah bir başlangıca yorulur."
+        ],
+        [
+          "Rüyada dağın ardından güneş doğması",
+          "Dağın arkasından yükselen güneş, zorlu bir işi bitirip ödülünü alacağına işaret sayılır."
+        ],
+        [
+          "Rüyada gün doğumunu biriyle izlemek",
+          "Gün doğumunu sevdiğin biriyle izlemek, o ilişkide yeni ve sıcak bir dönemin başlamasına yorulur."
+        ],
+        [
+          "Rüyada batıdan güneş doğması",
+          "Güneşin ters yönden doğması, alışılmışın dışında bir gelişmeye ve şaşırtıcı bir habere yorulur."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Yeni başlangıç ve umut anlatır.",
+      "match": [
+        "gün doğumu",
+        "güneş doğuyordu",
+        "güneşin doğuşu",
+        "şafak",
+        "tan vakti",
+        "gün ağarması"
+      ]
+    },
+    "en": {
+      "name": "Sunrise",
+      "title": "Dreaming of a sunrise",
+      "short": "A sunrise in a dream is read as a fresh start, renewed hope and a long wait finally coming to an end.",
+      "meaning": [
+        "The sun climbing over the horizon is seen in dream lore as a new chapter opening. Because it ends the night, it is tied to a worry ending and a fresh chance arriving. Watching it with other people is read as starting something good together with them.",
+        "If you are finishing one thing and getting ready for the next, graduation, a move or a new habit, the sunrise captures that threshold. If you feel a sweet kind of excitement, you can trust it. Getting up a little earlier and starting the day slowly feeds the same feeling while awake."
+      ],
+      "variants": [
+        [
+          "Sunrise over the sea",
+          "The sun rising from the water is linked to a generous, light-hearted start."
+        ],
+        [
+          "Sunrise behind mountains",
+          "The sun coming up behind peaks suggests finishing something hard and getting the reward."
+        ],
+        [
+          "Watching the sunrise with someone",
+          "Sharing a sunrise points to a warm new phase in that relationship."
+        ],
+        [
+          "The sun rising in the west",
+          "A sunrise from the wrong side is read as something unusual and surprising."
+        ]
+      ],
+      "good": "A very good sign. It speaks of new beginnings and hope.",
+      "match": [
+        "sunrise",
+        "dawn",
+        "daybreak",
+        "sun rising",
+        "first light"
+      ]
+    }
+  },
+  {
+    "id": "sunset",
+    "cat": "nature",
+    "related": [
+      "sun",
+      "sunrise",
+      "horizon",
+      "night"
+    ],
+    "tr": {
+      "name": "Gün batımı",
+      "title": "Rüyada gün batımı görmek",
+      "short": "Rüyada gün batımı görmek bir dönemin huzurla tamamlanmasının, dinlenmenin ve tatlı bir vedanın işareti olarak yorumlanır.",
+      "meaning": [
+        "Gün batımı eski tabirlerde bir işin sonuna gelmeyi anlatır. Kızıl ve turuncu renklerle batan bir güneş, emeklerin karşılığını alıp rahatlamaya, sakin bir akşam gibi huzurlu bir döneme yorulur. Gün batımını izlerken mutlu hissetmek, geride bıraktığın şeyle barışık olduğunun işareti sayılır.",
+        "Hayatında bir şey bitiyorsa, bir okul yılı, bir iş ya da bir alışkanlık, gün batımı o bitişin hüzünlü ama güzel tarafını gösterir. Biraz duygusal hissetmen çok normal. Bir şeyi kapatmak yenisine yer açar; sabah yine gelir."
+      ],
+      "variants": [
+        [
+          "Rüyada denizde gün batımı görmek",
+          "Denize batan güneş, gönlünü ferahlatan sakin bir döneme yorulur."
+        ],
+        [
+          "Rüyada gün batımını biriyle izlemek",
+          "Gün batımını biriyle paylaşmak, o kişiyle aranızdaki bağın derinleşeceğine işaret sayılır."
+        ],
+        [
+          "Rüyada kıpkırmızı gün batımı görmek",
+          "Kızıl bir gökyüzü, yoğun duygular ve unutulmayacak bir akşam anlatır."
+        ],
+        [
+          "Rüyada güneşin batmaması",
+          "Güneşin bir türlü batmaması, bitmesini istemediğin güzel bir dönemin uzayacağına yorulur."
+        ]
+      ],
+      "good": "Genelde iyiye yorulur. Huzurlu bir bitişi ve dinlenmeyi anlatır.",
+      "match": [
+        "gün batımı",
+        "güneş batıyordu",
+        "güneşin batışı",
+        "akşam güneşi",
+        "alacakaranlık"
+      ]
+    },
+    "en": {
+      "name": "Sunset",
+      "title": "Dreaming of a sunset",
+      "short": "A sunset in a dream is read as something ending peacefully, a time to rest and a gentle goodbye.",
+      "meaning": [
+        "In older dream books a sunset stands for reaching the end of a task. A sun going down in reds and oranges is tied to collecting your reward and relaxing, a peaceful stretch like a quiet evening. Feeling happy while you watch it means you are at peace with what you are leaving behind.",
+        "If something in your life is ending, a school year, a job or a habit, the sunset shows the bittersweet side of that. Feeling a little emotional is completely normal. Closing one thing makes space for the next, and morning comes again."
+      ],
+      "variants": [
+        [
+          "Sunset over the sea",
+          "The sun sinking into the water is linked to a calm, easy stretch."
+        ],
+        [
+          "Watching a sunset with someone",
+          "Sharing it suggests a bond with that person growing deeper."
+        ],
+        [
+          "A deep red sunset",
+          "A blazing red sky points to strong feelings and an evening you will remember."
+        ],
+        [
+          "The sun refusing to set",
+          "A sun that never goes down suggests a good time you do not want to end will last longer."
+        ]
+      ],
+      "good": "Usually positive. It describes a peaceful ending and rest.",
+      "match": [
+        "sunset",
+        "sundown",
+        "dusk",
+        "setting sun",
+        "twilight"
+      ]
+    }
+  },
+  {
+    "id": "moon",
+    "cat": "nature",
+    "related": [
+      "full-moon",
+      "crescent-moon",
+      "night",
+      "stars",
+      "blood-moon"
+    ],
+    "tr": {
+      "name": "Ay",
+      "title": "Rüyada ay görmek",
+      "short": "Rüyada ay görmek sezgilerin güçlenmesinin, gönül huzurunun ve karanlıkta yolunu bulmanın işareti olarak yorumlanır.",
+      "meaning": [
+        "Ay, eski tabirlerde gecenin yol göstericisi sayılır. Parlak ve berrak bir ay; itibara, sevilen bir kişinin yakınlığına ve gönül huzuruna yorulur. Ayın ışığının üstüne düştüğünü görmek, çevrende sevilip sayılacağın ve güzel bir haberle karşılaşacağın şeklinde yorumlanır.",
+        "Ay rüyası çoğu zaman sezgilerinle ilgili bir dönemde gelir. İçinden geçen bir hissin doğru olduğunu düşünüyorsan ona biraz daha güvenebilirsin. Gece uzun düşündüğün, uykunun kaçtığı günlerdeysen ay, karanlığın tamamen karanlık olmadığını hatırlatır gibi. Yanında ışık tutan insanları fark etmeye çalış."
+      ],
+      "variants": [
+        [
+          "Rüyada ayı çok büyük görmek",
+          "Kocaman bir ay, büyük bir dileğin ya da önemli bir haberin yakın olduğuna yorulur."
+        ],
+        [
+          "Rüyada aya dokunmak",
+          "Aya uzanıp dokunmak, uzak görünen bir hedefe ulaşacağına işaret sayılır."
+        ],
+        [
+          "Rüyada iki ay görmek",
+          "Gökte iki ay görmek, iki ayrı sevince ya da iki yakın dostun desteğine yorulur."
+        ],
+        [
+          "Rüyada ayın kaybolması",
+          "Ayın bulutların arkasına girip kaybolması, kısa bir duraklamaya işaret eder. Yeniden çıkarsa iş de yeniden açılır."
+        ]
+      ],
+      "good": "Çoğunlukla iyiye yorulur. Berrak bir ay huzur ve itibar anlatır.",
+      "match": [
+        "ay",
+        "ayı",
+        "aya",
+        "ayda",
+        "mehtap",
+        "ay ışığı"
+      ]
+    },
+    "en": {
+      "name": "Moon",
+      "title": "Dreaming of the moon",
+      "short": "Dreaming of the moon is read as sharper intuition, peace of heart and finding your way when things feel dark.",
+      "meaning": [
+        "In dream lore the moon is the guide of the night. A bright, clear moon is tied to respect, closeness with someone you love and a settled heart. Moonlight falling on you is read as being well liked by the people around you and running into good news.",
+        "A moon dream often comes when your intuition is busy. If a gut feeling keeps telling you something, you can trust it a little more. If you have had long nights of overthinking, the moon shows that darkness is never completely dark. Notice who around you is holding up a light."
+      ],
+      "variants": [
+        [
+          "A huge moon",
+          "A giant moon suggests a big wish or important news is close."
+        ],
+        [
+          "Touching the moon",
+          "Reaching up to touch it is read as getting to a goal that looked out of reach."
+        ],
+        [
+          "Two moons",
+          "Two moons point to two separate joys or the support of two close friends."
+        ],
+        [
+          "The moon disappearing",
+          "The moon slipping behind clouds means a short pause. When it comes back, so does momentum."
+        ]
+      ],
+      "good": "Mostly a good sign. A clear moon speaks of peace and respect.",
+      "match": [
+        "moon",
+        "moonlight",
+        "the moon",
+        "moonlit"
+      ]
+    }
+  },
+  {
+    "id": "full-moon",
+    "cat": "nature",
+    "related": [
+      "moon",
+      "crescent-moon",
+      "night",
+      "blood-moon"
+    ],
+    "tr": {
+      "name": "Dolunay",
+      "title": "Rüyada dolunay görmek",
+      "short": "Rüyada dolunay görmek tamamlanmanın, bir işin olgunlaşmasının ve dileklerin gerçekleşmesinin işareti olarak yorumlanır.",
+      "meaning": [
+        "Dolunay, ayın en parlak ve tam hâli olduğu için eski tabirlerde bir şeyin eksiksiz tamamlanmasına yorulur. Uzun süredir uğraştığın bir işin meyvesini vermesi, bir dileğin kabul olması ya da evde bir mutluluk haberi dolunayla anlatılır. Gecenin ortasında aydınlık bir dolunay, gönlüne doğacak bir ferahlık olarak da okunur.",
+        "Bir konuda sona yaklaştıysan, bir projeyi, bir dönemi ya da bir kararı tamamlamak üzereysen dolunay o olgunluğu gösterir. Duyguların biraz yoğun olabilir, bu da doğal. Kendine yaptıklarını takdir etmek için bir an ayır; çoğu zaman ne kadar yol aldığını fark etmeden geçeriz."
+      ],
+      "variants": [
+        [
+          "Rüyada kırmızı dolunay görmek",
+          "Kızıl renkli dolunay, güçlü duyguların ve heyecanlı bir gelişmenin habercisi sayılır."
+        ],
+        [
+          "Rüyada denizin üstünde dolunay görmek",
+          "Denize yansıyan dolunay, huzurlu ve sıcak bir akşama, sevdiklerinle güzel bir buluşmaya yorulur."
+        ],
+        [
+          "Rüyada dolunayı izlemek",
+          "Dolunayı sakin sakin izlemek, kendinle barışık olduğun bir döneme işaret eder."
+        ],
+        [
+          "Rüyada dolunayın düşmesi",
+          "Ayın yere inmesi, gökteki bir dileğin elle tutulur bir şeye dönüşmesi olarak yorumlanır."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Tamamlanma ve dileklerin kabulü anlatır.",
+      "match": [
+        "dolunay",
+        "dolunayı",
+        "ay dolunaydı",
+        "tam ay"
+      ]
+    },
+    "en": {
+      "name": "Full moon",
+      "title": "Dreaming of a full moon",
+      "short": "A full moon in a dream is read as completion, something ripening and a wish coming true.",
+      "meaning": [
+        "Since the full moon is the moon at its brightest and most whole, dream lore ties it to something being finished properly. A project you have worked on bearing fruit, a wish granted or happy news at home are all linked to it. A bright full moon in the middle of the night is also read as relief arriving.",
+        "If you are close to finishing something, a project, a phase or a decision, the full moon reflects that ripeness. Your feelings may run a bit high, which is natural. Take a moment to give yourself credit, since we often rush past how far we have come."
+      ],
+      "variants": [
+        [
+          "A red full moon",
+          "A reddish full moon points to strong feelings and an exciting development."
+        ],
+        [
+          "A full moon over the sea",
+          "Its reflection on the water is linked to a warm evening and a lovely get-together with people you care about."
+        ],
+        [
+          "Gazing at the full moon",
+          "Calmly watching it suggests a time of being at peace with yourself."
+        ],
+        [
+          "The full moon coming down",
+          "The moon dropping to earth is read as a far-off wish turning into something real."
+        ]
+      ],
+      "good": "A very good sign. It speaks of completion and wishes granted.",
+      "match": [
+        "full moon",
+        "full-moon",
+        "bright moon"
+      ]
+    }
+  },
+  {
+    "id": "crescent-moon",
+    "cat": "nature",
+    "related": [
+      "moon",
+      "full-moon",
+      "stars",
+      "night"
+    ],
+    "tr": {
+      "name": "Hilal",
+      "title": "Rüyada hilal görmek",
+      "short": "Rüyada hilal görmek yeni bir başlangıcın, büyüyen bir umudun ve adım adım gelecek güzel şeylerin işareti olarak yorumlanır.",
+      "meaning": [
+        "İnce bir hilal, ayın büyümeye başladığı ilk hâlidir. Eski tabirlerde bu yüzden yeni açılan bir sayfaya, küçük başlayıp zamanla büyüyecek bir kısmete yorulur. Hilali yanında bir yıldızla görmek, beklediğin bir haberin müjdesi sayılır.",
+        "Bir şeye yeni başladıysan ya da başlamayı düşünüyorsan hilal, ilk adımın küçük olmasında sorun olmadığını anlatır. Her şeyin hemen tamamlanmasını beklemek seni yorar. Her hafta biraz ilerlemek yeterli. Rüyadaki sakinlik, bu süreci keyifle götürebileceğini gösterir."
+      ],
+      "variants": [
+        [
+          "Rüyada hilal ve yıldız görmek",
+          "Hilalin yanında parlayan yıldız, bir dileğin kabul olacağına ve sevindirici bir habere yorulur."
+        ],
+        [
+          "Rüyada hilalin dolunaya dönüşmesi",
+          "Hilalin büyüyüp dolunay olması, küçük başlayan bir işin büyük bir başarıya dönüşmesine işaret sayılır."
+        ],
+        [
+          "Rüyada ince bir ay görmek",
+          "Çok ince bir hilal, henüz başında olduğun bir umudu anlatır. Sabırla büyür."
+        ],
+        [
+          "Rüyada hilali gündüz görmek",
+          "Gündüz beliren hilal, beklemediğin bir anda gelecek bir fırsata yorulur."
+        ]
+      ],
+      "good": "İyiye yorulur. Yeni başlangıç ve büyüyen umut anlatır.",
+      "match": [
+        "hilal",
+        "yeni ay",
+        "hilali",
+        "ince ay",
+        "yarım ay"
+      ]
+    },
+    "en": {
+      "name": "Crescent moon",
+      "title": "Dreaming of a crescent moon",
+      "short": "A crescent moon in a dream is read as a new start, growing hope and good things arriving step by step.",
+      "meaning": [
+        "A thin crescent is the moon just beginning to grow. Old dream books therefore tie it to a fresh page and to luck that starts small and gets bigger over time. Seeing a star beside the crescent is read as good news you have been waiting for.",
+        "If you have just started something, or are thinking of it, the crescent says a small first step is fine. Expecting everything to come together at once only wears you out. A little progress each week is enough, and the calm in the dream suggests you can enjoy the process."
+      ],
+      "variants": [
+        [
+          "A crescent moon and a star",
+          "A star shining next to the crescent is linked to a wish being granted and happy news."
+        ],
+        [
+          "A crescent growing into a full moon",
+          "Watching it fill out is read as a small beginning turning into real success."
+        ],
+        [
+          "A very thin moon",
+          "A sliver of a moon stands for a hope that is still young and will grow with patience."
+        ],
+        [
+          "A crescent moon in daylight",
+          "Spotting it during the day suggests a chance arriving at an unexpected moment."
+        ]
+      ],
+      "good": "A good sign. It speaks of new beginnings and growing hope.",
+      "match": [
+        "crescent moon",
+        "crescent",
+        "new moon",
+        "half moon"
+      ]
+    }
+  },
+  {
+    "id": "stars",
+    "cat": "nature",
+    "related": [
+      "shooting-star",
+      "moon",
+      "night",
+      "galaxy",
+      "sky"
+    ],
+    "tr": {
+      "name": "Yıldız",
+      "title": "Rüyada yıldız görmek",
+      "short": "Rüyada yıldız görmek dileklerin, umudun, yol gösteren insanların ve parlayacak bir dönemin işareti olarak yorumlanır.",
+      "meaning": [
+        "Yıldızlar, eski tabirlerde çevrendeki değerli insanlara ve parlayan şansa yorulur. Berrak bir gecede gökyüzünü dolduran yıldızlar, dostlarının çokluğuna ve önündeki fırsatların bolluğuna işaret eder. Tek bir parlak yıldız ise sana yol gösterecek birine ya da gerçekleşecek bir dileğe yorulur.",
+        "Yıldız rüyası çoğu zaman bir hayalin canlandığı dönemlerde görülür. Uzun süredir aklında olan ama dile getirmediğin bir isteğin varsa onu yazmanın, birine anlatmanın zamanı gelmiş olabilir. Rüyada yıldızları izlerken huzurlu hissettiysen hayatındaki küçük ışıkları fark ediyorsun demektir."
+      ],
+      "variants": [
+        [
+          "Rüyada çok yıldız görmek",
+          "Gökyüzünü dolduran yıldızlar, geniş bir çevreye, bereketli ve hareketli bir döneme yorulur."
+        ],
+        [
+          "Rüyada parlak bir yıldız görmek",
+          "Tek bir parlak yıldız, öne çıkacağın ve emeğinin görüleceği bir zamana işaret sayılır."
+        ],
+        [
+          "Rüyada yıldız toplamak",
+          "Yıldızları avuçlamak, dileklerinin teker teker gerçekleşmesi olarak yorumlanır."
+        ],
+        [
+          "Rüyada yıldızların kaybolması",
+          "Yıldızların sönmesi, biraz moral düşüklüğünü anlatır. Sabah gelince yıldızlar yine yerinde olur."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Umut, dostluk ve şans anlatır.",
+      "match": [
+        "yıldız",
+        "yıldızlar",
+        "yıldızlı",
+        "yıldızları"
+      ]
+    },
+    "en": {
+      "name": "Stars",
+      "title": "Dreaming of stars",
+      "short": "Dreaming of stars is read as wishes, hope, people who guide you and a time when you get to shine.",
+      "meaning": [
+        "Older dream lore links stars to the precious people around you and to luck that is starting to sparkle. A clear night full of stars points to plenty of friends and plenty of chances. A single bright star is tied to someone who will guide you or to a wish that comes true.",
+        "Star dreams often turn up when a dream of yours is waking back up. If you have a wish you have never said out loud, this might be the moment to write it down or tell someone. Feeling peaceful as you looked up means you notice the small lights in your life."
+      ],
+      "variants": [
+        [
+          "A sky full of stars",
+          "Countless stars suggest a wide circle and a lively, fruitful time."
+        ],
+        [
+          "One bright star",
+          "A single shining star is read as stepping forward and having your work seen."
+        ],
+        [
+          "Collecting stars",
+          "Gathering stars in your hands is linked to wishes coming true one after another."
+        ],
+        [
+          "Stars going out",
+          "Stars fading point to low spirits for a while. By the next night, they are back."
+        ]
+      ],
+      "good": "A very good sign. It speaks of hope, friendship and luck.",
+      "match": [
+        "star",
+        "stars",
+        "starry",
+        "starlight",
+        "starry sky"
+      ]
+    }
+  },
+  {
+    "id": "shooting-star",
+    "cat": "nature",
+    "related": [
+      "stars",
+      "meteor",
+      "comet",
+      "night"
+    ],
+    "tr": {
+      "name": "Kayan yıldız",
+      "title": "Rüyada kayan yıldız görmek",
+      "short": "Rüyada kayan yıldız görmek bir dileğin kabul olmasının, ani bir şansın ve sevindirici bir sürprizin işareti olarak yorumlanır.",
+      "meaning": [
+        "Kayan yıldız, halk arasında dilek tutulan bir an olarak bilinir; rüyada da aynı şekilde yorumlanır. Gökyüzünü bir anda yaran bir ışık, kısa sürede gerçekleşecek bir isteğe ya da beklenmedik bir şansa işaret sayılır. Kayan yıldızı birlikte izlediğin kişi, o sevinci paylaşacağın kişi olarak okunur.",
+        "Rüyada dilek tuttuysan o dilek muhtemelen şu sıralar aklını en çok meşgul eden şeydir. Onun için atabileceğin küçük bir adım düşün: bir mesaj, bir başvuru, bir başlangıç. Kayan yıldız hızlıdır; fırsatlar da bazen öyle gelir, hazır olmak iyi hissettirir."
+      ],
+      "variants": [
+        [
+          "Rüyada kayan yıldıza dilek tutmak",
+          "Dilek tutmak, içindeki isteğin netleştiğine ve gerçekleşmeye yakın olduğuna yorulur."
+        ],
+        [
+          "Rüyada çok sayıda kayan yıldız görmek",
+          "Yıldız yağmuru, art arda gelecek güzel haberlere işaret sayılır."
+        ],
+        [
+          "Rüyada kayan yıldızın yere düşmesi",
+          "Yıldızın yere inmesi, hayal ettiğin bir şeyin elle tutulur hâle gelmesine yorulur."
+        ],
+        [
+          "Rüyada kayan yıldızı kaçırmak",
+          "Tam bakarken yıldızı kaçırmak, bir fırsatı biraz daha dikkatle takip etmen gerektiğini anlatır."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Dileklerin ve şansın habercisi sayılır.",
+      "match": [
+        "kayan yıldız",
+        "yıldız kaydı",
+        "yıldız yağmuru",
+        "yıldız kayıyordu"
+      ]
+    },
+    "en": {
+      "name": "Shooting star",
+      "title": "Dreaming of a shooting star",
+      "short": "A shooting star in a dream is read as a wish being granted, a sudden bit of luck and a happy surprise.",
+      "meaning": [
+        "Most of us know a shooting star as the moment you make a wish, and dream readings follow the same idea. A streak of light across the sky is tied to a wish coming true soon or luck you did not see coming. Whoever watched it with you is read as the person you will share that happiness with.",
+        "If you made a wish in the dream, it is probably what fills your thoughts most right now. Think of one small step toward it: a message, an application, a start. Shooting stars are quick, and chances sometimes arrive the same way, so being ready feels good."
+      ],
+      "variants": [
+        [
+          "Wishing on a shooting star",
+          "Making a wish suggests you know exactly what you want and it is close."
+        ],
+        [
+          "A meteor shower",
+          "Many shooting stars point to good news arriving one after another."
+        ],
+        [
+          "A shooting star landing",
+          "A star touching the ground is read as a dream turning into something real."
+        ],
+        [
+          "Missing the shooting star",
+          "Looking just too late hints at keeping a closer eye on a chance."
+        ]
+      ],
+      "good": "A very good sign. It is read as wishes and luck on the way.",
+      "match": [
+        "shooting star",
+        "shooting stars",
+        "falling star",
+        "wish on a star"
+      ]
+    }
+  },
+  {
+    "id": "sky",
+    "cat": "nature",
+    "related": [
+      "clouds",
+      "stars",
+      "sun",
+      "rainbow",
+      "horizon"
+    ],
+    "tr": {
+      "name": "Gökyüzü",
+      "title": "Rüyada gökyüzü görmek",
+      "short": "Rüyada gökyüzü görmek özgürlüğün, büyük hayallerin ve önündeki geniş imkânların işareti olarak yorumlanır.",
+      "meaning": [
+        "Gökyüzü eski tabirlerde insanın erişmek istediği yüksek hedefleri temsil eder. Masmavi, açık bir gökyüzü; işlerin önünün açılmasına, gönül ferahlığına ve iyi haberlere yorulur. Gökyüzünün rengine bakmak gerekir: pembe ya da altın tonlar sevince, gri tonlar geçici bir durgunluğa işaret sayılır.",
+        "Gökyüzüne uzun uzun baktığın bir rüya, daha geniş düşünmek ve kendine alan açmak istediğini anlatabilir. Hayallerini küçültmeden ama aceleye getirmeden yürümek iyi gelir. Gökyüzünde tanıdık bir şekil gördüysen, aklının bir köşesindeki konunun kendini hatırlattığı söylenir."
+      ],
+      "variants": [
+        [
+          "Rüyada masmavi gökyüzü görmek",
+          "Bulutsuz mavi gök, kaygıların dağılacağı ferah bir zamana yorulur."
+        ],
+        [
+          "Rüyada pembe gökyüzü görmek",
+          "Pembe bir gök, tatlı bir sürpriz ve neşeli günler anlatır."
+        ],
+        [
+          "Rüyada gökyüzünün yarılması",
+          "Göğün açılıp ışık saçması, çok beklenen bir haberin birden gelmesine işaret sayılır."
+        ],
+        [
+          "Rüyada gökyüzünde yazı görmek",
+          "Gökte yazı görmek, sana açık bir işaret ya da netleşen bir karar olarak yorumlanır."
+        ]
+      ],
+      "good": "Çoğunlukla iyiye yorulur. Açık bir gök ferahlık demektir.",
+      "match": [
+        "gökyüzü",
+        "gök",
+        "göğe",
+        "gökyüzünde",
+        "semâ"
+      ]
+    },
+    "en": {
+      "name": "Sky",
+      "title": "Dreaming of the sky",
+      "short": "Dreaming of the sky is read as freedom, big dreams and the wide range of possibilities in front of you.",
+      "meaning": [
+        "In dream lore the sky stands for high goals, the things you reach for. A clear blue sky is tied to the way opening up, a lighter heart and good news. Its colour matters: pink or gold tones point to joy, while grey points to a short, quiet lull.",
+        "A dream where you gaze at the sky for a long time can mean you want to think bigger and give yourself room. Keep your dreams full-sized but take them one step at a time. If you saw a familiar shape up there, something at the back of your mind is said to be asking for attention."
+      ],
+      "variants": [
+        [
+          "A clear blue sky",
+          "A cloudless sky is read as worries scattering and an easy time ahead."
+        ],
+        [
+          "A pink sky",
+          "A pink sky points to a sweet surprise and cheerful days."
+        ],
+        [
+          "The sky splitting open",
+          "The sky opening and spilling light suggests long-awaited news arriving all at once."
+        ],
+        [
+          "Writing in the sky",
+          "Words in the sky are read as a clear sign or a decision becoming obvious."
+        ]
+      ],
+      "good": "Mostly a good sign. A clear sky means relief.",
+      "match": [
+        "sky",
+        "skies",
+        "blue sky",
+        "the sky"
+      ]
+    }
+  },
+  {
+    "id": "clouds",
+    "cat": "nature",
+    "related": [
+      "sky",
+      "dark-clouds",
+      "rain",
+      "fog"
+    ],
+    "tr": {
+      "name": "Bulut",
+      "title": "Rüyada bulut görmek",
+      "short": "Rüyada bulut görmek değişen ruh hâllerinin, yoldaki bir bereketin ve hafifleyecek düşüncelerin işareti olarak yorumlanır.",
+      "meaning": [
+        "Bulut, eski tabirlerde yağmuru taşıdığı için bereketin habercisi sayılır. Beyaz, pamuk gibi bulutlar huzurlu günlere, hafif bir neşeye ve gelecek bir kısmete yorulur. Bulutların hızla geçtiğini görmek, şu an dert ettiğin şeylerin de aynı hızla geçeceği şeklinde yorumlanır.",
+        "Kafan bulut gibi bir oraya bir buraya gidiyorsa, düşüncelerin sürekli değişiyorsa bu rüya o hâli resmeder. Biraz hayal kurmak kötü değil; bulutlara bakıp şekil aramak da bir dinlenme biçimi. Önemli bir kararın varsa onu, havanın açık olduğu sakin bir güne bırakabilirsin."
+      ],
+      "variants": [
+        [
+          "Rüyada beyaz bulut görmek",
+          "Bembeyaz bulutlar, içini ferahlatacak temiz bir döneme yorulur."
+        ],
+        [
+          "Rüyada bulutların üstünde olmak",
+          "Bulutların üstünde durmak, bir başarının ardından gelen mutluluğa ve rahatlığa işaret sayılır."
+        ],
+        [
+          "Rüyada bulutlarda şekil görmek",
+          "Bulutlarda bir yüz ya da şekil görmek, aklındaki bir kişinin ya da konunun yakında gündeme geleceğine yorulur."
+        ],
+        [
+          "Rüyada pembe bulut görmek",
+          "Pembe bulutlar, tatlı bir haber ve neşeli bir hafta anlatır."
+        ]
+      ],
+      "good": "Genelde iyiye yorulur. Beyaz bulutlar huzur ve bereket demektir.",
+      "match": [
+        "bulut",
+        "bulutlar",
+        "bulutlu",
+        "bulutları"
+      ]
+    },
+    "en": {
+      "name": "Clouds",
+      "title": "Dreaming of clouds",
+      "short": "Clouds in a dream point to shifting moods, plenty on its way and worries that will lighten.",
+      "meaning": [
+        "Because clouds carry rain, older dream books treat them as a sign of coming plenty. White, fluffy clouds are tied to peaceful days, light happiness and luck on its way. Clouds racing past are read as today's worries moving on just as quickly.",
+        "If your thoughts have been drifting from one thing to the next, a cloud dream mirrors that. A bit of daydreaming is fine, and looking for shapes in clouds is its own kind of rest. If you have a big decision, you can save it for a calm, clear day."
+      ],
+      "variants": [
+        [
+          "White clouds",
+          "Pure white clouds suggest a clean, easy-going stretch that lifts your mood."
+        ],
+        [
+          "Standing above the clouds",
+          "Being above the clouds is read as the happiness and ease that follow a success."
+        ],
+        [
+          "Shapes in the clouds",
+          "Seeing a face or shape points to someone or something on your mind coming up soon."
+        ],
+        [
+          "Pink clouds",
+          "Pink clouds are linked to sweet news and a cheerful week."
+        ]
+      ],
+      "good": "Usually positive. White clouds mean peace and plenty.",
+      "match": [
+        "cloud",
+        "clouds",
+        "cloudy",
+        "fluffy clouds"
+      ]
+    }
+  },
+  {
+    "id": "dark-clouds",
+    "cat": "nature",
+    "related": [
+      "clouds",
+      "storm",
+      "rain",
+      "thunder"
+    ],
+    "tr": {
+      "name": "Kara bulut",
+      "title": "Rüyada kara bulut görmek",
+      "short": "Rüyada kara bulut görmek içine sinen bir kaygının, geçici bir durgunluğun ve ardından gelecek bereketin işareti olarak yorumlanır.",
+      "meaning": [
+        "Koyu, ağır bulutlar eski tabirlerde iki yönlü okunur. Bir yandan bir süre sıkıcı ya da gergin geçecek bir döneme, öte yandan yağmur getirdikleri için arkasından gelecek bolluğa yorulur. Kara bulutların dağıldığını ve güneşin çıktığını görmek, sıkıntının kısa süreceğinin açık işareti sayılır.",
+        "İçinde adını koyamadığın bir ağırlık varsa kara bulut onu temsil edebilir. Bu duygunun neyle ilgili olduğunu bulmak için biraz zaman ayır. Bazen yorgunluk, bazen söylenmemiş bir söz, bazen yalnızca uykusuzluktur. Bulutlar kalıcı değildir, hava döner."
+      ],
+      "variants": [
+        [
+          "Rüyada kara bulutların dağılması",
+          "Bulutların açılması, kafanı meşgul eden bir konunun rahatlıkla çözüleceğine yorulur."
+        ],
+        [
+          "Rüyada kara bulutun üstüne gelmesi",
+          "Bulutun seni takip etmesi, peşini bırakmayan bir düşünceyi anlatır. Onu biriyle paylaşmak hafifletir."
+        ],
+        [
+          "Rüyada kara bulut ve yağmur",
+          "Kara buluttan yağmur yağması, gerginliğin boşalmasına ve arkasından bereket gelmesine işaret sayılır."
+        ],
+        [
+          "Rüyada şehrin üstünde kara bulut görmek",
+          "Şehrin üstüne çöken bulut, çevrende genel bir yorgunluğa yorulur. Sen kendi düzenini korursan etkilenmezsin."
+        ]
+      ],
+      "good": "Karışık bir rüya. Bulutlar dağıldıysa ya da yağmur yağdıysa iyiye döner.",
+      "match": [
+        "kara bulut",
+        "kara bulutlar",
+        "siyah bulut",
+        "kapkara bulut",
+        "koyu bulut"
+      ]
+    },
+    "en": {
+      "name": "Dark clouds",
+      "title": "Dreaming of dark clouds",
+      "short": "Dark clouds in a dream point to a lingering worry, a brief gloomy spell and the plenty that often follows.",
+      "meaning": [
+        "Heavy, dark clouds are read two ways in dream books. On one side they suggest a dull or tense stretch, on the other they bring rain, and with it the plenty that follows. Watching dark clouds break up and the sun come through is a clear sign the trouble will be short.",
+        "If there is a weight in you that you cannot quite name, the dark cloud may stand for it. Give yourself some time to find what it is about. Sometimes it is tiredness, sometimes an unsaid word, sometimes simply not enough sleep. Clouds never stay, and the weather turns."
+      ],
+      "variants": [
+        [
+          "Dark clouds clearing",
+          "Clouds parting is read as a worrying issue being solved with ease."
+        ],
+        [
+          "A dark cloud following you",
+          "A cloud trailing you stands for a thought that will not let go. Sharing it lightens it."
+        ],
+        [
+          "Dark clouds and rain",
+          "Rain falling from dark clouds suggests tension releasing and plenty following."
+        ],
+        [
+          "Dark clouds over a city",
+          "Clouds over the whole town hint at general tiredness around you. Keeping your own routine protects you."
+        ]
+      ],
+      "good": "Mixed. If the clouds cleared or it rained, the reading turns good.",
+      "match": [
+        "dark clouds",
+        "dark cloud",
+        "black clouds",
+        "storm clouds",
+        "grey clouds"
+      ]
+    }
+  },
+  {
+    "id": "eclipse",
+    "cat": "nature",
+    "related": [
+      "sun",
+      "moon",
+      "darkness",
+      "blood-moon"
+    ],
+    "tr": {
+      "name": "Tutulma",
+      "title": "Rüyada güneş tutulması görmek",
+      "short": "Rüyada güneş ya da ay tutulması görmek kısa süreli bir duraklamanın, bir dönemin değişmesinin ve yeniden aydınlanmanın işareti olarak yorumlanır.",
+      "meaning": [
+        "Tutulma, eski tabirlerde ışığın geçici olarak örtülmesi diye okunur. Gündüz bir anda kararan bir gök, işlerde kısa bir duraklamaya ya da beklenmedik bir değişikliğe yorulur. Ama tutulma her zaman geçer; ışığın geri geldiğini görmek, bu duraklamanın ardından her şeyin yeniden açılacağı şeklinde yorumlanır.",
+        "Son günlerde bir şeyin seni gölgede bıraktığını hissediyorsan, başkasının ihtiyaçları, yoğun bir iş ya da bir endişe, tutulma rüyası bunu anlatabilir. Bu durumun kalıcı olmadığını bilmek bile rahatlatır. Kendine biraz yer açmak, kendi ışığını yeniden görmeni kolaylaştırır."
+      ],
+      "variants": [
+        [
+          "Rüyada ay tutulması görmek",
+          "Ay tutulması, duygularının bir süre karışık olacağına, sonra netleşeceğine yorulur."
+        ],
+        [
+          "Rüyada tam tutulma görmek",
+          "Göğün tamamen kararması, bir dönemin kapanıp yenisinin açılacağına işaret sayılır."
+        ],
+        [
+          "Rüyada tutulmayı biriyle izlemek",
+          "Tutulmayı birlikte izlemek, o kişiyle beraber bir değişiklikten geçeceğinizi anlatır."
+        ],
+        [
+          "Rüyada tutulmadan sonra güneşin açılması",
+          "Işığın geri gelmesi, zor bir dönemin geride kalacağına yorulur."
+        ]
+      ],
+      "good": "Karışık ama geçici bir duraklamayı anlatır. Işık geri geldiyse iyiye yorulur.",
+      "match": [
+        "tutulma",
+        "güneş tutulması",
+        "ay tutulması",
+        "tutuldu"
+      ]
+    },
+    "en": {
+      "name": "Eclipse",
+      "title": "Dreaming of an eclipse",
+      "short": "An eclipse in a dream points to a short pause, one phase giving way to another and the light coming back.",
+      "meaning": [
+        "Dream lore reads an eclipse as light being covered for a while. A daytime sky suddenly going dark is tied to a brief pause at work or a change you did not expect. But eclipses always pass, and seeing the light return is read as everything opening up again after the pause.",
+        "If you feel something has put you in the shade lately, other people's needs, a heavy workload or a worry, an eclipse dream may describe it. Simply knowing it will not last is a relief. Making a bit of room for yourself helps you see your own light again."
+      ],
+      "variants": [
+        [
+          "A lunar eclipse",
+          "The moon being eclipsed points to mixed feelings that will clear up."
+        ],
+        [
+          "A total eclipse",
+          "The sky going fully dark is read as one chapter closing and another opening."
+        ],
+        [
+          "Watching an eclipse with someone",
+          "Sharing the eclipse suggests you two will go through a change together."
+        ],
+        [
+          "The sun returning after an eclipse",
+          "Light coming back means a hard spell will be left behind."
+        ]
+      ],
+      "good": "Mixed, describing a temporary pause. If the light returned, it leans good.",
+      "match": [
+        "eclipse",
+        "solar eclipse",
+        "lunar eclipse",
+        "eclipsed"
+      ]
+    }
+  },
+  {
+    "id": "earthquake",
+    "cat": "nature",
+    "related": [
+      "volcano",
+      "tsunami",
+      "cliff",
+      "soil"
+    ],
+    "tr": {
+      "name": "Deprem",
+      "title": "Rüyada deprem olduğunu görmek",
+      "short": "Rüyada deprem olduğunu görmek hayatında sarsıcı ama yenileyici bir değişikliğin ve bu değişikliğe dayanabilecek gücünün işareti olarak yorumlanır.",
+      "meaning": [
+        "Deprem rüyası ürkütücü olsa da eski tabirlerde çoğu zaman köklü bir değişikliğe yorulur. Yerinden oynayan şeyler, yeniden ve daha sağlam kurulacak bir düzeni anlatır. Depremi zarar görmeden atlatmak, beklenmedik bir gelişmeyi kolayca yöneteceğin şeklinde yorumlanır. Bazı tabirlerde hafif bir sarsıntı, uzun süredir beklenen bir haberin geleceğine işaret sayılır.",
+        "Türkiye'de deprem gerçek bir kaygı olduğu için bu rüyayı görmek çok doğal; bazen gün içinde okunan bir haber ya da konuşulan bir konu bile yeter. Kendini güvende hissettiğin yerleri ve insanları düşünmek iyi gelir. Hayatında bir şeyler yerinden oynuyorsa, rüyan bu değişikliğe dayanabileceğini de gösterir."
+      ],
+      "variants": [
+        [
+          "Rüyada hafif deprem olması",
+          "Hafif bir sallantı, küçük ama önemli bir değişikliğe ya da sürpriz bir habere yorulur."
+        ],
+        [
+          "Rüyada depremde evin yıkılması",
+          "Evin yıkılıp senin kurtulman, eski bir düzenin yerine daha iyisinin kurulacağına işaret sayılır."
+        ],
+        [
+          "Rüyada depremden kurtulmak",
+          "Depremden sağ salim çıkmak, zor bir dönemi atlatacağına ve güçleneceğine yorulur."
+        ],
+        [
+          "Rüyada depremde birini kurtarmak",
+          "Birine yardım etmek, yakın birinin zor zamanında ona destek olacağını anlatır."
+        ],
+        [
+          "Rüyada deprem olacağını hissetmek",
+          "Önceden hissetmek, gelecek bir değişikliği sezdiğini ve buna hazırlandığını gösterir."
+        ]
+      ],
+      "good": "Korkutucu görünse de tabirler değişimi ve ardından gelen sağlam düzeni öne çıkarır.",
+      "match": [
+        "deprem",
+        "depremde",
+        "sarsıntı",
+        "zelzele",
+        "yer sarsıldı",
+        "deprem oldu"
+      ]
+    },
+    "en": {
+      "name": "Earthquake",
+      "title": "Dreaming of an earthquake",
+      "short": "An earthquake dream points to a shake-up that clears the way for something new, and to the strength you have to get through it.",
+      "meaning": [
+        "Earthquake dreams are frightening, but older readings usually tie them to deep change. Things being shaken loose stand for a setup that will be rebuilt more solidly. Coming through unharmed is read as handling an unexpected development with ease. Some books even link a gentle tremor to news you have waited for a long time.",
+        "If you live somewhere earthquakes are a real worry, seeing one in a dream is very natural; a news story or a conversation during the day is enough to bring it on. Thinking of the places and people that make you feel safe helps. If things in your life are shifting, the dream also shows you can withstand it."
+      ],
+      "variants": [
+        [
+          "A small tremor",
+          "A slight shake points to a small but meaningful change or surprise news."
+        ],
+        [
+          "A house collapsing in an earthquake",
+          "The house falling while you get out is read as an old setup giving way to a better one."
+        ],
+        [
+          "Surviving an earthquake",
+          "Walking away safe is linked to getting through a hard time and growing stronger."
+        ],
+        [
+          "Saving someone in an earthquake",
+          "Helping someone suggests you will support a person close to you when they need it."
+        ],
+        [
+          "Sensing an earthquake coming",
+          "Feeling it before it hits shows you already sense a change and are preparing."
+        ]
+      ],
+      "good": "Scary on the surface, but the readings stress change and a sturdier footing afterwards.",
+      "match": [
+        "earthquake",
+        "earthquakes",
+        "tremor",
+        "quake",
+        "ground shaking"
+      ]
+    }
+  },
+  {
+    "id": "volcano",
+    "cat": "nature",
+    "related": [
+      "fire",
+      "earthquake",
+      "smoke",
+      "mountain"
+    ],
+    "tr": {
+      "name": "Yanardağ",
+      "title": "Rüyada yanardağ görmek",
+      "short": "Rüyada yanardağ görmek içinde biriken güçlü duyguların, büyük bir enerjinin ve dışa vurulmak isteyen bir şeyin işareti olarak yorumlanır.",
+      "meaning": [
+        "Yanardağ, eski tabirlerde içte biriken güce yorulur. Sakin duran bir yanardağ, sende gizli kalan bir yeteneği ya da henüz kullanmadığın bir enerjiyi anlatır. Patlayan bir yanardağ ise uzun süre tutulan bir duygunun açığa çıkmasına işaret eder. Lavların seni etkilemeden aktığını görmek, bu boşalmanın sana iyi geleceği şeklinde yorumlanır.",
+        "Bir süredir bir şeye öfkelendiysen ya da bir heyecanı içinde tutuyorsan yanardağ onun resmidir. Duygunu küçük ve güvenli yollarla dışarı vermek, mesela yazmak, spor yapmak ya da konuşmak, onun bir anda patlamasını önler. Bu enerji doğru yere yönelince seni çok ileri taşıyabilir."
+      ],
+      "variants": [
+        [
+          "Rüyada yanardağ patlaması",
+          "Patlayan bir yanardağ, bastırılan bir duygunun açığa çıkmasına yorulur. Ardından genellikle rahatlama gelir."
+        ],
+        [
+          "Rüyada sönmüş yanardağ görmek",
+          "Sönmüş bir yanardağ, geride bıraktığın bir öfkeyi ya da kapanmış bir meseleyi anlatır."
+        ],
+        [
+          "Rüyada lavlardan kaçmak",
+          "Lavlardan kurtulmak, gergin bir ortamdan zarar görmeden çıkacağına işaret sayılır."
+        ],
+        [
+          "Rüyada yanardağa tırmanmak",
+          "Yanardağa tırmanmak, cesaret isteyen bir işe giriştiğini ve bunu başarabileceğini anlatır."
+        ]
+      ],
+      "good": "Karışık ama güçlü bir rüya. Duyguyu sağlıklı yoldan dışa vurmaya işaret eder.",
+      "match": [
+        "yanardağ",
+        "volkan",
+        "lav",
+        "lavlar",
+        "yanardağ patladı"
+      ]
+    },
+    "en": {
+      "name": "Volcano",
+      "title": "Dreaming of a volcano",
+      "short": "A volcano in a dream points to strong feelings building up, a lot of energy and something that wants to come out.",
+      "meaning": [
+        "In dream lore a volcano stands for power built up inside. A quiet volcano hints at a talent or energy you have not used yet. An erupting one points to a long-held feeling finally breaking out. Lava flowing past without touching you is read as that release doing you good.",
+        "If you have been angry about something, or holding in excitement, the volcano is a picture of it. Letting the feeling out in small, safe ways, by writing, moving your body or talking, keeps it from bursting all at once. Pointed in the right direction, this energy can take you far."
+      ],
+      "variants": [
+        [
+          "A volcano erupting",
+          "An eruption is read as a held-back feeling coming out, usually followed by relief."
+        ],
+        [
+          "A dormant volcano",
+          "A quiet, dead volcano stands for anger left behind or a matter that is closed."
+        ],
+        [
+          "Running from lava",
+          "Escaping lava suggests getting out of a tense situation unharmed."
+        ],
+        [
+          "Climbing a volcano",
+          "Climbing it shows you are taking on something bold, and can pull it off."
+        ]
+      ],
+      "good": "Mixed but powerful. It points to letting feelings out in a healthy way.",
+      "match": [
+        "volcano",
+        "volcanoes",
+        "lava",
+        "eruption",
+        "erupting"
+      ]
+    }
+  },
+  {
+    "id": "wildfire",
+    "cat": "nature",
+    "related": [
+      "fire",
+      "smoke",
+      "forest",
+      "drought"
+    ],
+    "tr": {
+      "name": "Orman yangını",
+      "title": "Rüyada orman yangını görmek",
+      "short": "Rüyada orman yangını görmek hızla yayılan bir gelişmenin, yoğun duyguların ve küllerinden yeniden doğacak bir dönemin işareti olarak yorumlanır.",
+      "meaning": [
+        "Orman yangını eski tabirlerde hızla büyüyen olaylara yorulur. Uzakta yanan bir orman, çevrende konuşulan bir konunun sana dokunmadan sönmesi olarak okunur. Yangından sonra toprağın yeniden yeşerdiğini görmek, zor bir dönemin ardından gelecek tazelenmenin en güzel işareti sayılır.",
+        "Son günlerde bir şey kontrolünden çıkıyor gibi geliyorsa, bir tartışma, bir dedikodu ya da bir iş yükü, orman yangını bu hissi büyütür. Kendi alanına çekilmek ve en önemli olan şeyi korumak iyi gelir. Doğa yangından sonra yeniden filizlenir; senin de yeniden toparlanma gücün var."
+      ],
+      "variants": [
+        [
+          "Rüyada orman yangınını söndürmek",
+          "Yangını söndürmek, büyüyen bir sorunu kontrol altına alacağına yorulur."
+        ],
+        [
+          "Rüyada yangından kaçmak",
+          "Yangından kurtulmak, gergin bir ortamdan zarar görmeden çıkacağına işaret sayılır."
+        ],
+        [
+          "Rüyada yanmış orman görmek",
+          "Kül olmuş bir orman, bir dönemin kapandığını anlatır. Yeşil filizler gördüysen yenisi başlıyor demektir."
+        ],
+        [
+          "Rüyada uzaktan yangın izlemek",
+          "Yangını uzaktan izlemek, başkalarının telaşına kapılmadan sakin kalacağına yorulur."
+        ]
+      ],
+      "good": "Karışık bir rüya. Yangının sonrasındaki yeşerme iyi bir yeni başlangıç anlatır.",
+      "match": [
+        "orman yangını",
+        "yangın",
+        "orman yanıyordu",
+        "alevler",
+        "yangın çıktı"
+      ]
+    },
+    "en": {
+      "name": "Wildfire",
+      "title": "Dreaming of a wildfire",
+      "short": "A wildfire in a dream points to something spreading fast, intense emotions and a period that will grow back after the ashes.",
+      "meaning": [
+        "Traditional readings link a wildfire to events that grow quickly. A forest burning far away is read as a hot topic around you dying down before it reaches you. Seeing the land turn green again after the fire is one of the most hopeful parts of the dream: renewal after a hard time.",
+        "If something feels like it is slipping out of your control, an argument, gossip or a pile of work, a wildfire magnifies that feeling. Pulling back into your own space and protecting what matters most helps. Nature sprouts again after fire, and you have that same power to recover."
+      ],
+      "variants": [
+        [
+          "Putting out a wildfire",
+          "Fighting the fire and winning is read as getting a growing problem under control."
+        ],
+        [
+          "Escaping a wildfire",
+          "Getting away suggests leaving a tense situation unhurt."
+        ],
+        [
+          "A burned forest",
+          "Charred trees mark a chapter closing. Green shoots mean the next one has begun."
+        ],
+        [
+          "Watching a fire from far away",
+          "Seeing it from a distance is linked to staying calm while others panic."
+        ]
+      ],
+      "good": "Mixed. New growth after the fire is a hopeful sign of a fresh start.",
+      "match": [
+        "wildfire",
+        "forest fire",
+        "bushfire",
+        "brush fire",
+        "wildfires"
+      ]
+    }
+  },
+  {
+    "id": "smoke",
+    "cat": "nature",
+    "related": [
+      "fire",
+      "wildfire",
+      "fog",
+      "volcano"
+    ],
+    "tr": {
+      "name": "Duman",
+      "title": "Rüyada duman görmek",
+      "short": "Rüyada duman görmek havada asılı kalan bir belirsizliğin, uzaktan gelecek bir haberin ve yakında dağılacak bir kaygının işareti olarak yorumlanır.",
+      "meaning": [
+        "Duman, eski tabirlerde ateşin değil, ateşin habercisinin sembolüdür. Uzakta yükselen ince bir duman, bir yerde bir şeylerin hazırlandığına ve yakında haber alacağına yorulur. Ortalığı kaplayan yoğun duman ise geçici bir kafa karışıklığı ve göz göz görmeyen bir belirsizlik olarak okunur. Dumanın dağıldığını görmek her durumda iyidir.",
+        "Bir konuda tam olarak ne olduğunu anlayamıyorsan, kulağına bir şeyler geliyor ama netleşmiyorsa duman bu durumu anlatır. Söylentilere değil, gördüğüne güvenmek iyi gelir. Biraz beklemek, dumanın dağılıp gerçeğin ortaya çıkmasına zaman tanır."
+      ],
+      "variants": [
+        [
+          "Rüyada siyah duman görmek",
+          "Kara duman, seni rahatsız eden bir konuyu anlatır. Konuşup açıklığa kavuşturunca dağılır."
+        ],
+        [
+          "Rüyada beyaz duman görmek",
+          "Beyaz duman, iyi bir haberin ya da bir anlaşmanın yakında duyulacağına yorulur."
+        ],
+        [
+          "Rüyada dumanın içinde kalmak",
+          "Dumanda kalmak, kalabalık ya da gergin bir ortamdan biraz uzaklaşman gerektiğini anlatır."
+        ],
+        [
+          "Rüyada bacadan duman tütmesi",
+          "Bacadan tüten duman, sıcak bir eve, misafire ve bereketli bir sofraya işaret sayılır."
+        ]
+      ],
+      "good": "Karışık ama geçici. Duman dağılınca yorum iyiye döner.",
+      "match": [
+        "duman",
+        "dumanı",
+        "duman tütüyordu"
+      ]
+    },
+    "en": {
+      "name": "Smoke",
+      "title": "Dreaming of smoke",
+      "short": "Smoke in a dream points to lingering uncertainty, news coming from afar and a worry that will soon drift away.",
+      "meaning": [
+        "Older dream lore treats smoke as the herald of fire rather than fire itself. A thin plume rising in the distance is read as something being prepared somewhere and news reaching you soon. Thick smoke all around is tied to short-lived confusion where you cannot see clearly. Smoke clearing is a good sign in every case.",
+        "If you cannot work out what is really going on with something, if you hear bits and pieces that never add up, smoke describes that. Trusting what you see over what people say helps. A little patience lets the smoke clear and the facts show."
+      ],
+      "variants": [
+        [
+          "Black smoke",
+          "Dark smoke stands for something bothering you that fades once it is talked through."
+        ],
+        [
+          "White smoke",
+          "White smoke is linked to good news or an agreement you will hear about soon."
+        ],
+        [
+          "Being surrounded by smoke",
+          "Being stuck in smoke suggests stepping back from a crowded or tense setting for a while."
+        ],
+        [
+          "Smoke from a chimney",
+          "A smoking chimney points to a warm home, guests and a well-laid table."
+        ]
+      ],
+      "good": "Mixed but passing. When the smoke clears, so does the reading.",
+      "match": [
+        "smoke",
+        "smoky",
+        "smoking chimney",
+        "plume of smoke"
+      ]
+    }
+  },
+  {
+    "id": "ice",
+    "cat": "nature",
+    "related": [
+      "snow",
+      "winter",
+      "being-cold",
+      "glacier",
+      "lake"
+    ],
+    "tr": {
+      "name": "Buz",
+      "title": "Rüyada buz görmek",
+      "short": "Rüyada buz görmek bekletilen bir duygunun ya da işin, sabır gerektiren bir dönemin ve zamanı gelince gelecek çözülmenin işareti olarak yorumlanır.",
+      "meaning": [
+        "Buz, eski tabirlerde donmuş, bekletilen şeylere yorulur. Bir işin ya da ilişkinin bir süre yerinde sayması, bir duygunun dile getirilmemesi buzla anlatılır. Ama buz kalıcı değildir; buzun eridiğini görmek, uzun süredir bekleyen bir konunun yumuşayıp çözüleceği şeklinde yorumlanır. Bazı tabirlerde temiz ve parlak buz, korunan bir birikime işaret sayılır.",
+        "Biriyle aranda bir soğukluk varsa ya da bir konuda kendini dondurulmuş gibi hissediyorsan bu rüya onu resmeder. İlk sıcak adımı atmak bazen buzu düşündüğünden hızlı eritir. Buzun üstünde dengede durduysan, hassas bir durumda doğru davrandığını gösterir."
+      ],
+      "variants": [
+        [
+          "Rüyada buzun erimesi",
+          "Eriyen buz, soğuk geçen bir ilişkinin ısınmasına ya da donmuş bir işin yeniden hareketlenmesine yorulur."
+        ],
+        [
+          "Rüyada buzda kaymak",
+          "Buzda kayıp düşmemek, kaygan bir durumu ustalıkla idare edeceğine işaret sayılır."
+        ],
+        [
+          "Rüyada buzun kırılması",
+          "Ayağının altında buzun çatlaması, dikkat isteyen bir konuyu anlatır. Güvenli yere geçtiysen sorun yok."
+        ],
+        [
+          "Rüyada buz yemek",
+          "Buz yemek ya da buzlu bir şey içmek, içinin serinleyeceği, rahatlayacağı bir zamana yorulur."
+        ]
+      ],
+      "good": "Karışık ama yumuşak bir rüya. Buz erirse yorum iyiye döner.",
+      "match": [
+        "buz",
+        "buzlu",
+        "buz tutmuş",
+        "buzda",
+        "buzlanma"
+      ]
+    },
+    "en": {
+      "name": "Ice",
+      "title": "Dreaming of ice",
+      "short": "Ice in a dream points to a feeling or plan on hold, a time that asks for patience and the thaw that comes when it is ready.",
+      "meaning": [
+        "Older dream books tie ice to things frozen in place. A project or relationship stuck where it is, or a feeling that goes unsaid, is often shown as ice. But ice never stays; watching it melt is read as a long-stalled issue softening and getting solved. In some readings clean, shining ice points to savings kept safe.",
+        "If there is a chill between you and someone, or you feel frozen about something, the dream is a picture of that. Making the first warm move often melts things faster than you expect. If you kept your balance on the ice, you are handling a delicate situation well."
+      ],
+      "variants": [
+        [
+          "Ice melting",
+          "Melting ice is read as a cool relationship warming up or a stuck plan moving again."
+        ],
+        [
+          "Sliding on ice",
+          "Gliding without falling suggests you will handle a slippery situation skilfully."
+        ],
+        [
+          "Ice cracking underfoot",
+          "Cracking ice points to something that needs care. If you got to safe ground, you are fine."
+        ],
+        [
+          "Eating ice",
+          "Chewing ice or drinking something icy is linked to cooling down and feeling relieved."
+        ]
+      ],
+      "good": "Mixed but gentle. If the ice melts, the reading turns good.",
+      "match": [
+        "ice",
+        "icy",
+        "frozen",
+        "frost",
+        "ice cube"
+      ]
+    }
+  }
+]

@@ -1,0 +1,786 @@
+[
+  {
+    "id": "tomato",
+    "cat": "food",
+    "related": ["cucumber", "pepper", "vegetable-garden"],
+    "tr": {
+      "name": "Domates",
+      "title": "Rüyada domates görmek",
+      "short": "Rüyada domates görmek sağlık, neşe ve emeğinin karşılığını göreceğin verimli bir dönem olarak yorumlanır.",
+      "meaning": [
+        "Kırmızı ve dolgun domates, tabirlerde sağlığa, canlılığa ve bahçede emeğin karşılığını almaya yorulur. Olgun domatesler görmek, işlerinin verimli geçeceği, evde neşenin artacağı bir döneme işaret eder. Kasalar dolusu domates, beklenenden bol bir kazanç sayılır.",
+        "Domates, yaz sofralarının ve köy bahçelerinin en tanıdık tadıdır. Bu rüya sade ve doğal şeylere duyduğun özlemi de anlatabilir. Yeşil, olmamış domates ise bir konuda biraz daha sabırlı olman gerektiğini, güneş gören her şeyin zamanla kızaracağını söyler."
+      ],
+      "variants": [
+        ["Rüyada domates yemek", "Domates yemek, sağlığın ve enerjinin yerinde olacağı bir dönem olarak yorumlanır."],
+        ["Rüyada domates toplamak", "Bahçeden domates toplamak, emeğinin karşılığını bizzat alacağın şeklinde okunur."],
+        ["Rüyada yeşil domates görmek", "Yeşil domates, olgunlaşmayı bekleyen bir işi anlatır. Biraz sabır yeter."],
+        ["Rüyada çürük domates görmek", "Çürük domates, ertelediğin küçük bir işin seni beklediğini hatırlatır."]
+      ],
+      "good": "İyiye yorulur. Domates, sağlık ve verimli bir dönem demektir.",
+      "match": ["domates", "domatesi", "domatesler", "salça", "çeri domates"]
+    },
+    "en": {
+      "name": "Tomato",
+      "title": "Dreaming of tomatoes",
+      "short": "Dreaming of tomatoes is read as good health, cheer and a productive time when your work pays off.",
+      "meaning": [
+        "Red, plump tomatoes are tied in dream books to health, energy and the reward of tending a garden. Ripe tomatoes point to a productive period and more cheer at home. Crates of tomatoes suggest gains larger than expected.",
+        "Tomatoes are the taste of summer tables and village gardens, so the dream may show you miss simple, natural things. A green, unripe tomato says to be a little more patient: anything that gets enough sun will redden in time."
+      ],
+      "variants": [
+        ["Eating tomatoes", "Eating tomatoes points to good health and energy."],
+        ["Picking tomatoes", "Picking tomatoes means collecting the reward of your own effort."],
+        ["Green tomatoes", "Green tomatoes stand for something still ripening. Patience is enough."],
+        ["Rotten tomatoes", "Rotten tomatoes remind you of a small task you have been putting off."]
+      ],
+      "good": "A good sign of health and productive days.",
+      "match": ["tomato", "tomatoes", "cherry tomatoes"]
+    }
+  },
+  {
+    "id": "cucumber",
+    "cat": "food",
+    "related": ["tomato", "vegetable-garden", "yogurt"],
+    "tr": {
+      "name": "Salatalık",
+      "title": "Rüyada salatalık görmek",
+      "short": "Rüyada salatalık görmek ferahlık, sağlık ve gerginliğin yerini alan serin bir rahatlama olarak yorumlanır.",
+      "meaning": [
+        "Salatalık, serinletici ve taze yapısıyla tabirlerde ferahlamaya ve sağlığa yorulur. Taze, çıtır salatalık görmek, bir süredir seni bunaltan bir konunun hafifleyeceğine işaret eder. Bahçeden yeni toplanmış salatalıklar ise kolay gelen küçük bir bolluk sayılır.",
+        "Sıcak ve telaşlı bir dönemden geçiyorsan bu rüya, biraz serinlemeye ve sakinleşmeye ihtiyacın olduğunu anlatıyor olabilir. Kendine sade bir gün ayırmak iyi gelir. Turşu kurulan salatalık ise bugün yaptığın hazırlığın ileride işine yarayacağını söyler."
+      ],
+      "variants": [
+        ["Rüyada salatalık yemek", "Salatalık yemek, gerginliğin geçeceği ferah ve sağlıklı günler olarak yorumlanır."],
+        ["Rüyada salatalık toplamak", "Salatalık toplamak, küçük ama zahmetsiz bir kazanca işaret eder."],
+        ["Rüyada turşu kurmak", "Turşu kurmak, bugünkü hazırlığının ileride seni rahat ettireceğini anlatır."],
+        ["Rüyada acı salatalık yemek", "Acı çıkan salatalık, küçük bir hayal kırıklığına yorulur ama çabuk unutulur."]
+      ],
+      "good": "İyiye yorulur. Salatalık, ferahlık ve sağlık demektir.",
+      "match": ["salatalık", "hıyar", "turşu", "salatalığı", "salata"]
+    },
+    "en": {
+      "name": "Cucumber",
+      "title": "Dreaming of cucumbers",
+      "short": "Dreaming of cucumbers is read as relief, good health and a cool calm replacing tension.",
+      "meaning": [
+        "Cool and fresh, cucumbers are linked in dream books to relief and health. A crisp, fresh cucumber suggests something that has been weighing on you will ease up. Cucumbers just picked from the garden point to a small, effortless bit of plenty.",
+        "If life has been hot and hectic, this dream may say you need to cool down and slow down. A quiet, simple day would help. Pickling cucumbers means the preparation you do now will pay off later."
+      ],
+      "variants": [
+        ["Eating cucumber", "Eating cucumber points to relief and healthy, easy days."],
+        ["Picking cucumbers", "Picking cucumbers suggests a small, effortless gain."],
+        ["Making pickles", "Making pickles means today's preparation will keep you comfortable later."],
+        ["A bitter cucumber", "A bitter cucumber is a small disappointment that is quickly forgotten."]
+      ],
+      "good": "A good sign of relief and health.",
+      "match": ["cucumber", "cucumbers", "pickle", "pickles", "salad"]
+    }
+  },
+  {
+    "id": "onion",
+    "cat": "food",
+    "related": ["garlic", "potato", "vegetable-garden"],
+    "tr": {
+      "name": "Soğan",
+      "title": "Rüyada soğan görmek",
+      "short": "Rüyada soğan görmek kat kat açılan bir mesele, döküp rahatlayacağın duygular ve sağlık olarak yorumlanır.",
+      "meaning": [
+        "Soğan, kat kat yapısıyla tabirlerde yavaş yavaş açılan bir konuya yorulur. Soğan soymak, bir meselenin içyüzünü katman katman göreceğin anlamına gelir. Soğan doğrarken göz yaşarması ise eski tabirlerde içindeki bir sıkıntıyı döküp rahatlayacağın şeklinde okunur, korkulacak bir şey değildir.",
+        "Son zamanlarda içinde tuttuğun duygular varsa soğan, onları biriyle paylaşmanın sana iyi geleceğini söylüyor olabilir. Soğan aynı zamanda her yemeğin temelidir: göze çarpmaz ama olmadan olmaz. Hayatında sessizce destek olan insanların değerini de anlatır."
+      ],
+      "variants": [
+        ["Rüyada soğan doğramak", "Soğan doğrarken ağlamak, içini döküp hafifleyeceğin bir döneme yorulur."],
+        ["Rüyada soğan soymak", "Soğan soymak, bir konunun ayrıntılarını tek tek çözeceğin şeklinde okunur."],
+        ["Rüyada yeşil soğan görmek", "Taze yeşil soğan, yeni bir başlangıca ve sağlığa işaret eder."],
+        ["Rüyada çuval dolusu soğan görmek", "Çuval dolusu soğan, evde eksik olmayan bir bolluğu anlatır."]
+      ],
+      "good": "Genelde iyiye yorulur. Soğan, açılan meseleler ve dökülen dertler demektir.",
+      "match": ["soğan", "soğanı", "soğanlar", "yeşil soğan", "soğan doğramak"]
+    },
+    "en": {
+      "name": "Onion",
+      "title": "Dreaming of onions",
+      "short": "Dreaming of onions is read as a situation revealing itself layer by layer, feelings you can finally let out, and health.",
+      "meaning": [
+        "With its layers, the onion is linked to a matter that opens up slowly. Peeling an onion means seeing what is really going on one layer at a time. Crying while chopping onions is read in old dream books as letting out a worry and feeling lighter, nothing to fear.",
+        "If you have been keeping feelings inside, onions may say that sharing them would help. Onions are also the base of nearly every dish: you hardly notice them, but nothing works without them. The dream can point to people who quietly hold you up."
+      ],
+      "variants": [
+        ["Chopping onions", "Crying while chopping onions means letting a worry out and feeling lighter."],
+        ["Peeling an onion", "Peeling an onion means working through the details of something one by one."],
+        ["Spring onions", "Fresh spring onions point to a new start and good health."],
+        ["A sack of onions", "A sack of onions stands for a home that never runs short."]
+      ],
+      "good": "Mostly a good sign of things opening up and worries released.",
+      "match": ["onion", "onions", "spring onion", "chopping onions"]
+    }
+  },
+  {
+    "id": "garlic",
+    "cat": "food",
+    "related": ["onion", "pepper", "vegetable-garden"],
+    "tr": {
+      "name": "Sarımsak",
+      "title": "Rüyada sarımsak görmek",
+      "short": "Rüyada sarımsak görmek korunma, sağlığın güçlenmesi ve seni yoran şeylerden uzak durma isteği olarak yorumlanır.",
+      "meaning": [
+        "Sarımsak, halk kültüründe kötü gözden koruduğuna inanılan, kapılara asılan bir şeydir. Tabirlerde de bu yüzden korunmaya, şifaya ve sağlığın güçlenmesine yorulur. Bu inanış bir masal tadındadır elbette, ama rüyadaki sarımsak çoğu zaman kendini güvende hissetme isteğini anlatır.",
+        "Son zamanlarda seni yoran insanlar ya da ortamlar varsa sarımsak, onlara karşı sınır koymanın zamanı geldiğini söylüyor olabilir. Kokusu güçlü olduğu için, bir konuda net ve kararlı durmanın işe yarayacağını da anlatır. Sarımsaklı bir yemek yemek ise hastalıktan ya da yorgunluktan toparlanmaya işaret eder."
+      ],
+      "variants": [
+        ["Rüyada sarımsak yemek", "Sarımsak yemek, gücünü toplayacağın ve sağlığının güçleneceği şeklinde yorumlanır."],
+        ["Rüyada sarımsak soymak", "Sarımsak soymak, küçük ama uğraştırıcı bir işi sabırla bitireceğin anlamına gelir."],
+        ["Rüyada kapıda sarımsak asılı görmek", "Kapıya asılı sarımsak, evini ve sevdiklerini koruma isteğini anlatır. Masalsı ve iyi niyetli bir semboldür."],
+        ["Rüyada sarımsak kokusu almak", "Sarımsak kokusu, birine karşı net bir sınır çizeceğin bir döneme işaret eder."]
+      ],
+      "good": "İyiye yorulur. Sarımsak, korunma ve sağlık demektir.",
+      "match": ["sarımsak", "sarımsağı", "sarımsaklar", "sarımsaklı", "diş sarımsak"]
+    },
+    "en": {
+      "name": "Garlic",
+      "title": "Dreaming of garlic",
+      "short": "Dreaming of garlic is read as protection, stronger health and a wish to keep draining things at a distance.",
+      "meaning": [
+        "In Turkish folk culture garlic is hung by doors and believed to ward off the evil eye. Dream books follow suit and link it to protection, healing and better health. The belief is folklore, of course, but garlic in a dream often reflects a wish to feel safe.",
+        "If certain people or places have been draining you, garlic may say it is time to set a boundary. Its strong smell also suggests that standing firm and clear on something will work. Eating a garlicky dish points to recovering from illness or exhaustion."
+      ],
+      "variants": [
+        ["Eating garlic", "Eating garlic means gathering your strength and better health."],
+        ["Peeling garlic", "Peeling garlic points to a small, fiddly task you will finish patiently."],
+        ["Garlic hanging by a door", "Garlic by the door reflects a wish to protect your home and loved ones. It is a folk image with kind intentions."],
+        ["Smelling garlic", "A strong garlic smell suggests drawing a clear line with someone."]
+      ],
+      "good": "A good sign of protection and health.",
+      "match": ["garlic", "clove of garlic", "garlicky"]
+    }
+  },
+  {
+    "id": "pepper",
+    "cat": "food",
+    "related": ["tomato", "garlic", "vegetable-garden"],
+    "tr": {
+      "name": "Biber",
+      "title": "Rüyada biber görmek",
+      "short": "Rüyada biber görmek hayatına renk katacak bir hareketlilik, cesaret ve biraz heyecan olarak yorumlanır.",
+      "meaning": [
+        "Biber, rengine ve acılığına göre farklı yorumlanır. Yeşil biber tazeliğe ve yeni bir başlangıca, kırmızı biber canlılığa ve tutkulu bir enerjiye yorulur. Tatlı biber rahat bir döneme, acı biber ise kısa süren bir tartışmanın ardından gelen netliğe işaret sayılır.",
+        "Hayatın biraz tekdüze geçiyorsa biber, ona renk ve heyecan katma isteğini anlatıyor olabilir. Yeni bir şey denemek, sevmediğin bir rutini değiştirmek iyi gelecek. Acı biber yediysen, söylemekten çekindiğin bir şeyi dile getirmenin zamanı gelmiş olabilir."
+      ],
+      "variants": [
+        ["Rüyada acı biber yemek", "Acı biber yemek, kısa bir gerginliğin ardından işlerin netleşeceği şeklinde yorumlanır."],
+        ["Rüyada kırmızı biber görmek", "Kırmızı biber, enerjinin ve cesaretin arttığı canlı bir döneme işaret eder."],
+        ["Rüyada yeşil biber görmek", "Yeşil biber, tazelik ve yeni bir başlangıç olarak okunur."],
+        ["Rüyada biber dolması yapmak", "Biber dolması yapmak, bir işi özenle doldurup güzel bir sonuca götüreceğini anlatır."]
+      ],
+      "good": "Genelde iyiye yorulur. Biber, canlılık ve cesaret demektir.",
+      "match": ["biber", "biberi", "biberler", "acı biber", "pul biber", "dolma biber", "sivri biber"]
+    },
+    "en": {
+      "name": "Peppers",
+      "title": "Dreaming of peppers",
+      "short": "Dreaming of peppers points to a lively change, courage and a little excitement in your life.",
+      "meaning": [
+        "Peppers are read by colour and heat. Green peppers stand for freshness and a new start, red ones for liveliness and passionate energy. Sweet peppers point to an easy time, while hot peppers suggest a brief argument that leaves things clearer.",
+        "If life has been a bit monotonous, peppers may reflect a wish for more colour and excitement. Trying something new or changing a routine you dislike will help. If you ate a hot pepper, it may be time to say something you have been holding back."
+      ],
+      "variants": [
+        ["Eating hot peppers", "Eating a hot pepper suggests brief tension followed by clarity."],
+        ["Red peppers", "Red peppers point to more energy and courage."],
+        ["Green peppers", "Green peppers stand for freshness and a new start."],
+        ["Stuffed peppers", "Making stuffed peppers means filling a task with care and getting a lovely result."]
+      ],
+      "good": "Mostly a good sign of energy and courage.",
+      "match": ["pepper", "peppers", "chili", "chilli", "hot pepper", "bell pepper"]
+    }
+  },
+  {
+    "id": "potato",
+    "cat": "food",
+    "related": ["onion", "harvest", "vegetable-garden"],
+    "tr": {
+      "name": "Patates",
+      "title": "Rüyada patates görmek",
+      "short": "Rüyada patates görmek sade ama sağlam bir kazanç, ev içinde rahatlık ve temelleri güçlü bir dönem olarak yorumlanır.",
+      "meaning": [
+        "Patates toprağın altında büyür ve sofraların en güvenilir yiyeceklerindendir. Tabirlerde bu yüzden gösterişsiz ama sağlam bir kazanca, evde eksik olmayan bir rahatlığa yorulur. Topraktan patates çıkarmak, gözden uzak yürüttüğün bir emeğin bol karşılık vereceği şeklinde okunur.",
+        "Patates rüyası çoğu zaman gündelik güvenlik ihtiyacını anlatır. Büyük hayaller kadar, karnını doyuracak sade şeyler de önemlidir. Şu sıralar temelini sağlam atmaya çalıştığın bir iş varsa doğru yoldasın. Patates kızartması ise kendini küçük bir keyifle ödüllendirmen gerektiğini söyler."
+      ],
+      "variants": [
+        ["Rüyada patates soymak", "Patates soymak, sıradan görünen bir işi sabırla bitirip rahat edeceğin diye yorumlanır."],
+        ["Rüyada topraktan patates çıkarmak", "Patates hasadı, sessizce yürüttüğün emeğin bol karşılık vereceğine işaret eder."],
+        ["Rüyada patates kızartması yemek", "Patates kızartması, kendini şımartacağın küçük ve keyifli bir anı anlatır."],
+        ["Rüyada filizlenmiş patates görmek", "Filiz vermiş patates, beklettiğin bir fikrin kendiliğinden büyümeye başladığını söyler."]
+      ],
+      "good": "İyiye yorulur. Patates, sağlam temeller ve ev içinde rahatlık demektir.",
+      "match": ["patates", "patatesi", "patatesler", "patates kızartması", "patates püresi"]
+    },
+    "en": {
+      "name": "Potato",
+      "title": "Dreaming of potatoes",
+      "short": "Dreaming of potatoes is read as modest but solid income, comfort at home and a time of strong foundations.",
+      "meaning": [
+        "Potatoes grow underground and are one of the most reliable foods on any table. Dream books link them to gains that are not flashy but solid, and to a home that does not go short. Digging potatoes up suggests effort you have made out of sight will pay off well.",
+        "Potato dreams are often about everyday security. Simple things that keep you fed matter as much as big dreams. If you are laying the groundwork for something, you are on the right track. Chips or fries suggest rewarding yourself with a small treat."
+      ],
+      "variants": [
+        ["Peeling potatoes", "Peeling potatoes means finishing an ordinary task patiently and feeling relieved."],
+        ["Digging up potatoes", "Digging potatoes points to quiet work paying off generously."],
+        ["Eating fries", "Eating fries points to a small, happy treat for yourself."],
+        ["Sprouting potatoes", "A sprouting potato suggests an idea you shelved has started to grow on its own."]
+      ],
+      "good": "A good sign of solid foundations and comfort at home.",
+      "match": ["potato", "potatoes", "mashed potatoes", "chips"]
+    }
+  },
+  {
+    "id": "aubergine",
+    "cat": "food",
+    "related": ["tomato", "pepper", "vegetable-garden"],
+    "tr": {
+      "name": "Patlıcan",
+      "title": "Rüyada patlıcan görmek",
+      "short": "Rüyada patlıcan görmek bolluk, misafirli sofralar ve biraz emekle güzelleşen işler olarak yorumlanır.",
+      "meaning": [
+        "Patlıcan, Türk mutfağında yüzlerce yemeğe giren, yaz sofralarının baş tacıdır. Tabirlerde mor ve parlak bir patlıcan görmek, bolluğa, kalabalık bir sofraya ve evine gelecek misafirlere yorulur. Patlıcan közlemek ise biraz uğraş isteyen ama sonunda lezzetli çıkan bir işe işaret eder.",
+        "Patlıcanın acılığını almak için tuzlanıp bekletilmesi gibi, bu rüya da bir konuda biraz sabırlı olursan sonucun tatlanacağını anlatabilir. Karnıyarık ya da musakka gibi bir yemek yapmak, sevdiklerin için gösterdiğin emeğin takdir edileceği şeklinde okunur."
+      ],
+      "variants": [
+        ["Rüyada patlıcan közlemek", "Patlıcan közlemek, biraz zahmetli ama sonu lezzetli bir işe yorulur."],
+        ["Rüyada patlıcan yemeği yapmak", "Patlıcan yemeği yapmak, emeğinin evde takdir göreceğine ve misafir ağırlayacağına işaret eder."],
+        ["Rüyada mor patlıcan görmek", "Parlak mor patlıcan, bolluk ve keyifli bir yaz dönemi olarak okunur."],
+        ["Rüyada acı patlıcan yemek", "Acı çıkan patlıcan, aceleye getirilmiş bir işi anlatır. Biraz beklemek yeter."]
+      ],
+      "good": "İyiye yorulur. Patlıcan, bolluk ve misafirli sofralar demektir.",
+      "match": ["patlıcan", "patlıcanı", "patlıcanlar", "karnıyarık", "musakka", "közlenmiş patlıcan"]
+    },
+    "en": {
+      "name": "Aubergine",
+      "title": "Dreaming of aubergines",
+      "short": "Dreaming of aubergines (eggplants) is read as plenty, tables full of guests and work that turns out well with a little effort.",
+      "meaning": [
+        "Aubergine, or eggplant, goes into hundreds of Turkish dishes and is the star of summer cooking. A glossy purple aubergine in a dream points to plenty, a crowded table and guests coming over. Roasting aubergines over a flame suggests a task that takes some effort but ends up delicious.",
+        "Aubergines are salted and left to rest to take the bitterness out, so the dream may say a bit of patience will sweeten a situation. Cooking a classic aubergine dish for others means the care you put into your people will be appreciated."
+      ],
+      "variants": [
+        ["Roasting aubergines", "Charring aubergines points to a fiddly job with a tasty result."],
+        ["Cooking an aubergine dish", "Making an aubergine dish means your effort will be appreciated at home."],
+        ["A shiny purple aubergine", "A shiny aubergine stands for plenty and a pleasant summer."],
+        ["A bitter aubergine", "A bitter aubergine points to something rushed. Waiting a little fixes it."]
+      ],
+      "good": "A good sign of plenty and full tables.",
+      "match": ["aubergine", "aubergines", "eggplant", "eggplants"]
+    }
+  },
+  {
+    "id": "carrot",
+    "cat": "food",
+    "related": ["potato", "vegetable-garden", "harvest"],
+    "tr": {
+      "name": "Havuç",
+      "title": "Rüyada havuç görmek",
+      "short": "Rüyada havuç görmek sağlık, net bir görüş ve hedefe yaklaşmak olarak yorumlanır.",
+      "meaning": [
+        "Havuç, parlak turuncu rengi ve toprağın derinliğine uzanan yapısıyla tabirlerde sağlığa ve sağlam köklere yorulur. Taze havuç görmek, enerjinin artacağı ve işlerinde ilerleyeceğin bir dönemi anlatır. Havucun göze iyi geldiğine dair eski inanış, rüyada da bir konuyu daha net göreceğin şeklinde okunur.",
+        "Önünde bir hedef varsa havuç, sana motivasyon veren şeyin ne olduğunu sorgulamanı söylüyor olabilir. Seni gerçekten heyecanlandıran bir ödül varsa ona doğru ilerlemek kolaylaşır. Topraktan havuç çekmek ise saklı kalmış bir yeteneğini ortaya çıkaracağın diye yorumlanır."
+      ],
+      "variants": [
+        ["Rüyada havuç yemek", "Havuç yemek, sağlığın güçleneceği ve kafanın netleşeceği bir döneme yorulur."],
+        ["Rüyada topraktan havuç çekmek", "Havuç çekmek, gizli kalmış bir yeteneğini ya da fırsatı ortaya çıkaracağın şeklinde okunur."],
+        ["Rüyada havuç rendelemek", "Havuç rendelemek, büyük bir işi küçük parçalara ayırıp kolayca bitireceğini anlatır."],
+        ["Rüyada tavşana havuç vermek", "Bir tavşana havuç vermek, küçük bir iyiliğin seni çok mutlu edeceğine işaret eder."]
+      ],
+      "good": "İyiye yorulur. Havuç, sağlık ve hedefe yaklaşmak demektir.",
+      "match": ["havuç", "havucu", "havuçlar", "havuç suyu"]
+    },
+    "en": {
+      "name": "Carrot",
+      "title": "Dreaming of carrots",
+      "short": "Dreaming of carrots is read as good health, seeing clearly and getting closer to a goal.",
+      "meaning": [
+        "Bright orange and reaching deep into the soil, carrots are linked to health and strong roots. Fresh carrots point to more energy and progress at work. The old belief that carrots are good for your eyes carries over into dreams as seeing a situation more clearly.",
+        "If you have a goal in front of you, the carrot may ask what actually motivates you. When the reward truly excites you, moving towards it gets easier. Pulling a carrot from the ground is read as bringing out a hidden talent."
+      ],
+      "variants": [
+        ["Eating carrots", "Eating carrots points to better health and a clearer head."],
+        ["Pulling carrots from the ground", "Pulling carrots means uncovering a hidden talent or chance."],
+        ["Grating carrots", "Grating carrots means breaking a big job into small, easy pieces."],
+        ["Feeding a carrot to a rabbit", "Feeding a rabbit a carrot suggests a small kindness that makes you very happy."]
+      ],
+      "good": "A good sign of health and getting closer to a goal.",
+      "match": ["carrot", "carrots"]
+    }
+  },
+  {
+    "id": "beans",
+    "cat": "food",
+    "related": ["lentils", "seeds", "rice"],
+    "tr": {
+      "name": "Fasulye",
+      "title": "Rüyada fasulye görmek",
+      "short": "Rüyada fasulye görmek ev içinde bolluk, sade ama doyurucu bir hayat ve çoğalan küçük kazançlar olarak yorumlanır.",
+      "meaning": [
+        "Kuru fasulye, Türk sofralarının en sevilen ve en doyurucu yemeklerinden biridir. Tabirlerde fasulye görmek, evde eksik olmayan bir bolluğa ve sade ama mutlu bir düzene yorulur. Taze yeşil fasulye ise yeni başlayan, hızla büyüyecek bir işe işaret eder.",
+        "Fasulye sırığa tırmanarak büyür, bu yüzden bu rüya bir desteğe tutunarak ilerleyeceğin bir dönemi de anlatabilir. Yardım istemekten çekinme. Kuru fasulye pilav ise kalabalık, samimi ve gönlü bol bir aile sofrasına, bir de sevdiklerinle paylaşılan rahat bir öğlene işaret eder."
+      ],
+      "variants": [
+        ["Rüyada kuru fasulye yemek", "Kuru fasulye yemek, sade ama doyurucu bir mutluluğa ve rahat bir döneme yorulur."],
+        ["Rüyada taze fasulye görmek", "Taze yeşil fasulye, hızla büyüyecek yeni bir işe işaret eder."],
+        ["Rüyada fasulye ayıklamak", "Fasulye ayıklamak, işlerini sakin sakin düzene sokacağın şeklinde okunur."],
+        ["Rüyada fasulye ekmek", "Fasulye ekmek, küçük bir adımın beklenmedik ölçüde büyüyeceğini anlatır."]
+      ],
+      "good": "İyiye yorulur. Fasulye, bolluk ve sade bir mutluluk demektir.",
+      "match": ["fasulye", "fasulyesi", "kuru fasulye", "taze fasulye", "barbunya", "nohut", "bakla"]
+    },
+    "en": {
+      "name": "Beans",
+      "title": "Dreaming of beans",
+      "short": "Dreaming of beans is read as plenty at home, a simple but filling life and small gains multiplying.",
+      "meaning": [
+        "Bean stew with rice is one of Turkey's most loved comfort meals. Dream books link beans to a household that never goes short and a simple, happy routine. Fresh green beans point to something just starting that will grow quickly.",
+        "Bean plants climb a pole as they grow, so the dream can describe a period when you move forward with some support. Do not be shy about asking for help. A big pot of beans also points to a crowded, warm family table and a relaxed lunch with people you love."
+      ],
+      "variants": [
+        ["Eating bean stew", "Eating bean stew points to simple, filling happiness and an easy stretch."],
+        ["Green beans", "Fresh green beans suggest a new project that will grow fast."],
+        ["Sorting beans", "Sorting beans means calmly putting your affairs in order."],
+        ["Planting beans", "Planting beans means a small step that will grow more than you expect."]
+      ],
+      "good": "A good sign of plenty and simple happiness.",
+      "match": ["bean", "beans", "green beans", "chickpeas", "kidney beans"]
+    }
+  },
+  {
+    "id": "lentils",
+    "cat": "food",
+    "related": ["soup", "beans", "rice"],
+    "tr": {
+      "name": "Mercimek",
+      "title": "Rüyada mercimek görmek",
+      "short": "Rüyada mercimek görmek küçük taneler gibi biriken kazanç, sağlık ve evde sıcak bir huzur olarak yorumlanır.",
+      "meaning": [
+        "Mercimek, küçücük taneleriyle tabirlerde birikerek çoğalan kazanca yorulur. Kırmızı mercimek sıcak bir ev ortamına ve sağlığa, yeşil mercimek ise taze bir başlangıca ve umuda işaret sayılır. Bir çuval mercimek, uzun süre yetecek bir bolluk olarak okunur.",
+        "Mercimek çorbası pek çok kişi için annesinin mutfağını ve hasta olduğu günlerde gösterilen ilgiyi hatırlatır. Bu rüya sade bir ilgiye ve sıcaklığa ihtiyaç duyduğunu anlatıyor olabilir. Mercimekli köfte yoğurmak ise arkadaşlarla bir araya gelip el birliğiyle güzel bir şey yapacağına işaret eder."
+      ],
+      "variants": [
+        ["Rüyada mercimek ayıklamak", "Mercimek ayıklamak, küçük ayrıntılara gösterdiğin özenin karşılık bulacağı diye yorumlanır."],
+        ["Rüyada kırmızı mercimek görmek", "Kırmızı mercimek, sıcak bir ev huzuruna ve sağlığa işaret eder."],
+        ["Rüyada mercimek köftesi yapmak", "Mercimek köftesi yoğurmak, dostlarla el birliğiyle yapılan keyifli bir işi anlatır."],
+        ["Rüyada mercimek dökülmesi", "Dökülen mercimek, dağınık giden küçük harcamaları toparlaman gerektiğini söyler."]
+      ],
+      "good": "İyiye yorulur. Mercimek, biriken kazanç ve ev sıcaklığı demektir.",
+      "match": ["mercimek", "mercimeği", "kırmızı mercimek", "yeşil mercimek", "mercimek köftesi"]
+    },
+    "en": {
+      "name": "Lentils",
+      "title": "Dreaming of lentils",
+      "short": "Dreaming of lentils is read as gains adding up like tiny grains, good health and warm peace at home.",
+      "meaning": [
+        "Lentils are tiny, so dream books link them to income that grows by adding up. Red lentils point to a warm home and good health, green lentils to a fresh start and hope. A sack of lentils is read as plenty that will last a long time.",
+        "For many Turks, lentil soup is the taste of their mother's kitchen and of being looked after when they were ill. The dream may show you need some simple care and warmth. Kneading lentil patties together is read as friends making something good by joining forces."
+      ],
+      "variants": [
+        ["Sorting lentils", "Picking through lentils means your attention to detail will be rewarded."],
+        ["Red lentils", "Red lentils point to a warm, peaceful home and good health."],
+        ["Making lentil patties", "Making mercimek köftesi, lentil and bulgur patties, means a fun group effort with friends."],
+        ["Spilled lentils", "Spilled lentils suggest gathering up scattered small expenses."]
+      ],
+      "good": "A good sign of growing gains and home comfort.",
+      "match": ["lentil", "lentils", "red lentils", "lentil soup"]
+    }
+  },
+  {
+    "id": "wheat",
+    "cat": "food",
+    "related": ["bread", "harvest", "seeds"],
+    "tr": {
+      "name": "Buğday",
+      "title": "Rüyada buğday görmek",
+      "short": "Rüyada buğday görmek bolluk, emeğin karşılığı ve uzun süre yetecek bir kazanç olarak yorumlanır.",
+      "meaning": [
+        "Buğday, ekmeğin kaynağı ve Anadolu'nun en eski bolluk simgesidir. Tabirlerde altın sarısı başaklar görmek, emeğinin karşılığını bol bol alacağına ve evinde eksik olmayan bir rahatlığa yorulur. Rüzgarda dalgalanan bir buğday tarlası ise huzurlu ve verimli bir döneme işaret eder.",
+        "Uzun süredir emek verdiğin bir iş varsa buğday, onun hasat zamanının yaklaştığını söylüyor olabilir. Buğday tanesi gibi küçük başlayan şeylerin büyüyüp bir sofrayı doyurabileceğini de hatırlatır. Buğdayı biriyle paylaşmak, kazancını çevrenle bölüşeceğin ve bunun sana mutluluk getireceği şeklinde okunur."
+      ],
+      "variants": [
+        ["Rüyada buğday tarlası görmek", "Sararmış bir buğday tarlası, bolluğun ve rahat günlerin yaklaştığına işaret eder."],
+        ["Rüyada buğday başağı görmek", "Dolgun başaklar, emeğinin meyvesini toplayacağın bir dönemi anlatır."],
+        ["Rüyada buğday biçmek", "Buğday biçmek, uzun süren bir işi tamamlayıp karşılığını alacağın şeklinde yorumlanır."],
+        ["Rüyada buğday ekmek", "Buğday ekmek, geleceğe dönük sağlam bir adım atacağına işaret eder."]
+      ],
+      "good": "Çok iyiye yorulur. Buğday, bolluk ve emeğin karşılığı demektir.",
+      "match": ["buğday", "buğdayı", "başak", "başaklar", "buğday tarlası", "ekin", "arpa"]
+    },
+    "en": {
+      "name": "Wheat",
+      "title": "Dreaming of wheat",
+      "short": "Dreaming of wheat is read as plenty, effort rewarded and income that will last a long while.",
+      "meaning": [
+        "Wheat is where bread begins and one of Anatolia's oldest symbols of plenty. Golden ears of wheat in a dream point to being paid back generously for your work and a home with enough of everything. A wheat field swaying in the wind suggests a calm, fruitful period.",
+        "If you have been working on something for a long time, wheat says harvest time is coming. It also reminds you that things that start as small as a grain can grow to feed a whole table. Sharing wheat with someone means sharing your gains and being happier for it."
+      ],
+      "variants": [
+        ["A wheat field", "A golden wheat field means plenty and easy days are near."],
+        ["Ears of wheat", "Full ears of wheat point to collecting the fruit of your effort."],
+        ["Cutting wheat", "Cutting wheat means finishing long work and being rewarded."],
+        ["Sowing wheat", "Sowing wheat points to a solid step for the future."]
+      ],
+      "good": "A very good sign of plenty and rewarded effort.",
+      "match": ["wheat", "wheat field", "ears of wheat", "grain", "barley"]
+    }
+  },
+  {
+    "id": "flowers",
+    "cat": "food",
+    "related": ["rose", "flower-bouquet", "picking-flowers", "garden"],
+    "tr": {
+      "name": "Çiçek",
+      "title": "Rüyada çiçek görmek",
+      "short": "Rüyada çiçek görmek mutluluk, güzel haberler ve hayatında açılan yeni bir sayfa olarak yorumlanır.",
+      "meaning": [
+        "Çiçek, tabirlerde en sevindirici sembollerden biridir. Rengarenk açmış çiçekler görmek, hayatına neşe girecek, güzel haberler alacağın ve sevdiklerinle mutlu günler geçireceğin şeklinde yorumlanır. Tomurcuk halindeki çiçekler henüz başlayan bir umuda, tam açmış olanlar ise gerçekleşmiş bir sevince işaret sayılır.",
+        "Kendini yeniden canlanmış, toparlanmış hissettiğin bir dönemdeysen çiçek bunu yansıtıyor olabilir. Bir süredir durgunsan da yakında bir şeylerin açılacağını, rengin geri geleceğini söyler. Çiçeğin rengi de yorumu inceltir: sarı neşe, kırmızı sevgi, beyaz huzur, mor ise merak ve yaratıcılık olarak okunur."
+      ],
+      "variants": [
+        ["Rüyada çiçek açması", "Gözünün önünde bir çiçeğin açması, beklediğin bir şeyin gerçekleşmeye başladığını anlatır."],
+        ["Rüyada saksıda çiçek görmek", "Saksı çiçeği, evine özen gösterdiğin ve orada huzur bulduğun bir döneme işaret eder."],
+        ["Rüyada çiçek sulamak", "Çiçek sulamak, bir ilişkiye ya da işe verdiğin emeğin karşılığını göreceğin şeklinde yorumlanır."],
+        ["Rüyada solmuş çiçek görmek", "Solmuş çiçek, biraz ilgi bekleyen bir konuyu hatırlatır. Su verirsen yeniden canlanır."],
+        ["Rüyada çiçek tarlası görmek", "Uçsuz bucaksız bir çiçek tarlası, bolluk, neşe ve özgür hissedeceğin günler olarak okunur."]
+      ],
+      "good": "Çok iyiye yorulur. Çiçek, mutluluk, haber ve yenilenme demektir.",
+      "match": ["çiçek", "çiçeği", "çiçekler", "çiçekli", "tomurcuk", "saksı çiçeği"]
+    },
+    "en": {
+      "name": "Flowers",
+      "title": "Dreaming of flowers",
+      "short": "Dreaming of flowers is read as happiness, good news and a new page opening in your life.",
+      "meaning": [
+        "Flowers are among the happiest dream symbols. Colourful flowers in bloom point to joy coming into your life, good news and happy days with people you love. Buds stand for a hope that is only just beginning, full blooms for a joy that has already arrived.",
+        "If you have been feeling revived lately, flowers may reflect that. If you have felt stuck, they suggest something is about to open and colour will come back. The colour shades the meaning: yellow for cheer, red for love, white for calm, purple for curiosity and creativity."
+      ],
+      "variants": [
+        ["A flower blooming", "Watching a flower open means something you waited for is starting to happen."],
+        ["Potted flowers", "Potted flowers point to caring for your home and finding peace there."],
+        ["Watering flowers", "Watering flowers means the care you give a relationship or project will show results."],
+        ["Wilted flowers", "Wilted flowers point to something that needs a bit of attention. Water it and it revives."],
+        ["A field of flowers", "A field full of flowers means plenty, joy and days when you feel free."]
+      ],
+      "good": "A very good sign of happiness, news and renewal.",
+      "match": ["flower", "flowers", "blossom", "blossoms", "bloom", "blooming", "bud"]
+    }
+  },
+  {
+    "id": "rose",
+    "cat": "food",
+    "related": ["red-rose", "white-rose", "flower-bouquet", "garden"],
+    "tr": {
+      "name": "Gül",
+      "title": "Rüyada gül görmek",
+      "short": "Rüyada gül görmek sevgi, güzellik ve gönlünü ferahlatacak bir haber olarak yorumlanır.",
+      "meaning": [
+        "Gül, Türk kültüründe çiçeklerin en zarifi, şiirlerin ve türkülerin baş tacıdır. Tabirlerde gül görmek, sevgiye, beğenilmeye ve içini açacak güzel bir habere yorulur. Gül bahçesi huzurlu ve neşeli bir döneme, gül kokusu ise uzaktan gelecek sevindirici bir söze işaret eder.",
+        "Gül dikensiz olmaz derler. Rüyanda gülün dikeni battıysa, güzel bir şeyin küçük bir zahmetle geleceğini anlatır, korkulacak bir şey değildir. Kendine değer verdiğin, aynaya daha sevgiyle baktığın bir dönemdeysen gül bunu yansıtıyor olabilir. Gül suyu ise ferahlama ve kendini yenilemeyle ilgilidir."
+      ],
+      "variants": [
+        ["Rüyada gül koklamak", "Gül koklamak, gönlünü hoş edecek bir haber ya da tatlı bir söz olarak yorumlanır."],
+        ["Rüyada gül dikeni batması", "Dikenin batması, güzel bir sonucun küçük bir zahmetle geleceğini anlatır."],
+        ["Rüyada gül bahçesi görmek", "Gül bahçesi, huzurlu, neşeli ve sevgi dolu günlere işaret eder."],
+        ["Rüyada pembe gül görmek", "Pembe gül, tatlı bir hayranlığa ve yeni başlayan bir dostluğa yorulur."],
+        ["Rüyada sarı gül görmek", "Sarı gül, neşeye ve dostluğa işaret eder. Bazı tabirlerde küçük bir kıskançlık olarak da okunur ama çabuk geçer."]
+      ],
+      "good": "Çok iyiye yorulur. Gül, sevgi, güzellik ve güzel haber demektir.",
+      "match": ["gül", "gülü", "güller", "gülleri", "gül bahçesi", "gül goncası", "gül kokusu", "pembe gül", "sarı gül"]
+    },
+    "en": {
+      "name": "Rose",
+      "title": "Dreaming of roses",
+      "short": "Dreaming of roses is read as love, beauty and news that lifts your heart.",
+      "meaning": [
+        "In Turkish culture the rose is the most graceful of flowers and the favourite of poems and folk songs. Dream books link roses to love, being admired and good news. A rose garden points to a calm, happy stretch, and the smell of roses to kind words arriving from someone far away.",
+        "There is no rose without thorns, as the saying goes. If a thorn pricked you in the dream, it means something lovely comes with a little effort, nothing to fear. If you have been treating yourself with more kindness lately, the rose may reflect that. Rose water is about refreshing and renewing yourself."
+      ],
+      "variants": [
+        ["Smelling a rose", "Smelling a rose points to happy news or a kind word."],
+        ["Pricked by a rose thorn", "A thorn prick means something lovely arrives with a little effort."],
+        ["A rose garden", "A rose garden points to calm, joyful, loving days."],
+        ["Pink roses", "Pink roses suggest sweet admiration and a new friendship."],
+        ["Yellow roses", "Yellow roses point to cheer and friendship, with a passing touch of jealousy in some readings."]
+      ],
+      "good": "A very good sign of love, beauty and good news.",
+      "match": ["rose", "roses", "rose garden", "rosebud", "pink rose", "yellow rose", "rose thorn"]
+    }
+  },
+  {
+    "id": "red-rose",
+    "cat": "food",
+    "related": ["rose", "white-rose", "flower-bouquet"],
+    "tr": {
+      "name": "Kırmızı gül",
+      "title": "Rüyada kırmızı gül görmek",
+      "short": "Rüyada kırmızı gül görmek derin bir sevgi, tutku ve sana duyulan içten bir hayranlık olarak yorumlanır.",
+      "meaning": [
+        "Kırmızı gül, sevginin en bilinen simgesidir. Tabirlerde kırmızı gül görmek, kalbinde yer eden birinin sana değer verdiğine, ilişkilerinde sıcak ve tutkulu bir döneme girileceğine yorulur. Tazecik açmış bir kırmızı gül, yeni filizlenen bir sevgiye ya da güçlenen bir bağa işaret eder.",
+        "Kırmızı gül yalnızca bir başkasına duyulan sevgiyi değil, kendine duyduğun sevgiyi de anlatabilir. Kendini güzel ve güçlü hissettiğin bir dönemde bu rüya sıkça görülür. Bir sevdiğinle arandaki sıcaklığı canlandırmak için küçük bir jest yapmanın tam zamanı olabilir."
+      ],
+      "variants": [
+        ["Rüyada kırmızı gül almak", "Birinden kırmızı gül almak, o kişinin sana içten bir sevgi ve hayranlık beslediğine yorulur."],
+        ["Rüyada kırmızı gül vermek", "Kırmızı gül vermek, duygularını açıkça göstereceğin ve karşılık bulacağın şeklinde okunur."],
+        ["Rüyada kırmızı gül goncası görmek", "Kırmızı gonca, yeni filizlenen bir sevgiye ya da başlayan bir dostluğa işaret eder."],
+        ["Rüyada solmuş kırmızı gül görmek", "Solmuş kırmızı gül, biraz ihmal edilmiş bir ilişkiyi hatırlatır. Küçük bir ilgi onu canlandırır."]
+      ],
+      "good": "Çok iyiye yorulur. Kırmızı gül, sevgi ve tutku demektir.",
+      "match": ["kırmızı gül", "kırmızı güller", "al gül", "kırmızı gonca"]
+    },
+    "en": {
+      "name": "Red rose",
+      "title": "Dreaming of a red rose",
+      "short": "Dreaming of a red rose is read as deep affection, passion and sincere admiration for you.",
+      "meaning": [
+        "The red rose is the best-known symbol of love. Dream books read it as someone close to your heart valuing you, and a warm, passionate time in your relationships. A freshly opened red rose points to new affection or a bond growing stronger.",
+        "A red rose is not only about love for someone else; it can be about love for yourself. It often appears when you feel beautiful and strong. It may also be the right moment for a small gesture that rekindles warmth with someone you love."
+      ],
+      "variants": [
+        ["Receiving a red rose", "Being given a red rose means that person holds real affection and admiration for you."],
+        ["Giving a red rose", "Giving a red rose means you will show your feelings openly and be met warmly."],
+        ["A red rosebud", "A red bud points to new affection or a budding friendship."],
+        ["A wilted red rose", "A wilted red rose points to a relationship that needs a little attention to bloom again."]
+      ],
+      "good": "A very good sign of love and passion.",
+      "match": ["red rose", "red roses", "red rosebud"]
+    }
+  },
+  {
+    "id": "white-rose",
+    "cat": "food",
+    "related": ["rose", "red-rose", "lily"],
+    "tr": {
+      "name": "Beyaz gül",
+      "title": "Rüyada beyaz gül görmek",
+      "short": "Rüyada beyaz gül görmek huzur, temiz bir başlangıç ve içten bir dostluk olarak yorumlanır.",
+      "meaning": [
+        "Beyaz gül, saflığın, iç huzurunun ve temiz duyguların simgesidir. Tabirlerde beyaz gül görmek, kafanı yoran bir konunun sakinleşeceğine, kalbinin hafifleyeceğine ve sana iyi gelecek bir insanın hayatına gireceğine yorulur. Bembeyaz açmış güller, yeni ve temiz bir sayfaya işaret eder.",
+        "Bir kırgınlıktan sonra barışmak, geçmişi geride bırakmak istiyorsan beyaz gül bu isteği anlatıyor olabilir. Gösterişsiz ama sağlam bir dostluk ya da sakin bir sevgi de bu rüyanın yorumları arasındadır. Kendini sadeleştirmek, fazlalıkları bırakmak sana iyi gelecek."
+      ],
+      "variants": [
+        ["Rüyada beyaz gül almak", "Birinden beyaz gül almak, o kişinin sana içten ve temiz bir dostluk sunduğuna yorulur."],
+        ["Rüyada beyaz gül koklamak", "Beyaz gül koklamak, kafanı dinleyeceğin huzurlu bir döneme işaret eder."],
+        ["Rüyada beyaz gül bahçesi görmek", "Beyaz güllerle dolu bir bahçe, temiz bir başlangıç ve sakin günler olarak okunur."],
+        ["Rüyada beyaz gül vermek", "Beyaz gül vermek, bir kırgınlığı geride bırakıp barışacağın anlamına gelir."]
+      ],
+      "good": "Çok iyiye yorulur. Beyaz gül, huzur, barış ve temiz bir başlangıç demektir.",
+      "match": ["beyaz gül", "beyaz güller", "ak gül"]
+    },
+    "en": {
+      "name": "White rose",
+      "title": "Dreaming of a white rose",
+      "short": "Dreaming of a white rose is read as peace of mind, a clean start and a sincere friendship.",
+      "meaning": [
+        "The white rose stands for purity, inner calm and honest feelings. Dream books link it to a troubling matter settling down, a lighter heart and someone good coming into your life. Pure white roses in full bloom point to a fresh, clean page.",
+        "If you want to make peace after a hurt and leave the past behind, a white rose may reflect that wish. A quiet, solid friendship or calm affection is another common reading. Simplifying and letting go of extra weight will do you good."
+      ],
+      "variants": [
+        ["Receiving a white rose", "Being given a white rose means that person offers you a sincere, uncomplicated friendship."],
+        ["Smelling a white rose", "Smelling a white rose points to a calm period when your mind can rest."],
+        ["A garden of white roses", "A garden of white roses means a clean start and peaceful days."],
+        ["Giving a white rose", "Giving a white rose means letting go of a grudge and making peace."]
+      ],
+      "good": "A very good sign of peace, reconciliation and a clean start.",
+      "match": ["white rose", "white roses"]
+    }
+  },
+  {
+    "id": "tulip",
+    "cat": "food",
+    "related": ["flowers", "garden", "daisy"],
+    "tr": {
+      "name": "Lale",
+      "title": "Rüyada lale görmek",
+      "short": "Rüyada lale görmek baharın gelişi, zarif bir başlangıç ve kendini güzel hissedeceğin günler olarak yorumlanır.",
+      "meaning": [
+        "Lale, İstanbul'un ve baharın simgesidir. Her nisan parkları rengarenk süsleyen lale, tabirlerde yenilenmeye, uzun bir kışın ardından gelen neşeye ve zarif bir başlangıca yorulur. Kırmızı lale sevgiye, sarı lale neşeye, mor lale ise zarafete ve kendine güvene işaret sayılır.",
+        "Zor ya da durgun bir dönemi geride bırakıyorsan lale, baharın senin için de geldiğini söylüyor olabilir. Kendine özen göstermek, yeni bir şeyle başlamak ya da evine çiçek almak iyi gelir. Lale tarlası görmek, çevrende seni mutlu edecek pek çok güzel insanın olduğuna da işaret eder."
+      ],
+      "variants": [
+        ["Rüyada kırmızı lale görmek", "Kırmızı lale, sevgiye ve içten bir ilgiye yorulur."],
+        ["Rüyada sarı lale görmek", "Sarı lale, neşeli ve güneşli günlere işaret eder."],
+        ["Rüyada lale tarlası görmek", "Lale tarlası, bolluk, renk ve çevrendeki güzel insanlar olarak okunur."],
+        ["Rüyada lale soğanı dikmek", "Lale soğanı dikmek, bugün attığın bir adımın bir sonraki baharda çiçek açacağını anlatır."]
+      ],
+      "good": "Çok iyiye yorulur. Lale, bahar, yenilenme ve zarafet demektir.",
+      "match": ["lale", "laleler", "lale bahçesi", "lale tarlası"]
+    },
+    "en": {
+      "name": "Tulip",
+      "title": "Dreaming of tulips",
+      "short": "Dreaming of tulips is read as spring arriving, a graceful new start and days when you feel beautiful.",
+      "meaning": [
+        "The tulip is a symbol of Istanbul and of spring; every April the city's parks fill with them. Dream books link tulips to renewal, cheer after a long winter and an elegant fresh start. Red tulips point to love, yellow to cheerfulness, purple to grace and self-confidence.",
+        "If you are leaving a hard or flat stretch behind, tulips say spring is coming for you too. Treating yourself well, starting something new or buying flowers for your home would feel good. A field of tulips suggests there are many lovely people around you."
+      ],
+      "variants": [
+        ["Red tulips", "Red tulips point to love and sincere attention."],
+        ["Yellow tulips", "Yellow tulips point to cheerful, sunny days."],
+        ["A tulip field", "A tulip field means plenty, colour and good people around you."],
+        ["Planting tulip bulbs", "Planting bulbs means a step taken today will bloom next spring."]
+      ],
+      "good": "A very good sign of spring, renewal and grace.",
+      "match": ["tulip", "tulips", "tulip field"]
+    }
+  },
+  {
+    "id": "daisy",
+    "cat": "food",
+    "related": ["flowers", "picking-flowers", "grass"],
+    "tr": {
+      "name": "Papatya",
+      "title": "Rüyada papatya görmek",
+      "short": "Rüyada papatya görmek sade bir mutluluk, iç huzuru ve içten gelen bir neşe olarak yorumlanır.",
+      "meaning": [
+        "Papatya, kır çiçeklerinin en sadesi ve en neşelisidir. Tabirlerde papatya görmek, gösterişsiz ama gerçek bir mutluluğa, temiz kalpli insanlarla geçirilecek güzel günlere ve iç huzuruna yorulur. Papatyalarla dolu bir çayır, kaygısız ve hafif bir döneme işaret eder.",
+        "Papatya çocukluğu, kır yürüyüşlerini ve 'seviyor, sevmiyor' diye yaprak koparılan günleri hatırlatır. Bu rüya hayatı biraz daha sade ve hafif yaşama isteğini anlatıyor olabilir. Papatya çayı içmek ise yorgun zihnini dinlendirmenin, kendine sakin bir akşam ayırmanın zamanı geldiğini söyler."
+      ],
+      "variants": [
+        ["Rüyada papatya toplamak", "Papatya toplamak, küçük ama içten mutlulukları bir araya getireceğin bir döneme yorulur."],
+        ["Rüyada papatya falı bakmak", "Papatya yaprağı koparmak, bir konuda içinden geçeni merak ettiğini anlatır. Cevap çoğu zaman sende."],
+        ["Rüyada papatya tarlası görmek", "Papatya tarlası, kaygısız, hafif ve neşeli günlere işaret eder."],
+        ["Rüyada papatya çayı içmek", "Papatya çayı, dinlenmeye ve kafanı rahatlatmaya ihtiyacın olduğunu söyler."]
+      ],
+      "good": "Çok iyiye yorulur. Papatya, sade mutluluk ve huzur demektir.",
+      "match": ["papatya", "papatyalar", "papatya çayı", "kır çiçeği", "kır çiçekleri"]
+    },
+    "en": {
+      "name": "Daisy",
+      "title": "Dreaming of daisies",
+      "short": "Dreaming of daisies is read as simple happiness, inner calm and cheer that comes from within.",
+      "meaning": [
+        "Daisies are the simplest and most cheerful of wildflowers. Dream books link them to modest but real happiness, good days with kind-hearted people and peace of mind. A meadow full of daisies points to a light, carefree stretch.",
+        "Daisies bring back childhood, walks in the fields and plucking petals to the old 'loves me, loves me not' rhyme. The dream may reflect a wish to live more simply and lightly. Drinking chamomile tea suggests it is time to rest a tired mind and take a quiet evening for yourself."
+      ],
+      "variants": [
+        ["Picking daisies", "Picking daisies means gathering small, sincere joys."],
+        ["Plucking daisy petals", "Plucking petals shows curiosity about what someone feels. Often you already know."],
+        ["A field of daisies", "A daisy meadow points to carefree, light-hearted days."],
+        ["Chamomile tea", "Chamomile tea suggests you need rest and a calmer mind."]
+      ],
+      "good": "A very good sign of simple happiness and calm.",
+      "match": ["daisy", "daisies", "chamomile", "wildflower", "wildflowers"]
+    }
+  },
+  {
+    "id": "sunflower",
+    "cat": "food",
+    "related": ["flowers", "seeds", "harvest"],
+    "tr": {
+      "name": "Ayçiçeği",
+      "title": "Rüyada ayçiçeği görmek",
+      "short": "Rüyada ayçiçeği görmek iyimserlik, güneşe dönen bir hayat ve başarıya doğru ilerlemek olarak yorumlanır.",
+      "meaning": [
+        "Ayçiçeği, gün boyu yüzünü güneşe çeviren bir çiçektir. Tabirlerde bu yüzden iyimserliğe, umuda ve aydınlığa doğru ilerlemeye yorulur. Uzun boylu, sapsarı ayçiçekleri görmek, öne çıkacağın, takdir göreceğin ve kendine güveninin artacağı bir döneme işaret eder. Ayçiçeği tarlası, bolluk ve neşe sayılır.",
+        "Son zamanlarda seni aşağı çeken şeylerden uzaklaşıp iyi gelen şeylere yönelmek istiyorsan ayçiçeği bu isteği yansıtıyor olabilir. Neye yüzünü döndüğüne dikkat etmek iyi gelir. Çekirdek çitlemek ise arkadaşlarla geçirilecek uzun ve keyifli bir sohbete işaret eder."
+      ],
+      "variants": [
+        ["Rüyada ayçiçeği tarlası görmek", "Ayçiçeği tarlası, bolluk, neşe ve güneşli günler olarak yorumlanır."],
+        ["Rüyada ayçiçeği koparmak", "Ayçiçeği koparmak, bir başarıyı eline alacağın ve gururla taşıyacağın şeklinde okunur."],
+        ["Rüyada çekirdek çitlemek", "Çekirdek çitlemek, dostlarla uzun ve keyifli bir sohbete işaret eder."],
+        ["Rüyada başı eğik ayçiçeği görmek", "Başı eğik ayçiçeği, biraz yorgun olduğunu ve güneşe, yani dinlenmeye ihtiyacın olduğunu söyler."]
+      ],
+      "good": "Çok iyiye yorulur. Ayçiçeği, iyimserlik ve başarı demektir.",
+      "match": ["ayçiçeği", "ayçiçekleri", "gündöndü", "çekirdek", "ayçiçeği tarlası"]
+    },
+    "en": {
+      "name": "Sunflower",
+      "title": "Dreaming of sunflowers",
+      "short": "Dreaming of sunflowers is read as optimism, turning towards the light and moving towards success.",
+      "meaning": [
+        "Sunflowers turn their faces to follow the sun, so dream books link them to optimism, hope and moving towards the light. Tall, bright yellow sunflowers suggest a time when you stand out, get noticed and feel more confident. A sunflower field points to plenty and cheer.",
+        "If you want to step away from things that drag you down and turn towards what does you good, sunflowers may reflect that. Pay attention to what you turn your face to. Cracking sunflower seeds, a favourite Turkish pastime, points to long, easy conversations with friends."
+      ],
+      "variants": [
+        ["A sunflower field", "A field of sunflowers means plenty, cheer and sunny days."],
+        ["Picking a sunflower", "Picking a sunflower means holding a success in your hands proudly."],
+        ["Cracking sunflower seeds", "Cracking seeds points to a long, relaxed chat with friends."],
+        ["A drooping sunflower", "A drooping sunflower says you are a bit tired and need some sun and rest."]
+      ],
+      "good": "A very good sign of optimism and success.",
+      "match": ["sunflower", "sunflowers", "sunflower seeds"]
+    }
+  },
+  {
+    "id": "lily",
+    "cat": "food",
+    "related": ["white-rose", "flowers", "flower-bouquet"],
+    "tr": {
+      "name": "Zambak",
+      "title": "Rüyada zambak görmek",
+      "short": "Rüyada zambak görmek zarafet, iç huzuru ve yeni bir döneme sakin bir geçiş olarak yorumlanır.",
+      "meaning": [
+        "Zambak, uzun sapı ve zarif açan yapraklarıyla tabirlerde inceliğe, temizliğe ve iç huzuruna yorulur. Beyaz zambak görmek, kafanı karıştıran konuların durulacağına, sakin ve dengeli bir döneme gireceğine işaret eder. Kokusu güçlü bir zambak ise çevrende fark edilen, sözü dinlenen biri olacağın şeklinde okunur.",
+        "Hayatında bir değişim yaşıyorsan zambak, bu geçişin sakin ve zarif olacağını anlatıyor olabilir. Kendine biraz daha incelikle davranmak, acele etmemek iyi gelir. Su zambağı ya da nilüfer görmek, karmaşık bir ortamda bile sakin kalabileceğine işaret eder."
+      ],
+      "variants": [
+        ["Rüyada beyaz zambak görmek", "Beyaz zambak, iç huzuruna ve temiz bir başlangıca yorulur."],
+        ["Rüyada zambak koklamak", "Zambak koklamak, çevrende takdir göreceğin ve fark edileceğin bir döneme işaret eder."],
+        ["Rüyada nilüfer görmek", "Suyun üstünde açan nilüfer, karışık bir durumda bile sakin kalacağın şeklinde okunur."],
+        ["Rüyada zambak hediye etmek", "Zambak hediye etmek, birine incelikle değer vereceğin ve bunun karşılık bulacağı anlamına gelir."]
+      ],
+      "good": "Çok iyiye yorulur. Zambak, zarafet ve huzur demektir.",
+      "match": ["zambak", "zambaklar", "nilüfer", "lilyum", "su zambağı"]
+    },
+    "en": {
+      "name": "Lily",
+      "title": "Dreaming of lilies",
+      "short": "Dreaming of lilies is read as grace, inner calm and a smooth move into a new chapter.",
+      "meaning": [
+        "With its long stem and elegant petals, the lily is linked to refinement, clarity and inner calm. A white lily points to confusing matters settling and a balanced period ahead. A strongly scented lily suggests people will notice you and listen to what you say.",
+        "If you are going through a change, lilies suggest it will be calm and graceful. Being gentle with yourself and not rushing will help. A water lily points to staying calm even when things around you are messy."
+      ],
+      "variants": [
+        ["White lilies", "White lilies point to inner peace and a clean start."],
+        ["Smelling a lily", "Smelling a lily suggests a time when you are noticed and appreciated."],
+        ["A water lily", "A water lily blooming on a pond means staying calm in a messy situation."],
+        ["Giving lilies as a gift", "Giving lilies means showing someone thoughtful care that will be returned."]
+      ],
+      "good": "A very good sign of grace and calm.",
+      "match": ["lily", "lilies", "water lily", "lotus"]
+    }
+  },
+  {
+    "id": "flower-bouquet",
+    "cat": "food",
+    "related": ["flowers", "rose", "picking-flowers"],
+    "tr": {
+      "name": "Çiçek buketi",
+      "title": "Rüyada çiçek buketi görmek",
+      "short": "Rüyada çiçek buketi görmek takdir edilmek, sevindirici bir haber ve kutlanacak bir an olarak yorumlanır.",
+      "meaning": [
+        "Çiçek buketi, tebriklerin, kutlamaların ve sevgi gösterilerinin simgesidir. Tabirlerde rüyada buket görmek ya da almak, bir başarının takdir edileceğine, emeğinin fark edileceğine ve seni sevindirecek bir habere yorulur. Rengarenk bir buket, hayatına birden fazla güzelliğin aynı anda gireceği şeklinde okunur.",
+        "Kendini bir süredir görülmemiş ya da takdir edilmemiş hissediyorsan bu rüya, bu durumun değişeceğini söylüyor olabilir. Birine buket vermek ise ona duyduğun minneti ya da sevgiyi göstermenin zamanı geldiğini anlatır. Buketin kimden geldiği, rüyanın asıl mesajını taşıyabilir."
+      ],
+      "variants": [
+        ["Rüyada buket almak", "Birinden buket almak, emeğinin ve kendinin takdir edileceği bir döneme yorulur."],
+        ["Rüyada buket vermek", "Buket vermek, birine sevgini ya da teşekkürünü göstereceğin ve bunun ilişkinizi güçlendireceği şeklinde okunur."],
+        ["Rüyada gelin buketi tutmak", "Bir düğünde atılan buketi tutmak, yakında sevineceğin güzel bir habere işaret eder."],
+        ["Rüyada solmuş buket görmek", "Solmuş buket, geçmişte kalmış bir anıyı anlatır. Yeni güzelliklere yer açma zamanı gelmiştir."]
+      ],
+      "good": "Çok iyiye yorulur. Buket, takdir, kutlama ve sevgi demektir.",
+      "match": ["buket", "buketi", "çiçek buketi", "demet", "gelin buketi"]
+    },
+    "en": {
+      "name": "Flower bouquet",
+      "title": "Dreaming of a bouquet of flowers",
+      "short": "Dreaming of a bouquet is read as being appreciated, happy news and a moment worth celebrating.",
+      "meaning": [
+        "A bouquet stands for congratulations, celebrations and shows of affection. Seeing or receiving one points to a success being recognised, your effort being noticed and news that will please you. A colourful mixed bouquet suggests several good things arriving at once.",
+        "If you have felt unseen or unappreciated lately, this dream suggests that is about to change. Giving someone a bouquet means it is time to show them gratitude or love. Who the bouquet came from may carry the real message of the dream."
+      ],
+      "variants": [
+        ["Receiving a bouquet", "Being given a bouquet means you and your work will be appreciated."],
+        ["Giving a bouquet", "Giving a bouquet means showing love or thanks and strengthening the bond."],
+        ["Catching a bridal bouquet", "Catching a tossed bouquet at a wedding points to happy news coming soon."],
+        ["A wilted bouquet", "A wilted bouquet stands for a memory in the past. It is time to make room for new joys."]
+      ],
+      "good": "A very good sign of appreciation, celebration and love.",
+      "match": ["bouquet", "bunch of flowers", "bridal bouquet", "flower bouquet"]
+    }
+  }
+]

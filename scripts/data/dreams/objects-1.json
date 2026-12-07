@@ -1,0 +1,796 @@
+[
+  {
+    "id": "gold",
+    "cat": "objects",
+    "related": ["gold-bracelet", "gold-necklace", "gold-coins", "silver", "diamond"],
+    "tr": {
+      "name": "Altın",
+      "title": "Rüyada altın görmek",
+      "short": "Rüyada altın görmek çoğu zaman bereket, kıymet görmek ve emeğinin karşılığını almak olarak yorumlanır.",
+      "meaning": [
+        "Altın, rüya tabirlerinde en sevilen sembollerden biri. Eski tabirlerde altın bulmak ya da altın hediye almak bolluk, kısmet ve gönül ferahlığı diye yorumlanır. Kadınlar için altın ayrıca süslenmek, değer görmek ve ailede sevilen biri olmak anlamına gelir.",
+        "Son zamanlarda bir şey için çok uğraştıysan rüyandaki altın o emeğin boşa gitmediğini hatırlatıyor olabilir. Kendini biraz değersiz hissettiğin günlerde de altın görmek sık rastlanan bir şeydir. İçindeki ses, sahip olduklarının kıymetini bilmeni istiyor olabilir."
+      ],
+      "variants": [
+        ["Rüyada altın bulmak", "Yerde ya da toprakta altın bulmak, beklemediğin bir yerden gelen güzel bir haber ya da fırsat olarak yorumlanır."],
+        ["Rüyada altın takmak", "Üstüne altın takmak, insanların seni fark edeceği, takdir göreceğin bir döneme işaret sayılır."],
+        ["Rüyada altın çalınması", "Altınının çalınması bir şeyi kaybetme korkusunu anlatır. Genelde gerçek bir kayıptan çok, emeğinin görülmemesinden duyduğun kırgınlıkla ilgilidir."],
+        ["Rüyada altın satmak", "Altın satmak, elindeki bir imkânı başka bir hedefe çevirmek diye yorumlanır. Yakında bir değişiklik için karar verebilirsin."],
+        ["Rüyada çok altın görmek", "Yığınla altın görmek bolluk ve rahatlama olarak okunur. Ev içinde ferahlık, hesapların toparlanması gibi yorumlanır."]
+      ],
+      "good": "Çoğunlukla iyiye yorulur. Bereket, değer görmek ve emeğin karşılığı olarak okunur.",
+      "match": ["altın", "altınlar", "altını", "altından"]
+    },
+    "en": {
+      "name": "Gold",
+      "title": "Dreaming of gold",
+      "short": "Dreaming of gold usually points to abundance, being valued and finally getting something back for your effort.",
+      "meaning": [
+        "Gold is one of the happiest things to dream about. Older dream books read finding or receiving gold as luck, plenty and a lighter heart. When a woman dreams of wearing gold, the traditional reading adds being admired and cherished by the people around her.",
+        "If you have been working hard on something lately, gold in a dream often shows up as a quiet nod that the work counts. It also tends to appear in weeks when you feel overlooked. Your mind may be pushing you to see your own worth a little more clearly."
+      ],
+      "variants": [
+        ["Finding gold", "Finding gold in the ground or on the street is read as good news or an opening from a place you didn't expect."],
+        ["Wearing gold", "Wearing gold suggests a stretch where people notice you and give you credit you have earned."],
+        ["Gold being stolen", "Having your gold stolen reflects a fear of losing something you value, often the feeling that your effort goes unseen, more than a real loss."],
+        ["Selling gold", "Selling gold means turning one resource into another. You may be about to trade something old for a new plan."],
+        ["Piles of gold", "Heaps of gold are a classic sign of plenty and of money worries easing at home."]
+      ],
+      "good": "Mostly a good sign. It stands for abundance, appreciation and effort paying off.",
+      "match": ["gold", "golden", "gold bar", "gold bars"]
+    }
+  },
+  {
+    "id": "gold-bracelet",
+    "cat": "objects",
+    "related": ["gold", "gold-necklace", "ring", "jewellery-box"],
+    "tr": {
+      "name": "Altın bilezik",
+      "title": "Rüyada altın bilezik görmek",
+      "short": "Rüyada altın bilezik görmek sağlam bir kazanç, aileden gelen destek ve iyi bir haber olarak yorumlanır.",
+      "meaning": [
+        "Bilezik bizim kültürümüzde hem süs hem birikimdir. Düğünlerde takılır, zor günde bozdurulur. Bu yüzden rüyada altın bilezik görmek eski tabirlerde güvence, kalıcı bir kazanç ve aileden gelen sevgi olarak yorumlanır. Koluna bilezik takılması da evlilik ya da yeni bir başlangıç haberi sayılır.",
+        "Bileğindeki bilezik, sana güven veren şeyleri temsil eder. Son günlerde geleceğe dair bir kaygın varsa bu rüya, arkanda seni tutan insanların olduğunu söylüyor olabilir. Elindeki imkânları biriktirmek ve korumak için iyi bir zamanda olabilirsin."
+      ],
+      "variants": [
+        ["Rüyada koluna altın bilezik takmak", "Kendi koluna bilezik takmak, kendi emeğinle kazandığın bir başarıya işaret sayılır."],
+        ["Rüyada birinin altın bilezik hediye etmesi", "Birinin sana bilezik takması, o kişiden ya da ailenden göreceğin destek olarak yorumlanır."],
+        ["Rüyada altın bileziğin kırılması", "Bileziğin kırılması küçük bir hayal kırıklığı ya da bir planın ertelenmesi diye okunur. Kalıcı bir kayıp anlamına gelmez."],
+        ["Rüyada altın bilezik kaybetmek", "Bileziği kaybetmek, elindeki bir fırsatı kaçırma kaygısını anlatır. Dikkatli davranırsan önüne geçebileceğin bir şeydir."],
+        ["Rüyada çok sayıda altın bilezik görmek", "Kolunda sıra sıra bilezik görmek bereketli bir dönem, kalabalık ve mutlu bir aile ortamı olarak yorumlanır."]
+      ],
+      "good": "İyiye yorulur. Güvence, aile desteği ve kalıcı kazanç anlamına gelir.",
+      "match": ["altın bilezik", "bilezik", "bilezikler", "burma bilezik"]
+    },
+    "en": {
+      "name": "Gold bracelet",
+      "title": "Dreaming of a gold bracelet",
+      "short": "A gold bracelet in a dream is read as security, support from family and gains that last.",
+      "meaning": [
+        "In Turkish culture a gold bracelet is both jewellery and savings. It is given at weddings and sold in hard times, so dream books treat it as a safety net and a sign of family love. Having one slipped onto your wrist is traditionally read as news of a wedding or a fresh start.",
+        "A bracelet sits on the wrist all day, close and steady, and that is often what it means in a dream: the things that make you feel safe. If you have been anxious about the future, it may be pointing to the people quietly holding you up."
+      ],
+      "variants": [
+        ["Putting on a gold bracelet", "Putting it on yourself points to a success you earned with your own hands."],
+        ["Someone giving you a gold bracelet", "Being given a bracelet suggests real support from that person or from your family."],
+        ["A broken gold bracelet", "A broken bracelet is read as a small disappointment or a delayed plan, not a lasting loss."],
+        ["Losing a gold bracelet", "Losing it reflects worry about missing a chance. Paying attention now can keep that from happening."],
+        ["Many gold bracelets", "An arm full of bracelets stands for a generous season and a warm, busy family life."]
+      ],
+      "good": "A good sign. It speaks of security, family support and lasting gains.",
+      "match": ["gold bracelet", "bracelet", "bracelets", "bangle", "bangles"]
+    }
+  },
+  {
+    "id": "gold-necklace",
+    "cat": "objects",
+    "related": ["gold", "necklace", "gold-bracelet", "pearls"],
+    "tr": {
+      "name": "Altın kolye",
+      "title": "Rüyada altın kolye görmek",
+      "short": "Rüyada altın kolye görmek saygınlık, yeni bir sorumluluk ya da sevilen biri tarafından onurlandırılmak olarak yorumlanır.",
+      "meaning": [
+        "Kolye boyna takılır, yani herkesin göreceği yerde durur. Eski tabirlerde altın kolye bu yüzden itibar, verilen bir söz ya da üstlenilen bir görevle ilişkilendirilir. Kolyenin hediye edilmesi, birinin sana güvendiği ve seni yanında görmek istediği şeklinde okunur.",
+        "Yakın zamanda sana bir iş, bir rol ya da bir sır emanet edildiyse altın kolye onunla ilgili olabilir. Bu güveni taşımaktan gurur duyuyorsun ama biraz da ağırlığını hissediyorsun. İkisi de çok doğal."
+      ],
+      "variants": [
+        ["Rüyada altın kolye takmak", "Boynuna altın kolye takmak, bir çevrede görünür olacağın ve takdir toplayacağın bir dönem diye yorumlanır."],
+        ["Rüyada altın kolye hediye almak", "Hediye olarak kolye almak, biriyle arandaki bağın güçlenmesi ve verilen bir sözün tutulması olarak okunur."],
+        ["Rüyada altın kolyenin kopması", "Kolyenin kopması bir sözün ertelenmesi ya da bir sorumluluğun hafiflemesi olarak yorumlanır. Bazen içini rahatlatan bir bırakıştır."],
+        ["Rüyada kalp şeklinde altın kolye görmek", "Kalp kolye, sevdiklerinle arandaki sıcaklığın arttığı, sevildiğini hissedeceğin bir zaman olarak okunur."]
+      ],
+      "good": "İyiye yorulur. Saygınlık ve güven görmek anlamına gelir.",
+      "match": ["altın kolye", "altın zincir", "kolye ucu"]
+    },
+    "en": {
+      "name": "Gold necklace",
+      "title": "Dreaming of a gold necklace",
+      "short": "A gold necklace in a dream suggests respect, a role you are trusted with, or being honoured by someone close.",
+      "meaning": [
+        "A necklace sits where everyone can see it, so dream books link a gold necklace to reputation, a promise or a responsibility you carry. Being given one is read as a sign that someone trusts you and wants you by their side.",
+        "If you were recently handed a new task, a role or someone's secret, the necklace may be about that. You feel proud to carry it and a bit aware of its weight. Both feelings make sense, and the dream treats them kindly."
+      ],
+      "variants": [
+        ["Wearing a gold necklace", "Wearing one points to a time when you are seen and appreciated in a group."],
+        ["Being given a gold necklace", "Receiving one is read as a stronger bond with the giver and a promise being kept."],
+        ["A gold necklace snapping", "A snapped chain is read as a promise postponed or a duty getting lighter, which can feel like relief."],
+        ["A heart-shaped gold necklace", "A heart pendant points to warmth with the people you love and a time of feeling cared for."]
+      ],
+      "good": "A good sign. It means respect and being trusted.",
+      "match": ["gold necklace", "gold chain", "pendant", "locket"]
+    }
+  },
+  {
+    "id": "gold-coins",
+    "cat": "objects",
+    "related": ["gold", "coins", "money", "jewellery-box"],
+    "tr": {
+      "name": "Çeyrek altın",
+      "title": "Rüyada çeyrek altın görmek",
+      "short": "Rüyada çeyrek ya da altın para görmek küçük ama sevindirici kazançlar, kutlamalar ve aile içi güzel haberler olarak yorumlanır.",
+      "meaning": [
+        "Çeyrek altın bizde doğumda, nişanda, düğünde takılan altındır. Bu yüzden rüyada çeyrek görmek eski tabirlerde bir kutlama, bir aile buluşması ya da sevindiren bir haber diye okunur. Çok sayıda altın para görmek, birikimin artması ve elinin rahatlaması olarak yorumlanır.",
+        "Altın paralar küçük küçük birikir. Rüyan, son dönemde attığın küçük adımların bir araya gelmeye başladığını söylüyor olabilir. Bir hedef için para ya da emek biriktiriyorsan sabrının karşılığını göreceğin bir döneme işaret sayılır."
+      ],
+      "variants": [
+        ["Rüyada çeyrek altın takılması", "Sana çeyrek takılması, çevrende seni sevindirecek bir kutlama ya da güzel bir haber olarak yorumlanır."],
+        ["Rüyada yerden altın para toplamak", "Yerden altın para toplamak, beklemediğin küçük kazançlar ve şanslı rastlantılar diye okunur."],
+        ["Rüyada cumhuriyet altını görmek", "Büyük altın para, değeri zamanla artan bir yatırım, uzun vadeli bir güven olarak yorumlanır."],
+        ["Rüyada altın paraları saymak", "Altın saymak, hesaplarını düzene sokmak istediğini gösterir. Planlı davranırsan rahatlayacağın anlamına gelir."]
+      ],
+      "good": "İyiye yorulur. Kutlama, birikim ve sevindirici haber olarak okunur.",
+      "match": ["çeyrek", "çeyrek altın", "altın para", "yarım altın", "tam altın", "cumhuriyet altını", "reşat altını"]
+    },
+    "en": {
+      "name": "Gold coins",
+      "title": "Dreaming of gold coins",
+      "short": "Gold coins in a dream point to small, happy gains, celebrations and good news within the family.",
+      "meaning": [
+        "In Turkey small gold coins called çeyrek are pinned on babies, brides and newly engaged couples as gifts. So dream books read them as celebrations, family gatherings and happy news. A big pile of gold coins is read as savings growing and money pressure easing.",
+        "Gold coins add up one at a time. The dream may be saying that the small steps you have been taking are starting to stack up. If you are saving money or effort for something, it points to a time when patience pays."
+      ],
+      "variants": [
+        ["Being given gold coins", "Receiving gold coins suggests a celebration or happy news in your circle."],
+        ["Picking up gold coins from the ground", "Picking them up off the ground is read as small, lucky windfalls."],
+        ["A large old gold coin", "A big antique coin points to something whose value grows over time, a long-term security."],
+        ["Counting gold coins", "Counting coins shows you want order in your finances. Careful planning will bring relief."]
+      ],
+      "good": "A good sign: celebration, savings and pleasant news.",
+      "match": ["gold coin", "gold coins", "doubloon", "doubloons", "sovereign"]
+    }
+  },
+  {
+    "id": "ring",
+    "cat": "objects",
+    "related": ["wedding-ring", "engagement-ring", "losing-a-ring", "gold", "diamond"],
+    "tr": {
+      "name": "Yüzük",
+      "title": "Rüyada yüzük görmek",
+      "short": "Rüyada yüzük görmek bir bağlılık, verilen bir söz ya da kendine ait bir alan kazanmak olarak yorumlanır.",
+      "meaning": [
+        "Yüzük, başı sonu olmayan bir halka olduğu için eski tabirlerde süreklilik ve bağlılık sembolüdür. Rüyada yüzük takmak bir söz vermek, bir işe ya da bir insana bağlanmak diye yorumlanır. Taşlı ve parlak yüzük, o bağın sana mutluluk getireceği şeklinde okunur.",
+        "Şu sıralar bir karar vermek ya da bir şeye bağlanmak üzereysen yüzük onu anlatıyor olabilir. Yüzük parmağına tam oturduysa içindeki ses bu konuda rahat. Sıktıysa ya da bol geldiyse, adım atmadan önce biraz daha düşünmek isteyebilirsin."
+      ],
+      "variants": [
+        ["Rüyada yüzük takmak", "Kendi parmağına yüzük takmak, kendine verdiğin bir söz ya da yeni bir sorumluluk olarak yorumlanır."],
+        ["Rüyada yüzük hediye almak", "Birinden yüzük almak, o kişiyle arandaki bağın sağlamlaşması diye okunur."],
+        ["Rüyada yüzüğün kırılması", "Yüzüğün kırılması bir planın değişmesi ya da artık sana uymayan bir bağdan serbest kalmak olarak yorumlanır."],
+        ["Rüyada taşlı yüzük görmek", "Taşlı yüzük, değer gördüğün ve kendini özel hissettiğin bir dönem olarak okunur."],
+        ["Rüyada yüzük bulmak", "Yüzük bulmak, yeni bir dostluk ya da sürpriz bir fırsat olarak yorumlanır."]
+      ],
+      "good": "Çoğunlukla iyiye yorulur. Bağlılık, söz ve güven anlamına gelir.",
+      "match": ["yüzük", "yüzükler", "yüzüğü", "taşlı yüzük", "gümüş yüzük"]
+    },
+    "en": {
+      "name": "Ring",
+      "title": "Dreaming of a ring",
+      "short": "A ring in a dream usually stands for commitment, a promise, or claiming something as your own.",
+      "meaning": [
+        "A ring has no beginning and no end, so dream books treat it as a sign of continuity and loyalty. Putting one on is read as making a promise or tying yourself to a person or a plan. A bright ring with a stone suggests that bond will bring you joy.",
+        "If you are close to committing to something, the ring may be about that. Notice how it fit. A ring that sat comfortably hints that part of you is at ease with the choice, while a tight or loose one suggests you want a little more time."
+      ],
+      "variants": [
+        ["Putting on a ring", "Putting a ring on yourself is read as a promise to yourself or a new responsibility."],
+        ["Being given a ring", "Receiving a ring suggests a bond with that person getting stronger."],
+        ["A broken ring", "A broken ring points to a plan changing or being freed from a tie that no longer fits."],
+        ["A ring with a stone", "A ring with a gemstone suggests a time when you feel valued and special."],
+        ["Finding a ring", "Finding a ring is read as a new friendship or a surprise opportunity."]
+      ],
+      "good": "Mostly a good sign. It speaks of commitment, promises and trust.",
+      "match": ["ring", "rings", "gemstone ring", "silver ring"]
+    }
+  },
+  {
+    "id": "wedding-ring",
+    "cat": "objects",
+    "related": ["ring", "engagement-ring", "losing-a-ring", "wedding-dress"],
+    "tr": {
+      "name": "Alyans",
+      "title": "Rüyada alyans görmek",
+      "short": "Rüyada alyans görmek huzurlu bir birliktelik, aile içinde sağlamlık ve verilen sözlerin tutulması olarak yorumlanır.",
+      "meaning": [
+        "Alyans, evliliğin en sade işaretidir. Rüya tabirlerinde alyans görmek ailede huzur, sağlam bir ortaklık ve verilen sözlere sadakat diye yorumlanır. Bekâr biri için alyans görmek, hayatına kalıcı ve güvenilir birinin girmesi şeklinde okunur.",
+        "Alyans her zaman evlilikle ilgili olmayabilir. Bir arkadaşlığa, bir işe ya da kendi hedeflerine ne kadar bağlı olduğunu da anlatabilir. Son günlerde biriyle aranızdaki güveni düşündüysen rüya bu bağın sağlam olduğunu hissettiriyor olabilir."
+      ],
+      "variants": [
+        ["Rüyada alyans takmak", "Parmağına alyans takmak, yeni bir ortaklık ya da kalıcı bir karar olarak yorumlanır."],
+        ["Rüyada alyansı çıkarmak", "Alyansı çıkarmak bir sorumluluktan kısa süre uzaklaşma isteğini anlatır. Biraz dinlenmeye ihtiyacın olabilir."],
+        ["Rüyada alyansın dar gelmesi", "Dar gelen alyans, bir ilişkide ya da işte kendini sıkışmış hissettiğin anlara işaret eder. Konuşarak rahatlatabileceğin bir durumdur."],
+        ["Rüyada başkasının alyansını takmak", "Başkasının alyansını takmak, onun hayatına özendiğini ya da onun yükünü paylaştığını gösterebilir."]
+      ],
+      "good": "İyiye yorulur. Huzur, sadakat ve sağlam bağlar olarak okunur.",
+      "match": ["alyans", "alyanslar", "evlilik yüzüğü", "nikah yüzüğü"]
+    },
+    "en": {
+      "name": "Wedding ring",
+      "title": "Dreaming of a wedding ring",
+      "short": "A wedding ring in a dream is read as a peaceful partnership, steadiness at home and promises being kept.",
+      "meaning": [
+        "The wedding band is the plainest sign of marriage. Dream books read it as calm at home, a strong partnership and loyalty to the promises you make. For someone single, it is traditionally read as a dependable person coming into her life.",
+        "It doesn't always have to be about marriage. It can show how bound you feel to a friendship, a job or your own goals. If you have been thinking about trust with someone lately, the ring may be telling you that bond is steady."
+      ],
+      "variants": [
+        ["Putting on a wedding ring", "Putting one on points to a new partnership or a decision meant to last."],
+        ["Taking off a wedding ring", "Taking it off suggests wanting a short break from a responsibility. You may simply need rest."],
+        ["A wedding ring that is too tight", "A tight band reflects moments of feeling boxed in at home or at work, something a frank talk can ease."],
+        ["Wearing someone else's wedding ring", "Wearing another person's band can mean you admire their life or are helping carry their load."]
+      ],
+      "good": "A good sign: peace, loyalty and strong ties.",
+      "match": ["wedding ring", "wedding band", "wedding rings"]
+    }
+  },
+  {
+    "id": "engagement-ring",
+    "cat": "objects",
+    "related": ["ring", "wedding-ring", "diamond", "gift-box"],
+    "tr": {
+      "name": "Nişan yüzüğü",
+      "title": "Rüyada nişan yüzüğü görmek",
+      "short": "Rüyada nişan yüzüğü görmek yeni bir başlangıç, bir söz verilmesi ve heyecanlı bir bekleyiş olarak yorumlanır.",
+      "meaning": [
+        "Nişan yüzüğü, bir şeyin resmen başladığını ama henüz tamamlanmadığını anlatır. Eski rüya kitaplarında nişan yüzüğü görmek bir müjde, bir anlaşma ya da ailece sevinilecek bir haber diye yorumlanır. Yüzüğün parlak ve sağlam olması, başlayan işin iyi gideceği şeklinde okunur.",
+        "Hayatında bir şeyin ilk adımını attıysan, bir işe başvurduysan ya da bir plan yaptıysan nişan yüzüğü o heyecanı yansıtıyor olabilir. Sonucunu henüz bilmesen de yolun başında olmanın tadını çıkarabilirsin."
+      ],
+      "variants": [
+        ["Rüyada nişan yüzüğü takılması", "Parmağına nişan yüzüğü takılması, çevrenden göreceğin destek ve resmileşen bir plan olarak yorumlanır."],
+        ["Rüyada nişan yüzüğünü kaybetmek", "Nişan yüzüğünü kaybetmek, yeni başlayan bir şeyin yolunda gitmeyeceği kaygısını anlatır. Genelde heyecandan doğan bir endişedir."],
+        ["Rüyada tektaş nişan yüzüğü görmek", "Tektaş, tek ve net bir seçim yaptığını, kararından emin olduğunu gösterir."],
+        ["Rüyada nişan yüzüğünü geri vermek", "Yüzüğü geri vermek, artık istemediğin bir sözden ya da plandan kibarca vazgeçmek diye okunur."]
+      ],
+      "good": "İyiye yorulur. Müjde, yeni başlangıç ve sevindirici bir anlaşma anlamına gelir.",
+      "match": ["nişan yüzüğü", "tektaş", "söz yüzüğü"]
+    },
+    "en": {
+      "name": "Engagement ring",
+      "title": "Dreaming of an engagement ring",
+      "short": "An engagement ring in a dream points to a new beginning, a promise made and an exciting wait.",
+      "meaning": [
+        "An engagement ring marks something that has officially started but isn't finished yet. Dream books read it as good news, an agreement or a reason for the whole family to celebrate. A bright, solid ring suggests whatever is starting will go well.",
+        "If you have just taken the first step on something, sent an application or made a plan, the ring may mirror that flutter of excitement. You don't know the outcome yet, and the dream lets you enjoy being at the start."
+      ],
+      "variants": [
+        ["Someone putting an engagement ring on you", "Having one slipped on your finger suggests support from those around you and a plan becoming official."],
+        ["Losing an engagement ring", "Losing it reflects worry that something new won't work out. Usually it is nerves, not a forecast."],
+        ["A solitaire ring", "A single-stone ring shows a clear choice and confidence in your decision."],
+        ["Giving an engagement ring back", "Returning it is read as gently stepping away from a promise or plan you no longer want."]
+      ],
+      "good": "A good sign: good news, a fresh start and a happy agreement.",
+      "match": ["engagement ring", "engagement rings", "solitaire", "proposal ring"]
+    }
+  },
+  {
+    "id": "losing-a-ring",
+    "cat": "objects",
+    "related": ["ring", "wedding-ring", "engagement-ring", "jewellery-box"],
+    "tr": {
+      "name": "Yüzük kaybetmek",
+      "title": "Rüyada yüzük kaybetmek",
+      "short": "Rüyada yüzük kaybetmek bir bağın değişmesi ya da bir sorumluluktan rahatlamak olarak yorumlanır, her zaman kötüye işaret değildir.",
+      "meaning": [
+        "Yüzük kaybetmek rüyada insanı huzursuz eder ama eski tabirler bunu hep kötüye yormaz. Bazı tabirlerde yüzüğü kaybetmek bir yükten kurtulmak, bazılarında da bir ilişkinin şekil değiştirmesi diye okunur. Yüzüğü sonra bulmak ise kırgınlıkların düzeleceği anlamına gelir.",
+        "Bu rüya genelde değer verdiğin bir şeyi ihmal ettiğin hissinden doğar. Bir arkadaşını aramayı unuttun, bir sözü erteledin ya da kendine ayıracağın zamanı başkalarına verdin. Rüya sana küçük bir hatırlatma yapıyor olabilir, fazlası değil."
+      ],
+      "variants": [
+        ["Rüyada yüzüğü kaybedip bulmak", "Kaybettiğin yüzüğü bulmak, araya giren bir küslüğün geçeceği ve bir şeyin yerine oturacağı diye yorumlanır."],
+        ["Rüyada yüzüğün suya düşmesi", "Yüzüğün suya düşmesi duygusal bir konuda kontrolü biraz bırakmak gerektiğini anlatır."],
+        ["Rüyada alyansı kaybetmek", "Alyansı kaybetmek, eşinle ya da yakınınla daha fazla vakit geçirme isteği olarak okunur."],
+        ["Rüyada yüzüğün parmaktan kayması", "Yüzüğün parmaktan kayıp gitmesi, bir sorumluluğu taşımakta zorlandığını gösterir. Yardım istemek iyi gelebilir."]
+      ],
+      "good": "Karışık yorumlanır ama korkutucu değildir. Çoğu zaman bir şeye daha çok özen gösterme isteğidir.",
+      "match": ["yüzüğümü kaybettim", "yüzüğü kaybetmek", "yüzüğümü kaybetmişim", "yüzük kayboldu", "yüzüğüm kayboldu"]
+    },
+    "en": {
+      "name": "Losing a ring",
+      "title": "Dreaming of losing a ring",
+      "short": "Losing a ring in a dream is read as a bond changing shape or relief from a duty, and is not always a bad sign.",
+      "meaning": [
+        "Losing a ring feels upsetting in a dream, yet older dream books don't always read it badly. Some see it as putting down a burden, others as a relationship changing form. Finding the ring again afterwards is read as hurt feelings healing.",
+        "The dream often comes from a sense that you have been neglecting something you care about. Maybe you forgot to call a friend, pushed back a promise, or gave away the time you meant to keep for yourself. It is a nudge, nothing heavier."
+      ],
+      "variants": [
+        ["Losing a ring and finding it", "Finding the ring again suggests a falling-out will pass and something will settle back into place."],
+        ["A ring falling into water", "A ring dropping into water hints that you need to loosen your grip on an emotional matter."],
+        ["Losing your wedding ring", "Losing a wedding band is read as wanting more time with your partner or someone close."],
+        ["A ring slipping off your finger", "A ring sliding off shows you are struggling to carry a responsibility. Asking for help could ease it."]
+      ],
+      "good": "Mixed, but not frightening. Usually it asks you to look after something with a bit more care.",
+      "match": ["lost my ring", "losing a ring", "lost a ring", "ring fell off", "lost the ring"]
+    }
+  },
+  {
+    "id": "earrings",
+    "cat": "objects",
+    "related": ["gold", "pearls", "diamond", "jewellery-box"],
+    "tr": {
+      "name": "Küpe",
+      "title": "Rüyada küpe görmek",
+      "short": "Rüyada küpe görmek güzel bir söz duymak, iyi haber almak ve kendine özen göstermek olarak yorumlanır.",
+      "meaning": [
+        "Küpe kulağa takıldığı için eski tabirlerde duyulan sözlerle ilişkilendirilir. Rüyada küpe takmak, kulağına gelecek güzel bir haber ya da sana söylenecek hoş bir iltifat diye yorumlanır. Altın küpe sevinç, inci küpe nezaket, uzun sallantılı küpe neşe olarak okunur.",
+        "Küpe aynı zamanda kendine ayırdığın küçük özeni anlatır. Son günlerde kendini ihmal ettiysen rüya biraz süslenmek, kendini şımartmak istediğini söylüyor olabilir. Biri sana yakın zamanda öğüt verdiyse, onu dinlemeye hazır olduğun da düşünülebilir."
+      ],
+      "variants": [
+        ["Rüyada altın küpe görmek", "Altın küpe, sevindirici bir haber ve aile içinde güzel konuşmalar olarak yorumlanır."],
+        ["Rüyada tek küpe kaybetmek", "Tek küpeyi kaybetmek, yarım kalmış bir konuşma ya da cevabını beklediğin bir mesaj olarak okunur."],
+        ["Rüyada küpe hediye almak", "Küpe hediye almak, birinin seni iyi tanıdığı ve sözüne değer verdiği şeklinde yorumlanır."],
+        ["Rüyada kulağa küpe deliği açtırmak", "Kulak deldirmek, yeni bir şey öğrenmeye ya da yeni bir çevreye açılmaya hazır olduğunu gösterir."]
+      ],
+      "good": "İyiye yorulur. Güzel haber, iltifat ve kendine özen anlamına gelir.",
+      "match": ["küpe", "küpeler", "küpemi", "küpeyi", "halka küpe"]
+    },
+    "en": {
+      "name": "Earrings",
+      "title": "Dreaming of earrings",
+      "short": "Earrings in a dream are read as hearing kind words, getting good news and taking a little care of yourself.",
+      "meaning": [
+        "Because earrings sit on the ears, dream books connect them with things you will hear. Wearing earrings is read as good news on its way or a compliment you'll receive. Gold earrings suggest joy, pearl ones gentleness, and long dangling ones a lighter, playful mood.",
+        "Earrings are also a small way of looking after yourself. If you have been putting yourself last, the dream may say you want to dress up a little and treat yourself. If someone recently gave you advice, you might be ready to hear it now."
+      ],
+      "variants": [
+        ["Gold earrings", "Gold earrings point to happy news and pleasant conversations at home."],
+        ["Losing one earring", "Losing a single earring is read as an unfinished conversation or a message you are waiting on."],
+        ["Being given earrings", "Being given earrings means someone knows you well and values what you say."],
+        ["Getting your ears pierced", "Piercing your ears shows you are open to learning something new or joining a new circle."]
+      ],
+      "good": "A good sign: good news, kind words and self-care.",
+      "match": ["earring", "earrings", "hoop earrings", "studs"]
+    }
+  },
+  {
+    "id": "silver",
+    "cat": "objects",
+    "related": ["gold", "ring", "coins", "jewellery-box"],
+    "tr": {
+      "name": "Gümüş",
+      "title": "Rüyada gümüş görmek",
+      "short": "Rüyada gümüş görmek sade bir mutluluk, temiz kalpli dostlar ve alın teriyle gelen bir kazanç olarak yorumlanır.",
+      "meaning": [
+        "Gümüş, altına göre daha sade ve sakin bir parlaklığa sahiptir. Eski tabirlerde gümüş görmek gösterişsiz ama içten bir mutluluk, dürüst arkadaşlar ve alın teriyle gelen kazanç olarak yorumlanır. Gümüş takı takmak da sözüne güvenilen biri olarak görülmek diye okunur.",
+        "Gümüş, büyük hayallerden çok günlük küçük güzellikleri anlatır. Rüyan, sıradan bir gününde bile sana iyi gelen şeylere dikkat etmeni istiyor olabilir. Kararmış gümüş görmek ise ilgi bekleyen bir ilişkiye ya da biraz ihmal ettiğin bir alışkanlığa işaret sayılır."
+      ],
+      "variants": [
+        ["Rüyada gümüş yüzük görmek", "Gümüş yüzük, sade ve güvenilir bir dostluk ya da sözünü tutan biri olarak yorumlanır."],
+        ["Rüyada kararmış gümüş görmek", "Kararmış gümüş, biraz ilgiyle eski parlaklığına dönecek bir ilişkiyi ya da işi anlatır."],
+        ["Rüyada gümüş para bulmak", "Gümüş para bulmak, küçük ama içini rahatlatacak bir kazanç diye okunur."],
+        ["Rüyada gümüş kolye takmak", "Gümüş kolye, sakin bir dönemde kendini dengede hissedeceğin şeklinde yorumlanır."]
+      ],
+      "good": "İyiye yorulur. Sade mutluluk ve dürüst ilişkiler anlamına gelir.",
+      "match": ["gümüş", "gümüşler", "gümüşü", "gümüş takı"]
+    },
+    "en": {
+      "name": "Silver",
+      "title": "Dreaming of silver",
+      "short": "Silver in a dream is read as quiet happiness, honest friends and money earned fairly.",
+      "meaning": [
+        "Silver shines more softly than gold, and dream books read it that way too. Seeing silver suggests a modest, sincere kind of happiness, honest friends and income that comes from honest work. Wearing silver jewellery is read as being someone whose word people trust.",
+        "Silver speaks less about big dreams and more about small good things in an ordinary day. The dream may ask you to notice what already makes your days nicer. Tarnished silver, on the other hand, points to a friendship or a habit that needs a bit of attention."
+      ],
+      "variants": [
+        ["A silver ring", "A silver ring is read as a simple, dependable friendship or someone who keeps their word."],
+        ["Tarnished silver", "Tarnished silver suggests a relationship or project that will shine again with a little care."],
+        ["Finding silver coins", "Finding silver coins points to a small gain that eases your mind."],
+        ["Wearing a silver necklace", "A silver necklace suggests a calm stretch where you feel balanced."]
+      ],
+      "good": "A good sign: simple happiness and honest relationships.",
+      "match": ["silver", "silverware", "sterling"]
+    }
+  },
+  {
+    "id": "diamond",
+    "cat": "objects",
+    "related": ["engagement-ring", "gold", "pearls", "ring"],
+    "tr": {
+      "name": "Elmas",
+      "title": "Rüyada elmas görmek",
+      "short": "Rüyada elmas ya da pırlanta görmek dayanıklılık, kendi değerini fark etmek ve kalıcı bir başarı olarak yorumlanır.",
+      "meaning": [
+        "Elmas, baskı altında oluşan ve kolay kolay çizilmeyen bir taştır. Rüya tabirlerinde elmas görmek zorluklardan güçlenerek çıkmak, kalıcı bir başarı ve değerli bir dostluk diye yorumlanır. Parlak bir pırlanta, emeğinin sonunda göz kamaştıran bir sonuç alacağın şeklinde okunur.",
+        "Zor bir dönemden geçtiysen elmas, bu süreçte kazandığın sağlamlığı anlatıyor olabilir. Kendini olduğundan daha kırılgan sanıyor olabilirsin. Rüyan, göründüğünden daha dayanıklı olduğunu ve bu sağlamlığın seni yeni bir başarıya taşıyabileceğini söylüyor."
+      ],
+      "variants": [
+        ["Rüyada pırlanta yüzük görmek", "Pırlanta yüzük, seni çok değerli gören biri ya da hayatında kalıcı olacak güzel bir gelişme olarak yorumlanır."],
+        ["Rüyada elmas bulmak", "Elmas bulmak, kendinde yeni keşfettiğin bir yetenek ya da beklenmedik bir fırsat olarak okunur."],
+        ["Rüyada elmas kaybetmek", "Elmas kaybetmek, kendi değerini başkalarının gözünden ölçmeye başladığını gösterebilir."],
+        ["Rüyada sahte elmas görmek", "Sahte elmas, parlak görünen bir teklife karşı biraz temkinli olmanı söyler."]
+      ],
+      "good": "İyiye yorulur. Dayanıklılık, değer ve kalıcı başarı anlamına gelir.",
+      "match": ["elmas", "pırlanta", "elmaslar", "pırlantalar", "mücevher taşı"]
+    },
+    "en": {
+      "name": "Diamond",
+      "title": "Dreaming of diamonds",
+      "short": "Diamonds in a dream point to resilience, recognising your own worth and a success that lasts.",
+      "meaning": [
+        "A diamond forms under pressure and is very hard to scratch. Dream books read it as coming out of hard times stronger, a lasting achievement and a precious friendship. A sparkling stone suggests your effort will end in a result that truly shines.",
+        "If you have been through a tough stretch, the diamond may be about the strength you built along the way. You might see yourself as more fragile than you are. The dream suggests you are tougher than you think."
+      ],
+      "variants": [
+        ["A diamond ring", "A diamond ring suggests someone who sees you as precious, or a good development that will stay."],
+        ["Finding a diamond", "Finding one points to a talent you just discovered in yourself or a surprise opportunity."],
+        ["Losing a diamond", "Losing a diamond can show you have started measuring your worth through other people's eyes."],
+        ["A fake diamond", "A fake stone advises a little caution with an offer that looks too shiny."]
+      ],
+      "good": "A good sign: strength, worth and lasting success.",
+      "match": ["diamond", "diamonds", "gem", "gems", "gemstone"]
+    }
+  },
+  {
+    "id": "pearls",
+    "cat": "objects",
+    "related": ["necklace", "earrings", "diamond", "jewellery-box"],
+    "tr": {
+      "name": "İnci",
+      "title": "Rüyada inci görmek",
+      "short": "Rüyada inci görmek zarafet, değerli sözler ve sabırla gelen güzellikler olarak yorumlanır.",
+      "meaning": [
+        "İnci, bir istiridyenin içinde yavaş yavaş oluşur. Bu yüzden eski tabirlerde inci sabrın ödülü, güzel söz ve ince bir zarafet sembolü sayılır. Rüyada inci kolye takmak saygı gören biri olmak, inci toplamak ise bilgi ve tecrübe biriktirmek diye yorumlanır.",
+        "Bir konuda uzun zamandır bekliyorsan inci, beklediğin şeyin olgunlaşmakta olduğunu anlatıyor olabilir. Acele etmeden ilerlemek sana iyi gelecek. İncinin dağılması ise söylediğin sözlere biraz daha dikkat etme isteği olarak okunur."
+      ],
+      "variants": [
+        ["Rüyada inci kolye görmek", "İnci kolye, zarif bir dönem ve çevrenin sana gösterdiği saygı olarak yorumlanır."],
+        ["Rüyada incilerin dağılması", "İncilerin yere saçılması, bir sırrın ya da sözün kontrolden çıkmasından duyulan kaygı olarak okunur."],
+        ["Rüyada denizden inci çıkarmak", "Denizden inci çıkarmak, emek isteyen bir işin sonunda değerli bir şey kazanmak diye yorumlanır."],
+        ["Rüyada siyah inci görmek", "Siyah inci, nadir ve sana özgü bir yeteneğin ya da ilginin öne çıkması olarak okunur."]
+      ],
+      "good": "İyiye yorulur. Sabrın ödülü ve zarafet anlamına gelir.",
+      "match": ["inci", "inciler", "inci kolye", "incileri"]
+    },
+    "en": {
+      "name": "Pearls",
+      "title": "Dreaming of pearls",
+      "short": "Pearls in a dream suggest grace, wise words and good things that come with patience.",
+      "meaning": [
+        "A pearl forms slowly inside an oyster, so dream books treat it as the reward of patience, a symbol of kind speech and quiet elegance. Wearing pearls is read as being respected, and gathering them as collecting knowledge and experience.",
+        "If you have been waiting a long time for something, pearls may say it is still ripening. Taking it slowly will suit you. Pearls scattering on the floor are read as wanting to be a little more careful with what you say."
+      ],
+      "variants": [
+        ["A pearl necklace", "A pearl necklace suggests an elegant season and respect from the people around you."],
+        ["Pearls scattering", "Pearls spilling everywhere reflect worry about a secret or a remark getting out of hand."],
+        ["Taking a pearl from the sea", "Bringing up a pearl from the sea is read as earning something precious after hard work."],
+        ["A black pearl", "A black pearl points to a rare talent or interest of yours stepping into the light."]
+      ],
+      "good": "A good sign: patience rewarded and grace.",
+      "match": ["pearl", "pearls", "pearl necklace"]
+    }
+  },
+  {
+    "id": "jewellery-box",
+    "cat": "objects",
+    "related": ["gold", "box", "ring", "earrings", "pearls"],
+    "tr": {
+      "name": "Mücevher kutusu",
+      "title": "Rüyada mücevher kutusu görmek",
+      "short": "Rüyada mücevher kutusu görmek saklı tuttuğun değerler, anılar ve henüz paylaşmadığın güzel yanların olarak yorumlanır.",
+      "meaning": [
+        "Mücevher kutusu, değerli şeylerin özenle saklandığı yerdir. Eski tabirlerde dolu bir mücevher kutusu bolluk ve mutlu bir aile hayatı, kutuyu açmak ise yakında ortaya çıkacak güzel bir sürpriz diye yorumlanır. Anneden ya da büyükanneden kalma bir kutu, aile bağlarının gücü olarak okunur.",
+        "Kutunun içinde ne olduğu önemlidir. Tanıdık takılar gördüysen anılarına, yeni ve parlak şeyler gördüysen önündeki fırsatlara işaret edebilir. Kutu boştuysa, kendine biraz daha değer vermen gereken bir döneme girdiğin düşünülür."
+      ],
+      "variants": [
+        ["Rüyada dolu mücevher kutusu görmek", "Ağzına kadar dolu kutu, bolluk ve içini ısıtan aile ilişkileri olarak yorumlanır."],
+        ["Rüyada boş mücevher kutusu görmek", "Boş kutu, kendi değerini hatırlaman ve kendine biraz vakit ayırman gerektiğini anlatır."],
+        ["Rüyada mücevher kutusunu kaybetmek", "Kutuyu kaybetmek, bir anıyı ya da eski bir dostluğu özlediğini gösterebilir."],
+        ["Rüyada mücevher kutusu hediye almak", "Mücevher kutusu hediye almak, birinin sana bir sır ya da bir emanet bırakacağı şeklinde yorumlanır."]
+      ],
+      "good": "İyiye yorulur. Saklı değerler ve güzel sürprizler anlamına gelir.",
+      "match": ["mücevher kutusu", "takı kutusu", "mücevherler", "mücevher", "takılar"]
+    },
+    "en": {
+      "name": "Jewellery box",
+      "title": "Dreaming of a jewellery box",
+      "short": "A jewellery box in a dream stands for the things you treasure, your memories and good sides of you not yet shared.",
+      "meaning": [
+        "A jewellery box is where precious things are kept with care. Dream books read a full box as plenty and a happy home, and opening one as a nice surprise about to come out. A box handed down from a mother or grandmother is read as strong family ties.",
+        "What was inside matters. Familiar pieces point to memories, new shiny ones to chances ahead. An empty box suggests a stretch where you should value yourself a bit more."
+      ],
+      "variants": [
+        ["A full jewellery box", "A box brimming with jewels points to plenty and warm family relationships."],
+        ["An empty jewellery box", "An empty box asks you to remember your own worth and take some time for yourself."],
+        ["Losing a jewellery box", "Losing it may show you miss a memory or an old friendship."],
+        ["Being given a jewellery box", "Receiving one suggests someone will trust you with a secret or something precious."]
+      ],
+      "good": "A good sign: hidden treasures and pleasant surprises.",
+      "match": ["jewellery box", "jewelry box", "jewellery", "jewelry", "jewels", "trinket box"]
+    }
+  },
+  {
+    "id": "money",
+    "cat": "objects",
+    "related": ["paper-money", "coins", "wallet", "gold", "credit-card"],
+    "tr": {
+      "name": "Para",
+      "title": "Rüyada para görmek",
+      "short": "Rüyada para görmek çoğu zaman emeğinin karşılığını almak, kendine güven ve hayatındaki enerjinin akışı olarak yorumlanır.",
+      "meaning": [
+        "Para, rüyalarda hem gerçek kazancı hem de insanın kendine biçtiği değeri anlatır. Halk arasında para bulmak ya da almak kazanç ve kolaylık, para vermek ise başkasına destek olmak ve gönlünün zengin olması diye yorumlanır. Çok para görmek kimi tabirlerde bir sorumluluğun artması olarak da okunur.",
+        "Para rüyaları genelde hesap kitapla uğraştığın, bir şeyin bedelini düşündüğün günlerde gelir. Rüyadaki para seni sevindirdiyse kendine güvenin artıyor demektir. Kaygılandırdıysa, harcadığın zaman ve emeği biraz daha dengelemek isteyebilirsin."
+      ],
+      "variants": [
+        ["Rüyada para bulmak", "Para bulmak, beklenmedik bir yardım ya da şanslı bir rastlantı olarak yorumlanır."],
+        ["Rüyada para kaybetmek", "Para kaybetmek, bir konuda kontrolü kaybetme korkusunu anlatır. Çoğu zaman gerçek bir kayba işaret etmez."],
+        ["Rüyada birine para vermek", "Birine para vermek, yardımseverliğin ve birine destek olmaktan duyacağın mutluluk olarak okunur."],
+        ["Rüyada birinden para almak", "Birinden para almak, o kişiden gelecek bir iyilik ya da güzel bir haber diye yorumlanır."],
+        ["Rüyada para saymak", "Para saymak, hayatını düzene sokma isteğini ve yaklaşan bir planı anlatır."]
+      ],
+      "good": "Genelde iyiye yorulur. Kazanç ve kendine güven olarak okunur, kaybetmek ise sadece bir kaygının yansımasıdır.",
+      "match": ["para", "paralar", "parayı", "parası", "nakit", "lira"]
+    },
+    "en": {
+      "name": "Money",
+      "title": "Dreaming of money",
+      "short": "Dreaming of money is usually about being paid back for your effort, self-confidence and how your energy is flowing.",
+      "meaning": [
+        "Money in dreams speaks about real income and also about how much you value yourself. Dream books read finding or receiving money as ease and good fortune, and giving it away as generosity and a rich heart. In some readings, a huge amount of money also means more responsibility.",
+        "Money dreams tend to arrive in weeks full of budgets and decisions about what something is worth. If the money made you happy, your confidence is growing. If it made you anxious, you may want to balance the time and energy you are giving away."
+      ],
+      "variants": [
+        ["Finding money", "Finding money is read as unexpected help or a lucky coincidence."],
+        ["Losing money", "Losing money reflects fear of losing control over something. It rarely points to a real loss."],
+        ["Giving money to someone", "Giving money away is read as kindness and the joy of supporting someone."],
+        ["Receiving money from someone", "Being handed money suggests a favour or good news from that person."],
+        ["Counting money", "Counting money shows a wish to put your life in order and a plan coming up."]
+      ],
+      "good": "Mostly a good sign. It means gains and confidence, while losing money is just a worry showing itself.",
+      "match": ["money", "cash", "dollars", "euros", "pounds", "rich"]
+    }
+  },
+  {
+    "id": "paper-money",
+    "cat": "objects",
+    "related": ["money", "coins", "wallet", "gold-coins"],
+    "tr": {
+      "name": "Kağıt para",
+      "title": "Rüyada kağıt para görmek",
+      "short": "Rüyada kağıt para görmek işlerin yoluna girmesi, bir ödemenin ya da güzel bir haberin gelmesi olarak yorumlanır.",
+      "meaning": [
+        "Eski rüya tabirlerinde kağıt para, bozuk paraya göre daha uğurlu sayılır. Rüyada kağıt para almak bir işin sonuçlanması, bir ödemenin gelmesi ya da uzun süredir beklenen bir haber diye yorumlanır. Yeni ve temiz banknotlar, temiz bir sayfa açmak şeklinde okunur.",
+        "Kağıt para, elinde tutabildiğin somut bir sonucu anlatır. Bir başvurunun, bir işin ya da bir konuşmanın sonucunu bekliyorsan rüya bu sonucun yaklaştığı hissini taşıyor olabilir. Yırtık para ise yarım kalmış bir işi bitirmen gerektiğini hatırlatır."
+      ],
+      "variants": [
+        ["Rüyada deste deste para görmek", "Deste halinde para görmek, bolluk ve büyük bir rahatlama olarak yorumlanır."],
+        ["Rüyada yırtık para görmek", "Yırtık para, eksik kalmış bir iş ya da tam söylenmemiş bir söz olarak okunur."],
+        ["Rüyada yabancı para görmek", "Dolar ya da euro gibi yabancı para görmek, uzaklardan gelecek bir haber ya da yeni bir ortam olarak yorumlanır."],
+        ["Rüyada yerde kağıt para bulmak", "Yerde kağıt para bulmak, küçük ama sevindirici bir şans olarak okunur."]
+      ],
+      "good": "İyiye yorulur. Bir işin sonuçlanması ve rahatlama anlamına gelir.",
+      "match": ["kağıt para", "banknot", "banknotlar", "deste para", "dolar", "euro"]
+    },
+    "en": {
+      "name": "Paper money",
+      "title": "Dreaming of paper money",
+      "short": "Paper money in a dream suggests things falling into place, a payment arriving or good news on its way.",
+      "meaning": [
+        "Old dream books rate banknotes as luckier than loose change. Being handed paper money is read as a matter getting settled, a payment coming in or news you have waited for. Crisp new notes suggest a clean page.",
+        "Banknotes are something solid you can hold, so they often stand for a concrete result. If you are waiting on an application, a job or a conversation, the dream may carry the feeling that the answer is close. Torn notes ask you to finish something you left halfway."
+      ],
+      "variants": [
+        ["Stacks of banknotes", "Bundles of cash point to plenty and a big sense of relief."],
+        ["Torn banknotes", "Torn notes are read as unfinished work or something left half said."],
+        ["Foreign currency", "Dollars or euros in a dream suggest news from far away or a new setting."],
+        ["Finding a banknote on the ground", "Finding a note on the street is read as a small, happy stroke of luck."]
+      ],
+      "good": "A good sign: things getting settled and relief.",
+      "match": ["banknote", "banknotes", "paper money", "bills", "notes", "wad of cash"]
+    }
+  },
+  {
+    "id": "coins",
+    "cat": "objects",
+    "related": ["money", "paper-money", "gold-coins", "wallet"],
+    "tr": {
+      "name": "Bozuk para",
+      "title": "Rüyada bozuk para görmek",
+      "short": "Rüyada bozuk para görmek küçük işler, ufak kazançlar ya da önemsiz görünen ama birikince işe yarayan şeyler olarak yorumlanır.",
+      "meaning": [
+        "Bozuk para eski tabirlerde ufak tefek dertler ya da küçük kazançlar olarak iki türlü yorumlanır. Bozuk para toplamak küçük ama sürekli gelen bir kazanç, cebinden bozuk para dökülmesi de gereksiz yere harcanan enerji diye yorumlanır. Madeni paraların şıngırtısı bazı tabirlerde bir haberin geleceğine işaret sayılır.",
+        "Bu rüya çoğu zaman günlük küçük işlerle meşgul olduğun dönemlerde gelir. Ufak ayrıntılar seni yoruyor olabilir ama hepsi bir yere varıyor. Önemsiz gördüğün bir alışkanlık, zamanla sana sandığından fazlasını kazandırabilir."
+      ],
+      "variants": [
+        ["Rüyada bozuk para toplamak", "Bozuk para toplamak, küçük ama düzenli gelen kazançlar olarak yorumlanır."],
+        ["Rüyada bozuk paraların yere dökülmesi", "Paraların yere saçılması, dağılmış enerjini toparlaman gerektiğini anlatır."],
+        ["Rüyada kumbarada bozuk para görmek", "Kumbaradaki paralar, sabırla biriktirdiğin bir şeyin sonunda işe yarayacağı diye okunur."],
+        ["Rüyada eski madeni para görmek", "Eski bir madeni para, geçmişten gelen bir anı ya da yeniden değer kazanan bir bağ olarak yorumlanır."]
+      ],
+      "good": "Karışık ama hafif yorumlanır. Çoğu zaman küçük kazançlar ve günlük işlerle ilgilidir.",
+      "match": ["bozuk para", "madeni para", "bozukluk", "metal para", "kumbara"]
+    },
+    "en": {
+      "name": "Coins",
+      "title": "Dreaming of coins",
+      "short": "Coins in a dream point to small tasks, modest gains or little things that add up over time.",
+      "meaning": [
+        "Older dream books read loose change both ways: small worries or small gains. Collecting coins is read as a modest but steady income, while coins spilling from your pocket suggest energy spent on things that don't matter much. The jingle of coins is, in some readings, a sign that news is coming.",
+        "These dreams tend to show up when you are busy with lots of small daily jobs. The details may be wearing you out, but they are adding up to something. A habit you think is minor could give you more than you expect."
+      ],
+      "variants": [
+        ["Collecting coins", "Gathering coins is read as small, regular gains."],
+        ["Coins spilling everywhere", "Coins scattering on the floor ask you to pull your scattered energy back together."],
+        ["Coins in a piggy bank", "A piggy bank full of coins suggests that patient saving will pay off."],
+        ["An old coin", "An old coin points to a memory or a past connection that is gaining value again."]
+      ],
+      "good": "Mixed but light. Mostly it is about small gains and everyday tasks.",
+      "match": ["coin", "coins", "change", "loose change", "piggy bank", "penny", "pennies"]
+    }
+  },
+  {
+    "id": "wallet",
+    "cat": "objects",
+    "related": ["money", "handbag", "credit-card", "id-card", "keys"],
+    "tr": {
+      "name": "Cüzdan",
+      "title": "Rüyada cüzdan görmek",
+      "short": "Rüyada cüzdan görmek kimliğin, güvenliğin ve elindeki imkânlarla ilgili duyguların olarak yorumlanır.",
+      "meaning": [
+        "Cüzdan, paranın yanında kimliğimizi, kartlarımızı ve bazen sevdiklerimizin fotoğraflarını taşır. Bu yüzden rüya tabirlerinde cüzdan, hem maddi durumu hem de kendini güvende hissetmeyi anlatır. Dolu cüzdan rahatlık, yeni cüzdan da hayatında açılacak yeni bir sayfa diye yorumlanır.",
+        "Cüzdan kaybetmek en sık görülen rüyalardandır ve çoğu zaman yoğun bir haftanın yansımasıdır. Aklında çok şey varsa, bir şeyi unutacağından korkuyorsan bu rüya gelebilir. Rüyada cüzdanını bulduysan, işlerini toparlayacak gücün olduğuna işaret sayılır."
+      ],
+      "variants": [
+        ["Rüyada cüzdan kaybetmek", "Cüzdan kaybetmek, yoğunluk içinde kendini biraz kaybettiğin hissini anlatır. Biraz yavaşlamak iyi gelir."],
+        ["Rüyada cüzdan bulmak", "Cüzdan bulmak, beklenmedik bir yardım ya da birinin sana güvenmesi olarak yorumlanır."],
+        ["Rüyada boş cüzdan görmek", "Boş cüzdan, harcadığın emeğin karşılığını henüz alamadığın hissini gösterir."],
+        ["Rüyada cüzdanın çalınması", "Cüzdanın çalınması, sınırlarına saygı gösterilmediğini düşündüğün bir durumu anlatabilir."],
+        ["Rüyada yeni cüzdan almak", "Yeni cüzdan almak, para ve düzen konusunda yeni bir başlangıç yapacağın diye okunur."]
+      ],
+      "good": "Genelde nötr ya da iyiye yorulur. Dolu ya da yeni cüzdan rahatlık anlamına gelir.",
+      "match": ["cüzdan", "cüzdanım", "cüzdanımı", "cüzdanı", "para kesesi"]
+    },
+    "en": {
+      "name": "Wallet",
+      "title": "Dreaming of a wallet",
+      "short": "A wallet in a dream is about your identity, your sense of security and the resources you have to hand.",
+      "meaning": [
+        "A wallet holds money, but also your ID, your cards and sometimes photos of people you love. That is why dream books tie it to both your finances and your sense of being safe. A full wallet means comfort, and a new one a fresh chapter.",
+        "Losing a wallet is one of the most common dreams, and it usually mirrors a hectic week. When your head is crowded and you are afraid of forgetting something, this dream turns up. If you found your wallet again, it is read as having the strength to pull things together."
+      ],
+      "variants": [
+        ["Losing your wallet", "Losing your wallet reflects feeling a bit lost in a busy stretch. Slowing down will help."],
+        ["Finding a wallet", "Finding a wallet suggests unexpected help or someone placing their trust in you."],
+        ["An empty wallet", "An empty wallet shows you feel your effort hasn't been rewarded yet."],
+        ["Your wallet being stolen", "A stolen wallet can point to a situation where you feel your boundaries were ignored."],
+        ["Buying a new wallet", "A new wallet is read as a fresh start with money and organisation."]
+      ],
+      "good": "Neutral to good. A full or new wallet points to comfort.",
+      "match": ["wallet", "wallets", "purse", "billfold"]
+    }
+  },
+  {
+    "id": "handbag",
+    "cat": "objects",
+    "related": ["wallet", "suitcase", "makeup-bag", "keys"],
+    "tr": {
+      "name": "Çanta",
+      "title": "Rüyada çanta görmek",
+      "short": "Rüyada çanta görmek taşıdığın sorumluluklar, gizli tuttuğun şeyler ve kendi dünyan olarak yorumlanır.",
+      "meaning": [
+        "Çanta, kadının yanından ayırmadığı küçük bir dünyadır. Eski tabirlerde dolu ve güzel bir çanta görmek düzenli bir hayat ve rahat bir dönem, yeni çanta almak ise yeni bir iş ya da yeni bir çevre diye yorumlanır. Çantanın içi, kimseye göstermediğin düşünceleri ve planları anlatır.",
+        "Çantan rüyada ağır geldiyse üstüne çok fazla iş aldığını hissediyor olabilirsin. Hafif ve şık bir çanta ise kendini toparlanmış ve hazır hissettiğine işaret eder. Çantayı unutmak ya da kaybetmek de yoğunluktan doğan dağınıklığın yansımasıdır."
+      ],
+      "variants": [
+        ["Rüyada çanta kaybetmek", "Çantanı kaybetmek, kendine ayıracak vakit bulamadığın bir dönemi anlatır."],
+        ["Rüyada yeni çanta almak", "Yeni çanta almak, yeni bir başlangıç ya da kendini yenileme isteği olarak yorumlanır."],
+        ["Rüyada çantanın çalınması", "Çantanın çalınması, mahremiyetine ya da emeğine karışan birinden duyduğun rahatsızlık olarak okunur."],
+        ["Rüyada ağır çanta taşımak", "Ağır çanta taşımak, sorumluluklarını biraz paylaşman gerektiğini anlatır."],
+        ["Rüyada boş çanta görmek", "Boş çanta, yeni şeylere yer açtığın ve sıfırdan başlamaya hazır olduğun şeklinde yorumlanır."]
+      ],
+      "good": "Genelde iyiye yorulur. Düzenli ve şık bir çanta rahat bir dönem anlamına gelir.",
+      "match": ["çanta", "çantam", "çantamı", "el çantası", "omuz çantası", "sırt çantası"]
+    },
+    "en": {
+      "name": "Handbag",
+      "title": "Dreaming of a handbag",
+      "short": "A handbag in a dream reflects the responsibilities you carry, things you keep private and your own little world.",
+      "meaning": [
+        "A handbag is a small private world most women keep close all day. Dream books read a full, pretty bag as an orderly life and an easy stretch, and buying a new one as a new job or a new circle. What is inside stands for thoughts and plans you don't show anyone.",
+        "If the bag felt heavy, you may sense you have taken on too much. A light, stylish one shows you feel put together and ready. Forgetting or losing a bag usually reflects the scatter of a busy week."
+      ],
+      "variants": [
+        ["Losing your handbag", "Losing your bag points to a time when you can't find a moment for yourself."],
+        ["Buying a new handbag", "A new bag is read as a fresh start or a wish to refresh yourself."],
+        ["Your handbag being stolen", "A stolen bag reflects discomfort with someone intruding on your privacy or your work."],
+        ["Carrying a heavy bag", "Lugging a heavy bag suggests you should share some of your responsibilities."],
+        ["An empty handbag", "An empty bag is read as making room for new things and being ready to start over."]
+      ],
+      "good": "Mostly a good sign. A neat, pretty bag points to an easy stretch.",
+      "match": ["handbag", "handbags", "bag", "bags", "tote", "backpack", "purse"]
+    }
+  },
+  {
+    "id": "keys",
+    "cat": "objects",
+    "related": ["lock", "wallet", "handbag", "box"],
+    "tr": {
+      "name": "Anahtar",
+      "title": "Rüyada anahtar görmek",
+      "short": "Rüyada anahtar görmek bir sorunun çözümü, yeni bir kapının açılması ve bir şeye erişim kazanmak olarak yorumlanır.",
+      "meaning": [
+        "Anahtar, eski tabirlerin en umutlu sembollerinden biridir. Rüyada anahtar bulmak ya da almak bir işin kolaylaşması, kapalı görünen bir konunun çözülmesi diye yorumlanır. Anahtar destesi görmek de önünde birden fazla seçenek olduğu şeklinde okunur.",
+        "Bir konuda sıkıştığını hissediyorsan anahtar, çözümün sandığından yakın olduğunu söylüyor olabilir. Belki sormadığın bir soru, belki aramadığın bir kişi. Rüyada anahtarı kime ve nerede kullandığına bakmak sana ipucu verebilir."
+      ],
+      "variants": [
+        ["Rüyada anahtar bulmak", "Anahtar bulmak, bir sorunun çözümüne yaklaştığını ve yeni bir fırsatın açılacağını anlatır."],
+        ["Rüyada anahtar kaybetmek", "Anahtar kaybetmek, bir konuda yolunu tam bulamadığın hissidir. Biraz durup düşünmek iyi gelir."],
+        ["Rüyada anahtarın kırılması", "Anahtarın kilitte kırılması, zorlamak yerine başka bir yol denemen gerektiğini söyler."],
+        ["Rüyada ev anahtarı almak", "Birinden ev anahtarı almak, güven, yeni bir ev ya da yeni bir aidiyet olarak yorumlanır."],
+        ["Rüyada altın anahtar görmek", "Altın anahtar, beklenmedik ve değerli bir fırsat olarak okunur."]
+      ],
+      "good": "Çok iyiye yorulur. Çözüm, fırsat ve yeni başlangıç anlamına gelir.",
+      "match": ["anahtar", "anahtarlar", "anahtarı", "anahtarımı", "anahtarlık"]
+    },
+    "en": {
+      "name": "Keys",
+      "title": "Dreaming of keys",
+      "short": "Keys in a dream point to a solution, a door opening and gaining access to something you want.",
+      "meaning": [
+        "Keys are one of the most hopeful symbols in old dream books. Finding or receiving a key is read as a task getting easier and a closed matter opening up. A bunch of keys suggests you have more than one option in front of you.",
+        "If you feel stuck on something, the key may be saying the answer is nearer than you think. It could be a question you haven't asked or a person you haven't called. Notice which door the key opened in your dream."
+      ],
+      "variants": [
+        ["Finding a key", "Finding a key means you are close to solving something and a new chance is opening."],
+        ["Losing your keys", "Losing keys reflects not quite knowing your way in a situation. Pausing to think will help."],
+        ["A key breaking in a lock", "A key snapping in the lock suggests trying another route instead of forcing it."],
+        ["Being given house keys", "Receiving house keys is read as trust, a new home or a new sense of belonging."],
+        ["A golden key", "A golden key points to a precious, unexpected opportunity."]
+      ],
+      "good": "A very good sign: solutions, opportunities and new starts.",
+      "match": ["key", "keys", "keyring", "house key", "car key"]
+    }
+  },
+  {
+    "id": "lock",
+    "cat": "objects",
+    "related": ["keys", "box", "chain", "jewellery-box"],
+    "tr": {
+      "name": "Kilit",
+      "title": "Rüyada kilit görmek",
+      "short": "Rüyada kilit görmek korumak istediğin bir şey ya da çözülmeyi bekleyen bir mesele olarak yorumlanır.",
+      "meaning": [
+        "Kilit, rüyalarda hem korumayı hem de engeli anlatır. Eski tabirlerde sağlam bir kilit görmek evinin ve sırlarının güvende olduğu, kilidi açmak ise uzun süredir uğraştığın bir işin çözülmesi diye yorumlanır. Asma kilit, bir konuyu bir süre beklemeye almak şeklinde de okunur.",
+        "Kilitli bir kapının önündeysen, ulaşmak istediğin bir şey için doğru zamanı bekliyor olabilirsin. Kilidi kendin taktıysan, birilerine karşı sınır koyma isteğini gösterir. İkisi de sağlıklı duygulardır, sadece hangisi olduğunu fark etmek iyi gelir."
+      ],
+      "variants": [
+        ["Rüyada kilit açmak", "Kilidi açmak, çözümsüz sandığın bir konunun yoluna gireceği olarak yorumlanır."],
+        ["Rüyada kilitli kapı görmek", "Kilitli kapı, şu an için beklemen gereken bir konu ya da henüz hazır olmadığın bir adım olarak okunur."],
+        ["Rüyada kırık kilit görmek", "Kırık kilit, artık korumana gerek olmayan bir şeyi ya da gevşeyen bir sınırı anlatır."],
+        ["Rüyada asma kilit görmek", "Asma kilit, bir sırrı saklamak ya da bir konuyu bir süre rafa kaldırmak diye yorumlanır."]
+      ],
+      "good": "Nötr yorumlanır. Kilidi açmak çok iyiye, kilitli kalmak ise sabır gerektiren bir döneme işaret eder.",
+      "match": ["kilit", "kilitli", "asma kilit", "kilidi", "kilitledim"]
+    },
+    "en": {
+      "name": "Lock",
+      "title": "Dreaming of a lock",
+      "short": "A lock in a dream points to something you want to protect or a matter waiting to be solved.",
+      "meaning": [
+        "A lock in a dream is about both protection and obstacles. Dream books read a sturdy lock as your home and your secrets being safe, and opening one as finally solving something you have worked on for a long time. A padlock can also mean putting a matter on hold for a while.",
+        "If you were standing in front of a locked door, you may be waiting for the right moment to reach something. If you put the lock on yourself, it may show a wish to set boundaries with someone. Both feelings are healthy; it just helps to know which one it was."
+      ],
+      "variants": [
+        ["Opening a lock", "Opening a lock means something you thought was stuck will start to move."],
+        ["A locked door", "A locked door is read as something you need to wait for, or a step you aren't ready for yet."],
+        ["A broken lock", "A broken lock points to something you no longer need to guard, or a boundary relaxing."],
+        ["A padlock", "A padlock is read as keeping a secret or shelving a matter for now."]
+      ],
+      "good": "Neutral. Opening a lock is very positive, while staying locked out asks for patience.",
+      "match": ["lock", "locks", "locked", "padlock", "unlocking"]
+    }
+  }
+]

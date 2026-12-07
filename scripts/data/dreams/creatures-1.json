@@ -1,0 +1,810 @@
+[
+  {
+    "id": "bird",
+    "cat": "creatures",
+    "related": ["pigeon", "bird-in-house", "bird-nest", "flying"],
+    "tr": {
+      "name": "Kuş",
+      "title": "Rüyada kuş görmek",
+      "short": "Rüyada kuş görmek genelde güzel bir haber, hafifleyen bir gönül ve önünün açılması olarak yorumlanır.",
+      "meaning": [
+        "Kuş, eski tabirlerde neredeyse her zaman haberle bağlantılı görülür. Ötüşen, uçuşan ya da pencerene konan bir kuş, uzaktan gelecek bir sesin, beklediğin bir cevabın işareti sayılır. Rengi canlıysa haberin sevindirici, uçuşu rahatsa işlerinin kolaylaşacağı söylenir.",
+        "Son zamanlarda bir şeyin sonucunu bekliyorsan kuşun rüyana girmesi bu beklentiyle ilgili olabilir. Kuşun ne yaptığına bak: uçup gidiyorsa bir konuyu bırakmaya hazırsın, sana yaklaşıyorsa birinden ilgi görmek istiyorsun demektir. İkisi de kendine biraz daha alan açma isteğini gösterir."
+      ],
+      "variants": [
+        ["Rüyada renkli kuş görmek", "Renkli kuşlar neşeli bir dönemin, kalabalık ve keyifli bir sofranın habercisi sayılır."],
+        ["Rüyada kuş beslemek", "Kuşlara yem vermek, yaptığın küçük iyiliklerin sana dönmesi diye yorumlanır."],
+        ["Rüyada kuş tutmak", "Elinde bir kuş tutmak, uzun süredir peşinde olduğun bir fırsatı yakalamana yorulur."],
+        ["Rüyada kafeste kuş görmek", "Kafesteki kuş, söylemek isteyip içinde tuttuğun sözleri anlatır. Kafesi açmak rahatlamaya işarettir."],
+        ["Rüyada kuş sürüsü görmek", "Gökyüzünde bir sürü kuş görmek, çevrenin genişlemesi ve yeni insanlarla tanışmak olarak yorumlanır."]
+      ],
+      "good": "Çoğunlukla iyiye yorulur. Kuş rüyaları haber, ferahlık ve kolaylık anlatır.",
+      "match": ["kuş", "kuşu", "kuşa", "kuşlar", "kuşları", "kuşun", "kuşlara", "kuşçuk"]
+    },
+    "en": {
+      "name": "Bird",
+      "title": "Dreaming of birds",
+      "short": "Birds in dreams usually stand for news on its way, a lighter mood and a situation opening up for you.",
+      "meaning": [
+        "In old dream books a bird almost always brings news. A bird singing, circling or landing on your windowsill is read as a message or answer you have been waiting for. Bright feathers are said to mean the news is good, and an easy, steady flight means things will move along smoothly.",
+        "If you are waiting on a result right now, a bird in your dream may simply be that waiting taking shape. Notice what it did. Flying away often means you are ready to let a matter go, while a bird coming closer points to wanting some attention or warmth from someone around you."
+      ],
+      "variants": [
+        ["Colourful birds", "Bright, colourful birds are read as a cheerful stretch ahead, with good company and full tables."],
+        ["Feeding birds", "Scattering seed for birds suggests small kindnesses you have done are about to come back to you."],
+        ["Holding a bird in your hand", "Catching or holding a bird points to finally getting hold of a chance you have been chasing."],
+        ["A bird in a cage", "A caged bird often stands for words you are holding back. Opening the cage is a sign of relief."],
+        ["A flock of birds", "A large flock overhead is read as your circle growing and new people entering your life."]
+      ],
+      "good": "Mostly a good sign. Birds tend to mean news, relief and things getting easier.",
+      "match": ["bird", "birds", "birdie", "little bird"]
+    }
+  },
+  {
+    "id": "pigeon",
+    "cat": "creatures",
+    "related": ["bird", "dove", "bird-in-house", "bird-nest"],
+    "tr": {
+      "name": "Güvercin",
+      "title": "Rüyada güvercin görmek",
+      "short": "Rüyada güvercin görmek huzur, barışma ve uzaktan gelecek sevindirici bir haber olarak yorumlanır.",
+      "meaning": [
+        "Güvercin, eskiden mektup taşıdığı için rüya tabirlerinde haberci kuş olarak bilinir. Beyaz bir güvercin barışın, araya giren küslüklerin bitmesinin işareti sayılır. Damda ya da balkonda dolaşan güvercinler evde huzurun ve bereketin artacağına yorulur.",
+        "Kırgın olduğun biri varsa güvercin bu konuda yumuşamaya hazır olduğunu gösterebilir. Belki ilk mesajı atmak için doğru zamanı bekliyorsun. Güvercin sakin ve rahat görünüyorsa içinden gelen sesi dinlemen, ilişkiyi onarmak için atacağın küçük bir adımın iyi karşılanacağını anlatır."
+      ],
+      "variants": [
+        ["Rüyada beyaz güvercin görmek", "Beyaz güvercin gönül ferahlığı ve bir küslüğün tatlıya bağlanması diye yorumlanır."],
+        ["Rüyada güvercin beslemek", "Güvercinlere yem atmak, çevrene verdiğin emeğin karşılığını sevgi olarak alacağına işaret eder."],
+        ["Rüyada eve güvercin girmesi", "Evine giren güvercin, aileye sevinçli bir haberin ya da hoş bir misafirin geleceği şeklinde yorumlanır."],
+        ["Rüyada güvercin tutmak", "Güvercini elinde tutmak, güvendiğin birinin sana daha da yakınlaşması olarak görülür."],
+        ["Rüyada yavru güvercin görmek", "Yavru güvercin yeni başlayan, henüz kırılgan ama umut veren bir işi anlatır."]
+      ],
+      "good": "İyiye yorulur. Güvercin haber, barış ve evde huzur demektir.",
+      "match": ["güvercin", "güvercinler", "kumru", "posta güvercini"]
+    },
+    "en": {
+      "name": "Pigeon",
+      "title": "Dreaming of pigeons",
+      "short": "A pigeon in a dream is usually read as peace, making up with someone, or a welcome message from far away.",
+      "meaning": [
+        "Because pigeons once carried letters, dream books treat them as messengers. A white pigeon is linked to peace and to a quarrel finally ending. Pigeons strutting on your balcony or roof are said to bring calm and plenty to the home.",
+        "If there is someone you have drifted from, a pigeon may show you are softening toward them. You might be waiting for the right moment to send the first message. A calm pigeon suggests that small step would be well received."
+      ],
+      "variants": [
+        ["A white pigeon", "A white pigeon is read as relief and a falling-out being smoothed over."],
+        ["Feeding pigeons", "Feeding pigeons suggests the care you give others comes back as affection."],
+        ["A pigeon flying into the house", "A pigeon coming indoors is said to announce happy family news or a pleasant guest."],
+        ["Holding a pigeon", "Holding a pigeon gently points to someone you trust becoming even closer."],
+        ["A baby pigeon", "A squab or chick stands for a new plan that is fragile but full of promise."]
+      ],
+      "good": "A good sign. Pigeons mean messages, peace and a calm home.",
+      "match": ["pigeon", "pigeons", "dove", "doves", "carrier pigeon"]
+    }
+  },
+  {
+    "id": "crow",
+    "cat": "creatures",
+    "related": ["bird", "owl", "dead-bird", "raven"],
+    "tr": {
+      "name": "Karga",
+      "title": "Rüyada karga görmek",
+      "short": "Rüyada karga görmek çoğu zaman bir uyarı, dikkatli olman gereken bir konu ve sonra gelen netlik olarak yorumlanır.",
+      "meaning": [
+        "Karga, halk arasında akıllı ve uyanık bir kuş olarak bilinir. Eski tabirlerde ötüşü bir uyarı sayılır ve gözden kaçan bir ayrıntıya dikkat çekmek olarak okunur. Uzaklaşan bir karga, kafandaki bir sıkıntının kendi kendine çözüleceğine yorulur.",
+        "Son günlerde etrafındaki konuşmalar ya da yarım kalmış bir iş kafanı meşgul ediyor olabilir. Karga, sezgilerinin sana bir şey söylediğini gösterir. Acele etmeden durumu tartarsan ve kimin ne dediğine biraz mesafeli bakarsan işin içinden kolayca çıkarsın."
+      ],
+      "variants": [
+        ["Rüyada siyah karga görmek", "Kapkara bir karga, kafanı kurcalayan bir meselenin yakında aydınlanacağı şeklinde yorumlanır."],
+        ["Rüyada karganın ötmesi", "Karga sesi duymak, bir dedikoduya kulak asmaman gerektiği diye okunur."],
+        ["Rüyada çok sayıda karga görmek", "Bir ağaca dolmuş kargalar kalabalık bir ortamda dikkatli konuşman gerektiğini anlatır."],
+        ["Rüyada karga kovalamak", "Kargayı kovmak, seni rahatsız eden birinden ya da düşünceden kurtulmana yorulur."],
+        ["Rüyada karganın konuşması", "Konuşan karga, birinin sana dolaylı yoldan bir şey anlatmaya çalıştığını düşündürür."]
+      ],
+      "good": "Karışık ama korkutucu değil. Karga bir uyarı getirir, uyarıyı dikkate alınca iş iyiye döner.",
+      "match": ["karga", "kargalar", "kuzgun", "saksağan"]
+    },
+    "en": {
+      "name": "Crow",
+      "title": "Dreaming of crows",
+      "short": "A crow in a dream is usually read as a nudge to pay attention, followed by things becoming clearer.",
+      "meaning": [
+        "Crows have a reputation as clever, watchful birds. Old dream books treat a crow's call as a heads-up rather than bad luck, pointing to some detail you have missed. A crow flying away is read as a worry that will sort itself out without much effort from you.",
+        "You may have gossip or an unfinished task sitting at the back of your mind. A crow often shows your instincts have picked up on something. Slow down, take a slightly cooler look at what people are saying, and the situation will be easier to handle than it seems."
+      ],
+      "variants": [
+        ["A black crow", "A jet-black crow is read as a confusing matter about to come clear."],
+        ["A crow cawing", "Hearing a crow call suggests you should let some gossip pass you by."],
+        ["Many crows", "A tree full of crows hints you should choose your words carefully in a crowd."],
+        ["Chasing a crow away", "Shooing off a crow means getting rid of an annoying person or thought."],
+        ["A talking crow", "A crow that speaks suggests someone is trying to tell you something in a roundabout way."]
+      ],
+      "good": "Mixed but not scary. A crow brings a warning, and heeding it turns things your way.",
+      "match": ["crow", "crows", "raven", "ravens", "magpie"]
+    }
+  },
+  {
+    "id": "owl",
+    "cat": "creatures",
+    "related": ["crow", "bird", "night"],
+    "tr": {
+      "name": "Baykuş",
+      "title": "Rüyada baykuş görmek",
+      "short": "Rüyada baykuş görmek sezgilerin güçlendiği, başkalarının görmediğini görebildiğin bir dönem olarak yorumlanır.",
+      "meaning": [
+        "Baykuş halk arasında uğursuz bilinse de rüya tabirlerinde çoğunlukla bilgelik ve uyanıklık anlamına gelir. Karanlıkta görebilen bir kuş olduğu için gizli kalmış bir konunun ortaya çıkacağına yorulur. Sakin duran bir baykuş, doğru kararı verebilecek kadar olgunlaştığını anlatır.",
+        "Geceleri kafan çok çalışıyorsa, uyumadan önce aynı şeyleri düşünüp duruyorsan baykuş bunu yansıtıyor olabilir. Aklındaki soruya cevabı zaten biliyorsun, sadece kendine güvenmen gerekiyor. Gürültüden biraz uzaklaşıp sessiz bir anda düşünmek iyi gelir."
+      ],
+      "variants": [
+        ["Rüyada beyaz baykuş görmek", "Beyaz baykuş, içindeki bir şüphenin iyi bir şekilde dağılması olarak okunur."],
+        ["Rüyada baykuş sesi duymak", "Baykuşun ötüşü, birinden önemli bir bilgi ya da tavsiye alacağına yorulur."],
+        ["Rüyada baykuşun eve girmesi", "Eve giren baykuş, ev içindeki bir meseleye akılla çözüm bulunacağına işarettir."],
+        ["Rüyada baykuşun bakması", "Baykuşun gözlerinin sana dikilmesi, kendini gözden geçirme isteği diye yorumlanır."],
+        ["Rüyada yavru baykuş görmek", "Yavru baykuş, yeni öğrenmeye başladığın bir konuda hızlı ilerleyeceğini anlatır."]
+      ],
+      "good": "Halk inancının aksine iyiye yorulur. Baykuş akıl ve sezgi demektir.",
+      "match": ["baykuş", "baykuşlar", "puhu"]
+    },
+    "en": {
+      "name": "Owl",
+      "title": "Dreaming of owls",
+      "short": "Owls in dreams usually point to sharp intuition and seeing what others around you miss.",
+      "meaning": [
+        "In Turkish folk belief the owl has a gloomy reputation, yet dream books mostly read it as wisdom and alertness. Since it sees in the dark, an owl is linked to something hidden coming to light. A calm owl suggests you are ready to make a sound decision.",
+        "If your mind races at night and the same thoughts loop before you fall asleep, the owl may be reflecting that. You probably already know the answer to the question on your mind. A quiet hour away from the noise will help you trust it."
+      ],
+      "variants": [
+        ["A white owl", "A white or snowy owl is read as a doubt clearing up in a good way."],
+        ["Hearing an owl hoot", "An owl's hoot is said to bring useful advice or information from someone."],
+        ["An owl in the house", "An owl indoors suggests a family matter will be solved with a level head."],
+        ["An owl staring at you", "An owl locking eyes with you reflects a wish to take an honest look at yourself."],
+        ["A baby owl", "An owlet points to quick progress in something you have just started learning."]
+      ],
+      "good": "Mostly a good sign. The owl stands for good sense and intuition.",
+      "match": ["owl", "owls", "owlet", "barn owl"]
+    }
+  },
+  {
+    "id": "eagle",
+    "cat": "creatures",
+    "related": ["falcon", "bird", "flying", "mountain"],
+    "tr": {
+      "name": "Kartal",
+      "title": "Rüyada kartal görmek",
+      "short": "Rüyada kartal görmek güç, yükselme ve uzun süredir istediğin bir hedefe yaklaşmak olarak yorumlanır.",
+      "meaning": [
+        "Kartal, rüya tabirlerinde kuşların en itibarlısı sayılır. Yüksekte süzülen bir kartal, işte ya da okulda yükselmenin, sözünün dinlendiği bir konuma gelmenin işareti olarak görülür. Kartalın üstüne konması ya da yanında durması, güçlü birinin sana destek olacağına yorulur.",
+        "İçinde büyük bir hedef varsa ve ona henüz tam cesaret edemediysen kartal bu isteği gösterir. Kendini olduğundan küçük görüyor olabilirsin. Olaylara biraz daha yukarıdan, geniş bir açıyla bakarsan nereden başlaman gerektiği daha net görünür."
+      ],
+      "variants": [
+        ["Rüyada uçan kartal görmek", "Gökyüzünde süzülen kartal, hedeflerine adım adım yaklaşacağın şeklinde yorumlanır."],
+        ["Rüyada kartal yakalamak", "Kartalı tutmak, zor görünen bir işi başaracağına işaret sayılır."],
+        ["Rüyada beyaz kartal görmek", "Beyaz kartal, itibar kazanmak ve emeğinin fark edilmesi olarak okunur."],
+        ["Rüyada kartal saldırması", "Kartalın üstüne gelmesi, seni zorlayan birine karşı kendini koruyabileceğini anlatır."],
+        ["Rüyada kartal yuvası görmek", "Yüksekteki kartal yuvası, sağlam ve güvenli bir yer edinme isteği diye yorumlanır."]
+      ],
+      "good": "İyiye yorulur. Kartal yükselmek ve güçlü durmak anlamına gelir.",
+      "match": ["kartal", "kartallar", "akbaba"]
+    },
+    "en": {
+      "name": "Eagle",
+      "title": "Dreaming of eagles",
+      "short": "An eagle in a dream is read as strength, rising up and getting closer to a goal you care about.",
+      "meaning": [
+        "Dream books rank the eagle as the most respected of birds. One gliding high above you is read as moving up at work or school and gaining a voice people listen to. An eagle landing beside you is said to mean a strong person will back you.",
+        "If there is a big goal you have not quite dared to go for, the eagle shows that wish clearly. You may be selling yourself short. Looking at your situation from a wider, higher angle will make the first step easier to see."
+      ],
+      "variants": [
+        ["An eagle flying", "An eagle soaring overhead suggests steady progress toward what you want."],
+        ["Catching an eagle", "Holding an eagle is read as pulling off something that looked too hard."],
+        ["A white eagle", "A white or bald eagle points to earning respect and having your work noticed."],
+        ["An eagle attacking", "An eagle swooping at you shows you can stand your ground against someone pushy."],
+        ["An eagle's nest", "A high nest reflects wanting a safe, solid place of your own."]
+      ],
+      "good": "A good sign. Eagles mean rising up and standing strong.",
+      "match": ["eagle", "eagles", "vulture", "vultures"]
+    }
+  },
+  {
+    "id": "falcon",
+    "cat": "creatures",
+    "related": ["eagle", "bird", "owl"],
+    "tr": {
+      "name": "Şahin",
+      "title": "Rüyada şahin görmek",
+      "short": "Rüyada şahin görmek hızlı gelen bir fırsat, keskin bir karar ve kısa sürede elde edilecek bir başarı olarak yorumlanır.",
+      "meaning": [
+        "Şahin ve doğan gibi avcı kuşlar eski tabirlerde hız ve isabetle anılır. Şahin görmek, uzun süredir beklenen bir işin bir anda hızlanması diye yorumlanır. Eline konan bir şahin, kısa sürede kazanılacak bir itibarın ya da güzel bir teklifin işareti sayılır.",
+        "Bir konuda karar vermek için fazla beklediğini hissediyorsan şahin bu sabırsızlığı gösterebilir. Doğru anı kolladığın belli. Hazır olduğunda tereddüt etmeden hareket edersen işin beklediğinden çabuk sonuçlanacağı söylenir."
+      ],
+      "variants": [
+        ["Rüyada eline şahin konması", "Eline konan şahin, sana güvenilip önemli bir iş verileceğine yorulur."],
+        ["Rüyada şahinin avlanması", "Avlanan şahin, hedefe odaklandığında istediğini alacağını anlatır."],
+        ["Rüyada doğan görmek", "Doğan kuşu, cesaretinin karşılık bulacağı bir dönem olarak okunur."],
+        ["Rüyada şahinin uçup gitmesi", "Uçup giden şahin, kaçırdığını sandığın bir fırsatın yeniden döneceği diye yorumlanır."]
+      ],
+      "good": "İyiye yorulur. Şahin hız, cesaret ve yakın bir başarı demektir.",
+      "match": ["şahin", "şahinler", "doğan", "atmaca", "kerkenez"]
+    },
+    "en": {
+      "name": "Falcon",
+      "title": "Dreaming of a falcon",
+      "short": "A falcon or hawk in a dream is read as a chance arriving quickly and a sharp, well-timed decision.",
+      "meaning": [
+        "Falcons and hawks are linked with speed and precision in old dream books. Seeing one is read as a slow matter suddenly picking up pace. A falcon landing on your arm is said to bring a quick boost in standing or an attractive offer.",
+        "If you feel you have been waiting too long to decide something, the falcon may mirror that restlessness. You are clearly watching for the right moment. When it comes, acting without second-guessing yourself should bring results sooner than you expect."
+      ],
+      "variants": [
+        ["A falcon on your arm", "A falcon landing on you suggests you will be trusted with something important."],
+        ["A hawk hunting", "A hunting hawk shows that focus will get you what you want."],
+        ["A hawk circling", "A circling hawk is read as patience before a well-timed move."],
+        ["A falcon flying away", "A falcon leaving suggests a chance you thought you missed will come back."]
+      ],
+      "good": "A good sign. Falcons mean speed, courage and success close at hand.",
+      "match": ["falcon", "falcons", "hawk", "hawks", "kestrel"]
+    }
+  },
+  {
+    "id": "parrot",
+    "cat": "creatures",
+    "related": ["bird", "canary", "talking"],
+    "tr": {
+      "name": "Papağan",
+      "title": "Rüyada papağan görmek",
+      "short": "Rüyada papağan görmek etrafta dolaşan sözler, neşeli bir sohbet ve sana söylenenleri tartma ihtiyacı olarak yorumlanır.",
+      "meaning": [
+        "Papağan duyduğunu tekrar eden bir kuş olduğu için rüya tabirlerinde laf taşımakla, haberlerin dilden dile dolaşmasıyla ilişkilendirilir. Renkli ve neşeli bir papağan ise eğlenceli bir sohbetin, güldüren bir arkadaşın işareti sayılır. Konuşan papağan, yakında ilginç bir şey duyacağına yorulur.",
+        "Son zamanlarda biri sana başkasının sözlerini taşıyorsa ya da sen bir lafı tekrar edip etmemek arasında kaldıysan papağan bunu gösterir. Duyduklarını hemen doğru kabul etmemek, kendi sözünü de dikkatli seçmek iyi olur. Papağanın neşesi ise hayatında daha çok gülmeye ihtiyacın olduğunu anlatabilir."
+      ],
+      "variants": [
+        ["Rüyada konuşan papağan görmek", "Konuşan papağan, birinin senin hakkında söylediklerini öğreneceğine yorulur."],
+        ["Rüyada yeşil papağan görmek", "Yeşil papağan, keyifli bir haber ve hoş bir sohbet olarak okunur."],
+        ["Rüyada papağan beslemek", "Papağana bakmak, sözüne güvenilen biri olmak istediğini anlatır."],
+        ["Rüyada papağanın uçması", "Uçup giden papağan, seni yoran bir dedikodunun geride kalması diye yorumlanır."],
+        ["Rüyada muhabbet kuşu görmek", "Muhabbet kuşu, evde tatlı bir hava ve yakın dostlarla sohbet anlamına gelir."]
+      ],
+      "good": "Çoğunlukla iyiye yorulur. Ama duyduğun sözleri tartman öğütlenir.",
+      "match": ["papağan", "papağanlar", "muhabbet kuşu", "jako"]
+    },
+    "en": {
+      "name": "Parrot",
+      "title": "Dreaming of a parrot",
+      "short": "A parrot in a dream is read as words travelling around you, lively conversation, and a reason to weigh what you hear.",
+      "meaning": [
+        "Since parrots repeat what they hear, dream books tie them to gossip and news passing from mouth to mouth. A bright, cheerful parrot, though, is read as a fun conversation or a friend who makes you laugh. A talking parrot suggests you will soon hear something interesting.",
+        "If someone has been carrying other people's words to you lately, or you are wondering whether to repeat something you heard, the parrot reflects that. Take what you hear with a pinch of salt and choose your own words with care. Its bright colours may also say you could use more laughter."
+      ],
+      "variants": [
+        ["A talking parrot", "A parrot that speaks suggests you will learn what someone has been saying about you."],
+        ["A green parrot", "A green parrot is read as cheerful news and easy conversation."],
+        ["Keeping a parrot", "Looking after a parrot reflects wanting to be someone whose word is trusted."],
+        ["A parrot flying off", "A parrot flying away means tiring gossip is about to fade."],
+        ["A budgie", "A budgie or parakeet points to a sweet mood at home and chats with close friends."]
+      ],
+      "good": "Mostly positive, with a gentle hint to think twice about what you hear.",
+      "match": ["parrot", "parrots", "budgie", "parakeet", "macaw", "cockatoo"]
+    }
+  },
+  {
+    "id": "peacock",
+    "cat": "creatures",
+    "related": ["bird", "swan", "feathers"],
+    "tr": {
+      "name": "Tavus kuşu",
+      "title": "Rüyada tavus kuşu görmek",
+      "short": "Rüyada tavus kuşu görmek güzelliğin fark edilmesi, özgüven ve göz önünde olacağın bir dönem olarak yorumlanır.",
+      "meaning": [
+        "Tavus kuşu, renkli kuyruğuyla rüya tabirlerinde güzellik, şan ve beğenilmek anlamına gelir. Kuyruğunu açmış bir tavus kuşu, yaptığın bir işin takdir toplayacağına, bir davette ya da kalabalıkta öne çıkacağına yorulur. Bazı tabirlerde bolluk ve süslü bir ev de anlatır.",
+        "Kendini göstermek, emeğinin görülmesini istemek çok doğal. Tavus kuşu bu isteğin dile gelmiş hali olabilir. Kendini gizlemeyi bırakıp sevdiğin bir şeyi paylaşırsan beklediğinden sıcak bir karşılık görebilirsin. Tek dikkat edilecek şey, başkalarının onayına fazla bağlanmamak."
+      ],
+      "variants": [
+        ["Rüyada kuyruğunu açmış tavus kuşu görmek", "Açılmış kuyruk, bir başarının herkesçe görüleceğine işaret sayılır."],
+        ["Rüyada beyaz tavus kuşu görmek", "Beyaz tavus kuşu, zarif ve sakin bir mutluluk olarak yorumlanır."],
+        ["Rüyada tavus kuşu tüyü görmek", "Tavus tüyü, küçük ama gönül okşayan bir hediye ya da iltifat demektir."],
+        ["Rüyada tavus kuşunun ötmesi", "Tavus kuşunun sesi, bir davet ya da eğlence haberi diye okunur."]
+      ],
+      "good": "İyiye yorulur. Tavus kuşu beğeni, güzellik ve özgüven getirir.",
+      "match": ["tavus kuşu", "tavuskuşu", "tavus"]
+    },
+    "en": {
+      "name": "Peacock",
+      "title": "Dreaming of a peacock",
+      "short": "A peacock in a dream usually means your beauty or work being noticed and a confident spell in the spotlight.",
+      "meaning": [
+        "With that tail, the peacock stands for beauty, pride and being admired. A peacock fanning its feathers is read as your work earning praise or you standing out at an event. Some older readings also link it to a well-dressed, comfortable home.",
+        "Wanting your effort to be seen is perfectly natural, and the peacock may be that wish showing itself. If you stop hiding and share something you love, the response could be warmer than you expect. Just try not to let other people's approval decide how you feel about yourself."
+      ],
+      "variants": [
+        ["A peacock spreading its tail", "A fanned tail suggests an achievement everyone will notice."],
+        ["A white peacock", "A white peacock is read as quiet, graceful happiness."],
+        ["Peacock feathers", "A peacock feather points to a small gift or compliment that lifts your mood."],
+        ["Hearing a peacock call", "A peacock's cry is said to announce an invitation or a celebration."]
+      ],
+      "good": "A good sign. Peacocks bring admiration and self-confidence.",
+      "match": ["peacock", "peacocks", "peahen", "peacock feather"]
+    }
+  },
+  {
+    "id": "swan",
+    "cat": "creatures",
+    "related": ["duck", "lake", "peacock", "goose"],
+    "tr": {
+      "name": "Kuğu",
+      "title": "Rüyada kuğu görmek",
+      "short": "Rüyada kuğu görmek zarafet, sadakat ve sakin, dengeli bir mutluluk olarak yorumlanır.",
+      "meaning": [
+        "Kuğu, sessizce süzülüşüyle rüya tabirlerinde huzur ve zarafetin simgesi sayılır. Çift olarak görülen kuğular, sevdiklerinle bağının güçleneceğine, sadakate ve uzun süreli dostluklara yorulur. Berrak suda yüzen bir kuğu, gönlünün rahatlayacağı bir dönem olarak okunur.",
+        "Kuğunun dışarıdan sakin görünüp suyun altında durmadan kürek çektiğini düşün. Sen de belki çevrene güçlü görünürken içten içe yoruluyorsun. Bu rüya biraz yavaşlamayı ve emeğinin kıymetini bilmeyi hatırlatıyor olabilir."
+      ],
+      "variants": [
+        ["Rüyada beyaz kuğu görmek", "Beyaz kuğu, temiz bir niyetin karşılık bulması olarak yorumlanır."],
+        ["Rüyada siyah kuğu görmek", "Siyah kuğu, beklenmedik ama sonunda hoşuna gidecek bir gelişmeye işaret eder."],
+        ["Rüyada iki kuğu görmek", "Yan yana iki kuğu, güçlenen bir dostluk ya da aile bağı diye okunur."],
+        ["Rüyada kuğu beslemek", "Kuğuya yem vermek, nazik davranışlarının sana huzur olarak döneceğini anlatır."],
+        ["Rüyada kuğunun uçması", "Uçan kuğu, uzun süredir beklediğin bir değişimin zarifçe gerçekleşeceğine yorulur."]
+      ],
+      "good": "İyiye yorulur. Kuğu huzur, sadakat ve zarafet demektir.",
+      "match": ["kuğu", "kuğular", "kuğuyu"]
+    },
+    "en": {
+      "name": "Swan",
+      "title": "Dreaming of a swan",
+      "short": "A swan in a dream is read as grace, loyalty and a calm, steady kind of happiness.",
+      "meaning": [
+        "Gliding quietly across the water, the swan stands for peace and elegance in dream books. A pair of swans is read as close bonds getting stronger, faithful friendships and family ties that last. A swan on clear water points to a time when your mind can finally rest.",
+        "Think of how a swan looks still on top while paddling hard below. You may be looking composed to everyone while quietly wearing yourself out. The dream could be a gentle cue to slow down and give yourself credit for all that effort."
+      ],
+      "variants": [
+        ["A white swan", "A white swan is read as good intentions being rewarded."],
+        ["A black swan", "A black swan points to a surprise turn that ends up pleasing you."],
+        ["Two swans", "A pair of swans means a friendship or family bond growing closer."],
+        ["Feeding swans", "Feeding swans suggests your kindness comes back as peace of mind."],
+        ["A swan taking flight", "A flying swan is read as a long-awaited change arriving gracefully."]
+      ],
+      "good": "A good sign. Swans mean calm, loyalty and grace.",
+      "match": ["swan", "swans", "cygnet"]
+    }
+  },
+  {
+    "id": "stork",
+    "cat": "creatures",
+    "related": ["bird", "baby", "bird-nest", "pregnancy"],
+    "tr": {
+      "name": "Leylek",
+      "title": "Rüyada leylek görmek",
+      "short": "Rüyada leylek görmek yeni bir başlangıç, aileye katılacak bir sevinç ya da baharla gelen bir müjde olarak yorumlanır.",
+      "meaning": [
+        "Leylek, baharla birlikte döndüğü için rüya tabirlerinde müjde kuşu sayılır. Halk arasında bebek haberiyle anılır, ama genel olarak evde yeni bir başlangıcı, bir doğumu, taşınmayı ya da yeni bir işi anlatır. Çatıda yuva yapan leylek, evin bereketli ve güvenli olacağına yorulur.",
+        "Hayatında yeni bir sayfa açmak üzereysen ya da bunu istiyorsan leylek bu umudu gösterir. Bir şeyin gelişini sabırla bekliyor olabilirsin. Uzaklardan dönen bu kuş, beklediğin şeyin vaktinde geleceğini, acele etmene gerek olmadığını söyler gibidir."
+      ],
+      "variants": [
+        ["Rüyada leylek yuvası görmek", "Damda leylek yuvası, evde huzur ve kalıcı bir bereket diye yorumlanır."],
+        ["Rüyada uçan leylek görmek", "Uçan leylek, uzaktan gelecek bir misafir ya da sevindirici bir haber olarak okunur."],
+        ["Rüyada beyaz leylek görmek", "Beyaz leylek, temiz bir başlangıç ve ailede güzel bir gelişme anlamına gelir."],
+        ["Rüyada leylek sürüsü görmek", "Göç eden leylekler, hayatında bir dönemin kapanıp yenisinin başlaması diye yorumlanır."],
+        ["Rüyada eve leylek girmesi", "Eve giren leylek, aileye yeni birinin katılmasıyla ilgili bir müjdeye işaret sayılır."]
+      ],
+      "good": "Çok iyiye yorulur. Leylek yeni başlangıç ve sevinçli haber kuşudur.",
+      "match": ["leylek", "leylekler", "leyleği", "leyleğin"]
+    },
+    "en": {
+      "name": "Stork",
+      "title": "Dreaming of a stork",
+      "short": "A stork in a dream is read as a fresh start, happy family news or good tidings arriving with spring.",
+      "meaning": [
+        "Storks return every spring, so in Turkish dream lore they are the bird of good news. They are famously linked to babies, but more broadly they stand for something new at home: a birth, a move, a new job. A stork nesting on your roof is said to bless the house with safety and plenty.",
+        "If you are about to turn a page, or quietly hoping to, the stork mirrors that hope. You may be waiting patiently for something to arrive. A bird that always comes back seems to say it will come in its own time, so there is no need to rush it."
+      ],
+      "variants": [
+        ["A stork's nest", "A stork's nest on a rooftop is read as lasting peace and plenty at home."],
+        ["A stork flying", "A stork in flight points to a visitor from afar or welcome news."],
+        ["A white stork", "A white stork means a clean start and a happy family development."],
+        ["Storks migrating", "A flock of storks heading off is read as one chapter closing and another beginning."],
+        ["A stork coming into the house", "A stork indoors is said to announce news about someone joining the family."]
+      ],
+      "good": "A very good sign. The stork is the bird of beginnings and happy news.",
+      "match": ["stork", "storks"]
+    }
+  },
+  {
+    "id": "seagull",
+    "cat": "creatures",
+    "related": ["sea", "bird", "boat"],
+    "tr": {
+      "name": "Martı",
+      "title": "Rüyada martı görmek",
+      "short": "Rüyada martı görmek özgürlük isteği, uzaklardan gelecek bir haber ve kafanın dağılacağı bir değişiklik olarak yorumlanır.",
+      "meaning": [
+        "Martı, deniz kenarında yaşayanlar için çok tanıdık bir kuştur ve rüyalarda genelde ferahlık anlatır. Eski tabirlerde martı, denizden ya da uzaktan gelecek bir haberin, bir gezi planının ya da tatilin işareti sayılır. Simit kapan, bağıran martılar bile neşeli bir telaşa yorulur.",
+        "Biraz nefes almak, şehirden ya da rutinden uzaklaşmak istiyorsan martı bu özlemi gösterir. Kafanı dağıtacak küçük bir değişiklik bile iyi gelebilir. Martının rahatça süzülmesi, şu sıralar fazla tuttuğun bir şeyi bırakabileceğini de anlatır."
+      ],
+      "variants": [
+        ["Rüyada uçan martı görmek", "Rüzgarda süzülen martı, sıkıntıdan kurtulup rahatlamak diye yorumlanır."],
+        ["Rüyada martı beslemek", "Martıya simit atmak, paylaştıkça bereketin artacağına işaret sayılır."],
+        ["Rüyada martı sesi duymak", "Martı çığlıkları, uzaktaki bir yakınından haber alacağına yorulur."],
+        ["Rüyada çok sayıda martı görmek", "Martı sürüsü, kalabalık ve hareketli bir dönem olarak okunur."],
+        ["Rüyada martının elinden yiyecek kapması", "Elinden bir şey kapan martı, küçük bir aksiliğin gülüp geçilecek kadar önemsiz olduğunu anlatır."]
+      ],
+      "good": "İyiye yorulur. Martı ferahlık, haber ve değişiklik getirir.",
+      "match": ["martı", "martılar", "martıyı", "martının"]
+    },
+    "en": {
+      "name": "Seagull",
+      "title": "Dreaming of seagulls",
+      "short": "A seagull in a dream usually reflects a longing for freedom, news from far away or a refreshing change of scene.",
+      "meaning": [
+        "For anyone who lives near the sea, gulls are an everyday sight, and in dreams they mostly bring a sense of space. Old readings tie them to news from across the water, travel plans or a holiday. Even noisy gulls snatching bread from ferry passengers are read as a cheerful bustle.",
+        "If you need some air, a break from your routine or your city, the gull reflects that longing. Even a small change could do you good. The way it hangs on the wind may also suggest you can loosen your grip on something you are holding too tightly."
+      ],
+      "variants": [
+        ["A seagull flying", "A gull gliding on the wind is read as worries lifting."],
+        ["Feeding seagulls", "Tossing bread to gulls suggests sharing brings more back to you."],
+        ["Hearing seagulls", "Gull cries are said to bring word from someone who lives far away."],
+        ["Lots of seagulls", "A crowd of gulls means a busy, lively stretch of time."],
+        ["A seagull stealing your food", "A gull grabbing your snack points to a small mishap you will laugh off."]
+      ],
+      "good": "A good sign. Gulls bring air, news and a change of scene.",
+      "match": ["seagull", "seagulls", "gull", "gulls"]
+    }
+  },
+  {
+    "id": "swallow",
+    "cat": "creatures",
+    "related": ["bird", "sparrow", "stork", "bird-nest"],
+    "tr": {
+      "name": "Kırlangıç",
+      "title": "Rüyada kırlangıç görmek",
+      "short": "Rüyada kırlangıç görmek baharın gelişi gibi taze bir başlangıç, eve dönüş ve aile içinde sevinç olarak yorumlanır.",
+      "meaning": [
+        "Kırlangıç, her yıl aynı yuvaya döndüğü için rüya tabirlerinde sadakat ve eve dönüşle anılır. Saçağa yuva yapan kırlangıç evin bereketine, uzakta olan birinin geri gelmesine yorulur. Gökyüzünde hızla dönen kırlangıçlar havanın, yani işlerin yumuşayacağı diye okunur.",
+        "Özlediğin bir yer, bir insan ya da eski bir alışkanlık varsa kırlangıç bu özlemi taşır. Belki aileye ya da eskiden iyi hissettiğin bir ortama dönmek istiyorsun. Küçük bir ziyaret ya da bir telefon bile içindeki bu boşluğu dolduracaktır."
+      ],
+      "variants": [
+        ["Rüyada kırlangıç yuvası görmek", "Kırlangıç yuvası evin huzuru ve uzun süreli bereket olarak yorumlanır."],
+        ["Rüyada eve kırlangıç girmesi", "Eve giren kırlangıç, uzaktan gelecek sevdiğin biri diye okunur."],
+        ["Rüyada uçan kırlangıçlar görmek", "Hızla uçan kırlangıçlar, işlerinin hızlanacağına işaret sayılır."],
+        ["Rüyada yavru kırlangıç görmek", "Yuvadaki yavrular, ailede güzel bir haber ya da yeni bir başlangıç anlamına gelir."]
+      ],
+      "good": "Çok iyiye yorulur. Kırlangıç bahar, dönüş ve aile sevinci demektir.",
+      "match": ["kırlangıç", "kırlangıçlar", "kırlangıcı"]
+    },
+    "en": {
+      "name": "Swallow",
+      "title": "Dreaming of swallows",
+      "short": "A swallow in a dream is read as a fresh, spring-like start, a homecoming and happiness within the family.",
+      "meaning": [
+        "Swallows return to the same nest every year, so dream books link them with loyalty and coming home. A swallow building under your eaves is said to bring good fortune to the house and the return of someone who has been away. Swallows swooping through the sky mean things are about to ease up.",
+        "If you are missing a place, a person or an old habit that made you feel good, the swallow carries that longing. You may want to be closer to family or to somewhere you felt at home. A short visit or a phone call could fill that gap more than you think."
+      ],
+      "variants": [
+        ["A swallow's nest", "A swallow's nest is read as peace at home and good luck that lasts."],
+        ["A swallow flying indoors", "A swallow in the house means a loved one returning from far away."],
+        ["Swallows in flight", "Darting swallows suggest your plans are about to pick up speed."],
+        ["Baby swallows", "Chicks in the nest point to happy family news or a fresh start."]
+      ],
+      "good": "A very good sign. Swallows mean spring, homecoming and family joy.",
+      "match": ["swallow bird", "swallows", "a swallow", "house martin"]
+    }
+  },
+  {
+    "id": "sparrow",
+    "cat": "creatures",
+    "related": ["bird", "swallow", "canary"],
+    "tr": {
+      "name": "Serçe",
+      "title": "Rüyada serçe görmek",
+      "short": "Rüyada serçe görmek küçük sevinçler, gündelik bereket ve hayatın basit güzellikleri olarak yorumlanır.",
+      "meaning": [
+        "Serçe, her yerde karşımıza çıkan küçük bir kuş olduğu için rüya tabirlerinde gündelik hayatın küçük nimetlerini anlatır. Cıvıldayan serçeler, evde neşeli sesler ve ufak ama sevindirici haberler olarak yorumlanır. Bir avuç serçe, az ama düzenli gelen bir kazancın işareti sayılır.",
+        "Büyük bir şeyin olmasını beklerken etrafındaki küçük güzellikleri gözden kaçırıyor olabilirsin. Serçe, sabah kahvesi, bir arkadaşın mesajı ya da güzel bir yürüyüş gibi basit şeylerin seni ne kadar iyi hissettirdiğini hatırlatıyor. Kendini mutlu etmek için büyük planlara gerek yok."
+      ],
+      "variants": [
+        ["Rüyada cıvıldayan serçeler görmek", "Serçe cıvıltısı, evde keyifli bir hava ve güzel sohbetler diye yorumlanır."],
+        ["Rüyada serçe tutmak", "Eline serçe almak, küçük bir dileğinin gerçekleşmesine işaret sayılır."],
+        ["Rüyada serçe beslemek", "Serçelere kırıntı atmak, cömertliğinin bereket olarak geri döneceğini anlatır."],
+        ["Rüyada yavru serçe görmek", "Yavru serçe, korunmaya ihtiyacı olan birine destek olacağını gösterir."],
+        ["Rüyada ölü serçe görmek", "Ölü serçe, küçük bir hayal kırıklığının çabucak unutulacağı şeklinde yorumlanır."]
+      ],
+      "good": "İyiye yorulur. Serçe küçük ama gerçek sevinçler getirir.",
+      "match": ["serçe", "serçeler", "serçeyi", "serçenin"]
+    },
+    "en": {
+      "name": "Sparrow",
+      "title": "Dreaming of sparrows",
+      "short": "A sparrow in a dream is read as small joys, everyday blessings and the simple things that make life good.",
+      "meaning": [
+        "Sparrows are everywhere, so dream books connect them with the small gifts of ordinary life. Chirping sparrows are read as cheerful voices at home and bits of welcome news. A handful of sparrows points to income that is modest but steady.",
+        "While you wait for something big to happen, you may be overlooking the small good things around you. A sparrow nudges your attention back to a morning coffee, a friend's message or an evening walk. Feeling good does not always need a grand plan."
+      ],
+      "variants": [
+        ["Chirping sparrows", "Sparrows chirping suggest a cosy mood at home and easy conversation."],
+        ["Holding a sparrow", "A sparrow in your hand means a small wish coming true."],
+        ["Feeding sparrows", "Throwing crumbs to sparrows suggests generosity coming back to you."],
+        ["A baby sparrow", "A fledgling sparrow shows you will help someone who needs looking after."],
+        ["A dead sparrow", "A dead sparrow is read as a small letdown you will soon forget."]
+      ],
+      "good": "A good sign. Sparrows bring small but real joys.",
+      "match": ["sparrow", "sparrows"]
+    }
+  },
+  {
+    "id": "nightingale",
+    "cat": "creatures",
+    "related": ["bird", "canary", "rose", "singing"],
+    "tr": {
+      "name": "Bülbül",
+      "title": "Rüyada bülbül görmek",
+      "short": "Rüyada bülbül görmek gönlü açan bir söz, sanatla ilgili bir başarı ve güzel bir haber olarak yorumlanır.",
+      "meaning": [
+        "Bülbül, Türk şiirinde gülle birlikte anılan, sesiyle bilinen bir kuştur. Rüya tabirlerinde bülbül sesi duymak tatlı dilli bir insanla tanışmaya, gönül alıcı bir söze ya da müzik ve sanatla ilgili bir başarıya yorulur. Gül dalında öten bülbül, sevdiklerinle aranın çok iyi olacağı bir dönem olarak okunur.",
+        "İçinde söylemek istediğin güzel şeyler varsa bülbül onları dile getirme zamanının geldiğini düşündürür. Şarkı söylemek, yazmak ya da birine içten bir mesaj atmak sana iyi gelebilir. Kendi sesini duyurmaktan çekinme, karşılığı sıcak olacaktır."
+      ],
+      "variants": [
+        ["Rüyada bülbül sesi duymak", "Bülbül sesi, kulağına çalınacak hoş bir haber ya da iltifat olarak yorumlanır."],
+        ["Rüyada kafeste bülbül görmek", "Kafesteki bülbül, yeteneğini göstermek için doğru ortamı beklediğini anlatır."],
+        ["Rüyada gül dalında bülbül görmek", "Gül dalındaki bülbül, sevgi dolu ve uyumlu bir dönem olarak okunur."],
+        ["Rüyada bülbül tutmak", "Bülbülü elinde tutmak, değerli bir dostluğun kıymetini bilmen diye yorumlanır."]
+      ],
+      "good": "Çok iyiye yorulur. Bülbül tatlı söz, sanat ve gönül ferahlığı demektir.",
+      "match": ["bülbül", "bülbüller", "bülbülü", "bülbülün"]
+    },
+    "en": {
+      "name": "Nightingale",
+      "title": "Dreaming of a nightingale",
+      "short": "A nightingale in a dream is read as kind words, creative success and good news that lifts your heart.",
+      "meaning": [
+        "In Turkish poetry the nightingale is forever singing to a rose, and its song carries that romance into dream lore. Hearing one is read as meeting someone with a gentle way of speaking, receiving words that warm you, or success in music or art. A nightingale singing on a rose branch is said to mean harmony with the people you love.",
+        "If there are kind things you have been meaning to say, the nightingale suggests now is a good time. Singing, writing or sending someone a heartfelt message could do you real good. Do not be shy about using your voice, the response is likely to be warm."
+      ],
+      "variants": [
+        ["Hearing a nightingale sing", "Its song is read as pleasant news or a compliment heading your way."],
+        ["A nightingale in a cage", "A caged nightingale suggests your talent is waiting for the right stage."],
+        ["A nightingale on a rose", "A nightingale perched by a rose means a loving, harmonious time."],
+        ["Holding a nightingale", "Holding one gently is read as treasuring a precious friendship."]
+      ],
+      "good": "A very good sign. Nightingales mean sweet words, creativity and a light heart.",
+      "match": ["nightingale", "nightingales", "songbird"]
+    }
+  },
+  {
+    "id": "canary",
+    "cat": "creatures",
+    "related": ["nightingale", "parrot", "bird", "sparrow"],
+    "tr": {
+      "name": "Kanarya",
+      "title": "Rüyada kanarya görmek",
+      "short": "Rüyada kanarya görmek evde neşe, sevindirici küçük haberler ve tatlı bir dönem olarak yorumlanır.",
+      "meaning": [
+        "Kanarya, sarı rengi ve şakımasıyla evlerin neşesi sayılır. Rüya tabirlerinde kanarya görmek ev içinde keyifli günlere, sevindirici küçük haberlere ve yakın çevreden gelecek bir müjdeye yorulur. Öten bir kanarya, gönlünün ferahlayacağı bir haber olarak okunur.",
+        "Evde ya da yakın çevrende biraz durgunluk varsa kanarya bu havayı değiştirme isteğini gösterebilir. Bir müzik açmak, evin bir köşesini yenilemek ya da sevdiklerini davet etmek iyi gelir. Küçük bir kuşun bütün evi şenlendirebildiğini düşün."
+      ],
+      "variants": [
+        ["Rüyada öten kanarya görmek", "Şakıyan kanarya, evde mutlu bir haber ve güzel sohbetler olarak yorumlanır."],
+        ["Rüyada kafeste kanarya görmek", "Kafesteki kanarya, korunaklı ve huzurlu bir ev ortamı diye okunur."],
+        ["Rüyada kanaryanın kaçması", "Kaçan kanarya, kaçırdığını sandığın bir sevincin başka bir yoldan geleceğine işarettir."],
+        ["Rüyada ölü kanarya görmek", "Ölü kanarya, geçici bir durgunluğun ardından evdeki neşenin geri döneceğine yorulur."]
+      ],
+      "good": "İyiye yorulur. Kanarya evde neşe ve tatlı haber getirir.",
+      "match": ["kanarya", "kanaryalar", "kanaryayı"]
+    },
+    "en": {
+      "name": "Canary",
+      "title": "Dreaming of a canary",
+      "short": "A canary in a dream is read as cheer at home, small happy news and a sweet, easy stretch of days.",
+      "meaning": [
+        "With its yellow feathers and constant song, the canary is the classic happy bird of the household. Dream books read it as pleasant days at home, small bits of good news and something to celebrate from people close to you. A singing canary means news that lifts your mood.",
+        "If home has felt a little flat lately, the canary may reflect a wish to brighten it. Putting on music, refreshing a corner of your room or inviting people over could help. One small bird can change the feel of a whole house."
+      ],
+      "variants": [
+        ["A singing canary", "A canary in full song is read as happy news and good talk at home."],
+        ["A canary in a cage", "A caged canary points to a safe, peaceful home life."],
+        ["A canary escaping", "A canary flying off means a joy you thought you missed will arrive another way."],
+        ["A dead canary", "A dead canary is read as a quiet spell before cheer returns to the house."]
+      ],
+      "good": "A good sign. Canaries bring cheer and sweet news.",
+      "match": ["canary", "canaries"]
+    }
+  },
+  {
+    "id": "chicken",
+    "cat": "creatures",
+    "related": ["rooster", "chick", "bird-eggs", "farm"],
+    "tr": {
+      "name": "Tavuk",
+      "title": "Rüyada tavuk görmek",
+      "short": "Rüyada tavuk görmek ev bereketi, düzenli kazanç ve aile içinde sıcak bir dönem olarak yorumlanır.",
+      "meaning": [
+        "Tavuk, rüya tabirlerinde evin bereketiyle anılır. Bahçede dolaşan tavuklar, ev halkının rahat edeceği, mutfağın dolu olacağı bir döneme yorulur. Yumurtlayan tavuk düzenli gelen bir kazancın, civcivleriyle gezen tavuk ise ailede birbirine sahip çıkmanın işareti sayılır.",
+        "Son zamanlarda ev, aile ya da günlük düzen kafanı meşgul ediyorsa tavuk bu konudaki iç sesini yansıtıyor olabilir. Küçük ama düzenli adımlar seni beklediğinden hızlı rahatlatır. Bir şeyi büyütmek için önce sağlam bir rutin kurman yeterli."
+      ],
+      "variants": [
+        ["Rüyada beyaz tavuk görmek", "Beyaz tavuk, evde huzur ve temiz bir kazanç olarak yorumlanır."],
+        ["Rüyada siyah tavuk görmek", "Siyah tavuk, küçük bir endişenin kısa sürede geçeceğine işaret sayılır."],
+        ["Rüyada tavuk yumurtlaması", "Yumurtlayan tavuk, emeğinin karşılığını düzenli olarak alacağını anlatır."],
+        ["Rüyada tavuk kesmek", "Tavuk kesmek, bir sıkıntıdan kurtulup sofraya bereket gelmesi diye okunur."],
+        ["Rüyada tavuk kovalamak", "Tavuğun peşinden koşmak, ufak bir işi yetiştirmek için telaşlandığını gösterir."]
+      ],
+      "good": "İyiye yorulur. Tavuk ev bereketi ve düzenli kazanç demektir.",
+      "match": ["tavuk", "tavuklar", "tavuğu", "kümes"]
+    },
+    "en": {
+      "name": "Chicken",
+      "title": "Dreaming of chickens",
+      "short": "Chickens in dreams are usually read as plenty at home, steady income and a warm time with family.",
+      "meaning": [
+        "Dream books link hens with the abundance of a household. Chickens pecking around a yard are read as a comfortable time with a full kitchen. A laying hen means steady earnings, and a hen leading her chicks points to family members looking after one another.",
+        "If home, family or your daily routine is on your mind, the chicken may be reflecting that. Small, steady steps will ease things faster than you expect. Before you try to grow anything, a solid routine is often all you need."
+      ],
+      "variants": [
+        ["A white hen", "A white hen is read as peace at home and honest earnings."],
+        ["A black hen", "A black hen means a small worry that will pass quickly."],
+        ["A hen laying eggs", "A laying hen suggests you will be paid back regularly for your work."],
+        ["Slaughtering a chicken", "Preparing a chicken for the pot is read as a trouble ending and plenty on the table."],
+        ["Chasing a chicken", "Running after a hen shows you are fussing over a small task."]
+      ],
+      "good": "A good sign. Chickens mean a well-stocked home and steady income.",
+      "match": ["chicken", "chickens", "hen", "hens", "coop"]
+    }
+  },
+  {
+    "id": "rooster",
+    "cat": "creatures",
+    "related": ["chicken", "chick", "morning"],
+    "tr": {
+      "name": "Horoz",
+      "title": "Rüyada horoz görmek",
+      "short": "Rüyada horoz görmek uyanış, yeni bir güne başlar gibi tazelenmek ve sesini duyurma isteği olarak yorumlanır.",
+      "meaning": [
+        "Horoz sabahı haber veren kuş olduğu için rüya tabirlerinde uyanışın ve yeni bir başlangıcın simgesi sayılır. Öten horoz, ertelediğin bir işe başlama vaktinin geldiğine, bazen de yakında duyacağın bir habere yorulur. Gururlu duran bir horoz, cesaret ve kendine güven anlatır.",
+        "Bir konuda sesini çıkarmak istiyor ama ertelemiş olabilirsin. Horoz, söyleyeceğin şeyin duyulmaya değer olduğunu hatırlatır gibidir. Sabahları biraz daha erken kalkmak ya da günü yeni bir alışkanlıkla açmak da beklediğin tazeliği getirebilir."
+      ],
+      "variants": [
+        ["Rüyada horoz ötmesi", "Horozun ötmesi, uzun süredir beklenen bir haberin gelmesi olarak yorumlanır."],
+        ["Rüyada horoz dövüşü görmek", "Dövüşen horozlar, çevrende küçük bir rekabetin olduğunu ama sana dokunmayacağını anlatır."],
+        ["Rüyada beyaz horoz görmek", "Beyaz horoz, temiz bir başlangıç ve güzel bir sabah diye okunur."],
+        ["Rüyada horozun saldırması", "Üstüne gelen horoz, sana çıkışan birine sakin cevap vereceğine işaret sayılır."],
+        ["Rüyada renkli horoz görmek", "Rengarenk tüylü horoz, kendini göstereceğin bir ortam olarak yorumlanır."]
+      ],
+      "good": "İyiye yorulur. Horoz uyanış, cesaret ve yeni bir sabah demektir.",
+      "match": ["horoz", "horozlar", "horozu", "horozun"]
+    },
+    "en": {
+      "name": "Rooster",
+      "title": "Dreaming of a rooster",
+      "short": "A rooster in a dream is read as waking up to something new, a fresh start and wanting your voice to be heard.",
+      "meaning": [
+        "As the bird that announces the morning, the rooster stands for waking up and starting over. A crowing rooster is read as the right time to begin something you have been putting off, or as news you will soon hear. A proud, upright rooster points to courage and self-belief.",
+        "You may have something to say that you keep postponing. The rooster suggests it is worth saying out loud. Getting up a little earlier, or starting your day with a new small habit, could also bring the fresh feeling you have been after."
+      ],
+      "variants": [
+        ["A rooster crowing", "A rooster's crow is read as long-awaited news arriving."],
+        ["A rooster fight", "Fighting roosters point to some rivalry around you that will not touch you."],
+        ["A white rooster", "A white rooster means a clean start and a good morning, literally and otherwise."],
+        ["A rooster attacking you", "A rooster charging at you suggests you will answer a pushy person calmly."],
+        ["A colourful rooster", "A bright-feathered rooster means a setting where you get to shine."]
+      ],
+      "good": "A good sign. Roosters mean waking up, courage and a new morning.",
+      "match": ["rooster", "roosters", "cockerel", "cock crow", "crowing"]
+    }
+  },
+  {
+    "id": "chick",
+    "cat": "creatures",
+    "related": ["chicken", "rooster", "bird-eggs", "baby"],
+    "tr": {
+      "name": "Civciv",
+      "title": "Rüyada civciv görmek",
+      "short": "Rüyada civciv görmek yeni başlayan güzel bir iş, aileye gelecek bir sevinç ve tatlı küçük kazançlar olarak yorumlanır.",
+      "meaning": [
+        "Civciv, yumurtadan yeni çıkmış hayatın en sevimli hali olduğu için rüya tabirlerinde yeni başlangıçlara yorulur. Sarı civcivler, eve girecek küçük sevinçlerin, çocuklarla ilgili güzel haberlerin ya da yeni başlayan bir işin büyüyüp gelişeceğinin işareti sayılır.",
+        "Yeni bir şeye başladıysan, bir kurs, bir iş ya da bir hobi, civciv bu tazeliği gösterir. Henüz küçük ve kırılgan olsa da özenle bakarsan güzel bir şeye dönüşecektir. Kendine karşı da biraz şefkatli ol, her başlangıç biraz sakar olur."
+      ],
+      "variants": [
+        ["Rüyada sarı civciv görmek", "Sarı civciv, neşe ve evde gülen yüzler olarak yorumlanır."],
+        ["Rüyada çok sayıda civciv görmek", "Bir sürü civciv, birden fazla küçük kazancın üst üste gelmesi diye okunur."],
+        ["Rüyada civciv sevmek", "Civcivi avucunda sevmek, korumak istediğin birine yakınlaşacağını anlatır."],
+        ["Rüyada yumurtadan civciv çıkması", "Yumurtadan çıkan civciv, emek verdiğin bir planın sonunda meyve vermesine işarettir."],
+        ["Rüyada ölü civciv görmek", "Ölü civciv, başlarken tökezleyen bir işin yeniden denendiğinde yoluna gireceği şeklinde yorumlanır."]
+      ],
+      "good": "Çok iyiye yorulur. Civciv yeni başlangıç ve küçük sevinçler demektir.",
+      "match": ["civciv", "civcivler", "civcivi", "palaz"]
+    },
+    "en": {
+      "name": "Chick",
+      "title": "Dreaming of baby chicks",
+      "short": "Baby chicks in a dream are read as something new and promising, happy family news and sweet little gains.",
+      "meaning": [
+        "Fresh out of the egg, a chick is life at its cutest, so dream books tie it to new beginnings. Fluffy yellow chicks are read as small joys coming into the home, good news about children, or a fresh venture that will grow well.",
+        "If you have just started something, a class, a job or a hobby, the chick reflects that newness. It may be small and wobbly now, but with care it will become something good. Go easy on yourself too, every beginning is a bit clumsy."
+      ],
+      "variants": [
+        ["Yellow chicks", "Fluffy yellow chicks mean cheer and smiling faces at home."],
+        ["Lots of chicks", "A crowd of chicks is read as several small gains arriving one after another."],
+        ["Holding a chick", "Cuddling a chick suggests growing closer to someone you want to protect."],
+        ["A chick hatching", "A chick breaking out of its shell means a plan you worked on finally paying off."],
+        ["A dead chick", "A dead chick is read as a shaky start that will work out on the second try."]
+      ],
+      "good": "A very good sign. Chicks mean new beginnings and small joys.",
+      "match": ["chick", "chicks", "baby chick", "baby chicks", "chicken baby"]
+    }
+  },
+  {
+    "id": "duck",
+    "cat": "creatures",
+    "related": ["swan", "goose", "lake", "chick"],
+    "tr": {
+      "name": "Ördek",
+      "title": "Rüyada ördek görmek",
+      "short": "Rüyada ördek görmek huzurlu bir aile hayatı, kolay akan işler ve gelecek bir kazanç olarak yorumlanır.",
+      "meaning": [
+        "Ördek, hem suda hem karada rahat eden bir kuş olduğu için rüya tabirlerinde uyum ve rahatlıkla anılır. Gölde yüzen ördekler, işlerinin sorunsuz akacağına, ev içinde huzurlu günlere yorulur. Yavrularıyla dolaşan ördek, aile bağlarının güçlenmesi olarak okunur.",
+        "Farklı ortamlara kolayca uyum sağlayabildiğini fark etmen gereken bir dönemde olabilirsin. Ördek, değişikliklerden korkmadan iki dünyada da kendini rahat hissedebileceğini anlatır. Biraz akışına bırakmak sana iyi gelecektir."
+      ],
+      "variants": [
+        ["Rüyada suda yüzen ördek görmek", "Suda süzülen ördek, işlerinin kendiliğinden yoluna gireceği diye yorumlanır."],
+        ["Rüyada yavru ördekler görmek", "Annesinin arkasında yürüyen ördek yavruları, aile içinde sevgi ve düzen olarak okunur."],
+        ["Rüyada beyaz ördek görmek", "Beyaz ördek, temiz ve huzurlu bir kazanç anlamına gelir."],
+        ["Rüyada ördek beslemek", "Ördeklere ekmek atmak, çevrene verdiğin ilginin sıcak bir karşılık bulacağına işarettir."],
+        ["Rüyada ördek yakalamak", "Ördek tutmak, beklemediğin bir yerden gelecek küçük bir kazanç diye yorumlanır."]
+      ],
+      "good": "İyiye yorulur. Ördek kolaylık, uyum ve ev huzuru getirir.",
+      "match": ["ördek", "ördekler", "ördeği", "yaban ördeği"]
+    },
+    "en": {
+      "name": "Duck",
+      "title": "Dreaming of ducks",
+      "short": "Ducks in a dream are read as a peaceful home life, things going smoothly and a gain on the way.",
+      "meaning": [
+        "Ducks are at home on water and on land, so dream books link them with adaptability and ease. Ducks on a pond are read as plans moving along without trouble and calm days at home. A mother duck leading ducklings points to family bonds getting stronger.",
+        "You may be in a phase where you need to notice how well you adapt to different settings. The duck says you can feel at ease in two worlds at once without fearing change. Letting things flow a little more would do you good."
+      ],
+      "variants": [
+        ["Ducks swimming", "Ducks floating on water mean things will sort themselves out."],
+        ["Ducklings", "Ducklings in a line behind their mother are read as love and order in the family."],
+        ["A white duck", "A white duck means clean, peaceful earnings."],
+        ["Feeding ducks", "Feeding ducks suggests your care for others will be warmly returned."],
+        ["Catching a duck", "Catching a duck points to a small, unexpected gain."]
+      ],
+      "good": "A good sign. Ducks bring ease, adaptability and a calm home.",
+      "match": ["duck", "ducks", "duckling", "ducklings", "mallard"]
+    }
+  },
+  {
+    "id": "goose",
+    "cat": "creatures",
+    "related": ["duck", "swan", "chicken"],
+    "tr": {
+      "name": "Kaz",
+      "title": "Rüyada kaz görmek",
+      "short": "Rüyada kaz görmek bereket, kalabalık ve neşeli bir ev, bazen de dikkat gerektiren küçük bir telaş olarak yorumlanır.",
+      "meaning": [
+        "Kaz, köy hayatında bereketin simgesidir ve rüya tabirlerinde bolluğa yorulur. Sürü halinde kazlar, kalabalık bir aile sofrasının, misafirli ve hareketli günlerin işareti sayılır. Kazlar ayrıca evin bekçisi bilindiği için sana sahip çıkan insanları da anlatır.",
+        "Bağıran, kanat çırpan kazlar etrafındaki gürültünü yansıtıyor olabilir. Belki herkesin bir şey istediği yoğun bir dönemdesin. Bu telaşın içinde yine de seni kollayan ve destek olan biri olduğunu fark etmek iyi gelecektir."
+      ],
+      "variants": [
+        ["Rüyada beyaz kaz görmek", "Beyaz kaz, bereketli ve temiz bir kazanç olarak yorumlanır."],
+        ["Rüyada kaz sürüsü görmek", "Kaz sürüsü, kalabalık ve neşeli bir aile toplantısı diye okunur."],
+        ["Rüyada kazın kovalaması", "Seni kovalayan kaz, ufak bir tartışmanın gülüşmeyle biteceğine işaret sayılır."],
+        ["Rüyada uçan kazlar görmek", "Gökyüzünde dizi halinde uçan kazlar, uzaktan gelecek bir misafir ya da haber olarak yorumlanır."]
+      ],
+      "good": "İyiye yorulur. Kaz bereket ve kalabalık bir sofra getirir.",
+      "match": ["kaz", "kazlar", "kazı", "kazın", "kazlara"]
+    },
+    "en": {
+      "name": "Goose",
+      "title": "Dreaming of geese",
+      "short": "Geese in a dream are read as plenty, a busy and cheerful home, and sometimes a bit of noise to handle calmly.",
+      "meaning": [
+        "On a farm the goose is a sign of plenty, and dream books read it the same way. A flock of geese points to a full family table and lively days with visitors. Geese are also known as noisy guards of the yard, so they can stand for people who look out for you.",
+        "Honking, flapping geese may be reflecting the noise around you. You might be in a busy stretch where everyone wants something from you. Even so, it helps to notice the person in the middle of it all who quietly has your back."
+      ],
+      "variants": [
+        ["A white goose", "A white goose is read as honest, plentiful income."],
+        ["A flock of geese", "A flock of geese means a big, happy family gathering."],
+        ["A goose chasing you", "Being chased by a goose suggests a small argument that ends in laughter."],
+        ["Geese flying in a V", "Geese flying in formation point to a visitor or news from far away."]
+      ],
+      "good": "A good sign. Geese bring plenty and a full table.",
+      "match": ["goose", "geese", "gosling"]
+    }
+  }
+]

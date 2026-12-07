@@ -1,0 +1,790 @@
+[
+  {
+    "id": "cat",
+    "cat": "animals",
+    "related": ["black-cat", "kitten", "white-cat", "many-cats", "dog"],
+    "tr": {
+      "name": "Kedi",
+      "title": "Rüyada kedi görmek",
+      "short": "Rüyada kedi görmek çoğu zaman sezgilerinin güçlendiği, kendi alanına sahip çıktığın bir dönemin işareti olarak yorumlanır.",
+      "meaning": [
+        "Kedi, rüya tabirlerinde en çok merak edilen hayvanlardan biri. Eski tabirlerde evde rahatça dolaşan sakin bir kedi, eve gelecek bereket ve huzur diye yorumlanır. Kendi bildiğini okuyan bir hayvan olduğu için bağımsızlığı ve insanın kendine ayırdığı alanı da anlatır. Yanına kıvrılıp mırlayan bir kedi, yakın çevrenden göreceğin sıcaklık sayılır.",
+        "Son zamanlarda kimseye hesap vermeden bir şey yapmak, biraz kendi köşene çekilmek istiyorsan kedi bu isteği taşıyor olabilir. Kedi sana mesafeli davrandıysa, biriyle ne kadar yakınlaşmak istediğini tartıyor olabilirsin. Kedinin yanında keyifle vakit geçirdiysen, kendini güvende hissettiğin bir haftanın yansımasıdır."
+      ],
+      "variants": [
+        ["Rüyada kucağına kedi almak", "Kucağına aldığın kedi, sevdiğin birinden göreceğin ilgi ve şefkat diye yorumlanır. Ev içinde keyifli günlerin işareti sayılır."],
+        ["Rüyada kedi sevmek", "Bir kediyi okşamak, kendi ihtiyaçlarına iyi bakmaya başladığını gösterir. Bazı tabirlerde yakında gelecek küçük bir sevinç diye okunur."],
+        ["Rüyada evde kedi görmek", "Evde rahatça dolaşan bir kedi, evin huzurlu olduğuna ve bereketin arttığına yorulur. Kedi bir köşeye saklanıyorsa ev halkından biri içini dökmek istiyor olabilir."],
+        ["Rüyada kedi miyavlaması duymak", "Durmadan miyavlayan bir kedi, ertelediğin bir işin ya da birinin seni beklediğini anlatır. Kısa bir mesaj bile bu huzursuzluğu dindirebilir."],
+        ["Rüyada kedi kovalamak", "Kediyi yanından kovaladığın rüya, seni yoran bir kişiyle ya da alışkanlıkla arana mesafe koymaya hazır olduğun şeklinde yorumlanır."]
+      ],
+      "good": "Genelde iyiye yorulur. Sakin ve sevimli bir kedi evde huzur demektir; tıslayan bir kedi ise biraz dikkatli olman gerektiğini hatırlatır, o kadar.",
+      "match": ["kedi", "pisi", "pisicik", "miyavlama", "miyavlıyordu"]
+    },
+    "en": {
+      "name": "Cat",
+      "title": "Dreaming of cats",
+      "short": "A cat in a dream usually stands for independence, sharp intuition and a home that feels calm and truly yours.",
+      "meaning": [
+        "Cats are among the most searched dream symbols, and the old dream books are mostly kind to them. A relaxed cat strolling around the house was read as comfort and small blessings arriving at home. Because cats do exactly as they please, they also stand for independence and the private space everyone needs. A cat that curls up beside you is often read as warmth from someone close.",
+        "If you've wanted a little room lately to do things your own way, the cat may be carrying that wish. A cat that kept its distance can mean you're working out how close you want to get to someone. If you simply enjoyed its company, the dream probably mirrors a week in which you feel safe and settled."
+      ],
+      "variants": [
+        ["Holding a cat in your lap", "Usually read as affection from someone you love and a pleasant stretch at home."],
+        ["Petting a cat", "Stroking a cat suggests you're starting to take your own needs seriously. Some dream books read it as a small happy surprise on the way."],
+        ["A cat inside your house", "A cat wandering calmly around the house points to peace at home. If it was hiding, someone in the household may be wanting to talk."],
+        ["A cat meowing at you", "A cat that won't stop meowing tends to mean something you've been putting off is waiting for you. A quick message might settle it."],
+        ["Chasing a cat away", "Shooing a cat off suggests you're ready to put some distance between yourself and a person or habit that wears you out."]
+      ],
+      "good": "Mostly a good sign. A calm, friendly cat means comfort at home; a hissing one is a gentle nudge to be a little careful, nothing more.",
+      "match": ["cat", "cats", "kitty", "meow", "meowing"]
+    }
+  },
+  {
+    "id": "black-cat",
+    "cat": "animals",
+    "related": ["cat", "white-cat", "black-dog", "many-cats"],
+    "tr": {
+      "name": "Siyah kedi",
+      "title": "Rüyada siyah kedi görmek",
+      "short": "Rüyada siyah kedi görmek, halk arasındaki uğursuzluk inancının aksine çoğu tabirde gizli bir konunun açığa çıkması ve sezgilerine güvenme çağrısı sayılır.",
+      "meaning": [
+        "Siyah kedi gündelik hayatta batıl inançlarla anılsa da rüya tabirlerinde bu kadar karanlık okunmaz. Eski yorumlarda siyah kedi, saklı kalmış bir konunun gün yüzüne çıkacağına ve kafandaki bir soruya cevap bulacağına işaret sayılır. Sakin duran ya da sana sokulan siyah kedi, korktuğun bir şeyin sandığın kadar kötü olmadığını anlatır.",
+        "Bir konuda içinden bir ses sana bir şey söylüyorsa siyah kedi o sesi temsil ediyor olabilir. Kediden ürktüysen, belki de birinin niyetinden emin olamıyorsun ve biraz daha gözlemlemek istiyorsun. Kediyle barışık bir rüya, kendi karanlık köşelerinle de barışık olduğunu gösterir; yorgun bir dönemin sonunda iyi bir işaret sayılır."
+      ],
+      "variants": [
+        ["Rüyada siyah kedi yavrusu görmek", "Küçük bir siyah kedi, yeni başlayan ama henüz ne olacağı belli olmayan bir işi anlatır. Ona iyi baktıysan o iş de güzel büyür diye yorumlanır."],
+        ["Rüyada siyah kedinin saldırması", "Üzerine atlayan siyah kedi, bastırdığın bir öfke ya da kırgınlığın dışarı çıkmak istediğine yorulur. Konuşmak çoğu zaman rahatlatır."],
+        ["Rüyada evde siyah kedi görmek", "Evin içinde sakince dolaşan siyah kedi, ev halkının birbirine söylemediği bir konunun konuşulacağına işaret sayılır. Konuşulunca hava da yumuşar."],
+        ["Rüyada siyah kedi sevmek", "Siyah bir kediyi sevip okşamak, önyargılarını bir kenara bırakıp birine ya da bir fırsata şans vereceğin şeklinde yorumlanır."]
+      ],
+      "good": "Çoğu tabirde kötüye yorulmaz. Saldırgan değilse siyah kedi, gizli bir konunun aydınlanması ve sezgilerinin doğru çıkması demektir.",
+      "match": ["siyah kedi", "kara kedi"]
+    },
+    "en": {
+      "name": "Black cat",
+      "title": "Dreaming of a black cat",
+      "short": "Despite the old superstition, a black cat in a dream is usually read as something hidden coming to light and a cue to trust your gut.",
+      "meaning": [
+        "Black cats carry a lot of folklore, but dream books are far gentler with them than superstition is. In older readings a black cat means something kept in the dark is about to surface, and a question you've been carrying may finally get an answer. A black cat that sits quietly or rubs against you suggests the thing you've been dreading is smaller than it looks.",
+        "If a quiet inner voice has been telling you something lately, the black cat may be that voice. Feeling uneasy around it can mean you're not sure about someone's intentions and want to watch a little longer before deciding. A peaceful black cat often shows up when you've made peace with a part of yourself you used to avoid."
+      ],
+      "variants": [
+        ["A black kitten", "A small black kitten points to a new thing whose outcome isn't clear yet. If you cared for it, the thing tends to turn out well."],
+        ["A black cat attacking you", "A black cat jumping at you is read as anger or hurt you've kept down wanting out. Saying it calmly usually helps."],
+        ["A black cat in your house", "A black cat moving quietly through your home hints that something unspoken in the household is about to be talked through."],
+        ["Petting a black cat", "Stroking a black cat suggests you're ready to drop a prejudice and give a person or an opportunity a fair chance."]
+      ],
+      "good": "Not a bad omen in most dream books. Unless it was aggressive, a black cat means clarity and a gut feeling that turns out right.",
+      "match": ["black cat", "black cats"]
+    }
+  },
+  {
+    "id": "white-cat",
+    "cat": "animals",
+    "related": ["cat", "black-cat", "kitten", "white-dog"],
+    "tr": {
+      "name": "Beyaz kedi",
+      "title": "Rüyada beyaz kedi görmek",
+      "short": "Rüyada beyaz kedi görmek huzur, temiz bir sayfa ve yakında duyacağın sevindirici bir haber olarak yorumlanır.",
+      "meaning": [
+        "Beyaz kedi, kedi rüyaları içinde en iyiye yorulanlardan biridir. Eski tabirlerde bembeyaz, temiz bir kedi gönül rahatlığına, eve girecek bir hayra ve iyi niyetli birinin hayatına girmesine yorulur. Kedi ne kadar sakin ve bakımlıysa, haberin de o kadar tatlı olacağı söylenir.",
+        "Kafanı kurcalayan bir kırgınlık varsa beyaz kedi onu geride bırakmaya hazır olduğunu gösterebilir. Birine karşı içinde hâlâ bir kuşku varsa, rüya o kişinin sandığından daha iyi niyetli olduğunu düşündürüyor olabilir. Son günlerde kendine iyi baktıysan, bu rüya o emeğin karşılığı gibi okunabilir."
+      ],
+      "variants": [
+        ["Rüyada beyaz kedi yavrusu görmek", "Küçük beyaz bir kedi, masum bir sevinç ya da yakın çevrende doğacak bir bebek haberi diye yorumlanır."],
+        ["Rüyada kirli beyaz kedi görmek", "Tüyleri kirlenmiş beyaz kedi, iyi giden bir işe karışan küçük bir pürüzü anlatır. Pürüz kolay giderilir diye okunur."],
+        ["Rüyada beyaz kedi sevmek", "Beyaz kediyi okşamak, gönlünü ferahlatacak bir barışma ya da tatlı bir sohbet anlamına gelir."],
+        ["Rüyada mavi gözlü beyaz kedi görmek", "Mavi gözlü beyaz kedi, dikkatini çekecek zarif biriyle tanışmaya ya da güzel bir davete yorulur."]
+      ],
+      "good": "İyiye yorulur. Beyaz kedi gönül ferahlığı ve iyi haber demektir; kirli ya da huysuzsa bile ufak bir aksilikten öteye geçmez.",
+      "match": ["beyaz kedi", "ak kedi"]
+    },
+    "en": {
+      "name": "White cat",
+      "title": "Dreaming of a white cat",
+      "short": "A white cat in a dream is read as peace of mind, a clean slate and good news on its way.",
+      "meaning": [
+        "Of all the cat dreams, the white cat gets one of the warmest readings. In older dream books a clean, snow-white cat means calm after worry, something good entering the home, or a kind-hearted person coming into your life. The calmer and better groomed the cat, the sweeter the news is said to be.",
+        "If a grudge has been sitting with you, the white cat may show you're ready to let it go. If you've had doubts about someone, the dream might hint they mean better than you think. And if you've been looking after yourself lately, it reads a bit like a quiet thank-you from your own mind."
+      ],
+      "variants": [
+        ["A white kitten", "A small white kitten is read as an innocent joy, or news of a baby somewhere in your circle."],
+        ["A dirty white cat", "A white cat with stained fur points to a small snag in something that's otherwise going well. It's usually easy to fix."],
+        ["Petting a white cat", "Stroking a white cat suggests a reconciliation or a warm conversation that lightens your heart."],
+        ["A white cat with blue eyes", "Often read as meeting someone graceful who catches your attention, or getting a lovely invitation."]
+      ],
+      "good": "A good sign. A white cat means relief and pleasant news; even a grumpy or dirty one only hints at a minor hiccup.",
+      "match": ["white cat", "white cats"]
+    }
+  },
+  {
+    "id": "ginger-cat",
+    "cat": "animals",
+    "related": ["cat", "white-cat", "kitten", "many-cats"],
+    "tr": {
+      "name": "Sarı kedi",
+      "title": "Rüyada sarı kedi görmek",
+      "short": "Rüyada sarı kedi görmek neşeli bir döneme, eline geçecek bir kazanca ve sıcak bir dostluğa yorulur.",
+      "meaning": [
+        "Sarı ya da turuncu tekir kedi, tabirlerde güneşli bir hayvan gibi okunur. Eski yorumlara göre sarı kedi kısmetin açılmasına, beklenmedik küçük bir kazanca ve evde kahkahalı günlere işarettir. Tombul ve keyifli bir sarı kedi gördüysen, rahat bir dönemin yaklaştığı söylenir.",
+        "Biraz eğlenmeye, hafif şeylerle vakit geçirmeye ihtiyacın varsa sarı kedi bunu hatırlatıyor olabilir. Bazı tabirler sarı rengi kıskançlıkla da bağdaştırır; kedi huysuzsa çevrende sana imrenen biri olabilir, ama bu çoğu zaman zararsız bir imrenmedir. Kediyle oynadıysan yeni bir arkadaşlığın tadını çıkaracağın düşünülür."
+      ],
+      "variants": [
+        ["Rüyada sarı kedi yavrusu görmek", "Minik sarı bir kedi, küçük ama sevindirici bir para ya da hediye diye yorumlanır."],
+        ["Rüyada sarı kedinin ısırması", "Sarı kedinin ısırması, sevdiğin birinin şakayla karışık bir sözünün seni kırmasına yorulur. Ciddiye alınacak bir şey çoğu zaman değildir."],
+        ["Rüyada şişman sarı kedi görmek", "Tombul bir sarı kedi bolluk ve rahatlık anlamına gelir. Mutfağın ve cebin dolu olacak diye okunur."],
+        ["Rüyada sarı kediyi eve almak", "Sarı bir kediyi eve almak, hayatına neşe katacak birinin ya da bir alışkanlığın gireceğine yorulur."]
+      ],
+      "good": "Çoğunlukla iyiye yorulur. Sarı kedi kısmet ve neşe getirir; huysuzsa sadece ufak bir kıskançlığa dikkat etmeni söyler.",
+      "match": ["sarı kedi", "turuncu kedi", "sarman", "tekir"]
+    },
+    "en": {
+      "name": "Ginger cat",
+      "title": "Dreaming of a ginger cat",
+      "short": "A ginger or orange cat in a dream is usually read as a cheerful spell, a bit of luck with money and a warm friendship.",
+      "meaning": [
+        "Ginger cats have a sunny reputation in dream readings. Older interpretations link a yellow or orange cat to luck opening up, a small unexpected gain and lots of laughter at home. A plump, content ginger cat is said to announce an easy, comfortable stretch ahead.",
+        "If you've been craving some lightness and fun, the ginger cat may be pointing you toward it. Some dream books tie the colour to jealousy, so a grumpy ginger cat can mean someone admires what you have, usually in a harmless way. Playing with the cat suggests a new friendship that you'll really enjoy."
+      ],
+      "variants": [
+        ["A ginger kitten", "A tiny orange kitten is read as a small but welcome sum of money or a gift."],
+        ["A ginger cat biting you", "Often read as a joking remark from someone you love that stings a little more than they meant."],
+        ["A fat ginger cat", "A chubby ginger cat stands for plenty and comfort, a full fridge and a fuller wallet."],
+        ["Bringing a ginger cat home", "Suggests a person or a new habit that will bring some cheer into your daily life."]
+      ],
+      "good": "Mostly a good sign. A ginger cat brings luck and cheer; a cranky one only asks you to notice a bit of harmless envy.",
+      "match": ["ginger cat", "orange cat", "orange tabby", "tabby"]
+    }
+  },
+  {
+    "id": "kitten",
+    "cat": "animals",
+    "related": ["cat", "puppy", "cat-giving-birth", "white-cat"],
+    "tr": {
+      "name": "Kedi yavrusu",
+      "title": "Rüyada kedi yavrusu görmek",
+      "short": "Rüyada kedi yavrusu görmek yeni bir başlangıca, şefkat göreceğin günlere ve büyümeyi bekleyen küçük bir umuda işaret sayılır.",
+      "meaning": [
+        "Yavru kedi, rüya tabirlerinde tatlı bir müjde gibi okunur. Eski yorumlarda kedi yavrusu, yeni başlayan bir iş, yakında duyulacak bir hamilelik haberi ya da hayatına girecek sevimli biri olarak yorumlanır. Yavrular oyuncu ve sağlıklıysa başladığın şeyin de kendiliğinden güzel gideceği söylenir.",
+        "Biri ya da bir şey için koruyucu hissediyorsan kedi yavrusu bu duygunun aynası olabilir. Belki yeni bir hobiye, yeni bir eve ya da yeni bir arkadaşlığa alışıyorsun ve hâlâ biraz kırılgan hissediyorsun. Yavruyu sevdiysen kendine de aynı yumuşaklıkla davranmaya hazırsın demektir."
+      ],
+      "variants": [
+        ["Rüyada kedi yavrusu sevmek", "Yavru bir kediyi okşamak, içindeki şefkatin karşılık bulacağına yorulur. Sevdiklerinle yakınlaşacağın günler gelir diye okunur."],
+        ["Rüyada aç kedi yavrusu görmek", "Aç ve miyavlayan bir yavru, ilgiye ihtiyacı olan birini ya da ihmal ettiğin küçük bir işi anlatır."],
+        ["Rüyada kedi yavrusu sahiplenmek", "Yavru bir kediyi eve almak, yeni bir sorumluluğu gönül rahatlığıyla üstleneceğine işaret sayılır."],
+        ["Rüyada çok sayıda kedi yavrusu görmek", "Bir sürü yavru kedi, birden fazla küçük fırsatın aynı anda kapını çalacağına yorulur."],
+        ["Rüyada kedi yavrusunu emzirmek", "Bir kedi yavrusunu beslemek ya da emzirmek, birinin sana güvenip yaslanacağına ve bunu severek karşılayacağına yorulur."]
+      ],
+      "good": "İyiye yorulur. Kedi yavrusu yeni başlangıç ve şefkat demektir; hasta ya da aç bir yavru ise sadece bir şeye biraz daha ilgi göstermeni ister.",
+      "match": ["kedi yavrusu", "yavru kedi", "kedicik", "minik kedi"]
+    },
+    "en": {
+      "name": "Kitten",
+      "title": "Dreaming of kittens",
+      "short": "Kittens in a dream point to a fresh start, tenderness and a small hope that just needs time to grow.",
+      "meaning": [
+        "Kittens are read as sweet news in most dream books. Older interpretations link them to a new project, a pregnancy announcement nearby, or someone lovable entering your life. If the kittens were playful and healthy, whatever you've just started is said to grow well almost on its own.",
+        "Feeling protective toward someone or something lately can show up as a kitten. You might be settling into a new home, hobby or friendship and still feel a little fragile about it. If you cuddled the kitten, you're probably ready to treat yourself with the same gentleness."
+      ],
+      "variants": [
+        ["Cuddling a kitten", "Usually read as affection coming back to you and a closer stretch with the people you love."],
+        ["A hungry kitten", "A crying, hungry kitten points to someone who needs attention, or a small task you've been neglecting."],
+        ["Adopting a kitten", "Taking a kitten home suggests you'll take on a new responsibility and feel good about it."],
+        ["A litter of kittens", "Lots of kittens at once is read as several small opportunities turning up at the same time."],
+        ["Bottle-feeding a kitten", "Feeding a tiny kitten suggests someone is about to lean on you, and you'll be glad to be there."]
+      ],
+      "good": "A good sign. Kittens mean new beginnings and tenderness; a sick or hungry one simply asks for a little more care somewhere.",
+      "match": ["kitten", "kittens", "baby cat"]
+    }
+  },
+  {
+    "id": "cat-bite",
+    "cat": "animals",
+    "related": ["cat", "dog-bite", "black-cat"],
+    "tr": {
+      "name": "Kedi ısırması",
+      "title": "Rüyada kedi ısırması",
+      "short": "Rüyada kedinin ısırması ya da tırmalaması, yakın birinden gelen küçük bir kırgınlığa ve kendini korumana yönelik bir uyarıya yorulur.",
+      "meaning": [
+        "Kedi ısırığı tabirlerde büyük bir tehlike olarak değil, ufak bir sürtüşme olarak okunur. Eski yorumlara göre seni ısıran ya da tırmalayan kedi, yakınındaki birinin dikkatsizce söylediği bir sözü ya da küçük bir hak meselesini anlatır. Isırık acıtmadıysa mesele de konuşulup kapanır diye düşünülür.",
+        "Belki birine fazla açıldın ve şimdi biraz geri çekilmek istiyorsun. Kedi elini ısırdıysa, verdiğin emeğin yeterince görülmediğini hissediyor olabilirsin. Rüya, sınırlarını nazikçe ama net bir şekilde söylemenin vakti geldiğini düşündürüyor olabilir."
+      ],
+      "variants": [
+        ["Rüyada kedi tırmalaması", "Kolunu ya da yüzünü tırmalayan kedi, birinin arkandan küçük bir laf etmesine yorulur. Duyduğunda üstünde durmazsan çabuk unutulur."],
+        ["Rüyada kedinin elini ısırması", "Elinden ısıran kedi, iyilik yaptığın birinden beklemediğin bir tepki göreceğine yorulur. Kalıcı bir küslük olmaz diye okunur."],
+        ["Rüyada kedinin ayağını ısırması", "Ayağından ısırılmak, bir planının küçük bir gecikmeyle karşılaşacağına işaret sayılır."],
+        ["Rüyada kedi ısırdı ama kanamadı", "Kan çıkmayan ısırık, sıkıntının yüzeyde kalacağına ve kısa sürede geçeceğine yorulur."]
+      ],
+      "good": "Hafif bir uyarı olarak yorumlanır. Kedi ısırığı büyük bir sorun değil, konuşularak çözülecek ufak bir kırgınlık demektir.",
+      "match": ["kedi ısırdı", "kedi ısırması", "kedi tırmaladı", "kedi tırmalaması", "tırmaladı"]
+    },
+    "en": {
+      "name": "Cat bite",
+      "title": "Dreaming of a cat biting you",
+      "short": "A cat biting or scratching you in a dream usually points to a small hurt from someone close and a reminder to protect your space.",
+      "meaning": [
+        "Dream books don't treat a cat bite as danger so much as a minor scuffle. In older readings, a cat that bites or scratches you stands for a careless remark from someone nearby or a small dispute over what's fair. If the bite didn't really hurt, the issue is said to blow over once it's talked about.",
+        "You may have opened up to someone a bit too quickly and now want to step back. A cat biting your hand can mean you feel your effort isn't being noticed. The dream may be telling you it's time to state your limits, kindly and clearly."
+      ],
+      "variants": [
+        ["A cat scratching you", "A scratch on the arm or face is read as a small piece of gossip. If you don't feed it, it fades fast."],
+        ["A cat biting your hand", "Being bitten on the hand suggests an unexpected reaction from someone you helped. It won't turn into a lasting rift."],
+        ["A cat biting your foot", "A bite on the foot points to a plan that hits a short delay."],
+        ["A bite that didn't bleed", "No blood means the trouble stays on the surface and passes quickly."]
+      ],
+      "good": "A mild warning at most. A cat bite signals a small misunderstanding that a calm conversation usually fixes.",
+      "match": ["cat bite", "cat bit", "cat biting", "cat scratch", "cat scratched"]
+    }
+  },
+  {
+    "id": "cat-giving-birth",
+    "cat": "animals",
+    "related": ["kitten", "cat", "animal-giving-birth", "many-cats"],
+    "tr": {
+      "name": "Kedinin doğurması",
+      "title": "Rüyada kedinin doğurması",
+      "short": "Rüyada kedinin doğurduğunu görmek bereketin artmasına, beklenen bir işin sonuç vermesine ve evde sevinçli bir habere yorulur.",
+      "meaning": [
+        "Doğuran kedi, tabirlerde bolluğun en net işaretlerinden biri sayılır. Eski yorumlarda kedinin yavrulaması, uzun süredir emek verdiğin bir işin meyvesini vermesine ve evdeki kısmetin çoğalmasına yorulur. Yavru sayısı arttıkça gelecek iyiliklerin de çoğalacağı söylenir.",
+        "Bir projeyi, bir kararı ya da bir değişikliği uzun süredir içinde büyütüyorsan bu rüya artık onu dünyaya çıkarma zamanının geldiğini gösterebilir. Doğuma yardım ettiysen, çevrendekilerin senden destek bekleyeceği bir dönem yaklaşıyor olabilir. Doğum sakin geçtiyse işlerin de sancısız ilerleyeceği düşünülür."
+      ],
+      "variants": [
+        ["Rüyada kedinin evde doğurması", "Kedinin evin içinde doğurması, ev halkına gelecek bir sevince ya da yeni bir aile üyesine yorulur."],
+        ["Rüyada kedinin çok yavru doğurması", "Bir sürü yavru, birden fazla kapıdan gelecek kısmet ve kazanç diye okunur."],
+        ["Rüyada kedinin ölü yavru doğurması", "Bu görüntü korkutucu olsa da tabirlerde gerçekleşmeyen bir plan yerine daha iyisinin geleceği şeklinde yorumlanır."],
+        ["Rüyada kedinin doğurmasına yardım etmek", "Doğuma yardım etmek, birinin zor bir anında yanında olacağına ve bunun karşılığını göreceğine işaret sayılır."]
+      ],
+      "good": "İyiye yorulur. Doğuran kedi bereket ve sonuç alma demektir.",
+      "match": ["kedi doğurdu", "kedi doğuruyordu", "kedinin doğurması", "kedi yavruladı"]
+    },
+    "en": {
+      "name": "Cat giving birth",
+      "title": "Dreaming of a cat giving birth",
+      "short": "A cat giving birth in a dream is read as growing abundance, effort finally paying off and happy news at home.",
+      "meaning": [
+        "A cat having kittens is one of the clearest signs of plenty in dream books. Older readings say it means work you've put in for a long time is about to bear fruit, and that blessings at home will multiply. The more kittens, the more good things are said to follow.",
+        "If you've been quietly carrying a plan, a decision or a change for a while, this dream may be saying it's ready to go out into the world. Helping with the birth can mean people will turn to you for support soon. A smooth, calm birth suggests things will move along without much pain."
+      ],
+      "variants": [
+        ["A cat giving birth in your house", "Read as joy coming to the household, sometimes a new family member."],
+        ["A cat having many kittens", "Lots of kittens means gains and luck arriving from more than one direction."],
+        ["A cat giving birth to stillborn kittens", "Sad to see, but dream books read it as one plan falling through so a better one can take its place."],
+        ["Helping a cat give birth", "Suggests you'll stand by someone at a hard moment and it will come back to you in kindness."]
+      ],
+      "good": "A good sign. A cat giving birth means abundance and results.",
+      "match": ["cat giving birth", "cat gave birth", "cat had kittens"]
+    }
+  },
+  {
+    "id": "dead-cat",
+    "cat": "animals",
+    "related": ["cat", "dead-dog", "dead-animal", "black-cat"],
+    "tr": {
+      "name": "Ölü kedi",
+      "title": "Rüyada ölü kedi görmek",
+      "short": "Rüyada ölü kedi görmek çoğu tabirde bir kaygının bitmesine, seni yoran bir durumun kapanmasına yorulur.",
+      "meaning": [
+        "Ölü kedi görmek insanı üzse de tabirlerde genelde ferahlık olarak okunur. Eski yorumlara göre ölü kedi, peşini bırakmayan bir derdin sona ermesi, sana kötü niyet besleyen birinin etkisini kaybetmesi demektir. Kedi tanımadığın bir kediyse, uzaktan gelen bir sıkıntının sana ulaşmadan dağılacağı söylenir.",
+        "Bir alışkanlığı, bir ilişkiyi ya da bir dönemi geride bırakıyorsan bu rüya o vedanın içindeki hüznü taşıyor olabilir. Gerçek hayatta bir kediyi kaybettiysen, rüya özlemin ve onu iyi andığın bir yer olabilir. Kendine biraz zaman tanımak, bu dönemde en iyi gelecek şeydir."
+      ],
+      "variants": [
+        ["Rüyada kendi kedisinin öldüğünü görmek", "Sevdiğin kedinin ölmesi, ona duyduğun bağlılığın ve onu kaybetme korkusunun rüyaya yansımasıdır. Tabirlerde uzun ömre yorulur."],
+        ["Rüyada siyah kedinin ölüsünü görmek", "Ölü siyah kedi, seni rahatsız eden bir dedikodunun ya da kuşkunun bitmesine yorulur."],
+        ["Rüyada yolda ölü kedi görmek", "Yolda gördüğün ölü kedi, önündeki bir engelin kalktığını ve yolunun açılacağını anlatır."],
+        ["Rüyada ölü kedinin dirilmesi", "Ölü sandığın kedinin canlanması, umudunu kestiğin bir işin yeniden hareketlenmesi diye okunur."]
+      ],
+      "good": "Üzücü görünse de çoğunlukla iyiye yorulur. Ölü kedi bir sıkıntının kapanması demektir.",
+      "match": ["ölü kedi", "kedi öldü", "kedinin ölmesi", "kedi ölüsü"]
+    },
+    "en": {
+      "name": "Dead cat",
+      "title": "Dreaming of a dead cat",
+      "short": "A dead cat in a dream is usually read as a worry coming to an end and a draining situation finally closing.",
+      "meaning": [
+        "Seeing a dead cat is upsetting, yet dream books mostly read it as relief. Older interpretations say it marks the end of a trouble that kept following you, or someone who wished you ill losing their influence. If it was a cat you didn't know, a problem from far away is said to fade before it reaches you.",
+        "If you're leaving a habit, a relationship or a phase behind, the dream may hold the sadness that comes with that goodbye. If you've actually lost a cat, this may simply be where you miss it and remember it well. Giving yourself a little time is the kindest thing right now."
+      ],
+      "variants": [
+        ["Your own cat dying", "Usually a reflection of how attached you are and the fear of losing it. Dream books read it as long life for the cat."],
+        ["A dead black cat", "Read as gossip or suspicion around you finally dying down."],
+        ["A dead cat on the road", "Suggests an obstacle ahead has been cleared and your way is opening."],
+        ["A dead cat coming back to life", "A plan you'd given up on starts moving again."]
+      ],
+      "good": "Sad to see, but mostly read as a good sign: a worry is closing.",
+      "match": ["dead cat", "cat died", "cat dead", "cat dying"]
+    }
+  },
+  {
+    "id": "many-cats",
+    "cat": "animals",
+    "related": ["cat", "kitten", "feeding-stray-cat", "cat-giving-birth"],
+    "tr": {
+      "name": "Çok sayıda kedi",
+      "title": "Rüyada çok kedi görmek",
+      "short": "Rüyada çok sayıda kedi görmek kalabalık ve hareketli bir döneme, birden fazla kaynaktan gelecek ilgiye yorulur.",
+      "meaning": [
+        "Etrafını saran bir sürü kedi, tabirlerde kalabalık bir sosyal hayatı ve birçok küçük kısmeti anlatır. Kediler sakinse eve sık misafir geleceği, dostlarının seni arayacağı söylenir. Kedilerin bir arada yemek yemesi, bölüşülen bir bolluğa ve el ele yapılacak bir işe yorulur.",
+        "Aynı anda çok şeyle ilgilenmek zorundaysan bu rüya o dağınıklığı yansıtıyor olabilir; her kedi ayrı bir iş ya da kişi gibi dikkat istiyor. Kediler seni bunalttıysa biraz sadeleşmeye ihtiyacın var demektir. Keyifliysen, sevdiklerinle dolu bir haftanın tadını çıkarıyorsun."
+      ],
+      "variants": [
+        ["Rüyada evde çok kedi görmek", "Evin kedilerle dolu olması, kalabalık sofralara ve sık misafire yorulur."],
+        ["Rüyada çok kedinin peşinden gelmesi", "Peşine takılan kediler, senden yardım ya da ilgi bekleyen kişilerin çoğalacağına işaret sayılır."],
+        ["Rüyada çok kedi beslemek", "Bir sürü kediye mama vermek, cömertliğinin karşılığını birçok yerden göreceğine yorulur."],
+        ["Rüyada kedilerin kavga etmesi", "Birbirine giren kediler, çevrende küçük bir anlaşmazlık olacağını ve senin araya girmeden çözüleceğini anlatır."]
+      ],
+      "good": "Genelde iyiye yorulur. Çok kedi bereket ve kalabalık bir sosyal hayat demektir; kavga eden kediler ise sadece ufak sürtüşmeleri anlatır.",
+      "match": ["çok kedi", "kediler", "bir sürü kedi", "kedi sürüsü"]
+    },
+    "en": {
+      "name": "Many cats",
+      "title": "Dreaming of many cats",
+      "short": "Lots of cats in a dream point to a busy, sociable stretch and attention arriving from several directions at once.",
+      "meaning": [
+        "A crowd of cats around you is usually read as a full social life and many small pieces of luck. If the cats were calm, dream books say you'll have plenty of visitors and friends checking in. Cats eating together suggest a shared abundance and a project done with others.",
+        "If you're juggling a lot at once, the dream may mirror that: each cat is another task or person wanting attention. Feeling overwhelmed by them can mean it's time to simplify. If you enjoyed them, you're likely savouring a week full of people you like."
+      ],
+      "variants": [
+        ["A house full of cats", "Read as full tables and frequent guests."],
+        ["Many cats following you", "Suggests more people will come to you for help or attention."],
+        ["Feeding lots of cats", "Your generosity comes back to you from several places."],
+        ["Cats fighting each other", "A small disagreement in your circle that sorts itself out without you stepping in."]
+      ],
+      "good": "Mostly a good sign. Many cats mean plenty and company; fighting cats only point to small squabbles.",
+      "match": ["many cats", "lots of cats", "a lot of cats", "dozens of cats"]
+    }
+  },
+  {
+    "id": "feeding-stray-cat",
+    "cat": "animals",
+    "related": ["cat", "many-cats", "stray-dog", "feeding-animals"],
+    "tr": {
+      "name": "Sokak kedisi beslemek",
+      "title": "Rüyada sokak kedisine mama vermek",
+      "short": "Rüyada sokak kedisini beslemek iyiliğinin karşılığını göreceğine ve kısmetinin açılacağına yorulur.",
+      "meaning": [
+        "Sokak kedisine yemek vermek, tabirlerde en uğurlu rüyalardan biri sayılır. Eski yorumlarda aç bir hayvanı doyurmak, hiç beklemediğin bir yerden gelecek yardım ve rızık diye okunur. Kedi yemeği iştahla yediyse, yaptığın iyiliğin yerini bulduğu ve sana fazlasıyla döneceği söylenir.",
+        "Sen gerçek hayatta da sokak hayvanlarına bakan biriysen, bu rüya o alışkanlığın içinde bıraktığı huzurun yansıması olabilir. Bazen de birine destek olmak isteyip nasıl yapacağını bilemediğinde böyle rüyalar görülür. İyi kalpliliğini kendinden esirgemediğin sürece bu rüya güzel bir işarettir."
+      ],
+      "variants": [
+        ["Rüyada aç sokak kedisi görmek", "Aç ve zayıf bir sokak kedisi, çevrende yardıma ihtiyacı olan birini fark edeceğine yorulur."],
+        ["Rüyada sokak kedisini eve almak", "Kediyi beslemekle kalmayıp eve almak, hayatına girecek ve kalıcı olacak bir dostluğa işaret sayılır."],
+        ["Rüyada sokak kedisine süt vermek", "Süt vermek, gönül alıcı bir sözünün birinin gününü güzelleştireceğine yorulur."],
+        ["Rüyada kedinin verdiğin mamayı yememesi", "Kedinin yemeği reddetmesi, yardım etmek istediğin birinin şimdilik buna hazır olmadığını anlatır. Zorlamamak iyi olur."]
+      ],
+      "good": "Çok iyiye yorulur. Sokak kedisini doyurmak bereket ve iyiliğin geri dönmesi demektir.",
+      "match": ["sokak kedisi", "kediye mama", "kediyi besledim", "kedi beslemek", "kediye yemek"]
+    },
+    "en": {
+      "name": "Feeding a stray cat",
+      "title": "Dreaming of feeding a stray cat",
+      "short": "Feeding a stray cat in a dream means your kindness comes back to you and good luck opens up.",
+      "meaning": [
+        "Feeding a street cat is one of the most hopeful dreams in the old books. Giving food to a hungry animal is read as help and income arriving from somewhere you never expected. If the cat ate eagerly, your kindness is said to have landed in the right place and will return to you generously.",
+        "If you look after street animals in real life, the dream may just echo the quiet satisfaction that brings. These dreams also come when you want to support someone but aren't sure how. As long as you keep some of that kindness for yourself too, it's a lovely sign."
+      ],
+      "variants": [
+        ["A hungry, thin stray cat", "Suggests you'll notice someone around you who needs a hand."],
+        ["Taking a stray cat home", "Points to a friendship that comes into your life and stays."],
+        ["Giving milk to a stray cat", "A kind word from you is going to brighten someone's day."],
+        ["The cat refusing the food", "Someone you want to help isn't ready yet. Better not to push."]
+      ],
+      "good": "A very good sign. Feeding a stray cat stands for abundance and kindness returning.",
+      "match": ["stray cat", "street cat", "feeding a cat", "fed a cat", "feed the cat"]
+    }
+  },
+  {
+    "id": "dog",
+    "cat": "animals",
+    "related": ["puppy", "black-dog", "white-dog", "dog-bite", "cat"],
+    "tr": {
+      "name": "Köpek",
+      "title": "Rüyada köpek görmek",
+      "short": "Rüyada köpek görmek çoğu zaman sadık bir dosta, güvenilir bir desteğe ve korunduğunu hissettiğin bir döneme yorulur.",
+      "meaning": [
+        "Köpek, tabirlerde vefanın ve dostluğun simgesidir. Eski yorumlarda yanında yürüyen, kuyruk sallayan bir köpek, sana bağlı ve arkanı kollayan bir arkadaşa işaret eder. Köpek ne kadar sağlıklı ve neşeliyse o dostluğun da o kadar sağlam olduğu söylenir. Havlayan ama saldırmayan bir köpek, seni uyaran iyi niyetli biri diye okunur.",
+        "Son günlerde kime güvenebileceğini düşünüyorsan köpek bu soruya bir cevap gibi gelebilir. Rüyadaki köpeği tanıyorsan, belki o hayvanın sahibiyle ya da onunla ilgili anılarla ilgili bir özlem vardır. Köpekten korktuysan bir ilişkide kendini tam güvende hissetmiyor olabilirsin; bu his konuşuldukça hafifler."
+      ],
+      "variants": [
+        ["Rüyada köpek sevmek", "Bir köpeği okşamak, bir dostlukla bağının güçleneceğine ve sevdiğin birinden destek göreceğine yorulur."],
+        ["Rüyada köpek havlaması duymak", "Havlayan köpek, gözden kaçırdığın bir konuda seni uyaracak birine işaret sayılır. Söyleneni dinlemek iyi olur."],
+        ["Rüyada köpekle oynamak", "Köpekle top oynamak ya da koşmak, keyifli ve kaygısız günlere yorulur."],
+        ["Rüyada evde köpek görmek", "Evde dolaşan sakin bir köpek, evin korunduğuna ve ev halkının birbirine bağlı olduğuna işarettir."],
+        ["Rüyada büyük köpek görmek", "İri ama uysal bir köpek, güçlü ve koruyucu birinin hayatında yer alacağına yorulur."]
+      ],
+      "good": "Genelde iyiye yorulur. Dost canlısı bir köpek sadakat ve destek demektir; saldırgan köpek ise biraz temkinli olmanı söyler.",
+      "match": ["köpek", "kuçu", "havlama", "havlıyordu", "havladı"]
+    },
+    "en": {
+      "name": "Dog",
+      "title": "Dreaming of dogs",
+      "short": "A dog in a dream usually stands for a loyal friend, reliable support and a time when you feel looked after.",
+      "meaning": [
+        "In dream books the dog is the symbol of loyalty and friendship. A dog walking beside you or wagging its tail points to a friend who is devoted to you and has your back. The healthier and happier the dog, the stronger that bond is said to be. A dog that barks but doesn't attack is read as someone who warns you because they care.",
+        "If you've been wondering lately who you can really count on, the dog may feel like an answer. If you knew the dog in the dream, there may be some longing tied to it or to its owner. Being scared of the dog can mean you don't feel completely safe in a relationship, and that feeling tends to ease once it's talked about."
+      ],
+      "variants": [
+        ["Petting a dog", "Read as a friendship growing closer and support from someone you love."],
+        ["Hearing a dog bark", "Someone may warn you about something you've overlooked. It's worth listening."],
+        ["Playing with a dog", "Playing fetch or running with a dog points to easy, carefree days."],
+        ["A dog in your house", "A calm dog at home means the household feels protected and close."],
+        ["A big dog", "A large but gentle dog suggests a strong, protective person taking a place in your life."]
+      ],
+      "good": "Mostly a good sign. A friendly dog means loyalty and support; an aggressive one just asks you to be a little cautious.",
+      "match": ["dog", "dogs", "doggy", "barking", "barked"]
+    }
+  },
+  {
+    "id": "black-dog",
+    "cat": "animals",
+    "related": ["dog", "white-dog", "black-cat", "dog-chasing"],
+    "tr": {
+      "name": "Siyah köpek",
+      "title": "Rüyada siyah köpek görmek",
+      "short": "Rüyada siyah köpek görmek, dışarıdan sert görünen ama içten sadık bir dostu ya da yüzleşmeyi ertelediğin bir kaygıyı anlatır.",
+      "meaning": [
+        "Siyah köpek tabirlerde iki şekilde okunur. Sakin ve sana bağlı bir siyah köpek, ilk bakışta mesafeli görünen ama zor zamanda yanında duracak birini anlatır. Hırlayan ya da peşinden gelen siyah köpek ise, kafana takılan ama henüz adını koymadığın bir endişeye yorulur.",
+        "Son zamanlarda içine bir ağırlık çöktüyse siyah köpek o ruh hâlinin resmi olabilir. Köpeğe yaklaşıp onu sevdiysen, bu ağırlıkla baş edebileceğini gösterir. Köpek seni koruyorduysa, kendini sandığından daha güçlü hissetmeye başladığın bir dönemdesin demektir."
+      ],
+      "variants": [
+        ["Rüyada siyah köpeğin saldırması", "Saldıran siyah köpek, seni rahatsız eden bir konunun artık yüzleşilmeyi beklediğine yorulur. Korkunun çoğu, konuyu ele aldığında geçer."],
+        ["Rüyada siyah köpek yavrusu görmek", "Siyah bir yavru köpek, sessiz ama güvenilir yeni bir arkadaşlığa işaret sayılır."],
+        ["Rüyada siyah köpeğin peşinden gelmesi", "Seni takip eden siyah köpek, ertelediğin bir işin aklından çıkmadığını anlatır."],
+        ["Rüyada siyah köpek sevmek", "Siyah köpeği sevmek, önyargıyla baktığın birinin dostun olduğunu fark edeceğine yorulur."]
+      ],
+      "good": "Köpeğin tavrına bağlıdır. Uysal siyah köpek güvenilir bir dost demektir; hırçın olanı ise hafif bir kaygıyı gösterir, uğursuzluk sayılmaz.",
+      "match": ["siyah köpek", "kara köpek"]
+    },
+    "en": {
+      "name": "Black dog",
+      "title": "Dreaming of a black dog",
+      "short": "A black dog in a dream can be a loyal friend who looks tough on the outside, or a worry you've been avoiding.",
+      "meaning": [
+        "Dream books read the black dog in two ways. A calm black dog that stays by you stands for someone who seems distant at first but will stand by you when things get hard. A growling black dog, or one that follows you, is read as a worry you haven't quite named yet.",
+        "If a heaviness has settled over you lately, the black dog may be its picture. Approaching and petting it suggests you can handle that weight. If the dog was protecting you, you're probably starting to feel stronger than you thought you were."
+      ],
+      "variants": [
+        ["A black dog attacking you", "Read as something bothering you that now wants to be faced. Most of the fear goes once you deal with it."],
+        ["A black puppy", "Points to a quiet but trustworthy new friendship."],
+        ["A black dog following you", "A task you keep postponing hasn't left your mind."],
+        ["Petting a black dog", "You'll realise someone you misjudged is on your side."]
+      ],
+      "good": "Depends on the dog. A gentle black dog means a reliable friend; a fierce one shows a mild worry, not bad luck.",
+      "match": ["black dog", "black dogs"]
+    }
+  },
+  {
+    "id": "white-dog",
+    "cat": "animals",
+    "related": ["dog", "black-dog", "white-cat", "puppy"],
+    "tr": {
+      "name": "Beyaz köpek",
+      "title": "Rüyada beyaz köpek görmek",
+      "short": "Rüyada beyaz köpek görmek temiz kalpli bir dosta, korunduğunu hissedeceğin günlere ve iyi haberlere yorulur.",
+      "meaning": [
+        "Beyaz köpek, köpek rüyalarının en güzel yorumlananlarından biridir. Eski tabirlerde beyaz köpek, çıkar gözetmeden yanında duran bir arkadaşa ve iyi niyetle verilmiş bir söze işaret eder. Köpek sana doğru koşup sevinç gösterdiyse, uzun zamandır görmediğin biriyle güzel bir buluşma olacağı söylenir.",
+        "Bu aralar kendini yalnız hissediyorsan beyaz köpek, yanında olan insanları fark etmeni istiyor olabilir. Yeni tanıştığın birine güvenip güvenmemek konusunda kararsızsan, rüya içindeki olumlu sesi temsil edebilir. Köpeğin bakımlı olması, emek verdiğin ilişkilerin karşılık bulduğu şeklinde okunur."
+      ],
+      "variants": [
+        ["Rüyada beyaz köpek yavrusu görmek", "Beyaz bir yavru köpek, masum bir sevince ve yeni filizlenen bir dostluğa yorulur."],
+        ["Rüyada beyaz köpeğin saldırması", "Beyaz köpeğin saldırması, iyi niyetli birinin seni yanlış anlamasına yorulur. Kısa bir konuşmayla düzelir."],
+        ["Rüyada büyük beyaz köpek görmek", "Büyük beyaz köpek, hayatında güven veren, sözüne güvenilir birinin yer alacağına işaret sayılır."],
+        ["Rüyada beyaz köpek sevmek", "Beyaz köpeği okşamak, bir dostunla aranın daha da ısınacağına yorulur."]
+      ],
+      "good": "İyiye yorulur. Beyaz köpek temiz bir dostluk ve korunma duygusu demektir.",
+      "match": ["beyaz köpek", "ak köpek"]
+    },
+    "en": {
+      "name": "White dog",
+      "title": "Dreaming of a white dog",
+      "short": "A white dog in a dream points to a kind-hearted friend, a sense of protection and good news.",
+      "meaning": [
+        "The white dog gets one of the warmest readings among dog dreams. In older books it stands for a friend who stays by you without wanting anything back, or a promise made in good faith. A white dog running to you happily is said to announce a lovely reunion with someone you haven't seen in a while.",
+        "If you've been feeling a bit alone, the white dog may be asking you to notice who's already there for you. If you're unsure about trusting someone new, the dream could be your more hopeful side speaking. A well-groomed white dog suggests the care you put into your relationships is being returned."
+      ],
+      "variants": [
+        ["A white puppy", "Read as an innocent joy and a friendship that's just starting."],
+        ["A white dog attacking you", "Someone who means well has misunderstood you. A short talk clears it up."],
+        ["A big white dog", "Someone dependable and reassuring is about to play a bigger role in your life."],
+        ["Petting a white dog", "Things with a friend are getting warmer."]
+      ],
+      "good": "A good sign. A white dog means sincere friendship and feeling protected.",
+      "match": ["white dog", "white dogs"]
+    }
+  },
+  {
+    "id": "puppy",
+    "cat": "animals",
+    "related": ["dog", "kitten", "adopting-pet", "white-dog"],
+    "tr": {
+      "name": "Köpek yavrusu",
+      "title": "Rüyada yavru köpek görmek",
+      "short": "Rüyada yavru köpek görmek yeni bir dostluğa, neşeli günlere ve senin ilgini bekleyen tatlı bir sorumluluğa yorulur.",
+      "meaning": [
+        "Yavru köpek, tabirlerde yeni filizlenen bir bağlılık olarak okunur. Eski yorumlara göre oyuncu bir köpek yavrusu, hayatına girecek ve zamanla çok yakının olacak birine işarettir. Bazı tabirlerde çevrende bir doğum haberi ya da çocuklarla ilgili sevindirici bir gelişme diye de yorumlanır.",
+        "Yeni bir işe, yeni bir eve ya da yeni bir rutine alışıyorsan yavru köpek o tazeliği ve biraz da sakarlığı temsil edebilir. Her şeyi hemen doğru yapmak zorunda değilsin; yavrular da düşe kalka büyür. Yavruyla oynadıysan, içindeki çocuksu tarafa biraz alan açman iyi gelecek demektir."
+      ],
+      "variants": [
+        ["Rüyada köpek yavrusu sevmek", "Yavru köpeği sevmek, yakında sevgi dolu bir haber alacağına ya da biriyle yakınlaşacağına yorulur."],
+        ["Rüyada yavru köpek sahiplenmek", "Yavru köpeği eve almak, yeni bir sorumluluğu sevinçle üstleneceğine işaret sayılır."],
+        ["Rüyada çok sayıda köpek yavrusu görmek", "Bir sürü yavru, çevrenin genişleyeceğine ve yeni arkadaşlıklar kuracağına yorulur."],
+        ["Rüyada hasta köpek yavrusu görmek", "Hasta bir yavru, ilgilenmeyi ihmal ettiğin bir ilişkiyi ya da işi anlatır. Biraz özen her şeyi toparlar."]
+      ],
+      "good": "İyiye yorulur. Yavru köpek yeni dostluk ve neşe demektir.",
+      "match": ["yavru köpek", "köpek yavrusu", "enik", "köpekçik"]
+    },
+    "en": {
+      "name": "Puppy",
+      "title": "Dreaming of puppies",
+      "short": "A puppy in a dream points to a new friendship, cheerful days and a sweet responsibility that wants your attention.",
+      "meaning": [
+        "Dream books read a puppy as a bond that's just beginning. A playful puppy is said to mean someone who'll come into your life and grow very close over time. Some readings also connect it to news of a birth nearby or something happy involving children.",
+        "If you're getting used to a new job, home or routine, the puppy may stand for that freshness, clumsiness included. You don't have to get everything right straight away; puppies grow up by tripping over their own paws too. If you played with it, making a little room for your silly side would do you good."
+      ],
+      "variants": [
+        ["Cuddling a puppy", "Read as loving news or getting closer to someone soon."],
+        ["Adopting a puppy", "You'll take on a new responsibility and be happy about it."],
+        ["A lot of puppies", "Your circle is about to grow with new friends."],
+        ["A sick puppy", "A relationship or project you've neglected needs a little care. A bit of attention sets it right."]
+      ],
+      "good": "A good sign. A puppy means new friendship and joy.",
+      "match": ["puppy", "puppies", "pup", "pups"]
+    }
+  },
+  {
+    "id": "dog-bite",
+    "cat": "animals",
+    "related": ["dog", "dog-chasing", "cat-bite", "black-dog"],
+    "tr": {
+      "name": "Köpek ısırması",
+      "title": "Rüyada köpek ısırması",
+      "short": "Rüyada köpeğin ısırması, güvendiğin biriyle yaşanabilecek bir kırgınlığa ve sınırlarını korumana dair bir uyarıya yorulur.",
+      "meaning": [
+        "Köpek ısırığı, köpekle ilgili en çok aranan rüyalardan biridir. Eski tabirlerde köpek dostluğu temsil ettiği için ısırık, yakın birinden beklenmedik bir söz ya da küçük bir hayal kırıklığı olarak yorumlanır. Isırık hafifse ve köpek hemen geri çekildiyse, meselenin büyümeden kapanacağı söylenir.",
+        "Birine karşı içinde bir kırgınlık birikiyorsa, rüya bunu fark etmeni istiyor olabilir. Belki de hayır demekte zorlandığın bir durum var ve kendini fazla açık bırakıyorsun. Köpek elini ısırdıysa iş ya da para konusunda biraz dikkatli olmak, ayağını ısırdıysa bir planı acele etmeden yürütmek iyi gelir."
+      ],
+      "variants": [
+        ["Rüyada köpeğin elini ısırması", "Elden ısırılmak, yardım ettiğin birinden beklediğin karşılığı göremeyeceğine yorulur. Kalbini kırmasına izin verme."],
+        ["Rüyada köpeğin bacağını ısırması", "Bacaktan ısırılmak, bir işinin küçük bir aksilikle yavaşlayacağına işaret sayılır."],
+        ["Rüyada köpek ısırdı ama acımadı", "Acımayan ısırık, korktuğun şeyin zararsız çıkacağına yorulur."],
+        ["Rüyada köpeğin başkasını ısırması", "Bir başkasının ısırıldığını görmek, yakınındaki birinin desteğine ihtiyaç duyacağını anlatır."],
+        ["Rüyada köpek ısırığından kan gelmesi", "Kanlı ısırık korkutucu görünse de tabirlerde bir kayıp yerine gelecek beklenmedik bir kazanca yorulur."]
+      ],
+      "good": "Hafif bir uyarı olarak yorumlanır, uğursuzluk sayılmaz. Isırık genelde konuşarak düzelecek bir kırgınlığı anlatır.",
+      "match": ["köpek ısırdı", "köpek ısırması", "köpek ısırığı", "köpeğin ısırması", "ısırdı"]
+    },
+    "en": {
+      "name": "Dog bite",
+      "title": "Dreaming of a dog biting you",
+      "short": "Being bitten by a dog in a dream is read as a possible letdown from someone you trust and a nudge to guard your limits.",
+      "meaning": [
+        "Dog bites are among the most searched dog dreams. Since dogs stand for friendship, older books read a bite as an unexpected remark or a small disappointment from someone close. If the bite was light and the dog backed off right away, the issue is said to close before it grows.",
+        "If resentment has been building up toward someone, the dream may want you to notice it. You might also be struggling to say no and leaving yourself too open. A bite on the hand suggests being careful with money or work; a bite on the foot says to take a plan slowly."
+      ],
+      "variants": [
+        ["A dog biting your hand", "Someone you helped may not give back what you hoped. Don't let it harden your heart."],
+        ["A dog biting your leg", "A plan slows down because of a small setback."],
+        ["A bite that didn't hurt", "The thing you're afraid of will turn out harmless."],
+        ["A dog biting someone else", "Someone near you will need your support."],
+        ["A dog bite that bled", "Scary to see, but read in old books as an unexpected gain replacing a loss."]
+      ],
+      "good": "A mild warning, not bad luck. The bite usually points to a hurt that talking can fix.",
+      "match": ["dog bite", "dog bit", "dog biting", "bitten by a dog", "bit me"]
+    }
+  },
+  {
+    "id": "dog-chasing",
+    "cat": "animals",
+    "related": ["dog", "dog-bite", "black-dog", "stray-dog"],
+    "tr": {
+      "name": "Köpek kovalaması",
+      "title": "Rüyada köpeğin kovalaması",
+      "short": "Rüyada köpeğin seni kovalaması, kaçtığın bir konunun ya da sorumluluğun peşini bırakmadığına yorulur.",
+      "meaning": [
+        "Köpeğin peşinden koşması tabirlerde dışarıdan gelen bir tehlikeden çok, insanın kendi içindeki bir ertelemeyi anlatır. Eski yorumlara göre seni kovalayan köpek, cevap vermediğin bir mesaj, ödemediğin bir borç ya da konuşmadığın bir konu gibi peşini bırakmayan bir meseledir. Köpeğe yakalanmadan kurtulduysan bu meseleyi kolayca halledeceğin söylenir.",
+        "Bu hafta bir şeyden kaçıyormuş gibi hissediyorsan rüya bunu çok net gösteriyor. Durup arkana baktığında köpeğin sakinleştiğini gördüysen, yüzleştiğinde konunun büyümediğini anlatır. Küçük bir adım atmak çoğu zaman bu tür rüyaları da sona erdirir."
+      ],
+      "variants": [
+        ["Rüyada köpekten kaçmak", "Köpekten kaçıp saklanmak, şimdilik kendini korumayı seçtiğini gösterir. Hazır olduğunda konuyla yüzleşirsin."],
+        ["Rüyada çok köpeğin kovalaması", "Birden fazla köpek, aynı anda üstüne gelen birkaç küçük işi anlatır. Sıraya koyunca hafifler."],
+        ["Rüyada köpeğin kovalayıp yakalaması", "Yakalanmak, ertelediğin bir işin artık kapını çalacağına yorulur. Göründüğü kadar zor değildir."],
+        ["Rüyada köpeğin kovalayıp vazgeçmesi", "Peşini bırakan köpek, seni korkutan bir durumun kendiliğinden çözüleceğine işaret sayılır."]
+      ],
+      "good": "Korkutucu olsa da kötüye yorulmaz. Kovalayan köpek, ele alındığında hafifleyecek bir konuyu anlatır.",
+      "match": ["köpek kovaladı", "köpek kovalıyordu", "köpekten kaçtım", "köpekten kaçmak", "köpek peşimden"]
+    },
+    "en": {
+      "name": "Dog chasing you",
+      "title": "Dreaming of being chased by a dog",
+      "short": "Being chased by a dog in a dream usually means a matter or responsibility you've been dodging isn't letting go.",
+      "meaning": [
+        "In dream books a chasing dog says less about outside danger and more about something you keep putting off. It can be an unanswered message, a debt or a conversation you've avoided, following you around. If you got away without being caught, you're said to sort the matter out easily.",
+        "If you've felt like you're running from something this week, the dream is showing it plainly. Turning around and seeing the dog calm down suggests the issue shrinks once you face it. A small first step usually ends these dreams, too."
+      ],
+      "variants": [
+        ["Running away from a dog", "Hiding from the dog means you're choosing to protect yourself for now. You'll face it when you're ready."],
+        ["Being chased by several dogs", "A few small tasks piling up at once. Putting them in order makes them lighter."],
+        ["The dog catching you", "Something you've put off is now at your door. It's easier than it looks."],
+        ["The dog giving up the chase", "A situation that scares you will resolve on its own."]
+      ],
+      "good": "Scary, but not a bad sign. The chasing dog points to something that eases once you deal with it.",
+      "match": ["chased by a dog", "dog chasing", "dog chased", "running from a dog"]
+    }
+  },
+  {
+    "id": "dead-dog",
+    "cat": "animals",
+    "related": ["dog", "dead-cat", "dead-animal", "lost-pet"],
+    "tr": {
+      "name": "Ölü köpek",
+      "title": "Rüyada ölü köpek görmek",
+      "short": "Rüyada ölü köpek görmek çoğu tabirde bir dönemin kapanmasına ve yorucu bir meseleden kurtulmaya yorulur.",
+      "meaning": [
+        "Ölü köpek görmek ilk anda insanı huzursuz eder, ama tabirlerde genelde bir yükün kalkması olarak okunur. Eski yorumlarda ölü köpek, seni rahatsız eden birinin ya da bir durumun etkisini yitirmesi diye geçer. Tanımadığın bir köpekse, uzaktan gelen bir derdin sana ulaşmadan dağılacağı söylenir.",
+        "Bir arkadaşlığın soğuduğunu hissediyorsan rüya o kaybın üzüntüsünü taşıyor olabilir. Gerçekte bir köpeğini kaybettiysen, rüya onu özlediğin ve iyi andığın bir yerdir. Ne hissediyorsan ona alan tanımak, bu dönemi daha kolay atlatmanı sağlar."
+      ],
+      "variants": [
+        ["Rüyada kendi köpeğinin ölmesi", "Sevdiğin köpeğin ölmesi, ona olan bağlılığının ve kaybetme korkusunun rüyaya yansımasıdır. Tabirlerde ona uzun ömre yorulur."],
+        ["Rüyada yolda ölü köpek görmek", "Yolda yatan ölü köpek, önündeki bir engelin kalkacağına işaret sayılır."],
+        ["Rüyada ölü köpeğin dirilmesi", "Ölü sandığın köpeğin canlanması, kopmuş bir dostluğun yeniden canlanacağına yorulur."],
+        ["Rüyada ölü köpek yavrusu görmek", "Ölü bir yavru, başlamadan biten küçük bir plana yorulur. Yerine daha uygun olanı gelir."]
+      ],
+      "good": "Üzücü görünse de çoğu zaman iyiye yorulur. Ölü köpek bir sıkıntının bitmesi demektir.",
+      "match": ["ölü köpek", "köpek öldü", "köpeğin ölmesi", "köpek ölüsü"]
+    },
+    "en": {
+      "name": "Dead dog",
+      "title": "Dreaming of a dead dog",
+      "short": "A dead dog in a dream is mostly read as a chapter closing and being freed from something draining.",
+      "meaning": [
+        "Seeing a dead dog is unsettling, but dream books usually read it as a weight being lifted. In older readings it means a person or situation that was bothering you loses its hold. If it was a dog you didn't know, trouble from far away is said to fade before it reaches you.",
+        "If a friendship has been cooling, the dream may carry the sadness of that loss. If you've lost a dog in real life, this may simply be where you miss it and remember it kindly. Making room for whatever you're feeling helps you get through this stretch more easily."
+      ],
+      "variants": [
+        ["Your own dog dying", "A reflection of your love and fear of losing it. Old books read it as long life for the dog."],
+        ["A dead dog on the road", "An obstacle in front of you is about to be cleared."],
+        ["A dead dog coming back to life", "A friendship that drifted may come back."],
+        ["A dead puppy", "A small plan that ends before it starts, making space for a better fit."]
+      ],
+      "good": "Sad to see, yet often a good sign: something heavy is ending.",
+      "match": ["dead dog", "dog died", "dog dead", "dog dying"]
+    }
+  },
+  {
+    "id": "stray-dog",
+    "cat": "animals",
+    "related": ["dog", "dog-chasing", "feeding-stray-cat", "feeding-animals"],
+    "tr": {
+      "name": "Sokak köpeği",
+      "title": "Rüyada sokak köpeği görmek",
+      "short": "Rüyada sokak köpeği görmek, beklenmedik bir yerden gelecek dostluğa ya da yardım bekleyen birini fark etmene yorulur.",
+      "meaning": [
+        "Sokak köpekleri tabirlerde sahipsiz ama vefalı hayvanlar olarak okunur. Eski yorumlarda sana sokulan bir sokak köpeği, hiç beklemediğin birinden göreceğin sadakate işarettir. Sürü hâlinde ve huzursuz sokak köpekleri ise çevrendeki dedikoduya ya da gürültülü bir ortama yorulur.",
+        "Kendini bir yere tam ait hissetmediğin günlerde sokak köpeği rüyaları sık görülür. Köpeği besleyip sevdiysen, başkalarına gösterdiğin şefkati kendine de göstermeye hazırsın demektir. Köpekten çekindiysen, yeni bir ortama alışırken biraz temkinli kalmak istiyor olabilirsin, bu da gayet doğal."
+      ],
+      "variants": [
+        ["Rüyada sokak köpeğini beslemek", "Sokak köpeğine yemek vermek, iyiliğinin bereket olarak geri döneceğine yorulur."],
+        ["Rüyada sokak köpeklerinin havlaması", "Havlayan sokak köpekleri, arkandan konuşulan ama sana zararı dokunmayacak sözlere işaret sayılır."],
+        ["Rüyada sokak köpeğinin peşinden gelmesi", "Peşine takılan uysal bir köpek, sana bağlanacak yeni bir dosta yorulur."],
+        ["Rüyada sokak köpeğini eve almak", "Sokak köpeğini sahiplenmek, hayatına kalıcı bir sevgi ve sorumluluk gireceğini anlatır."]
+      ],
+      "good": "Çoğunlukla iyiye yorulur. Uysal sokak köpeği beklenmedik bir dostluk demektir; huysuz olanlar ise sadece ortamdaki gürültüyü anlatır.",
+      "match": ["sokak köpeği", "sahipsiz köpek", "başıboş köpek"]
+    },
+    "en": {
+      "name": "Stray dog",
+      "title": "Dreaming of a stray dog",
+      "short": "A stray dog in a dream points to friendship from an unexpected place or noticing someone who needs help.",
+      "meaning": [
+        "Dream books see stray dogs as ownerless yet loyal. In older readings a street dog that comes up to you means loyalty from someone you didn't expect. A pack of restless strays, on the other hand, is read as gossip or a noisy, unsettled environment around you.",
+        "Stray dog dreams often come when you don't feel you fully belong somewhere. Feeding or petting the dog suggests you're ready to give yourself the same kindness you give others. Being wary of it can mean you're settling into a new place carefully, which is perfectly natural."
+      ],
+      "variants": [
+        ["Feeding a stray dog", "Your kindness returns to you as plenty."],
+        ["Stray dogs barking", "Talk behind your back that won't actually harm you."],
+        ["A stray dog following you", "A gentle stray tagging along means a new friend who'll become attached to you."],
+        ["Taking a stray dog home", "Lasting love and a new responsibility coming into your life."]
+      ],
+      "good": "Mostly a good sign. A gentle stray means unexpected friendship; grumpy ones just reflect noise around you.",
+      "match": ["stray dog", "street dog", "stray dogs"]
+    }
+  },
+  {
+    "id": "lost-pet",
+    "cat": "animals",
+    "related": ["pet-animal", "adopting-pet", "dead-dog", "dead-cat"],
+    "tr": {
+      "name": "Kaybolan evcil hayvan",
+      "title": "Rüyada evcil hayvanını kaybetmek",
+      "short": "Rüyada evcil hayvanının kaybolması, sevdiğin bir şeyi koruma isteğine ve son günlerde ihmal ettiğini düşündüğün bir konuya yorulur.",
+      "meaning": [
+        "Kedisini ya da köpeğini kaybetmek, evcil hayvanı olanların en sık gördüğü kaygı rüyalarındandır. Tabirlerde bu rüya kötü bir haber değil, bir şeye fazlasıyla değer verdiğinin işareti sayılır. Hayvanını sonunda bulduysan, kaybetmekten korktuğun bir şeyin yerinde kalacağı söylenir.",
+        "Son günlerde çok yoğunsan ve sevdiklerine yeterince vakit ayıramadığını düşünüyorsan rüya bu suçluluğu taşıyor olabilir. Bir düzen değişikliği, taşınma ya da yeni bir iş de böyle rüyaları tetikler. Hayvanına uyandığında biraz fazladan sevgi göstermek, bu kaygıyı en hızlı yatıştıran şeydir."
+      ],
+      "variants": [
+        ["Rüyada kaybolan kediyi bulmak", "Kaybolan kediyi bulmak, kafana takılan bir sorunun iyi bir şekilde çözüleceğine yorulur."],
+        ["Rüyada köpeğin kaçması", "Köpeğin kaçması, biraz özgürlük isteyen tarafını ya da kontrol edemediğin bir durumu anlatır."],
+        ["Rüyada evcil hayvanını arayıp bulamamak", "Aradığın hâlde bulamamak, bir şeyin yerine oturmasını beklediğin bir dönemi gösterir. Zamanla netleşir."],
+        ["Rüyada başkasının hayvanının kaybolması", "Bir tanıdığın hayvanının kaybolması, o kişinin yakında yardımına ihtiyaç duyacağına işaret sayılır."]
+      ],
+      "good": "Kaygı verici olsa da kötüye yorulmaz. Sevdiklerine değer verdiğini ve onları korumak istediğini gösterir.",
+      "match": ["kedim kayboldu", "köpeğim kayboldu", "kaybolan kedi", "kaybolan köpek", "hayvanım kayboldu", "kedim kaçtı", "köpeğim kaçtı"]
+    },
+    "en": {
+      "name": "Lost pet",
+      "title": "Dreaming of losing your pet",
+      "short": "Losing your pet in a dream reflects how much you want to protect what you love, and something you feel you've neglected lately.",
+      "meaning": [
+        "Losing a cat or dog is one of the most common anxiety dreams pet owners have. Dream books don't treat it as bad news; it's a sign of how much something matters to you. If you found the pet in the end, the thing you're afraid of losing is said to stay right where it is.",
+        "If you've been very busy and feel you haven't had enough time for the ones you love, the dream may carry that guilt. A move, a new job or any change in routine can also bring these dreams on. Giving your pet some extra attention when you wake up is the quickest way to settle the worry."
+      ],
+      "variants": [
+        ["Finding your lost cat", "A problem on your mind is going to be resolved well."],
+        ["Your dog running away", "Points to a part of you that wants more freedom, or a situation you can't fully control."],
+        ["Searching but not finding your pet", "You're waiting for something to fall into place. It'll get clearer with time."],
+        ["Someone else's pet going missing", "That person may soon need your help."]
+      ],
+      "good": "Worrying, but not a bad sign. It shows how much you care about the ones you love.",
+      "match": ["lost my cat", "lost my dog", "lost pet", "pet went missing", "cat ran away", "dog ran away"]
+    }
+  },
+  {
+    "id": "adopting-pet",
+    "cat": "animals",
+    "related": ["pet-animal", "puppy", "kitten", "lost-pet"],
+    "tr": {
+      "name": "Hayvan sahiplenmek",
+      "title": "Rüyada hayvan sahiplenmek",
+      "short": "Rüyada bir hayvan sahiplenmek, yeni bir sorumluluğa hazır olduğuna ve hayatına girecek sıcak bir bağa yorulur.",
+      "meaning": [
+        "Kedi, köpek ya da başka bir hayvanı eve almak tabirlerde gönül zenginliği olarak okunur. Eski yorumlara göre bir canlıyı sahiplenmek, evin bereketinin artmasına ve kalbinin yumuşadığı bir döneme işarettir. Sahiplendiğin hayvan sana hemen alıştıysa, yeni girdiğin bir ortama da çabucak uyum sağlayacağın söylenir.",
+        "Gerçek hayatta bir hayvan sahiplenmeyi düşünüyorsan rüya bu isteğin ne kadar güçlü olduğunu gösteriyor olabilir. Düşünmüyorsan da birine ya da bir işe sahip çıkma isteğini yansıtır. Rüyada hissettiğin heyecan, bu adımı atmaya içten hazır olup olmadığını en iyi anlatan şeydir."
+      ],
+      "variants": [
+        ["Rüyada barınaktan hayvan sahiplenmek", "Barınaktan hayvan almak, ihtiyacı olan birine el uzatacağına ve bunun sana çok iyi geleceğine yorulur."],
+        ["Rüyada kedi sahiplenmek", "Kedi sahiplenmek, evinde ve kendi alanında huzuru bulacağın bir döneme işaret sayılır."],
+        ["Rüyada köpek sahiplenmek", "Köpek sahiplenmek, sana bağlı ve vefalı bir dostluğun başlayacağını anlatır."],
+        ["Rüyada sahiplendiğin hayvanı geri vermek", "Hayvanı geri vermek, üstlendiğin bir sorumluluğun şu an için ağır geldiğini gösterir. Kendine karşı dürüst olmak iyidir."]
+      ],
+      "good": "Çok iyiye yorulur. Hayvan sahiplenmek şefkat, bereket ve yeni bir bağ demektir.",
+      "match": ["sahiplendim", "sahiplenmek", "hayvan sahiplenmek", "barınak", "evlat edindim"]
+    },
+    "en": {
+      "name": "Adopting a pet",
+      "title": "Dreaming of adopting a pet",
+      "short": "Adopting a pet in a dream suggests you're ready for a new responsibility and a warm new bond in your life.",
+      "meaning": [
+        "Bringing a cat, dog or any animal home is read as a generous heart in dream books. Older readings link it to growing blessings at home and a time when you feel softer and more open. If the animal settled in quickly, you're said to fit easily into a new place or group too.",
+        "If you've been thinking about adopting in real life, the dream may show how strong that wish is. If not, it can reflect a wish to take care of someone or commit to something. The excitement you felt in the dream is the best clue to whether you're truly ready for that step."
+      ],
+      "variants": [
+        ["Adopting from a shelter", "You'll help someone who needs it and it will do you a lot of good."],
+        ["Adopting a cat", "A time when you find peace in your own home and space."],
+        ["Adopting a dog", "The start of a loyal, devoted friendship."],
+        ["Giving an adopted pet back", "A responsibility feels too heavy right now. Being honest with yourself is fine."]
+      ],
+      "good": "A very good sign. Adopting a pet means kindness, plenty and a new bond.",
+      "match": ["adopt", "adopted", "adopting", "animal shelter", "rescue dog", "rescue cat"]
+    }
+  }
+]

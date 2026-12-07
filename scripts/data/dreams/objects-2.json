@@ -1,0 +1,790 @@
+[
+  {
+    "id": "phone",
+    "cat": "objects",
+    "related": ["broken-phone-screen", "phone-ringing", "computer", "letter"],
+    "tr": {
+      "name": "Telefon",
+      "title": "Rüyada telefon görmek",
+      "short": "Rüyada telefon görmek biriyle konuşma isteği, beklenen bir haber ya da kurulmayı bekleyen bir bağ olarak yorumlanır.",
+      "meaning": [
+        "Telefon, rüyalarda iletişimin en doğrudan hâlidir. Tabirlerde telefonla rahatça konuşmak bir haberin gelmesi, uzaktaki biriyle aranın düzelmesi ya da yeni bir tanışıklık diye yorumlanır. Telefonun hiç çekmemesi ya da sesin gitmesi ise bir konuda anlaşılmadığın hissi olarak okunur.",
+        "Rüyada kiminle konuştuğuna dikkat et. Uzun zamandır aramadığın biri çıktıysa onu özlemiş olabilirsin. Numarayı bir türlü çevirememek, söylemek isteyip söyleyemediğin bir şeyin seni meşgul ettiğini anlatır. Kısa bir mesaj bile içini rahatlatabilir."
+      ],
+      "variants": [
+        ["Rüyada telefonla konuşmak", "Telefonla konuşmak, beklediğin bir haberin ya da bir konuşmanın yakında gerçekleşeceği olarak yorumlanır."],
+        ["Rüyada telefonu kaybetmek", "Telefonu kaybetmek, çevrenden kopmuş hissetmeyi ya da biraz yalnız kalma ihtiyacını anlatır."],
+        ["Rüyada yeni telefon almak", "Yeni telefon almak, yeni insanlarla tanışacağın ve yeni bir çevreye gireceğin diye okunur."],
+        ["Rüyada telefonun şarjının bitmesi", "Şarjın bitmesi, enerjinin azaldığını ve biraz dinlenmen gerektiğini söyler."],
+        ["Rüyada telefonun çekmemesi", "Telefonun çekmemesi, birine derdini anlatamadığın hissinin yansımasıdır."]
+      ],
+      "good": "Genelde iyiye yorulur. Haber almak ve iletişimin açılması anlamına gelir.",
+      "match": ["telefon", "telefonum", "telefonumu", "cep telefonu", "akıllı telefon", "mesaj"]
+    },
+    "en": {
+      "name": "Phone",
+      "title": "Dreaming of a phone",
+      "short": "A phone in a dream points to wanting to talk to someone, news you are waiting for or a connection waiting to happen.",
+      "meaning": [
+        "A phone is the most direct form of contact in dreams. A smooth call is read as news arriving, things getting better with someone far away or a new acquaintance. No signal or a call that keeps cutting out reflects feeling misunderstood.",
+        "Notice who was on the line. If it was someone you haven't called in ages, you may simply miss them. Being unable to dial a number suggests something you want to say but haven't. Even a short message could take the weight off."
+      ],
+      "variants": [
+        ["Talking on the phone", "A phone conversation suggests news or a talk you have been waiting for will come soon."],
+        ["Losing your phone", "Losing your phone reflects feeling cut off, or needing a little time alone."],
+        ["Buying a new phone", "A new phone points to meeting new people and stepping into a new circle."],
+        ["Your phone battery dying", "A dead battery says your energy is low and you need rest."],
+        ["No signal", "No signal mirrors the feeling that you can't get your point across to someone."]
+      ],
+      "good": "Mostly a good sign: news and communication opening up.",
+      "match": ["phone", "phones", "cellphone", "mobile", "smartphone", "texting", "text message"]
+    }
+  },
+  {
+    "id": "broken-phone-screen",
+    "cat": "objects",
+    "related": ["phone", "breaking-glass", "broken-mirror", "computer"],
+    "tr": {
+      "name": "Telefon ekranı kırılması",
+      "title": "Rüyada telefon ekranının kırılması",
+      "short": "Rüyada telefon ekranının kırılması iletişimde küçük bir aksaklık ya da ekrandan biraz uzaklaşma ihtiyacı olarak yorumlanır.",
+      "meaning": [
+        "Kırık ekran, çok modern ama çok yaygın bir rüya. Rüya tabirlerinde cam kırılması nazarın ve kötü bir enerjinin dağılması olarak yorumlandığı için kırık ekran da bazen bir sıkıntının geride kalması diye okunur. Öte yandan bir mesajın yanlış anlaşılması ya da bir konuşmanın aksaması anlamına da gelebilir.",
+        "Telefonla geçirdiğin vakit çok arttıysa bu rüya oldukça doğal. Zihnin biraz ekrandan uzaklaşmak istiyor olabilir. Biriyle mesajlaşırken yanlış anlaşıldığını düşünüyorsan, o konuyu yüz yüze konuşmak sana iyi gelecek."
+      ],
+      "variants": [
+        ["Rüyada telefonu düşürüp ekranını kırmak", "Telefonu kendi elinle düşürmek, aceleyle yaptığın bir şeyi biraz yavaşlatman gerektiğini anlatır."],
+        ["Rüyada ekranın çatlaması", "İnce bir çatlak, küçük bir kırgınlık ya da kolayca toparlanacak bir yanlış anlaşılma olarak yorumlanır."],
+        ["Rüyada kırık ekranla mesaj yazmak", "Kırık ekranla yazmaya çalışmak, derdini anlatmakta zorlandığın bir ilişkiye işaret eder."],
+        ["Rüyada ekranı tamir ettirmek", "Ekranı tamir ettirmek, bozulan bir iletişimi düzeltme isteği ve buna gücünün yettiği diye okunur."]
+      ],
+      "good": "Hafif bir uyarı sayılır ama kötü değildir. Çoğu zaman ekrana ara verme ya da bir konuşmayı netleştirme isteğidir.",
+      "match": ["ekranı kırıldı", "kırık ekran", "ekran kırıldı", "telefonum kırıldı", "ekranı çatladı", "telefonu düşürdüm"]
+    },
+    "en": {
+      "name": "Broken phone screen",
+      "title": "Dreaming of a broken phone screen",
+      "short": "A cracked phone screen in a dream points to a small hiccup in communication or a need to step back from screens.",
+      "meaning": [
+        "A cracked screen is a modern dream, and a very common one. In older dream books breaking glass often means bad luck or envy shattering and leaving, so a broken screen can be read as a worry passing. It can also stand for a message misread or a conversation going slightly wrong.",
+        "If your screen time has crept up, this dream is very natural. Your mind may want a break from the glow. If you feel misunderstood in a text thread, talking it over face to face will probably go better."
+      ],
+      "variants": [
+        ["Dropping your phone and cracking it", "Dropping it yourself suggests slowing down something you are rushing."],
+        ["A hairline crack", "A thin crack is read as a small hurt or a misunderstanding that will be easy to fix."],
+        ["Typing on a broken screen", "Struggling to type on shattered glass points to a relationship where you find it hard to explain yourself."],
+        ["Getting the screen fixed", "Having it repaired shows a wish to mend a broken line of communication, and the ability to do it."]
+      ],
+      "good": "A light warning, not a bad sign. Usually it is about taking a screen break or clearing up a conversation.",
+      "match": ["cracked screen", "broken screen", "broke my phone", "phone broke", "shattered screen", "dropped my phone"]
+    }
+  },
+  {
+    "id": "phone-ringing",
+    "cat": "objects",
+    "related": ["phone", "letter", "clock"],
+    "tr": {
+      "name": "Telefon çalması",
+      "title": "Rüyada telefonun çalması",
+      "short": "Rüyada telefonun çalması beklenen bir haber, bir davet ya da dikkat etmen gereken bir konu olarak yorumlanır.",
+      "meaning": [
+        "Çalan telefon, rüyalarda kapıyı çalan bir haber gibidir. Eski tabirlerde zil sesi duymak yakında alınacak bir müjde ya da sürpriz bir davet olarak yorumlanır. Telefonu açıp tanıdık bir ses duymak, o kişiyle arandaki bağın güçleneceği şeklinde okunur.",
+        "Bazen çalan telefon, ertelediğin bir konunun seni çağırması olarak da düşünülebilir. Telefonu açtıysan o konuyla yüzleşmeye hazırsın. Açmadıysan, biraz daha zamana ihtiyacın var ve bu da gayet anlaşılır bir şey."
+      ],
+      "variants": [
+        ["Rüyada telefonun çalıp açamamak", "Telefonu yetiştirememek, kaçırdığını düşündüğün bir fırsata dair kaygıyı anlatır. Fırsatlar genelde tekrar gelir."],
+        ["Rüyada bilinmeyen numaranın araması", "Tanımadığın bir numara, hayatına girecek yeni bir kişi ya da beklenmedik bir teklif olarak yorumlanır."],
+        ["Rüyada gece telefonun çalması", "Gece çalan telefon, uykudan önce aklında kalan bir meseleyi gösterir. Genelde bir habere değil, zihnindeki yoğunluğa işarettir."],
+        ["Rüyada telefonun durmadan çalması", "Telefonun susmaması, üzerine çok fazla talep geldiğini ve sınır koyman gerektiğini anlatır."]
+      ],
+      "good": "İyiye yorulur. Haber, davet ve yeni bağlantılar anlamına gelir.",
+      "match": ["telefon çaldı", "telefon çalıyordu", "telefonum çaldı", "telefon çalması", "zil sesi", "arıyordu"]
+    },
+    "en": {
+      "name": "Phone ringing",
+      "title": "Dreaming of a phone ringing",
+      "short": "A ringing phone in a dream points to news on its way, an invitation or something asking for your attention.",
+      "meaning": [
+        "A ringing phone works like a knock on the door in dreams. Older readings take the ring as good news or a surprise invitation coming soon. Picking up and hearing a familiar voice suggests your bond with that person will grow.",
+        "Sometimes the ringing is a matter you have been putting off, calling you back. If you answered, you are ready to face it. If you let it ring, you need a bit more time, which is fair enough."
+      ],
+      "variants": [
+        ["Not reaching the phone in time", "Missing the call reflects worry about a chance slipping by. Chances usually come round again."],
+        ["An unknown number calling", "An unknown caller is read as a new person in your life or an unexpected offer."],
+        ["A phone ringing at night", "A late-night ring tends to mirror something on your mind before sleep, not news as such."],
+        ["A phone that won't stop ringing", "Nonstop ringing suggests too many demands on you and a need for boundaries."]
+      ],
+      "good": "A good sign: news, invitations and new connections.",
+      "match": ["phone ringing", "phone rang", "ringing phone", "ringtone", "someone calling", "missed call"]
+    }
+  },
+  {
+    "id": "computer",
+    "cat": "objects",
+    "related": ["phone", "television", "notebook", "keys"],
+    "tr": {
+      "name": "Bilgisayar",
+      "title": "Rüyada bilgisayar görmek",
+      "short": "Rüyada bilgisayar görmek iş, düzen ve zihnindeki planlar olarak yorumlanır; işlerin yoluna girdiğine işaret sayılır.",
+      "meaning": [
+        "Bilgisayar, yeni rüya sembollerinden biri ve çoğu zaman işle, okulla ya da düzenle ilgilidir. Hızlı ve sorunsuz çalışan bir bilgisayar işlerinin akıcı gittiği, yeni bir bilgisayar almak da kariyerinde ya da eğitiminde bir adım diye yorumlanır.",
+        "Bilgisayarın donması ya da kapanması, zihninin çok fazla sekmeyle dolu olduğunu anlatabilir. Bir süredir dinlenmeden çalışıyorsan rüya biraz ara vermeni istiyor olabilir. Dosya kaybetmek de emeğinin görülmeyeceği kaygısını gösterir."
+      ],
+      "variants": [
+        ["Rüyada bilgisayarın bozulması", "Bilgisayarın bozulması, işlerin biraz yavaşlayacağı ama sonra toparlanacağı bir dönem olarak yorumlanır."],
+        ["Rüyada yeni bilgisayar almak", "Yeni bilgisayar, yeni bir iş, okul ya da öğrenme dönemi olarak okunur."],
+        ["Rüyada bilgisayarda yazı yazmak", "Bilgisayarda yazı yazmak, söylemek istediklerini düzenli bir şekilde ortaya koyacağın anlamına gelir."],
+        ["Rüyada dosyaların silinmesi", "Dosyaların silinmesi, emeğinin kaybolacağı korkusunu anlatır. Bazen de temiz bir sayfa açma isteğidir."]
+      ],
+      "good": "Genelde nötr ya da iyiye yorulur. Sorunsuz çalışan bilgisayar işlerin yolunda gittiğini gösterir.",
+      "match": ["bilgisayar", "laptop", "dizüstü", "bilgisayarım", "klavye"]
+    },
+    "en": {
+      "name": "Computer",
+      "title": "Dreaming of a computer",
+      "short": "A computer in a dream is about work, order and the plans in your head, and usually means things are moving.",
+      "meaning": [
+        "Computers are a newer dream symbol, and they tend to be about work, study and organisation. A fast, smooth machine suggests your tasks are flowing, and buying a new one is read as a step forward at work or in your studies.",
+        "A frozen or crashing computer can mirror a mind with too many tabs open. If you have been working without breaks, the dream may be asking for one. Losing files reflects worry that your effort won't be seen."
+      ],
+      "variants": [
+        ["A computer breaking down", "A broken computer suggests things will slow down for a bit and then pick up again."],
+        ["Buying a new computer", "A new computer points to a new job, a new course or a time of learning."],
+        ["Typing on a computer", "Typing suggests you will put your thoughts across clearly and in order."],
+        ["Files getting deleted", "Deleted files reflect fear of your work vanishing, or sometimes a wish for a clean slate."]
+      ],
+      "good": "Neutral to good. A computer that runs well means things are on track.",
+      "match": ["computer", "laptop", "pc", "keyboard", "desktop"]
+    }
+  },
+  {
+    "id": "television",
+    "cat": "objects",
+    "related": ["computer", "phone", "camera"],
+    "tr": {
+      "name": "Televizyon",
+      "title": "Rüyada televizyon görmek",
+      "short": "Rüyada televizyon görmek hayatını biraz dışarıdan izlemek, bir haber almak ya da dinlenme isteği olarak yorumlanır.",
+      "meaning": [
+        "Televizyon, rüyada olayları izleyen ama içinde olmayan biri gibi hissettirir. Tabirlerde televizyon izlemek bir haber almak, aile içinde keyifli bir akşam ya da dinlenme isteği diye yorumlanır. Ekranda kendini görmek ise insanların seni fark edeceği bir dönem olarak okunur.",
+        "Kendi hayatına biraz seyirci kaldığını düşünüyorsan bu rüya gelebilir. Belki bir konuda harekete geçmek istiyorsun ama bekliyorsun. Bazen de sadece yorgun olduğunu ve kafanı dağıtmaya ihtiyaç duyduğunu anlatır."
+      ],
+      "variants": [
+        ["Rüyada kendini televizyonda görmek", "Kendini televizyonda görmek, tanınma isteği ve emeğinin görüleceği bir dönem olarak yorumlanır."],
+        ["Rüyada televizyonun bozulması", "Bozuk televizyon, bir haberi yanlış duymak ya da bir konuyu eksik anlamak diye okunur."],
+        ["Rüyada ailece televizyon izlemek", "Ailece televizyon izlemek, evde huzurlu ve sıcak bir döneme işaret sayılır."],
+        ["Rüyada yeni televizyon almak", "Yeni televizyon, eve gelecek bir yenilik ya da yeni bir bakış açısı olarak yorumlanır."]
+      ],
+      "good": "Nötr ya da iyiye yorulur. Haber, aile keyfi ve dinlenme anlamına gelir.",
+      "match": ["televizyon", "televizyonda", "tv", "dizi", "ekran"]
+    },
+    "en": {
+      "name": "Television",
+      "title": "Dreaming of a TV",
+      "short": "A TV in a dream points to watching your life from the outside, getting news or simply wanting to rest.",
+      "meaning": [
+        "A television puts you in the role of someone watching events rather than living them. Dream books read watching TV as hearing news, a cosy evening at home or a wish to unwind. Seeing yourself on screen is read as a time when people will notice you.",
+        "This dream may come when you feel like a spectator in your own life, wanting to act on something but holding back. Sometimes it just means you are tired and need to switch off for an evening."
+      ],
+      "variants": [
+        ["Seeing yourself on TV", "Being on television suggests a wish to be recognised and a time when your work gets seen."],
+        ["A broken TV", "A broken set is read as hearing news wrongly or only getting half the story."],
+        ["Watching TV with family", "Watching together points to a calm, warm stretch at home."],
+        ["Buying a new TV", "A new TV suggests something new coming into the home or a fresh point of view."]
+      ],
+      "good": "Neutral to good: news, family time and rest.",
+      "match": ["tv", "television", "telly", "watching tv", "tv show", "series"]
+    }
+  },
+  {
+    "id": "camera",
+    "cat": "objects",
+    "related": ["photograph", "old-photographs", "television", "phone"],
+    "tr": {
+      "name": "Fotoğraf makinesi",
+      "title": "Rüyada fotoğraf makinesi görmek",
+      "short": "Rüyada fotoğraf makinesi görmek bir anı saklama isteği, dikkatini bir şeye odaklamak ve güzel günler olarak yorumlanır.",
+      "meaning": [
+        "Fotoğraf makinesi, bir anı durdurup saklamaya yarar. Bu yüzden rüyada fotoğraf makinesi görmek hatırlanmaya değer güzel günler, bir kutlama ya da tatil diye yorumlanır. Birinin fotoğrafını çekmek o kişiye duyduğun sevgi ve ilgi olarak okunur.",
+        "Fotoğraf çekerken kadraja neyi aldığın önemlidir. Rüyan, hayatında şu an neye odaklandığını gösteriyor olabilir. Makinenin çalışmaması ise bir anı kaçırma korkusunu ya da her şeyi kaydetmek yerine anı yaşama isteğini anlatır."
+      ],
+      "variants": [
+        ["Rüyada fotoğraf çekmek", "Fotoğraf çekmek, bir dönemi güzel hatırlayacağın ve değerini bildiğin anlamına gelir."],
+        ["Rüyada fotoğrafının çekilmesi", "Birinin senin fotoğrafını çekmesi, dikkat çekeceğin ve beğenileceğin bir dönem olarak yorumlanır."],
+        ["Rüyada fotoğraf makinesinin bozulması", "Makinenin bozulması, anı kaydetmeye çalışmayı bırakıp yaşamaya odaklanman gerektiğini söyler."],
+        ["Rüyada eski bir fotoğraf makinesi görmek", "Eski bir makine, geçmişten bir anıya ya da ailedeki büyüklere duyulan özlem olarak okunur."]
+      ],
+      "good": "İyiye yorulur. Güzel anılar ve kutlamalar anlamına gelir.",
+      "match": ["fotoğraf makinesi", "kamera", "fotoğraf çekmek", "fotoğraf çektim", "deklanşör"]
+    },
+    "en": {
+      "name": "Camera",
+      "title": "Dreaming of a camera",
+      "short": "A camera in a dream points to wanting to keep a moment, focusing on something and happy days worth remembering.",
+      "meaning": [
+        "A camera freezes a moment so you can keep it. Dream books read it as good days worth remembering, a celebration or a holiday. Taking someone's picture is read as affection and attention for that person.",
+        "Pay attention to what was in the frame. The dream may be showing what you are focused on right now. A camera that won't work reflects fear of missing a moment, or a wish to stop recording and simply live it."
+      ],
+      "variants": [
+        ["Taking photos", "Taking photos means you will look back fondly on this period and you know its worth."],
+        ["Someone photographing you", "Being photographed suggests you will be noticed and admired."],
+        ["A camera breaking", "A broken camera suggests putting the lens down and being in the moment."],
+        ["An old film camera", "An old camera points to a memory or a longing for older family members."]
+      ],
+      "good": "A good sign: happy memories and celebrations.",
+      "match": ["camera", "cameras", "taking photos", "taking pictures", "photographer"]
+    }
+  },
+  {
+    "id": "photograph",
+    "cat": "objects",
+    "related": ["old-photographs", "camera", "mirror", "letter"],
+    "tr": {
+      "name": "Fotoğraf",
+      "title": "Rüyada fotoğraf görmek",
+      "short": "Rüyada fotoğraf görmek bir kişiyi özlemek, bir anıyı hatırlamak ya da kendine dışarıdan bakmak olarak yorumlanır.",
+      "meaning": [
+        "Fotoğraf, bir anın donmuş hâlidir. Rüya tabirlerinde birinin fotoğrafını görmek o kişiden haber almak ya da onu yakında görmek diye yorumlanır. Güzel ve net bir fotoğraf, o kişiyle aranın iyi olduğunu, bulanık bir fotoğraf da biraz mesafe olduğunu gösterir.",
+        "Rüyada kendi fotoğrafını gördüysen kendini başkalarının gözünden nasıl göründüğünü merak ediyor olabilirsin. Fotoğrafta mutlu görünüyorsan içten içe kendinle barışık olduğuna işaret sayılır. Fotoğrafı yırtmak ise geride bırakmak istediğin bir dönemi anlatır."
+      ],
+      "variants": [
+        ["Rüyada kendi fotoğrafını görmek", "Kendi fotoğrafını görmek, kendine dışarıdan bakma ve değerlendirme isteği olarak yorumlanır."],
+        ["Rüyada fotoğraf yırtmak", "Fotoğraf yırtmak, bir dönemi kapatma ve kendine yeni bir sayfa açma isteğidir."],
+        ["Rüyada birinin fotoğrafına bakmak", "Birinin fotoğrafına bakmak, o kişiyi özlediğin ya da ondan haber alacağın diye okunur."],
+        ["Rüyada çerçeveli fotoğraf görmek", "Çerçeveli fotoğraf, ailede saygı duyulan bir anı ve kalıcı bir bağ olarak yorumlanır."]
+      ],
+      "good": "Nötr ya da iyiye yorulur. Özlem, anı ve yakında alınacak bir haber anlamına gelir.",
+      "match": ["fotoğraf", "fotoğrafı", "fotoğrafını", "resim", "vesikalık", "çerçeve"]
+    },
+    "en": {
+      "name": "Photograph",
+      "title": "Dreaming of a photograph",
+      "short": "A photograph in a dream points to missing someone, recalling a memory or looking at yourself from the outside.",
+      "meaning": [
+        "A photograph is a moment held still. Seeing someone's picture in a dream is read as hearing from that person or seeing them soon. A clear, bright photo suggests things are good between you, while a blurry one hints at a bit of distance.",
+        "If it was your own photo, you may be wondering how others see you. Looking happy in the picture suggests you are at peace with yourself. Tearing a photo up points to a period you want to leave behind."
+      ],
+      "variants": [
+        ["Seeing a photo of yourself", "Your own photo reflects a wish to step back and take stock of yourself."],
+        ["Tearing up a photo", "Ripping a photo shows you want to close a chapter and start fresh."],
+        ["Looking at someone's photo", "Gazing at someone's picture suggests you miss them or will hear from them."],
+        ["A framed photo", "A framed picture is read as a cherished family memory and a bond that lasts."]
+      ],
+      "good": "Neutral to good: longing, memories and news soon.",
+      "match": ["photo", "photos", "photograph", "picture", "pictures", "selfie", "portrait"]
+    }
+  },
+  {
+    "id": "old-photographs",
+    "cat": "objects",
+    "related": ["photograph", "camera", "letter", "box"],
+    "tr": {
+      "name": "Eski fotoğraflar",
+      "title": "Rüyada eski fotoğraflar görmek",
+      "short": "Rüyada eski fotoğraflar görmek geçmişe duyulan özlem, eski dostlardan haber ve kendi köklerini hatırlamak olarak yorumlanır.",
+      "meaning": [
+        "Eski fotoğraflar, rüyalarda geçmişin kapısını aralar. Tabirlerde sararmış fotoğraflara bakmak, uzun zamandır görmediğin birinden haber almak ya da eski bir dostlukla yeniden karşılaşmak diye yorumlanır. Çocukluk fotoğrafları da iç huzuru ve aile sıcaklığı olarak okunur.",
+        "Hayatında bir değişim yaşıyorsan zihnin geçmişe bakarak güç toplamak isteyebilir. Eski fotoğraflar, nereden geldiğini ve neleri aştığını hatırlatır. İçinde tatlı bir hüzün bıraktıysa bu, büyüdüğünü fark etmenin doğal bir parçasıdır."
+      ],
+      "variants": [
+        ["Rüyada çocukluk fotoğraflarını görmek", "Çocukluk fotoğrafları, kendine daha şefkatli davranma isteği ve aile sıcaklığı olarak yorumlanır."],
+        ["Rüyada vefat etmiş birinin eski fotoğrafını görmek", "Kaybettiğin birinin fotoğrafı, onu sevgiyle andığını ve hatırasının sende yaşadığını anlatır."],
+        ["Rüyada eski fotoğraf albümü bulmak", "Albüm bulmak, unuttuğun bir yeteneği ya da eski bir hayalini yeniden hatırlamak diye okunur."],
+        ["Rüyada eski fotoğrafların solması", "Solan fotoğraflar, bazı kırgınlıkların zamanla hafifleyeceği şeklinde yorumlanır."]
+      ],
+      "good": "Genelde iyiye yorulur. Özlem ve eski bağların yeniden canlanması anlamına gelir.",
+      "match": ["eski fotoğraf", "eski fotoğraflar", "fotoğraf albümü", "albüm", "çocukluk fotoğrafı", "siyah beyaz fotoğraf"]
+    },
+    "en": {
+      "name": "Old photographs",
+      "title": "Dreaming of old photos",
+      "short": "Old photographs in a dream suggest nostalgia, news from old friends and remembering where you come from.",
+      "meaning": [
+        "Old photos open a door to the past in dreams. Looking at faded pictures is read as hearing from someone you haven't seen in years or running into an old friendship again. Childhood photos are read as inner calm and family warmth.",
+        "If you are in the middle of a change, your mind may be looking back to gather strength. Old photos remind you where you started and what you have already got through. A bittersweet feeling afterwards is part of noticing how much you have grown."
+      ],
+      "variants": [
+        ["Childhood photos", "Childhood pictures point to a wish to be gentler with yourself and to family warmth."],
+        ["An old photo of someone who has passed away", "A photo of someone you lost shows you remember them with love and carry them with you."],
+        ["Finding an old photo album", "Finding an album suggests rediscovering a forgotten talent or an old dream."],
+        ["Old photos fading", "Fading photos are read as old hurts softening with time."]
+      ],
+      "good": "Mostly a good sign: nostalgia and old ties coming back to life.",
+      "match": ["old photo", "old photos", "old photographs", "photo album", "childhood photo", "black and white photo"]
+    }
+  },
+  {
+    "id": "letter",
+    "cat": "objects",
+    "related": ["envelope", "pen", "phone-ringing", "notebook"],
+    "tr": {
+      "name": "Mektup",
+      "title": "Rüyada mektup görmek",
+      "short": "Rüyada mektup görmek bir haber, söylenmemiş duygular ya da uzaktaki biriyle bağ kurmak olarak yorumlanır.",
+      "meaning": [
+        "Mektup, eski rüya tabirlerinin en sevilen haber sembollerindendir. Mektup almak uzaktan gelecek bir müjde, sevilen birinden duyulacak güzel bir söz ya da beklenen bir cevap diye yorumlanır. El yazısı bir mektup, samimi ve içten bir ilişkiye işaret sayılır.",
+        "Rüyada mektup yazıyorsan, birine söylemek istediğin ama erteleyip durduğun sözler olabilir. Bunları gerçekten kâğıda dökmek bile sana iyi gelebilir. Okumadan sakladığın bir mektup ise henüz yüzleşmek istemediğin bir konuyu anlatır."
+      ],
+      "variants": [
+        ["Rüyada mektup almak", "Mektup almak, sevindirici bir haber ya da uzun süredir beklenen bir cevap olarak yorumlanır."],
+        ["Rüyada mektup yazmak", "Mektup yazmak, içindeki duyguları ifade etme isteği ve bir barışma ihtimali olarak okunur."],
+        ["Rüyada mektup yırtmak", "Mektup yırtmak, bir konuyu artık geride bırakmaya karar verdiğini gösterir."],
+        ["Rüyada aşk mektubu görmek", "Aşk mektubu, sevildiğini hissetme ve sevgini gösterme isteği olarak yorumlanır."],
+        ["Rüyada mektubu okuyamamak", "Mektubu okuyamamak, bir konuda net bilgi beklediğini ve sabırsızlandığını anlatır."]
+      ],
+      "good": "İyiye yorulur. Haber, içtenlik ve iletişim anlamına gelir.",
+      "match": ["mektup", "mektubu", "mektuplar", "mektup yazmak", "not kağıdı"]
+    },
+    "en": {
+      "name": "Letter",
+      "title": "Dreaming of a letter",
+      "short": "A letter in a dream points to news, feelings left unsaid or a bond with someone far away.",
+      "meaning": [
+        "Letters are a favourite symbol of news in older dream books. Receiving one is read as good tidings from afar, kind words from someone you love or an answer you have been waiting for. A handwritten letter suggests a warm, sincere relationship.",
+        "If you were writing a letter, there may be words you keep meaning to say to someone. Even putting them on real paper could help. A letter you hid without opening points to a matter you are not ready to face yet."
+      ],
+      "variants": [
+        ["Receiving a letter", "Getting a letter is read as happy news or a long-awaited reply."],
+        ["Writing a letter", "Writing one points to a wish to express your feelings and a chance of making up with someone."],
+        ["Tearing up a letter", "Tearing a letter shows you have decided to leave a matter behind."],
+        ["A love letter", "A love letter reflects a wish to feel loved and to show your own affection."],
+        ["Not being able to read a letter", "Unreadable writing shows you are waiting for clear information and growing impatient."]
+      ],
+      "good": "A good sign: news, sincerity and communication.",
+      "match": ["letter", "letters", "love letter", "note", "handwritten"]
+    }
+  },
+  {
+    "id": "envelope",
+    "cat": "objects",
+    "related": ["letter", "gift-box", "box", "paper-money"],
+    "tr": {
+      "name": "Zarf",
+      "title": "Rüyada zarf görmek",
+      "short": "Rüyada zarf görmek merak ettiğin bir sonucun gelmesi, bir sürpriz ya da henüz açılmamış bir fırsat olarak yorumlanır.",
+      "meaning": [
+        "Zarf, içinde ne olduğu bilinmeyen bir haberdir. Eski tabirlerde kapalı bir zarf almak bir sürprizin, bir davetin ya da bir ödemenin yolda olduğu diye yorumlanır. Para dolu zarf, düğün ya da bayram gibi sevinçli bir vesileyle gelecek bir hediye olarak okunur.",
+        "Bir sınavın, bir başvurunun ya da bir kararın sonucunu bekliyorsan zarf o bekleyişi yansıtıyor olabilir. Zarfı açtığında içinden ne çıktığı ve ne hissettiğin önemlidir. Sevindiysen içinden bir ses iyi bir haber bekliyor demektir."
+      ],
+      "variants": [
+        ["Rüyada kapalı zarf görmek", "Kapalı zarf, henüz ortaya çıkmamış bir sürpriz ya da sonucu beklenen bir iş olarak yorumlanır."],
+        ["Rüyada para dolu zarf almak", "Para dolu zarf, bir kutlama, hediye ya da beklenmedik bir kazanç olarak okunur."],
+        ["Rüyada boş zarf görmek", "Boş zarf, beklentini biraz gerçekçi tutman gerektiğini söyleyen hafif bir işarettir."],
+        ["Rüyada zarfı açmak", "Zarfı açmak, merak ettiğin bir konuda netlik kazanacağın anlamına gelir."]
+      ],
+      "good": "İyiye yorulur. Sürpriz, davet ve sonuç alma anlamına gelir.",
+      "match": ["zarf", "zarfı", "zarflar", "davetiye"]
+    },
+    "en": {
+      "name": "Envelope",
+      "title": "Dreaming of an envelope",
+      "short": "An envelope in a dream points to a result you are waiting for, a surprise or an opportunity not yet opened.",
+      "meaning": [
+        "An envelope is news you can't read yet. Older dream books read receiving a sealed envelope as a surprise, an invitation or a payment on its way. An envelope full of money, the classic Turkish wedding gift, is read as a present arriving with a happy occasion.",
+        "If you are waiting on exam results, an application or someone's decision, the envelope may be holding that wait. What came out of it and how you felt matter most. If you were pleased, part of you is expecting good news."
+      ],
+      "variants": [
+        ["A sealed envelope", "A sealed envelope is read as a surprise still hidden or a result you are waiting for."],
+        ["An envelope full of money", "An envelope of cash points to a celebration, a gift or an unexpected gain."],
+        ["An empty envelope", "An empty envelope is a gentle hint to keep your expectations realistic."],
+        ["Opening an envelope", "Opening it means you will get clarity on something you have been wondering about."]
+      ],
+      "good": "A good sign: surprises, invitations and results.",
+      "match": ["envelope", "envelopes", "invitation", "sealed envelope"]
+    }
+  },
+  {
+    "id": "book",
+    "cat": "objects",
+    "related": ["notebook", "pen", "letter", "glasses"],
+    "tr": {
+      "name": "Kitap",
+      "title": "Rüyada kitap görmek",
+      "short": "Rüyada kitap görmek bilgi, yeni bir şey öğrenmek ve hayatında açılacak yeni bir sayfa olarak yorumlanır.",
+      "meaning": [
+        "Kitap, eski tabirlerde bilgi, akıl ve güzel bir değişimin sembolüdür. Rüyada kitap okumak doğru bir karar vermek, birinden kitap almak ise iyi bir öğüt ya da yol gösterici bir dost diye yorumlanır. Kalın ve eski bir kitap, tecrübeli birinden göreceğin destek olarak okunur.",
+        "Hayatında bir bölümü kapatıp yenisine başlıyorsan kitap bu geçişi anlatıyor olabilir. Yarım bıraktığın bir kitap görmek, bitirmek istediğin bir işi hatırlatır. Kitabı rahatça okuduysan, kafanın net olduğu bir döneme giriyorsun demektir."
+      ],
+      "variants": [
+        ["Rüyada kitap okumak", "Kitap okumak, bir konuda netlik kazanmak ve doğru kararı vermek olarak yorumlanır."],
+        ["Rüyada kitap hediye almak", "Kitap hediye almak, sana yol gösterecek birinin ya da güzel bir öğüdün geleceği diye okunur."],
+        ["Rüyada kitap yırtmak", "Kitap yırtmak, eski bir düşünce biçimini bırakmak istediğini anlatır."],
+        ["Rüyada kütüphanede olmak", "Kitaplarla dolu bir yer, öğrenmeye ve kendini geliştirmeye açık olduğun bir döneme işaret eder."],
+        ["Rüyada kitap yazmak", "Kitap yazmak, kendi hikâyeni kendin yönetme isteği ve yaratıcı bir dönem olarak yorumlanır."]
+      ],
+      "good": "Çok iyiye yorulur. Bilgi, akıl ve yeni bir sayfa anlamına gelir.",
+      "match": ["kitap", "kitaplar", "kitabı", "roman", "kütüphane"]
+    },
+    "en": {
+      "name": "Book",
+      "title": "Dreaming of a book",
+      "short": "A book in a dream points to knowledge, learning something new and a fresh page opening in your life.",
+      "meaning": [
+        "In older dream books a book stands for wisdom, good sense and a change for the better. Reading a book is read as making a sound decision, and being given one as good advice or a friend who shows you the way. A thick old book suggests support from someone experienced.",
+        "If you are closing one chapter and starting another, the book may be about that switch. A half-read book reminds you of something you want to finish. If you read easily in the dream, your head is entering a clear stretch."
+      ],
+      "variants": [
+        ["Reading a book", "Reading suggests getting clarity and making the right call."],
+        ["Being given a book", "Receiving a book points to a guide in your life or a piece of good advice."],
+        ["Tearing a book", "Ripping a book shows a wish to let go of an old way of thinking."],
+        ["Being in a library", "A room full of books points to a time when you are open to learning and growing."],
+        ["Writing a book", "Writing a book suggests wanting to steer your own story and a creative season."]
+      ],
+      "good": "A very good sign: knowledge, wisdom and a new page.",
+      "match": ["book", "books", "novel", "library", "reading"]
+    }
+  },
+  {
+    "id": "notebook",
+    "cat": "objects",
+    "related": ["book", "pen", "letter", "computer"],
+    "tr": {
+      "name": "Defter",
+      "title": "Rüyada defter görmek",
+      "short": "Rüyada defter görmek planlar yapmak, düşüncelerini düzenlemek ve kendine yeni bir başlangıç vermek olarak yorumlanır.",
+      "meaning": [
+        "Defter, boş sayfalarıyla bir başlangıcın sembolüdür. Eski rüya kitaplarında yeni bir defter görmek işlerin düzene gireceği, bir defterin dolu olması da emeğinin birikip sonuç vereceği diye yorumlanır. Okul defteri görmek, öğrenmeye açık ve hevesli bir dönem olarak okunur.",
+        "Kafanda çok şey varsa rüya, onları bir yere yazma ihtiyacını anlatıyor olabilir. Boş sayfalar heyecan verebilir ya da biraz ürkütebilir. Rüyada ne yazdığın, şu sıralar en çok neyi düzene sokmak istediğini gösterir."
+      ],
+      "variants": [
+        ["Rüyada boş defter görmek", "Boş defter, yeni bir başlangıç ve önündeki fırsatlar olarak yorumlanır."],
+        ["Rüyada deftere yazı yazmak", "Deftere yazmak, planlarını netleştireceğin ve kararlarını sağlamlaştıracağın bir dönem diye okunur."],
+        ["Rüyada defterini kaybetmek", "Defterini kaybetmek, bir planın aklından çıkacağı kaygısını anlatır. Not almak işine yarar."],
+        ["Rüyada günlük tutmak", "Günlük tutmak, kendini dinlemeye ve duygularını anlamaya ihtiyaç duyduğunu gösterir."]
+      ],
+      "good": "İyiye yorulur. Düzen, plan ve yeni başlangıç anlamına gelir.",
+      "match": ["defter", "defterim", "defteri", "günlük", "ajanda", "not defteri"]
+    },
+    "en": {
+      "name": "Notebook",
+      "title": "Dreaming of a notebook",
+      "short": "A notebook in a dream points to making plans, sorting your thoughts and giving yourself a fresh start.",
+      "meaning": [
+        "With its blank pages, a notebook is a symbol of beginnings. A new notebook is read as things falling into order, and a full one as effort building up into results. A school exercise book suggests an eager season of learning.",
+        "If your head is crowded, the dream may be telling you to write things down. Blank pages can feel exciting or a little scary. What you were writing in the dream hints at what you most want to sort out right now."
+      ],
+      "variants": [
+        ["A blank notebook", "An empty notebook stands for a fresh start and the chances in front of you."],
+        ["Writing in a notebook", "Writing in one suggests your plans will get clearer and your decisions firmer."],
+        ["Losing your notebook", "Losing it reflects worry that a plan will slip your mind. Taking notes will help."],
+        ["Keeping a diary", "Writing a diary shows you need to listen to yourself and understand your feelings."]
+      ],
+      "good": "A good sign: order, planning and new beginnings.",
+      "match": ["notebook", "notebooks", "diary", "journal", "planner", "notepad"]
+    }
+  },
+  {
+    "id": "pen",
+    "cat": "objects",
+    "related": ["notebook", "letter", "book"],
+    "tr": {
+      "name": "Kalem",
+      "title": "Rüyada kalem görmek",
+      "short": "Rüyada kalem görmek kendini ifade etmek, bir karar almak ya da bir anlaşmaya imza atmak olarak yorumlanır.",
+      "meaning": [
+        "Kalem, eski tabirlerde söz ve karar gücünün sembolüdür. Rüyada kalem almak ya da hediye edilmek iyi bir iş teklifi, okulda ya da işte başarı diye yorumlanır. Kalemle bir şey imzalamak da yakında verilecek resmi bir karar ya da sağlam bir anlaşma olarak okunur.",
+        "Söylemek istediğin bir şey varsa kalem, bunu kendi kelimelerinle söyleme zamanının geldiğini anlatabilir. Kalemin yazmaması ise sözünün dinlenmeyeceği korkusunu gösterir. Biraz cesaretle anlatırsan sandığından iyi karşılanabilir."
+      ],
+      "variants": [
+        ["Rüyada kalem hediye almak", "Kalem hediye almak, yeteneğinin fark edileceği ve sana güvenileceği diye yorumlanır."],
+        ["Rüyada kalemin yazmaması", "Kalemin yazmaması, derdini anlatmakta zorlandığın bir durumu anlatır."],
+        ["Rüyada kalemle imza atmak", "İmza atmak, bir karar vermek ya da bir anlaşmayı tamamlamak olarak okunur."],
+        ["Rüyada kırık kalem görmek", "Kırık kalem, bir planı değiştirmen ya da başka bir yoldan ilerlemen gerektiğini söyler."]
+      ],
+      "good": "İyiye yorulur. İfade gücü, başarı ve karar anlamına gelir.",
+      "match": ["kalem", "kalemi", "kalemler", "dolma kalem", "tükenmez kalem", "kurşun kalem"]
+    },
+    "en": {
+      "name": "Pen",
+      "title": "Dreaming of a pen",
+      "short": "A pen in a dream points to expressing yourself, making a decision or signing an agreement.",
+      "meaning": [
+        "In older dream books a pen stands for the power of your words and decisions. Being given a pen is read as a good job offer or success at school or work. Signing something suggests an official decision or a solid agreement coming soon.",
+        "If there is something you want to say, the pen may be telling you it is time to say it in your own words. A pen that won't write shows a fear of not being heard. Said with a little courage, it may land better than you expect."
+      ],
+      "variants": [
+        ["Being given a pen", "Receiving a pen suggests your talent will be noticed and trusted."],
+        ["A pen that won't write", "A dry pen reflects struggling to get your point across."],
+        ["Signing with a pen", "Signing something is read as making a decision or closing a deal."],
+        ["A broken pen", "A broken pen suggests changing a plan or trying another route."]
+      ],
+      "good": "A good sign: expression, success and decisions.",
+      "match": ["pen", "pens", "pencil", "fountain pen", "signing"]
+    }
+  },
+  {
+    "id": "mirror",
+    "cat": "objects",
+    "related": ["broken-mirror", "photograph", "makeup-bag", "glasses"],
+    "tr": {
+      "name": "Ayna",
+      "title": "Rüyada ayna görmek",
+      "short": "Rüyada ayna görmek kendine bakmak, kendini olduğun gibi görmek ve öz güvenin olarak yorumlanır.",
+      "meaning": [
+        "Ayna, rüyada insanın kendisiyle baş başa kaldığı yerdir. Eski tabirlerde temiz ve parlak bir aynada kendini güzel görmek sevinç, takdir ve aile içinde huzur diye yorumlanır. Aynaya bakan bekâr bir kız için bu rüya, hayatında yeni ve güzel bir dönem olarak okunur.",
+        "Aynada gördüğün yüz, şu sıralar kendine nasıl baktığını anlatır. Gülümsüyorsan kendinle barışıksın. Kendini farklı ya da yabancı gördüysen bir değişimin içindesin ve bu değişim seni olgunlaştırıyor olabilir."
+      ],
+      "variants": [
+        ["Rüyada aynada kendini güzel görmek", "Aynada kendini güzel görmek, öz güvenin yükseldiği ve beğenileceğin bir dönem olarak yorumlanır."],
+        ["Rüyada aynada başkasını görmek", "Aynada başka birini görmek, o kişiyle aranda benzerlik olduğunu ya da onun yerine kendini koyduğunu anlatır."],
+        ["Rüyada aynada kendini yaşlı görmek", "Kendini yaşlı görmek, olgunlaşma ve sorumluluk alma isteği olarak okunur."],
+        ["Rüyada buğulu ayna görmek", "Buğulu ayna, bir konuda kafanın biraz karışık olduğunu ama netliğin yakında geleceğini söyler."],
+        ["Rüyada ayna hediye almak", "Ayna hediye almak, birinin seni olduğun gibi sevdiği şeklinde yorumlanır."]
+      ],
+      "good": "Genelde iyiye yorulur. Kendini tanımak ve öz güven anlamına gelir.",
+      "match": ["ayna", "aynada", "aynaya", "aynayı", "boy aynası"]
+    },
+    "en": {
+      "name": "Mirror",
+      "title": "Dreaming of a mirror",
+      "short": "A mirror in a dream is about looking at yourself honestly, seeing who you are and your self-confidence.",
+      "meaning": [
+        "A mirror is where you meet yourself in a dream. Older readings say seeing yourself looking lovely in a clean, bright mirror means joy, appreciation and peace at home. For a single young woman it is read as a new and happy chapter.",
+        "The face in the mirror shows how you are seeing yourself these days. Smiling back means you are at ease with who you are. Looking different or unfamiliar suggests you are in the middle of a change that may be helping you grow."
+      ],
+      "variants": [
+        ["Seeing yourself beautiful in a mirror", "Looking lovely in the mirror points to rising confidence and being admired."],
+        ["Seeing someone else in the mirror", "Another face in the mirror suggests you share something with that person or are putting yourself in their shoes."],
+        ["Seeing yourself older in a mirror", "Looking older reflects a wish to mature and take on responsibility."],
+        ["A fogged-up mirror", "A steamy mirror shows a bit of confusion that will clear soon."],
+        ["Being given a mirror", "Receiving a mirror is read as someone loving you just as you are."]
+      ],
+      "good": "Mostly a good sign: self-knowledge and confidence.",
+      "match": ["mirror", "mirrors", "reflection", "looking glass"]
+    }
+  },
+  {
+    "id": "broken-mirror",
+    "cat": "objects",
+    "related": ["mirror", "breaking-glass", "evil-eye-bead", "broken-phone-screen"],
+    "tr": {
+      "name": "Kırık ayna",
+      "title": "Rüyada ayna kırılması",
+      "short": "Rüyada ayna kırılması çoğu zaman nazarın dağılması ve eski bir alışkanlıktan kurtulmak olarak yorumlanır.",
+      "meaning": [
+        "Ayna kırılması halk arasında uğursuz sayılsa da rüya tabirleri bunu çoğunlukla iyiye yorar. Bizde kırılan cam ve ayna, üstündeki nazarı alıp götürür diye düşünülür. Bu yüzden rüyada aynanın kırılması bir sıkıntının, kıskançlığın ya da ağır bir havanın dağılması olarak okunur.",
+        "Kırık ayna aynı zamanda kendine dair eski bir görüntünün değişmesini de anlatır. Belki artık eskisi gibi düşünmüyorsun, belki kendinde yeni bir yön keşfettin. Bu tür değişimler başta tuhaf hissettirse de genelde iyi sonuçlanır."
+      ],
+      "variants": [
+        ["Rüyada aynayı kendin kırmak", "Aynayı kendin kırmak, sana uymayan bir rolü ya da beklentiyi bırakma kararı olarak yorumlanır."],
+        ["Rüyada kırık aynada kendini görmek", "Kırık aynada kendini görmek, kendine fazla sert davrandığın bir dönemi anlatır. Biraz şefkat iyi gelir."],
+        ["Rüyada aynanın kendiliğinden çatlaması", "Aynanın kendi kendine çatlaması, nazarın ya da üstüne sinmiş bir yorgunluğun gitmesi diye okunur."],
+        ["Rüyada kırık ayna parçalarını toplamak", "Parçaları toplamak, bir kırgınlığı onarma isteği ve sabırla toparlanma olarak yorumlanır."]
+      ],
+      "good": "Rüya tabirlerinde çoğunlukla iyiye yorulur. Nazarın dağılması ve değişim anlamına gelir, korkulacak bir şey değildir.",
+      "match": ["kırık ayna", "ayna kırıldı", "aynayı kırdım", "ayna kırılması", "çatlak ayna"]
+    },
+    "en": {
+      "name": "Broken mirror",
+      "title": "Dreaming of a broken mirror",
+      "short": "A broken mirror in a dream is often read as envy and bad luck breaking up and leaving, and as letting go of an old habit.",
+      "meaning": [
+        "Breaking a mirror is a famous superstition, but Turkish dream readings mostly turn it around. In Turkey, breaking glass is believed to take the evil eye (nazar, the harm of envious looks) away with it. So a mirror shattering in a dream is read as worry, jealousy or a heavy mood breaking apart.",
+        "A broken mirror can also mean an old image of yourself is changing. Maybe you no longer think the way you used to, or you have found a new side of yourself. That kind of change feels odd at first and usually turns out well."
+      ],
+      "variants": [
+        ["Breaking a mirror yourself", "Breaking it yourself is read as deciding to drop a role or expectation that doesn't fit you."],
+        ["Seeing yourself in a broken mirror", "Seeing yourself in cracked glass suggests you have been too hard on yourself lately. Some kindness will help."],
+        ["A mirror cracking on its own", "A mirror cracking by itself is read as envy or built-up tiredness lifting."],
+        ["Picking up mirror pieces", "Gathering the pieces points to a wish to mend a hurt and patient recovery."]
+      ],
+      "good": "Mostly read as a good sign: bad energy leaving and change coming. Nothing to fear.",
+      "match": ["broken mirror", "mirror broke", "broke a mirror", "cracked mirror", "shattered mirror"]
+    }
+  },
+  {
+    "id": "breaking-glass",
+    "cat": "objects",
+    "related": ["broken-mirror", "tea-glass", "broken-phone-screen", "evil-eye-bead"],
+    "tr": {
+      "name": "Cam kırılması",
+      "title": "Rüyada cam kırılması",
+      "short": "Rüyada cam ya da bardak kırılması nazarın gitmesi, içini sıkan bir gerginliğin dağılması olarak yorumlanır.",
+      "meaning": [
+        "Evde bir bardak kırıldığında büyüklerimiz hep \"nazar gitti\" der. Rüya tabirleri de cam kırılmasını çoğunlukla bu şekilde okur. Kırılan bardak, pencere ya da tabak; üstündeki ağırlığın, kıskançlığın ya da dile gelmemiş bir gerginliğin dağılması diye yorumlanır.",
+        "Rüyada kırılma sesini duyup rahatladıysan, bir süredir taşıdığın bir yükü bırakmaya hazırsın demektir. Korktuysan da kırılgan hissettiğin bir döneme işaret edebilir. Kendine biraz özen göstermek ve sana iyi gelen insanlarla vakit geçirmek iyi gelir."
+      ],
+      "variants": [
+        ["Rüyada bardak kırılması", "Bardak kırılması, evdeki nazarın gitmesi ve küçük bir sıkıntının geçmesi olarak yorumlanır."],
+        ["Rüyada pencere camının kırılması", "Pencere camının kırılması, kapalı kaldığın bir durumdan çıkıp yeni bir bakış kazanmak diye okunur."],
+        ["Rüyada cam kırığına basmak", "Cam kırığına basmak, eski bir kırgınlığın hâlâ biraz canını acıttığını gösterir. Zamanla geçecek bir sızıdır."],
+        ["Rüyada cam kırıklarını süpürmek", "Kırıkları süpürmek, bir sorunun ardından ortalığı toparlayacağın ve rahatlayacağın anlamına gelir."]
+      ],
+      "good": "Halk arasında ve rüya tabirlerinde çoğunlukla iyiye yorulur. Nazarın ve gerginliğin gitmesi demektir.",
+      "match": ["cam kırıldı", "kırık cam", "bardak kırıldı", "cam kırılması", "camı kırdım", "tabak kırıldı", "cam kırığı"]
+    },
+    "en": {
+      "name": "Breaking glass",
+      "title": "Dreaming of breaking glass",
+      "short": "Glass or a cup breaking in a dream is read as the evil eye leaving and a tension that has been weighing on you breaking up.",
+      "meaning": [
+        "When a glass breaks in a Turkish home, the older women usually say the evil eye has gone, meaning envy or bad luck has broken along with it. Dream readings follow the same idea. A broken glass, window or plate is read as weight, jealousy or unspoken tension falling away.",
+        "If you felt relief at the sound of breaking, you may be ready to set down something you have carried for a while. If it scared you, you may be feeling fragile lately. Looking after yourself and spending time with people who are good for you will help."
+      ],
+      "variants": [
+        ["A drinking glass breaking", "A glass breaking is read as bad energy leaving the home and a small trouble passing."],
+        ["A window breaking", "A broken window points to getting out of a stuck situation and seeing things freshly."],
+        ["Stepping on broken glass", "Stepping on shards shows an old hurt still stings a little, the kind that fades with time."],
+        ["Sweeping up broken glass", "Sweeping up glass means you will tidy up after a problem and feel relieved."]
+      ],
+      "good": "In Turkish tradition mostly a good sign: envy and tension going away.",
+      "match": ["broken glass", "glass broke", "glass breaking", "shattered glass", "smashed glass", "broken window", "broke a glass"]
+    }
+  },
+  {
+    "id": "clock",
+    "cat": "objects",
+    "related": ["stopped-clock", "wristwatch", "phone-ringing"],
+    "tr": {
+      "name": "Saat",
+      "title": "Rüyada saat görmek",
+      "short": "Rüyada saat görmek zamanın değeri, yaklaşan bir tarih ya da bir şeyi yetiştirme telaşı olarak yorumlanır.",
+      "meaning": [
+        "Saat, rüyada zamanla kurduğun ilişkiyi gösterir. Eski tabirlerde düzgün çalışan bir duvar saati evde düzen ve huzur, saatin sesini duymak da beklediğin bir günün yaklaşması diye yorumlanır. Yeni bir saat almak, zamanı daha iyi kullanacağın bir dönem olarak okunur.",
+        "Yetiştirmen gereken bir iş, yaklaşan bir sınav ya da bir randevu varsa saat görmek çok doğaldır. Rüyada saate bakıp sakin kaldıysan işleri toparlayacak vaktin var demektir. Telaşlandıysan, biraz plan yapmak içini rahatlatabilir."
+      ],
+      "variants": [
+        ["Rüyada duvar saati görmek", "Duvar saati, ev içinde düzen ve aileyle geçirilecek güzel vakitler olarak yorumlanır."],
+        ["Rüyada saatin geri gitmesi", "Saatin geri gitmesi, geçmişte kalan bir konuyu yeniden düşündüğünü anlatır."],
+        ["Rüyada saatin hızlı ilerlemesi", "Saatin hızlı akması, işlerin sana yetişemeyeceğin kadar hızlandığı hissidir. Önceliklerini sıralamak iyi gelir."],
+        ["Rüyada belli bir saati görmek", "Belli bir saati net görmek, aklında bir tarih ya da bir buluşma olduğunu gösterir."]
+      ],
+      "good": "Genelde nötr yorumlanır. Düzgün işleyen saat düzen, telaşlı saat ise planlama ihtiyacı anlamına gelir.",
+      "match": ["saat", "saati", "duvar saati", "çalar saat", "saatler", "alarm"]
+    },
+    "en": {
+      "name": "Clock",
+      "title": "Dreaming of a clock",
+      "short": "A clock in a dream is about how you feel about time, a date coming up or rushing to get something done.",
+      "meaning": [
+        "A clock shows your relationship with time. In older readings a wall clock ticking steadily means order and peace at home, and hearing its chime means a day you're waiting for is close. Buying a new clock suggests a stretch where you use your time better.",
+        "If you have a deadline, an exam or an appointment coming up, dreaming of clocks is very natural. If you looked at the clock and stayed calm, you have enough time. If you panicked, a bit of planning will ease your mind."
+      ],
+      "variants": [
+        ["A wall clock", "A wall clock points to order at home and good time with family."],
+        ["A clock running backwards", "A clock going backwards shows you are rethinking something from the past."],
+        ["A clock running too fast", "Time racing suggests life feels faster than you can keep up with. Sorting your priorities will help."],
+        ["Seeing a specific time", "Seeing an exact time clearly shows a date or a meeting is on your mind."]
+      ],
+      "good": "Mostly neutral. A steady clock means order, a frantic one a need to plan.",
+      "match": ["clock", "clocks", "alarm clock", "wall clock", "ticking", "alarm"]
+    }
+  },
+  {
+    "id": "stopped-clock",
+    "cat": "objects",
+    "related": ["clock", "wristwatch", "old-photographs"],
+    "tr": {
+      "name": "Durmuş saat",
+      "title": "Rüyada saatin durması",
+      "short": "Rüyada saatin durması bir konuda mola vermek, bir dönemin kapanması ya da biraz nefes alma isteği olarak yorumlanır.",
+      "meaning": [
+        "Duran saat ürkütücü görünebilir ama eski tabirler onu genelde bir dönemin tamamlanması olarak okur. Saatin durması, uzun süredir koşturduğun bir işin bittiği ya da bir konunun artık eskisi kadar seni meşgul etmeyeceği diye yorumlanır. Kimi tabirlerde de beklenen bir olayın biraz ertelenmesi anlamına gelir.",
+        "Zihnin sana \"biraz dur\" diyor olabilir. Çok yoğun bir tempodaysan bu rüya, kendine nefes alacak bir boşluk bırakma isteğinin yansımasıdır. Saati yeniden kurduysan, dinlendikten sonra işlerin kaldığı yerden devam edeceği düşünülür."
+      ],
+      "variants": [
+        ["Rüyada kol saatinin durması", "Kol saatinin durması, kişisel bir planın biraz ertelenmesi ya da kendine mola vermen gerektiği olarak yorumlanır."],
+        ["Rüyada duvar saatinin durması", "Duvar saatinin durması, evde bir düzenin değişmesi ya da bir alışkanlığın sona ermesi diye okunur."],
+        ["Rüyada durmuş saati tamir etmek", "Saati tamir etmek, ertelediğin bir işe yeniden başlayacağın anlamına gelir."],
+        ["Rüyada tüm saatlerin durması", "Bütün saatlerin durması, hayatında her şeyin bir anlığına sakinleşeceği bir döneme işaret sayılır."]
+      ],
+      "good": "Korkutucu değildir. Çoğunlukla bir dönemin kapanması ve dinlenme ihtiyacı olarak okunur.",
+      "match": ["saat durmuş", "durmuş saat", "saat durdu", "saatin durması", "saat çalışmıyordu"]
+    },
+    "en": {
+      "name": "Stopped clock",
+      "title": "Dreaming of a stopped clock",
+      "short": "A stopped clock in a dream points to a pause, a chapter closing or a wish to catch your breath.",
+      "meaning": [
+        "A stopped clock can feel eerie, yet older dream books usually read it as something reaching its end. It suggests a task you have been chasing is done, or a matter won't take up as much of your mind anymore. In some readings it means an expected event is slightly delayed.",
+        "Your mind may simply be telling you to pause. If life has been hectic, this dream reflects a wish for some breathing room. If you wound the clock again, things are read as picking up where they left off once you have rested."
+      ],
+      "variants": [
+        ["A stopped wristwatch", "A stopped watch suggests a personal plan on hold or a need to take a break."],
+        ["A stopped wall clock", "A stopped wall clock is read as a routine at home changing or a habit ending."],
+        ["Fixing a stopped clock", "Repairing it means you will pick up something you postponed."],
+        ["All the clocks stopping", "Every clock stopping points to a moment when everything in your life calms down for a while."]
+      ],
+      "good": "Not a frightening sign. Mostly it means a chapter ending and a need for rest.",
+      "match": ["stopped clock", "clock stopped", "clock had stopped", "frozen clock", "broken clock"]
+    }
+  },
+  {
+    "id": "candle",
+    "cat": "objects",
+    "related": ["lamp", "gift", "clock"],
+    "tr": {
+      "name": "Mum",
+      "title": "Rüyada mum görmek",
+      "short": "Rüyada mum görmek umut, içten bir dilek ve zor bir zamanda yolunu aydınlatan bir ışık olarak yorumlanır.",
+      "meaning": [
+        "Mum, karanlıkta küçük ama sıcak bir ışıktır. Halk arasında yanan mum görmek umut, sevinç ve evde bereket diye yorumlanır. Mum yakmak bir dilek tutmak, güzel bir haberi beklemek ya da birine destek olmak olarak okunur.",
+        "Bir konuda yolunu bulmaya çalışıyorsan mum, sana o yolu gösterecek küçük işaretlerin var olduğunu söylüyor olabilir. Mumun sönmesi geçici bir yorgunluğu anlatır. Yeniden yaktıysan, hevesini ve umudunu kolayca toplayabileceğine işaret sayılır."
+      ],
+      "variants": [
+        ["Rüyada mum yakmak", "Mum yakmak, içten bir dileğin ve onu gerçekleştirmek için gösterdiğin çaba olarak yorumlanır."],
+        ["Rüyada mumun sönmesi", "Mumun sönmesi, kısa bir yorgunluk ya da moral düşüklüğü olarak okunur. Kalıcı bir şey değildir."],
+        ["Rüyada pasta mumu üflemek", "Pastadaki mumları üflemek, bir kutlama, yeni bir yaş ya da tutulan dileğin gerçekleşmesi diye yorumlanır."],
+        ["Rüyada çok sayıda mum görmek", "Sıra sıra yanan mumlar, kalabalık ve sevinçli bir buluşma olarak okunur."]
+      ],
+      "good": "İyiye yorulur. Umut, dilek ve sıcaklık anlamına gelir.",
+      "match": ["mum", "mumlar", "mumu", "mum ışığı", "mumluk"]
+    },
+    "en": {
+      "name": "Candle",
+      "title": "Dreaming of a candle",
+      "short": "A candle in a dream points to hope, a heartfelt wish and a light that helps you through a hard time.",
+      "meaning": [
+        "A candle is a small, warm light in the dark. Older readings take a lit candle as hope, happiness and plenty at home. Lighting one is read as making a wish, waiting for good news or offering support to someone.",
+        "If you are trying to find your way through something, the candle may be saying there are small signs that will guide you. A candle going out reflects a passing tiredness. If you lit it again, you can gather your hope back with ease."
+      ],
+      "variants": [
+        ["Lighting a candle", "Lighting a candle is read as a sincere wish and the effort you put into making it come true."],
+        ["A candle going out", "A candle blowing out points to a short dip in energy or mood, nothing lasting."],
+        ["Blowing out birthday candles", "Blowing out birthday candles suggests a celebration, a new year of life or a wish coming true."],
+        ["Many candles", "Rows of glowing candles point to a busy, happy gathering."]
+      ],
+      "good": "A good sign: hope, wishes and warmth.",
+      "match": ["candle", "candles", "candlelight", "candlestick"]
+    }
+  },
+  {
+    "id": "lamp",
+    "cat": "objects",
+    "related": ["candle", "mirror", "glasses"],
+    "tr": {
+      "name": "Lamba",
+      "title": "Rüyada lamba görmek",
+      "short": "Rüyada lamba görmek bir konuyu netleştirmek, iyi bir fikir ve evde huzur olarak yorumlanır.",
+      "meaning": [
+        "Lamba, rüyada karanlıkta kalan bir şeyi görünür kılar. Eski tabirlerde yanan bir lamba aydınlık bir dönem, evde huzur ve bilgiyle gelen kolaylık diye yorumlanır. Gaz lambası gibi eski bir lamba, büyüklerden gelen akıl ve aile geleneği olarak okunur.",
+        "Kafanda bir konuyu netleştirmeye çalışıyorsan lamba, cevaba yaklaştığını anlatabilir. Lambayı sen yaktıysan çözümü bulan sen olacaksın. Lambanın yanmaması ya da titremesi ise biraz yorgun olduğunu ve dinlenmen gerektiğini söyler."
+      ],
+      "variants": [
+        ["Rüyada lamba yakmak", "Lamba yakmak, bir konuda doğru fikri bulacağın ve başkalarına da yol göstereceğin olarak yorumlanır."],
+        ["Rüyada lambanın sönmesi", "Lambanın sönmesi, kısa bir belirsizlik ya da enerjinin düşmesi olarak okunur."],
+        ["Rüyada gaz lambası görmek", "Gaz lambası, büyüklerin öğütlerini ya da eski günlerin sıcaklığını hatırlamak diye yorumlanır."],
+        ["Rüyada ampulün patlaması", "Ampulün patlaması, ani bir değişiklik ya da yeni bir fikrin doğması olarak okunur."]
+      ],
+      "good": "İyiye yorulur. Aydınlık, fikir ve huzur anlamına gelir.",
+      "match": ["lamba", "ampul", "gaz lambası", "abajur", "lambayı"]
+    },
+    "en": {
+      "name": "Lamp",
+      "title": "Dreaming of a lamp",
+      "short": "A lamp in a dream points to clarity, a good idea and peace at home.",
+      "meaning": [
+        "A lamp makes visible what was in the dark. Older dream books read a lit lamp as a bright stretch, a calm home and things getting easier through understanding. An old oil lamp suggests wisdom from elders and family tradition.",
+        "If you are trying to make sense of something, the lamp may say you are close to the answer. If you switched it on yourself, you will be the one who finds the solution. A flickering or dead lamp says you are a bit tired and need rest."
+      ],
+      "variants": [
+        ["Turning on a lamp", "Switching on a lamp means you will hit on the right idea and help others see too."],
+        ["A lamp going out", "A lamp going dark points to a short spell of uncertainty or low energy."],
+        ["An old oil lamp", "An oil lamp is read as remembering the advice of elders or the warmth of older days."],
+        ["A light bulb bursting", "A bulb popping suggests a sudden change or a new idea being born."]
+      ],
+      "good": "A good sign: light, ideas and peace.",
+      "match": ["lamp", "lamps", "light bulb", "lantern", "bulb"]
+    }
+  }
+]

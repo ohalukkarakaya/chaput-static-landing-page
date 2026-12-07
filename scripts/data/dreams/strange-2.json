@@ -1,0 +1,782 @@
+[
+  {
+    "id": "two-heads",
+    "cat": "strange",
+    "related": ["being-a-giant", "body-swap", "doppelganger"],
+    "tr": {
+      "name": "İki kafalı olmak",
+      "title": "Rüyada iki kafalı olmak",
+      "short": "Rüyada iki kafalı olmak, iki seçenek arasında kaldığını ve aklının aynı anda iki farklı yöne çalıştığını anlatır.",
+      "meaning": [
+        "Kendini iki kafalı görmek komik ve biraz ürkütücü bir rüya. Yorumlarda kafa akıl ve karar demektir, iki kafa ise ikiye bölünmüş bir düşünceyi anlatır. İki kafanın uyum içinde konuşması, birbirine zıt görünen iki fikri birleştireceğin ve akıllıca bir orta yol bulacağın şeklinde yorumlanır.",
+        "Şu sıralar bir şeyi hem istiyor hem istemiyorsan bu rüya çok tanıdık gelir. Kafalardan biri mantıkla, öteki gönülle konuşuyor olabilir. İkisini de dinlemek sorun değil. Kararı acele etmeden, iki tarafın da rahat edeceği bir zamana bırakmak iyi gelir."
+      ],
+      "variants": [
+        ["Rüyada iki kafanın tartışması", "Kendi içinde bir kararsızlık yaşadığını gösterir. Bir arkadaşın fikri dengeyi bulmana yardım eder."],
+        ["Rüyada başkasını iki kafalı görmek", "O kişinin bir konuda kararsız kaldığını sezdiğini anlatır."],
+        ["Rüyada iki kafayla aynı anda konuşmak", "Birden fazla işi aynı anda yürüttüğünü ve bunu iyi becerdiğini gösterir."],
+        ["Rüyada ikinci kafanın kaybolması", "Uzun süredir düşündüğün bir konuda nihayet karar vereceğine yorulur."]
+      ],
+      "good": "Kötüye yorulmaz. Kararsızlığı anlatır ama çoğu zaman akıllıca bir çözümle biter.",
+      "match": ["iki kafalı", "iki kafam", "iki başlı", "iki kafa"]
+    },
+    "en": {
+      "name": "Two heads",
+      "title": "Dreaming of having two heads",
+      "short": "Having two heads in a dream means you're torn between two options and your mind is pulling in two directions at once.",
+      "meaning": [
+        "Seeing yourself with two heads is funny and a little creepy. In dream readings the head stands for thinking and deciding, so two heads point to a mind split down the middle. If the two heads got along and chatted happily, it's read as finding a clever middle path between two ideas that seemed opposed.",
+        "If you want something and don't want it at the same time, this dream will feel familiar. One head may be talking sense while the other talks feelings. Listening to both is fine. Give the decision a little time, until a choice comes up that both heads can live with."
+      ],
+      "variants": [
+        ["The two heads arguing", "You're having an inner tug of war. A friend's view will help you find balance."],
+        ["Someone else with two heads", "You sense that person is stuck between two choices."],
+        ["Talking with both heads at once", "You're juggling several things and handling them well."],
+        ["The second head disappearing", "You'll finally make up your mind about something you've been chewing on."]
+      ],
+      "good": "Not a bad sign. It's about indecision that usually ends in a smart choice.",
+      "match": ["two heads", "two-headed", "second head", "extra head"]
+    }
+  },
+  {
+    "id": "being-a-giant",
+    "cat": "strange",
+    "related": ["being-tiny", "superpowers", "two-heads"],
+    "tr": {
+      "name": "Dev olmak",
+      "title": "Rüyada dev olmak",
+      "short": "Rüyada kendini dev olarak görmek, özgüveninin arttığına ve bir konuda sözünün daha çok dinleneceğine yorulur.",
+      "meaning": [
+        "Bir anda büyüyüp evlerin, ağaçların üstünden bakmak, yorumlarda güç ve itibarla ilişkilendirilir. Çevrende sesinin daha çok duyulacağı, bir işte öne çıkacağın şeklinde yorumlanır. Dev haliyle etrafa zarar vermeden dolaşmak, gücünü dikkatli kullanabildiğini gösterir ve ayrıca iyi sayılır.",
+        "Bazen bu rüya tam tersine, bir yere sığamadığını hissettiğin dönemlerde görülür. Ev, iş ya da eski bir arkadaş grubu sana dar gelmeye başladıysa zihnin bunu dev olarak çizebilir. Bu büyümenin doğal bir parçası. Biraz daha geniş bir alan aramak sana iyi gelir."
+      ],
+      "variants": [
+        ["Rüyada dev olup her şeyi küçük görmek", "Eskiden büyüttüğün sorunların artık gözüne küçük göründüğünü anlatır."],
+        ["Rüyada dev olup eve sığamamak", "Mevcut düzeninin sana dar geldiğini ve bir değişiklik istediğini gösterir."],
+        ["Rüyada devken birine yardım etmek", "Gücünü ve imkanlarını başkaları için kullanacağına, bundan da memnun kalacağına yorulur."],
+        ["Rüyada yavaş yavaş devleşmek", "Kendine güveninin adım adım arttığını gösterir."]
+      ],
+      "good": "İyiye yorulur. Güç, özgüven ve sözünün dinlenmesi anlamına gelir.",
+      "match": ["dev oldum", "devleştim", "dev gibi büyüdüm", "kocaman oldum", "dev olmak"]
+    },
+    "en": {
+      "name": "Being a giant",
+      "title": "Dreaming of being a giant",
+      "short": "Being a giant in a dream suggests your confidence is growing and people will listen to you more.",
+      "meaning": [
+        "Suddenly towering over houses and trees is linked in dream readings with strength and standing. It's read as your voice carrying further and you stepping forward at work or among friends. Walking around as a giant without crushing anything shows you handle your power with care, which counts as an extra good sign.",
+        "Sometimes the dream shows up for the opposite reason, when you feel you no longer fit somewhere. If your home, job or old friend group has started to feel too small, your mind may draw you as a giant. That's a normal part of growing. Looking for a bit more room will do you good."
+      ],
+      "variants": [
+        ["Everything looking tiny below you", "Problems you used to blow up now look small to you."],
+        ["Not fitting in your house", "Your current set-up feels too tight and you want a change."],
+        ["Helping someone as a giant", "You'll use your strength or resources for others and feel good about it."],
+        ["Slowly growing into a giant", "Your confidence is building step by step."]
+      ],
+      "good": "A good sign. It's about strength, confidence and being heard.",
+      "match": ["giant", "became a giant", "i was huge", "grew huge", "growing bigger"]
+    }
+  },
+  {
+    "id": "being-tiny",
+    "cat": "strange",
+    "related": ["being-a-giant", "doll-coming-alive", "secret-room"],
+    "tr": {
+      "name": "Küçülmek",
+      "title": "Rüyada küçülmek",
+      "short": "Rüyada küçülmek, kendini bir ortamda geri planda hissettiğini ama dikkatli bakınca ayrıntıları herkesten iyi gördüğünü anlatır.",
+      "meaning": [
+        "Bir anda karınca boyuna inmek, yorumlarda iki şekilde okunur. Bir yandan kendini önemsiz hissettiğin bir döneme, öte yandan büyük resmin içindeki ayrıntıları fark etme yeteneğine işaret eder. Küçükken bir maceraya atılmak ya da gizli yerleri keşfetmek, yakında ilginç bir şey öğreneceğin şeklinde yorumlanır.",
+        "Kalabalık bir toplantıda, ailede ya da yeni bir işte sesinin duyulmadığını hissediyorsan rüya o hissi yansıtabilir. Küçük olmanın da avantajları var: kimse fark etmeden çok şey görürsün. Gördüğün o ayrıntılardan birini doğru zamanda paylaşmak seni hızla öne çıkarır."
+      ],
+      "variants": [
+        ["Rüyada küçülüp her şeyin dev görünmesi", "Önündeki işlerin gözünü korkuttuğunu gösterir. Onları parçalara ayırınca küçülürler."],
+        ["Rüyada küçülüp cebe sığmak", "Biri tarafından korunmak, kollanmak isteğine yorulur."],
+        ["Rüyada küçülünce kaybolmak", "Bir ortamda görünmez kaldığın kaygısını anlatır. Küçük bir adımla kendini gösterebilirsin."],
+        ["Rüyada küçülüp tekrar büyümek", "Geçici bir güvensizliği atlatıp eski özgüvenine döneceğine yorulur."]
+      ],
+      "good": "Kötü sayılmaz. Geri planda kalma hissini anlatır ama dikkatli gözü ve ayrıntıyı da öne çıkarır.",
+      "match": ["küçüldüm", "küçülmek", "minicik oldum", "karınca kadar", "ufacık oldum"]
+    },
+    "en": {
+      "name": "Being tiny",
+      "title": "Dreaming of shrinking",
+      "short": "Shrinking in a dream reflects feeling overlooked somewhere, while also showing you notice details others miss.",
+      "meaning": [
+        "Suddenly being the size of an ant gets two readings. On one side it points to a phase where you feel unimportant, and on the other to a knack for spotting small things inside the big picture. Going on an adventure while tiny, exploring hidden corners, is read as learning something interesting soon.",
+        "If your voice gets lost in meetings, at family dinners or at a new job, the dream may be mirroring that. Being small has perks too: you see a lot while no one is watching. Sharing one of those sharp observations at the right moment will bring you forward quickly."
+      ],
+      "variants": [
+        ["Everything looking enormous", "Your to-do list is intimidating you. Break it into pieces and it shrinks."],
+        ["Fitting in someone's pocket", "A wish to be looked after and protected."],
+        ["Getting lost while tiny", "Worry about being invisible somewhere. One small step will get you noticed."],
+        ["Shrinking and growing back", "You'll get over a passing wobble in confidence and return to yourself."]
+      ],
+      "good": "Not a bad sign. It names feeling small but also highlights your eye for detail.",
+      "match": ["shrinking", "shrank", "tiny", "i was tiny", "very small"]
+    }
+  },
+  {
+    "id": "clown",
+    "cat": "strange",
+    "related": ["scary-clown", "circus", "puppet"],
+    "tr": {
+      "name": "Palyaço",
+      "title": "Rüyada palyaço görmek",
+      "short": "Rüyada palyaço görmek, hayatına neşe ve kahkaha gireceğine ya da bir konuya daha hafif bakman gerektiğine yorulur.",
+      "meaning": [
+        "Palyaço, rüyalarda eğlencenin ve oyunun sembolüdür. Gülümseyen bir palyaço görmek, yakında güleceğin bir buluşmaya, neşeli bir davete ya da keyifli bir sürprize yorulur. Palyaçonun numaralarına gülmek, sıkıntılı bir dönemin hafifleyeceğine işaret sayılır.",
+        "Palyaçonun bir de makyajın ardındaki yüzü vardır. Son zamanlarda herkese iyiymiş gibi görünüp içten içe yorulduysan rüya bunu da anlatıyor olabilir. Gülmek iyi gelir ama arada bir 'biraz yorgunum' demek de serbest. Seni anlayan biriyle bunu paylaşmak hafifletir."
+      ],
+      "variants": [
+        ["Rüyada palyaço olmak", "Çevrendekileri neşelendirme isteğine ve sevilen biri olduğuna yorulur. Kendini de eğlendirmeyi ihmal etme."],
+        ["Rüyada ağlayan palyaço görmek", "Gülen yüzlerin ardındaki yorgunluğu fark ettiğini gösterir. Birine destek olacağın bir döneme işaret eder."],
+        ["Rüyada palyaçoyla eğlenmek", "Kafanı dağıtacağın keyifli günlere yorulur."],
+        ["Rüyada çocuk partisinde palyaço görmek", "Ailede ya da yakın çevrede sevinçli bir kutlama olacağına işaret sayılır."]
+      ],
+      "good": "Genelde iyiye yorulur. Neşe, kahkaha ve hafiflik anlamına gelir.",
+      "match": ["palyaço", "palyaçolar", "soytarı", "komik makyaj"]
+    },
+    "en": {
+      "name": "Clown",
+      "title": "Dreaming of a clown",
+      "short": "A clown in a dream points to fun and laughter coming your way, or a hint to take something a bit less seriously.",
+      "meaning": [
+        "In dreams a clown stands for play and fun. A smiling clown is read as a get-together that makes you laugh, a cheerful invitation or a pleasant surprise. Laughing at a clown's tricks is taken as a sign that a heavy stretch is about to lift.",
+        "A clown also has a face under the make-up. If lately you've been acting fine for everyone while running on empty inside, the dream may be pointing at that too. Laughing helps, and so does admitting you're a bit tired. Saying so to someone who gets you will lighten the load."
+      ],
+      "variants": [
+        ["Being a clown", "You like cheering people up and you're well loved for it. Make sure you get some of that fun too."],
+        ["A crying clown", "You notice the tiredness behind smiling faces. Someone may lean on you soon."],
+        ["Having fun with a clown", "Light-hearted days are coming that will take your mind off things."],
+        ["A clown at a children's party", "A happy celebration in the family or among friends."]
+      ],
+      "good": "Mostly positive. It's about laughter and lightness.",
+      "match": ["clown", "clowns", "jester", "clown makeup"]
+    }
+  },
+  {
+    "id": "scary-clown",
+    "cat": "strange",
+    "related": ["clown", "circus", "haunted-house", "doll-coming-alive"],
+    "tr": {
+      "name": "Korkunç palyaço",
+      "title": "Rüyada korkunç palyaço görmek",
+      "short": "Rüyada korkunç palyaço görmek, gülen yüzün ardındaki niyetlerden emin olamadığın bir durumu ya da kişiyi anlatır.",
+      "meaning": [
+        "Korku filmleri sayesinde ürkütücü palyaço çok tanıdık bir rüya figürü oldu. Yorumlarda bu palyaço, dışarıdan şakacı ama içi tam okunamayan biri ya da bir durum olarak okunur. Palyaçodan kaçmayı başarmak ya da maskesini düşürmek, şüphelendiğin bir konunun netleşeceği ve rahatlayacağın şeklinde yorumlanır.",
+        "Çevrende tatlı dilli ama seni biraz huzursuz eden biri varsa rüya bu hissi büyütmüş olabilir. Bu her zaman o kişinin kötü olduğu anlamına gelmez, belki sadece onu henüz tanımıyorsun. Sezgini ciddiye al ama acele hüküm verme, zaman çoğu şeyi açığa çıkarır."
+      ],
+      "variants": [
+        ["Rüyada korkunç palyaçonun seni kovalaması", "Ertelediğin bir konunun peşini bırakmadığını gösterir. Onunla yüzleşince korku azalır."],
+        ["Rüyada palyaçonun maskesini çıkarması", "Bir kişinin gerçek niyetini öğreneceğine yorulur. Çoğu zaman sandığından masum çıkar."],
+        ["Rüyada evde korkunç palyaço görmek", "Ev içinde konuşulmayan bir gerginliği sezdiğini anlatır. Açık bir sohbet havayı temizler."],
+        ["Rüyada korkunç palyaçoya gülmek", "Korktuğun bir şeyin gücünü yitireceğine ve onu küçümseyebileceğine işaret sayılır."]
+      ],
+      "good": "Ürkütücü ama kötüye yorulmaz. Şüphelerin netleşmesi ve rahatlama olarak okunur.",
+      "match": ["korkunç palyaço", "katil palyaço", "kötü palyaço", "korkutucu palyaço", "palyaço kovaladı"]
+    },
+    "en": {
+      "name": "Scary clown",
+      "title": "Dreaming of a scary clown",
+      "short": "A scary clown in a dream shows you're unsure about what's really behind someone's smile, or behind a situation that looks harmless.",
+      "meaning": [
+        "Thanks to horror films, the creepy clown has become a regular in dreams. Readers take it as someone or something that seems jokey on the outside but hard to read underneath. Escaping the clown or pulling off its mask is read as a suspicion getting cleared up and you feeling relief.",
+        "If there's someone around you who is all charm but leaves you a little uneasy, the dream may have turned that feeling up. That doesn't mean they're bad. Maybe you just don't know them well yet. Take your instinct seriously without rushing to judge. Time tends to show who people are."
+      ],
+      "variants": [
+        ["A scary clown chasing you", "Something you've been avoiding won't leave you alone. Facing it shrinks the fear."],
+        ["The clown taking off its mask", "You'll learn what someone really intends, often more innocent than you feared."],
+        ["A scary clown in your house", "You sense unspoken tension at home. An honest chat will clear the air."],
+        ["Laughing at the scary clown", "Something that scared you is losing its power over you."]
+      ],
+      "good": "Creepy but not a bad sign. It's about doubts being cleared and feeling relieved.",
+      "match": ["scary clown", "creepy clown", "evil clown", "killer clown", "clown chasing"]
+    }
+  },
+  {
+    "id": "circus",
+    "cat": "strange",
+    "related": ["clown", "scary-clown", "puppet"],
+    "tr": {
+      "name": "Sirk",
+      "title": "Rüyada sirk görmek",
+      "short": "Rüyada sirk görmek, hareketli ve renkli bir döneme girdiğine, aynı anda birçok işi idare etmeye çalıştığına yorulur.",
+      "meaning": [
+        "Sirk; ışıklar, cambazlar, hokkabazlar ve kalabalıkla dolu bir dünyadır. Rüya yorumlarında eğlenceli ve hareketli bir dönemin habercisi sayılır. Seyirci olarak sirki izlemek, yakında keyifli bir etkinliğe katılacağın ya da güzel bir davet alacağın şeklinde yorumlanır.",
+        "Sirkin bir de 'her şey aynı anda oluyor' hissi vardır. Bu hafta okul, iş, ev ve arkadaşlar arasında cambaz gibi denge kuruyorsan rüya bunu anlatıyor olabilir. İyi haber şu: sirkte herkes sonunda selamlamaya çıkar. Bir topu bırakmak da gösterinin parçası olabilir."
+      ],
+      "variants": [
+        ["Rüyada sirkte cambaz olmak", "Zor bir dengeyi başarıyla kurduğunu ve takdir göreceğini gösterir."],
+        ["Rüyada sirkte hokkabazlık yapmak", "Birden fazla işi aynı anda yürüttüğüne yorulur. Birini ertelemek seni rahatlatır."],
+        ["Rüyada sirkten kaçmak", "Kalabalıktan ve gürültüden uzaklaşma isteğini anlatır."],
+        ["Rüyada boş bir sirk çadırı görmek", "Hareketli bir dönemin bitip sakin günlerin başlayacağına işaret sayılır."]
+      ],
+      "good": "İyiye yorulur. Eğlence, hareket ve renkli günler anlamına gelir.",
+      "match": ["sirk", "sirk çadırı", "cambaz", "hokkabaz", "akrobat"]
+    },
+    "en": {
+      "name": "Circus",
+      "title": "Dreaming of a circus",
+      "short": "A circus in a dream points to a lively, colourful phase and to juggling a lot of things at once.",
+      "meaning": [
+        "The circus is a world of lights, tightrope walkers, jugglers and a buzzing crowd. Dream readers treat it as a sign of fun and busy days ahead. Watching from the stands is read as an enjoyable outing or an invitation you'll be glad to get.",
+        "A circus also has that everything-happening-at-once feeling. If you're balancing school, work, home and friends like a tightrope act this week, the dream may be describing it. The good news is that at the end of every show everyone takes a bow. Dropping one ball now and then is part of the act too."
+      ],
+      "variants": [
+        ["Walking a tightrope", "You're pulling off a tricky balance and people will notice."],
+        ["Juggling in a circus", "You're running several things at once. Pushing one back will help you breathe."],
+        ["Running away from the circus", "You want to get away from noise and crowds."],
+        ["An empty circus tent", "A hectic phase is ending and quieter days are starting."]
+      ],
+      "good": "A good sign. It's about fun, movement and colourful days.",
+      "match": ["circus", "big top", "acrobat", "tightrope", "juggler"]
+    }
+  },
+  {
+    "id": "puppet",
+    "cat": "strange",
+    "related": ["mannequin", "doll-coming-alive", "clown"],
+    "tr": {
+      "name": "Kukla",
+      "title": "Rüyada kukla görmek",
+      "short": "Rüyada kukla görmek, kararlarını kimin verdiğini sorguladığına ve kendi iplerini eline almak istediğine yorulur.",
+      "meaning": [
+        "Kukla, iplerle oynatılan bir figürdür ve rüyalarda kontrolün kimde olduğu sorusunu getirir. Yorumlarda kukla oynatmak, bir işi yönetme becerine ve çevrendekileri etkileme gücüne yorulur. Neşeli bir kukla gösterisi izlemek ise çocuksu bir sevinç ve keyifli bir buluşma olarak okunur.",
+        "Kendini kukla olarak gördüysen son zamanlarda başkalarının beklentilerine göre hareket ettiğini hissediyor olabilirsin. Bu çok yaygın bir his. İpleri bir anda koparmak gerekmez. Sadece bir konuda kendi kararını vermek bile rüyadaki o ipleri gevşetir."
+      ],
+      "variants": [
+        ["Rüyada kukla oynatmak", "Bir organizasyonu ya da bir işi yönetme konusunda yetenekli olduğuna yorulur."],
+        ["Rüyada kukla olmak", "Başkalarının seni yönlendirdiğini hissettiğini gösterir. Küçük bir 'hayır' iyi gelir."],
+        ["Rüyada kuklanın iplerinin kopması", "Bir baskıdan kurtulup kendi kararlarını vereceğin döneme yorulur."],
+        ["Rüyada kukla gösterisi izlemek", "Çocukluğundaki gibi saf bir sevinç yaşayacağına işaret sayılır."]
+      ],
+      "good": "Genelde iyiye yorulur, çünkü yorumun sonunda iplerin senin eline geçtiği söylenir.",
+      "match": ["kukla", "kuklalar", "kukla gösterisi", "kuklacı", "iple oynatılan"]
+    },
+    "en": {
+      "name": "Puppet",
+      "title": "Dreaming of a puppet",
+      "short": "A puppet in a dream shows you're asking who's really making your decisions, and that you want your strings back.",
+      "meaning": [
+        "A puppet moves on strings, so in dreams it brings up the question of who's in control. Working a puppet is read as a talent for running things and influencing people around you. Watching a cheerful puppet show is taken as childlike joy and a pleasant get-together.",
+        "If you saw yourself as the puppet, you may feel you've been moving to other people's expectations lately. That's a very common feeling. You don't have to cut every string at once. Making one decision purely your own already loosens them."
+      ],
+      "variants": [
+        ["Working a puppet", "You have a gift for organising and leading."],
+        ["Being a puppet", "You feel steered by others. A small no will feel great."],
+        ["A puppet's strings snapping", "You'll shake off some pressure and start making your own calls."],
+        ["Watching a puppet show", "A simple, childlike happiness is coming your way."]
+      ],
+      "good": "Mostly positive, since the reading ends with the strings in your hands.",
+      "match": ["puppet", "puppets", "puppet show", "marionette", "puppeteer"]
+    }
+  },
+  {
+    "id": "mannequin",
+    "cat": "strange",
+    "related": ["puppet", "doll-coming-alive", "robot"],
+    "tr": {
+      "name": "Manken",
+      "title": "Rüyada vitrin mankeni görmek",
+      "short": "Rüyada vitrin mankeni görmek, görünüşe ve başkalarının sana nasıl baktığına bu aralar biraz fazla kafa yorduğunu anlatır.",
+      "meaning": [
+        "Vitrin mankeni, kusursuz giyinmiş ama kıpırtısız bir figürdür. Rüya yorumlarında dış görünüş, imaj ve yeni bir tarz arayışıyla ilişkilendirilir. Mankenin üzerinde beğendiğin bir kıyafet görmek, yakında kendini yenileyeceğin, yeni bir görünüm ya da yeni bir başlangıç yapacağın şeklinde yorumlanır.",
+        "Mankenin hareketsizliği de bir ipucu. Bir konuda dışarıdan her şey yolunda görünürken içinden bir şey yapmak istiyorsan rüya o kıpırtıyı anlatıyor olabilir. Kendine küçük bir değişiklik hediye etmek, yeni bir saç ya da yeni bir hobi, vitrini canlandırır."
+      ],
+      "variants": [
+        ["Rüyada mankenin hareket etmesi", "Uzun süredir durgun giden bir işin birden canlanacağına yorulur. İlk anda şaşırtıcı ama iyi bir haber sayılır."],
+        ["Rüyada manken olmak", "Herkesin gözünün üzerinde olduğunu hissettiğini gösterir. Biraz rahatlamak sana iyi gelir."],
+        ["Rüyada kırık manken görmek", "Kusursuz görünme baskısının seni yorduğunu anlatır."],
+        ["Rüyada mankeni giydirmek", "Yaratıcı bir işe ya da yeni bir tarz denemeye hazır olduğuna işaret sayılır."]
+      ],
+      "good": "Genelde nötr ya da iyi yorulur. Yenilenme ve yeni bir tarz isteği olarak okunur.",
+      "match": ["manken", "vitrin mankeni", "cansız manken", "mankenler"]
+    },
+    "en": {
+      "name": "Mannequin",
+      "title": "Dreaming of a mannequin",
+      "short": "A mannequin in a dream suggests you've been thinking a bit too much about appearances and how others see you.",
+      "meaning": [
+        "A shop mannequin is perfectly dressed and perfectly still. Dream readers link it with image, looks and the search for a new style. Spotting an outfit you love on a mannequin is read as a coming refresh, a new look or a new start.",
+        "The stillness is a clue as well. If everything looks fine from outside while part of you is itching to do something, the dream may be about that itch. Treating yourself to one small change, a haircut or a new hobby, brings the shop window to life."
+      ],
+      "variants": [
+        ["A mannequin moving", "Something that's been stuck for ages will suddenly come alive. Startling at first, then good news."],
+        ["Being a mannequin", "You feel everyone's eyes on you. Letting your shoulders drop would help."],
+        ["A broken mannequin", "The pressure to look flawless is wearing you out."],
+        ["Dressing a mannequin", "You're ready for a creative project or to try a new style."]
+      ],
+      "good": "Neutral to good. It's read as a wish for a refresh and a new style.",
+      "match": ["mannequin", "mannequins", "shop dummy", "dummy"]
+    }
+  },
+  {
+    "id": "doll-coming-alive",
+    "cat": "strange",
+    "related": ["puppet", "mannequin", "haunted-house", "scary-clown"],
+    "tr": {
+      "name": "Canlanan oyuncak bebek",
+      "title": "Rüyada oyuncak bebeğin canlanması",
+      "short": "Rüyada oyuncak bebeğin canlanması, çocukluktan kalan bir anının ya da unutulmuş bir hayalin yeniden gündeme geleceğine yorulur.",
+      "meaning": [
+        "Oyuncak bebek, rüyalarda çocukluğu ve masumiyeti temsil eder. Bebeğin canlanması ilk bakışta korku filmini andırsa da yorumlarda eski bir hayalin ya da unuttuğun bir yeteneğin yeniden uyanması şeklinde okunur. Bebeğin sana gülümsemesi ya da konuşması, çocukluğundan güzel bir haberin ya da kişinin hayatına döneceğine işaret sayılır.",
+        "Son günlerde çocukluğunu, eski evini ya da eski arkadaşlarını sık düşünüyorsan rüya bu özlemi anlatıyor olabilir. Bebek ürkütücüyse, belki çocukken yarım kalan bir korku ya da kırgınlık yeniden aklına geliyordur. Onu yetişkin gözüyle bir kez daha düşünmek, gücünü azaltır."
+      ],
+      "variants": [
+        ["Rüyada oyuncak bebeğin konuşması", "Uzun zamandır duymadığın birinden haber alacağına yorulur."],
+        ["Rüyada canlanan bebeğin seni kovalaması", "Geçmişte kalmış bir konunun seni hâlâ meşgul ettiğini gösterir. Yüzleşmek rahatlatır."],
+        ["Rüyada çocukluk bebeğinin canlanması", "Unuttuğun bir hayalin ya da hobinin geri döneceğine işaret sayılır."],
+        ["Rüyada porselen bebeğin canlanması", "Kırılgan ama değerli bir ilişkiye özen göstermen gerektiğini anlatır."]
+      ],
+      "good": "Korkutucu görünse de çoğu zaman iyiye yorulur. Eski güzel şeylerin geri dönmesi olarak okunur.",
+      "match": ["oyuncak bebek canlandı", "canlanan bebek", "bebek oyuncak konuştu", "lanetli bebek", "porselen bebek"]
+    },
+    "en": {
+      "name": "Living doll",
+      "title": "Dreaming of a doll coming alive",
+      "short": "A doll coming alive in a dream suggests an old memory or a forgotten dream from childhood is about to resurface.",
+      "meaning": [
+        "Dolls stand for childhood and innocence in dreams. A doll coming to life may look like a horror film, yet it's usually read as an old wish or a forgotten talent waking up again. If the doll smiled or spoke kindly, it's taken as good news or a person from your childhood coming back into your life.",
+        "If you've been thinking a lot about your childhood, your old home or old friends, the dream may be that nostalgia. If the doll was creepy, maybe an old childhood fear or hurt has come back to mind. Looking at it once more with grown-up eyes takes a lot of its power away."
+      ],
+      "variants": [
+        ["A doll talking", "You'll hear from someone you haven't heard from in a long time."],
+        ["A living doll chasing you", "Something from the past is still on your mind. Facing it will bring relief."],
+        ["Your childhood doll coming alive", "A forgotten dream or hobby is about to make a comeback."],
+        ["A porcelain doll coming alive", "A delicate but precious relationship needs some gentle care."]
+      ],
+      "good": "Spooky but usually positive. It reads as good old things returning.",
+      "match": ["doll came alive", "living doll", "doll coming alive", "haunted doll", "porcelain doll", "doll moved"]
+    }
+  },
+  {
+    "id": "haunted-house",
+    "cat": "strange",
+    "related": ["ghost-ship", "being-a-ghost", "secret-room", "doll-coming-alive"],
+    "tr": {
+      "name": "Perili ev",
+      "title": "Rüyada perili ev görmek",
+      "short": "Rüyada perili ev görmek, geçmişten kalan ve hâlâ aklını kurcalayan bir konuyu toparlamaya hazır olduğuna yorulur.",
+      "meaning": [
+        "Ev, rüyalarda insanın kendisini ve iç dünyasını temsil eder. Perili bir ev ise içinde eski anıların, söylenmemiş sözlerin dolaştığı bir dönem olarak yorumlanır. Evdeki gıcırtıların ya da hayaletlerin seni korkutmaması, geçmişle barıştığın ve eski bir konuyu kapatacağın şeklinde okunur.",
+        "Kafanda dönüp duran eski bir olay, bir kırgınlık ya da bitmemiş bir iş varsa rüya onu bir hayalet gibi resmetmiş olabilir. Bu korkulacak bir şey değil. Işıkları açmak gibi, o konuyu biriyle konuşmak ya da bir kenara not etmek evin havasını hemen değiştirir."
+      ],
+      "variants": [
+        ["Rüyada perili evde mahsur kalmak", "Bir düşünceden kurtulamadığını hissettiğini gösterir. Kafanı dağıtacak bir uğraş iyi gelir."],
+        ["Rüyada perili evi keşfetmek", "Geçmişinle ilgili merak ettiğin bir şeyi öğreneceğine yorulur."],
+        ["Rüyada kendi evinin perili olması", "Ev içinde konuşulmayan bir konunun gündeme geleceğine işaret sayılır. Açık konuşmak rahatlatır."],
+        ["Rüyada perili evden kaçmak", "Seni yoran bir anıyı geride bırakmaya hazır olduğunu anlatır."]
+      ],
+      "good": "Ürkütücü görünse de iyiye yorulur. Eski konuların kapanması ve ferahlamak olarak okunur.",
+      "match": ["perili ev", "cinli ev", "lanetli ev", "hayaletli ev", "terk edilmiş korkunç ev"]
+    },
+    "en": {
+      "name": "Haunted house",
+      "title": "Dreaming of a haunted house",
+      "short": "A haunted house in a dream suggests you're ready to deal with something from the past that still lingers in your mind.",
+      "meaning": [
+        "In dreams a house stands for you and your inner world. A haunted one is read as a phase where old memories and unsaid words are still drifting through the rooms. If the creaks and ghosts didn't frighten you, it's taken as making peace with the past and closing an old chapter.",
+        "If an old event, a hurt or an unfinished task keeps coming back to you, the dream may have drawn it as a ghost. There's nothing to be scared of. Like switching on the lights, talking it through with someone or just writing it down changes the feel of the house straight away."
+      ],
+      "variants": [
+        ["Being trapped in a haunted house", "You can't shake a certain thought. Something absorbing to do will help."],
+        ["Exploring a haunted house", "You'll find out something you've been curious about in your past."],
+        ["Your own home being haunted", "A topic nobody mentions at home is about to come up. Talking openly brings relief."],
+        ["Escaping a haunted house", "You're ready to leave a heavy memory behind."]
+      ],
+      "good": "Spooky but read kindly. It's about old business closing and air coming back in.",
+      "match": ["haunted house", "haunted home", "creepy house", "ghost house"]
+    }
+  },
+  {
+    "id": "ghost-ship",
+    "cat": "strange",
+    "related": ["haunted-house", "being-a-ghost", "spaceship"],
+    "tr": {
+      "name": "Hayalet gemi",
+      "title": "Rüyada hayalet gemi görmek",
+      "short": "Rüyada hayalet gemi görmek, geride bıraktığını sandığın bir planın, fikrin ya da kişinin yeniden ufukta belireceğine yorulur.",
+      "meaning": [
+        "Sisin içinden sessizce süzülen, mürettebatsız bir gemi, denizci hikayelerinin en ünlü figürlerinden. Rüya yorumlarında hayalet gemi, uzun zamandır haber alınamayan bir şeyin geri dönüşü olarak okunur. Gemiyi uzaktan izlemek, eski bir fikrin ya da yarım kalmış bir planın yeniden gündemine gireceği şeklinde yorumlanır.",
+        "Bazen insan bitti sandığı bir konuyu hâlâ ara ara düşünür. Hayalet gemi bu yarım kalmışlık hissini anlatabilir. Gemiye binmeden önce o planın bugün de seni heyecanlandırıp heyecanlandırmadığına bak. Heyecanlandırıyorsa yeniden denemek için iyi bir zaman. Heyecanlandırmıyorsa gemiyi rahatça uğurlayabilirsin."
+      ],
+      "variants": [
+        ["Rüyada hayalet gemiye binmek", "Eski bir projeye ya da eski bir ilişkiye geri dönme isteğine yorulur. Bu kez daha bilinçli olursun."],
+        ["Rüyada hayalet geminin kaybolması", "Bir konuyu tamamen geride bırakacağına ve ferahlayacağına işaret sayılır."],
+        ["Rüyada hayalet geminin limana yanaşması", "Beklemediğin bir anda eski bir tanıdıktan haber alacağına yorulur."],
+        ["Rüyada hayalet gemide kaptan olmak", "Yarım kalan bir işi sonuna kadar götürecek güçte olduğunu gösterir."]
+      ],
+      "good": "Nötr ya da iyiye yorulur. Eski bir konunun ya geri dönmesi ya da huzurla kapanması olarak okunur.",
+      "match": ["hayalet gemi", "lanetli gemi", "terk edilmiş gemi", "korsan hayalet gemi"]
+    },
+    "en": {
+      "name": "Ghost ship",
+      "title": "Dreaming of a ghost ship",
+      "short": "A ghost ship in a dream suggests a plan, idea or person you thought was behind you is about to appear on the horizon again.",
+      "meaning": [
+        "A crewless ship drifting silently out of the fog is one of the great sailors' legends. In dream readings it stands for something long silent making a return. Watching it from a distance is read as an old idea or a half-finished plan coming back onto your radar.",
+        "Sometimes we keep thinking about something we told ourselves was over. The ghost ship can be that unfinished feeling. Before you climb aboard, check whether the plan still excites you today. If it does, this is a good moment to try again. If not, you can wave the ship off calmly."
+      ],
+      "variants": [
+        ["Boarding a ghost ship", "You want to return to an old project or connection, this time with clearer eyes."],
+        ["The ghost ship vanishing", "You'll let something go completely and feel lighter."],
+        ["The ghost ship docking", "Out of nowhere, you'll hear from someone from your past."],
+        ["Captaining a ghost ship", "You have what it takes to finish something you left halfway."]
+      ],
+      "good": "Neutral to good. It's either an old matter returning or one closing peacefully.",
+      "match": ["ghost ship", "phantom ship", "flying dutchman", "abandoned ship"]
+    }
+  },
+  {
+    "id": "mind-reading",
+    "cat": "strange",
+    "related": ["superpowers", "crystal-ball", "fortune-teller"],
+    "tr": {
+      "name": "Akıl okumak",
+      "title": "Rüyada akıl okumak",
+      "short": "Rüyada başkalarının aklını okumak, insanları sezme yeteneğinin güçlendiğine ve birinin ne düşündüğünü merak ettiğine yorulur.",
+      "meaning": [
+        "Rüyada insanların düşüncelerini duyabilmek, yorumlarda sezgi ve empatiyle ilişkilendirilir. Çevrendekilerin ne hissettiğini kolayca anladığın, bu sayede doğru zamanda doğru sözü söyleyeceğin şeklinde okunur. Duyduğun düşüncelerin iyi niyetli olması, sevildiğin ve takdir edildiğin bir döneme işaret sayılır.",
+        "Bir kişinin sana karşı ne düşündüğünü ya da bir mesajın arkasında ne olduğunu çok merak ediyorsan bu rüya o merakın ta kendisi olabilir. Gerçek hayatta en kolay akıl okuma yöntemi hâlâ sormaktır. Basit bir soru, rüyada duyduğun yüzlerce düşünceden daha net cevap verir."
+      ],
+      "variants": [
+        ["Rüyada birinin seni düşündüğünü duymak", "Birinin seni sandığından çok önemsediğine yorulur."],
+        ["Rüyada kötü düşünceler duymak", "Başkalarının yorumlarına fazla takıldığını gösterir. Çoğu insan senin sandığın kadar seni yargılamaz."],
+        ["Rüyada aklının okunması", "Bir sırrının ya da duygunun fark edileceği kaygısını anlatır. Paylaşmak çoğu zaman rahatlatır."],
+        ["Rüyada akıl okuma gücünü kaybetmek", "Bir kişiyi çözemediğini hissettiğini gösterir. Biraz zaman tanımak iyi gelir."]
+      ],
+      "good": "İyiye yorulur. Sezgi, empati ve iyi iletişim anlamına gelir.",
+      "match": ["akıl okumak", "aklını okudum", "düşüncelerini duydum", "telepati", "zihin okumak"]
+    },
+    "en": {
+      "name": "Mind reading",
+      "title": "Dreaming of reading minds",
+      "short": "Reading minds in a dream suggests your intuition about people is sharp, and that you're curious about what someone really thinks.",
+      "meaning": [
+        "Hearing other people's thoughts in a dream is linked with intuition and empathy. It's read as picking up easily on how people feel and saying the right thing at the right moment. If the thoughts you heard were kind, it's taken as a phase of feeling liked and appreciated.",
+        "If you're dying to know what someone thinks of you, or what was behind a certain message, the dream may be that curiosity itself. In real life the easiest form of mind reading is still asking. One simple question gets a clearer answer than a hundred overheard thoughts."
+      ],
+      "variants": [
+        ["Hearing someone think about you", "Someone cares about you more than you realise."],
+        ["Hearing unkind thoughts", "You've been worrying about other people's opinions. Most people judge you far less than you fear."],
+        ["Someone reading your mind", "Worry that a secret or feeling will show. Sharing it often brings relief."],
+        ["Losing the ability", "You can't figure someone out. Give it a little time."]
+      ],
+      "good": "A good sign. It's about intuition, empathy and good communication.",
+      "match": ["mind reading", "read minds", "reading minds", "telepathy", "heard thoughts"]
+    }
+  },
+  {
+    "id": "flying-car",
+    "cat": "strange",
+    "related": ["being-in-the-future", "spaceship", "teleporting"],
+    "tr": {
+      "name": "Uçan araba",
+      "title": "Rüyada uçan araba görmek",
+      "short": "Rüyada uçan araba görmek, günlük hayatındaki bir engeli beklenmedik bir yoldan aşacağına yorulur.",
+      "meaning": [
+        "Araba rüyalarda hayatın gidişatını, uçmak ise özgürlüğü anlatır. İkisi birleşince ortaya çok keyifli bir yorum çıkar: trafiğe takılmadan, engellerin üstünden geçerek ilerlemek. Uçan arabayı kullanmak, bir sorunu herkesin aklına gelmeyen yaratıcı bir yöntemle çözeceğin şeklinde yorumlanır.",
+        "Bu aralar bir işte sürekli aynı yere takılıyorsan rüya farklı bir yol denemeni söylüyor olabilir. Bazen en iyisi o yoldan hiç gitmemektir. Alışık olmadığın bir yaklaşım bu hafta beklediğinden iyi sonuç verebilir."
+      ],
+      "variants": [
+        ["Rüyada uçan araba kullanmak", "Hayatında kontrolün sende olduğunu ve hızlı ilerleyeceğini gösterir."],
+        ["Rüyada uçan arabanın düşmesi", "Bir planda fazla acele ettiğin kaygısını anlatır. Biraz yavaşlamak yeterli."],
+        ["Rüyada uçan arabayla şehri gezmek", "Hayatına yukarıdan, daha geniş bir açıdan bakmaya başladığına yorulur."],
+        ["Rüyada uçan arabada yolcu olmak", "Birinin seni yeni ve heyecanlı bir yere götüreceğine işaret sayılır."]
+      ],
+      "good": "İyiye yorulur. Engelleri yaratıcı bir yoldan aşmak olarak okunur.",
+      "match": ["uçan araba", "uçan otomobil", "araba uçuyordu", "havada giden araba"]
+    },
+    "en": {
+      "name": "Flying car",
+      "title": "Dreaming of a flying car",
+      "short": "A flying car in a dream suggests you'll get past an everyday obstacle in a surprising way.",
+      "meaning": [
+        "In dreams a car stands for the direction of your life and flying stands for freedom. Put them together and you get a cheerful reading: moving forward without getting stuck in traffic, sailing over obstacles. Driving a flying car is read as solving a problem with a creative idea nobody else thought of.",
+        "If you keep hitting the same wall with something, the dream may be nudging you to try a completely different route. Sometimes the fix is to skip the road altogether. A method you'd normally never try might work surprisingly well this week."
+      ],
+      "variants": [
+        ["Driving a flying car", "You're in control and things will move fast."],
+        ["A flying car crashing", "Worry that you've rushed a plan. Slowing down a little is enough."],
+        ["Touring the city in a flying car", "You're starting to see your life from a wider angle."],
+        ["Being a passenger in a flying car", "Someone will take you somewhere new and exciting."]
+      ],
+      "good": "A good sign. It's about getting past obstacles creatively.",
+      "match": ["flying car", "flying cars", "car was flying", "car flew"]
+    }
+  },
+  {
+    "id": "living-on-another-planet",
+    "cat": "strange",
+    "related": ["being-in-space", "alien", "spaceship", "parallel-universe"],
+    "tr": {
+      "name": "Başka gezegende yaşamak",
+      "title": "Rüyada başka bir gezegende olmak",
+      "short": "Rüyada başka bir gezegende olmak, alışık olduğun düzenden çıkıp bambaşka bir ortama uyum sağlayacağın bir döneme yorulur.",
+      "meaning": [
+        "Kendini Mars'ta ya da adını bilmediğin bir gezegende bulmak, yorumlarda büyük bir değişikliğe işaret eder. Yeni bir şehir, yeni bir okul ya da yeni bir iş gibi farklı bir ortama gireceğin şeklinde yorumlanır. Gezegende rahat nefes alıp gezinmek, bu yeni yere hızla alışacağın anlamına gelir.",
+        "Bazen bu rüya, insanlar arasında kendini farklı hissettiğin zamanlarda gelir. Kimse seni anlamıyor gibiyse zihnin seni başka bir gezegene taşımış olabilir. Benzer şeyleri seven birkaç kişi bulmak, o uzak gezegeni bir anda yurt gibi hissettirir."
+      ],
+      "variants": [
+        ["Rüyada Mars'ta yaşamak", "Cesaret isteyen bir adım atacağına ve bunun sonunda gurur duyacağına yorulur."],
+        ["Rüyada başka gezegende yalnız olmak", "Yalnız kalma ya da anlaşılmama hissini anlatır. Bir arkadaşa ulaşmak iyi gelir."],
+        ["Rüyada gezegenden dünyaya bakmak", "Sorunlarına uzaktan bakıp onları küçük görmeye başladığını gösterir."],
+        ["Rüyada başka gezegende ev kurmak", "Yeni bir yerde kök salacağına ve orada mutlu olacağına işaret sayılır."]
+      ],
+      "good": "İyiye yorulur. Yeni ortamlara uyum ve cesaret olarak okunur.",
+      "match": ["başka gezegen", "mars", "gezegende", "başka bir dünyada", "uzak gezegen"]
+    },
+    "en": {
+      "name": "Another planet",
+      "title": "Dreaming of being on another planet",
+      "short": "Being on another planet in a dream points to leaving your usual world and adapting to a very different setting.",
+      "meaning": [
+        "Waking up on Mars or a planet with no name is read as a sign of big change. It points to stepping into a new environment, a new city, a new school, a new job. Breathing easily and wandering around that planet is taken to mean you'll settle into the new place quickly.",
+        "This dream also tends to come when you feel out of step with the people around you. If nobody seems to get you, your mind may have shipped you off to another planet. Finding even a few people who like the same things can make that far-off world feel like home."
+      ],
+      "variants": [
+        ["Living on Mars", "You'll take a brave step and feel proud of it afterwards."],
+        ["Being alone on another planet", "A feeling of being lonely or misunderstood. Reaching out to a friend will help."],
+        ["Looking at Earth from another planet", "You're starting to see your problems from a distance, and they look smaller."],
+        ["Making a home on another planet", "You'll put down roots somewhere new and be happy there."]
+      ],
+      "good": "A good sign. It's about courage and adapting to new places.",
+      "match": ["another planet", "on mars", "alien planet", "different planet", "other planet"]
+    }
+  },
+  {
+    "id": "being-in-space",
+    "cat": "strange",
+    "related": ["spaceship", "living-on-another-planet", "being-in-the-future"],
+    "tr": {
+      "name": "Uzayda olmak",
+      "title": "Rüyada uzayda süzülmek",
+      "short": "Rüyada uzayda süzülmek, günlük telaştan uzaklaşma isteğine ve yakında kendini hafif hissedeceğin bir döneme yorulur.",
+      "meaning": [
+        "Yerçekimi olmadan yıldızların arasında süzülmek, çok huzurlu bir rüya olabilir. Yorumlarda bu rüya sorumlulukların hafiflemesi, ağır bir dönemin geride kalması olarak okunur. Astronot olarak uzayda çalışmak ise büyük bir hedefe doğru ilerlediğin, emeklerinin takdir göreceği şeklinde yorumlanır.",
+        "Uzayın sessizliği de bir mesaj taşır. Bildirimler, sesler ve konuşmalar seni yorduysa zihnin seni sessiz bir yere götürmüş olabilir. Bu hafta telefonu bir saatliğine kapatmak, rüyadaki o hafiflik hissini gündüze de taşır."
+      ],
+      "variants": [
+        ["Rüyada astronot olmak", "Cesur bir hedef koyduğunu ve ona ulaşacak disipline sahip olduğunu gösterir."],
+        ["Rüyada uzayda kaybolmak", "Bir konuda yönünü kaybettiğin hissini anlatır. Bir plan yapmak seni yeniden yere bastırır."],
+        ["Rüyada uzaydan dünyayı izlemek", "Hayatına geniş bir açıdan bakmaya başladığına ve kararlarının olgunlaştığına yorulur."],
+        ["Rüyada uzayda yürümek", "Alışık olmadığın bir işte bile kendini rahat hissedeceğine işaret sayılır."]
+      ],
+      "good": "Çok iyiye yorulur. Hafiflik, huzur ve büyük hedefler anlamına gelir.",
+      "match": ["uzayda", "uzay boşluğu", "astronot", "yıldızların arasında", "yerçekimsiz"]
+    },
+    "en": {
+      "name": "Outer space",
+      "title": "Dreaming of floating in space",
+      "short": "Floating in space in a dream reflects a wish to step back from daily noise, and a lighter phase on its way.",
+      "meaning": [
+        "Drifting weightless among the stars can be one of the most peaceful dreams there is. Readers take it as responsibilities easing off and a heavy period being left behind. Working in space as an astronaut is read as heading toward a big goal and getting credit for your efforts.",
+        "The quiet of space carries a message too. If notifications, noise and endless conversations have worn you down, your mind may have taken you somewhere silent. Switching your phone off for an hour this week can carry that light feeling into your day."
+      ],
+      "variants": [
+        ["Being an astronaut", "You've set a bold goal and have the discipline to reach it."],
+        ["Getting lost in space", "You feel a bit directionless. Making a simple plan will ground you."],
+        ["Watching Earth from space", "You're seeing your life from a wider angle and your choices are maturing."],
+        ["A spacewalk", "You'll feel at ease even in something unfamiliar."]
+      ],
+      "good": "A very good sign. It's about lightness, calm and big goals.",
+      "match": ["outer space", "in space", "astronaut", "floating in space", "zero gravity"]
+    }
+  },
+  {
+    "id": "parallel-universe",
+    "cat": "strange",
+    "related": ["mirror-world", "doppelganger", "time-travel"],
+    "tr": {
+      "name": "Paralel evren",
+      "title": "Rüyada paralel evrene gitmek",
+      "short": "Rüyada paralel evrene gitmek, hayatında farklı bir seçim yapsaydın ne olacağını merak ettiğine yorulur.",
+      "meaning": [
+        "Her şeyin biraz farklı olduğu bir evrende uyanmak, modern rüyaların en düşündürücülerinden. Yorumlarda bu rüya, 'öteki yol' merakı olarak okunur. Paralel evrende mutlu olduğunu görmek, şu an düşündüğün bir değişikliğin sana iyi geleceği şeklinde yorumlanır.",
+        "Belki eski bir kararını ya da önündeki iki seçeneği düşünüyorsun. Rüya, iki ihtimali de denemenin güvenli bir yolu. Uyandığında paralel evrendeki hayatından hoşuna giden tek bir ayrıntıyı seç. Çoğu zaman o ayrıntıyı bu evrene de getirmek mümkündür."
+      ],
+      "variants": [
+        ["Rüyada paralel evrende başka bir meslekte olmak", "İçinde denemek istediğin bir alan olduğunu gösterir. Küçük bir kursla başlamak iyi fikir."],
+        ["Rüyada paralel evrende sevdiklerinin farklı olması", "Yakınlarınla ilişkinde bir şeyin değişmesini istediğine yorulur."],
+        ["Rüyada paralel evrenden dönememek", "Bir hayale fazla daldığını gösterir. Bugüne dair küçük bir plan seni geri getirir."],
+        ["Rüyada paralel evrendeki kendinle tanışmak", "Kendinde bilmediğin bir yönü keşfedeceğine işaret sayılır."]
+      ],
+      "good": "Genelde iyiye yorulur. Seçenekleri tartmak ve yeni bir şeye cesaret etmek olarak okunur.",
+      "match": ["paralel evren", "başka bir evren", "alternatif evren", "paralel dünya"]
+    },
+    "en": {
+      "name": "Parallel universe",
+      "title": "Dreaming of a parallel universe",
+      "short": "Visiting a parallel universe in a dream shows you're wondering how life would look if you'd made a different choice.",
+      "meaning": [
+        "Waking up in a world where everything is slightly off is one of the most thought-provoking modern dreams. It's read as curiosity about the road not taken. Seeing yourself happy in the parallel universe is taken as a sign that a change you're considering would do you good.",
+        "Maybe you're mulling over an old decision or two options in front of you. The dream lets you test both safely. When you wake up, pick one detail you liked about your other life. Often that detail can be brought over into this one."
+      ],
+      "variants": [
+        ["Having a different job there", "There's a field you'd love to try. A short course is a good way to start."],
+        ["Loved ones being different", "You'd like something in a close relationship to change."],
+        ["Not being able to get back", "You've been lost in a daydream. A small plan for today will pull you back."],
+        ["Meeting your other self", "You're about to find a side of yourself you didn't know."]
+      ],
+      "good": "Mostly positive. It's about weighing options and daring to try something new.",
+      "match": ["parallel universe", "alternate universe", "another universe", "multiverse", "alternate reality"]
+    }
+  },
+  {
+    "id": "body-swap",
+    "cat": "strange",
+    "related": ["doppelganger", "parallel-universe", "turning-into-an-animal"],
+    "tr": {
+      "name": "Beden değiştirmek",
+      "title": "Rüyada biriyle beden değiştirmek",
+      "short": "Rüyada biriyle beden değiştirmek, o kişiyi daha iyi anlama isteğine ya da onun hayatındaki bir şeye özendiğine yorulur.",
+      "meaning": [
+        "Bir sabah annenin, en yakın arkadaşının ya da tanımadığın birinin bedeninde uyanmak, filmlerden bildiğimiz eğlenceli bir rüya. Yorumlarda empatiyle ilişkilendirilir: o kişinin yerine kendini koyduğun, onun derdini ya da sevincini anlamaya başladığın şeklinde okunur. Beden değiştirdiğin kişiyle aranın daha da ısınacağına işaret sayılır.",
+        "Kimin bedenine girdiğin önemli. Hayranlık duyduğun biriyse onun bir özelliğini kendinde geliştirmek istiyor olabilirsin. Anlaşamadığın biriyse rüya, aranızdaki gerginliği yumuşatacak yeni bir anlayışın yavaş yavaş doğduğunu gösterir."
+      ],
+      "variants": [
+        ["Rüyada annenle beden değiştirmek", "Annenin yükünü ve emeğini daha iyi anladığına yorulur. Ona küçük bir jest iyi gelir."],
+        ["Rüyada ünlü biriyle beden değiştirmek", "Görünür olma ve takdir edilme isteğini anlatır."],
+        ["Rüyada karşı cinsle beden değiştirmek", "Kendindeki farklı yönleri merak ettiğini ve onları dengelediğini gösterir."],
+        ["Rüyada eski bedenine dönememek", "Başkalarının beklentilerine fazla uyum sağladığını anlatır. Kendine biraz alan aç."]
+      ],
+      "good": "İyiye yorulur. Empati ve yakınlaşma anlamına gelir.",
+      "match": ["beden değiştirdik", "başkasının bedeninde", "beden değiştirmek", "başkasının vücudunda"]
+    },
+    "en": {
+      "name": "Body swap",
+      "title": "Dreaming of swapping bodies",
+      "short": "Swapping bodies with someone in a dream suggests you want to understand them better, or envy something in their life.",
+      "meaning": [
+        "Waking up in your mum's body, your best friend's or a stranger's is the plot of plenty of comedies, and it makes a fun dream too. It's linked with empathy: you're stepping into someone's shoes and starting to understand their struggles or joys. It's often read as you and that person growing closer.",
+        "Whose body you ended up in matters. If it was someone you admire, you might want to grow one of their qualities in yourself. If it was someone you clash with, the dream shows an understanding forming that could soften the tension between you."
+      ],
+      "variants": [
+        ["Swapping with your mother", "You understand her load and effort better now. A small kind gesture would mean a lot."],
+        ["Swapping with a celebrity", "A wish to be seen and appreciated."],
+        ["Swapping with someone of another gender", "You're curious about different sides of yourself and bringing them into balance."],
+        ["Not getting your body back", "You've been bending too much to other people's expectations. Make some space for you."]
+      ],
+      "good": "A good sign. It's about empathy and closeness.",
+      "match": ["body swap", "swapped bodies", "in someone else's body", "switched bodies"]
+    }
+  },
+  {
+    "id": "turning-into-an-animal",
+    "cat": "strange",
+    "related": ["body-swap", "talking-animals", "growing-wings"],
+    "tr": {
+      "name": "Hayvana dönüşmek",
+      "title": "Rüyada hayvana dönüşmek",
+      "short": "Rüyada hayvana dönüşmek, o hayvanın temsil ettiği bir özelliği kendinde geliştirmek ya da ona ihtiyaç duymak olarak yorumlanır.",
+      "meaning": [
+        "Kendini bir anda kuş, kedi ya da kurt olarak bulmak, eski masallardaki dönüşüm hikayelerini hatırlatır. Yorumlarda dönüştüğün hayvan, şu an ihtiyaç duyduğun ya da kendinde keşfettiğin bir özelliği anlatır. Kuş özgürlüğü, kedi bağımsızlığı, aslan cesareti, balık sakinliği temsil eder ve hepsi genelde iyiye yorulur.",
+        "Bu rüya, kurallardan ve sorumluluklardan biraz sıkıldığın zamanlarda da görülür. Hayvan olarak sadece içgüdüne göre hareket etmek, belki biraz daha rahat ve kendiliğinden olma isteğini gösterir. Bu hafta plansız bir gün geçirmek iyi gelebilir."
+      ],
+      "variants": [
+        ["Rüyada kuşa dönüşmek", "Özgürlüğe ve bir yükten kurtulmaya yorulur."],
+        ["Rüyada kediye dönüşmek", "Kendi alanına ve bağımsızlığına önem verdiğini gösterir."],
+        ["Rüyada kurda dönüşmek", "İçindeki koruyucu ve güçlü yönün uyandığını anlatır. Sevdiklerini sahiplenirsin."],
+        ["Rüyada geri insana dönememek", "Bir rolün içinde fazla kaldığını gösterir. Kendine dönüp ne istediğine bakmak iyi gelir."]
+      ],
+      "good": "Genelde iyiye yorulur. Kendinde yeni bir gücü keşfetmek olarak okunur.",
+      "match": ["hayvana dönüştüm", "kuşa dönüştüm", "kediye dönüştüm", "kurda dönüştüm", "hayvan oldum"]
+    },
+    "en": {
+      "name": "Turning into an animal",
+      "title": "Dreaming of turning into an animal",
+      "short": "Turning into an animal in a dream is read as needing, or discovering, the quality that animal stands for.",
+      "meaning": [
+        "Suddenly finding yourself as a bird, a cat or a wolf echoes the shape-shifting tales of old folklore. The animal you became usually points to a quality you need right now or are discovering in yourself. A bird means freedom, a cat independence, a lion courage, a fish calm, and all of them lean positive.",
+        "This dream also tends to show up when rules and responsibilities have started to chafe. Moving on pure instinct as an animal may show a wish to be a bit more relaxed and spontaneous. An unplanned day this week might do wonders."
+      ],
+      "variants": [
+        ["Turning into a bird", "Freedom and shaking off a burden."],
+        ["Turning into a cat", "You value your own space and independence."],
+        ["Turning into a wolf", "Your protective, strong side is waking up. You stand by your people."],
+        ["Not being able to turn back", "You've been stuck in a role for too long. Checking in with what you want will help."]
+      ],
+      "good": "Mostly positive. It's about finding a new strength in yourself.",
+      "match": ["turned into an animal", "became an animal", "turned into a bird", "turned into a cat", "shapeshifting"]
+    }
+  },
+  {
+    "id": "being-a-ghost",
+    "cat": "strange",
+    "related": ["haunted-house", "ghost-ship", "message-seen-no-reply"],
+    "tr": {
+      "name": "Hayalet olmak",
+      "title": "Rüyada hayalet olmak",
+      "short": "Rüyada kendini hayalet olarak görmek, çevrende fark edilmediğini hissettiğine ya da bir süre geri çekilmek istediğine yorulur.",
+      "meaning": [
+        "Kendini duvarların içinden geçen, kimsenin göremediği bir hayalet olarak görmek tuhaf ama oldukça sık görülen bir rüya. Yorumlarda bu rüya, bir ortamda sesinin duyulmadığı hissi ya da biraz kenarda kalıp her şeyi izleme isteği olarak okunur. Hayaletken sevdiklerini mutlu görmek, onların iyi olduğuna ve senin de huzura kavuşacağına yorulur.",
+        "Son zamanlarda mesajlarına geç cevap geliyor ya da bir grupta konuşmalar senin üstünden akıp gidiyorsa rüya o hissi yansıtabilir. Bu, değerinin az olduğu anlamına gelmez. Seni gerçekten görenlere biraz daha yakın durmak, o görünmezlik hissini çabucak dağıtır."
+      ],
+      "variants": [
+        ["Rüyada hayaletken kimsenin seni görmemesi", "İlgi ve takdir ihtiyacını anlatır. Bunu dile getirmek sandığından kolay karşılık bulur."],
+        ["Rüyada hayaletken birini korkutmak", "Bastırdığın bir öfkenin ya da sözün çıkış aradığını gösterir. Sakin bir konuşma iyi gelir."],
+        ["Rüyada hayaletken duvarlardan geçmek", "Önündeki engelleri kolayca aşacağına yorulur."],
+        ["Rüyada tekrar canlanmak", "Geri çekildiğin bir dönemden sonra enerjinle geri döneceğine işaret sayılır."]
+      ],
+      "good": "Kötüye yorulmaz. Görünmezlik hissini anlatır ama genelde huzur ve geri dönüşle biter.",
+      "match": ["hayalet oldum", "hayaletim", "ruh olmuştum", "kimse beni görmüyordu", "hayalet olmak"]
+    },
+    "en": {
+      "name": "Being a ghost",
+      "title": "Dreaming that you are a ghost",
+      "short": "Being a ghost in a dream suggests you feel unnoticed somewhere, or want to step back and watch for a while.",
+      "meaning": [
+        "Drifting through walls as a ghost nobody can see is strange but surprisingly common. It's read as feeling unheard somewhere, or wanting to sit on the sidelines and simply observe. Seeing your loved ones happy while you're a ghost is taken as a sign they're doing well and you'll find peace too.",
+        "If your messages have been getting slow replies, or group chats keep rolling past you, the dream may be mirroring that. It says nothing about your worth. Staying close to the people who really see you will chase that invisible feeling away fast."
+      ],
+      "variants": [
+        ["Nobody seeing you", "You need some attention and appreciation. Saying so gets a warmer response than you'd expect."],
+        ["Scaring someone as a ghost", "A frustration or unsaid word is looking for a way out. A calm talk will help."],
+        ["Walking through walls", "You'll get past obstacles with ease."],
+        ["Coming back to life", "After a quiet stretch, you'll come back full of energy."]
+      ],
+      "good": "Not a bad sign. It names feeling invisible but usually ends in peace and a comeback.",
+      "match": ["i was a ghost", "became a ghost", "being a ghost", "nobody could see me", "i was dead and watching"]
+    }
+  },
+  {
+    "id": "time-stopping",
+    "cat": "strange",
+    "related": ["time-travel", "superpowers", "frozen-clock"],
+    "tr": {
+      "name": "Zamanın durması",
+      "title": "Rüyada zamanın durması",
+      "short": "Rüyada zamanın durması, biraz soluklanmak ve yetişemediğin işlere zaman kazanmak istediğine yorulur.",
+      "meaning": [
+        "Etrafındaki her şeyin donduğu, sadece senin hareket edebildiğin bir rüya, yorumlarda nefes alma ihtiyacıyla ilişkilendirilir. Hayatın çok hızlı aktığı ve senin biraz durup düşünmek istediğin şeklinde okunur. Zamanı kendi isteğinle durdurmak ise bir konuda kontrolü eline alacağına ve doğru anı yakalayacağına işaret sayılır.",
+        "Takvimin dolu, yapılacaklar listen uzunsa bu rüya hiç şaşırtıcı değil. Zamanı durduramazsın ama bir işi gerçekten bekletebilirsin. Bu hafta listeden bir maddeyi silmek ya da ertelemek, rüyadaki o donmuş anın rahatlığını sana da yaşatır."
+      ],
+      "variants": [
+        ["Rüyada zamanı durdurmak", "Önemli bir anı iyi değerlendireceğine ve kendine güvendiğine yorulur."],
+        ["Rüyada zamanın durup tekrar akması", "Bekleyen bir işin yeniden hareketleneceğine işaret sayılır."],
+        ["Rüyada güzel bir anda zamanın durması", "O anı ve o kişileri ne kadar sevdiğini anlatır. Yakında benzer bir mutluluk yaşarsın."],
+        ["Rüyada zamanın durmasından korkmak", "Hayatında bir şeylerin ilerlemediği kaygısını gösterir. Küçük bir adım bu hissi dağıtır."]
+      ],
+      "good": "İyiye yorulur. Soluklanma ve doğru anı yakalama olarak okunur.",
+      "match": ["zaman durdu", "zamanı durdurdum", "herkes dondu", "zaman donmuştu", "zamanın durması"]
+    },
+    "en": {
+      "name": "Time stopping",
+      "title": "Dreaming of time stopping",
+      "short": "Time stopping in a dream reflects a wish to catch your breath and buy time for things you can't keep up with.",
+      "meaning": [
+        "A dream where everything freezes and only you can move is linked with needing a breather. It's read as life running too fast while you want to pause and think. Stopping time on purpose is taken as a sign you'll take charge of something and catch exactly the right moment.",
+        "If your calendar is packed and your to-do list is long, this dream is no surprise. You can't stop the clock, but you can genuinely put a task on hold. Crossing one thing off or pushing it back this week gives you a taste of that frozen-moment relief."
+      ],
+      "variants": [
+        ["Stopping time yourself", "You'll make the most of an important moment and trust your timing."],
+        ["Time stopping and starting again", "Something on hold is about to get moving."],
+        ["Time stopping in a happy moment", "You treasure that moment and those people. A similar joy is coming."],
+        ["Being scared that time stopped", "A worry that life isn't moving. One small step will break that feeling."]
+      ],
+      "good": "A good sign. It's about catching your breath and the right moment.",
+      "match": ["time stopped", "time stopping", "froze time", "everyone froze", "time freeze"]
+    }
+  }
+]

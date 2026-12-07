@@ -1,0 +1,792 @@
+[
+  {
+    "id": "shoes",
+    "cat": "objects",
+    "related": ["new-shoes", "losing-shoes", "high-heels", "socks"],
+    "tr": {
+      "name": "Ayakkabı",
+      "title": "Rüyada ayakkabı görmek",
+      "short": "Rüyada ayakkabı görmek hayatta attığın adımlar, yeni bir yöne gitmek ve kendini rahat hissetmek olarak yorumlanır.",
+      "meaning": [
+        "Ayakkabı, rüyada nereye gittiğini ve nasıl yürüdüğünü anlatır. Eski tabirlerde temiz ve rahat bir ayakkabı giymek işlerin yolunda gitmesi, yeni bir iş ya da yeni bir yere gitmek diye yorumlanır. Ayakkabı boyamak ya da temizlemek de bir işe hazırlanmak olarak okunur.",
+        "Ayakkabının ayağına oturup oturmadığına dikkat et. Rahat bir ayakkabı, şu an doğru yolda olduğunu hissettiğini gösterir. Vuran ya da sıkan bir ayakkabı ise bir işte, bir ortamda ya da bir rolde kendini zorladığını anlatır. Biraz ayar yapmak yetebilir."
+      ],
+      "variants": [
+        ["Rüyada eski ayakkabı görmek", "Eski ayakkabı, alıştığın bir düzene ya da eski bir dosta dönmek olarak yorumlanır."],
+        ["Rüyada yırtık ayakkabı görmek", "Yırtık ayakkabı, çok yorulduğun ve biraz dinlenmen gereken bir dönemi anlatır."],
+        ["Rüyada ayakkabının ayağını vurması", "Ayağını vuran ayakkabı, sana tam uymayan bir durumu değiştirme isteği diye okunur."],
+        ["Rüyada başkasının ayakkabısını giymek", "Başkasının ayakkabısını giymek, onu anlamaya çalıştığını ya da onun yerine bir sorumluluk aldığını gösterir."],
+        ["Rüyada çift çift ayakkabı görmek", "Rafta dizili ayakkabılar, önündeki seçeneklerin çok olduğu bir dönem olarak yorumlanır."]
+      ],
+      "good": "Genelde iyiye yorulur. Rahat bir ayakkabı yolunda giden işler anlamına gelir.",
+      "match": ["ayakkabı", "ayakkabılar", "ayakkabımı", "ayakkabısı", "spor ayakkabı", "bot", "çizme", "terlik"]
+    },
+    "en": {
+      "name": "Shoes",
+      "title": "Dreaming of shoes",
+      "short": "Shoes in a dream are about the steps you are taking, heading somewhere new and how comfortable you feel.",
+      "meaning": [
+        "Shoes show where you are going and how you are walking there. Older dream books read clean, comfortable shoes as things going well, a new job or a trip somewhere new. Polishing or cleaning shoes is read as getting ready for something.",
+        "Notice how they fit. Comfy shoes suggest you feel you are on the right track. Tight or rubbing shoes reflect pushing yourself in a job, a group or a role. A small adjustment may be all it takes."
+      ],
+      "variants": [
+        ["Old shoes", "Old shoes point to going back to a familiar routine or an old friend."],
+        ["Shoes with holes", "Worn-out shoes suggest you are very tired and need a rest."],
+        ["Shoes that hurt", "Shoes that pinch show a wish to change a situation that doesn't fit you."],
+        ["Wearing someone else's shoes", "Wearing another person's shoes means you are trying to understand them or taking on their responsibility."],
+        ["Rows of shoes", "A rack full of shoes suggests a time with many options in front of you."]
+      ],
+      "good": "Mostly a good sign. Comfortable shoes mean things are on track.",
+      "match": ["shoe", "shoes", "sneakers", "trainers", "boots", "sandals", "slippers"]
+    }
+  },
+  {
+    "id": "new-shoes",
+    "cat": "objects",
+    "related": ["shoes", "high-heels", "clothes"],
+    "tr": {
+      "name": "Yeni ayakkabı",
+      "title": "Rüyada yeni ayakkabı görmek",
+      "short": "Rüyada yeni ayakkabı görmek yeni bir başlangıç, yeni bir iş ya da hayatında açılacak taze bir yol olarak yorumlanır.",
+      "meaning": [
+        "Yeni ayakkabı, eski tabirlerde en sevindirici rüyalardan biridir. Yeni bir ayakkabı almak ya da giymek yeni bir iş, yeni bir okul, bir taşınma ya da yeni bir arkadaş çevresi diye yorumlanır. Ayakkabının güzel ve ayağına tam olması, bu başlangıcın sana çok yakışacağı şeklinde okunur.",
+        "Bir değişikliğin eşiğindeysen yeni ayakkabı, o adımı atmaya hazır olduğunu anlatıyor olabilir. Yeni ayakkabının ilk günlerde biraz sıkması da doğaldır. Yeni bir ortama alışmak da biraz zaman alır, sonra rahatlarsın."
+      ],
+      "variants": [
+        ["Rüyada yeni ayakkabı almak", "Yeni ayakkabı almak, kendine yeni bir yol seçtiğin ve bunun için hazır olduğun olarak yorumlanır."],
+        ["Rüyada yeni ayakkabı hediye edilmesi", "Birinin sana ayakkabı alması, o kişinin seni yeni bir işte ya da planda desteklemesi diye okunur."],
+        ["Rüyada yeni ayakkabının dar gelmesi", "Dar gelen yeni ayakkabı, yeni bir duruma alışmanın biraz zaman alacağını anlatır."],
+        ["Rüyada beyaz yeni ayakkabı görmek", "Beyaz yeni ayakkabı, temiz bir sayfa ve ferah bir başlangıç olarak yorumlanır."]
+      ],
+      "good": "Çok iyiye yorulur. Yeni başlangıç ve taze fırsatlar anlamına gelir.",
+      "match": ["yeni ayakkabı", "ayakkabı aldım", "ayakkabı almak", "yeni ayakkabılar"]
+    },
+    "en": {
+      "name": "New shoes",
+      "title": "Dreaming of new shoes",
+      "short": "New shoes in a dream point to a fresh start, a new job or a new path opening up.",
+      "meaning": [
+        "New shoes are one of the happiest dreams in older dream books. Buying or wearing them is read as a new job, a new school, a move or a new circle of friends. Lovely shoes that fit just right suggest the new beginning will suit you well.",
+        "If you are on the edge of a change, new shoes may show you are ready to step into it. New shoes often pinch for the first few days. Getting used to a new place takes a little time too, and then it feels easy."
+      ],
+      "variants": [
+        ["Buying new shoes", "Buying new shoes means you are choosing a new direction and are ready for it."],
+        ["Being given new shoes", "Someone buying you shoes suggests they will back you in a new job or plan."],
+        ["New shoes that are too tight", "Tight new shoes show that settling into a new situation will take a bit of time."],
+        ["New white shoes", "Fresh white shoes are read as a clean page and a light, open start."]
+      ],
+      "good": "A very good sign: fresh starts and new chances.",
+      "match": ["new shoes", "bought shoes", "buying shoes", "new sneakers", "new boots"]
+    }
+  },
+  {
+    "id": "losing-shoes",
+    "cat": "objects",
+    "related": ["shoes", "new-shoes", "socks"],
+    "tr": {
+      "name": "Ayakkabı kaybetmek",
+      "title": "Rüyada ayakkabı kaybetmek",
+      "short": "Rüyada ayakkabı kaybetmek yönünü biraz şaşırmak ya da bir rolden, bir alışkanlıktan kurtulmak olarak yorumlanır.",
+      "meaning": [
+        "Ayakkabısını arayıp bulamamak çok sık görülen bir rüyadır. Rüya tabirlerinde bunu bazen bir planın değişmesi, bazen de üstündeki bir yükün kalkması diye yorumlarlar. Ayakkabıyı sonra bulmak ise kısa süren bir kafa karışıklığının ardından yolunu bulacağın şeklinde okunur.",
+        "Bu rüya genelde hayatında bir şeylerin yer değiştirdiği zamanlarda gelir. Bir yerden ayrılmak, bir işi bırakmak ya da yeni bir role girmek gibi. Yalınayak kalmak ilk anda tedirgin edebilir ama aynı zamanda daha sade ve özgür bir hâli de anlatır."
+      ],
+      "variants": [
+        ["Rüyada ayakkabıyı kaybedip bulmak", "Kaybettiğin ayakkabıyı bulmak, kısa bir belirsizliğin ardından işlerin yerine oturacağı olarak yorumlanır."],
+        ["Rüyada misafirlikte ayakkabıyı bulamamak", "Misafirlikte ayakkabını bulamamak, bir ortamdan ayrılmakta zorlandığını ya da orada kendini tam rahat hissetmediğini anlatır."],
+        ["Rüyada tek ayakkabıyı kaybetmek", "Tek ayakkabıyı kaybetmek, yarım kalmış bir işi ya da dengesini bulmaya çalıştığın bir konuyu gösterir."],
+        ["Rüyada ayakkabısız yürümek", "Ayakkabısız yürümek, gösterişten uzak, sade ve rahat bir dönem diye okunur."]
+      ],
+      "good": "Korkutucu değildir. Çoğunlukla bir değişim ya da hafifleme olarak okunur.",
+      "match": ["ayakkabımı kaybettim", "ayakkabımı bulamadım", "ayakkabı kaybetmek", "ayakkabım kayboldu", "yalınayak"]
+    },
+    "en": {
+      "name": "Losing shoes",
+      "title": "Dreaming of losing your shoes",
+      "short": "Losing your shoes in a dream points to feeling a bit unsure of your direction, or slipping out of a role or habit.",
+      "meaning": [
+        "Searching for your shoes and not finding them is a very common dream. Older readings sometimes take it as a plan changing and sometimes as a weight being lifted. Finding the shoes again is read as a short spell of confusion before you find your way.",
+        "This dream often comes when things in your life are shifting places: leaving somewhere, quitting a job or stepping into a new role. Being barefoot can feel unsettling at first, yet it also points to a simpler, freer state."
+      ],
+      "variants": [
+        ["Losing and finding your shoes", "Finding them again suggests things will fall into place after a short uncertain spell."],
+        ["Not finding your shoes at someone's house", "In Turkey shoes come off at the door, so losing them on a visit shows difficulty leaving a setting or not feeling fully at ease there."],
+        ["Losing one shoe", "Losing a single shoe points to an unfinished task or something you are trying to balance."],
+        ["Walking barefoot", "Walking without shoes is read as a simple, unfussy and easy period."]
+      ],
+      "good": "Not a frightening sign. Mostly it points to change or feeling lighter.",
+      "match": ["lost my shoes", "losing shoes", "can't find my shoes", "barefoot", "lost a shoe"]
+    }
+  },
+  {
+    "id": "high-heels",
+    "cat": "objects",
+    "related": ["shoes", "red-dress", "lipstick", "dress"],
+    "tr": {
+      "name": "Topuklu ayakkabı",
+      "title": "Rüyada topuklu ayakkabı görmek",
+      "short": "Rüyada topuklu ayakkabı görmek öz güven, dikkat çekmek ve kendini güçlü hissetmek olarak yorumlanır.",
+      "meaning": [
+        "Topuklu ayakkabı, rüyada kendini daha uzun, daha görünür ve daha güçlü hissetme isteğini anlatır. Eski tabirlerde şık bir topuklu giymek itibar kazanmak, bir davette ya da işte parlamak diye yorumlanır. Yeni bir topuklu almak da kendine güveninin arttığı bir dönem olarak okunur.",
+        "Topuklularla rahatça yürüdüysen kendini taşıdığın role çok yakışıyor demektir. Zorlandıysan ya da düştüysen, belki kendinden çok şey bekliyorsun. Bazen düz bir ayakkabıyla da aynı yere varılır."
+      ],
+      "variants": [
+        ["Rüyada topukluyla rahat yürümek", "Topuklularla rahat yürümek, öz güveninin yerinde olduğu ve beğenileceğin bir dönem olarak yorumlanır."],
+        ["Rüyada topuğun kırılması", "Topuğun kırılması, kendine biraz fazla yüklendiğini ve yavaşlaman gerektiğini söyler."],
+        ["Rüyada kırmızı topuklu görmek", "Kırmızı topuklu, cesaret, neşe ve dikkat çekmek olarak okunur."],
+        ["Rüyada topukluyla düşmek", "Topuklularla düşmek, mahcup olma kaygısıdır. Genelde kimse sandığın kadar fark etmez."]
+      ],
+      "good": "İyiye yorulur. Öz güven ve göz önünde olmak anlamına gelir.",
+      "match": ["topuklu", "topuklu ayakkabı", "stiletto", "topukluyla", "abiye ayakkabı"]
+    },
+    "en": {
+      "name": "High heels",
+      "title": "Dreaming of high heels",
+      "short": "High heels in a dream point to confidence, being noticed and feeling strong.",
+      "meaning": [
+        "Heels in a dream reflect a wish to feel taller, more visible and more powerful. Older readings take wearing elegant heels as gaining standing and shining at an event or at work. Buying a new pair is read as a time when your confidence grows.",
+        "If you walked easily in them, the role you are carrying suits you well. If you wobbled or fell, you may be expecting a lot from yourself. Sometimes flats get you to the same place."
+      ],
+      "variants": [
+        ["Walking easily in heels", "Striding comfortably in heels suggests high confidence and being admired."],
+        ["A heel breaking", "A snapped heel says you are pushing yourself too hard and should slow down."],
+        ["Red high heels", "Red heels are read as courage, fun and turning heads."],
+        ["Falling in heels", "Falling in heels reflects a fear of embarrassment. Usually nobody notices as much as you think."]
+      ],
+      "good": "A good sign: confidence and being in the spotlight.",
+      "match": ["high heels", "heels", "stilettos", "pumps"]
+    }
+  },
+  {
+    "id": "dress",
+    "cat": "objects",
+    "related": ["wedding-dress", "white-dress", "red-dress", "clothes"],
+    "tr": {
+      "name": "Elbise",
+      "title": "Rüyada elbise görmek",
+      "short": "Rüyada elbise görmek kendini nasıl göstermek istediğin, yeni bir dönem ve güzel bir davet olarak yorumlanır.",
+      "meaning": [
+        "Elbise, rüyada insanın dünyaya nasıl görünmek istediğini anlatır. Eski tabirlerde yeni ve güzel bir elbise giymek sevinç, bir kutlama ya da hayatında açılacak yeni bir sayfa diye yorumlanır. Elbisenin rengi ve kumaşı da yorumu değiştirir: ipek rahatlık, pamuk sadelik, parlak kumaş neşe olarak okunur.",
+        "Rüyada elbise sana yakıştıysa kendinle barışık olduğun bir dönemdesin. Elbise üstüne olmadıysa, belki sana uymayan bir beklentiye kendini sığdırmaya çalışıyorsun. Kendi tarzını seçmek sana iyi gelecek."
+      ],
+      "variants": [
+        ["Rüyada yeni elbise giymek", "Yeni elbise giymek, yeni bir dönem ve sevindirici bir davet olarak yorumlanır."],
+        ["Rüyada elbise denemek", "Elbise denemek, önündeki seçenekleri tartıp sana en uygun olanı aradığını anlatır."],
+        ["Rüyada yırtık elbise görmek", "Yırtık elbise, kısa süren bir mahcubiyet kaygısı ya da onarılacak küçük bir kırgınlık diye okunur."],
+        ["Rüyada uzun elbise giymek", "Uzun elbise, zarif ve gösterişli bir ortamda bulunacağın bir dönem olarak yorumlanır."],
+        ["Rüyada elbise dikmek", "Elbise dikmek, kendi hayatına kendi elinle biçim vereceğin anlamına gelir."]
+      ],
+      "good": "İyiye yorulur. Yeni dönem, davet ve kendini iyi hissetmek anlamına gelir.",
+      "match": ["elbise", "elbisemi", "elbiseyi", "abiye", "entari", "fistan"]
+    },
+    "en": {
+      "name": "Dress",
+      "title": "Dreaming of a dress",
+      "short": "A dress in a dream is about how you want to present yourself, a new chapter and a happy invitation.",
+      "meaning": [
+        "A dress shows how you want the world to see you. Older dream books read putting on a lovely new dress as joy, a celebration or a new page in your life. Colour and fabric shift the meaning: silk for ease, cotton for simplicity, shiny fabric for fun.",
+        "If the dress looked great on you, you are at ease with yourself these days. If it didn't fit, you may be squeezing yourself into an expectation that isn't yours. Choosing your own style will do you good."
+      ],
+      "variants": [
+        ["Wearing a new dress", "A new dress points to a fresh chapter and a happy invitation."],
+        ["Trying on dresses", "Trying dresses on shows you are weighing your options and looking for what suits you best."],
+        ["A torn dress", "A torn dress is read as a passing fear of embarrassment or a small hurt that can be mended."],
+        ["A long gown", "A long gown suggests a time when you'll be somewhere elegant and special."],
+        ["Sewing a dress", "Sewing a dress means you will shape your life with your own hands."]
+      ],
+      "good": "A good sign: a new chapter, invitations and feeling good in your skin.",
+      "match": ["dress", "dresses", "gown", "evening dress", "frock"]
+    }
+  },
+  {
+    "id": "wedding-dress",
+    "cat": "objects",
+    "related": ["white-dress", "wedding-ring", "dress", "engagement-ring"],
+    "tr": {
+      "name": "Gelinlik",
+      "title": "Rüyada gelinlik görmek",
+      "short": "Rüyada gelinlik görmek büyük bir değişim, mutlu bir haber ya da hayatında yeni bir döneme geçmek olarak yorumlanır.",
+      "meaning": [
+        "Gelinlik, rüyalarda hayatın en heyecanlı geçişlerinden birini temsil eder. Eski rüya kitaplarında temiz ve güzel bir gelinlik giymek sevinçli bir haber, aile içinde bir kutlama ya da gönlüne göre bir değişim diye yorumlanır. Bekâr bir kız için bu rüya, istediği bir hayata adım atması şeklinde okunur.",
+        "Gelinlik her zaman evlilik anlamına gelmez. Yeni bir işe, yeni bir şehre ya da kendinle ilgili büyük bir karara hazırlandığında da görülür. Rüyada heyecanlandıysan bu değişime hazırsın. Gerildiysen, acele etmeden kendi temponda ilerlemek sana iyi gelir."
+      ],
+      "variants": [
+        ["Rüyada gelinlik giymek", "Gelinlik giymek, yeni bir döneme mutlulukla adım atacağın olarak yorumlanır."],
+        ["Rüyada gelinlik denemek", "Gelinlik denemek, büyük bir karar öncesinde seçeneklerini tarttığını anlatır."],
+        ["Rüyada gelinliğin kirlenmesi", "Gelinliğin lekelenmesi, her şeyin kusursuz olması gerektiği kaygısıdır. Küçük aksilikler güzel günleri bozmaz."],
+        ["Rüyada evli biri olarak gelinlik giymek", "Evliyken gelinlik giymek, ilişkinde ya da evinde tazelenme ve yeni bir heyecan diye okunur."],
+        ["Rüyada başkasını gelinlikle görmek", "Bir arkadaşını gelinlikle görmek, onun adına sevineceğin bir haber olarak yorumlanır."]
+      ],
+      "good": "Çoğunlukla iyiye yorulur. Sevinç, değişim ve yeni bir dönem anlamına gelir.",
+      "match": ["gelinlik", "gelinliği", "gelinlikle", "gelin olmak", "gelin oldum"]
+    },
+    "en": {
+      "name": "Wedding dress",
+      "title": "Dreaming of a wedding dress",
+      "short": "A wedding dress in a dream points to a big change, happy news or stepping into a new stage of life.",
+      "meaning": [
+        "A wedding dress stands for one of life's most exciting transitions. Older readings take wearing a clean, lovely wedding dress as happy news, a family celebration or a change you truly want. For a single woman it is read as stepping into the life she has been hoping for.",
+        "It doesn't always mean marriage. It often shows up before a new job, a move to a new city or a big personal decision. If you felt excited, you are ready. If you felt tense, moving at your own pace will suit you better."
+      ],
+      "variants": [
+        ["Wearing a wedding dress", "Wearing one suggests you will step into a new stage happily."],
+        ["Trying on wedding dresses", "Trying them on shows you are weighing your options before a big choice."],
+        ["A stained wedding dress", "A stain reflects pressure for everything to be perfect. Small mishaps don't spoil good days."],
+        ["Wearing a wedding dress when already married", "A married woman in a wedding dress is read as fresh excitement in her relationship or home."],
+        ["Seeing a friend in a wedding dress", "A friend in a wedding gown points to news you will be happy to hear for her."]
+      ],
+      "good": "Mostly a good sign: joy, change and a new chapter.",
+      "match": ["wedding dress", "wedding gown", "bridal gown", "bride dress"]
+    }
+  },
+  {
+    "id": "white-dress",
+    "cat": "objects",
+    "related": ["wedding-dress", "dress", "red-dress"],
+    "tr": {
+      "name": "Beyaz elbise",
+      "title": "Rüyada beyaz elbise görmek",
+      "short": "Rüyada beyaz elbise görmek temiz bir sayfa, iç huzuru ve aydınlık bir dönem olarak yorumlanır.",
+      "meaning": [
+        "Beyaz, rüya tabirlerinde ferahlığın ve temizliğin rengidir. Beyaz bir elbise giymek eski tabirlerde gönül rahatlığı, sağlık ve sıkıntıların geride kalması diye yorumlanır. Beyaz elbiseyle güneşli bir yerde olmak da önündeki aydınlık günler olarak okunur.",
+        "Yeni bir başlangıç yapmak istediğin, eski bir dertten sıyrıldığın dönemlerde beyaz elbise görmek sık olur. Rüyada kendini hafif ve rahat hissettiysen içinde bir ferahlama başlamış demektir. Elbise lekelendiyse, kendinden kusursuzluk beklemeyi biraz bırakabilirsin."
+      ],
+      "variants": [
+        ["Rüyada uzun beyaz elbise görmek", "Uzun beyaz elbise, zarif ve huzurlu bir dönem olarak yorumlanır."],
+        ["Rüyada beyaz elbisenin kirlenmesi", "Beyaz elbisenin lekelenmesi, her şeyin kusursuz olması gerektiği düşüncesinden yorulduğunu anlatır."],
+        ["Rüyada beyaz elbise hediye almak", "Beyaz elbise hediye almak, biriyle arandaki kırgınlığın geçeceği ve temiz bir sayfa açılacağı diye okunur."],
+        ["Rüyada beyaz elbiseyle dans etmek", "Beyaz elbiseyle dans etmek, yaklaşan bir kutlama ve neşeli günler olarak yorumlanır."]
+      ],
+      "good": "Çok iyiye yorulur. Ferahlık, huzur ve temiz bir başlangıç anlamına gelir.",
+      "match": ["beyaz elbise", "beyaz elbiseli", "beyazlar giymiş", "beyaz giymek"]
+    },
+    "en": {
+      "name": "White dress",
+      "title": "Dreaming of a white dress",
+      "short": "A white dress in a dream points to a clean slate, inner calm and a bright stretch ahead.",
+      "meaning": [
+        "White is the colour of freshness and clarity in dream books. Wearing a white dress is read as peace of mind, good health and troubles left behind. Being somewhere sunny in a white dress suggests bright days ahead.",
+        "White dresses often appear when you want to start over or have just shaken off an old worry. If you felt light and easy, a sense of relief has already begun. If the dress got stained, you can let go of expecting perfection from yourself."
+      ],
+      "variants": [
+        ["A long white dress", "A long white dress points to a graceful, peaceful time."],
+        ["A white dress getting dirty", "A stained white dress shows you are tired of feeling everything must be flawless."],
+        ["Being given a white dress", "Receiving a white dress suggests a rift healing and a clean page with someone."],
+        ["Dancing in a white dress", "Dancing in white points to a celebration and cheerful days."]
+      ],
+      "good": "A very good sign: relief, calm and a clean start.",
+      "match": ["white dress", "dressed in white", "wearing white", "white gown"]
+    }
+  },
+  {
+    "id": "red-dress",
+    "cat": "objects",
+    "related": ["dress", "lipstick", "high-heels", "white-dress"],
+    "tr": {
+      "name": "Kırmızı elbise",
+      "title": "Rüyada kırmızı elbise görmek",
+      "short": "Rüyada kırmızı elbise görmek cesaret, tutku, dikkat çekmek ve canlı bir dönem olarak yorumlanır.",
+      "meaning": [
+        "Kırmızı, rüyalarda enerjinin ve cesaretin rengidir. Eski tabirlerde kırmızı bir elbise giymek neşeli bir davet, kutlama ya da hayatına gelecek heyecanlı bir gelişme diye yorumlanır. Bizde kırmızı aynı zamanda gelin kuşağının rengidir, bu yüzden aile içinde sevinçli bir haber olarak da okunur.",
+        "Kırmızı elbiseyle kendini güzel hissettiysen öz güvenin yükseliyor ve görünmekten çekinmiyorsun demektir. Utandıysan, belki biraz daha cesur olmak istiyorsun ama henüz adım atmadın. Rüyan bu cesareti zaten taşıdığını söylüyor olabilir."
+      ],
+      "variants": [
+        ["Rüyada kırmızı elbise giymek", "Kırmızı elbise giymek, cesur bir adım atacağın ve dikkat çekeceğin bir dönem olarak yorumlanır."],
+        ["Rüyada kırmızı elbise almak", "Kırmızı elbise almak, kendine güvenini tazelemek ve bir davete hazırlanmak diye okunur."],
+        ["Rüyada başkasını kırmızı elbiseyle görmek", "Bir kadını kırmızı elbiseyle görmek, onun neşesine ve cesaretine özendiğini anlatabilir."],
+        ["Rüyada kırmızı elbiseyle dans etmek", "Kırmızı elbiseyle dans etmek, hayatın tadını çıkaracağın canlı bir dönem olarak yorumlanır."]
+      ],
+      "good": "İyiye yorulur. Cesaret, neşe ve canlılık anlamına gelir.",
+      "match": ["kırmızı elbise", "kırmızı elbiseli", "kırmızı giymek", "kırmızılar giymiş"]
+    },
+    "en": {
+      "name": "Red dress",
+      "title": "Dreaming of a red dress",
+      "short": "A red dress in a dream points to courage, passion, standing out and a lively stretch of life.",
+      "meaning": [
+        "Red is the colour of energy and boldness in dreams. Older readings take wearing a red dress as a fun invitation, a celebration or something exciting coming your way. In Turkey a red sash is part of the traditional bridal outfit, so red is also read as happy family news.",
+        "If you felt beautiful in the red dress, your confidence is rising and you don't mind being seen. If you felt shy, you may want to be bolder but haven't made the move yet. The dream hints you already have that courage."
+      ],
+      "variants": [
+        ["Wearing a red dress", "Wearing red points to taking a brave step and catching eyes."],
+        ["Buying a red dress", "Buying one is read as refreshing your confidence and getting ready for an invitation."],
+        ["Another woman in a red dress", "Seeing another woman in red can show you admire her spirit and nerve."],
+        ["Dancing in a red dress", "Dancing in red points to a vivid time when you enjoy life to the full."]
+      ],
+      "good": "A good sign: courage, fun and vitality.",
+      "match": ["red dress", "wearing red", "dressed in red", "red gown"]
+    }
+  },
+  {
+    "id": "coat",
+    "cat": "objects",
+    "related": ["scarf", "hat", "umbrella", "blanket"],
+    "tr": {
+      "name": "Mont",
+      "title": "Rüyada mont görmek",
+      "short": "Rüyada mont ya da palto görmek korunmak, kendini güvende hissetmek ve zor bir dönemi sağlam atlatmak olarak yorumlanır.",
+      "meaning": [
+        "Mont ve palto, soğuğa karşı insanı korur. Eski tabirlerde kalın ve sıcak bir palto giymek sıkıntılardan korunmak, rahat bir kış ve ailenin desteği diye yorumlanır. Yeni bir mont almak da işinde ya da evinde kendini daha güvende hissedeceğin bir dönem olarak okunur.",
+        "Rüyada montuna sıkı sıkı sarıldıysan, son günlerde kendini korumaya ihtiyaç duyuyor olabilirsin. Montu çıkardıysan, artık biraz rahatlayıp insanlara açılmaya hazırsın. Birine montunu vermek ise ona duyduğun şefkati anlatır."
+      ],
+      "variants": [
+        ["Rüyada yeni mont almak", "Yeni mont almak, güven veren bir değişiklik ve rahat bir dönem olarak yorumlanır."],
+        ["Rüyada montu kaybetmek", "Montunu kaybetmek, bir süre kendini biraz açıkta hissetmeyi anlatır. Yanındakilerden destek istemek iyi gelir."],
+        ["Rüyada birine montunu vermek", "Montunu birine vermek, o kişiyi koruma isteği ve cömertlik diye okunur."],
+        ["Rüyada yırtık mont görmek", "Yırtık mont, kendini biraz yorgun ve savunmasız hissettiğin bir dönemi gösterir."]
+      ],
+      "good": "İyiye yorulur. Korunmak ve güven anlamına gelir.",
+      "match": ["mont", "palto", "kaban", "ceket", "trençkot", "montu"]
+    },
+    "en": {
+      "name": "Coat",
+      "title": "Dreaming of a coat",
+      "short": "A coat in a dream points to protection, feeling safe and getting through a tough period in one piece.",
+      "meaning": [
+        "A coat keeps out the cold. Older dream books read a thick, warm coat as shelter from trouble, an easy winter and family support. Buying a new coat suggests a stretch where you feel more secure at work or at home.",
+        "If you were pulling your coat tight, you may feel a need to protect yourself lately. Taking it off shows you are ready to relax and open up to people. Giving your coat to someone reflects tenderness towards them."
+      ],
+      "variants": [
+        ["Buying a new coat", "A new coat suggests a reassuring change and a comfortable time."],
+        ["Losing your coat", "Losing your coat reflects feeling a little exposed for a while. Asking people close to you for support helps."],
+        ["Giving your coat to someone", "Handing over your coat is read as wanting to protect that person and being generous."],
+        ["A torn coat", "A torn coat points to feeling worn out and a bit unguarded."]
+      ],
+      "good": "A good sign: protection and security.",
+      "match": ["coat", "coats", "jacket", "overcoat", "parka", "trench coat"]
+    }
+  },
+  {
+    "id": "scarf",
+    "cat": "objects",
+    "related": ["coat", "hat", "clothes", "gift"],
+    "tr": {
+      "name": "Eşarp",
+      "title": "Rüyada eşarp görmek",
+      "short": "Rüyada eşarp, şal ya da atkı görmek sıcaklık, zarif bir dokunuş ve sevilen birinden gelen ilgi olarak yorumlanır.",
+      "meaning": [
+        "Eşarp, şal ve atkı insanı hem ısıtır hem de bir kıyafete renk katar. Halk arasında ipek ya da renkli bir eşarp görmek neşe, zarafet ve güzel bir hediye diye yorumlanır. Örgü bir atkı ise birinin seni düşündüğü, sana emek verdiği şeklinde okunur.",
+        "Eşarbın rengi ve dokusu rüyanın havasını belirler. Yumuşak ve sevdiğin bir desen gördüysen, kendine iyi davrandığın rahat bir dönemdesin. Rüzgârda uçan bir eşarp, kafanı dağıtmak ve biraz hafiflemek istediğini anlatır."
+      ],
+      "variants": [
+        ["Rüyada ipek eşarp görmek", "İpek eşarp, zarif bir dönem ve beğeni toplayacağın bir ortam olarak yorumlanır."],
+        ["Rüyada eşarp hediye almak", "Eşarp hediye almak, seni iyi tanıyan birinden gelecek ilgi ve sevgi diye okunur."],
+        ["Rüyada atkı örmek", "Atkı örmek, sevdiklerin için emek vermek ve sabırla güzel bir şey üretmek olarak yorumlanır."],
+        ["Rüyada eşarbın rüzgârda uçması", "Eşarbın uçup gitmesi, bir şeyi kontrol etmeyi bırakıp rahatlamak istediğini anlatır."],
+        ["Rüyada renkli şal görmek", "Renkli şal, neşeli bir buluşma ve hayatına gelecek canlılık olarak okunur."]
+      ],
+      "good": "İyiye yorulur. Sıcaklık, zarafet ve ilgi anlamına gelir.",
+      "match": ["eşarp", "şal", "atkı", "fular", "başörtüsü", "yazma", "tülbent"]
+    },
+    "en": {
+      "name": "Scarf",
+      "title": "Dreaming of a scarf",
+      "short": "A scarf or shawl in a dream points to warmth, a graceful touch and attention from someone who cares.",
+      "meaning": [
+        "Scarves and shawls keep you warm and add colour to an outfit. Older readings take a silk or colourful scarf as cheerfulness, elegance and a lovely present. A hand-knitted scarf is read as someone thinking of you and putting effort into you.",
+        "The colour and feel of the scarf set the mood of the dream. A soft pattern you love suggests an easy stretch where you are kind to yourself. A scarf blowing away in the wind shows a wish to clear your head and lighten up."
+      ],
+      "variants": [
+        ["A silk scarf", "A silk scarf points to an elegant time and being admired."],
+        ["Being given a scarf", "Receiving a scarf suggests warmth from someone who knows you well."],
+        ["Knitting a scarf", "Knitting one is read as putting effort into people you love and patiently making something nice."],
+        ["A scarf blowing away", "A scarf flying off shows you want to stop holding on so tightly and relax."],
+        ["A colourful shawl", "A bright shawl points to a cheerful get-together and more colour in your life."]
+      ],
+      "good": "A good sign: warmth, grace and care.",
+      "match": ["scarf", "scarves", "shawl", "headscarf", "pashmina", "bandana"]
+    }
+  },
+  {
+    "id": "hat",
+    "cat": "objects",
+    "related": ["scarf", "coat", "crown", "glasses"],
+    "tr": {
+      "name": "Şapka",
+      "title": "Rüyada şapka görmek",
+      "short": "Rüyada şapka görmek üstlendiğin bir rol, saygınlık ya da kendini yeni bir tarzla ifade etmek olarak yorumlanır.",
+      "meaning": [
+        "Şapka, rüyalarda üstlenilen bir rolün işaretidir. Eski tabirlerde şık bir şapka takmak itibar kazanmak, yeni bir görev ya da çevrede sözü dinlenen biri olmak diye yorumlanır. Güneş şapkası tatil ve dinlenme, bere de rahat ve sıcak bir dönem olarak okunur.",
+        "Rüyada farklı farklı şapkalar denediysen, hayatında aynı anda birkaç rolü idare etmeye çalışıyorsun demektir. Şapkanın rüzgârda uçması, bir sorumluluğun elinden kayması ya da biraz serbest kalmak istemen olarak yorumlanır."
+      ],
+      "variants": [
+        ["Rüyada şapka takmak", "Şapka takmak, yeni bir role ya da göreve hazır olduğun olarak yorumlanır."],
+        ["Rüyada şapkanın uçması", "Şapkanın uçup gitmesi, bir rolden kısa süre uzaklaşma isteği diye okunur."],
+        ["Rüyada hasır şapka görmek", "Hasır şapka, yaklaşan bir tatil ya da güneşli, keyifli günler olarak yorumlanır."],
+        ["Rüyada şapka hediye almak", "Şapka hediye almak, birinin sana yeni bir sorumluluk vereceği ya da seni takdir edeceği anlamına gelir."]
+      ],
+      "good": "İyiye yorulur. Saygınlık ve yeni bir rol anlamına gelir.",
+      "match": ["şapka", "şapkası", "şapkayı", "bere", "kasket", "hasır şapka"]
+    },
+    "en": {
+      "name": "Hat",
+      "title": "Dreaming of a hat",
+      "short": "A hat in a dream points to a role you are taking on, respect or expressing yourself in a new style.",
+      "meaning": [
+        "Hats in dreams mark the roles we play. Older readings take wearing a stylish hat as gaining standing, a new duty or being someone whose word counts. A sun hat suggests holidays and rest, and a beanie a cosy, easy stretch.",
+        "If you tried on lots of hats, you may be juggling several roles at once. A hat blowing away is read as a responsibility slipping from your hands, or simply a wish to be off duty for a while."
+      ],
+      "variants": [
+        ["Wearing a hat", "Putting on a hat suggests you are ready for a new role or task."],
+        ["A hat blowing away", "A hat flying off is read as wanting a short break from a role."],
+        ["A straw hat", "A straw hat points to a holiday coming or sunny, easy days."],
+        ["Being given a hat", "Receiving a hat means someone will hand you a new responsibility or show appreciation."]
+      ],
+      "good": "A good sign: respect and a new role.",
+      "match": ["hat", "hats", "cap", "beanie", "beret", "straw hat"]
+    }
+  },
+  {
+    "id": "glasses",
+    "cat": "objects",
+    "related": ["mirror", "book", "lamp", "camera"],
+    "tr": {
+      "name": "Gözlük",
+      "title": "Rüyada gözlük görmek",
+      "short": "Rüyada gözlük görmek bir konuyu daha net görmek, farklı bir bakış açısı ve dikkatli olmak olarak yorumlanır.",
+      "meaning": [
+        "Gözlük, rüyada görüşü netleştiren bir araçtır. Eski tabirlerde gözlük takmak bir konuda gerçeği görmek, akıllıca bir karar vermek diye yorumlanır. Yeni gözlük almak da olaylara farklı bir açıdan bakmaya başlayacağın bir dönem olarak okunur.",
+        "Kafanı karıştıran bir konu varsa gözlük, onu daha net görmek istediğini anlatıyor olabilir. Gözlüğünü kaybetmek ya da kırmak, bir konuda biraz bulanık hissettiğini gösterir. Bir arkadaşın fikrini almak sana netlik kazandırabilir."
+      ],
+      "variants": [
+        ["Rüyada gözlük takmak", "Gözlük takmak, bir konuyu açıkça göreceğin ve doğru kararı vereceğin olarak yorumlanır."],
+        ["Rüyada gözlüğün kırılması", "Gözlüğün kırılması, bakış açını değiştirmen gereken bir durum diye okunur."],
+        ["Rüyada güneş gözlüğü takmak", "Güneş gözlüğü, keyifli bir tatil ya da bir şeyi bir süre biraz uzaktan izleme isteği olarak yorumlanır."],
+        ["Rüyada gözlüğü kaybetmek", "Gözlüğünü kaybetmek, bir konuda yolunu tam göremediğin hissini anlatır. Acele etmemek iyi olur."]
+      ],
+      "good": "İyiye yorulur. Netlik ve doğru karar anlamına gelir.",
+      "match": ["gözlük", "gözlüğü", "gözlüğümü", "güneş gözlüğü", "lens"]
+    },
+    "en": {
+      "name": "Glasses",
+      "title": "Dreaming of glasses",
+      "short": "Glasses in a dream point to seeing a situation more clearly, a fresh point of view and paying attention.",
+      "meaning": [
+        "Glasses sharpen what you see. Older dream books read putting on glasses as seeing the truth of a matter and making a wise decision. Getting new glasses suggests you will start looking at things from a different angle.",
+        "If something has been confusing you, glasses may show you want to see it clearly. Losing or breaking them reflects feeling a bit blurry about it. A friend's opinion could bring things into focus."
+      ],
+      "variants": [
+        ["Wearing glasses", "Wearing glasses suggests you will see a matter plainly and choose well."],
+        ["Glasses breaking", "Broken glasses point to a situation where you need to change your perspective."],
+        ["Wearing sunglasses", "Sunglasses suggest a fun holiday or a wish to watch something from a little distance for now."],
+        ["Losing your glasses", "Losing your glasses reflects not quite seeing the way forward. Taking your time is wise."]
+      ],
+      "good": "A good sign: clarity and good decisions.",
+      "match": ["glasses", "spectacles", "sunglasses", "eyeglasses", "contact lenses"]
+    }
+  },
+  {
+    "id": "socks",
+    "cat": "objects",
+    "related": ["shoes", "clothes", "underwear"],
+    "tr": {
+      "name": "Çorap",
+      "title": "Rüyada çorap görmek",
+      "short": "Rüyada çorap görmek rahatlık, küçük gündelik dertler ve evde sıcaklık olarak yorumlanır.",
+      "meaning": [
+        "Çorap, rüyada gündelik hayatın küçük ve sıcak ayrıntılarını anlatır. Rüya tabirlerinde temiz ve yeni çorap giymek rahat bir dönem ve ev içinde huzur diye yorumlanır. Yün çorap ise birinin seni kolladığı, sana sıcaklık verdiği şeklinde okunur.",
+        "Delik çorap görmek, ertelediğin küçük işlerin seni biraz yorduğunu anlatabilir. Tek çorabını arayıp bulamamak da dağınık geçen bir haftanın yansımasıdır. Birkaç küçük işi halletmek bile içini ferahlatacaktır."
+      ],
+      "variants": [
+        ["Rüyada yeni çorap giymek", "Yeni çorap giymek, rahat ve keyifli bir dönem olarak yorumlanır."],
+        ["Rüyada delik çorap görmek", "Delik çorap, ertelediğin küçük işlere biraz vakit ayırman gerektiğini söyler."],
+        ["Rüyada tek çorap görmek", "Eşi kaybolmuş çorap, aradığın bir dengeyi ya da yarım kalmış bir konuşmayı anlatır."],
+        ["Rüyada yün çorap örmek", "Yün çorap örmek, sevdiklerin için emek vermek ve evde sıcak günler diye okunur."]
+      ],
+      "good": "Genelde iyiye yorulur. Rahatlık ve sıcaklık anlamına gelir.",
+      "match": ["çorap", "çorabı", "çoraplar", "çorabımı", "külotlu çorap"]
+    },
+    "en": {
+      "name": "Socks",
+      "title": "Dreaming of socks",
+      "short": "Socks in a dream point to comfort, small daily worries and warmth at home.",
+      "meaning": [
+        "Socks stand for the small, cosy details of everyday life. Older readings take clean new socks as an easy stretch and calm at home. Wool socks suggest someone looking out for you and keeping you warm.",
+        "Socks with holes can show that little jobs you keep putting off are wearing you down. Hunting for a missing sock mirrors a messy week. Sorting out even a few small tasks will clear your head."
+      ],
+      "variants": [
+        ["Putting on new socks", "New socks suggest a comfortable, pleasant time."],
+        ["Socks with holes", "Holey socks say to set aside some time for small chores."],
+        ["A single odd sock", "A lone sock points to a balance you are looking for or an unfinished conversation."],
+        ["Knitting wool socks", "Knitting socks is read as caring for people you love and warm days at home."]
+      ],
+      "good": "Mostly a good sign: comfort and warmth.",
+      "match": ["sock", "socks", "tights", "stockings"]
+    }
+  },
+  {
+    "id": "underwear",
+    "cat": "objects",
+    "related": ["clothes", "socks", "dirty-laundry"],
+    "tr": {
+      "name": "İç çamaşırı",
+      "title": "Rüyada iç çamaşırı görmek",
+      "short": "Rüyada iç çamaşırı görmek mahremiyetin, kendine dair kimseye göstermediğin yanlar ve kendini rahat hissetmek olarak yorumlanır.",
+      "meaning": [
+        "İç çamaşırı, rüyada insanın en özel alanını anlatır. Eski tabirlerde temiz ve yeni iç çamaşırı görmek gönül rahatlığı, kendine özen göstermek ve sağlıklı bir dönem diye yorumlanır. Şık bir iç çamaşırı da öz güvenin arttığı bir zaman olarak okunur.",
+        "Rüyada kendini iç çamaşırıyla kalabalık bir yerde gördüysen, bu çok sık görülen bir rüyadır ve genelde hazırlıksız yakalanma kaygısını anlatır. Yeni bir ortamda ya da sunum öncesinde gelebilir. Kimse sandığın kadar seni yargılamıyor."
+      ],
+      "variants": [
+        ["Rüyada iç çamaşırıyla dışarıda olmak", "İç çamaşırıyla dışarıda olmak, hazırlıksız görünme korkusudur. Genelde bir sınav ya da sunum öncesinde görülür."],
+        ["Rüyada yeni iç çamaşırı almak", "Yeni iç çamaşırı almak, kendine özen göstermek ve öz güven tazelemek olarak yorumlanır."],
+        ["Rüyada iç çamaşırı yıkamak", "İç çamaşırı yıkamak, sadece kendini ilgilendiren bir konuyu sessizce çözmek diye okunur."],
+        ["Rüyada yırtık iç çamaşırı görmek", "Yırtık iç çamaşırı, kendine biraz daha iyi bakman gerektiğini söyleyen hafif bir işarettir."]
+      ],
+      "good": "Nötr ya da iyiye yorulur. Temiz ve yeni iç çamaşırı gönül rahatlığı anlamına gelir.",
+      "match": ["iç çamaşırı", "külot", "sütyen", "pijama", "atlet", "fanila"]
+    },
+    "en": {
+      "name": "Underwear",
+      "title": "Dreaming of underwear",
+      "short": "Underwear in a dream is about privacy, the parts of yourself you keep to yourself and feeling at ease.",
+      "meaning": [
+        "Underwear stands for your most private space. Older readings take clean, new underwear as peace of mind, taking care of yourself and good health. Pretty lingerie is read as a time when your confidence rises.",
+        "Being out in public in your underwear is one of the most common dreams, and it usually reflects a fear of being caught unprepared. It tends to show up before a new job or a presentation. People are judging you far less than you fear."
+      ],
+      "variants": [
+        ["Being in public in your underwear", "Being out in your underwear reflects a fear of looking unprepared, often before an exam or a presentation."],
+        ["Buying new underwear", "New underwear is read as self-care and a boost in confidence."],
+        ["Washing underwear", "Washing underwear suggests quietly sorting out a private matter."],
+        ["Torn underwear", "Torn underwear is a gentle hint to look after yourself a bit better."]
+      ],
+      "good": "Neutral to good. Clean new underwear means peace of mind.",
+      "match": ["underwear", "lingerie", "bra", "panties", "pyjamas", "pajamas", "boxers"]
+    }
+  },
+  {
+    "id": "clothes",
+    "cat": "objects",
+    "related": ["dress", "dirty-laundry", "coat", "shoes"],
+    "tr": {
+      "name": "Kıyafet",
+      "title": "Rüyada kıyafet görmek",
+      "short": "Rüyada kıyafet görmek kendini nasıl gösterdiğin, ruh hâlin ve hayatındaki değişiklikler olarak yorumlanır.",
+      "meaning": [
+        "Kıyafetler rüyada insanın dışarıya gösterdiği yüzü anlatır. Eski tabirlerde yeni ve temiz kıyafet giymek durumun iyileşmesi, sevinç ve itibar diye yorumlanır. Eski kıyafetler ise geçmişe dair bir özlem ya da alıştığın bir düzen olarak okunur.",
+        "Rüyada dolabını karıştırıp ne giyeceğine karar veremediysen, hayatında bir seçim yapmak üzeresin demektir. Kıyafetini değiştirmek de bir dönemi kapatıp yenisine geçme isteğini anlatır. Rahat ettiğin kıyafet, sana en iyi gelen yolu gösterir."
+      ],
+      "variants": [
+        ["Rüyada yeni kıyafet almak", "Yeni kıyafet almak, yeni bir dönem ve kendini yenileme isteği olarak yorumlanır."],
+        ["Rüyada eski kıyafetler görmek", "Eski kıyafetler, geçmişte kalan bir dönemi ya da eski bir dostu özlemek diye okunur."],
+        ["Rüyada kıyafet değiştirmek", "Kıyafet değiştirmek, hayatında bir rol ya da tarz değişikliği olarak yorumlanır."],
+        ["Rüyada dolap dolusu kıyafet görmek", "Dolu bir dolap, önünde çok seçenek olduğunu ve bolluk içinde bir dönemi anlatır."],
+        ["Rüyada kıyafet hediye etmek", "Birine kıyafet hediye etmek, ona destek olmak ve sevgini göstermek olarak okunur."]
+      ],
+      "good": "Genelde iyiye yorulur. Yeni ve temiz kıyafet iyileşme ve sevinç anlamına gelir.",
+      "match": ["kıyafet", "kıyafetler", "giysi", "giysiler", "elbiseler", "üst baş", "gardırop"]
+    },
+    "en": {
+      "name": "Clothes",
+      "title": "Dreaming of clothes",
+      "short": "Clothes in a dream are about how you present yourself, your mood and the changes in your life.",
+      "meaning": [
+        "Clothes show the face you turn to the world. Older readings take wearing new, clean clothes as things improving, joy and respect. Old clothes are read as nostalgia or a familiar routine you lean on.",
+        "If you were digging through your wardrobe and couldn't decide what to wear, you are about to make a choice in your life. Changing clothes shows a wish to close one chapter and start another. Whatever felt comfortable points to what suits you best."
+      ],
+      "variants": [
+        ["Buying new clothes", "New clothes suggest a new chapter and a wish to refresh yourself."],
+        ["Old clothes", "Old clothes are read as missing a past period or an old friend."],
+        ["Changing clothes", "Changing clothes points to a shift in role or style."],
+        ["A wardrobe full of clothes", "A packed wardrobe shows many options and a time of plenty."],
+        ["Giving clothes as a gift", "Giving someone clothes is read as supporting them and showing affection."]
+      ],
+      "good": "Mostly a good sign. New, clean clothes mean things improving and joy.",
+      "match": ["clothes", "clothing", "outfit", "outfits", "wardrobe", "garments"]
+    }
+  },
+  {
+    "id": "dirty-laundry",
+    "cat": "objects",
+    "related": ["clothes", "underwear", "towel", "bucket"],
+    "tr": {
+      "name": "Kirli çamaşır",
+      "title": "Rüyada kirli çamaşır görmek",
+      "short": "Rüyada kirli çamaşır görmek ertelenmiş işler, çözülmeyi bekleyen küçük meseleler ve ferahlama isteği olarak yorumlanır.",
+      "meaning": [
+        "Kirli çamaşır yığını, rüyada birikmiş işleri ve konuşulmamış konuları anlatır. Eski tabirler bunu kötü bir işaret saymaz, sadece toparlanma zamanının geldiği diye yorumlar. Çamaşırları yıkayıp ipe asmak ise sıkıntıların temizlenmesi, ferahlık ve yeni bir sayfa olarak okunur.",
+        "Kafanda ertelediğin işler birikmişse bu rüya gelebilir. Hepsini bir günde bitirmen gerekmiyor. Birini halletmek bile içini rahatlatır. Rüyada çamaşırları yıkadıysan, bu rahatlamaya zaten başlamışsın demektir."
+      ],
+      "variants": [
+        ["Rüyada çamaşır yıkamak", "Çamaşır yıkamak, dertlerden arınmak ve ferahlamak olarak yorumlanır."],
+        ["Rüyada çamaşır asmak", "Temiz çamaşırları ipe asmak, bir konunun çözüldüğü ve içinin rahatladığı diye okunur."],
+        ["Rüyada kirli çamaşır yığını görmek", "Yığın hâlinde kirli çamaşır, ertelenen işleri sırayla halletme zamanı olarak yorumlanır."],
+        ["Rüyada başkasının kirli çamaşırını görmek", "Başkasının kirli çamaşırı, birinin sırrına tanık olmak ya da başkasının derdine kafa yormak diye okunur."]
+      ],
+      "good": "Kötüye yorulmaz. Toparlanma ve ferahlama zamanı anlamına gelir.",
+      "match": ["kirli çamaşır", "çamaşır", "çamaşırlar", "çamaşır makinesi", "çamaşır yıkamak", "çamaşır sepeti"]
+    },
+    "en": {
+      "name": "Dirty laundry",
+      "title": "Dreaming of dirty laundry",
+      "short": "Dirty laundry in a dream points to chores you have put off, small matters waiting to be sorted and a wish to feel fresh.",
+      "meaning": [
+        "A pile of dirty laundry stands for jobs that have built up and things left unsaid. Older dream books don't treat it as a bad sign, only as a cue that it is time to tidy up. Washing the clothes and hanging them out is read as troubles clearing, freshness and a new page.",
+        "This dream often comes when your to-do list has quietly grown. You don't have to clear it all in a day. Ticking off one thing will already help. If you were washing in the dream, that relief has already started."
+      ],
+      "variants": [
+        ["Doing laundry", "Washing clothes is read as clearing worries and feeling fresh again."],
+        ["Hanging laundry out", "Hanging clean washing outside suggests a matter resolved and a lighter heart."],
+        ["A mountain of dirty laundry", "A huge pile points to time to deal with postponed jobs one by one."],
+        ["Someone else's dirty laundry", "Another person's laundry is read as witnessing their secret or worrying about their problems."]
+      ],
+      "good": "Not a bad sign. It means it is time to tidy up and feel lighter.",
+      "match": ["dirty laundry", "laundry", "washing machine", "doing laundry", "laundry basket", "dirty clothes"]
+    }
+  },
+  {
+    "id": "perfume",
+    "cat": "objects",
+    "related": ["makeup-bag", "lipstick", "gift", "flowers"],
+    "tr": {
+      "name": "Parfüm",
+      "title": "Rüyada parfüm görmek",
+      "short": "Rüyada parfüm görmek güzel bir ün, sevilen biri tarafından hatırlanmak ve keyifli bir dönem olarak yorumlanır.",
+      "meaning": [
+        "Güzel koku, eski rüya tabirlerinde güzel söz ve iyi ünle ilişkilendirilir. Rüyada parfüm sürmek, insanların senden iyi söz edeceği, girdiğin ortamda sevileceğin diye yorumlanır. Parfüm hediye almak da birinin seni düşündüğü ve seni hatırladığı şeklinde okunur.",
+        "Kokular anılarla çok güçlü bağ kurar. Rüyada tanıdık bir koku duyduysan, o kokunun hatırlattığı kişi ya da dönem aklında olabilir. Yeni bir parfüm denemek ise kendini yenileme ve farklı bir yanını gösterme isteğini anlatır."
+      ],
+      "variants": [
+        ["Rüyada parfüm sürmek", "Parfüm sürmek, çevrende beğenileceğin ve iyi anılacağın bir dönem olarak yorumlanır."],
+        ["Rüyada parfüm hediye almak", "Parfüm hediye almak, seni önemseyen birinden gelecek güzel bir jest diye okunur."],
+        ["Rüyada parfüm şişesinin kırılması", "Parfüm şişesinin kırılması, güzel bir haberin her yere yayılması olarak yorumlanır."],
+        ["Rüyada tanıdık bir parfüm kokusu almak", "Tanıdık bir koku, bir anıyı ya da özlediğin birini hatırladığını anlatır."]
+      ],
+      "good": "İyiye yorulur. Güzel ün, sevgi ve keyif anlamına gelir.",
+      "match": ["parfüm", "parfümü", "koku", "kolonya", "esans"]
+    },
+    "en": {
+      "name": "Perfume",
+      "title": "Dreaming of perfume",
+      "short": "Perfume in a dream points to a good reputation, being remembered fondly and a pleasant stretch.",
+      "meaning": [
+        "In older dream books a lovely scent is tied to kind words and a good name. Wearing perfume is read as people speaking well of you and being welcomed wherever you go. Being given perfume suggests someone thinks of you and remembers you.",
+        "Scents are closely linked to memory. If you caught a familiar smell in the dream, the person or time it recalls may be on your mind. Trying a new perfume shows a wish to refresh yourself and show a different side."
+      ],
+      "variants": [
+        ["Putting on perfume", "Wearing perfume suggests you will be liked and well spoken of."],
+        ["Being given perfume", "Receiving perfume points to a sweet gesture from someone who cares."],
+        ["A perfume bottle breaking", "A broken bottle is read as good news spreading far and wide."],
+        ["Smelling a familiar perfume", "A familiar scent shows you are remembering a moment or someone you miss."]
+      ],
+      "good": "A good sign: a good name, affection and pleasure.",
+      "match": ["perfume", "fragrance", "scent", "cologne"]
+    }
+  },
+  {
+    "id": "makeup-bag",
+    "cat": "objects",
+    "related": ["lipstick", "mirror", "perfume", "handbag", "makeup"],
+    "tr": {
+      "name": "Makyaj çantası",
+      "title": "Rüyada makyaj çantası görmek",
+      "short": "Rüyada makyaj çantası görmek kendine özen göstermek, yeni bir ortama hazırlanmak ve öz güven olarak yorumlanır.",
+      "meaning": [
+        "Makyaj çantası, rüyada kendine ayırdığın zamanı ve hazırlığı anlatır. Eski rüya kitaplarında dolu ve düzenli bir makyaj çantası keyifli bir davet, güzel bir buluşma ve kendini iyi hissettiğin günler diye yorumlanır. Yeni bir makyaj çantası almak da kendini yenileme isteği olarak okunur.",
+        "Çantayı açıp aradığını bulduysan, bir duruma hazırlıklı ve rahat hissediyorsun. Çanta dağınıksa ya da aradığın şey yoksa, son zamanlarda kendine yeterince vakit ayıramamış olabilirsin. Kısa bir mola bile iyi gelir."
+      ],
+      "variants": [
+        ["Rüyada makyaj çantasını kaybetmek", "Makyaj çantasını kaybetmek, kendine ayıracak vakit bulamadığın hissini anlatır."],
+        ["Rüyada dolu makyaj çantası görmek", "Dolu çanta, önünde keyifli davetler ve güzel buluşmalar olduğu diye yorumlanır."],
+        ["Rüyada makyaj çantasının dökülmesi", "Çantanın içindekilerin dökülmesi, telaşlı bir hazırlık dönemini gösterir. Sakin kalırsan her şey yetişir."],
+        ["Rüyada makyaj çantası hediye almak", "Makyaj çantası hediye almak, birinin seni şımartmak istediği şeklinde okunur."]
+      ],
+      "good": "İyiye yorulur. Kendine özen ve hazırlık anlamına gelir.",
+      "match": ["makyaj çantası", "makyaj malzemesi", "kozmetik çantası", "rimel", "fondöten", "allık"]
+    },
+    "en": {
+      "name": "Makeup bag",
+      "title": "Dreaming of a makeup bag",
+      "short": "A makeup bag in a dream points to looking after yourself, getting ready for something new and confidence.",
+      "meaning": [
+        "A makeup bag stands for the time you set aside for yourself and the way you get ready. Older readings take a full, tidy makeup bag as a fun invitation, a nice meet-up and days when you feel good. Buying a new one is read as wanting to refresh yourself.",
+        "If you opened it and found what you needed, you feel ready and relaxed about something coming up. If it was messy or missing things, you may not have had much time for yourself lately. Even a short break will help."
+      ],
+      "variants": [
+        ["Losing your makeup bag", "Losing it reflects feeling you can't find time for yourself."],
+        ["A full makeup bag", "A well-stocked bag points to fun invitations and pleasant meet-ups ahead."],
+        ["Makeup spilling out", "Spilled makeup shows a hectic run-up to something. Staying calm, you'll be ready in time."],
+        ["Being given a makeup bag", "Receiving one suggests someone wants to spoil you."]
+      ],
+      "good": "A good sign: self-care and being prepared.",
+      "match": ["makeup bag", "cosmetics bag", "mascara", "foundation", "blush", "cosmetics"]
+    }
+  },
+  {
+    "id": "lipstick",
+    "cat": "objects",
+    "related": ["makeup-bag", "red-dress", "mirror", "perfume"],
+    "tr": {
+      "name": "Ruj",
+      "title": "Rüyada ruj görmek",
+      "short": "Rüyada ruj görmek söylemek istediklerini cesaretle söylemek, neşe ve kendini beğenmek olarak yorumlanır.",
+      "meaning": [
+        "Ruj dudağa sürüldüğü için rüyalarda sözle ve kendini ifade etmekle ilişkilendirilir. Eski tabirlerde ruj sürmek güzel bir konuşma, iltifat ve neşeli bir buluşma diye yorumlanır. Kırmızı ruj cesaret, açık tonlar ise yumuşak ve sakin bir dönem olarak okunur.",
+        "Söylemek istediğin bir şeyi uzun zamandır erteliyorsan ruj, onu söyleme cesaretini topladığını anlatabilir. Aynada ruj sürüp kendini beğendiysen öz güvenin yerinde demektir. Rujun bulaşması ise küçük bir mahcubiyet kaygısıdır, büyütmeye gerek yok."
+      ],
+      "variants": [
+        ["Rüyada kırmızı ruj sürmek", "Kırmızı ruj sürmek, cesur bir adım ve dikkat çekeceğin bir dönem olarak yorumlanır."],
+        ["Rüyada ruj almak", "Yeni ruj almak, kendini yenileme ve biraz şımartma isteği diye okunur."],
+        ["Rüyada rujun bulaşması", "Rujun bulaşması, yanlış anlaşılma kaygısını anlatır. Kısa bir açıklama her şeyi düzeltir."],
+        ["Rüyada rujun kırılması", "Rujun kırılması, söylemek istediğin bir sözü biraz ertelemek diye yorumlanır."]
+      ],
+      "good": "İyiye yorulur. Cesaret, neşe ve öz güven anlamına gelir.",
+      "match": ["ruj", "rujum", "rujumu", "rujlar", "dudak boyası", "kırmızı ruj"]
+    },
+    "en": {
+      "name": "Lipstick",
+      "title": "Dreaming of lipstick",
+      "short": "Lipstick in a dream points to saying what you mean with confidence, cheerfulness and liking yourself.",
+      "meaning": [
+        "Because it goes on the lips, lipstick is tied to speech and self-expression in dreams. Older readings take putting it on as a good conversation, compliments and a happy get-together. Red lipstick suggests boldness, soft shades a gentle, calm stretch.",
+        "If you have been putting off saying something, lipstick may show you have found the nerve. Liking how you looked in the mirror means your confidence is in good shape. Smudged lipstick is a small fear of embarrassment, nothing to make much of."
+      ],
+      "variants": [
+        ["Wearing red lipstick", "Red lipstick points to a brave step and turning heads."],
+        ["Buying lipstick", "Buying a new lipstick is read as wanting to refresh and treat yourself."],
+        ["Smudged lipstick", "Smudged lipstick reflects worry about being misunderstood. A quick word will clear it up."],
+        ["Lipstick breaking", "A snapped lipstick suggests holding back something you want to say for a little longer."]
+      ],
+      "good": "A good sign: courage, cheer and confidence.",
+      "match": ["lipstick", "lip gloss", "red lipstick", "lip balm"]
+    }
+  },
+  {
+    "id": "evil-eye-bead",
+    "cat": "objects",
+    "related": ["broken-mirror", "breaking-glass", "gift", "gold-necklace"],
+    "tr": {
+      "name": "Nazar boncuğu",
+      "title": "Rüyada nazar boncuğu görmek",
+      "short": "Rüyada nazar boncuğu görmek kendini korunmuş hissetmek, sevilmek ve kıskançlıktan uzak, rahat bir dönem olarak yorumlanır.",
+      "meaning": [
+        "Nazar boncuğu, bizim kapı üstlerimizden bebek yakalarına kadar her yerde gördüğümüz mavi cam boncuktur. Halk arasında kem gözü üstüne çektiğine inanılır ve rüya tabirleri de onu tatlı bir koruma işareti olarak okur. Rüyada nazar boncuğu takmak, sevenlerinin seni kolladığı ve işlerinin yolunda gideceği diye yorumlanır.",
+        "Bu rüya genelde güzel bir şey yaşadığında ve onu korumak istediğinde gelir. Yeni bir iş, yeni bir ev ya da sevindirici bir haber olabilir. Belki biraz batıl inanç ama içine iyi geliyorsa, mavi boncuğun neşesinin tadını çıkar."
+      ],
+      "variants": [
+        ["Rüyada nazar boncuğunun kırılması", "Halk arasında kırılan boncuğun nazarı alıp gittiğine inanılır. Rüyada da üstündeki bir ağırlığın kalkması olarak yorumlanır."],
+        ["Rüyada nazar boncuğu hediye almak", "Nazar boncuğu hediye almak, birinin seni çok sevdiği ve iyiliğini istediği diye okunur."],
+        ["Rüyada nazar boncuklu bileklik takmak", "Nazar boncuklu bileklik, kendini güvende ve şanslı hissedeceğin bir dönem olarak yorumlanır."],
+        ["Rüyada çok sayıda nazar boncuğu görmek", "Ağaçta ya da duvarda dizili boncuklar, kalabalık ve sevecen bir çevre olarak okunur."]
+      ],
+      "good": "İyiye yorulur. Kendini korunmuş ve sevilmiş hissetmek anlamına gelir.",
+      "match": ["nazar boncuğu", "nazarlık", "mavi boncuk", "göz boncuğu", "nazar"]
+    },
+    "en": {
+      "name": "Evil eye bead",
+      "title": "Dreaming of an evil eye bead",
+      "short": "An evil eye bead in a dream points to feeling protected, loved and free of envy in an easy, settled stretch.",
+      "meaning": [
+        "The nazar boncuğu is the blue glass eye bead you see all over Turkey, from front doors to babies' collars. Folk belief says it soaks up envious looks before they reach you, and dream readings treat it as a sweet sign of protection. Wearing one in a dream is read as loved ones looking out for you and things going smoothly.",
+        "This dream often comes when something good has happened and you want to keep it safe, like a new job, a new home or happy news. It may be a little superstitious, but if the blue bead makes you smile, enjoy it."
+      ],
+      "variants": [
+        ["An evil eye bead breaking", "Folk belief says a cracked bead has absorbed bad energy, so in dreams it is read as a weight lifting."],
+        ["Being given an evil eye bead", "Receiving one suggests someone loves you and wishes you well."],
+        ["An evil eye bracelet", "A bracelet with blue eye beads points to a time when you feel safe and lucky."],
+        ["Lots of evil eye beads", "Beads hanging on a tree or a wall are read as a big, affectionate circle around you."]
+      ],
+      "good": "A good sign: feeling protected and loved.",
+      "match": ["evil eye", "evil eye bead", "nazar", "blue eye bead", "eye charm"]
+    }
+  }
+]

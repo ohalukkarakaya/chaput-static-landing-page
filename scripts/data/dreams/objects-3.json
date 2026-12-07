@@ -1,0 +1,782 @@
+[
+  {
+    "id": "umbrella",
+    "cat": "objects",
+    "related": ["coat", "hat", "handbag"],
+    "tr": {
+      "name": "Şemsiye",
+      "title": "Rüyada şemsiye görmek",
+      "short": "Rüyada şemsiye görmek korunmak, birinin seni kollaması ve zor bir dönemi rahat atlatmak olarak yorumlanır.",
+      "meaning": [
+        "Şemsiye, yağmurda insanı ıslanmaktan koruyan küçük bir çatıdır. Eski tabirlerde açık bir şemsiye görmek bir sıkıntıdan korunmak, seni kollayan bir büyüğün ya da dostun olması diye yorumlanır. Birine şemsiye tutmak da birine destek olmak, onun yükünü paylaşmak olarak okunur.",
+        "Son günlerde kendini biraz savunmasız hissediyorsan şemsiye, yanında duran insanları hatırlatıyor olabilir. Şemsiyenin rüzgârda ters dönmesi ise her şeyi kontrol edemeyeceğini kabul etmenin rahatlığını anlatır. Biraz ıslanmak bazen dünyanın sonu değildir."
+      ],
+      "variants": [
+        ["Rüyada şemsiye açmak", "Şemsiye açmak, bir sorunu önceden fark edip tedbir alacağın olarak yorumlanır."],
+        ["Rüyada şemsiyeyi kaybetmek", "Şemsiyeyi kaybetmek, bir süre kendi başına idare etmen gerektiği hissini anlatır. Sandığından güçlüsün."],
+        ["Rüyada biriyle aynı şemsiyenin altında olmak", "Biriyle aynı şemsiyeyi paylaşmak, o kişiyle aranızdaki yakınlığın artacağı diye okunur."],
+        ["Rüyada kırık şemsiye görmek", "Kırık şemsiye, güvendiğin bir planın biraz değişeceği ama yine de yolunu bulacağın şeklinde yorumlanır."]
+      ],
+      "good": "İyiye yorulur. Korunmak ve destek görmek anlamına gelir.",
+      "match": ["şemsiye", "şemsiyem", "şemsiyeyi", "şemsiyenin"]
+    },
+    "en": {
+      "name": "Umbrella",
+      "title": "Dreaming of an umbrella",
+      "short": "An umbrella in a dream points to protection, someone looking out for you and getting through a rough patch in comfort.",
+      "meaning": [
+        "An umbrella is a small roof you carry in the rain. Older dream books read an open umbrella as shelter from trouble and an elder or friend watching over you. Holding one over someone else is read as supporting them and sharing their load.",
+        "If you have felt a little exposed lately, the umbrella may point to the people quietly standing next to you. An umbrella blowing inside out shows the relief of accepting you can't control everything. Getting a bit wet is rarely the end of the world."
+      ],
+      "variants": [
+        ["Opening an umbrella", "Opening one suggests you will see a problem coming and prepare for it."],
+        ["Losing an umbrella", "Losing it reflects a feeling that you need to manage on your own for a while. You are stronger than you think."],
+        ["Sharing an umbrella", "Sharing an umbrella with someone suggests the two of you will grow closer."],
+        ["A broken umbrella", "A broken umbrella means a plan you relied on will shift, and you will still find your way."]
+      ],
+      "good": "A good sign: protection and support.",
+      "match": ["umbrella", "umbrellas", "parasol"]
+    }
+  },
+  {
+    "id": "scissors",
+    "cat": "objects",
+    "related": ["needle", "thread", "knife", "rope"],
+    "tr": {
+      "name": "Makas",
+      "title": "Rüyada makas görmek",
+      "short": "Rüyada makas görmek bir şeyi kesip atmak, net bir karar vermek ya da hayatına yeni bir biçim vermek olarak yorumlanır.",
+      "meaning": [
+        "Makas, istemediğini kesip atmaya yarar. Rüya tabirlerinde makas görmek bir konuda net bir karar vermek, gereksiz bir yükten kurtulmak diye yorumlanır. Terzi makası ya da kumaş kesmek, yeni bir işe başlamak ve hayatına kendi elinle biçim vermek olarak okunur.",
+        "Bir ilişkide, bir alışkanlıkta ya da bir planda artık sana iyi gelmeyen bir şey varsa makas, onu bırakmaya hazır olduğunu söylüyor olabilir. Makasla kendini kesmek ise bu kararın biraz canını acıtabileceğini anlatır. Ama sonunda rahatlarsın."
+      ],
+      "variants": [
+        ["Rüyada makasla kumaş kesmek", "Kumaş kesmek, yeni bir işe başlamak ya da kendi elinle güzel bir şey yaratmak diye yorumlanır."],
+        ["Rüyada makasla saç kesmek", "Makasla saç kesmek, kendini yenileme isteği ve eski bir şeyi geride bırakmak olarak okunur."],
+        ["Rüyada makas kaybetmek", "Makas kaybetmek, bir konuda karar vermekte zorlandığını gösterir."],
+        ["Rüyada kör makas görmek", "Kesmeyen makas, bitirmek istediğin bir şeyin biraz daha zaman alacağını anlatır."]
+      ],
+      "good": "Nötr ya da iyiye yorulur. Net karar ve yük atmak anlamına gelir.",
+      "match": ["makas", "makası", "makasla", "terzi makası"]
+    },
+    "en": {
+      "name": "Scissors",
+      "title": "Dreaming of scissors",
+      "short": "Scissors in a dream point to cutting something out, making a clear decision or reshaping your life.",
+      "meaning": [
+        "Scissors are for cutting away what you don't want. Older dream books read them as a clear decision or getting rid of a needless burden. Cutting fabric with tailor's scissors is read as starting new work and shaping your life with your own hands.",
+        "If something in a relationship, a habit or a plan no longer does you good, scissors may say you are ready to let it go. Cutting yourself with them suggests the decision may sting a little. You will feel lighter afterwards."
+      ],
+      "variants": [
+        ["Cutting fabric", "Cutting cloth is read as starting something new or making something lovely yourself."],
+        ["Cutting hair with scissors", "Snipping hair points to a wish to refresh yourself and leave something old behind."],
+        ["Losing scissors", "Losing scissors shows you are finding it hard to make up your mind."],
+        ["Blunt scissors", "Scissors that won't cut suggest something you want to finish will take a bit longer."]
+      ],
+      "good": "Neutral to good: clear decisions and shedding weight.",
+      "match": ["scissors", "shears", "cutting"]
+    }
+  },
+  {
+    "id": "knife",
+    "cat": "objects",
+    "related": ["scissors", "sword", "gun"],
+    "tr": {
+      "name": "Bıçak",
+      "title": "Rüyada bıçak görmek",
+      "short": "Rüyada bıçak görmek netlik, bir konuyu kökünden çözmek ya da sınırlarını korumak olarak yorumlanır.",
+      "meaning": [
+        "Bıçak ilk bakışta ürkütücü görünse de eski tabirlerde çoğu zaman güç ve kararlılık sembolüdür. Mutfakta bıçak kullanmak evine bereket getirmek, keskin bir bıçak bulmak da bir işi çabucak bitirecek gücün olduğu diye yorumlanır. Bıçak hediye almak, yeni bir sorumluluk ya da korunma olarak okunur.",
+        "Rüyada bıçak seni korkuttuysa, biriyle arandaki gerginliği ya da söylenen sert bir sözü düşünüyor olabilirsin. Bu tür rüyalar gerçek bir tehlike anlatmaz. Sakin bir konuşmayla çözebileceğin bir kırgınlığın yansımasıdır."
+      ],
+      "variants": [
+        ["Rüyada mutfakta bıçak kullanmak", "Mutfakta yemek için bıçak kullanmak, evde bereket ve emeğinin karşılığı olarak yorumlanır."],
+        ["Rüyada bıçakla elini kesmek", "Elini kesmek, aceleyle yaptığın bir işte biraz daha dikkatli olman gerektiğini söyler."],
+        ["Rüyada kör bıçak görmek", "Kör bıçak, bir konuda gücünü toplaman ve hazırlanman gerektiği diye okunur."],
+        ["Rüyada bıçak bulmak", "Bıçak bulmak, sana zor bir konuda cesaret verecek bir fırsat olarak yorumlanır."]
+      ],
+      "good": "Nötr yorumlanır. Çoğunlukla kararlılık ve güç anlamına gelir, korkutucu bir haber değildir.",
+      "match": ["bıçak", "bıçağı", "bıçakla", "çakı", "bıçaklar"]
+    },
+    "en": {
+      "name": "Knife",
+      "title": "Dreaming of a knife",
+      "short": "A knife in a dream points to clarity, getting to the root of a problem or protecting your boundaries.",
+      "meaning": [
+        "A knife can look alarming, but older dream books mostly treat it as a sign of strength and determination. Using a knife in the kitchen is read as bringing plenty to the home, and finding a sharp one as having the power to finish a job quickly. Being given a knife suggests a new responsibility or protection.",
+        "If the knife frightened you, you may be thinking about tension with someone or a harsh word that was said. These dreams don't point to real danger. They usually reflect a hurt that a calm conversation can settle."
+      ],
+      "variants": [
+        ["Using a knife in the kitchen", "Cooking with a knife is read as plenty at home and effort paying off."],
+        ["Cutting your hand with a knife", "Cutting your hand suggests taking a little more care with something you are rushing."],
+        ["A blunt knife", "A blunt knife suggests gathering your strength and preparing."],
+        ["Finding a knife", "Finding a knife points to a chance that gives you courage on a hard matter."]
+      ],
+      "good": "Neutral. Mostly it means resolve and strength, not bad news.",
+      "match": ["knife", "knives", "blade", "pocketknife", "dagger"]
+    }
+  },
+  {
+    "id": "needle",
+    "cat": "objects",
+    "related": ["thread", "scissors", "clothes", "button"],
+    "tr": {
+      "name": "İğne",
+      "title": "Rüyada iğne görmek",
+      "short": "Rüyada iğne görmek sabırla yapılan bir işi, küçük bir kırgınlığı onarmayı ve ince bir dikkat gerektiren konuları anlatır.",
+      "meaning": [
+        "İğne küçük ama çok işe yarar bir alettir. Eski tabirlerde dikiş iğnesi görmek bir işi sabırla toparlamak, dağılan bir ilişkiyi onarmak diye yorumlanır. İğneye iplik geçirmek de zor görünen bir işi başaracağın şeklinde okunur.",
+        "İğne batması, birinin söylediği küçük ama acıtan bir sözü anlatabilir. Bunu kafana takmışsan rüyada görmen doğal. İğneyle dikiş diktiysen, o kırgınlığı kendi yönteminle onarmaya hazır olduğun düşünülür."
+      ],
+      "variants": [
+        ["Rüyada iğneye iplik geçirmek", "İğneye iplik geçirmek, dikkat ve sabır isteyen bir işi başaracağın olarak yorumlanır."],
+        ["Rüyada eline iğne batması", "İğne batması, kısa süren bir kırgınlık ya da küçük bir hayal kırıklığı diye okunur."],
+        ["Rüyada iğne kaybetmek", "İğne kaybetmek, küçük bir ayrıntıyı gözden kaçırma kaygısını anlatır."],
+        ["Rüyada iğne ile dikiş dikmek", "Dikiş dikmek, aile içinde bir şeyi toparlamak ve arayı onarmak olarak yorumlanır."]
+      ],
+      "good": "Genelde iyiye yorulur. Sabır, onarım ve dikkat anlamına gelir.",
+      "match": ["iğne", "iğneyi", "dikiş iğnesi", "toplu iğne", "çengelli iğne"]
+    },
+    "en": {
+      "name": "Needle",
+      "title": "Dreaming of a needle",
+      "short": "A needle in a dream points to patient work, mending a small hurt and matters that need careful attention.",
+      "meaning": [
+        "A needle is tiny but very useful. Older dream books read a sewing needle as patiently pulling a task together or mending a relationship that frayed. Threading a needle is read as succeeding at something that looks fiddly.",
+        "Being pricked by a needle can stand for a small remark that stung. If it has stayed on your mind, dreaming of it is natural. If you were sewing in the dream, you seem ready to mend that hurt in your own way."
+      ],
+      "variants": [
+        ["Threading a needle", "Threading a needle means you will manage something that takes focus and patience."],
+        ["Pricking your finger", "A needle prick is read as a short-lived hurt or small disappointment."],
+        ["Losing a needle", "Losing a needle reflects worry about overlooking a small detail."],
+        ["Sewing with a needle", "Sewing points to sorting something out at home and mending a rift."]
+      ],
+      "good": "Mostly a good sign: patience, mending and care.",
+      "match": ["needle", "needles", "sewing needle", "pin", "safety pin"]
+    }
+  },
+  {
+    "id": "thread",
+    "cat": "objects",
+    "related": ["needle", "rope", "scissors", "clothes"],
+    "tr": {
+      "name": "İplik",
+      "title": "Rüyada iplik görmek",
+      "short": "Rüyada iplik görmek insanlar arasındaki bağları, sürüp giden bir işi ve uzun ömürlü ilişkileri anlatır.",
+      "meaning": [
+        "İplik, rüya tabirlerinde bağ ve süreklilik sembolüdür. Uzun ve sağlam bir iplik görmek uzun ömür, kalıcı dostluklar ve sürüp giden bereket diye yorumlanır. Renkli iplikler neşeli bir dönemi, yün çile sarmak da ev içinde düzen ve huzuru anlatır.",
+        "Rüyada ipliğin dolaşması, bir konuda kafanın karıştığını gösterir. Düğümü sabırla çözdüysen sorunun da öyle çözüleceğine işaret sayılır. İpliğin kopması ise bir ilişkide ya da işte kısa bir ara anlamına gelir, kalıcı bir kopuş değildir."
+      ],
+      "variants": [
+        ["Rüyada iplik dolaşması", "Dolaşmış iplik, karışık bir konuyu adım adım çözeceğin olarak yorumlanır."],
+        ["Rüyada kırmızı iplik görmek", "Kırmızı iplik, sevdiklerinle arandaki güçlü bağ ve sıcaklık olarak okunur."],
+        ["Rüyada yün sarmak", "Yün sarmak, evde huzur ve sabırla biriken güzellikler diye yorumlanır."],
+        ["Rüyada ipliğin kopması", "İpliğin kopması, bir işte kısa bir ara ya da bir ilişkide nefes alma ihtiyacı olarak okunur."]
+      ],
+      "good": "İyiye yorulur. Bağlar, süreklilik ve uzun ömür anlamına gelir.",
+      "match": ["iplik", "ipliği", "yün", "çile", "örgü"]
+    },
+    "en": {
+      "name": "Thread",
+      "title": "Dreaming of thread",
+      "short": "Thread in a dream is about the ties between people, work that carries on and relationships that last.",
+      "meaning": [
+        "Thread is a symbol of connection and continuity in dream books. A long, strong thread is read as long life, lasting friendships and steady plenty. Coloured threads point to a cheerful stretch, and winding wool suggests order and calm at home.",
+        "Tangled thread shows you feel muddled about something. If you patiently undid the knot, the problem is read as untangling the same way. A snapped thread points to a short break in a relationship or a task, not a final split."
+      ],
+      "variants": [
+        ["Tangled thread", "Tangled thread means you will sort out a messy matter step by step."],
+        ["Red thread", "A red thread is read as a strong, warm bond with the people you love."],
+        ["Winding wool", "Winding yarn suggests calm at home and good things building up with patience."],
+        ["Thread snapping", "A snapped thread points to a short pause at work or some breathing room in a relationship."]
+      ],
+      "good": "A good sign: bonds, continuity and long life.",
+      "match": ["thread", "threads", "yarn", "wool", "knitting", "string"]
+    }
+  },
+  {
+    "id": "rope",
+    "cat": "objects",
+    "related": ["thread", "chain", "needle"],
+    "tr": {
+      "name": "İp",
+      "title": "Rüyada ip görmek",
+      "short": "Rüyada ip görmek bir destek, tutunacak bir dal ya da birine bağlı olma hissi olarak yorumlanır.",
+      "meaning": [
+        "İp, rüyada tutunmak ve bağlanmakla ilgilidir. Eski tabirlerde sağlam bir ipe tutunmak zor bir dönemde yardım görmek, ipe tırmanmak da emekle yükselmek diye yorumlanır. Çamaşır ipi görmek ise ev içinde düzen ve temizlik olarak okunur.",
+        "Rüyada iple bağlı olmak, bir sorumluluğun ya da bir ilişkinin seni biraz kısıtladığını hissettiğini anlatabilir. İpi çözdüysen o sıkışmışlıktan çıkacağına işaret sayılır. İpin kopması ise artık sana yaramayan bir bağdan özgürleşmek olarak yorumlanır."
+      ],
+      "variants": [
+        ["Rüyada ipe tırmanmak", "İpe tırmanmak, çabanla adım adım yükseleceğin bir dönem olarak yorumlanır."],
+        ["Rüyada iple bağlanmak", "İple bağlanmak, bir sorumluluk altında sıkıştığını hissetmeyi anlatır. Konuşmak rahatlatır."],
+        ["Rüyada ipin kopması", "İpin kopması, ağır bir bağdan kurtulmak ya da bir konunun kapanması diye okunur."],
+        ["Rüyada çamaşır ipi görmek", "Çamaşır ipi, evde düzen ve tazelenme olarak yorumlanır."]
+      ],
+      "good": "Genelde iyiye yorulur. Destek ve tutunacak bir dal anlamına gelir.",
+      "match": ["ip", "ipi", "ipe", "iple", "ipler", "urgan", "halat", "çamaşır ipi"]
+    },
+    "en": {
+      "name": "Rope",
+      "title": "Dreaming of a rope",
+      "short": "A rope in a dream points to support, something to hold on to, or a feeling of being tied to someone or something.",
+      "meaning": [
+        "Rope in a dream is about holding on and being bound. Older readings take gripping a strong rope as getting help in a hard time, and climbing one as rising through effort. A washing line is read as order and freshness at home.",
+        "Being tied up with rope can show that a duty or relationship feels a little restrictive. If you untied it, you will find your way out of that squeeze. A rope snapping is read as freedom from a tie that no longer helps you."
+      ],
+      "variants": [
+        ["Climbing a rope", "Climbing a rope points to rising step by step through your own effort."],
+        ["Being tied with rope", "Being tied up reflects feeling cornered by a responsibility. Talking about it helps."],
+        ["A rope snapping", "A rope breaking is read as getting free of a heavy tie or a matter closing."],
+        ["A washing line", "A clothesline suggests order and a fresh start at home."]
+      ],
+      "good": "Mostly a good sign: support and something to hold on to.",
+      "match": ["rope", "ropes", "tied up", "washing line", "clothesline", "cord"]
+    }
+  },
+  {
+    "id": "chain",
+    "cat": "objects",
+    "related": ["rope", "lock", "gold-necklace"],
+    "tr": {
+      "name": "Zincir",
+      "title": "Rüyada zincir görmek",
+      "short": "Rüyada zincir görmek güçlü bağlar, sağlam bir düzen ya da kurtulmak istediğin bir kısıtlama olarak yorumlanır.",
+      "meaning": [
+        "Zincir, birbirine bağlı halkalardan oluşur. Eski rüya kitaplarında altın ya da gümüş zincir ailede birlik ve sağlam bağlar, demir zincir ise ağır gelen bir sorumluluk diye yorumlanır. Zinciri kırmak, uzun süredir seni sıkan bir durumdan kurtulmak olarak okunur.",
+        "Zincir rüyası, bir alışkanlığın ya da bir beklentinin seni kısıtladığını hissettiğin dönemlerde görülür. Zincirden kurtulduysan, değişim için gereken cesareti toplamışsın demektir. Zincir boynunda bir takı gibi duruyorsa, sevdiklerine bağlılığını gururla taşıyorsun."
+      ],
+      "variants": [
+        ["Rüyada zincir kırmak", "Zinciri kırmak, seni sıkan bir durumdan kurtulacağın ve özgür hissedeceğin olarak yorumlanır."],
+        ["Rüyada zincirle bağlanmak", "Zincirle bağlı olmak, üstündeki sorumlulukları biraz hafifletmen gerektiğini anlatır."],
+        ["Rüyada altın zincir görmek", "Altın zincir, aile içi birlik ve değer görmek olarak okunur."],
+        ["Rüyada paslı zincir görmek", "Paslı zincir, artık işe yaramayan eski bir alışkanlığı bırakma zamanı diye yorumlanır."]
+      ],
+      "good": "Karışık yorumlanır. Altın zincir bağlılık, zinciri kırmak ise özgürleşmek anlamına gelir.",
+      "match": ["zincir", "zinciri", "zincirler", "zincirle", "zincirli"]
+    },
+    "en": {
+      "name": "Chain",
+      "title": "Dreaming of a chain",
+      "short": "A chain in a dream stands for strong bonds, solid order or a restriction you want to break free from.",
+      "meaning": [
+        "A chain is made of links joined together. Older readings take a gold or silver chain as unity and strong family ties, and an iron chain as a responsibility that weighs on you. Breaking a chain is read as escaping something that has held you back for a long time.",
+        "Chain dreams often come when a habit or an expectation feels limiting. If you got free, you have found the nerve to change. If the chain sat around your neck like jewellery, you wear your loyalty to people you love with pride."
+      ],
+      "variants": [
+        ["Breaking a chain", "Breaking a chain suggests you will get out of a tight spot and feel free."],
+        ["Being chained", "Being in chains says you should lighten the responsibilities on you."],
+        ["A gold chain", "A gold chain is read as family unity and being valued."],
+        ["A rusty chain", "A rusty chain points to time to drop an old habit that no longer works."]
+      ],
+      "good": "Mixed. A gold chain means loyalty, breaking a chain means freedom.",
+      "match": ["chain", "chains", "chained", "shackles"]
+    }
+  },
+  {
+    "id": "box",
+    "cat": "objects",
+    "related": ["gift-box", "jewellery-box", "suitcase", "keys"],
+    "tr": {
+      "name": "Kutu",
+      "title": "Rüyada kutu görmek",
+      "short": "Rüyada kutu görmek saklı bir şey, bir sürpriz ya da henüz ortaya çıkmamış bir fırsat olarak yorumlanır.",
+      "meaning": [
+        "Kutu, içinde ne olduğu bilinmeyen bir merak sebebidir. Eski tabirlerde kapalı bir kutu bulmak yakında öğrenilecek bir haber ya da beklenmedik bir fırsat diye yorumlanır. Kutunun ağır olması içinde değerli bir şey olduğu, hafif olması da kolay çözülecek bir mesele şeklinde okunur.",
+        "Kutular aynı zamanda içimizde sakladığımız duyguları da anlatır. Rüyada bir kutuyu açmaya çekindiysen, henüz konuşmaya hazır olmadığın bir konu olabilir. Kutuyu açıp ferahladıysan, bir şeyi paylaşmanın zamanı geldi demektir."
+      ],
+      "variants": [
+        ["Rüyada kutu açmak", "Kutu açmak, merak ettiğin bir konunun açığa çıkacağı ve rahatlayacağın olarak yorumlanır."],
+        ["Rüyada boş kutu görmek", "Boş kutu, yeni bir şeye yer açtığını ve sıfırdan başlamaya hazır olduğunu anlatır."],
+        ["Rüyada kutulara eşya toplamak", "Kutulara eşya koymak, taşınma ya da hayatında bir düzen değişikliği diye okunur."],
+        ["Rüyada kilitli kutu görmek", "Kilitli kutu, sakladığın bir sır ya da zamanı gelince açılacak bir konu olarak yorumlanır."]
+      ],
+      "good": "Genelde iyiye yorulur. Sürpriz ve fırsat anlamına gelir.",
+      "match": ["kutu", "kutuyu", "kutular", "koli", "sandık"]
+    },
+    "en": {
+      "name": "Box",
+      "title": "Dreaming of a box",
+      "short": "A box in a dream points to something hidden, a surprise or an opportunity that hasn't shown itself yet.",
+      "meaning": [
+        "A box is a little mystery: you don't know what is inside. Older dream books read finding a closed box as news you will soon learn or an unexpected chance. A heavy box suggests something valuable inside, a light one a matter that will be easy to settle.",
+        "Boxes also stand for feelings we keep packed away. If you hesitated to open it, there may be a subject you aren't ready to talk about. If you opened it and felt relief, it may be time to share something."
+      ],
+      "variants": [
+        ["Opening a box", "Opening a box means something you have wondered about will come to light, and you will feel relieved."],
+        ["An empty box", "An empty box shows you are making room for something new and are ready to start fresh."],
+        ["Packing things into boxes", "Packing boxes points to a move or a change in how your life is arranged."],
+        ["A locked box", "A locked box is read as a secret you keep or a subject that will open up in its own time."]
+      ],
+      "good": "Mostly a good sign: surprises and opportunities.",
+      "match": ["box", "boxes", "cardboard box", "chest", "crate"]
+    }
+  },
+  {
+    "id": "gift-box",
+    "cat": "objects",
+    "related": ["gift", "box", "envelope", "balloon"],
+    "tr": {
+      "name": "Hediye paketi",
+      "title": "Rüyada hediye paketi görmek",
+      "short": "Rüyada hediye paketi görmek seni sevindirecek bir sürpriz, sevgi dolu bir jest ve güzel bir haber olarak yorumlanır.",
+      "meaning": [
+        "Kurdeleli bir hediye paketi rüyada hemen içini ısıtır. Eski tabirlerde paketli hediye görmek beklenmedik bir sevinç, bir kutlama ya da birinin seni düşündüğünü gösteren bir jest diye yorumlanır. Paketin süslü olması, sürprizin sana çok iyi geleceği şeklinde okunur.",
+        "Paketi açmadan önceki heyecan, şu sıralar bir şeyi merakla beklediğini anlatabilir. Paket henüz açılmadıysa sabırlı olman gereken bir dönemdesin. Rüyada paketi sen hazırladıysan, birini mutlu etmek istediğin ve bunun karşılığını göreceğin düşünülür."
+      ],
+      "variants": [
+        ["Rüyada hediye paketi açmak", "Paketi açmak, merakla beklediğin bir haberin geleceği olarak yorumlanır."],
+        ["Rüyada hediye paketi hazırlamak", "Paket hazırlamak, sevdiklerine gösterdiğin özen ve onlardan göreceğin sevgi diye okunur."],
+        ["Rüyada boş hediye paketi açmak", "Boş paket, beklentini biraz dengelemen gerektiğini söyleyen hafif bir işarettir."],
+        ["Rüyada çok sayıda hediye paketi görmek", "Bir yığın paket, kalabalık bir kutlama ve çevrenden göreceğin ilgi olarak yorumlanır."]
+      ],
+      "good": "Çok iyiye yorulur. Sürpriz, sevgi ve kutlama anlamına gelir.",
+      "match": ["hediye paketi", "paket", "kurdele", "hediye kutusu", "paketi"]
+    },
+    "en": {
+      "name": "Gift box",
+      "title": "Dreaming of a wrapped present",
+      "short": "A wrapped present in a dream points to a happy surprise, a loving gesture and good news.",
+      "meaning": [
+        "A box tied with ribbon warms you up even in a dream. Older readings take a wrapped present as unexpected joy, a celebration or a sign that someone has you in mind. Fancy wrapping suggests the surprise will really suit you.",
+        "The thrill before unwrapping may reflect something you are eagerly waiting for. If the box stayed closed, this is a time for patience. If you were the one wrapping it, you want to make someone happy and that care will come back to you."
+      ],
+      "variants": [
+        ["Unwrapping a present", "Opening a present suggests news you have been waiting for is on its way."],
+        ["Wrapping a present", "Wrapping a gift points to the care you show people and the love you will get back."],
+        ["An empty gift box", "An empty box is a gentle hint to keep your hopes balanced."],
+        ["A pile of presents", "Lots of presents point to a busy celebration and plenty of attention from those around you."]
+      ],
+      "good": "A very good sign: surprises, love and celebration.",
+      "match": ["present", "presents", "wrapped present", "gift box", "ribbon", "wrapping paper"]
+    }
+  },
+  {
+    "id": "suitcase",
+    "cat": "objects",
+    "related": ["handbag", "passport", "ticket", "box"],
+    "tr": {
+      "name": "Valiz",
+      "title": "Rüyada valiz görmek",
+      "short": "Rüyada valiz ya da bavul görmek yeni bir başlangıç, bir değişiklik ya da taşıdığın yükler olarak yorumlanır.",
+      "meaning": [
+        "Valiz, rüyada bir yerden bir yere geçişi anlatır. Halk arasında bavul hazırlamak hayatında bir değişiklik, yeni bir ev, iş ya da şehir diye yorumlanır. Hafif bir valiz kolay bir geçişi, ağır bir valiz de yanında taşıdığın eski dertleri gösterir.",
+        "Şu sıralar bir karar aşamasındaysan valiz, gitmeye ya da yeni bir şeye başlamaya hazırlandığını anlatıyor olabilir. Valizi kaybetmek, geride bırakmak istediğin bir şeyi zihninin çoktan bırakmaya başladığına işaret sayılır."
+      ],
+      "variants": [
+        ["Rüyada bavul hazırlamak", "Bavul hazırlamak, yaklaşan bir değişikliğe hazır olduğun olarak yorumlanır."],
+        ["Rüyada valiz kaybetmek", "Valizini kaybetmek, eski bir yükü bırakmak ve hafiflemek diye okunur."],
+        ["Rüyada ağır valiz taşımak", "Ağır valiz taşımak, geçmişten getirdiğin bir kırgınlığı bırakma zamanının geldiğini anlatır."],
+        ["Rüyada boş valiz görmek", "Boş valiz, yeni deneyimlere açık olduğun bir dönem olarak yorumlanır."]
+      ],
+      "good": "Genelde iyiye yorulur. Değişim ve yeni başlangıç anlamına gelir.",
+      "match": ["valiz", "bavul", "valizi", "bavulu", "valizim", "bavul hazırlamak"]
+    },
+    "en": {
+      "name": "Suitcase",
+      "title": "Dreaming of a suitcase",
+      "short": "A suitcase in a dream points to a new start, a change coming or the baggage you carry.",
+      "meaning": [
+        "A suitcase is about moving from one place to another. Older dream books read packing one as a change in your life: a new home, job or city. A light case suggests an easy transition, a heavy one old worries you are bringing along.",
+        "If you are at a crossroads, the suitcase may show you are getting ready to go or to begin something. Losing your luggage is read as your mind already letting go of something you want to leave behind."
+      ],
+      "variants": [
+        ["Packing a suitcase", "Packing suggests you are ready for a change that is coming."],
+        ["Losing your suitcase", "Lost luggage is read as dropping an old burden and feeling lighter."],
+        ["Carrying a heavy suitcase", "Dragging a heavy case says it may be time to put down an old hurt."],
+        ["An empty suitcase", "An empty suitcase points to a time when you are open to new experiences."]
+      ],
+      "good": "Mostly a good sign: change and new beginnings.",
+      "match": ["suitcase", "suitcases", "luggage", "packing", "baggage"]
+    }
+  },
+  {
+    "id": "bed",
+    "cat": "objects",
+    "related": ["pillow", "blanket", "cradle"],
+    "tr": {
+      "name": "Yatak",
+      "title": "Rüyada yatak görmek",
+      "short": "Rüyada yatak görmek huzur, dinlenme ihtiyacı ve evdeki güven duygusu olarak yorumlanır.",
+      "meaning": [
+        "Yatak, insanın en savunmasız ve en rahat olduğu yerdir. Eski tabirlerde temiz ve düzgün bir yatak evde huzur, sağlık ve rahat bir dönem diye yorumlanır. Yeni bir yatak almak da hayatında yeni bir düzen kurmak, bazen de ev içinde bir değişiklik olarak okunur.",
+        "Yorgun bir dönemdeysen yatak görmek çok doğaldır. Zihnin sana biraz daha dinlenmen gerektiğini söylüyor olabilir. Dağınık bir yatak ise ertelediğin küçük işlerin seni yorduğunu anlatır. Birkaçını halletmek bile rahatlatır."
+      ],
+      "variants": [
+        ["Rüyada yatak yapmak", "Yatak toplamak, hayatına düzen getireceğin ve işlerini yoluna koyacağın olarak yorumlanır."],
+        ["Rüyada yeni yatak almak", "Yeni yatak, ev içinde yenilik ve daha huzurlu bir dönem diye okunur."],
+        ["Rüyada başkasının yatağında uyumak", "Başkasının yatağında uyumak, o kişinin hayatını merak etmek ya da ona güvenmek olarak yorumlanır."],
+        ["Rüyada kırık yatak görmek", "Kırık yatak, uykuna ve dinlenmene daha çok özen göstermen gerektiğini söyler."]
+      ],
+      "good": "İyiye yorulur. Huzur, dinlenme ve güven anlamına gelir.",
+      "match": ["yatak", "yatağı", "yatağa", "yatakta", "karyola"]
+    },
+    "en": {
+      "name": "Bed",
+      "title": "Dreaming of a bed",
+      "short": "A bed in a dream points to peace, a need for rest and a feeling of safety at home.",
+      "meaning": [
+        "A bed is where you are most at ease and least on guard. Older dream books read a clean, neatly made bed as a calm home, good health and an easy stretch. Buying a new bed is read as setting up a new routine or a change at home.",
+        "If you are worn out, dreaming of a bed is very natural. Your mind may be asking for more rest. A messy bed reflects small jobs you keep putting off. Ticking off a few of them will help you breathe easier."
+      ],
+      "variants": [
+        ["Making the bed", "Making a bed suggests you will bring order to your life and sort things out."],
+        ["Buying a new bed", "A new bed points to something new at home and a more peaceful time."],
+        ["Sleeping in someone else's bed", "Sleeping in another person's bed is read as curiosity about their life or trust in them."],
+        ["A broken bed", "A broken bed suggests paying more attention to your sleep and rest."]
+      ],
+      "good": "A good sign: peace, rest and safety.",
+      "match": ["bed", "beds", "mattress", "bedframe"]
+    }
+  },
+  {
+    "id": "pillow",
+    "cat": "objects",
+    "related": ["bed", "blanket"],
+    "tr": {
+      "name": "Yastık",
+      "title": "Rüyada yastık görmek",
+      "short": "Rüyada yastık görmek dinlenme, sırdaş bir dost ve içini rahatlatan bir destek olarak yorumlanır.",
+      "meaning": [
+        "Yastık, başını koyup dinlendiğin yerdir. Eski tabirlerde yumuşak ve temiz bir yastık rahat bir dönem, sırlarını paylaşabileceğin güvenilir bir dost diye yorumlanır. Çeyiz yastıkları ya da işlemeli yastıklar ise ev içinde mutluluk ve bereket olarak okunur.",
+        "Bir konuyu \"yastığa danışmak\" isteyecek kadar kafan meşgulse bu rüya gelebilir. Kararını acele etmeden vermen iyi olur. Yastığa sarılmak, biraz şefkat ve yakınlık ihtiyacını anlatır. Sevdiklerinle vakit geçirmek iyi gelecektir."
+      ],
+      "variants": [
+        ["Rüyada yeni yastık görmek", "Yeni yastık, daha huzurlu uykular ve rahatlayacağın bir dönem olarak yorumlanır."],
+        ["Rüyada yastığa sarılmak", "Yastığa sarılmak, birinin yakınlığına ve desteğine ihtiyaç duyduğunu anlatır."],
+        ["Rüyada yırtık yastık görmek", "Yırtık yastık, dinlenmeni bölen küçük kaygıları gösterir."],
+        ["Rüyada yastık kavgası yapmak", "Yastık kavgası, neşeli bir buluşma ve hafifleyen bir ruh hâli diye okunur."]
+      ],
+      "good": "İyiye yorulur. Dinlenme, güven ve şefkat anlamına gelir.",
+      "match": ["yastık", "yastığı", "yastıklar", "kırlent"]
+    },
+    "en": {
+      "name": "Pillow",
+      "title": "Dreaming of a pillow",
+      "short": "A pillow in a dream points to rest, a friend you can confide in and comforting support.",
+      "meaning": [
+        "A pillow is where you lay your head down. Older readings take a soft, clean pillow as an easy stretch and a trusted friend you can tell your secrets to. Embroidered pillows, the kind once kept in a Turkish bride's trousseau, are read as happiness and plenty at home.",
+        "If you have a decision you want to sleep on, this dream may appear. Taking your time will serve you well. Hugging a pillow reflects a need for warmth and closeness, and time with people you love will help."
+      ],
+      "variants": [
+        ["A new pillow", "A new pillow points to better sleep and a more relaxed period."],
+        ["Hugging a pillow", "Hugging a pillow shows you need someone's closeness and support."],
+        ["A torn pillow", "A ripped pillow reflects small worries interrupting your rest."],
+        ["A pillow fight", "A pillow fight is read as a cheerful get-together and a lighter mood."]
+      ],
+      "good": "A good sign: rest, trust and affection.",
+      "match": ["pillow", "pillows", "cushion", "cushions"]
+    }
+  },
+  {
+    "id": "blanket",
+    "cat": "objects",
+    "related": ["bed", "pillow", "coat"],
+    "tr": {
+      "name": "Battaniye",
+      "title": "Rüyada battaniye görmek",
+      "short": "Rüyada battaniye ya da yorgan görmek korunmak, sıcaklık ve evde huzur olarak yorumlanır.",
+      "meaning": [
+        "Battaniye ve yorgan, rüyada sıcaklık ve korunma duygusunu anlatır. Rüya tabirlerinde kalın ve temiz bir yorgan evde bolluk, ailenin bir arada olması diye yorumlanır. Birinin üstünü örtmek ise o kişiye şefkat göstermek ve onu korumak olarak okunur.",
+        "Kendini üşümüş ya da yalnız hissettiğin bir dönemde battaniye görmek, sıcaklığa ihtiyacın olduğunu anlatabilir. Birisi senin üstünü örttüyse, seni düşünen insanlar olduğunu hatırlatır. Yorgana sarınmak da kısa bir dinlenme isteğidir."
+      ],
+      "variants": [
+        ["Rüyada birinin üstünü örtmek", "Birinin üstünü örtmek, ona duyduğun şefkat ve koruma isteği olarak yorumlanır."],
+        ["Rüyada yorgana sarınmak", "Yorgana sarınmak, dinlenme ve kendini güvende hissetme ihtiyacı diye okunur."],
+        ["Rüyada eski battaniye görmek", "Eski bir battaniye, çocukluk anıları ve aile sıcaklığı olarak yorumlanır."],
+        ["Rüyada battaniyenin üstünden çekilmesi", "Örtünün çekilmesi, rahat alanından biraz çıkman gerektiğini anlatır."]
+      ],
+      "good": "İyiye yorulur. Sıcaklık, şefkat ve huzur anlamına gelir.",
+      "match": ["battaniye", "yorgan", "pike", "örtü", "battaniyeyi"]
+    },
+    "en": {
+      "name": "Blanket",
+      "title": "Dreaming of a blanket",
+      "short": "A blanket or duvet in a dream points to protection, warmth and peace at home.",
+      "meaning": [
+        "Blankets and duvets in dreams are about warmth and feeling sheltered. Older readings take a thick, clean quilt as plenty at home and a family that sticks together. Tucking a blanket over someone is read as caring for them and keeping them safe.",
+        "If you feel cold or lonely lately, a blanket may show you want more warmth around you. If someone covered you, the dream reminds you there are people thinking of you. Wrapping yourself up is a wish for a short rest."
+      ],
+      "variants": [
+        ["Covering someone with a blanket", "Tucking someone in points to tenderness and a wish to protect them."],
+        ["Wrapping yourself in a duvet", "Snuggling into a duvet reflects a need to rest and feel safe."],
+        ["An old blanket", "An old blanket is read as childhood memories and family warmth."],
+        ["A blanket being pulled off you", "Having it pulled away suggests stepping a little out of your comfort zone."]
+      ],
+      "good": "A good sign: warmth, care and peace.",
+      "match": ["blanket", "blankets", "duvet", "quilt", "comforter"]
+    }
+  },
+  {
+    "id": "carpet",
+    "cat": "objects",
+    "related": ["kilim", "broom", "bed"],
+    "tr": {
+      "name": "Halı",
+      "title": "Rüyada halı görmek",
+      "short": "Rüyada halı görmek evde bereket, rahat bir hayat ve ayağını sağlam basacağın bir dönem olarak yorumlanır.",
+      "meaning": [
+        "Halı, evin sıcaklığını ve zenginliğini gösterir. Eski tabirlerde yeni, temiz ve desenli bir halı görmek bolluk, ev içinde huzur ve misafirle dolu güzel günler diye yorumlanır. Halı sermek de yeni bir eve ya da yeni bir düzene geçmek olarak okunur.",
+        "Halı, üstünde yürüdüğün zemin olduğu için kendini ne kadar sağlam hissettiğini de anlatır. Temiz bir halı içinin rahat olduğunu, kirli ya da yıpranmış bir halı ise ertelediğin bazı ev işlerini ya da küçük dertleri gösterir. Halı yıkamak, bunları temizlemeye hazır olduğun anlamına gelir."
+      ],
+      "variants": [
+        ["Rüyada yeni halı görmek", "Yeni halı, eve gelecek bir yenilik ve bereket olarak yorumlanır."],
+        ["Rüyada halı yıkamak", "Halı yıkamak, kafandaki küçük dertlerden arınmak ve ferahlamak diye okunur."],
+        ["Rüyada halı sermek", "Halı sermek, yeni bir düzen kurmak ya da misafir ağırlamak olarak yorumlanır."],
+        ["Rüyada uçan halı görmek", "Uçan halı, hayallerinin seni heyecanlandırdığı ve beklenmedik bir fırsatın gelebileceği diye okunur."]
+      ],
+      "good": "İyiye yorulur. Bereket, huzur ve sağlam bir zemin anlamına gelir.",
+      "match": ["halı", "halıyı", "halılar", "seccade", "paspas"]
+    },
+    "en": {
+      "name": "Carpet",
+      "title": "Dreaming of a carpet",
+      "short": "A carpet in a dream points to plenty at home, a comfortable life and firm ground under your feet.",
+      "meaning": [
+        "A carpet shows the warmth and wealth of a home. Older dream books read a new, clean, patterned carpet as plenty, peace at home and happy days full of guests. Rolling one out is read as moving into a new home or a new routine.",
+        "Because it is the ground you walk on, a carpet also shows how steady you feel. A clean one suggests your mind is at ease, while a dirty or worn one points to chores or small worries you keep putting off. Washing a carpet means you are ready to clear them."
+      ],
+      "variants": [
+        ["A new carpet", "A new carpet is read as something fresh and plentiful coming into the home."],
+        ["Washing a carpet", "Washing a rug suggests clearing small worries and feeling fresh."],
+        ["Rolling out a carpet", "Laying a carpet points to setting up a new routine or welcoming guests."],
+        ["A flying carpet", "A flying carpet suggests your dreams excite you and an unexpected chance may come."]
+      ],
+      "good": "A good sign: plenty, peace and solid ground.",
+      "match": ["carpet", "carpets", "rug", "rugs", "doormat"]
+    }
+  },
+  {
+    "id": "chair",
+    "cat": "objects",
+    "related": ["table", "bed", "crown"],
+    "tr": {
+      "name": "Sandalye",
+      "title": "Rüyada sandalye görmek",
+      "short": "Rüyada sandalye görmek bir yer edinmek, mola vermek ya da yeni bir görev almak olarak yorumlanır.",
+      "meaning": [
+        "Sandalye, rüyalarda insanın kendi yerini ve konumunu anlatır. Eski tabirlerde sağlam bir sandalyeye oturmak bir işte yerini sağlamlaştırmak, yeni bir görev ya da itibar diye yorumlanır. Boş bir sandalye ise aramızda olmayan birini özlemek ya da gelecek bir misafir olarak okunur.",
+        "Rüyada sandalyeye oturup dinlendiysen biraz mola vermek istiyorsun demektir. Sandalyenin sallanması, bir konuda kendini tam güvende hissetmediğini gösterir. Kendine sağlam bir yer edinmek için acele etmene gerek yok."
+      ],
+      "variants": [
+        ["Rüyada boş sandalye görmek", "Boş sandalye, özlediğin birini ya da gelecek bir misafiri anlatır."],
+        ["Rüyada kırık sandalye görmek", "Kırık sandalye, bir planın biraz sallantıda olduğunu ve desteğe ihtiyacın olduğunu gösterir."],
+        ["Rüyada sandalyeden düşmek", "Sandalyeden düşmek, kısa süreli bir mahcubiyet kaygısıdır. Genelde hiç kimse onu senin kadar önemsemez."],
+        ["Rüyada başköşedeki sandalyeye oturmak", "Baş köşeye oturmak, saygı göreceğin ve sözünün dinleneceği bir dönem olarak yorumlanır."]
+      ],
+      "good": "Genelde iyiye yorulur. Yer edinmek ve itibar anlamına gelir.",
+      "match": ["sandalye", "sandalyeyi", "koltuk", "tabure", "sandalyeler"]
+    },
+    "en": {
+      "name": "Chair",
+      "title": "Dreaming of a chair",
+      "short": "A chair in a dream points to finding your place, taking a break or being given a new role.",
+      "meaning": [
+        "Chairs in dreams speak about your place and your standing. Older readings take sitting on a sturdy chair as securing your position at work, a new role or more respect. An empty chair is read as missing someone who isn't there, or a guest on the way.",
+        "If you sat down and rested in the dream, you want a pause. A wobbly chair shows you don't feel fully secure about something. There is no rush to find solid footing."
+      ],
+      "variants": [
+        ["An empty chair", "An empty chair points to someone you miss or a guest coming."],
+        ["A broken chair", "A broken chair suggests a plan feels shaky and you could use some support."],
+        ["Falling off a chair", "Falling off a chair reflects a fear of embarrassment. Others rarely notice it as much as you do."],
+        ["Sitting at the head of the table", "Taking the seat of honour suggests a time when you are respected and listened to."]
+      ],
+      "good": "Mostly a good sign: finding your place and being respected.",
+      "match": ["chair", "chairs", "armchair", "stool", "seat"]
+    }
+  },
+  {
+    "id": "table",
+    "cat": "objects",
+    "related": ["chair", "tea-glass", "carpet"],
+    "tr": {
+      "name": "Masa",
+      "title": "Rüyada masa görmek",
+      "short": "Rüyada masa görmek bir araya gelmek, bereket ve konuşularak çözülecek konular olarak yorumlanır.",
+      "meaning": [
+        "Masa, insanları bir araya getirir. Eski rüya kitaplarında kurulmuş, dolu bir sofra ya da masa bereket, misafir ve aile içinde neşe diye yorumlanır. Toplantı masası görmek ise bir konunun konuşularak çözüleceği, yeni bir anlaşmanın yapılacağı şeklinde okunur.",
+        "Rüyada masada kimlerin oturduğuna dikkat et. Sevdiğin insanlarla oturduysan onlarla daha fazla vakit geçirmek istiyorsun. Masada yalnızsan, bir konuyu kendi başına düşünmeye ihtiyacın var. İkisi de sana iyi gelecek."
+      ],
+      "variants": [
+        ["Rüyada kurulu masa görmek", "Dolu bir masa, bereket ve kalabalık bir aile buluşması olarak yorumlanır."],
+        ["Rüyada boş masa görmek", "Boş masa, yeni bir başlangıç ya da hazırlık yapman gereken bir konu diye okunur."],
+        ["Rüyada masa kırılması", "Masanın kırılması, planlanan bir buluşmanın ertelenmesi ya da küçük bir anlaşmazlık olarak yorumlanır."],
+        ["Rüyada çalışma masası görmek", "Çalışma masası, odaklanman gereken bir iş ya da ders olarak okunur."]
+      ],
+      "good": "İyiye yorulur. Bereket, buluşma ve anlaşma anlamına gelir.",
+      "match": ["masa", "masayı", "masada", "sofra", "yemek masası"]
+    },
+    "en": {
+      "name": "Table",
+      "title": "Dreaming of a table",
+      "short": "A table in a dream points to gathering together, plenty and matters you will solve by talking.",
+      "meaning": [
+        "A table brings people together. Older dream books read a laid, full table as plenty, guests and cheerful family time. A meeting table is read as a matter getting resolved through talk or a new agreement being made.",
+        "Notice who was sitting with you. If it was people you love, you want more time with them. If you sat alone, you need to think something through by yourself. Either one will do you good."
+      ],
+      "variants": [
+        ["A table laid for a meal", "A table full of food points to plenty and a big family gathering."],
+        ["An empty table", "An empty table is read as a fresh start or something you need to prepare for."],
+        ["A table breaking", "A table breaking suggests a planned get-together being delayed or a small disagreement."],
+        ["A desk", "A desk points to work or study you need to focus on."]
+      ],
+      "good": "A good sign: plenty, gatherings and agreements.",
+      "match": ["table", "tables", "desk", "dining table"]
+    }
+  },
+  {
+    "id": "broom",
+    "cat": "objects",
+    "related": ["bucket", "carpet", "breaking-glass"],
+    "tr": {
+      "name": "Süpürge",
+      "title": "Rüyada süpürge görmek",
+      "short": "Rüyada süpürge görmek dertlerden arınmak, evde düzen ve yeni bir sayfa açmak olarak yorumlanır.",
+      "meaning": [
+        "Süpürge, rüyada temizlik ve ferahlığın sembolüdür. Eski tabirlerde süpürge görmek ya da ev süpürmek sıkıntıların gitmesi, kötü bir havanın dağılması diye yorumlanır. Yeni bir süpürge almak, eve gelecek bir düzen ve yeni bir başlangıç olarak okunur.",
+        "Kafanda dağınık düşünceler varsa süpürge, onları toparlama isteğini anlatıyor olabilir. Bir konuyu geride bırakmak, bir sayfa kapatmak istiyorsan bu rüya senin için iyi bir işarettir. Kırık süpürge ise biraz yardım istemen gerektiğini söyler."
+      ],
+      "variants": [
+        ["Rüyada ev süpürmek", "Ev süpürmek, dertlerden arınmak ve evde huzurun artması olarak yorumlanır."],
+        ["Rüyada elektrikli süpürge görmek", "Elektrikli süpürge, işlerini hızlıca toparlayacağın bir dönem diye okunur."],
+        ["Rüyada kapı önünü süpürmek", "Kapı önünü süpürmek, eve gelecek misafir ya da güzel bir haber olarak yorumlanır."],
+        ["Rüyada süpürgenin kırılması", "Kırık süpürge, tek başına toparlamakta zorlandığın bir işte destek almanı söyler."]
+      ],
+      "good": "İyiye yorulur. Arınma, düzen ve ferahlık anlamına gelir.",
+      "match": ["süpürge", "süpürgeyi", "elektrikli süpürge", "süpürmek", "süpürüyordum"]
+    },
+    "en": {
+      "name": "Broom",
+      "title": "Dreaming of a broom",
+      "short": "A broom in a dream points to clearing away worries, order at home and turning a new page.",
+      "meaning": [
+        "A broom stands for cleaning and fresh air in dreams. Older readings take seeing a broom or sweeping the house as troubles leaving and a heavy mood lifting. Buying a new broom is read as order and a fresh start coming into the home.",
+        "If your thoughts feel scattered, the broom may reflect a wish to tidy them up. If you want to close a chapter, this is a good sign for you. A broken broom suggests asking for a bit of help."
+      ],
+      "variants": [
+        ["Sweeping the house", "Sweeping your home is read as worries clearing and more peace at home."],
+        ["A vacuum cleaner", "A vacuum points to a stretch where you sort things out quickly."],
+        ["Sweeping the doorstep", "Sweeping in front of the door suggests guests or good news coming."],
+        ["A broken broom", "A broken broom suggests getting support with a job that is hard to handle alone."]
+      ],
+      "good": "A good sign: clearing out, order and fresh air.",
+      "match": ["broom", "brooms", "sweeping", "vacuum", "vacuum cleaner", "swept"]
+    }
+  },
+  {
+    "id": "bucket",
+    "cat": "objects",
+    "related": ["broom", "tea-glass", "towel"],
+    "tr": {
+      "name": "Kova",
+      "title": "Rüyada kova görmek",
+      "short": "Rüyada kova görmek elindeki imkânları, bereketi ve kendini ne kadar dolu ya da boş hissettiğini anlatır.",
+      "meaning": [
+        "Kova, bir şeyi taşımaya ve biriktirmeye yarar. Eski tabirlerde temiz suyla dolu bir kova bereket, ev içinde bolluk ve sağlık diye yorumlanır. Boş kova ise hazırlık yapman gereken ya da biraz daha emek isteyen bir dönem olarak okunur.",
+        "Kova, enerjinin ne kadar dolu olduğunu da gösterebilir. Kovayı rahatça taşıdıysan gücün yerinde. Kovanın delik olması, verdiğin emeğin bir kısmının boşa gittiğini düşündüğünü anlatır. Neye vakit ayırdığına bakmak iyi gelir."
+      ],
+      "variants": [
+        ["Rüyada dolu kova görmek", "Dolu kova, bereket ve elinin rahatlaması olarak yorumlanır."],
+        ["Rüyada boş kova görmek", "Boş kova, yeni bir şeye hazırlandığın ve emek vereceğin bir dönem diye okunur."],
+        ["Rüyada delik kova görmek", "Delik kova, enerjini boşa harcadığın bir konuyu fark etmen gerektiğini söyler."],
+        ["Rüyada kuyudan kovayla su çekmek", "Kuyudan su çekmek, emeğinle kazanacağın bereketli bir sonuç olarak yorumlanır."]
+      ],
+      "good": "Genelde iyiye yorulur. Dolu kova bereket anlamına gelir.",
+      "match": ["kova", "kovayı", "kovalar", "kovayla", "leğen"]
+    },
+    "en": {
+      "name": "Bucket",
+      "title": "Dreaming of a bucket",
+      "short": "A bucket in a dream is about your resources, plenty and how full or empty you feel.",
+      "meaning": [
+        "A bucket is for carrying and collecting. Older dream books read a bucket of clean water as plenty, health and a well-stocked home. An empty bucket suggests a time to prepare or put in a bit more effort.",
+        "A bucket can also show how full your energy tank is. If you carried it easily, your strength is good. A leaking bucket reflects a feeling that some of your effort is draining away. Look at where your time goes."
+      ],
+      "variants": [
+        ["A full bucket", "A full bucket is read as plenty and money worries easing."],
+        ["An empty bucket", "An empty bucket points to a time of preparing and putting in work."],
+        ["A leaking bucket", "A leaky bucket says to notice where your energy is being wasted."],
+        ["Drawing water from a well", "Pulling up water from a well suggests a rich result earned by your own effort."]
+      ],
+      "good": "Mostly a good sign. A full bucket means plenty.",
+      "match": ["bucket", "buckets", "pail", "basin"]
+    }
+  },
+  {
+    "id": "cradle",
+    "cat": "objects",
+    "related": ["toys", "doll", "blanket", "teddy-bear"],
+    "tr": {
+      "name": "Beşik",
+      "title": "Rüyada beşik görmek",
+      "short": "Rüyada beşik görmek yeni bir başlangıç, aileye gelecek bir sevinç ya da büyütmekte olduğun bir hayal olarak yorumlanır.",
+      "meaning": [
+        "Beşik, yeni bir hayatın ilk yeridir. Halk arasında beşik görmek aileye gelecek bir müjde, yeni bir bebek ya da yeni başlayan uğurlu bir iş diye yorumlanır. Beşik sallamak da sabırla büyüttüğün bir şeye özen göstermek olarak okunur.",
+        "Beşik her zaman bebekle ilgili değildir. Yeni bir proje, yeni bir alışkanlık ya da henüz kimseyle paylaşmadığın bir hayal de olabilir. Rüyan, o şeyi korumaya ve yavaş yavaş büyütmeye hazır olduğunu anlatıyor olabilir."
+      ],
+      "variants": [
+        ["Rüyada beşik sallamak", "Beşik sallamak, emek verdiğin bir şeyi sabırla büyüteceğin olarak yorumlanır."],
+        ["Rüyada boş beşik görmek", "Boş beşik, yeni bir şeye yer açtığını ya da bir hayali beklediğini anlatır."],
+        ["Rüyada ahşap beşik görmek", "Eski usul ahşap beşik, aile büyüklerinin sevgisi ve gelenek olarak okunur."],
+        ["Rüyada beşik hediye almak", "Beşik hediye almak, ailede sevinçli bir haber diye yorumlanır."]
+      ],
+      "good": "İyiye yorulur. Yeni başlangıç ve aileye gelecek sevinç anlamına gelir.",
+      "match": ["beşik", "beşiği", "beşikte", "bebek yatağı"]
+    },
+    "en": {
+      "name": "Cradle",
+      "title": "Dreaming of a cradle",
+      "short": "A cradle in a dream points to a new beginning, happy news for the family or a dream you are nurturing.",
+      "meaning": [
+        "A cradle is the first home of a new life. Older readings take it as happy news for the family, a new baby or a fresh start on something good. Rocking a cradle is read as caring patiently for something you are growing.",
+        "It isn't always about babies. It may be a new project, a new habit or a dream you haven't told anyone about yet. The dream suggests you are ready to protect it and help it grow slowly."
+      ],
+      "variants": [
+        ["Rocking a cradle", "Rocking a cradle means you will patiently grow something you care about."],
+        ["An empty cradle", "An empty cradle shows you are making room for something new or waiting on a wish."],
+        ["An old wooden cradle", "A traditional wooden cradle is read as the love of older family members and tradition."],
+        ["Being given a cradle", "Receiving a cradle points to happy family news."]
+      ],
+      "good": "A good sign: new beginnings and family joy.",
+      "match": ["cradle", "crib", "bassinet", "cot"]
+    }
+  },
+  {
+    "id": "toys",
+    "cat": "objects",
+    "related": ["doll", "teddy-bear", "balloon", "cradle"],
+    "tr": {
+      "name": "Oyuncak",
+      "title": "Rüyada oyuncak görmek",
+      "short": "Rüyada oyuncak görmek neşe, çocukluk anıları ve hayatına biraz daha oyun katma isteği olarak yorumlanır.",
+      "meaning": [
+        "Oyuncaklar rüyada çocukluğun neşesini geri getirir. Eski tabirlerde oyuncak görmek küçük sevinçler, aile içinde güzel anlar ve dertlerin hafiflemesi diye yorumlanır. Bir çocuğa oyuncak vermek de iyilik yapmak ve karşılığını sevgiyle almak olarak okunur.",
+        "Hayat son zamanlarda fazla ciddi geldiyse oyuncak görmek, biraz eğlenmeye ihtiyacın olduğunu anlatır. Çocukken sevdiğin bir oyuncağı gördüysen, o dönemdeki rahatlığı özlüyor olabilirsin. Kırık oyuncak ise küçük bir hayal kırıklığının izidir."
+      ],
+      "variants": [
+        ["Rüyada çocukluk oyuncağını görmek", "Eski oyuncağını görmek, çocukluğundaki güven ve sıcaklığı özlediğini anlatır."],
+        ["Rüyada oyuncak almak", "Oyuncak almak, kendine küçük bir mutluluk hediye etmek ya da bir çocuğu sevindirmek olarak yorumlanır."],
+        ["Rüyada kırık oyuncak görmek", "Kırık oyuncak, kısa süren bir hayal kırıklığı diye okunur."],
+        ["Rüyada oyuncakla oynamak", "Oyuncakla oynamak, gevşemeye ve hayatın tadını çıkarmaya hazır olduğunu gösterir."]
+      ],
+      "good": "İyiye yorulur. Neşe ve küçük sevinçler anlamına gelir.",
+      "match": ["oyuncak", "oyuncaklar", "oyuncağı", "oyuncakçı"]
+    },
+    "en": {
+      "name": "Toys",
+      "title": "Dreaming of toys",
+      "short": "Toys in a dream point to joy, childhood memories and a wish to bring more play into your life.",
+      "meaning": [
+        "Toys bring back the cheerfulness of childhood in dreams. Older readings take them as small joys, sweet family moments and worries easing. Giving a toy to a child is read as doing a kindness and getting love back for it.",
+        "If life has felt too serious lately, toys may say you need some fun. If you saw a toy you loved as a child, you may miss the ease of that time. A broken toy points to a small disappointment."
+      ],
+      "variants": [
+        ["Your childhood toy", "An old toy of yours reflects missing the safety and warmth of childhood."],
+        ["Buying toys", "Buying toys is read as giving yourself a little treat or making a child happy."],
+        ["A broken toy", "A broken toy suggests a brief letdown."],
+        ["Playing with toys", "Playing with toys shows you are ready to relax and enjoy life."]
+      ],
+      "good": "A good sign: joy and small pleasures.",
+      "match": ["toy", "toys", "toy car", "lego", "playing with toys"]
+    }
+  }
+]

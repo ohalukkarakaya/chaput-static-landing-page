@@ -1,0 +1,792 @@
+[
+  {
+    "id": "grasshopper",
+    "cat": "creatures",
+    "related": ["ladybug", "caterpillar", "butterfly"],
+    "tr": {
+      "name": "Çekirge",
+      "title": "Rüyada çekirge görmek",
+      "short": "Rüyada çekirge görmek ani bir sıçrayış, hızlı değişen planlar ve bazen de dikkat edilmesi gereken harcamalar olarak yorumlanır.",
+      "meaning": [
+        "Çekirge bir yerden bir yere sıçrayan hareketli bir böcek olduğu için rüya tabirlerinde ani ilerlemelere ve hızla değişen durumlara yorulur. Tek bir çekirge, kısa sürede atılacak cesur bir adımın işareti sayılır. Tarlaya inen çekirge sürüsü ise eski tabirlerde harcamaların artmasına, paranı biraz daha dikkatli kullanman gerektiğine okunur.",
+        "Bir konudan diğerine atlayıp hiçbirini tam bitiremediğin bir dönemde olabilirsin. Çekirge bu hareketliliği gösterir. Enerjin bol, bunu iyi bir şey olarak gör, ama sıçramadan önce nereye ineceğine bakmak işini kolaylaştırır."
+      ],
+      "variants": [
+        ["Rüyada yeşil çekirge görmek", "Yeşil çekirge, yeni bir fırsata çabucak atlayacağın diye yorumlanır."],
+        ["Rüyada çekirge sürüsü görmek", "Çekirge sürüsü, beklenmedik masraflara karşı biraz tedbirli olman gerektiğini anlatır."],
+        ["Rüyada çekirge yakalamak", "Çekirge yakalamak, kaçmak üzere olan bir fırsatı son anda tutmak olarak okunur."],
+        ["Rüyada evde çekirge görmek", "Evde zıplayan çekirge, ev içinde ani ama keyifli bir değişiklik diye yorumlanır."]
+      ],
+      "good": "Çoğunlukla iyiye yorulur. Çekirge hız ve cesur bir adım anlatır, sürüsü ise tedbir ister.",
+      "match": ["çekirge", "çekirgeler", "ağustos böceği", "cırcır böceği"]
+    },
+    "en": {
+      "name": "Grasshopper",
+      "title": "Dreaming of grasshoppers",
+      "short": "A grasshopper in a dream is read as a sudden leap forward, quickly changing plans and sometimes a nudge to watch your spending.",
+      "meaning": [
+        "Grasshoppers jump from spot to spot, so dream books tie them to sudden progress and fast-moving situations. A single grasshopper is read as a bold step you are about to take. A swarm landing on a field, as in old readings, points to rising expenses and a reason to be careful with money.",
+        "You may be leaping from one thing to the next without finishing any of them. The grasshopper reflects that restless energy. Having lots of energy is a good thing, just look where you will land before you jump."
+      ],
+      "variants": [
+        ["A green grasshopper", "A green grasshopper is read as jumping quickly on a new chance."],
+        ["A swarm of grasshoppers", "A swarm suggests being a bit careful about surprise expenses."],
+        ["Catching a grasshopper", "Catching one means grabbing a chance just before it gets away."],
+        ["A grasshopper in the house", "A grasshopper hopping indoors points to a sudden, pleasant change at home."]
+      ],
+      "good": "Mostly a good sign. Grasshoppers mean speed and bold steps, a swarm asks for caution.",
+      "match": ["grasshopper", "grasshoppers", "locust", "locusts", "cricket", "crickets", "cicada"]
+    }
+  },
+  {
+    "id": "snail",
+    "cat": "creatures",
+    "related": ["turtle", "worm", "caterpillar"],
+    "tr": {
+      "name": "Salyangoz",
+      "title": "Rüyada salyangoz görmek",
+      "short": "Rüyada salyangoz görmek yavaş ama emin ilerleyen işler, sabır ve kendi kabuğunda dinlenme ihtiyacı olarak yorumlanır.",
+      "meaning": [
+        "Salyangoz evini sırtında taşıyan, acele etmeyen bir hayvandır. Rüya tabirlerinde salyangoz görmek geç ama mutlaka gelecek bir başarıya, sabırla sonuçlanacak işlere yorulur. Yağmurdan sonra ortaya çıkan salyangozlar, durgun bir dönemin ardından yeniden harekete geçmeyi anlatır.",
+        "Bir süredir kendini kabuğuna çekmiş, insanlardan biraz uzak durmuş olabilirsin. Salyangoz bunu dinlenme ihtiyacı olarak okur, bunda utanılacak bir şey yok. Hazır olduğunda yavaşça başını çıkarırsın, kimse seni acele ettirmek zorunda değil."
+      ],
+      "variants": [
+        ["Rüyada kabuklu salyangoz görmek", "Kabuğu sağlam salyangoz, güvenli bir ev ve korunaklı bir dönem olarak yorumlanır."],
+        ["Rüyada salyangoz ezmek", "Salyangozu ezmek, sabırsızlıkla bir işi bozmamaya dikkat etmeyi öğütler."],
+        ["Rüyada çok sayıda salyangoz görmek", "Bir sürü salyangoz, birikmiş işlerin yavaş yavaş da olsa biteceği diye okunur."],
+        ["Rüyada sümüklü böcek görmek", "Kabuksuz sümüklü böcek, kendini biraz korumasız hissettiğini ve desteğe ihtiyaç duyduğunu anlatır."]
+      ],
+      "good": "İyiye yorulur. Salyangoz geç de olsa gelen başarı demektir.",
+      "match": ["salyangoz", "salyangozlar", "sümüklü böcek", "salyangozu"]
+    },
+    "en": {
+      "name": "Snail",
+      "title": "Dreaming of snails",
+      "short": "A snail in a dream is read as slow but steady progress, patience and a need to rest inside your own shell for a while.",
+      "meaning": [
+        "A snail carries its home on its back and never hurries. Dream books read it as success that comes late but surely, and plans that pay off through patience. Snails coming out after rain point to getting moving again after a slow, quiet spell.",
+        "You may have pulled back into your shell lately and kept your distance from people. The snail reads that as a need to rest, and there is nothing wrong with it. When you are ready you will slowly come out again, and nobody needs to rush you."
+      ],
+      "variants": [
+        ["A snail with a shell", "A snail with a strong shell is read as a safe home and a sheltered time."],
+        ["Stepping on a snail", "Crushing a snail warns against spoiling something through impatience."],
+        ["Lots of snails", "Many snails mean a backlog of tasks will get done, slowly but surely."],
+        ["A slug", "A slug without a shell suggests you feel a bit exposed and could use some support."]
+      ],
+      "good": "A good sign. Snails mean success that arrives, even if late.",
+      "match": ["snail", "snails", "slug", "slugs"]
+    }
+  },
+  {
+    "id": "centipede",
+    "cat": "creatures",
+    "related": ["spider", "scorpion", "worm"],
+    "tr": {
+      "name": "Çıyan",
+      "title": "Rüyada çıyan görmek",
+      "short": "Rüyada çıyan görmek seni tedirgin eden bir kişi ya da konu, ama onu fark edip uzaklaştırabileceğin bir dönem olarak yorumlanır.",
+      "meaning": [
+        "Çıyan ya da kırkayak, çok bacaklı ve hızlı hareket eden bir böcek olduğu için rüyada genelde ürpertici görünür. Eski tabirlerde çıyan, arkandan konuşan ya da işine burnunu sokan birine yorulur. Ama çıyanı görmek onu fark ettiğin anlamına gelir, bu yüzden zarar verme ihtimali düşük sayılır.",
+        "Birinin niyetinden emin olamadığın, tetikte durduğun bir ortam olabilir. Çıyan bu tedirginliği yansıtır. Kimseyi peşin hükümle yargılamadan, sınırlarını net tutmak ve kendi işine odaklanmak seni bu huzursuzluktan çıkarır."
+      ],
+      "variants": [
+        ["Rüyada kırkayak görmek", "Kırkayak, çok yönlü düşünmen gereken karışık bir iş olarak yorumlanır."],
+        ["Rüyada çıyan öldürmek", "Çıyanı öldürmek, seni huzursuz eden birinin etkisinden kurtulmak diye okunur."],
+        ["Rüyada çıyan ısırması", "Çıyanın ısırması, kısa süreli bir kırgınlığın sana kimin yanında olduğunu göstereceğine işaret sayılır."],
+        ["Rüyada evde çıyan görmek", "Evde çıyan, ev içindeki küçük bir gerginliğin konuşularak çözüleceğini anlatır."]
+      ],
+      "good": "Ürpertici ama zararsız bir rüya. Çıyanı görmek sorunu zamanında fark etmek demektir.",
+      "match": ["çıyan", "çıyanlar", "kırkayak", "kırk ayak"]
+    },
+    "en": {
+      "name": "Centipede",
+      "title": "Dreaming of a centipede",
+      "short": "A centipede in a dream is read as a person or issue that unsettles you, and your ability to spot it and keep it at a distance.",
+      "meaning": [
+        "With all those legs and its quick, darting movement, a centipede feels creepy in a dream. Old readings link it to someone who talks behind your back or meddles in your business. But seeing it means you have noticed it, so it is considered unlikely to do you harm.",
+        "You may be in a setting where you are unsure of someone's intentions and stay on guard. The centipede mirrors that unease. Without judging anyone too fast, keeping clear boundaries and focusing on your own work will settle it."
+      ],
+      "variants": [
+        ["A millipede", "A millipede points to a tangled matter you will need to approach from several sides."],
+        ["Killing a centipede", "Killing a centipede means getting free of someone who unsettles you."],
+        ["Being bitten by a centipede", "A bite suggests a brief hurt that shows you who is on your side."],
+        ["A centipede in the house", "A centipede at home means a small household tension will be talked through."]
+      ],
+      "good": "Creepy but harmless. Seeing it means spotting a problem in time.",
+      "match": ["centipede", "centipedes", "millipede", "millipedes"]
+    }
+  },
+  {
+    "id": "flea",
+    "cat": "creatures",
+    "related": ["lice", "tick", "bedbug", "mosquito"],
+    "tr": {
+      "name": "Pire",
+      "title": "Rüyada pire görmek",
+      "short": "Rüyada pire görmek küçük ama can sıkan dertler, pireyi deve yapmamak ve kısa sürede gelecek bir rahatlama olarak yorumlanır.",
+      "meaning": [
+        "Pire, minicik ama insanı huzursuz eden bir böcektir. Rüya tabirlerinde pireler, büyütülmemesi gereken küçük sıkıntılara yorulur. Halk arasındaki pireyi deve yapmak sözü de bu yorumu güzel özetler. Pireleri temizlemek ya da öldürmek bu küçük dertlerden kurtulmak olarak okunur.",
+        "Belki son zamanlarda ufak bir meseleyi kafanda çok büyüttün. Pire, buna biraz daha hafif bakmanı öneriyor olabilir. Gerçekten önemli olanla geçip gidecek olanı ayırınca hem kafan hem gündemin rahatlar."
+      ],
+      "variants": [
+        ["Rüyada pire ısırması", "Pire ısırması, kısa süren bir huzursuzluğun kendiliğinden geçeceği diye yorumlanır."],
+        ["Rüyada pire öldürmek", "Pire öldürmek, seni uğraştıran küçük bir sorunu bitirmek olarak okunur."],
+        ["Rüyada evde pire görmek", "Evde pire, ev içinde temizlik ve düzen isteğine yorulur."],
+        ["Rüyada kedide ya da köpekte pire görmek", "Hayvandaki pire, sevdiğin birinin ufak bir derdine yardım edeceğini anlatır."]
+      ],
+      "good": "Hafif bir rüya. Pire küçük dertleri büyütmemen gerektiğini söyler.",
+      "match": ["pire", "pireler", "pireyi", "pirelenmek"]
+    },
+    "en": {
+      "name": "Flea",
+      "title": "Dreaming of fleas",
+      "short": "Fleas in a dream are read as small but annoying troubles, a hint not to blow them up, and quick relief.",
+      "meaning": [
+        "A flea is tiny yet it can make you miserable. Dream books read fleas as minor troubles that should not be blown out of proportion. Turkish even has a saying for this: turning a flea into a camel. Getting rid of fleas is read as shaking off those small worries.",
+        "You may have let a small matter grow huge in your head lately. The flea suggests taking it a little more lightly. Once you separate what really matters from what will pass on its own, your mind and your schedule both feel calmer."
+      ],
+      "variants": [
+        ["Flea bites", "Flea bites mean a short spell of irritation that will pass by itself."],
+        ["Killing fleas", "Killing fleas is read as finishing off a small, nagging problem."],
+        ["Fleas in the house", "Fleas at home point to a wish for cleaning up and order."],
+        ["Fleas on a pet", "Fleas on a cat or dog suggest you will help someone you love with a small worry."]
+      ],
+      "good": "A light dream. Fleas tell you not to make small troubles bigger.",
+      "match": ["flea", "fleas", "flea bite"]
+    }
+  },
+  {
+    "id": "bug-in-hair",
+    "cat": "creatures",
+    "related": ["lice", "hair", "spider", "flea"],
+    "tr": {
+      "name": "Saçta böcek",
+      "title": "Rüyada saçta böcek görmek",
+      "short": "Rüyada saçta böcek görmek kafanı kurcalayan düşünceler, birikmiş küçük dertler ve onları silkeleyip ferahlamak olarak yorumlanır.",
+      "meaning": [
+        "Saç, rüya tabirlerinde düşüncelerle ve kafanın içindekilerle bağlantılıdır. Saçta dolaşan böcekler, aklını kurcalayan ve bir türlü çıkaramadığın düşüncelere yorulur. Eski tabirlerde saçtaki böcekleri temizlemek, bu dertlerden kurtulup ferahlamak, bazen de beklenmedik bir kazanç olarak okunur.",
+        "Son günlerde kafan çok dolu ve aynı şeyleri döndürüp duruyorsan bu rüya oldukça tanıdık gelecektir. Kafandakileri bir kağıda yazmak ya da güvendiğin biriyle konuşmak, saçtaki böceği silkelemek gibi rahatlatıcı olabilir. Kendine zihinsel bir temizlik günü ayır."
+      ],
+      "variants": [
+        ["Rüyada saçtan böcek çıkması", "Saçtan çıkan böcekler, içinde tuttuğun bir derdi dışarı atıp hafiflemek diye yorumlanır."],
+        ["Rüyada saçta siyah böcek görmek", "Siyah böcek, takıldığın bir endişenin aslı olmadığını anlamak olarak okunur."],
+        ["Rüyada saçtaki böceği öldürmek", "Saçtaki böceği öldürmek, kafanı meşgul eden bir konuya kesin bir çözüm bulmana yorulur."],
+        ["Rüyada başkasının saçında böcek görmek", "Başkasının saçındaki böcek, bir yakınının seninle bir derdini paylaşacağını anlatır."]
+      ],
+      "good": "Rahatsız edici ama iyiye yorulur. Böceklerden kurtulmak zihinsel ferahlık demektir.",
+      "match": ["saçta böcek", "saçımda böcek", "saçımdan böcek", "saçında böcek", "kafamda böcek"]
+    },
+    "en": {
+      "name": "Bugs in hair",
+      "title": "Dreaming of bugs in your hair",
+      "short": "Bugs in your hair in a dream are read as thoughts that keep nagging you, small worries piling up and the relief of shaking them off.",
+      "meaning": [
+        "In dream lore hair is tied to your thoughts and what goes on in your head. Bugs crawling through it point to thoughts you cannot get out of your mind. Old readings see clearing them out as getting rid of worries and feeling lighter, and sometimes even as an unexpected gain.",
+        "If your head has been crowded lately and the same thoughts keep circling, this dream will feel familiar. Writing things down or talking to someone you trust can feel just like shaking the bugs out. Give yourself a day to clear your head."
+      ],
+      "variants": [
+        ["Bugs falling out of your hair", "Bugs dropping from your hair mean letting a worry out and feeling lighter."],
+        ["Black bugs in your hair", "Dark bugs suggest realising a fear you had was groundless."],
+        ["Killing bugs in your hair", "Killing them points to finding a firm answer to something on your mind."],
+        ["Bugs in someone else's hair", "Bugs in another person's hair mean someone close will share a worry with you."]
+      ],
+      "good": "Unpleasant but positive. Getting rid of the bugs means a clearer mind.",
+      "match": ["bugs in my hair", "bug in my hair", "bugs in hair", "insects in my hair", "bugs in her hair"]
+    }
+  },
+  {
+    "id": "tick",
+    "cat": "creatures",
+    "related": ["flea", "lice", "mosquito", "leech"],
+    "tr": {
+      "name": "Kene",
+      "title": "Rüyada kene görmek",
+      "short": "Rüyada kene görmek sana fazla yaslanan biri ya da bir alışkanlık ve ondan nazikçe kurtulma ihtiyacı olarak yorumlanır.",
+      "meaning": [
+        "Kene, yapıştığı yerden kolay kolay ayrılmayan bir canlıdır. Rüya tabirlerinde kene, enerjini ya da imkanlarını sürekli kullanan birine, bırakamadığın bir alışkanlığa yorulur. Keneyi çıkarmak ya da öldürmek, bu yükten kurtulup kendine dönmen olarak okunur.",
+        "Çevrende hep veren tarafın sen olduğu bir ilişki varsa kene bunu dile getiriyor olabilir. Birine yardım etmek güzel, ama kendini tüketecek kadar değil. Sınır koymak kabalık değildir ve sana iyi gelecek bir adım olabilir."
+      ],
+      "variants": [
+        ["Rüyada vücutta kene görmek", "Üstünde kene görmek, birinin yükünü fazla taşıdığını anlatır."],
+        ["Rüyada kene çıkarmak", "Keneyi çıkarmak, yoran bir ilişkiden ya da alışkanlıktan kurtulmak diye yorumlanır."],
+        ["Rüyada kene öldürmek", "Kene öldürmek, kendini korumak için net bir karar vermen olarak okunur."],
+        ["Rüyada köpekte kene görmek", "Hayvandaki kene, sevdiğin birine destek olacağın bir durumu gösterir."]
+      ],
+      "good": "Uyarıcı ama olumlu. Kene, kendini koruman ve sınır koyman için bir işarettir.",
+      "match": ["kene", "keneler", "keneyi", "kenenin"]
+    },
+    "en": {
+      "name": "Tick",
+      "title": "Dreaming of ticks",
+      "short": "A tick in a dream is read as someone or some habit leaning on you too much, and the need to gently pull free.",
+      "meaning": [
+        "A tick clings on and does not let go easily. Dream books read it as someone who keeps using your energy or resources, or a habit you cannot quite drop. Pulling a tick off or killing it means freeing yourself from that weight and coming back to yourself.",
+        "If there is a relationship where you are always the one giving, the tick may be pointing at it. Helping people is lovely, but not to the point of running yourself dry. Setting a boundary is not rude, and it might be exactly what you need."
+      ],
+      "variants": [
+        ["A tick on your body", "A tick on you suggests you are carrying too much of someone else's load."],
+        ["Removing a tick", "Pulling out a tick is read as freeing yourself from a draining tie or habit."],
+        ["Killing a tick", "Killing a tick means making a firm choice to protect yourself."],
+        ["A tick on a dog", "A tick on an animal points to a situation where you will support someone you love."]
+      ],
+      "good": "A warning with a positive side. Ticks remind you to set boundaries.",
+      "match": ["tick", "ticks", "tick bite"]
+    }
+  },
+  {
+    "id": "moth",
+    "cat": "creatures",
+    "related": ["butterfly", "candle", "lamp"],
+    "tr": {
+      "name": "Güve",
+      "title": "Rüyada güve görmek",
+      "short": "Rüyada güve görmek ihmal edilen bir şeye dikkat etme ihtiyacı, ışığa çekilmek gibi bir hayranlık ya da sessiz bir değişim olarak yorumlanır.",
+      "meaning": [
+        "Güve, dolaplarda sessizce yünlüleri kemiren küçük bir kelebektir. Rüya tabirlerinde güve görmek, uzun süre ilgilenmediğin bir eşyanın, birikimin ya da ilişkinin bakım istediğine yorulur. Lambanın etrafında dönen pervaneler ise bir kişiye ya da hayale fazlaca kapılmayı anlatır.",
+        "Gözden kaçırdığın, bir köşede beklettiğin bir konu varsa güve onu hatırlatıyor olabilir. Dolabı açıp havalandırmak gibi küçük bir ilgi bile durumu toparlar. Bir şeye çok kapıldıysan da biraz mesafe almak, kanatlarını yakmadan keyfini çıkarmana yardım eder."
+      ],
+      "variants": [
+        ["Rüyada dolapta güve görmek", "Dolaptaki güve, ertelediğin bir düzenleme işinin zamanının geldiği diye yorumlanır."],
+        ["Rüyada güvenin kıyafet yemesi", "Delinmiş kıyafetler, değer verdiğin bir şeye daha iyi bakman gerektiğini anlatır."],
+        ["Rüyada ışığa uçan pervane görmek", "Işığın etrafındaki pervane, birine ya da bir fikre duyduğun güçlü bir hayranlık olarak okunur."],
+        ["Rüyada güve öldürmek", "Güve öldürmek, küçük bir kaybın önünü zamanında almak diye yorumlanır."]
+      ],
+      "good": "Hafif bir rüya. Güve ihmal edilen şeylere ilgi göstermeyi öğütler.",
+      "match": ["güve", "güveler", "pervane", "gece kelebeği"]
+    },
+    "en": {
+      "name": "Moth",
+      "title": "Dreaming of moths",
+      "short": "A moth in a dream is read as something neglected that needs care, a strong pull toward someone or something, or a quiet change.",
+      "meaning": [
+        "Clothes moths quietly nibble wool in the back of the wardrobe. Dream books read them as a possession, a saving or a relationship that has been left alone too long and needs some care. Moths circling a lamp stand for being drawn a little too strongly to a person or a dream.",
+        "If there is something you have left in a corner, the moth may be reminding you of it. Even a bit of attention, like airing out the wardrobe, can set it right. If you are very caught up in something, a little distance lets you enjoy it without getting burned."
+      ],
+      "variants": [
+        ["Moths in the wardrobe", "Moths in a closet suggest a tidying-up job you have postponed is due."],
+        ["Moths eating clothes", "Holes in your clothes mean looking after something you value a bit better."],
+        ["A moth flying to the light", "A moth circling a lamp points to a strong fascination with someone or an idea."],
+        ["Killing a moth", "Killing a moth is read as stopping a small loss in time."]
+      ],
+      "good": "A light dream. Moths ask you to tend to what you have neglected.",
+      "match": ["moth", "moths", "clothes moth"]
+    }
+  },
+  {
+    "id": "dragonfly",
+    "cat": "creatures",
+    "related": ["butterfly", "lake", "frog"],
+    "tr": {
+      "name": "Yusufçuk",
+      "title": "Rüyada yusufçuk görmek",
+      "short": "Rüyada yusufçuk görmek hafiflik, hızlı ama zarif bir değişim ve suyun üstünde süzülür gibi rahat bir dönem olarak yorumlanır.",
+      "meaning": [
+        "Yusufçuk ya da kız böceği, ince kanatlarıyla suyun üstünde süzülen zarif bir böcektir. Rüya tabirlerinde yusufçuk görmek, ağır gelen bir dönemin ardından gelen hafifliğe ve çabuk ama yumuşak bir değişime yorulur. Gün ışığında parlayan kanatları, yüzünü güldürecek küçük bir haber olarak okunur.",
+        "İçinde bir şeyleri değiştirme isteği varsa ama bunu büyük bir sarsıntı olmadan yapmak istiyorsan yusufçuk tam bunu anlatır. Bazen en iyi değişim, sessizce ve kendi hızında olandır. Kendine hafif davranmak bu dönemde işini kolaylaştırır."
+      ],
+      "variants": [
+        ["Rüyada mavi yusufçuk görmek", "Mavi yusufçuk, sakin ve huzurlu bir dönem olarak yorumlanır."],
+        ["Rüyada suyun üstünde yusufçuk görmek", "Su üstünde süzülen yusufçuk, duygularının durulacağına işaret sayılır."],
+        ["Rüyada eline yusufçuk konması", "Eline konan yusufçuk, hoş bir sürprizin kapıda olduğu diye okunur."],
+        ["Rüyada çok sayıda yusufçuk görmek", "Yusufçuk sürüsü, hafif ve neşeli bir yaz havası olarak yorumlanır."]
+      ],
+      "good": "İyiye yorulur. Yusufçuk hafiflik ve zarif bir değişim demektir.",
+      "match": ["yusufçuk", "kız böceği", "helikopter böceği", "yusufçuklar"]
+    },
+    "en": {
+      "name": "Dragonfly",
+      "title": "Dreaming of dragonflies",
+      "short": "A dragonfly in a dream is read as lightness, a quick but graceful change and an easy stretch, like skimming over water.",
+      "meaning": [
+        "With its thin, glassy wings, the dragonfly skims gracefully over water. Dream readings link it to lightness after a heavy time and to change that is quick but gentle. Wings catching the sunlight are read as a small piece of news that will make you smile.",
+        "If you want to change something without turning everything upside down, the dragonfly speaks to exactly that. Sometimes the best change happens quietly and at its own pace. Being gentle with yourself will make this period easier."
+      ],
+      "variants": [
+        ["A blue dragonfly", "A blue dragonfly is read as a calm, peaceful time."],
+        ["A dragonfly over water", "A dragonfly hovering over water means your feelings will settle."],
+        ["A dragonfly landing on you", "A dragonfly on your hand points to a pleasant surprise close by."],
+        ["Lots of dragonflies", "Many dragonflies are read as a light, cheerful summery mood."]
+      ],
+      "good": "A good sign. Dragonflies mean lightness and graceful change.",
+      "match": ["dragonfly", "dragonflies", "damselfly"]
+    }
+  },
+  {
+    "id": "bedbug",
+    "cat": "creatures",
+    "related": ["flea", "cockroach", "tick", "bedroom"],
+    "tr": {
+      "name": "Tahtakurusu",
+      "title": "Rüyada tahtakurusu görmek",
+      "short": "Rüyada tahtakurusu görmek uykunu kaçıran küçük dertler ve dinlenme alanını koruma ihtiyacı olarak yorumlanır.",
+      "meaning": [
+        "Tahtakurusu yataklara saklanan, geceleri ortaya çıkan bir böcektir. Rüya tabirlerinde tahtakurusu görmek, huzurunu bozan ve özellikle gece aklına gelen küçük dertlere yorulur. Onları temizlemek ya da yok etmek, rahat uykuya ve sakin günlere kavuşmak olarak okunur.",
+        "Yatağa girdiğinde aklına hep aynı meseleler geliyorsa bu rüya onu yansıtıyor olabilir. Yatak odanı ve dinlenme saatlerini biraz daha korumak, ekranı erken kapatmak bile fark yaratır. Bazı dertler gün ışığında konuşulduğunda çok daha küçük görünür."
+      ],
+      "variants": [
+        ["Rüyada yatakta tahtakurusu görmek", "Yataktaki tahtakurusu, uyku düzenine özen göstermen gerektiğini anlatır."],
+        ["Rüyada tahtakurusu ısırması", "Tahtakurusu ısırması, kısa süren bir huzursuzluk diye yorumlanır."],
+        ["Rüyada tahtakurusu öldürmek", "Tahtakurusunu öldürmek, seni geceleri düşündüren bir konuyu kapatmak olarak okunur."],
+        ["Rüyada çok sayıda tahtakurusu görmek", "Bir sürü tahtakurusu, evde köklü bir temizlik ve düzen ihtiyacına işaret sayılır."]
+      ],
+      "good": "Hafif bir uyarı. Tahtakurusu huzurunu korumanı ve rahat uykuyu hatırlatır.",
+      "match": ["tahtakurusu", "tahta kurusu", "tahtakuruları"]
+    },
+    "en": {
+      "name": "Bedbug",
+      "title": "Dreaming of bedbugs",
+      "short": "Bedbugs in a dream are read as small worries that keep you up at night and a need to protect your space for rest.",
+      "meaning": [
+        "Bedbugs hide in mattresses and come out at night. Dream books read them as small troubles that disturb your peace, especially the ones that pop into your head when you lie down. Clearing them out is read as getting your good sleep and calm days back.",
+        "If the same thoughts show up every time you get into bed, this dream may be reflecting them. Protecting your bedroom and your wind-down time, even just putting your phone away earlier, can make a difference. Many worries look much smaller when talked about in daylight."
+      ],
+      "variants": [
+        ["Bedbugs in your bed", "Bedbugs in the bed suggest taking better care of your sleep routine."],
+        ["Bedbug bites", "Bedbug bites are read as a short spell of unease."],
+        ["Killing bedbugs", "Killing bedbugs means closing a matter that keeps you awake at night."],
+        ["Lots of bedbugs", "Many bedbugs point to the need for a thorough clean and reset at home."]
+      ],
+      "good": "A gentle warning. Bedbugs remind you to protect your rest.",
+      "match": ["bedbug", "bedbugs", "bed bug", "bed bugs"]
+    }
+  },
+  {
+    "id": "fish",
+    "cat": "creatures",
+    "related": ["big-fish", "catching-fish", "goldfish", "sea", "eating-fish"],
+    "tr": {
+      "name": "Balık",
+      "title": "Rüyada balık görmek",
+      "short": "Rüyada balık görmek bereket, kazanç ve yakında gelecek sevindirici bir haber olarak yorumlanır.",
+      "meaning": [
+        "Balık, rüya tabirlerinde en çok bereketle ve rızkın genişlemesiyle anılan sembollerden biridir. Berrak suda yüzen balıklar kazancın artmasına, işlerin akışında gitmesine yorulur. Bazı tabirlerde balık görmek bir müjdeye, özellikle de ailede yeni bir habere işaret sayılır.",
+        "Hayatında bir şeylerin bollaşmasını, işlerin biraz rahatlamasını bekliyorsan balık bu umudu taşır. Balıkların ne yaptığına bak: rahatça yüzüyorlarsa sen de duygusal olarak dengedesin. Bulanık sudaysalar biraz kafa dinlemen gerekiyor olabilir."
+      ],
+      "variants": [
+        ["Rüyada canlı balık görmek", "Canlı ve hareketli balık, taze bir kazanç ve canlanan işler olarak yorumlanır."],
+        ["Rüyada çok sayıda balık görmek", "Bir sürü balık, bolluk ve birden fazla yerden gelen kazanç diye okunur."],
+        ["Rüyada renkli balık görmek", "Renkli balıklar, neşeli günler ve sevindirici sürprizler olarak yorumlanır."],
+        ["Rüyada balık tutmak", "Balık tutmak, emeğinle bir fırsatı yakalaman anlamına gelir."],
+        ["Rüyada balık temizlemek", "Balık temizlemek, kazancını düzene sokup iyi değerlendireceğine işaret sayılır."],
+        ["Rüyada küçük balık görmek", "Küçük balıklar, az ama düzenli gelen kazanç olarak okunur."]
+      ],
+      "good": "Çok iyiye yorulur. Balık bereket, kazanç ve müjde demektir.",
+      "match": ["balık", "balıklar", "balığı", "balığın", "balıkları"]
+    },
+    "en": {
+      "name": "Fish",
+      "title": "Dreaming of fish",
+      "short": "Fish in a dream are read as plenty, income and happy news on its way.",
+      "meaning": [
+        "In Turkish dream lore fish are one of the strongest symbols of abundance and a livelihood growing. Fish swimming in clear water are read as rising income and things moving smoothly. Some readings also see fish as good news, especially about the family.",
+        "If you are hoping things will get a bit easier and more plentiful, fish carry that hope. Look at what they were doing. Swimming freely suggests you are emotionally balanced, while fish in murky water may mean you need some quiet time to clear your head."
+      ],
+      "variants": [
+        ["Live fish", "Lively fish are read as fresh income and plans picking up."],
+        ["Lots of fish", "Lots of fish mean plenty and money coming from more than one place."],
+        ["Colourful fish", "Colourful fish point to cheerful days and nice surprises."],
+        ["Catching fish", "Catching fish means seizing a chance through your own effort."],
+        ["Cleaning fish", "Gutting or cleaning fish suggests putting your earnings in order and using them well."],
+        ["Small fish", "Small fish are read as modest but steady income."]
+      ],
+      "good": "A very good sign. Fish mean plenty, income and good news.",
+      "match": ["fish", "fishes", "a fish"]
+    }
+  },
+  {
+    "id": "big-fish",
+    "cat": "creatures",
+    "related": ["fish", "catching-fish", "whale", "shark"],
+    "tr": {
+      "name": "Büyük balık",
+      "title": "Rüyada büyük balık görmek",
+      "short": "Rüyada büyük balık görmek büyük bir kazanç, önemli bir fırsat ya da hayatında yer edecek güzel bir haber olarak yorumlanır.",
+      "meaning": [
+        "Balığın büyüklüğü, rüya tabirlerinde kazancın büyüklüğüyle doğru orantılı kabul edilir. Kocaman bir balık görmek, beklentinin üstünde bir kazanca, önemli bir iş teklifine ya da uzun süredir beklenen bir müjdeye yorulur. Büyük balığı tutmak ise bu fırsatı kendi emeğinle yakalaman diye okunur.",
+        "İçinde büyük bir hedef ya da dilek varsa bu rüya ona ne kadar yakın olduğunu gösterebilir. Belki küçük kazançlarla yetinmeye alıştın ve daha fazlasını istemeye çekiniyorsun. Büyük balık, daha büyük düşünmenin sana yakıştığını söyler."
+      ],
+      "variants": [
+        ["Rüyada büyük balık tutmak", "Büyük balık tutmak, önemli bir başarıya ya da kazanca ulaşmak olarak yorumlanır."],
+        ["Rüyada büyük balığın kaçması", "Elinden kaçan büyük balık, kaçırdığını sandığın bir fırsatın başka bir şekilde döneceği diye okunur."],
+        ["Rüyada büyük balık yemek", "Büyük balık yemek, kazancının keyfini sevdiklerinle çıkaracağına işaret sayılır."],
+        ["Rüyada büyük balığın saldırması", "Üstüne gelen büyük balık, seni biraz korkutan ama büyütecek bir sorumluluk olarak yorumlanır."]
+      ],
+      "good": "Çok iyiye yorulur. Büyük balık büyük kazanç ve önemli bir fırsat demektir.",
+      "match": ["büyük balık", "kocaman balık", "dev balık", "iri balık"]
+    },
+    "en": {
+      "name": "Big fish",
+      "title": "Dreaming of a big fish",
+      "short": "A big fish in a dream is read as a large gain, an important opportunity or good news that will matter in your life.",
+      "meaning": [
+        "In dream books the size of the fish is said to match the size of the gain. A huge fish is read as earnings beyond what you expected, an important job offer or news you have waited a long time for. Catching it yourself means winning that chance through your own effort.",
+        "If you have a big goal or wish, this dream may show how close you are to it. You might be used to settling for small wins and shy about wanting more. The big fish suggests thinking bigger suits you."
+      ],
+      "variants": [
+        ["Catching a big fish", "Landing a big fish is read as a major success or gain."],
+        ["A big fish getting away", "A big one slipping away means a chance you think you missed will come back another way."],
+        ["Eating a big fish", "Eating a big fish suggests enjoying your success with people you love."],
+        ["A big fish attacking", "A big fish coming at you points to a responsibility that scares you a bit but will help you grow."]
+      ],
+      "good": "A very good sign. A big fish means a big gain or chance.",
+      "match": ["big fish", "huge fish", "giant fish", "large fish"]
+    }
+  },
+  {
+    "id": "catching-fish",
+    "cat": "creatures",
+    "related": ["fish", "big-fish", "sea", "lake"],
+    "tr": {
+      "name": "Balık tutmak",
+      "title": "Rüyada balık tutmak",
+      "short": "Rüyada balık tutmak emeğinle kazanılan bir fırsat, sabrın karşılığı ve yakında gelecek bir kazanç olarak yorumlanır.",
+      "meaning": [
+        "Balık tutmak sabır isteyen bir uğraştır ve rüya tabirlerinde de sabrın ve emeğin karşılığını almaya yorulur. Oltaya takılan her balık, kendi çabanla elde edeceğin bir kazanç ya da başarı olarak okunur. Ağla çok balık çıkarmak, birden fazla işin aynı anda yoluna girmesi diye yorumlanır.",
+        "Bir şey için uzun süredir bekliyor ve çabalıyorsan bu rüya oltanın titremek üzere olduğunu söyler gibidir. Pes etmeden biraz daha sabır göstermen gerekebilir. Elinin boş dönmeyeceğine dair güzel bir işaret sayılır."
+      ],
+      "variants": [
+        ["Rüyada oltayla balık tutmak", "Oltayla balık tutmak, sabırla bekleyip doğru anda harekete geçmen olarak yorumlanır."],
+        ["Rüyada ağla balık tutmak", "Ağla balık çıkarmak, bereketli ve kalabalık bir kazanç diye okunur."],
+        ["Rüyada elle balık tutmak", "Çıplak elle balık tutmak, kimsenin yardımı olmadan kendi becerinle başarmak anlamına gelir."],
+        ["Rüyada balık tutamamak", "Balık tutamamak, hedefine giden yolu biraz değiştirmen gerektiğini anlatır."],
+        ["Rüyada başkasıyla balık tutmak", "Biriyle birlikte balık tutmak, ortak bir işten güzel bir kazanç olarak yorumlanır."]
+      ],
+      "good": "Çok iyiye yorulur. Balık tutmak, emeğinin karşılığını almak demektir.",
+      "match": ["balık tutmak", "balık tuttum", "balık tutuyordum", "olta", "oltaya", "balık avı", "balıkçılık"]
+    },
+    "en": {
+      "name": "Catching fish",
+      "title": "Dreaming of catching fish",
+      "short": "Catching fish in a dream is read as an opportunity earned through effort, patience paying off and a gain on its way.",
+      "meaning": [
+        "Fishing takes patience, and dream books read it as patience and hard work being rewarded. Every fish on the line is read as a gain or success you earn yourself. Hauling up a full net means several things working out at the same time.",
+        "If you have been waiting and working for something for a long time, this dream suggests your line is about to twitch. You may need just a little more patience. It is considered a good sign that you will not come home empty-handed."
+      ],
+      "variants": [
+        ["Fishing with a rod", "Fishing with a rod means waiting patiently and acting at the right moment."],
+        ["Fishing with a net", "A full net is read as a rich, plentiful gain."],
+        ["Catching fish with your hands", "Grabbing fish by hand means succeeding through your own skill, without help."],
+        ["Failing to catch anything", "Catching nothing suggests adjusting your route toward your goal."],
+        ["Fishing with someone", "Fishing with someone points to a shared project that pays off nicely."]
+      ],
+      "good": "A very good sign. Catching fish means being rewarded for your effort.",
+      "match": ["catching fish", "caught a fish", "fishing", "fishing rod", "went fishing"]
+    }
+  },
+  {
+    "id": "dead-fish",
+    "cat": "creatures",
+    "related": ["fish", "dead-bird", "sea"],
+    "tr": {
+      "name": "Ölü balık",
+      "title": "Rüyada ölü balık görmek",
+      "short": "Rüyada ölü balık görmek beklentiyi karşılamayan bir plan, yeniden düzenleme ihtiyacı ve ardından gelen yeni bir şans olarak yorumlanır.",
+      "meaning": [
+        "Ölü balık, rüya tabirlerinde suyu durgunlaşmış, enerjisi tükenmiş bir işe yorulur. Uzun süre umut bağladığın ama artık ilerlemeyen bir plan, bu rüyayla kendini gösterir. Ancak eski tabirlerde ölü balığı sudan çıkarmak, bu durumu fark edip temizlemek ve yeni bir şansa yer açmak olarak okunur.",
+        "Bir konuda içten içe hayal kırıklığı yaşıyorsan ölü balık bunu dile getiriyor olabilir. Bu duyguyu bastırmak yerine kabul etmek rahatlatır. Bir şeyi bırakınca suyun yeniden tazelendiğini ve yeni balıkların geldiğini göreceksin."
+      ],
+      "variants": [
+        ["Rüyada suda ölü balık görmek", "Su yüzündeki ölü balık, durgunlaşmış bir konunun yeniden canlandırılması gerektiği diye yorumlanır."],
+        ["Rüyada çok sayıda ölü balık görmek", "Birçok ölü balık, üst üste gelen küçük hayal kırıklıklarının geride kalacağına işaret sayılır."],
+        ["Rüyada ölü balığın canlanması", "Canlanan balık, umudunu kestiğin bir işin yeniden yoluna girmesi olarak okunur."],
+        ["Rüyada ölü balık atmak", "Ölü balığı atmak, artık işe yaramayan bir şeyden vazgeçip rahatlamak diye yorumlanır."]
+      ],
+      "good": "Korkulacak bir rüya değil. Bir şeyi bırakıp yeni bir şansa yer açmayı anlatır.",
+      "match": ["ölü balık", "balık ölmüş", "ölmüş balık", "balıklar ölmüş", "çürük balık"]
+    },
+    "en": {
+      "name": "Dead fish",
+      "title": "Dreaming of dead fish",
+      "short": "Dead fish in a dream are read as a plan that has stalled, a need to rethink things and a fresh chance that follows.",
+      "meaning": [
+        "Dream books read a dead fish as a matter that has gone stagnant and lost its energy. A plan you once had high hopes for but that no longer moves may show up this way. Yet old readings see pulling the dead fish out of the water as noticing the problem, clearing it and making room for a new chance.",
+        "If you are quietly disappointed about something, the dead fish may be naming it. Accepting that feeling brings more relief than pushing it down. Once you let go, the water clears and new fish arrive."
+      ],
+      "variants": [
+        ["Dead fish floating in water", "Dead fish on the surface suggest a stalled matter that needs fresh energy."],
+        ["Lots of dead fish", "Many dead fish point to a run of small letdowns that will soon be behind you."],
+        ["A dead fish coming back to life", "A fish reviving means a plan you gave up on gets moving again."],
+        ["Throwing away dead fish", "Throwing out dead fish is read as letting go of something useless and feeling relief."]
+      ],
+      "good": "Not a frightening dream. It is about letting go and making room for something new.",
+      "match": ["dead fish", "fish died", "rotten fish", "fish were dead"]
+    }
+  },
+  {
+    "id": "goldfish",
+    "cat": "creatures",
+    "related": ["fish", "aquarium", "lake"],
+    "tr": {
+      "name": "Japon balığı",
+      "title": "Rüyada japon balığı görmek",
+      "short": "Rüyada japon balığı görmek evde küçük mutluluklar, şans ve gerçekleşmeyi bekleyen tatlı bir dilek olarak yorumlanır.",
+      "meaning": [
+        "Japon balığı, kavanozda ya da akvaryumda yüzen turuncu rengiyle evlerin neşesidir. Rüya tabirlerinde şansa, küçük ama içten mutluluklara ve gerçekleşecek dileklere yorulur. Masallardaki dilek balığı gibi, bazı yorumlarda bir isteğinin karşılık bulacağı da söylenir.",
+        "Kavanozdaki balık, bazen kendini dar bir alana sıkışmış hissettiğini de anlatabilir. Rutinin seni biraz bunaltıyorsa küçük bir değişiklik iyi gelir. Ama genel olarak bu rüya hayatındaki küçük güzelliklerin kıymetini bilmeni söyler."
+      ],
+      "variants": [
+        ["Rüyada akvaryumda japon balığı görmek", "Akvaryumdaki japon balığı, huzurlu ve düzenli bir ev hayatı olarak yorumlanır."],
+        ["Rüyada japon balığının ölmesi", "Ölen japon balığı, küçük bir üzüntünün çabuk geçeceği diye okunur."],
+        ["Rüyada japon balığı almak", "Japon balığı almak, eve yeni bir neşe ya da alışkanlık katmak olarak yorumlanır."],
+        ["Rüyada kavanozdan çıkan japon balığı görmek", "Kavanozdan sıçrayan balık, dar bir alandan çıkıp kendine yer açma isteğini anlatır."]
+      ],
+      "good": "İyiye yorulur. Japon balığı şans ve küçük mutluluklar getirir.",
+      "match": ["japon balığı", "kırmızı balık", "akvaryum balığı", "japon balıkları"]
+    },
+    "en": {
+      "name": "Goldfish",
+      "title": "Dreaming of a goldfish",
+      "short": "A goldfish in a dream is read as small happiness at home, luck and a sweet wish waiting to come true.",
+      "meaning": [
+        "With its orange glow in a bowl or tank, the goldfish is a little piece of cheer in a home. Dream books read it as luck, small heartfelt joys and wishes coming true. Like the wish-granting fish of fairy tales, some readings say a request of yours will be answered.",
+        "A fish in a bowl can also suggest feeling a bit boxed in. If your routine feels tight, a small change will help. Overall, though, the dream asks you to appreciate the little good things already in your life."
+      ],
+      "variants": [
+        ["A goldfish in a tank", "A goldfish in an aquarium is read as a calm, orderly home life."],
+        ["A goldfish dying", "A goldfish dying points to a small sadness that will pass quickly."],
+        ["Buying a goldfish", "Buying one means bringing a new joy or habit into your home."],
+        ["A goldfish jumping out of the bowl", "A goldfish leaping out suggests wanting to break out of a tight space."]
+      ],
+      "good": "A good sign. Goldfish bring luck and small joys.",
+      "match": ["goldfish", "gold fish", "fish bowl", "aquarium fish"]
+    }
+  },
+  {
+    "id": "shark",
+    "cat": "creatures",
+    "related": ["big-fish", "whale", "sea", "dolphin"],
+    "tr": {
+      "name": "Köpekbalığı",
+      "title": "Rüyada köpekbalığı görmek",
+      "short": "Rüyada köpekbalığı görmek rekabetçi bir ortam, güçlü biriyle karşılaşmak ve kendi gücünü fark etmek olarak yorumlanır.",
+      "meaning": [
+        "Köpekbalığı, denizin en güçlü avcılarından biri olarak rüyada genelde ürkütücü görünür. Eski tabirlerde köpekbalığı, iş ya da okul hayatında güçlü bir rakibe, hırslı insanlarla dolu bir ortama yorulur. Ama köpekbalığından kurtulmak ya da onu uzaktan izlemek, bu ortamda kendini koruyabileceğine işaret sayılır.",
+        "Etrafında herkesin bir şey kapma derdinde olduğunu hissediyorsan köpekbalığı bu gerginliği yansıtıyor olabilir. Bazen de köpekbalığı senin içindeki kararlılığı gösterir. Sınırlarını bilip kendi hedefine odaklandığında kimse senin alanına giremez."
+      ],
+      "variants": [
+        ["Rüyada köpekbalığı saldırısı", "Köpekbalığının saldırması, sert bir eleştiriye sakin cevap vereceğin diye yorumlanır."],
+        ["Rüyada köpekbalığından kaçmak", "Köpekbalığından kaçmak, gerilimli bir durumdan zararsız sıyrılmak olarak okunur."],
+        ["Rüyada köpekbalığı öldürmek", "Köpekbalığını yenmek, güçlü bir rakibe karşı başarı kazanmak diye yorumlanır."],
+        ["Rüyada akvaryumda köpekbalığı görmek", "Camın arkasındaki köpekbalığı, korktuğun şeyin sana dokunamayacağını anlatır."],
+        ["Rüyada yavru köpekbalığı görmek", "Yavru köpekbalığı, henüz küçük ama büyüyecek bir hırs ya da yetenek olarak okunur."]
+      ],
+      "good": "Ürkütücü ama genelde güç kazanmayı anlatır. Köpekbalığından kurtulmak iyiye yorulur.",
+      "match": ["köpekbalığı", "köpek balığı", "köpekbalıkları", "camgöz"]
+    },
+    "en": {
+      "name": "Shark",
+      "title": "Dreaming of sharks",
+      "short": "A shark in a dream is read as a competitive setting, facing someone powerful and realising your own strength.",
+      "meaning": [
+        "As one of the sea's top hunters, a shark usually feels scary in a dream. Old readings link it to a strong rival at work or school, or a place full of ambitious people. Escaping a shark or watching one from a distance means you can protect yourself in that setting.",
+        "If it feels like everyone around you is out to grab something, the shark may mirror that tension. Sometimes, though, the shark shows your own determination. When you know your limits and stick to your goal, nobody can get into your space."
+      ],
+      "variants": [
+        ["A shark attack", "A shark attack is read as answering harsh criticism calmly."],
+        ["Escaping a shark", "Getting away from a shark means slipping out of a tense situation unharmed."],
+        ["Killing a shark", "Beating a shark means winning against a strong rival."],
+        ["A shark in an aquarium", "A shark behind glass suggests what you fear cannot touch you."],
+        ["A baby shark", "A small shark points to an ambition or talent that will grow."]
+      ],
+      "good": "Scary but usually about gaining strength. Getting away from a shark is a good sign.",
+      "match": ["shark", "sharks", "great white"]
+    }
+  },
+  {
+    "id": "dolphin",
+    "cat": "creatures",
+    "related": ["whale", "sea", "seal", "fish"],
+    "tr": {
+      "name": "Yunus",
+      "title": "Rüyada yunus görmek",
+      "short": "Rüyada yunus görmek neşe, yardımsever dostlar ve zor bir anda gelecek beklenmedik bir destek olarak yorumlanır.",
+      "meaning": [
+        "Yunus, zekası ve oyunculuğuyla sevilen, denizcilerin dostu bilinen bir hayvandır. Rüya tabirlerinde yunus görmek, yanında olan dostlara, neşeli günlere ve zor anlarda yetişen yardıma yorulur. Suyun üstünde zıplayan yunuslar, gönlünün açılacağı keyifli bir dönem olarak okunur.",
+        "Son zamanlarda biraz yalnız hissettiysen yunus, çevrende sandığından fazla seni seven insan olduğunu hatırlatır. Ayrıca hayatına biraz daha oyun ve eğlence katma zamanı gelmiş olabilir. Arkadaşlarınla plansız bir buluşma bile iyi gelir."
+      ],
+      "variants": [
+        ["Rüyada yunusla yüzmek", "Yunusla yüzmek, birinin seni zor bir dönemde taşıyacağı, destek olacağı diye yorumlanır."],
+        ["Rüyada zıplayan yunus görmek", "Zıplayan yunuslar, neşe ve sevindirici bir haber olarak okunur."],
+        ["Rüyada yunus sürüsü görmek", "Yunus sürüsü, kalabalık ve keyifli bir arkadaş ortamı anlamına gelir."],
+        ["Rüyada yunusa dokunmak", "Yunusa dokunmak, sana iyi gelecek biriyle yakınlaşmak olarak yorumlanır."],
+        ["Rüyada ölü yunus görmek", "Ölü yunus, bir dostunun ilgisine ihtiyaç duyduğunu gösterir. Bir telefon yeterli olabilir."]
+      ],
+      "good": "Çok iyiye yorulur. Yunus neşe, dostluk ve destek demektir.",
+      "match": ["yunus", "yunuslar", "yunusu", "yunus balığı"]
+    },
+    "en": {
+      "name": "Dolphin",
+      "title": "Dreaming of dolphins",
+      "short": "Dolphins in a dream are read as joy, helpful friends and unexpected support when you need it.",
+      "meaning": [
+        "Clever and playful, dolphins have long been seen as friends to sailors. Dream books read them as loyal friends, cheerful days and help that arrives in hard moments. Dolphins leaping above the waves are read as a happy spell when your heart feels light.",
+        "If you have felt a bit lonely, the dolphin is a sign that more people care about you than you think. It may also be time for more play and fun in your life. Even a spontaneous meet-up with friends would do you good."
+      ],
+      "variants": [
+        ["Swimming with dolphins", "Swimming with dolphins means someone will carry you through a hard time."],
+        ["Dolphins jumping", "Leaping dolphins are read as joy and happy news."],
+        ["A pod of dolphins", "A pod of dolphins points to a fun, lively group of friends."],
+        ["Touching a dolphin", "Touching a dolphin means growing close to someone who is good for you."],
+        ["A dead dolphin", "A dead dolphin suggests a friend needs some attention, and a phone call may be enough."]
+      ],
+      "good": "A very good sign. Dolphins mean joy, friendship and support.",
+      "match": ["dolphin", "dolphins"]
+    }
+  },
+  {
+    "id": "whale",
+    "cat": "creatures",
+    "related": ["dolphin", "shark", "big-fish", "sea"],
+    "tr": {
+      "name": "Balina",
+      "title": "Rüyada balina görmek",
+      "short": "Rüyada balina görmek büyük bir kazanç, derin bir iç güç ve hayatında önemli bir dönüm noktası olarak yorumlanır.",
+      "meaning": [
+        "Balina, denizin en büyük canlısı olarak rüya tabirlerinde büyüklüğe, güce ve bolluğa yorulur. Uzaktan görülen bir balina, büyük bir fırsatın ya da beklenmedik bir kazancın işareti sayılır. Suyun yüzüne çıkıp nefes alan balina, uzun süredir içinde tuttuğun bir şeyi nihayet dışarı vurmanı anlatır.",
+        "Kendini bazen çok küçük, bazen de çok büyük duygular içinde hissediyorsan balina bu derinliği yansıtır. İçinde sandığından fazla güç var. Ağır görünen bir konuyu sakin ve yavaş adımlarla ele alırsan balina gibi rahatça yol alırsın."
+      ],
+      "variants": [
+        ["Rüyada balinayla yüzmek", "Balinayla yüzmek, güçlü birinin desteğiyle büyük bir işe girişmek olarak yorumlanır."],
+        ["Rüyada balina sesi duymak", "Balina şarkısı, içindeki bir sesi dinleme zamanının geldiği diye okunur."],
+        ["Rüyada karaya vurmuş balina görmek", "Karaya vuran balina, yorulduğunu ve dinlenmen gerektiğini anlatır."],
+        ["Rüyada balinanın yutması", "Balinanın yutması, kendine dönüp güç topladığın bir dönemin ardından daha güçlü çıkacağın diye yorumlanır."]
+      ],
+      "good": "İyiye yorulur. Balina büyük kazanç ve iç güç demektir.",
+      "match": ["balina", "balinalar", "balinayı", "katil balina"]
+    },
+    "en": {
+      "name": "Whale",
+      "title": "Dreaming of whales",
+      "short": "A whale in a dream is read as a big gain, deep inner strength and an important turning point.",
+      "meaning": [
+        "As the largest creature in the sea, the whale stands for size, power and abundance. A whale seen from afar is read as a big opportunity or an unexpected gain. A whale surfacing to breathe suggests finally letting out something you have held inside for a long time.",
+        "If you feel your emotions run very deep, the whale reflects that depth. There is more strength in you than you think. If you take on a heavy matter calmly and slowly, you will move through it as smoothly as a whale through water."
+      ],
+      "variants": [
+        ["Swimming with a whale", "Swimming beside a whale means starting something big with strong backing."],
+        ["Hearing whale song", "Whale song is read as a sign to listen to your own inner voice."],
+        ["A beached whale", "A stranded whale suggests you are tired and need rest."],
+        ["Being swallowed by a whale", "Being swallowed points to a time of retreat after which you come out stronger."]
+      ],
+      "good": "A good sign. Whales mean big gains and inner strength.",
+      "match": ["whale", "whales", "orca", "killer whale"]
+    }
+  },
+  {
+    "id": "octopus",
+    "cat": "creatures",
+    "related": ["jellyfish", "crab", "sea"],
+    "tr": {
+      "name": "Ahtapot",
+      "title": "Rüyada ahtapot görmek",
+      "short": "Rüyada ahtapot görmek aynı anda birçok işle uğraşmak, beceriklilik ve seni saran bir durumdan sıyrılmak olarak yorumlanır.",
+      "meaning": [
+        "Ahtapot, sekiz koluyla aynı anda birçok şeyi tutabilen zeki bir deniz canlısıdır. Rüya tabirlerinde ahtapot, birden fazla işi aynı anda yürütmeye ve becerikliliğe yorulur. Kollarıyla seni saran bir ahtapot ise bir konunun ya da kişinin seni fazla meşgul ettiği şeklinde okunur.",
+        "Son günlerde her şeye yetişmeye çalışıyorsan ahtapot sana çok tanıdık gelecektir. Becerilerin gerçekten geniş, ama her kolunu aynı anda kullanmak zorunda değilsin. Bazı işleri bırakmak ya da paylaşmak seni rahatlatır."
+      ],
+      "variants": [
+        ["Rüyada ahtapotun sarılması", "Ahtapotun sarması, seni yoran bir bağlılıktan nazikçe sıyrılma ihtiyacı diye yorumlanır."],
+        ["Rüyada büyük ahtapot görmek", "Dev ahtapot, büyük ama becerinle altından kalkacağın bir iş olarak okunur."],
+        ["Rüyada ahtapot mürekkebi görmek", "Ahtapotun mürekkep salması, karışık görünen bir durumun kısa sürede netleşeceğine işaret sayılır."],
+        ["Rüyada ahtapot yakalamak", "Ahtapot yakalamak, zor bir işi zekanla çözmek olarak yorumlanır."]
+      ],
+      "good": "Çoğunlukla iyiye yorulur. Ahtapot beceri ve çok yönlülük anlatır.",
+      "match": ["ahtapot", "ahtapotlar", "ahtapotu", "mürekkep balığı", "kalamar"]
+    },
+    "en": {
+      "name": "Octopus",
+      "title": "Dreaming of an octopus",
+      "short": "An octopus in a dream is read as juggling many things, resourcefulness and slipping free of a situation that has you tangled.",
+      "meaning": [
+        "With eight arms, the octopus can hold many things at once and is famously clever. Dream books read it as handling several tasks at the same time and being resourceful. An octopus wrapping its arms around you suggests a matter or person taking up too much of you.",
+        "If you have been trying to keep up with everything lately, the octopus will feel very familiar. Your skills really are broad, but you do not have to use every arm at once. Dropping or sharing some tasks will help."
+      ],
+      "variants": [
+        ["An octopus wrapping around you", "Being held by an octopus suggests a need to gently free yourself from a draining tie."],
+        ["A giant octopus", "A huge octopus points to a big task you can handle with skill."],
+        ["An octopus squirting ink", "Ink in the water means a confusing situation will clear up soon."],
+        ["Catching an octopus", "Catching one is read as solving something hard with your wits."]
+      ],
+      "good": "Mostly a good sign. The octopus stands for skill and versatility.",
+      "match": ["octopus", "octopuses", "octopi", "squid", "tentacles"]
+    }
+  },
+  {
+    "id": "crab",
+    "cat": "creatures",
+    "related": ["shrimp", "octopus", "beach", "turtle"],
+    "tr": {
+      "name": "Yengeç",
+      "title": "Rüyada yengeç görmek",
+      "short": "Rüyada yengeç görmek dolambaçlı ama sonunda hedefe varan bir yol, kendini koruma isteği ve dikkatli adımlar olarak yorumlanır.",
+      "meaning": [
+        "Yengeç yan yan yürüyen ve sert bir kabuğu olan bir canlıdır. Rüya tabirlerinde yengeç, düz gitmeyen ama sonunda yerine ulaşan işlere, biraz dolambaçlı yollardan gelen kazançlara yorulur. Kıskaçları, kendini korumayı ve sahip olduklarına sıkı sıkı tutunmayı anlatır.",
+        "Bir konuda doğrudan konuşmak yerine dolaylı yollar deniyorsan yengeç bunu gösterir. Bazen bu sana zaman kazandırır, bazen de işleri uzatır. Kabuğunu biraz gevşetip açık konuştuğunda karşındakinin de yumuşadığını göreceksin."
+      ],
+      "variants": [
+        ["Rüyada yengeç ısırması", "Yengecin kıskacı, küçük bir sitemin ardından açık bir konuşma olarak yorumlanır."],
+        ["Rüyada kırmızı yengeç görmek", "Kırmızı yengeç, enerjik ve biraz telaşlı ama verimli bir dönem diye okunur."],
+        ["Rüyada yengeç yakalamak", "Yengeç yakalamak, zor yakalanan bir fırsatı ele geçirmek olarak yorumlanır."],
+        ["Rüyada çok sayıda yengeç görmek", "Kumsalda bir sürü yengeç, kalabalık bir tatil ya da hareketli bir yaz olarak okunur."]
+      ],
+      "good": "Çoğunlukla iyiye yorulur. Yengeç dolambaçlı da olsa hedefe varmak demektir.",
+      "match": ["yengeç", "yengeçler", "yengeci", "yengecin"]
+    },
+    "en": {
+      "name": "Crab",
+      "title": "Dreaming of crabs",
+      "short": "A crab in a dream is read as a winding route that still gets you there, a wish to protect yourself and careful steps.",
+      "meaning": [
+        "Crabs walk sideways and wear a hard shell. Dream books read them as plans that do not go in a straight line but still arrive, and gains that come by a roundabout path. The claws stand for protecting yourself and holding on tight to what you have.",
+        "If you are trying indirect routes instead of saying something straight out, the crab reflects that. Sometimes it buys you time, sometimes it just drags things out. Loosen the shell a little and speak openly, and the other person will likely soften too."
+      ],
+      "variants": [
+        ["Being pinched by a crab", "A crab pinch is read as a small complaint leading to an honest talk."],
+        ["A red crab", "A red crab points to an energetic, slightly hectic but productive time."],
+        ["Catching a crab", "Catching a crab means grabbing a chance that is hard to hold."],
+        ["Lots of crabs", "Crabs all over a beach are read as a busy holiday or a lively summer."]
+      ],
+      "good": "Mostly a good sign. Crabs mean getting there, even by a winding road.",
+      "match": ["crab", "crabs", "crab claw"]
+    }
+  },
+  {
+    "id": "jellyfish",
+    "cat": "creatures",
+    "related": ["octopus", "sea", "fish"],
+    "tr": {
+      "name": "Denizanası",
+      "title": "Rüyada denizanası görmek",
+      "short": "Rüyada denizanası görmek dikkat edilmesi gereken küçük bir rahatsızlık, hassas duygular ve akışa bırakmak olarak yorumlanır.",
+      "meaning": [
+        "Denizanası, suda süzülen yumuşak ve neredeyse saydam bir canlıdır ama dokunulduğunda yakar. Rüya tabirlerinde denizanası, ilk bakışta zararsız görünen ama dikkatli olunması gereken bir konuya yorulur. Suda sakince süzülen denizanaları ise akışa bırakmayı, gereksiz çabadan vazgeçmeyi anlatır.",
+        "Son günlerde biri ya da bir söz seni beklemediğin bir anda incittiyse denizanası bunu yansıtıyor olabilir. Duygusal olarak biraz hassas bir dönemdesin. Kendini zorlamadan, bir süre akıntıyla süzülmek sana iyi gelir."
+      ],
+      "variants": [
+        ["Rüyada denizanası çarpması", "Denizanasının yakması, kısa süren bir kırgınlığın çabuk iyileşeceği diye yorumlanır."],
+        ["Rüyada çok sayıda denizanası görmek", "Denizanası dolu bir deniz, biraz dikkatli adım atman gereken bir ortam olarak okunur."],
+        ["Rüyada parlayan denizanası görmek", "Karanlıkta parlayan denizanası, umulmadık bir yerden gelen ilham olarak yorumlanır."],
+        ["Rüyada kumsalda denizanası görmek", "Kıyıya vurmuş denizanası, seni rahatsız eden bir şeyin etkisini yitirdiğini anlatır."]
+      ],
+      "good": "Hafif bir uyarı. Denizanası dikkat ve akışa bırakmayı öğütler.",
+      "match": ["denizanası", "deniz anası", "denizanaları", "medüz"]
+    },
+    "en": {
+      "name": "Jellyfish",
+      "title": "Dreaming of jellyfish",
+      "short": "A jellyfish in a dream is read as a small irritation to watch out for, tender feelings and letting things flow.",
+      "meaning": [
+        "A jellyfish drifts soft and almost transparent through the water, yet it stings when touched. Dream books read it as something that looks harmless but calls for a little care. Jellyfish drifting calmly, on the other hand, are read as going with the flow and dropping needless effort.",
+        "If someone or something hurt you out of nowhere lately, the jellyfish may be reflecting it. You might be emotionally sensitive right now. Drifting with the current for a while, without pushing yourself, would do you good."
+      ],
+      "variants": [
+        ["Being stung by a jellyfish", "A sting is read as a brief hurt that heals quickly."],
+        ["A sea full of jellyfish", "Lots of jellyfish suggest a setting where you should tread carefully."],
+        ["A glowing jellyfish", "A glowing jellyfish in the dark points to inspiration from an unexpected place."],
+        ["A jellyfish on the beach", "A stranded jellyfish means something that bothered you has lost its power."]
+      ],
+      "good": "A gentle warning. Jellyfish ask for care and going with the flow.",
+      "match": ["jellyfish", "jelly fish", "jellyfish sting"]
+    }
+  }
+]

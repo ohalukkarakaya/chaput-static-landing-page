@@ -188,7 +188,7 @@ export const copy = {
       made: '© 2026 Chaput. Göktigin tarafından geliştirildi.',
     },
     footer: {
-      tagline: 'Kadınların yön verdiği sosyal ağ. Adını dilek ağacına çaput bağlama geleneğinden alıyor.',
+      tagline: 'Birinin ağacına uğra, bir selam bırak.',
       appTitle: 'Uygulama',
       legalTitle: 'Yasal',
       made: '© 2026 Chaput. Göktigin tarafından geliştirildi.',
@@ -386,7 +386,7 @@ export const copy = {
       made: '© 2026 Chaput. Made by Göktigin.',
     },
     footer: {
-      tagline: 'A women-led social network, named after the custom of tying a çaput to a wish tree.',
+      tagline: 'Stop by someone’s tree and say hello.',
       appTitle: 'App',
       legalTitle: 'Legal',
       made: '© 2026 Chaput. Made by Göktigin.',

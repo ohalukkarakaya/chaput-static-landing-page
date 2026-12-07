@@ -1,0 +1,1749 @@
+[
+  {
+    "id": "flying",
+    "cat": "events",
+    "related": [
+      "falling",
+      "climbing",
+      "teleporting",
+      "being-invisible"
+    ],
+    "tr": {
+      "name": "Uçmak",
+      "title": "Rüyada uçmak",
+      "short": "Rüyada uçmak genelde özgürleşmenin, bir sıkıntıyı geride bırakmanın ve kendine güvenin arttığı bir dönemin işareti olarak yorumlanır.",
+      "meaning": [
+        "Uçma rüyaları en sevilen rüyalardandır ve eski tabirlerde neredeyse hep iyiye yorulur. Yerden yükselmek, seni aşağı çeken bir dertten kurtulmak, işlerin yoluna girmesi ve itibarının artması diye okunur. Rahat ve keyifli bir uçuş, gönlündeki bir isteğe yaklaştığın şeklinde yorumlanır.",
+        "Son zamanlarda bir konuda elin rahatladıysa ya da bir kararı nihayet verdiysen, uçma rüyası o hafifliği yansıtıyor olabilir. Uçarken zorlandıysan ya da yükseklik seni korkuttuysa, büyük bir adımın eşiğindesin ve biraz heyecanlısın demektir. İkisi de sana yeni bir alan açıldığını gösterir."
+      ],
+      "variants": [
+        [
+          "Rüyada kanatla uçmak",
+          "Kanatlarının olduğunu görmek, kendi gücünle bir şeyi başaracağına yorulur. Kimseden yardım beklemeden ilerleyeceğin bir dönem sayılır."
+        ],
+        [
+          "Rüyada alçaktan uçmak",
+          "Yere yakın uçmak, hedefine adım adım ve sağlam yaklaştığını anlatır. Acele etmeden ilerlemenin sana iyi geldiği şeklinde yorumlanır."
+        ],
+        [
+          "Rüyada uçarken düşmek",
+          "Uçarken aşağı inmek ya da düşmek, bir heyecanın biraz sönmesi olarak okunur. Kötü bir işaret sayılmaz, beklentini gerçekçi bir yere çektiğini gösterir."
+        ],
+        [
+          "Rüyada evin üstünde uçmak",
+          "Kendi evinin ya da mahallenin üstünde uçmak, ailende sevilen ve sözü dinlenen biri olacağına yorulur."
+        ],
+        [
+          "Rüyada uçmaya çalışıp uçamamak",
+          "Havalanmak isteyip yerden kalkamamak, bir planın biraz daha zamana ihtiyacı olduğunu anlatır. Hazırlığını tamamlayınca önünün açılacağı söylenir."
+        ]
+      ],
+      "good": "Çoğunlukla iyiye yorulur. Rahatlama, özgürlük ve kendine güvenin artması olarak okunur.",
+      "match": [
+        "uçmak",
+        "uçuyordum",
+        "uçtum",
+        "uçuyor",
+        "uçarak",
+        "uçabiliyordum",
+        "havalandım",
+        "havada süzülüyordum",
+        "uçuyorduk"
+      ]
+    },
+    "en": {
+      "name": "Flying",
+      "title": "Dreaming of flying",
+      "short": "Flying in a dream usually points to relief, freedom and a growing sense that you can handle what's in front of you.",
+      "meaning": [
+        "Flying dreams are among the happiest people report, and old dream books almost always read them kindly. Rising off the ground stands for leaving a worry behind, gaining respect and seeing things go your way. A smooth, easy flight is said to mean you're closer to something you've been quietly hoping for.",
+        "If you've recently made a decision or felt a weight lift, the dream may simply be replaying that lightness. If the flight felt shaky or the height scared you, you're probably standing at the edge of a big step and feeling the nerves that come with it. Either way, the dream suggests more room to move than you had before."
+      ],
+      "variants": [
+        [
+          "Flying with wings",
+          "Having your own wings is read as reaching a goal on your own strength, without waiting for anyone's permission."
+        ],
+        [
+          "Flying low to the ground",
+          "Skimming close to the ground suggests steady progress. You're getting there one sensible step at a time."
+        ],
+        [
+          "Flying and then falling",
+          "Dropping out of the sky mid-flight usually means an excitement is settling into something more realistic. It isn't a bad omen."
+        ],
+        [
+          "Flying over your house",
+          "Floating above your own home or street is said to mean the people around you value you and listen to what you say."
+        ],
+        [
+          "Trying to fly but staying on the ground",
+          "Wanting to take off and not managing it hints that a plan needs a bit more preparation before it lifts."
+        ]
+      ],
+      "good": "Mostly a good sign. Flying is linked with relief, freedom and confidence.",
+      "match": [
+        "fly",
+        "flying",
+        "flew",
+        "flown",
+        "floating in the air",
+        "soaring",
+        "soared",
+        "levitating"
+      ]
+    }
+  },
+  {
+    "id": "falling",
+    "cat": "events",
+    "related": [
+      "falling-from-height",
+      "flying",
+      "being-trapped",
+      "climbing"
+    ],
+    "tr": {
+      "name": "Düşmek",
+      "title": "Rüyada düşmek",
+      "short": "Rüyada düşmek çoğu zaman kontrolü kaybetme korkusunu yansıtır, ama tabirlerde düşüp kalkmak bir sıkıntının bitmesi olarak da okunur.",
+      "meaning": [
+        "Düşme rüyası, uyurken irkilip uyandığın o tanıdık rüyadır ve çok yaygındır. Eski tabirlerde yere düşüp hemen kalkmak, bir sıkıntıyı kısa sürede atlatmak olarak yorumlanır. Yumuşak bir yere düşmek ise beklenmedik bir yardım ya da şans diye okunur.",
+        "Hayatında yetiştiremediğin işler, belirsiz bir durum ya da biraz kendini dengesiz hissettiğin bir konu varsa düşme rüyası bunu yansıtabilir. Yorgun olduğun haftalarda da sık görülür. Düştükten sonra ayağa kalktıysan, bu durumla başa çıkabileceğini gösterdiği söylenir."
+      ],
+      "variants": [
+        [
+          "Rüyada merdivenden düşmek",
+          "Merdivenden düşmek, bir hedefe giderken küçük bir aksilik yaşamaya yorulur. Hemen toparlanırsan işin yine yoluna gireceği söylenir."
+        ],
+        [
+          "Rüyada suya düşmek",
+          "Suya düşmek, duygusal bir konunun içine birden çekilmek olarak okunur. Su berraksa ferahlık, bulanıksa biraz kafa karışıklığı anlamına gelir."
+        ],
+        [
+          "Rüyada düşüp yaralanmamak",
+          "Düşüp hiçbir yerinin acımaması iyiye yorulur. Korktuğun bir şeyin sandığın kadar kötü geçmeyeceği şeklinde okunur."
+        ],
+        [
+          "Rüyada birinin düştüğünü görmek",
+          "Başka birinin düşmesi, o kişinin desteğe ihtiyacı olabileceğini düşündürür. Ona elini uzatırsan aranız güçlenir."
+        ]
+      ],
+      "good": "Korkutucu olsa da çoğu zaman kötüye yorulmaz. Düşüp kalkmak, zorluğu atlatmak olarak okunur.",
+      "match": [
+        "düşmek",
+        "düştüm",
+        "düşüyordum",
+        "düşüyor",
+        "düşerken",
+        "düşüp",
+        "yere düştüm",
+        "tökezledim",
+        "kaydım düştüm"
+      ]
+    },
+    "en": {
+      "name": "Falling",
+      "title": "Dreams about falling",
+      "short": "Falling dreams often reflect a fear of losing control, though old readings also see getting back up as a worry ending quickly.",
+      "meaning": [
+        "This is the one that jolts you awake with a little kick, and it's one of the most common dreams there is. Traditional readings say that falling and getting straight back up means a problem will pass fast. Landing somewhere soft is read as help or luck turning up when you don't expect it.",
+        "Falling dreams show up a lot during busy or uncertain weeks, when there's more on your plate than you can comfortably hold. They're also common when you're simply overtired. If you got back on your feet in the dream, that's usually read as a sign you'll cope with whatever feels wobbly right now."
+      ],
+      "variants": [
+        [
+          "Falling down the stairs",
+          "Tumbling down stairs points to a small setback on the way to a goal. Pick yourself up and things carry on."
+        ],
+        [
+          "Falling into water",
+          "Dropping into water means being pulled into an emotional situation all at once. Clear water suggests relief, murky water some confusion."
+        ],
+        [
+          "Falling without getting hurt",
+          "Landing without a scratch is a good sign. Something you're dreading may turn out much easier than you think."
+        ],
+        [
+          "Seeing someone else fall",
+          "Watching another person fall can mean they could use a bit of support. Offering it may bring you closer."
+        ]
+      ],
+      "good": "Scary, but rarely a bad sign. Getting up again is read as getting through a hard patch.",
+      "match": [
+        "fall",
+        "falling",
+        "fell",
+        "fallen",
+        "tripped",
+        "slipped and fell",
+        "tumbling"
+      ]
+    }
+  },
+  {
+    "id": "falling-from-height",
+    "cat": "events",
+    "related": [
+      "falling",
+      "flying",
+      "climbing",
+      "being-trapped"
+    ],
+    "tr": {
+      "name": "Yüksekten düşmek",
+      "title": "Rüyada yüksekten düşmek",
+      "short": "Rüyada yüksekten düşmek, çok yüksek tuttuğun bir beklentinin ya da üstündeki baskının işareti sayılır; çoğu zaman bir rahatlamaya da yorulur.",
+      "meaning": [
+        "Bir binadan, uçurumdan ya da çok yüksek bir yerden düşmek, tabirlerde yükselmek için verilen emeğin ağırlığıyla ilişkilendirilir. Bazı eski kitaplarda yüksekten düşüp sağ salim yere inmek, bir yükten kurtulup rahatlamak olarak okunur. Kibirli bir tavrı bırakıp mütevazı olmanın güzel sonuçlarına da yorulur.",
+        "Bu aralar kendinden çok şey bekliyor olabilirsin. Bir sınav, bir iş ya da başkalarının gözündeki yerin konusunda kendini fazla zorluyorsan, rüya biraz yavaşlamanı söylüyor olabilir. Düşüş bitmeden uyandıysan, bu genelde sadece yoğun bir kaygının yansımasıdır ve gerçek bir kötülüğe işaret etmez."
+      ],
+      "variants": [
+        [
+          "Rüyada binadan düşmek",
+          "Yüksek bir binadan düşmek, iş ya da okulla ilgili bir baskıyı anlatır. Yere sağ inersen bu baskının seni yıkmayacağı söylenir."
+        ],
+        [
+          "Rüyada uçurumdan düşmek",
+          "Uçurumdan düşmek, bilinmeyen bir şeye adım atma korkusuna yorulur. Çoğu zaman yeni bir başlangıçtan önce görülür."
+        ],
+        [
+          "Rüyada yüksekten düşüp uyanmak",
+          "Tam yere çarpmadan uyanmak çok yaygındır. Yorgunluk ve gerginliğin vücuttaki karşılığı sayılır, kötüye yorulmaz."
+        ],
+        [
+          "Rüyada yüksekten düşerken uçmaya başlamak",
+          "Düşerken birden havalanmak çok güzel bir işaret sayılır. Korktuğun bir durumu lehine çevireceğine yorulur."
+        ]
+      ],
+      "good": "İlk bakışta ürkütücüdür ama genelde bir uyarı ya da rahatlama olarak okunur, felakete yorulmaz.",
+      "match": [
+        "yüksekten düştüm",
+        "yüksekten düşmek",
+        "uçurumdan düştüm",
+        "binadan düştüm",
+        "çatıdan düştüm",
+        "balkondan düştüm",
+        "boşluğa düşüyordum"
+      ]
+    },
+    "en": {
+      "name": "Falling from a height",
+      "title": "Dreaming of falling from a height",
+      "short": "Falling from a great height often points to high expectations or pressure you're carrying, and sometimes to the relief of finally letting go.",
+      "meaning": [
+        "Dropping off a building, a cliff or a rooftop is tied in dream lore to the effort it takes to climb high in life. Some old books say that falling from a height and landing safely means shaking off a burden. Others read it as stepping down from pride, which tends to work out well.",
+        "You may be asking a lot of yourself right now, whether it's exams, work or how others see you. The dream can be a nudge to ease off a little. If you woke up before hitting the ground, it's most likely just tension finding a way out, and not a sign of anything bad to come."
+      ],
+      "variants": [
+        [
+          "Falling off a building",
+          "Falling from a tall building usually reflects pressure from school or work. Landing safely means that pressure won't break you."
+        ],
+        [
+          "Falling off a cliff",
+          "A cliff fall is linked with fear of stepping into the unknown. It often turns up just before a new start."
+        ],
+        [
+          "Waking up before you land",
+          "Jerking awake mid-fall is extremely common. It's usually tiredness and stress, not a message about the future."
+        ],
+        [
+          "Falling and then starting to fly",
+          "Catching the air and flying away mid-fall is a lovely sign. A situation you fear may turn in your favour."
+        ]
+      ],
+      "good": "Alarming at first, but usually read as a warning to slow down or as relief, not as disaster.",
+      "match": [
+        "fell from a height",
+        "falling off a building",
+        "fell off a cliff",
+        "falling off a cliff",
+        "fell off the roof",
+        "fell off a balcony",
+        "falling from high"
+      ]
+    }
+  },
+  {
+    "id": "being-chased",
+    "cat": "events",
+    "related": [
+      "running-away",
+      "hiding",
+      "being-trapped",
+      "being-kidnapped"
+    ],
+    "tr": {
+      "name": "Kovalanmak",
+      "title": "Rüyada kovalanmak",
+      "short": "Rüyada kovalanmak, ertelediğin bir konunun ya da kaçtığın bir duygunun peşini bırakmadığını anlatır; kurtulmak ise ondan sıyrılmaya yorulur.",
+      "meaning": [
+        "Kovalanma rüyaları çok yaygındır ve çoğu zaman peşindekinin kim olduğu net değildir. Eski tabirlerde birinden kaçıp kurtulmak, bir tehlikeyi ya da dedikoduyu atlatmak olarak yorumlanır. Peşindekini geride bırakmak iyi bir işaret sayılır.",
+        "Çoğu zaman bu rüya, yüzleşmek istemediğin bir şeyin aklının bir köşesinde durduğunu gösterir. Cevap vermediğin bir mesaj, yarım kalan bir ödev ya da konuşmaktan çekindiğin biri olabilir. Rüyada durup arkana baktıysan, o konuyla yüzleşmeye hazırlandığına yorulur."
+      ],
+      "variants": [
+        [
+          "Rüyada tanımadığın biri tarafından kovalanmak",
+          "Yüzünü görmediğin biri, adını koyamadığın bir kaygıyı temsil eder. Onu tanımlamak bile rahatlatır."
+        ],
+        [
+          "Rüyada tanıdık biri tarafından kovalanmak",
+          "Peşindeki tanıdıksa, o kişiyle aranda konuşulmamış bir konu olabilir. Kötüye değil, bir anlaşmaya ihtiyaca yorulur."
+        ],
+        [
+          "Rüyada kovalanıp yakalanmak",
+          "Yakalanmak, ertelediğin bir şeyle artık yüzleşeceğin anlamına gelir. Çoğu zaman sonunda rahatlarsın."
+        ],
+        [
+          "Rüyada kovalanıp kaçmayı başarmak",
+          "Peşindekinden kurtulmak, bir sıkıntıyı ya da hakkındaki bir sözü atlatacağına yorulur."
+        ]
+      ],
+      "good": "Korkutucu ama kötü sayılmaz. Kurtulursan sıkıntıdan çıkış, dönüp bakarsan cesaret olarak okunur.",
+      "match": [
+        "kovalanmak",
+        "kovalıyordu",
+        "kovaladı",
+        "kovalanıyordum",
+        "peşimdeydi",
+        "peşimden geliyordu",
+        "beni takip ediyordu",
+        "kovalıyorlardı"
+      ]
+    },
+    "en": {
+      "name": "Being chased",
+      "title": "Dreaming of being chased",
+      "short": "Being chased in a dream usually means something you've been avoiding is still on your mind; escaping is read as slipping free of it.",
+      "meaning": [
+        "Chase dreams are very common, and often you never see who's behind you. Traditional readings say that outrunning a pursuer means getting past a danger or some gossip. Leaving them far behind is a good sign.",
+        "Most of the time the dream is about something you'd rather not face: an unanswered message, an unfinished assignment, a conversation you keep putting off. If you stopped and turned around in the dream, it's read as being ready to deal with it. That alone tends to make the chase dreams fade."
+      ],
+      "variants": [
+        [
+          "Being chased by a stranger",
+          "A faceless pursuer usually stands for a worry you haven't put a name to yet. Naming it helps."
+        ],
+        [
+          "Being chased by someone you know",
+          "If you recognised them, there may be something unsaid between you. It points to needing a talk, not to danger."
+        ],
+        [
+          "Being chased and caught",
+          "Getting caught means you're about to face what you've been dodging, and you'll likely feel lighter afterwards."
+        ],
+        [
+          "Escaping from someone chasing you",
+          "Getting away is read as coming through a rough patch or rumours without harm."
+        ]
+      ],
+      "good": "Frightening but not a bad sign. Escaping means relief; turning to face it means courage.",
+      "match": [
+        "chased",
+        "being chased",
+        "chasing me",
+        "someone was following me",
+        "running after me",
+        "pursued",
+        "hunted"
+      ]
+    }
+  },
+  {
+    "id": "running-away",
+    "cat": "events",
+    "related": [
+      "being-chased",
+      "hiding",
+      "unable-to-run",
+      "being-trapped"
+    ],
+    "tr": {
+      "name": "Kaçmak",
+      "title": "Rüyada kaçmak",
+      "short": "Rüyada bir yerden ya da birinden kaçmak, seni sıkan bir durumdan uzaklaşma isteğini anlatır ve çoğu zaman kurtuluşa yorulur.",
+      "meaning": [
+        "Kaçma rüyası, kovalanmaktan biraz farklıdır: burada kararı veren sensin. Eski tabirlerde bir yerden kaçıp kurtulmak, darlıktan ferahlığa çıkmak ve bir korkudan emin olmak diye yorumlanır. Kaçtığın yer neresiyse, oradan gelen sıkıntının azalacağı söylenir.",
+        "Bir ortamda, bir alışkanlıkta ya da bir ilişkide kendini sıkışmış hissediyorsan bu rüya o isteği dile getiriyor olabilir. Kaçmak her zaman kötü değildir, bazen sınır koymanın ilk adımıdır. Rüyada nereye koştuğuna dikkat et, orası şu an ihtiyacın olan şeyi gösterebilir."
+      ],
+      "variants": [
+        [
+          "Rüyada evden kaçmak",
+          "Evden kaçmak, biraz kendi alanına ve özgürlüğe ihtiyaç duyduğunu anlatır. Aileyle kötü bir şey olacağı anlamına gelmez."
+        ],
+        [
+          "Rüyada okuldan ya da işten kaçmak",
+          "Okul ya da işten kaçmak, sorumlulukların biraz fazla geldiğini gösterir. Kısa bir mola bile iyi gelebilir."
+        ],
+        [
+          "Rüyada birinden kaçmak",
+          "Belirli birinden kaçmak, o kişiyle ilgili bir konuyu konuşmaya henüz hazır olmadığına yorulur."
+        ],
+        [
+          "Rüyada kaçıp güvenli bir yere ulaşmak",
+          "Kaçıp kendini güvende hissettiğin bir yere varmak, bir sıkıntının yakında biteceği şeklinde okunur."
+        ]
+      ],
+      "good": "Genelde iyiye yorulur. Kaçıp kurtulmak, daraldığın bir durumdan çıkış sayılır.",
+      "match": [
+        "kaçmak",
+        "kaçıyordum",
+        "kaçtım",
+        "kaçıyor",
+        "kaçarak",
+        "kaçmaya çalışıyordum",
+        "kaçıp",
+        "kaçıyorduk"
+      ]
+    },
+    "en": {
+      "name": "Running away",
+      "title": "Dreaming of running away",
+      "short": "Running away in a dream reflects a wish to step back from something that feels tight, and is often read as finding a way out.",
+      "meaning": [
+        "Running away is a little different from being chased, because in this dream you're the one who decides to go. Old readings treat escaping a place as moving from tightness into breathing room, and from fear into safety. Whatever you ran from is said to lose some of its grip on you.",
+        "If a place, a habit or a relationship has felt cramped lately, the dream may be voicing that. Wanting to leave isn't always a bad thing; sometimes it's the first step toward setting a boundary. Notice where you were running to, because that place may show what you actually need right now."
+      ],
+      "variants": [
+        [
+          "Running away from home",
+          "Escaping from home usually means you want more space of your own. It doesn't predict trouble with your family."
+        ],
+        [
+          "Running away from school or work",
+          "Fleeing school or work suggests responsibilities are piling up. Even a short break could help."
+        ],
+        [
+          "Running away from a person",
+          "Avoiding a particular person points to a topic with them you're not ready to talk about yet."
+        ],
+        [
+          "Running away and reaching safety",
+          "Reaching a place where you feel safe is read as a worry coming to an end soon."
+        ]
+      ],
+      "good": "Usually a good sign. Getting away is read as stepping out of a situation that's been squeezing you.",
+      "match": [
+        "run away",
+        "running away",
+        "ran away",
+        "escaping",
+        "escaped",
+        "escape",
+        "fleeing",
+        "fled"
+      ]
+    }
+  },
+  {
+    "id": "hiding",
+    "cat": "events",
+    "related": [
+      "being-chased",
+      "running-away",
+      "being-invisible",
+      "being-trapped"
+    ],
+    "tr": {
+      "name": "Saklanmak",
+      "title": "Rüyada saklanmak",
+      "short": "Rüyada saklanmak, kendini korumaya ve biraz geri çekilmeye ihtiyaç duyduğunu anlatır; bulunmadan kalmak ise sırrının güvende olmasına yorulur.",
+      "meaning": [
+        "Saklanma rüyaları, dolapta, yatağın altında ya da bir kapının arkasında nefesini tutarak beklediğin rüyalardır. Eski tabirlerde iyi bir yere saklanmak, bir tehlikeden korunmak ve sırlarının açığa çıkmaması olarak yorumlanır. Saklandığın yerden sağ salim çıkmak uğurlu sayılır.",
+        "Bazen insan herkesin gözü önünde olmaktan yorulur. Kalabalık bir dönemden geçiyorsan ya da birinin seni yargılayacağından çekiniyorsan, rüya biraz kendine kalma isteğini gösterebilir. Saklanırken huzurlu hissettiysen bu dinlenme ihtiyacına, gerginsen henüz söylemediğin bir şeye işaret eder."
+      ],
+      "variants": [
+        [
+          "Rüyada dolaba saklanmak",
+          "Dolaba saklanmak, küçük ve güvenli bir alan aradığını anlatır. Kendine biraz vakit ayırman gerektiği şeklinde yorulur."
+        ],
+        [
+          "Rüyada saklanırken bulunmak",
+          "Saklandığın yerde bulunmak, sakladığın bir duygunun ya da fikrin ortaya çıkacağına yorulur. Çoğu zaman bu iyi sonuçlanır."
+        ],
+        [
+          "Rüyada birini saklamak",
+          "Birini saklamak, o kişiyi korumak istediğini ve ona sadık olduğunu gösterir."
+        ],
+        [
+          "Rüyada saklambaç oynamak",
+          "Oyun olarak saklanmak, hayatında daha fazla neşeye ve hafifliğe ihtiyacın olduğunu anlatır."
+        ]
+      ],
+      "good": "Genelde nötr ya da iyiye yorulur. Korunmak ve kendine alan açmak olarak okunur.",
+      "match": [
+        "saklanmak",
+        "saklandım",
+        "saklanıyordum",
+        "saklanıyor",
+        "gizlendim",
+        "gizleniyordum",
+        "saklambaç",
+        "saklanacak yer"
+      ]
+    },
+    "en": {
+      "name": "Hiding",
+      "title": "Dreaming of hiding",
+      "short": "Hiding in a dream points to a need to protect yourself and step back for a while; staying unfound is read as your secrets being safe.",
+      "meaning": [
+        "These are the dreams where you're holding your breath inside a wardrobe, under a bed or behind a door. Old readings say that hiding somewhere good means being shielded from harm and keeping your private matters private. Coming out of your hiding place safely is a good sign.",
+        "Sometimes you just get tired of being seen. If life has been crowded lately, or you're worried someone will judge you, the dream may reflect a wish for quiet time. Feeling calm while hiding suggests you need rest; feeling tense suggests there's something you haven't said yet."
+      ],
+      "variants": [
+        [
+          "Hiding in a wardrobe",
+          "Squeezing into a wardrobe shows you want a small, safe space. Some time alone would do you good."
+        ],
+        [
+          "Being found while hiding",
+          "Getting found means a feeling or idea you've kept quiet is about to come out, and it often goes better than expected."
+        ],
+        [
+          "Hiding someone else",
+          "Hiding another person shows loyalty and a strong wish to protect them."
+        ],
+        [
+          "Playing hide and seek",
+          "Hiding as a game suggests you could use more play and lightness in your days."
+        ]
+      ],
+      "good": "Neutral to positive. It's mostly about protection and making space for yourself.",
+      "match": [
+        "hide",
+        "hiding",
+        "hid",
+        "hidden",
+        "hide and seek",
+        "hiding place",
+        "concealed myself"
+      ]
+    }
+  },
+  {
+    "id": "getting-lost",
+    "cat": "events",
+    "related": [
+      "searching-for-something",
+      "travelling",
+      "being-late",
+      "being-trapped"
+    ],
+    "tr": {
+      "name": "Kaybolmak",
+      "title": "Rüyada kaybolmak",
+      "short": "Rüyada kaybolmak, bir konuda yön bulmaya çalıştığını gösterir; sonunda yolu bulmak ise kararının netleşeceğine yorulur.",
+      "meaning": [
+        "Tanımadığın sokaklarda, büyük bir binada ya da ormanda yolunu bulamamak sık görülen bir rüyadır. Eski tabirlerde kaybolup sonra doğru yolu bulmak, kafa karışıklığından kurtulup isabetli bir karar vermek olarak yorumlanır. Birinin sana yol göstermesi, iyi bir dostun yardımına işaret eder.",
+        "Okul, iş ya da gelecekle ilgili seçenekler arasında kaldıysan bu rüyayı görmen çok doğal. Kaybolmak her zaman kötü değildir, yeni bir yere gelmiş olmanın da işaretidir. Rüyada panik yerine merakla dolaştıysan, değişime sandığından daha hazırsın demektir."
+      ],
+      "variants": [
+        [
+          "Rüyada şehirde kaybolmak",
+          "Kalabalık bir şehirde kaybolmak, çevrendeki seçeneklerin çok olduğunu ve birini seçmekte zorlandığını anlatır."
+        ],
+        [
+          "Rüyada ormanda kaybolmak",
+          "Ormanda kaybolmak, içinden geçtiğin bir duygunun karmaşık geldiğini gösterir. Işığa ulaşmak ferahlamaya yorulur."
+        ],
+        [
+          "Rüyada evin yolunu bulamamak",
+          "Evine dönememek, kendine ait hissettiğin yeri özlediğin şeklinde yorumlanır. Sevdiklerinle vakit geçirmek iyi gelir."
+        ],
+        [
+          "Rüyada çocuğun kaybolması",
+          "Bir çocuğun kaybolması, korumak istediğin bir şey için duyduğun endişeyi anlatır. Bulunması rahatlamaya yorulur."
+        ],
+        [
+          "Rüyada kaybolup yolu bulmak",
+          "Sonunda doğru yolu bulmak çok uğurlu sayılır. Bir konuda aklının netleşeceği söylenir."
+        ]
+      ],
+      "good": "Karışık görünse de sonunda yol bulunursa iyiye yorulur. Yeni bir yön arayışı olarak okunur.",
+      "match": [
+        "kaybolmak",
+        "kayboldum",
+        "kayboluyordum",
+        "kayboldu",
+        "yolumu kaybettim",
+        "yolu bulamıyordum",
+        "yolumu bulamadım",
+        "nerede olduğumu bilmiyordum"
+      ]
+    },
+    "en": {
+      "name": "Getting lost",
+      "title": "Dreaming of getting lost",
+      "short": "Getting lost in a dream shows you're trying to find your direction on something; finding the way out is read as clarity coming soon.",
+      "meaning": [
+        "Wandering unfamiliar streets, endless corridors or a forest with no path is a very common dream. Old readings say that being lost and then finding the right road means moving from confusion to a good decision. Someone pointing the way is read as help from a trusted friend.",
+        "If you're weighing choices about school, work or what comes next, this dream is a natural one to have. Being lost also means you've arrived somewhere new. If you wandered with curiosity rather than panic, you're more ready for change than you might think."
+      ],
+      "variants": [
+        [
+          "Getting lost in a city",
+          "Losing your way in a busy city suggests lots of options and difficulty picking one."
+        ],
+        [
+          "Getting lost in a forest",
+          "A forest with no path reflects a feeling that seems tangled right now. Reaching a clearing means relief."
+        ],
+        [
+          "Not finding your way home",
+          "Being unable to get home is read as missing a place where you feel you belong. Time with people you love helps."
+        ],
+        [
+          "A child getting lost",
+          "A lost child shows worry about something you want to protect. Finding them means that worry eases."
+        ],
+        [
+          "Getting lost and finding the way",
+          "Finding the road at last is a good sign. Your mind is about to settle on something."
+        ]
+      ],
+      "good": "Confusing in the moment but positive if you find your way. It's about looking for a new direction.",
+      "match": [
+        "lost",
+        "getting lost",
+        "got lost",
+        "couldn't find my way",
+        "lost my way",
+        "didn't know where i was",
+        "wandering"
+      ]
+    }
+  },
+  {
+    "id": "being-late",
+    "cat": "events",
+    "related": [
+      "missing-a-bus",
+      "missing-a-flight",
+      "taking-an-exam",
+      "forgetting-something"
+    ],
+    "tr": {
+      "name": "Geç kalmak",
+      "title": "Rüyada geç kalmak",
+      "short": "Rüyada bir yere geç kalmak, yetiştirmen gereken işlerin aklını meşgul ettiğini gösterir; tabirlerde ise çoğu zaman bir işin sakin sonuçlanmasına yorulur.",
+      "meaning": [
+        "Saat ilerledikçe hazırlanamamak, yolda takılmak ya da kapıya vardığında her şeyin bittiğini görmek klasik bir kaygı rüyasıdır. Eski tabirlerde geç kalmak, acele ettiğin bir işin aslında beklemeyi gerektirdiği şeklinde de okunur. Geç kalıp yine de içeri alınmak, bir fırsatın kaçmayacağına yorulur.",
+        "Takvimin dolu olduğu haftalarda bu rüya çok görülür. Kendinden fazla şey bekliyor ya da birini hayal kırıklığına uğratmaktan korkuyor olabilirsin. Uyandığında yapacakların için küçük bir liste çıkarmak bile aklındaki o koşturmayı hafifletebilir."
+      ],
+      "variants": [
+        [
+          "Rüyada okula geç kalmak",
+          "Okula geç kalmak, derslerle ya da notlarla ilgili hafif bir endişeye yorulur. Çoğu zaman yetişirsin."
+        ],
+        [
+          "Rüyada işe geç kalmak",
+          "İşe geç kalmak, sorumlulukların arttığını ve biraz dinlenmeye ihtiyacın olduğunu anlatır."
+        ],
+        [
+          "Rüyada düğüne geç kalmak",
+          "Bir düğüne geç kalmak, sevdiğin birinin hayatındaki önemli bir anı kaçırma korkusunu gösterir. Ona zaman ayırmak iyi gelir."
+        ],
+        [
+          "Rüyada geç kalıp yine de yetişmek",
+          "Geç kalsan da sonunda yetişmek iyiye yorulur. Endişelendiğin bir işin zamanında tamamlanacağı söylenir."
+        ]
+      ],
+      "good": "Kötüye yorulmaz. Genelde yoğun bir dönemin yansıması sayılır, yetişmek ise başarıya işaret eder.",
+      "match": [
+        "geç kalmak",
+        "geç kaldım",
+        "geç kalıyordum",
+        "geç kalıyor",
+        "yetişemedim",
+        "yetişemiyordum",
+        "gecikmek",
+        "geciktim"
+      ]
+    },
+    "en": {
+      "name": "Being late",
+      "title": "Dreaming of being late",
+      "short": "Being late in a dream shows unfinished tasks are on your mind; old readings often see it as something working out calmly in the end.",
+      "meaning": [
+        "The clock keeps jumping, you can't find your shoes, the road is blocked and by the time you arrive it's over. It's a classic stress dream. Some old readings say lateness means a matter you're rushing actually needs patience. Arriving late and still being let in means an opportunity won't slip away.",
+        "This dream shows up a lot when your calendar is packed. You might be expecting a lot from yourself, or worried about letting someone down. Writing a short to-do list when you wake up can take the edge off that rushing feeling."
+      ],
+      "variants": [
+        [
+          "Being late for school",
+          "Running late for class points to a mild worry about grades or lessons. Usually you make it."
+        ],
+        [
+          "Being late for work",
+          "Late for work suggests your responsibilities have grown and you need a bit of rest."
+        ],
+        [
+          "Being late for a wedding",
+          "Missing the start of a wedding shows fear of missing an important moment in a loved one's life. Making time for them helps."
+        ],
+        [
+          "Being late but making it anyway",
+          "Arriving late but still in time is a good sign. Something you're stressed about will be done when it needs to be."
+        ]
+      ],
+      "good": "Not a bad sign. It usually mirrors a busy stretch, and making it in time points to success.",
+      "match": [
+        "late",
+        "being late",
+        "running late",
+        "was late",
+        "couldn't make it in time",
+        "missed the start",
+        "delayed"
+      ]
+    }
+  },
+  {
+    "id": "missing-a-bus",
+    "cat": "events",
+    "related": [
+      "being-late",
+      "missing-a-flight",
+      "travelling",
+      "waiting"
+    ],
+    "tr": {
+      "name": "Otobüsü kaçırmak",
+      "title": "Rüyada otobüsü kaçırmak",
+      "short": "Rüyada otobüsü kaçırmak, bir fırsatı kaçırma korkusunu anlatır; tabirlerde ise arkasından daha uygun bir yol gelmesine yorulur.",
+      "meaning": [
+        "Durağa koşarken otobüsün kapıyı kapatıp gitmesi tanıdık bir rüyadır. Eski tabirlerde bir aracı kaçırmak, kaçırdığını sandığın şeyin aslında sana göre olmadığı ve bir sonrakinin daha uğurlu olacağı şeklinde yorumlanır. Hemen başka bir otobüsün gelmesi güzel bir işaret sayılır.",
+        "Hayatında bir şeyi zamanında yapamamaktan ya da başkalarının gerisinde kalmaktan endişeleniyorsan bu rüya onu yansıtabilir. Arkadaşların bir yere varmış, sen hâlâ yoldaymışsın gibi hissetmek normaldir. Herkesin otobüsü farklı saatte gelir, rüya biraz da bunu hatırlatıyor."
+      ],
+      "variants": [
+        [
+          "Rüyada okul servisini kaçırmak",
+          "Servisi kaçırmak, arkadaş grubundan ya da bir ortamdan geri kalma endişesine yorulur."
+        ],
+        [
+          "Rüyada otobüsün arkasından koşmak",
+          "Otobüse yetişmek için koşmak, bir hedef için çok çabaladığını gösterir. Yetişirsen emeğinin karşılığını alacağın söylenir."
+        ],
+        [
+          "Rüyada yanlış otobüse binmek",
+          "Yanlış otobüse binmek, bir seçimden emin olmadığını anlatır. Durup yönünü kontrol etmen iyi olur."
+        ],
+        [
+          "Rüyada treni kaçırmak",
+          "Treni kaçırmak, uzun vadeli bir plan konusunda acele ettiğini düşündürür. Sakin kalırsan yeni bir sefer gelir."
+        ]
+      ],
+      "good": "Kötüye yorulmaz. Kaçan fırsatın yerine daha uygun birinin geleceği şeklinde okunur.",
+      "match": [
+        "otobüsü kaçırdım",
+        "otobüsü kaçırmak",
+        "servisi kaçırdım",
+        "treni kaçırdım",
+        "metroyu kaçırdım",
+        "otobüse yetişemedim",
+        "otobüs gitti"
+      ]
+    },
+    "en": {
+      "name": "Missing the bus",
+      "title": "Dreaming of missing the bus",
+      "short": "Missing a bus or train in a dream reflects a fear of missing out, while old readings say a better ride is on its way.",
+      "meaning": [
+        "You're running for the stop and the doors close right in front of you. Traditional readings say that missing a ride means the thing you missed wasn't really meant for you, and the next one will suit you better. Another bus pulling up straight away is a particularly good sign.",
+        "If you're worried about falling behind, or it feels like friends have arrived somewhere while you're still on the way, this dream fits. Everyone's bus comes at a different time. The dream may simply be pointing out that you haven't lost your chance, only your timetable."
+      ],
+      "variants": [
+        [
+          "Missing the school bus",
+          "Missing the school bus is read as worry about being left out by a group of friends."
+        ],
+        [
+          "Running after a bus",
+          "Chasing a bus shows how hard you're working toward something. Catching it means your effort pays off."
+        ],
+        [
+          "Getting on the wrong bus",
+          "Boarding the wrong bus suggests you're unsure about a choice. Worth checking your direction."
+        ],
+        [
+          "Missing a train",
+          "Missing a train hints that you're rushing a long-term plan. Stay calm, another one leaves soon."
+        ]
+      ],
+      "good": "Not a bad sign. It's read as a better opportunity coming along after the one you missed.",
+      "match": [
+        "missed the bus",
+        "missing the bus",
+        "missed the train",
+        "missing a train",
+        "missed the school bus",
+        "bus left without me"
+      ]
+    }
+  },
+  {
+    "id": "missing-a-flight",
+    "cat": "events",
+    "related": [
+      "missing-a-bus",
+      "being-late",
+      "travelling",
+      "packing"
+    ],
+    "tr": {
+      "name": "Uçağı kaçırmak",
+      "title": "Rüyada uçağı kaçırmak",
+      "short": "Rüyada uçağı kaçırmak, büyük bir değişiklik öncesi duyduğun tedirginliği gösterir; çoğu zaman planın biraz ertelenmesinin iyi gideceğina yorulur.",
+      "meaning": [
+        "Havaalanında koşarken kapının kapandığını görmek, kaçırılan uçaklar arasında en heyecanlı rüyadır. Uçak uzak hedefleri ve büyük planları temsil ettiği için, onu kaçırmak tabirlerde bir işin zamanlamasının değişeceğine yorulur. Bazı kitaplarda kaçan uçağın ardından gelen haberin daha iyi olduğu söylenir.",
+        "Yeni bir şehre taşınmak, okul değiştirmek ya da önemli bir başvuru gibi büyük bir adım öncesindeysen bu rüya çok olağandır. Hazırlıkların bitmedi gibi hissediyor olabilirsin. Uyandığında gerçekten eksik bir şey var mı diye bir bak, çoğu zaman hazır olduğunu görürsün."
+      ],
+      "variants": [
+        [
+          "Rüyada pasaportu unutup uçağı kaçırmak",
+          "Pasaportu unutmak, önemli bir şeyde küçük bir ayrıntıyı atladığın endişesini gösterir. Kontrol etmek içini rahatlatır."
+        ],
+        [
+          "Rüyada uçağa son anda yetişmek",
+          "Son anda uçağa binmek çok iyiye yorulur. Ertelenecek sandığın bir planın yolunda gideceği söylenir."
+        ],
+        [
+          "Rüyada uçağın sensiz kalkması",
+          "Uçağın sensiz havalanmasını izlemek, bir fırsat için hâlâ kararsız olduğunu anlatır."
+        ],
+        [
+          "Rüyada havalimanında kaybolmak",
+          "Havalimanında kapını bulamamak, yeni bir dönemin ayrıntılarında biraz bunaldığını gösterir."
+        ]
+      ],
+      "good": "Genelde zamanlamaya dair bir rüyadır. Kötüye değil, sabır ve hazırlığa yorulur.",
+      "match": [
+        "uçağı kaçırdım",
+        "uçağı kaçırmak",
+        "uçağa yetişemedim",
+        "uçak kalktı",
+        "uçuşu kaçırdım",
+        "havalimanında geç kaldım"
+      ]
+    },
+    "en": {
+      "name": "Missing a flight",
+      "title": "Dreaming of missing a flight",
+      "short": "Missing a flight in a dream shows nerves before a big change; it's often read as a plan that will work out better with a little delay.",
+      "meaning": [
+        "Sprinting through an airport only to see the gate close is the most dramatic version of the missed-ride dream. Because planes stand for big plans and far-off goals, missing one is said to mean a change in timing. Some old books say the news that follows a missed flight is better than the trip would have been.",
+        "If you're about to move, switch schools or send off an important application, this dream is completely normal. You might feel like your preparations aren't finished. When you wake up, check whether anything is really missing. Most of the time you'll find you're ready."
+      ],
+      "variants": [
+        [
+          "Forgetting your passport and missing the flight",
+          "Leaving the passport behind shows worry about overlooking a small detail. A quick check usually settles it."
+        ],
+        [
+          "Catching a flight at the last second",
+          "Boarding just in time is a very good sign. A plan you feared would fall through will go ahead."
+        ],
+        [
+          "Watching the plane leave without you",
+          "Seeing it take off without you suggests you're still undecided about an opportunity."
+        ],
+        [
+          "Getting lost in the airport",
+          "Not finding your gate shows you're a bit overwhelmed by the details of a new phase."
+        ]
+      ],
+      "good": "Mostly about timing. It points to patience and preparation, not to bad luck.",
+      "match": [
+        "missed my flight",
+        "missing a flight",
+        "missed the plane",
+        "missed the flight",
+        "plane left without me",
+        "late for my flight"
+      ]
+    }
+  },
+  {
+    "id": "taking-an-exam",
+    "cat": "events",
+    "related": [
+      "failing-an-exam",
+      "graduating",
+      "being-late",
+      "forgetting-something"
+    ],
+    "tr": {
+      "name": "Sınava girmek",
+      "title": "Rüyada sınava girmek",
+      "short": "Rüyada sınava girmek, bir konuda kendini kanıtlama isteğini anlatır; tabirlerde sınavdan başarıyla çıkmak bir dileğin olmasına yorulur.",
+      "meaning": [
+        "Okulu bitireli yıllar olsa bile insan kendini birden bir sınav salonunda bulabilir. Eski tabirlerde sınava girmek, hayatın seni bir konuda denediği ve bu denemeden güçlenerek çıkacağın şeklinde yorumlanır. Soruları rahatça çözmek, emeğinin karşılığını alacağına işaret eder.",
+        "Yakında gerçek bir sınavın, bir mülakatın ya da önemli bir konuşman varsa bu rüya hazırlığının bir parçasıdır. Öyle bir şey yoksa, birinin seni değerlendirdiğini hissettiğin bir ortamda olabilirsin. Rüyada sakin kaldıysan, kendine güvenin yerinde demektir."
+      ],
+      "variants": [
+        [
+          "Rüyada üniversite sınavına girmek",
+          "YKS gibi büyük bir sınava girmek, geleceğinle ilgili önemli bir karar öncesindeki heyecanı anlatır. Başarılı geçmesi iyiye yorulur."
+        ],
+        [
+          "Rüyada sınavda soruları bilmek",
+          "Soruların hepsini bilmek çok iyiye yorulur. Kendine güvendiğin bir dönemin başladığı söylenir."
+        ],
+        [
+          "Rüyada sınavda kopya çekmek",
+          "Kopya çekmek, bir konuda kendini yetersiz hissettiğini ve kestirme yol aradığını gösterir. Biraz daha kendine güvenmen gerektiği şeklinde okunur."
+        ],
+        [
+          "Rüyada sınava hazırlıksız girmek",
+          "Hazırlıksız girmek çok yaygın bir kaygı rüyasıdır. Genelde hazırlığının sandığından iyi olduğunu gösterir."
+        ],
+        [
+          "Rüyada sınav sonucunu öğrenmek",
+          "Sonucu öğrenmek, beklediğin bir haberin geleceğine yorulur. Sonuç iyiyse haber de güzel olur."
+        ]
+      ],
+      "good": "Genelde iyiye yorulur. Bir sınamadan güçlenerek çıkmak ve emeğin karşılığını almak olarak okunur.",
+      "match": [
+        "sınav",
+        "sınava girmek",
+        "sınava giriyordum",
+        "sınava girdim",
+        "imtihan",
+        "yks",
+        "final sınavı",
+        "sınav salonu"
+      ]
+    },
+    "en": {
+      "name": "Taking an exam",
+      "title": "Dreaming of taking an exam",
+      "short": "Taking an exam in a dream reflects a wish to prove yourself; passing it is read as a hope of yours coming true.",
+      "meaning": [
+        "Even years after leaving school, you can find yourself back in an exam hall in a dream. Old readings say an exam means life is testing you on something and you'll come out stronger. Answering the questions easily is said to mean your hard work will be rewarded.",
+        "If a real exam, an interview or an important talk is coming up, the dream is part of how your mind prepares. If not, you might be somewhere you feel judged or measured. If you stayed calm in the dream, your confidence is in better shape than you think."
+      ],
+      "variants": [
+        [
+          "Taking a university entrance exam",
+          "A big entrance exam reflects excitement and nerves before an important decision about your future. Doing well in it is a good sign."
+        ],
+        [
+          "Knowing all the answers",
+          "Knowing every answer is a great sign. A confident stretch is starting."
+        ],
+        [
+          "Cheating in an exam",
+          "Cheating suggests you feel underprepared in some area and want a shortcut. Trust yourself a little more."
+        ],
+        [
+          "Sitting an exam unprepared",
+          "Turning up unprepared is a very common stress dream. It usually means you're better prepared than you fear."
+        ],
+        [
+          "Getting your exam results",
+          "Receiving results means news you're waiting for will arrive. Good results, good news."
+        ]
+      ],
+      "good": "Mostly positive. It's about being tested and coming out stronger.",
+      "match": [
+        "exam",
+        "exams",
+        "test",
+        "taking an exam",
+        "sitting an exam",
+        "final exam",
+        "exam hall"
+      ]
+    }
+  },
+  {
+    "id": "failing-an-exam",
+    "cat": "events",
+    "related": [
+      "taking-an-exam",
+      "graduating",
+      "forgetting-something",
+      "being-late"
+    ],
+    "tr": {
+      "name": "Sınavdan kalmak",
+      "title": "Rüyada sınavdan kalmak",
+      "short": "Rüyada sınavdan kalmak çoğu zaman kendine fazla yüklendiğini gösterir; eski tabirlerde ise tersine, bir işte başarıya yorulur.",
+      "meaning": [
+        "Rüya tabirlerinde bazı şeyler tersine okunur ve sınavdan kalmak da bunlardan biridir. Eski kitaplarda sınavı geçememek, gerçekte bir işin beklediğinden daha iyi sonuçlanacağına yorulur. Kırık not almak ya da sınav kâğıdını boş vermek, kaygının dile gelmesi olarak görülür ve kötüye sayılmaz.",
+        "Bu rüya genelde kendinden çok şey beklediğin dönemlerde gelir. Bir hata yapmaktan ya da birini hayal kırıklığına uğratmaktan korkuyor olabilirsin. Rüyadaki o kötü his, gerçekte ne kadar emek verdiğinin bir göstergesidir. Kendine biraz daha yumuşak davranmanı söylüyor olabilir."
+      ],
+      "variants": [
+        [
+          "Rüyada sınav kâğıdını boş vermek",
+          "Kâğıdı boş vermek, bir konuda ne söyleyeceğini bilemediğin hissini anlatır. Biraz düşünme vakti tanımak iyi gelir."
+        ],
+        [
+          "Rüyada karnede zayıf görmek",
+          "Karnede kırık not görmek, aile beklentileriyle ilgili bir tedirginliğe yorulur. Onlarla konuşmak rahatlatır."
+        ],
+        [
+          "Rüyada sınıfta kalmak",
+          "Sınıfta kalmak, bir konunun tekrar ele alınması gerektiğini anlatır. Kötü değil, ikinci bir şans sayılır."
+        ],
+        [
+          "Rüyada birinin sınavdan kaldığını görmek",
+          "Bir arkadaşının kaldığını görmek, onun için endişelendiğini gösterir. Ona destek olabilirsin."
+        ]
+      ],
+      "good": "Kötüye yorulmaz. Eski tabirlerde tersine okunur ve başarıya işaret ettiği söylenir.",
+      "match": [
+        "sınavdan kalmak",
+        "sınavdan kaldım",
+        "sınavı geçemedim",
+        "zayıf aldım",
+        "kırık not",
+        "sınıfta kaldım",
+        "sınavda başarısız"
+      ]
+    },
+    "en": {
+      "name": "Failing an exam",
+      "title": "Dreaming of failing an exam",
+      "short": "Failing an exam in a dream usually means you're being hard on yourself; old readings actually see it as a sign of success.",
+      "meaning": [
+        "Some dreams are read in reverse, and failing a test is one of them. Old dream books say that failing in a dream means something will go better than you expect in real life. Handing in a blank paper or getting a terrible grade is treated as worry speaking, not as a prediction.",
+        "This dream tends to appear when you expect a lot from yourself. You might be afraid of making a mistake or disappointing someone. The awful feeling in the dream mostly shows how much effort you're putting in. It may be asking you to go a little easier on yourself."
+      ],
+      "variants": [
+        [
+          "Handing in a blank exam paper",
+          "A blank paper reflects not knowing what to say about something. Give yourself time to think."
+        ],
+        [
+          "Seeing a bad report card",
+          "A failing report card points to worry about family expectations. Talking with them can help."
+        ],
+        [
+          "Having to repeat a year",
+          "Repeating a year means something needs another look. It's a second chance, not a punishment."
+        ],
+        [
+          "Seeing a friend fail an exam",
+          "Watching a friend fail shows you're worried about them. A bit of support would mean a lot."
+        ]
+      ],
+      "good": "Not a bad sign. Traditionally it's read in reverse, as success.",
+      "match": [
+        "failed an exam",
+        "failing an exam",
+        "failed the test",
+        "failing grade",
+        "bad grade",
+        "repeat a year",
+        "flunked"
+      ]
+    }
+  },
+  {
+    "id": "forgetting-something",
+    "cat": "events",
+    "related": [
+      "searching-for-something",
+      "being-late",
+      "losing-keys",
+      "taking-an-exam"
+    ],
+    "tr": {
+      "name": "Bir şeyi unutmak",
+      "title": "Rüyada bir şeyi unutmak",
+      "short": "Rüyada bir şeyi unutmak, aklında fazla iş olduğunu gösterir; unuttuğunu hatırlamak ise bir konunun yoluna gireceğine yorulur.",
+      "meaning": [
+        "Bir randevuyu, ödevi, birinin doğum gününü ya da evde ocağı açık bıraktığını rüyada fark etmek çok tanıdık bir histir. Eski tabirlerde bir şeyi unutup sonra hatırlamak, ihmal edilen bir işin zamanında düzeleceğine yorulur. Unutulan şey bir eşyaysa, onunla bağlantılı bir konuda dikkatli olman söylenir.",
+        "Kafanda dönen çok fazla şey olduğunda bu rüya sık görülür. Herkesi memnun etmeye çalışırken kendini unutmuş da olabilirsin. Rüyada ne unuttuğuna bak, orası belki de gerçekten biraz ilgi bekleyen bir alan."
+      ],
+      "variants": [
+        [
+          "Rüyada birinin doğum gününü unutmak",
+          "Doğum günü unutmak, o kişiyi ihmal ettiğini düşündüğün bir his olarak yorumlanır. Küçük bir mesaj aranızı ısıtır."
+        ],
+        [
+          "Rüyada ödevi unutmak",
+          "Ödevi unutmak, okulla ilgili bir sorumluluğun kafanı meşgul ettiğini gösterir."
+        ],
+        [
+          "Rüyada adını unutmak",
+          "Kendi adını hatırlayamamak, kim olduğunu yeniden düşündüğün bir döneme yorulur. Kendine vakit ayırmak iyi gelir."
+        ],
+        [
+          "Rüyada ocağı açık unutmak",
+          "Ocağı açık bırakmak, evle ilgili küçük bir sorumluluğun aklında kaldığını anlatır. Genelde kaygı rüyası sayılır."
+        ]
+      ],
+      "good": "Kötüye yorulmaz. Yoğunluğun yansıması sayılır, hatırlamak ise işlerin düzeleceğine işaret eder.",
+      "match": [
+        "unutmak",
+        "unuttum",
+        "unutuyordum",
+        "unutmuşum",
+        "hatırlayamadım",
+        "aklımdan çıkmış",
+        "unutmuştum"
+      ]
+    },
+    "en": {
+      "name": "Forgetting something",
+      "title": "Dreaming of forgetting something",
+      "short": "Forgetting something in a dream shows your mind is overloaded; remembering it in time is read as a loose end getting tied up.",
+      "meaning": [
+        "Realising you forgot an appointment, an assignment, a birthday or the stove is a very familiar dream feeling. Traditional readings say that forgetting and then remembering means a neglected task will be sorted out in time. If it was an object you forgot, you're advised to keep a closer eye on whatever it's connected to.",
+        "This dream is common when there's simply too much in your head. You might be so busy looking after everyone else that you've forgotten yourself. Notice what you forgot in the dream, since it could point to the area of your life that wants a little attention."
+      ],
+      "variants": [
+        [
+          "Forgetting someone's birthday",
+          "Missing a birthday reflects a feeling that you've neglected that person. A short message would warm things up."
+        ],
+        [
+          "Forgetting your homework",
+          "Forgotten homework shows a school responsibility is weighing on you."
+        ],
+        [
+          "Forgetting your own name",
+          "Not remembering your name is read as a time of rethinking who you are. Time alone helps."
+        ],
+        [
+          "Leaving the stove on",
+          "Leaving the stove on reflects a small household worry. It's usually just a stress dream."
+        ]
+      ],
+      "good": "Not a bad sign. It reflects a full head, and remembering means things will get sorted.",
+      "match": [
+        "forget",
+        "forgot",
+        "forgotten",
+        "forgetting",
+        "couldn't remember",
+        "slipped my mind"
+      ]
+    }
+  },
+  {
+    "id": "searching-for-something",
+    "cat": "events",
+    "related": [
+      "forgetting-something",
+      "losing-keys",
+      "getting-lost",
+      "finding-money"
+    ],
+    "tr": {
+      "name": "Bir şey aramak",
+      "title": "Rüyada bir şey aramak",
+      "short": "Rüyada bir şey aramak, hayatında eksik hissettiğin bir şeyin peşinde olduğunu anlatır; aradığını bulmak ise dileğin gerçekleşmesine yorulur.",
+      "meaning": [
+        "Çekmeceleri karıştırmak, sokak sokak dolaşmak ya da ne aradığını bilmeden bir şey aramak sık görülen bir rüyadır. Eski tabirlerde aradığını bulmak, uzun süredir istediğin bir şeye kavuşmak olarak yorumlanır. Ararken başka güzel bir şey bulmak ise beklenmedik bir sevinç sayılır.",
+        "Bu aralar bir cevap, bir yön ya da sana iyi gelecek bir arkadaşlık arıyor olabilirsin. Rüyada ne aradığını hatırlıyorsan, o şey şu an gerçekten ihtiyaç duyduğun duyguyu temsil edebilir. Bulamadıysan da üzülme, çoğu zaman aramaya başlamak bile ilerlemedir."
+      ],
+      "variants": [
+        [
+          "Rüyada ne aradığını bilmeden aramak",
+          "Ne aradığını bilmemek, içinde adını koyamadığın bir özlem olduğunu anlatır. Kendine sorular sormak iyi gelir."
+        ],
+        [
+          "Rüyada bir insanı aramak",
+          "Birini aramak, o kişiyle aranda kurulması gereken bir bağa ya da özlemine yorulur."
+        ],
+        [
+          "Rüyada aradığını bulmak",
+          "Aradığın şeyi bulmak çok uğurlu sayılır. Bir isteğinin gerçekleşeceği söylenir."
+        ],
+        [
+          "Rüyada kaybolan bir eşyayı aramak",
+          "Kaybolmuş bir eşyayı aramak, geride bıraktığın bir alışkanlığı ya da hobiyi özlediğini gösterir."
+        ]
+      ],
+      "good": "Bulunca çok iyiye yorulur. Aramak bile bir isteğin peşinde olmak olarak olumlu okunur.",
+      "match": [
+        "aramak",
+        "arıyordum",
+        "aradım",
+        "arıyor",
+        "arayıp",
+        "bulamıyordum",
+        "bir şey arıyordum",
+        "her yeri aradım"
+      ]
+    },
+    "en": {
+      "name": "Searching for something",
+      "title": "Dreaming of searching for something",
+      "short": "Searching for something in a dream means you're after something you feel is missing; finding it is read as a wish coming true.",
+      "meaning": [
+        "Rummaging through drawers, walking street after street or looking for something you can't even name is a very common dream. Old readings say that finding what you were looking for means getting something you've wanted for a long time. Finding something else lovely along the way is read as an unexpected joy.",
+        "You might be looking for an answer, a direction or a friendship that feels right. If you remember what you were searching for, it may stand for the feeling you most need right now. If you didn't find it, don't worry; starting the search is already movement."
+      ],
+      "variants": [
+        [
+          "Searching without knowing what for",
+          "Not knowing what you're after reflects a longing you haven't named yet. Asking yourself a few honest questions helps."
+        ],
+        [
+          "Searching for a person",
+          "Looking for someone points to a connection you miss or want to build with them."
+        ],
+        [
+          "Finding what you were searching for",
+          "Finding it is a very good sign. A wish is said to come true."
+        ],
+        [
+          "Searching for a lost item",
+          "Hunting for a lost object suggests you miss a habit or hobby you left behind."
+        ]
+      ],
+      "good": "Very positive if you find it. Even searching is read as actively going after what you want.",
+      "match": [
+        "search",
+        "searching",
+        "searched",
+        "looking for",
+        "looked everywhere",
+        "couldn't find"
+      ]
+    }
+  },
+  {
+    "id": "losing-phone",
+    "cat": "events",
+    "related": [
+      "losing-bag",
+      "losing-keys",
+      "searching-for-something",
+      "being-robbed"
+    ],
+    "tr": {
+      "name": "Telefonu kaybetmek",
+      "title": "Rüyada telefonu kaybetmek",
+      "short": "Rüyada telefonu kaybetmek, insanlarla bağının kopmasından ya da bir şeyi kaçırmaktan korktuğunu gösterir; bazen ekrana biraz ara verme isteğine yorulur.",
+      "meaning": [
+        "Telefon bugün hem arkadaşlarımız hem anılarımız hem de günlük düzenimiz demek. Bu yüzden rüyada telefonu kaybetmek, birileriyle bağlantının koptuğu hissi olarak yorumlanır. Modern tabircilere göre telefonu bulmak, uzun süredir haber alamadığın birinden bir mesaj gelmesine işaret eder.",
+        "Sosyal medyada çok vakit geçirdiğin ya da sürekli bildirim beklediğin bir dönemdeysen bu rüya biraz yorulduğunu anlatabilir. Telefonu kaybettiğinde rahatladıysan, kısa bir ekran molası sana iyi gelecek demektir. Panik olduysan, önemli bir haberi bekliyor olabilirsin."
+      ],
+      "variants": [
+        [
+          "Rüyada telefonun çalınması",
+          "Telefonun çalınması, mahremiyetinle ilgili bir tedirginliği anlatır. Paylaştıklarına biraz daha dikkat etmen gerektiği şeklinde okunur."
+        ],
+        [
+          "Rüyada telefonun kırılması",
+          "Ekranın kırılması, bir iletişimde yanlış anlaşılma yaşanabileceğine yorulur. Açık konuşmak çözer."
+        ],
+        [
+          "Rüyada telefonu suya düşürmek",
+          "Telefonu suya düşürmek, duygusal bir konunun iletişimini zorlaştırdığını gösterir."
+        ],
+        [
+          "Rüyada kaybettiğin telefonu bulmak",
+          "Telefonu geri bulmak çok iyiye yorulur. Bir arkadaşla yeniden bağ kuracağın söylenir."
+        ]
+      ],
+      "good": "Kötüye yorulmaz. Genelde bağ kurma isteğinin ya da dinlenme ihtiyacının yansımasıdır.",
+      "match": [
+        "telefonumu kaybettim",
+        "telefonu kaybetmek",
+        "telefonum yoktu",
+        "telefonumu bulamadım",
+        "telefonum çalındı",
+        "telefonum kayboldu",
+        "telefonumu düşürdüm"
+      ]
+    },
+    "en": {
+      "name": "Losing your phone",
+      "title": "Dreaming of losing your phone",
+      "short": "Losing your phone in a dream reflects a fear of being cut off from people, or sometimes a quiet wish for a break from the screen.",
+      "meaning": [
+        "Your phone holds your friends, your photos and most of your daily routine, so losing it in a dream is read as feeling disconnected. Modern dream readers say that finding the phone again means a message is coming from someone you haven't heard from in a while.",
+        "If you've been scrolling a lot or waiting on notifications, this dream may be telling you you're a bit worn out. If losing the phone felt like a relief, a short screen break would probably do you good. If you panicked, you may be waiting for some important news."
+      ],
+      "variants": [
+        [
+          "Your phone being stolen",
+          "A stolen phone reflects worry about your privacy. Be a little more careful about what you share."
+        ],
+        [
+          "Your phone screen breaking",
+          "A cracked screen hints at a misunderstanding in a conversation. Talking plainly fixes it."
+        ],
+        [
+          "Dropping your phone in water",
+          "A phone in water suggests feelings are making it harder to communicate about something."
+        ],
+        [
+          "Finding your lost phone",
+          "Getting your phone back is a good sign. You'll reconnect with a friend."
+        ]
+      ],
+      "good": "Not a bad sign. It's usually about wanting connection or needing a rest.",
+      "match": [
+        "lost my phone",
+        "losing my phone",
+        "phone was stolen",
+        "couldn't find my phone",
+        "phone was missing",
+        "dropped my phone",
+        "lost phone"
+      ]
+    }
+  },
+  {
+    "id": "losing-bag",
+    "cat": "events",
+    "related": [
+      "losing-phone",
+      "losing-keys",
+      "being-robbed",
+      "searching-for-something"
+    ],
+    "tr": {
+      "name": "Çantayı kaybetmek",
+      "title": "Rüyada çanta kaybetmek",
+      "short": "Rüyada çanta kaybetmek, kendine ait bir alanı ya da düzeni kaybetme endişesini anlatır; çantayı bulmak ise toparlanmaya yorulur.",
+      "meaning": [
+        "Çanta, içinde her gün taşıdığın küçük dünyandır: cüzdan, anahtar, ruj, kulaklık. Eski tabirlerde çanta kişinin sırlarını ve birikimini temsil eder, onu kaybetmek de bu konularda dikkatli olman gerektiği şeklinde yorumlanır. Kaybolan çantanın geri gelmesi ise çok uğurlu sayılır.",
+        "Hayatında düzenin biraz dağıldığını, her şeyi yetiştiremediğini hissediyor olabilirsin. Rüyada çantanın içinde en çok neye üzüldüysen, o şey şu an sana en değerli gelen konuyu gösterebilir. Bir gün kendine ayırıp eşyalarını, planlarını toparlamak iyi gelebilir."
+      ],
+      "variants": [
+        [
+          "Rüyada çantanın çalınması",
+          "Çantanın çalınması, birinin emeğini ya da fikrini sahiplenmesinden korktuğunu anlatır. Sınırlarını net çizmen iyi olur."
+        ],
+        [
+          "Rüyada çantanın boş olması",
+          "Çantayı açıp boş bulmak, biraz yorgun ve tükenmiş hissettiğine yorulur. Dinlenmek seni doldurur."
+        ],
+        [
+          "Rüyada okul çantasını kaybetmek",
+          "Okul çantasını kaybetmek, derslerle ilgili bir sorumluluğun ağır geldiğini gösterir."
+        ],
+        [
+          "Rüyada kaybolan çantayı bulmak",
+          "Çantanı geri bulmak, kaybettiğini sandığın bir fırsatın ya da eşyanın sana döneceğine yorulur."
+        ]
+      ],
+      "good": "Genelde uyarıcı ama kötü olmayan bir rüyadır. Çantayı bulmak iyiye işarettir.",
+      "match": [
+        "çantamı kaybettim",
+        "çanta kaybetmek",
+        "çantam kayboldu",
+        "çantam çalındı",
+        "çantamı bulamadım",
+        "cüzdanımı kaybettim",
+        "cüzdanım çalındı"
+      ]
+    },
+    "en": {
+      "name": "Losing your bag",
+      "title": "Dreaming of losing your bag",
+      "short": "Losing a bag or purse in a dream points to worry about losing your sense of order or privacy; finding it is read as pulling yourself together.",
+      "meaning": [
+        "A bag is the little world you carry every day: wallet, keys, lip balm, headphones. Old readings treat it as a symbol of your secrets and savings, so losing it is a hint to be careful with both. Getting a lost bag back is considered a very good sign.",
+        "You might feel like your routine has come a bit undone lately. Whatever you were most upset to lose from the bag may stand for what matters most to you right now. Taking a day to sort out your things and your plans could feel surprisingly good."
+      ],
+      "variants": [
+        [
+          "Your bag being stolen",
+          "A stolen bag reflects fear of someone taking credit for your work or ideas. Clear boundaries help."
+        ],
+        [
+          "Finding your bag empty",
+          "Opening your bag to find nothing inside suggests you feel drained. Rest will fill you back up."
+        ],
+        [
+          "Losing your school bag",
+          "A lost school bag shows that schoolwork feels heavy at the moment."
+        ],
+        [
+          "Finding your lost bag",
+          "Getting your bag back means a chance or item you thought was gone will return to you."
+        ]
+      ],
+      "good": "A gentle warning rather than a bad sign. Finding the bag again is a good omen.",
+      "match": [
+        "lost my bag",
+        "losing my bag",
+        "lost my purse",
+        "bag was stolen",
+        "purse was stolen",
+        "lost my wallet",
+        "wallet was stolen"
+      ]
+    }
+  },
+  {
+    "id": "losing-keys",
+    "cat": "events",
+    "related": [
+      "losing-bag",
+      "losing-phone",
+      "being-trapped",
+      "searching-for-something"
+    ],
+    "tr": {
+      "name": "Anahtarı kaybetmek",
+      "title": "Rüyada anahtar kaybetmek",
+      "short": "Rüyada anahtar kaybetmek, bir konuda çözümü bulamadığın hissini anlatır; anahtarı bulmak ise kapanan bir kapının açılmasına yorulur.",
+      "meaning": [
+        "Anahtar tabirlerde çözüm, fırsat ve güven demektir. Onu kaybetmek, bir işin kilitlendiği ya da sana ait bir yere girmekte zorlandığın şeklinde yorumlanır. Eski kitaplarda kaybolan anahtarı bulmak, zor görünen bir işin kolayca halledileceğine işaret eder.",
+        "Önünde açılmayan bir kapı varmış gibi hissettiğin bir dönemde olabilirsin. Bir başvurunun cevabını beklemek, bir arkadaşla aranın soğuması ya da kararını veremediğin bir konu olabilir. Rüya, çözümün sandığından yakın olduğunu ve bazen biraz sakin bakınca bulunacağını söylüyor."
+      ],
+      "variants": [
+        [
+          "Rüyada ev anahtarını kaybetmek",
+          "Ev anahtarını kaybetmek, ailende ya da evinde kendini biraz dışarıda hissettiğine yorulur. Bir sohbet aranızı açar."
+        ],
+        [
+          "Rüyada araba anahtarını kaybetmek",
+          "Araba anahtarını kaybetmek, bir planı başlatmak için gereken son adımı bekliyor olduğunu anlatır."
+        ],
+        [
+          "Rüyada kapıda kalmak",
+          "Anahtar olmadan kapıda kalmak, bir ortama kabul edilip edilmeyeceğine dair kaygıyı gösterir."
+        ],
+        [
+          "Rüyada kaybolan anahtarı bulmak",
+          "Anahtarı bulmak çok iyiye yorulur. Bir sorunun çözüleceği ve yeni bir fırsatın çıkacağı söylenir."
+        ]
+      ],
+      "good": "Kaybetmek hafif bir tedirginlik, bulmak ise güzel bir müjde sayılır.",
+      "match": [
+        "anahtarımı kaybettim",
+        "anahtar kaybetmek",
+        "anahtarı bulamadım",
+        "anahtarım kayboldu",
+        "kapıda kaldım",
+        "anahtarımı bulamıyordum",
+        "anahtarlarım yoktu"
+      ]
+    },
+    "en": {
+      "name": "Losing your keys",
+      "title": "Dreaming of losing your keys",
+      "short": "Losing keys in a dream reflects feeling stuck on a problem; finding them is read as a closed door opening for you.",
+      "meaning": [
+        "In dream lore keys stand for solutions, opportunities and trust. Losing them is read as something in your life being locked, or as struggling to get into a place that should be yours. Old books say that finding lost keys means a hard-looking problem will be solved with ease.",
+        "You might feel there's a door in front of you that just won't open: an application you're waiting on, a cooling friendship or a decision you can't settle. The dream suggests the answer is closer than it seems, and you'll probably spot it once you stop rushing."
+      ],
+      "variants": [
+        [
+          "Losing your house keys",
+          "Lost house keys suggest you feel a little shut out at home. A chat can help."
+        ],
+        [
+          "Losing your car keys",
+          "Lost car keys point to waiting on the last step before a plan can start."
+        ],
+        [
+          "Being locked out",
+          "Standing outside without a key reflects worry about whether you'll be accepted somewhere."
+        ],
+        [
+          "Finding lost keys",
+          "Finding your keys is a lovely sign. A problem gets solved and a new chance appears."
+        ]
+      ],
+      "good": "Losing them is mild worry; finding them is good news.",
+      "match": [
+        "lost my keys",
+        "losing my keys",
+        "couldn't find my keys",
+        "locked out",
+        "lost the key",
+        "missing keys"
+      ]
+    }
+  },
+  {
+    "id": "finding-money",
+    "cat": "events",
+    "related": [
+      "winning-lottery",
+      "losing-money",
+      "receiving-gift",
+      "searching-for-something"
+    ],
+    "tr": {
+      "name": "Para bulmak",
+      "title": "Rüyada para bulmak",
+      "short": "Rüyada para bulmak, beklemediğin bir fırsatın ya da güzel bir haberin habercisi olarak yorumlanır.",
+      "meaning": [
+        "Yerde ya da eski bir montun cebinde para bulmak, rüyalar içinde en çok sevindirenlerdendir. Eski tabirlerde bulunan para, emek verdiğin bir işin karşılığının beklenmedik bir yerden gelmesine yorulur. Madeni para küçük sevinçlere, kâğıt para daha büyük bir fırsata işaret eder.",
+        "Kendi değerini fark ettiğin ya da birinin sana destek olduğu bir döneme girebilirsin. Para bulduğunda rüyada ne yaptığın da önemlidir: paylaştıysan cömertliğin sana geri dönecek, sakladıysan biraz güvence arıyorsun demektir. İki durum da gayet anlaşılır."
+      ],
+      "variants": [
+        [
+          "Rüyada yerden para bulmak",
+          "Yerden para almak, yolda karşına çıkacak küçük bir şansa yorulur. Gözünü açık tutman iyi olur."
+        ],
+        [
+          "Rüyada cebinde para bulmak",
+          "Cebinde unuttuğun parayı bulmak, sahip olduğun ama fark etmediğin bir yeteneğe işaret eder."
+        ],
+        [
+          "Rüyada çok para bulmak",
+          "Bir yığın para bulmak, büyük bir fırsat ya da güzel bir haber olarak okunur. Aceleci olmadan değerlendirmen söylenir."
+        ],
+        [
+          "Rüyada bulduğun parayı sahibine vermek",
+          "Parayı sahibine geri vermek, dürüstlüğünün takdir göreceği ve sana güvenen birinin çıkacağı şeklinde yorumlanır."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Beklenmedik bir fırsat, kazanç ya da sevinç olarak okunur.",
+      "match": [
+        "para buldum",
+        "para bulmak",
+        "yerde para",
+        "cebimde para",
+        "para bulmuştum",
+        "bozuk para buldum",
+        "para buluyordum"
+      ]
+    },
+    "en": {
+      "name": "Finding money",
+      "title": "Dreaming of finding money",
+      "short": "Finding money in a dream is read as an unexpected opportunity or a piece of good news coming your way.",
+      "meaning": [
+        "Spotting cash on the pavement or in the pocket of an old coat is one of the nicest things to dream. Old readings say found money means reward for your efforts arriving from somewhere you didn't expect. Coins point to small joys; notes point to a bigger opportunity.",
+        "You may be entering a stretch where you notice your own worth or someone backs you up. What you did with the money matters too. Sharing it suggests your generosity will come back to you, while keeping it safe shows you're after some security. Both are understandable."
+      ],
+      "variants": [
+        [
+          "Finding money on the ground",
+          "Picking up money from the ground means a small stroke of luck along the way. Keep your eyes open."
+        ],
+        [
+          "Finding money in your pocket",
+          "Forgotten money in your pocket points to a talent you have but haven't noticed."
+        ],
+        [
+          "Finding a lot of money",
+          "A big pile of money is read as a large opportunity or great news. Take it calmly."
+        ],
+        [
+          "Returning money you found",
+          "Giving found money back means your honesty will be noticed and someone will come to trust you."
+        ]
+      ],
+      "good": "A very good sign: an unexpected chance, gain or happy surprise.",
+      "match": [
+        "found money",
+        "finding money",
+        "money on the ground",
+        "money in my pocket",
+        "found coins",
+        "found cash"
+      ]
+    }
+  },
+  {
+    "id": "winning-lottery",
+    "cat": "events",
+    "related": [
+      "finding-money",
+      "receiving-gift",
+      "being-famous",
+      "losing-money",
+      "number-7",
+      "seeing-numbers",
+      "colour-gold"
+    ],
+    "tr": {
+      "name": "Piyango çıkması",
+      "title": "Rüyada piyango çıkması",
+      "short": "Rüyada piyango çıkması, hayatında şansın döndüğü bir dönemin ve sevindirici bir haberin işareti olarak yorumlanır, para kazanacağın anlamına gelmez.",
+      "meaning": [
+        "Bileti kontrol edip büyük ikramiyenin sana çıktığını görmek, insanı uyandığında bile gülümseten bir rüyadır. Tabirlerde piyango, maddi bir kazançtan çok, şansın açılmasına ve emeğinin görülmesine yorulur. Bazı eski yorumlarda ise rüyadaki büyük talih, gerçekte küçük ama kalıcı bir sevinç olarak gelir.",
+        "Biraz şansa ihtiyacın olduğunu düşündüğün bir dönemde olabilirsin. Rüyada parayla ne yaptığına dikkat et: ev almak, ailene yardım etmek ya da gezmek gibi hayaller, aslında şu an en çok neyi istediğini gösterir. O isteğin küçük bir parçasını bugünden başlatabilirsin."
+      ],
+      "variants": [
+        [
+          "Rüyada yılbaşı piyangosu çıkması",
+          "Yılbaşı biletinin çıkması, yeni yılda yeni bir sayfa açacağına ve güzel bir başlangıç yapacağına yorulur."
+        ],
+        [
+          "Rüyada başkasına piyango çıkması",
+          "Bir yakınına ikramiye çıkması, onun sevincine ortak olacağın anlamına gelir."
+        ],
+        [
+          "Rüyada piyango bileti almak",
+          "Bilet almak, bir konuda şansını denemeye hazır olduğunu gösterir. Yeni bir şeye başvurmak için iyi bir zaman sayılır."
+        ],
+        [
+          "Rüyada piyangonun çıkıp sonra kaybolması",
+          "Kazandığın ikramiyenin elinden gitmesi, bir fırsatı kaçırma korkusunu anlatır. Çoğu zaman yersiz bir kaygıdır."
+        ],
+        [
+          "Rüyada büyük ikramiye kazanmak",
+          "Hayatında büyük ve sevindirici bir değişiklik olacağına yorulur."
+        ],
+        [
+          "Rüyada piyango bileti kaybetmek",
+          "Bir fırsatı kaçırma kaygısını anlatır. Gerçekte yeni fırsatlar gelmeye devam eder."
+        ],
+        [
+          "Rüyada piyangoyu başkasının kazanması",
+          "Yakınındaki birinin sevinçli bir haber alacağına ve bundan sana da pay düşeceğine işaret sayılır."
+        ],
+        [
+          "Rüyada piyango parasını paylaşmak",
+          "Cömertliğinin ve iyi kalbinin karşılık bulacağına yorulur."
+        ]
+      ],
+      "good": "İyiye yorulur. Şansın açılması ve güzel bir haber olarak okunur, ama gerçek bir kazanç vaadi değildir.",
+      "match": [
+        "piyango",
+        "piyango çıktı",
+        "ikramiye çıktı",
+        "büyük ikramiye",
+        "loto",
+        "piyango kazandım",
+        "kazı kazan",
+        "piyango bileti",
+        "ikramiye"
+      ]
+    },
+    "en": {
+      "name": "Winning the lottery",
+      "title": "Dreaming of winning the lottery",
+      "short": "Winning the lottery in a dream points to a lucky stretch and some happy news, not to actual winnings.",
+      "meaning": [
+        "Checking your ticket and seeing the jackpot is yours is the kind of dream that leaves you smiling after you wake. Dream lore reads the lottery less as money and more as luck turning and your efforts finally being noticed. Some old readings say the big fortune in the dream arrives in real life as a smaller but lasting joy.",
+        "You may feel you could use a bit of luck right now. Notice what you did with the money in the dream. Buying a home, helping family or travelling shows what you want most at the moment, and you can often start a small piece of that today."
+      ],
+      "variants": [
+        [
+          "Winning the New Year's lottery",
+          "Winning the New Year's draw, a big tradition in Turkey, is read as a fresh, happy start to the year."
+        ],
+        [
+          "Someone else winning the lottery",
+          "A loved one winning means you'll share in their happiness."
+        ],
+        [
+          "Buying a lottery ticket",
+          "Buying a ticket shows you're ready to take a chance on something. A good time to apply for something new."
+        ],
+        [
+          "Winning and then losing the prize",
+          "Losing your winnings reflects fear of missing an opportunity. That fear is usually bigger than the risk."
+        ],
+        [
+          "Winning the jackpot",
+          "A big, happy change is coming."
+        ],
+        [
+          "Losing a lottery ticket",
+          "Fear of missing a chance. New chances keep coming in real life."
+        ],
+        [
+          "Someone else winning",
+          "Someone close to you will get good news, and you'll share in the joy."
+        ],
+        [
+          "Sharing your winnings",
+          "Your generosity and kindness will come back to you."
+        ]
+      ],
+      "good": "A good sign of luck and good news, though not a promise of real money.",
+      "match": [
+        "lottery",
+        "won the lottery",
+        "winning the lottery",
+        "jackpot",
+        "lottery ticket",
+        "scratch card",
+        "lotto",
+        "winning ticket"
+      ]
+    }
+  },
+  {
+    "id": "losing-money",
+    "cat": "events",
+    "related": [
+      "finding-money",
+      "being-robbed",
+      "losing-bag",
+      "winning-lottery"
+    ],
+    "tr": {
+      "name": "Para kaybetmek",
+      "title": "Rüyada para kaybetmek",
+      "short": "Rüyada para kaybetmek, değer verdiğin bir şeyi kaybetme kaygısını anlatır; eski tabirlerde ise çoğu zaman bir dertten kurtulmaya yorulur.",
+      "meaning": [
+        "Cüzdanını açıp paranın gittiğini görmek ya da elindeki parayı düşürmek, ilk anda insanın içini sıkar. Eski tabirlerde ise rüyada para kaybetmek, üstündeki bir derdin ya da borcun hafifleyeceği şeklinde tersine okunur. Bazı yorumlarda gereksiz bir harcamadan vazgeçeceğine de işaret eder.",
+        "Harcamalar, harçlık ya da geleceğe dair güvence konusunda kafan biraz meşgul olabilir. Para burada sadece para değil, enerjin ve zamanın da olabilir. Son zamanlarda kendini çok yorduğun bir şey varsa rüya, emeğini nereye harcadığına bakmanı söylüyor olabilir."
+      ],
+      "variants": [
+        [
+          "Rüyada bozuk para düşürmek",
+          "Bozuk para düşürmek, küçük bir sıkıntının kendiliğinden geçeceğine yorulur."
+        ],
+        [
+          "Rüyada kâğıt para kaybetmek",
+          "Kâğıt para kaybetmek, bir konuda fazla cömert davrandığını ve biraz kendini de düşünmen gerektiğini anlatır."
+        ],
+        [
+          "Rüyada kumarda para kaybetmek",
+          "Bir oyunda para kaybetmek, aceleyle verilmiş bir karardan çekindiğini gösterir. Düşünerek hareket etmen söylenir."
+        ],
+        [
+          "Rüyada kaybolan parayı geri bulmak",
+          "Kaybettiğin parayı bulmak, elinden gittiğini sandığın bir şansın geri döneceğine yorulur."
+        ]
+      ],
+      "good": "Kötüye yorulmaz. Eski tabirlerde dertten kurtulma, bugünün diliyle de bir uyarı olarak okunur.",
+      "match": [
+        "para kaybettim",
+        "para kaybetmek",
+        "param kayboldu",
+        "paramı düşürdüm",
+        "param gitti",
+        "paramı kaybettim",
+        "param yoktu"
+      ]
+    },
+    "en": {
+      "name": "Losing money",
+      "title": "Dreaming of losing money",
+      "short": "Losing money in a dream reflects worry about losing something you value, though old readings see it as a burden lifting.",
+      "meaning": [
+        "Opening your wallet to find it empty, or watching notes slip out of your hand, feels awful in the moment. Old dream books read it the other way round: losing money means a worry or a debt is about to lighten. Some say it also points to giving up an unnecessary expense.",
+        "Spending, pocket money or financial security might be on your mind. Money in dreams often stands for your energy and time as well. If something has been draining you lately, the dream may be asking you to look at where your effort is going."
+      ],
+      "variants": [
+        [
+          "Dropping coins",
+          "Dropping loose change means a small worry will pass on its own."
+        ],
+        [
+          "Losing banknotes",
+          "Losing paper money suggests you've been very generous lately and could think of yourself a bit too."
+        ],
+        [
+          "Losing money gambling",
+          "Losing a bet points to unease about a rushed decision. Slow down before choosing."
+        ],
+        [
+          "Finding money you lost",
+          "Getting lost money back means a chance you thought was gone will come round again."
+        ]
+      ],
+      "good": "Not a bad sign. Traditionally it means relief from a worry; today it's also read as a gentle warning.",
+      "match": [
+        "lost money",
+        "losing money",
+        "lost my money",
+        "dropped money",
+        "money was gone",
+        "lost cash"
+      ]
+    }
+  }
+]

@@ -1,0 +1,790 @@
+[
+  {
+    "id": "hair",
+    "cat": "body",
+    "related": ["cutting-hair", "hair-loss", "long-hair", "combing-hair"],
+    "tr": {
+      "name": "Saç",
+      "title": "Rüyada saç görmek",
+      "short": "Rüyada saç görmek güce, güzelliğe ve uzun ömre yorumlanır; saçının hâli, şu sıralar kendini nasıl hissettiğini gösterir.",
+      "meaning": [
+        "Saç, rüya tabirlerinde hem güzelliğin hem de gücün sembolüdür. Eski yorumlarda gür, parlak ve temiz saç uzun ömre, bereketli bir hayata ve itibara yorulur. Dağınık ya da kirli saç ise kafanın karışık olduğu bir dönemi anlatır.",
+        "Rüyandaki saçın hâli, kendine bakışının bir aynası gibidir. Bakımlı ve hoşuna giden bir saç gördüysen kendinle barışık bir dönemdesin. Dağınık ya da tutamadığın bir saç gördüysen düşüncelerini toparlamaya ihtiyacın olabilir. Kendine ayıracağın sakin bir akşam iyi gelir."
+      ],
+      "variants": [
+        ["Rüyada gür saç görmek", "Gür ve dolgun saçlar bolluğa, sağlığa ve kendine güvenin artmasına yorulur."],
+        ["Rüyada dağınık saç görmek", "Dağınık saç, aklında aynı anda çok şey olduğunu anlatır. Birkaç işi sırayla halletmek ferahlatır."],
+        ["Rüyada yemekte saç çıkması", "Yemekten saç çıkması, küçük ama can sıkıcı bir pürüze yorulur. Fark ettiğin anda kolayca giderilecek bir şeydir."],
+        ["Rüyada saç örmek", "Saçını örmek, dağınık işleri düzene sokmaya ve planlı bir döneme girmeye yorulur."],
+        ["Rüyada saçının yıkanması", "Saç yıkamak, kafanı kurcalayan düşüncelerden arınmaya ve yeni bir sayfaya yorulur."]
+      ],
+      "good": "Genelde çok iyidir. Güzel ve sağlıklı saç güce ve uzun ömre yorulur.",
+      "match": ["saç", "saçım", "saçlarım", "saçı", "saçları", "saçlar"]
+    },
+    "en": {
+      "name": "Hair",
+      "title": "Dreaming of hair",
+      "short": "Hair in a dream stands for strength, beauty and long life, and the state of your hair shows how you feel about yourself lately.",
+      "meaning": [
+        "In dream books hair is a symbol of both beauty and strength. Thick, shiny, clean hair is traditionally read as long life, a full life and a good name. Messy or dirty hair points to a time when your head feels crowded.",
+        "The hair in your dream works like a mirror of how you see yourself. If it looked cared for and you liked it, you're at ease with yourself. If it was messy or wouldn't behave, you may need to sort your thoughts. A quiet evening just for you would help."
+      ],
+      "variants": [
+        ["Thick hair", "Full, thick hair is read as plenty, good health and growing confidence."],
+        ["Messy hair", "Tangled, messy hair shows a lot on your mind at once. Handling things one at a time will help."],
+        ["Finding hair in your food", "A hair in your food is read as a small, annoying snag that's easy to fix once you spot it."],
+        ["Braiding your hair", "Braiding your hair points to getting scattered tasks in order and a well-planned stretch ahead."],
+        ["Washing your hair", "Washing your hair is read as rinsing out nagging thoughts and starting fresh."]
+      ],
+      "good": "Usually a very good sign. Healthy, lovely hair means strength and long life.",
+      "match": ["hair", "my hair", "hairs"]
+    }
+  },
+  {
+    "id": "cutting-hair",
+    "cat": "body",
+    "related": ["hair", "short-hair", "hair-loss", "dyeing-hair"],
+    "tr": {
+      "name": "Saç kesmek",
+      "title": "Rüyada saç kesmek",
+      "short": "Rüyada saç kesmek, eski bir şeyi geride bırakıp hafiflemeye, yeni bir başlangıç yapma isteğine yorumlanır.",
+      "meaning": [
+        "Saç kesmek tabirlerde bir yükten kurtulmak sayılır. Eski yorumlarda uzamış saçını kestiren kişinin borcunun azalacağı, üzerindeki bir sıkıntının kalkacağı söylenir. İstemeden kesilen saç ise bir konuda kontrolün elinden alındığı hissine yorulur.",
+        "Kadınlar için saç kestirmek çoğu zaman bir dönemi kapatmanın en bilinen yoludur. Rüyada saçını kestiriyorsan sen de bir şeyi bitirip yeni bir sayfa açmaya hazırlanıyor olabilirsin. Sonuç hoşuna gittiyse bu değişikliği gönül rahatlığıyla yapabilirsin demektir."
+      ],
+      "variants": [
+        ["Rüyada kendi saçını kesmek", "Saçını kendi elinle kesmek, cesur bir karar almaya ve kendi hayatının dizginlerini ele almaya yorulur."],
+        ["Rüyada kuaförde saç kestirmek", "Kuaförde saç kestirmek, birinin yardımıyla bir değişikliği kolayca yapacağına yorulur."],
+        ["Rüyada saçının kötü kesilmesi", "Beğenmediğin bir kesim, bir kararın ardından duyduğun tereddüde yorulur. Saç gibi bu his de zamanla geçer."],
+        ["Rüyada başkasının saçını kesmek", "Birinin saçını kesmek, ona bir konuda yön vermeye ya da yükünü hafifletmeye yorulur."],
+        ["Rüyada saçının zorla kesilmesi", "İstemediğin halde saçının kesilmesi, birinin kararlarına fazla karıştığı hissine yorulur. Sınırlarını nazikçe çizmek iyi olur."]
+      ],
+      "good": "Çoğu zaman iyidir. Hafiflemeye, borçtan ve dertten kurtulmaya yorulur.",
+      "match": ["saç kesmek", "saçımı kestim", "saçımı kestirdim", "saç kestirmek", "saçım kesildi", "kuaför"]
+    },
+    "en": {
+      "name": "Cutting hair",
+      "title": "Dreaming of cutting your hair",
+      "short": "Cutting your hair in a dream is read as leaving something behind, feeling lighter and wanting a fresh start.",
+      "meaning": [
+        "Dream books see a haircut as shedding a weight. Traditionally, having overgrown hair trimmed means debts shrinking and a worry lifting. Hair cut against your will is read as feeling that control over something was taken from you.",
+        "For many women, a haircut is the classic way to close a chapter. If you were cutting your hair in the dream, you may be getting ready to finish something and turn a page. If you liked the result, you can make that change with an easy mind."
+      ],
+      "variants": [
+        ["Cutting your own hair", "Snipping it yourself points to a brave decision and taking charge of your own life."],
+        ["Getting a haircut at a salon", "A salon cut suggests a change that will go smoothly with someone's help."],
+        ["A bad haircut", "A cut you don't like mirrors second thoughts after a decision. Like hair, that feeling grows out."],
+        ["Cutting someone else's hair", "Cutting another person's hair is read as guiding them or lightening their load."],
+        ["Having your hair cut by force", "Hair cut without your consent suggests someone is too involved in your choices. Kindly drawing a line would help."]
+      ],
+      "good": "Usually positive. It is read as lightness and relief from worries.",
+      "match": ["cutting hair", "cut my hair", "haircut", "hair cut", "cutting my hair", "hairdresser"]
+    }
+  },
+  {
+    "id": "hair-loss",
+    "cat": "body",
+    "related": ["hair", "bald", "teeth-falling-out", "cutting-hair"],
+    "tr": {
+      "name": "Saç dökülmesi",
+      "title": "Rüyada saç dökülmesi",
+      "short": "Rüyada saç dökülmesi, yorgunluğa ve bir şeyleri kaybetme kaygısına, eski tabirlerde ise borçtan ve dertten kurtulmaya yorumlanır.",
+      "meaning": [
+        "Saçının döküldüğünü görmek ürkütücü olabilir ama eski tabirlerde bu rüya çoğu zaman iyiye çıkar. Dökülen saçın, insanın üzerindeki dertleri ve borçları da götürdüğü söylenir. Saçın tutam tutam elinde kalması ise biriken bir yükün azalması diye okunur.",
+        "Yine de bu rüya genellikle yoğun ve yorucu dönemlerde görülür. Kendini tükenmiş hissediyorsan ya da bir şeyleri kaybetmekten korkuyorsan rüyan bunu yansıtıyor olabilir. Biraz uyku, düzenli bir öğün ve kısa bir yürüyüş bile o hissi hafifletir."
+      ],
+      "variants": [
+        ["Rüyada saçının tutam tutam dökülmesi", "Tutamlar hâlinde dökülen saç, birikmiş işlerin birer birer çözülmesine yorulur."],
+        ["Rüyada tararken saç dökülmesi", "Tarakta kalan saçlar, gündelik küçük dertlerden arınmaya yorulur."],
+        ["Rüyada saç dökülüp kel kalmak", "Saçların tamamen dökülmesi, büyük bir yükü bırakmaya ya da kendini korumasız hissetmeye yorulur. Destek istemekten çekinme."],
+        ["Rüyada dökülen saçın yeniden çıkması", "Saçın tekrar çıkması, kaybettiğin bir şeyin geri gelmesine ve toparlanmaya yorulur."]
+      ],
+      "good": "Kaygı verici görünse de eski tabirlerde iyiye, dertten kurtulmaya yorulur.",
+      "match": ["saç dökülmesi", "saçım döküldü", "saçlarım dökülüyordu", "saçım dökülüyor", "dökülen saç"]
+    },
+    "en": {
+      "name": "Hair loss",
+      "title": "Dreaming of your hair falling out",
+      "short": "Hair falling out in a dream is read as tiredness or fear of losing something, and in old dream books as worries and debts falling away.",
+      "meaning": [
+        "Watching your hair fall out can be alarming, but old dream books often read it kindly. Hair that falls is said to carry away worries and debts with it. Hair coming out in handfuls is read as a pile of burdens shrinking.",
+        "Still, this dream tends to show up in busy, draining periods. If you feel worn out or afraid of losing something, the dream may be reflecting that. A bit more sleep, a proper meal and a short walk can ease that feeling."
+      ],
+      "variants": [
+        ["Hair falling out in clumps", "Hair coming out in clumps is read as piled-up tasks getting solved one by one."],
+        ["Hair coming out when you brush it", "Hair left in the brush points to shedding small daily worries."],
+        ["Losing all your hair", "Going completely bald in the dream suggests dropping a heavy load, or feeling exposed. Don't hesitate to ask for support."],
+        ["Lost hair growing back", "Hair growing back is read as something lost returning and you finding your feet again."]
+      ],
+      "good": "It looks worrying, but old readings link it to being freed from troubles.",
+      "match": ["hair falling out", "hair loss", "losing hair", "hair fell out", "losing my hair"]
+    }
+  },
+  {
+    "id": "long-hair",
+    "cat": "body",
+    "related": ["hair", "combing-hair", "braiding-hair", "cutting-hair"],
+    "tr": {
+      "name": "Uzun saç",
+      "title": "Rüyada uzun saç görmek",
+      "short": "Rüyada uzun saç görmek uzun ömre, bereketli bir döneme ve kendine güvenin artmasına yorumlanır.",
+      "meaning": [
+        "Uzun saç, tabirlerde en sevindirici saç rüyalarından biridir. Eski yorumlarda kadınlar için uzun ve güzel saç, sağlık, itibar ve bereket getirir. Saçın rüyada uzaması ise bir işin büyüyüp gelişmesi, emeğinin karşılığını görmek diye okunur.",
+        "Kendine zaman ayırdığın, bir şeyi sabırla büyüttüğün bir dönemdesin belki. Bir projede, bir arkadaşlıkta ya da kendi gelişiminde. Bu rüya o sabrın meyve vereceğini söyler. Uzun saçın ağır geldiyse de üstlendiğin sorumlulukları biraz hafifletmeyi düşünebilirsin."
+      ],
+      "variants": [
+        ["Rüyada saçının uzaması", "Saçının gözünün önünde uzaması, bir işin hızla gelişeceğine ve emeğinin karşılığını alacağına yorulur."],
+        ["Rüyada yere kadar uzun saç görmek", "Yere değen saçlar, çok uzun bir ömre ve geniş bir aile bereketine yorulur."],
+        ["Rüyada uzun saçının karışması", "Uzun saçın düğüm düğüm olması, uzayan bir meselenin karmaşıklaşmasına yorulur. Sabırla çözülür."],
+        ["Rüyada başkasının uzun saçını görmek", "Birinin uzun saçına hayranlıkla bakmak, ondaki bir özelliği kendinde de görmek istemene yorulur."]
+      ],
+      "good": "Çok iyiye yorulur. Uzun ömür, sağlık ve bereket anlamına gelir.",
+      "match": ["uzun saç", "saçım uzamış", "saçlarım uzundu", "uzun saçlarım", "saçım uzadı"]
+    },
+    "en": {
+      "name": "Long hair",
+      "title": "Dreaming of long hair",
+      "short": "Long hair in a dream is read as long life, a fruitful stretch of time and growing confidence.",
+      "meaning": [
+        "Long hair is one of the happiest hair dreams in the old books. For women, long beautiful hair is traditionally read as health, respect and plenty. Hair growing longer in the dream is read as a project growing and your effort paying off.",
+        "You may be in a stretch where you're patiently growing something, whether a project, a friendship or yourself. This dream says that patience will bear fruit. If the long hair felt heavy, you might think about easing some of the responsibilities you've taken on."
+      ],
+      "variants": [
+        ["Your hair growing longer", "Hair growing right before your eyes is read as quick progress and your work being rewarded."],
+        ["Hair long enough to touch the floor", "Floor-length hair is read as very long life and a big, blessed family."],
+        ["Long hair getting tangled", "Long hair full of knots points to a drawn-out matter getting complicated. Patience untangles it."],
+        ["Admiring someone else's long hair", "Gazing at someone's long hair suggests you'd like one of their qualities for yourself."]
+      ],
+      "good": "A very good sign: long life, health and plenty.",
+      "match": ["long hair", "hair grew", "hair growing", "very long hair"]
+    }
+  },
+  {
+    "id": "grey-hair",
+    "cat": "body",
+    "related": ["getting-old", "wrinkles", "hair", "dyeing-hair"],
+    "tr": {
+      "name": "Beyaz saç",
+      "title": "Rüyada saçının beyazladığını görmek",
+      "short": "Rüyada saçının beyazlaması saygınlığa, olgunluğa ve uzun ömre, bazen de omzundaki sorumlulukların ağırlığına yorumlanır.",
+      "meaning": [
+        "Beyaz saç, eski tabirlerde bilgelik ve saygınlık işaretidir. Saçında ak tel gören kişinin sözüne güvenileceği, çevresinde danışılan biri olacağı söylenir. Genç birinin saçının ağarması ise beklenmedik bir olgunluğa ve uzun ömre yorulur.",
+        "Son zamanlarda yaşından büyük sorumluluklar taşıyorsan ya da sürekli birilerine akıl veren taraf sensen bu rüya o yükü gösterebilir. Saçının ağardığını görmek biraz da yorgunluğun dile gelmesidir. Arada bir başkasının seni dinlemesine izin vermek iyi gelir."
+      ],
+      "variants": [
+        ["Rüyada saçında tek bir beyaz tel görmek", "Tek bir beyaz tel, küçük ama değerli bir tecrübeye ya da güzel bir öğüde yorulur."],
+        ["Rüyada saçlarının bembeyaz olması", "Saçların tamamen beyazlaması, uzun ömre ve büyük bir saygınlığa yorulur."],
+        ["Rüyada beyaz saç koparmak", "Beyaz teli koparmak, bir endişeyi kafandan atmaya ya da gençliğine sıkı sıkı tutunmaya yorulur."],
+        ["Rüyada gri saç görmek", "Kırlaşan saçlar, olgun ve dengeli bir döneme girmeye yorulur."]
+      ],
+      "good": "İyiye yorulur. Saygınlık, bilgelik ve uzun ömür anlamına gelir.",
+      "match": ["beyaz saç", "ak saç", "saçım beyazlamış", "saçlarım ağarmış", "kır saç", "gri saç", "saçım ağardı"]
+    },
+    "en": {
+      "name": "Grey hair",
+      "title": "Dreaming of grey hair",
+      "short": "Your hair turning grey or white in a dream is read as respect, maturity and long life, and sometimes the weight of responsibility.",
+      "meaning": [
+        "In old dream books white hair is a sign of wisdom and respect. Spotting a silver strand means people will trust your word and come to you for advice. A young person going grey is read as unexpected maturity and long life.",
+        "If you've been carrying responsibilities beyond your years, or you're always the one giving advice, this dream may reflect that load. Seeing yourself go grey is partly tiredness speaking. Let someone listen to you for a change."
+      ],
+      "variants": [
+        ["A single grey hair", "One silver strand is read as a small but valuable lesson or a good piece of advice."],
+        ["Hair turning completely white", "Hair going fully white points to long life and deep respect."],
+        ["Pulling out a grey hair", "Plucking a grey hair is read as pushing a worry out of your head, or holding tight to your youth."],
+        ["Hair turning salt and pepper", "Hair going salt and pepper points to a mature, balanced chapter."]
+      ],
+      "good": "A good sign: respect, wisdom and long life.",
+      "match": ["grey hair", "gray hair", "white hair", "hair turned grey", "hair turned white", "silver hair"]
+    }
+  },
+  {
+    "id": "combing-hair",
+    "cat": "body",
+    "related": ["hair", "long-hair", "braiding-hair"],
+    "tr": {
+      "name": "Saç taramak",
+      "title": "Rüyada saç taramak",
+      "short": "Rüyada saç taramak, düşüncelerini toparlamaya, bir sorunu çözmeye ve kendine özen göstermeye yorumlanır.",
+      "meaning": [
+        "Saç taramak tabirlerde dağınık olanı düzene sokmak sayılır. Eski yorumlarda saçını rahatça tarayan kişinin işlerinin yoluna gireceği, dertlerinin çözüleceği söylenir. Tarağın takılması ise küçük bir engele yorulur ama sabırla aşılacağı düşünülür.",
+        "Son günlerde kafanda bir sürü düşünce birbirine karışmış olabilir. Bu rüya onları tek tek açmaya başladığını gösterir. Saç taramak aynı zamanda kendine şefkat göstermek demektir. Biraz kendine vakit ayırman, rüyanın sana fısıldadığı şey olabilir."
+      ],
+      "variants": [
+        ["Rüyada başkasının saçını taramak", "Birinin saçını taramak, ona destek olmaya ve aranızdaki bağın güçlenmesine yorulur. Annenin ya da çocuğunun saçını taramak özellikle sıcak bir işarettir."],
+        ["Rüyada saçının taranırken takılması", "Tarağın düğümlere takılması, çözmeye çalıştığın bir meseledeki pürüzlere yorulur. Acele etmeden ilerlemek iyi olur."],
+        ["Rüyada aynada saç taramak", "Aynada saçını taramak, kendine dikkatle bakmaya ve görünüşüne özen göstermeye yorulur."],
+        ["Rüyada saçını taratmak", "Başkasının senin saçını taraması, biri tarafından şefkatle desteklenmeye yorulur."]
+      ],
+      "good": "Genelde iyidir. İşlerin düzene girmesine ve kafanın netleşmesine yorulur.",
+      "match": ["saç taramak", "saçımı taradım", "saçımı tarıyordum", "tarak", "taramak"]
+    },
+    "en": {
+      "name": "Combing hair",
+      "title": "Dreaming of combing your hair",
+      "short": "Combing your hair in a dream is read as sorting out your thoughts, solving a problem and taking care of yourself.",
+      "meaning": [
+        "Dream books see combing as bringing order to a mess. Traditionally, someone who combs their hair easily will see their affairs straighten out and worries untangle. A comb that snags is read as a small obstacle, one you'll get past with patience.",
+        "Lately your thoughts may have been tangled up together. This dream shows you starting to separate them. Combing your hair is also a small act of tenderness toward yourself, and taking some time for you may be what the dream is hinting at."
+      ],
+      "variants": [
+        ["Combing someone else's hair", "Combing someone's hair is read as supporting them and growing closer. Doing it for your mother or child is especially warm."],
+        ["The comb catching on knots", "A comb catching on tangles points to snags in something you're trying to fix. Going slowly works best."],
+        ["Combing your hair in front of a mirror", "Brushing your hair at the mirror is read as looking at yourself carefully and caring for how you look."],
+        ["Someone combing your hair", "Having someone else comb your hair means being gently supported by them."]
+      ],
+      "good": "Usually positive. It points to things falling into place and a clearer head.",
+      "match": ["combing hair", "combed my hair", "brushing my hair", "comb", "hairbrush"]
+    }
+  },
+  {
+    "id": "dyeing-hair",
+    "cat": "body",
+    "related": ["hair", "cutting-hair", "grey-hair", "makeup"],
+    "tr": {
+      "name": "Saç boyamak",
+      "title": "Rüyada saç boyamak",
+      "short": "Rüyada saç boyamak, kendini yenileme isteğine, yeni bir görünüme ya da hayatında renk arayışına yorumlanır.",
+      "meaning": [
+        "Saç boyamak tabirlerde değişimin en görünür hâlidir. Eski yorumlarda saçını güzel bir renge boyayan kişinin yeni bir döneme sevinçle gireceği, çevresinde dikkat çekeceği söylenir. Rengin tutmaması ise bir değişimin planlandığı gibi gitmemesine yorulur.",
+        "Belki rutinden sıkıldın ve biraz heyecan arıyorsun. Bu rüya hayatına yeni bir renk katma isteğini gösterir. Boyanın rengi de önemli. Sıcak renkler neşeye ve cesarete, koyu renkler sakinleşme ve içe dönme ihtiyacına yorulur."
+      ],
+      "variants": [
+        ["Rüyada saçı sarıya boyamak", "Sarıya boyanan saç, neşeli ve dikkat çekici bir döneme yorulur. Sosyal hayatında hareketlenme olabilir."],
+        ["Rüyada saçı kızıla boyamak", "Kızıl saç, cesarete ve tutkulu bir başlangıca yorulur."],
+        ["Rüyada saçı siyaha boyamak", "Siyah boya, ciddiyete, kararlılığa ve kendini toparlamaya yorulur."],
+        ["Rüyada saç boyasının akması", "Akan boya, olduğundan farklı görünmeye çalışmanın yorgunluğuna yorulur. Doğallığın sana yakışır."],
+        ["Rüyada saçı pembe ya da mavi boyamak", "Pembe, mavi gibi renkler oyunbazlığa ve kendini özgürce ifade etme isteğine yorulur."]
+      ],
+      "good": "Genelde iyidir. Yenilenmeye ve hayata renk katmaya yorulur.",
+      "match": ["saç boyamak", "saçımı boyadım", "saç boyası", "saçımı boyattım", "boyalı saç", "röfle"]
+    },
+    "en": {
+      "name": "Dyeing hair",
+      "title": "Dreaming of dyeing your hair",
+      "short": "Dyeing your hair in a dream is read as a wish to refresh yourself, try a new look or bring more colour into your life.",
+      "meaning": [
+        "Dyeing your hair is the most visible kind of change in dream books. Traditionally, someone who colours their hair a lovely shade will step happily into a new chapter and draw attention. Dye that doesn't take is read as a change not going as planned.",
+        "Maybe you're bored of routine and looking for a spark. The dream shows a wish to add some colour to life. The shade matters too: warm colours are read as cheerfulness and courage, darker ones as a need to calm down and turn inward."
+      ],
+      "variants": [
+        ["Dyeing your hair blonde", "Going blonde is read as a bright, eye-catching stretch, maybe a livelier social life."],
+        ["Dyeing your hair red", "Red hair points to courage and a passionate new start."],
+        ["Dyeing your hair black", "Black dye is read as seriousness, determination and pulling yourself together."],
+        ["Hair dye running", "Dye dripping down suggests you're tired of trying to look like someone else. Your natural self suits you."],
+        ["Dyeing your hair pink or blue", "Bold colours like pink or blue are read as playfulness and wanting to express yourself freely."]
+      ],
+      "good": "Usually positive. It points to renewal and adding colour to life.",
+      "match": ["dyeing hair", "dyed my hair", "hair dye", "hair colour", "hair color", "highlights"]
+    }
+  },
+  {
+    "id": "braiding-hair",
+    "cat": "body",
+    "related": ["long-hair", "combing-hair", "hair"],
+    "tr": {
+      "name": "Saç örmek",
+      "title": "Rüyada saç örmek",
+      "short": "Rüyada saç örmek, dağınık işleri düzene sokmaya, güçlü bağlara ve sabırla bir şey kurmaya yorumlanır.",
+      "meaning": [
+        "Örgü, tabirlerde birbirine bağlanan ve güçlenen şeyleri anlatır. Eski yorumlarda saçını düzgünce ören kişinin işlerini toparlayacağı, ailesiyle ya da arkadaşlarıyla bağının kuvvetleneceği söylenir. Örgünün çözülmesi ise biraz gevşeyen bir düzene yorulur.",
+        "Belki hayatının farklı alanlarını bir arada tutmaya çalışıyorsun. İş, ev, arkadaşlar ve kendine ayırdığın zaman. Bu rüya hepsini dengeli biçimde birleştirebileceğini gösterir. Örgü gibi, sabırla ve sırayla gidince her şey yerine oturur."
+      ],
+      "variants": [
+        ["Rüyada başkasının saçını örmek", "Bir arkadaşının ya da kızının saçını örmek, aranızdaki güvene ve sevgiye yorulur."],
+        ["Rüyada saçının örülmesi", "Birinin senin saçını örmesi, yanında olan insanlardan destek görmeye yorulur."],
+        ["Rüyada uzun örgü görmek", "Uzun ve kalın bir örgü, bereketli ve sağlam bir döneme yorulur."],
+        ["Rüyada örgünün çözülmesi", "Çözülen örgü, rahatlamaya ya da biraz gevşeyen bir plana yorulur. Yeniden örmek her zaman mümkündür."]
+      ],
+      "good": "Çok iyiye yorulur. Düzen, güçlü bağlar ve sabrın karşılığı anlamına gelir.",
+      "match": ["saç örmek", "örgü saç", "saçımı ördüm", "saç örgüsü", "örgülü saç", "örgü"]
+    },
+    "en": {
+      "name": "Braiding hair",
+      "title": "Dreaming of braiding hair",
+      "short": "Braiding hair in a dream is read as bringing order to scattered things, strong bonds and building something with patience.",
+      "meaning": [
+        "A braid is about strands woven together and made stronger. Traditionally, someone who braids their hair neatly will get their affairs in order and grow closer to family and friends. A braid coming loose is read as a routine slackening a little.",
+        "You may be trying to hold different parts of your life together: work, home, friends and time for yourself. The dream suggests you can weave them in balance. Like a braid, going patiently, strand by strand, brings it all into place."
+      ],
+      "variants": [
+        ["Braiding someone else's hair", "Braiding a friend's or daughter's hair points to trust and affection between you."],
+        ["Someone braiding your hair", "Having your hair braided is read as being backed by the people around you."],
+        ["A long braid", "A long, thick braid points to a steady, fruitful stretch."],
+        ["A braid coming undone", "An unravelling braid is read as relaxing, or a plan loosening a bit. You can always braid it again."]
+      ],
+      "good": "A very good sign: order, strong bonds and patience rewarded.",
+      "match": ["braid", "braids", "braiding", "braided my hair", "plait", "plaits"]
+    }
+  },
+  {
+    "id": "short-hair",
+    "cat": "body",
+    "related": ["cutting-hair", "hair", "long-hair"],
+    "tr": {
+      "name": "Kısa saç",
+      "title": "Rüyada kısa saç görmek",
+      "short": "Rüyada kendini kısa saçlı görmek, hafiflemeye, pratik bir düzene ve cesur bir değişikliğe yorumlanır.",
+      "meaning": [
+        "Kısa saç tabirlerde yükünü azaltmış, hareket alanı açılmış birini anlatır. Eski yorumlarda saçını kısa gören kişinin işlerini sadeleştireceği, bazı dertlerden sıyrılacağı söylenir. Uzun saçtan kısaya geçmek ise net bir kararın işaretidir.",
+        "Son zamanlarda hayatını sadeleştirmeyi, gereksiz yüklerden kurtulmayı düşünüyor olabilirsin. Kısa saçın sana yakıştıysa bu değişikliğe hazırsın. Pişmanlık hissettiysen de acele etmeden düşünmen gereken bir konu var demektir."
+      ],
+      "variants": [
+        ["Rüyada saçının birden kısalması", "Saçının bir anda kısalması, beklenmedik ama hafifletici bir değişikliğe yorulur."],
+        ["Rüyada kısa saçı yakıştırmak", "Kısa saçla kendini güzel bulmak, özgüvene ve yeni bir tarza cesaretle geçmeye yorulur."],
+        ["Rüyada kısa saçtan pişman olmak", "Kısa saçına üzülmek, aceleyle verilmiş bir karara yorulur. Bazı şeylerin yeniden uzaması zaman alır, ama uzar."],
+        ["Rüyada kâküllü kısa saç görmek", "Kâkül kestirmek, yüzünü yeni bir açıdan göstermeye ve küçük bir yenilik denemeye yorulur."]
+      ],
+      "good": "Genelde iyidir. Hafiflemeye ve sadeleşmeye yorulur.",
+      "match": ["kısa saç", "saçım kısaydı", "kısacık saç", "kâkül", "kakül", "saçım kısalmış"]
+    },
+    "en": {
+      "name": "Short hair",
+      "title": "Dreaming of short hair",
+      "short": "Seeing yourself with short hair is read as feeling lighter, keeping things practical and making a brave change.",
+      "meaning": [
+        "Short hair in dream books describes someone who has shed some weight and gained room to move. Traditionally, seeing yourself with short hair means simplifying your life and slipping free of certain worries. Going from long to short is a sign of a clear decision.",
+        "You may be thinking of simplifying things and dropping what you don't need. If the short hair suited you, you're ready for that change. If you felt regret, there's something you should think through without rushing."
+      ],
+      "variants": [
+        ["Hair suddenly becoming short", "Hair shortening in an instant points to an unexpected but freeing change."],
+        ["Loving your short hair", "Feeling beautiful with short hair is read as confidence and bravely trying a new style."],
+        ["Regretting short hair", "Being upset about short hair suggests a hasty decision. Some things take time to grow back, but they do."],
+        ["Short hair with a fringe", "Getting bangs is read as showing your face in a new light and trying something small and new."]
+      ],
+      "good": "Usually positive: lightness and simplicity.",
+      "match": ["short hair", "bangs", "fringe", "pixie cut", "bob haircut"]
+    }
+  },
+  {
+    "id": "bald",
+    "cat": "body",
+    "related": ["hair-loss", "hair", "getting-old"],
+    "tr": {
+      "name": "Kel",
+      "title": "Rüyada kel olmak",
+      "short": "Rüyada kendini kel görmek, korunmasız hissetmeye ya da bir yükten tamamen kurtulmaya yorumlanır; çoğu zaman yorgunluğu anlatır.",
+      "meaning": [
+        "Kel olmak tabirlerde iki yönlü okunur. Eski yorumlarda saçsız kalan kişinin üzerindeki borçların ve dertlerin tamamen kalkacağı söylenir. Öte yandan saç bir koruma sayıldığı için, kel olmak bir süreliğine kendini açıkta hissetmeye de yorulur.",
+        "Herkesin seni görebildiği, saklanacak yerin olmadığı bir dönemden geçiyor olabilirsin. Yeni bir iş, sosyal medya ya da kalabalık bir ortam bu hissi verir. Rüya korkulacak bir şey söylemez. Olduğun gibi görünmenin de bir rahatlığı olduğunu hatırlatır."
+      ],
+      "variants": [
+        ["Rüyada kadın olarak kel olmak", "Bir kadının kendini kel görmesi, kendini savunmasız hissetmeye yorulur. Seni güçlü hissettiren insanlara yakın durmak iyi gelir."],
+        ["Rüyada başkasını kel görmek", "Tanıdık birini kel görmek, onun bir konuda zorlandığını sezdiğine yorulur."],
+        ["Rüyada kafanı kazıtmak", "Kendi isteğinle saçını kazıtmak, sıfırdan başlamaya ve köklü bir değişikliğe yorulur."],
+        ["Rüyada kel kafada saç çıkması", "Kel kafada yeniden saç çıkması, kaybedilen bir gücün geri gelmesine yorulur."]
+      ],
+      "good": "Kötü bir işaret sayılmaz. Dertten kurtulmaya ya da yeni bir başlangıca yorulur.",
+      "match": ["kel", "kel olmak", "kel kalmıştım", "saçsız", "kafamı kazıttım", "kazıtmak"]
+    },
+    "en": {
+      "name": "Going bald",
+      "title": "Dreaming of being bald",
+      "short": "Seeing yourself bald is read as feeling exposed, or as being completely free of a burden, and often simply as tiredness.",
+      "meaning": [
+        "Baldness is read two ways in dream books. Traditionally, someone left without hair will see their debts and worries lifted entirely. On the other hand, hair counts as protection, so going bald can mean feeling exposed for a while.",
+        "You might be in a phase where everyone can see you and there's nowhere to hide: a new job, social media, a crowded setting. The dream isn't telling you to be afraid. It hints that being seen as you are can be a relief too."
+      ],
+      "variants": [
+        ["Being a bald woman", "A woman seeing herself bald is read as feeling vulnerable. Staying close to people who make you feel strong helps."],
+        ["Seeing someone else bald", "Seeing someone you know bald suggests you sense they're struggling with something."],
+        ["Shaving your head", "Choosing to shave your head points to starting from scratch and a deep change."],
+        ["Hair growing on a bald head", "Hair coming back on a bald head is read as lost strength returning."]
+      ],
+      "good": "Not a bad sign. It points to relief or a fresh start.",
+      "match": ["bald", "going bald", "shaved head", "shaved my head", "no hair"]
+    }
+  },
+  {
+    "id": "beard",
+    "cat": "body",
+    "related": ["hair", "mustache", "grey-hair"],
+    "tr": {
+      "name": "Sakal",
+      "title": "Rüyada sakal görmek",
+      "short": "Rüyada sakal görmek saygınlığa, olgunluğa ve güvene, bir kadının kendinde sakal görmesi ise beklenmedik bir güce yorumlanır.",
+      "meaning": [
+        "Sakal tabirlerde ağırbaşlılık ve itibar sayılır. Eski yorumlarda düzgün ve bakımlı bir sakal, sözüne güvenilen, ailesinde danışılan biri olmaya yorulur. Uzun ve beyaz sakal görmek ise bilgelik ve güzel bir öğüt almak diye okunur.",
+        "Bir kadın için kendini sakallı görmek tuhaf ve komik gelebilir. Tabirlerde bu, normalde başkasından beklediğin bir rolü üstlenmek, sorumluluğu omuzlamak diye yorumlanır. Son zamanlarda evin ya da işin yükünü taşıyan sensen rüya bunu gösteriyor olabilir."
+      ],
+      "variants": [
+        ["Rüyada kendini sakallı görmek", "Bir kadının kendinde sakal görmesi, beklenmedik bir güç ve kararlılıkla bir işi sırtlanmaya yorulur."],
+        ["Rüyada sakal tıraşı olmak", "Sakal kesmek, ağır bir sorumluluğu bırakmaya ya da kendini yenilemeye yorulur."],
+        ["Rüyada uzun beyaz sakal görmek", "Uzun ak sakallı birini görmek, bilge bir öğüde ve iyi bir habere yorulur."],
+        ["Rüyada sakalın dökülmesi", "Sakalın dökülmesi, saygınlıkla ilgili küçük bir kaygıya yorulur. Çabuk geçer."]
+      ],
+      "good": "Genelde iyidir. Saygınlık ve güvenilirlik anlamına gelir.",
+      "match": ["sakal", "sakallı", "sakalı", "sakallar", "sakalım"]
+    },
+    "en": {
+      "name": "Beard",
+      "title": "Dreaming of a beard",
+      "short": "A beard in a dream is read as respect, maturity and trust; a woman seeing herself with a beard points to an unexpected strength.",
+      "meaning": [
+        "Dream books link a beard to dignity and good standing. A neat, well-kept beard is traditionally read as being someone whose word is trusted and whom the family consults. A long white beard is read as wisdom and good advice coming your way.",
+        "For a woman, seeing herself with a beard can feel strange or funny. Dream books read it as taking on a role you'd usually expect from someone else, and carrying the responsibility. If you've been the one holding up home or work lately, the dream may be showing that."
+      ],
+      "variants": [
+        ["Seeing yourself with a beard", "A woman with a beard in her dream points to unexpected strength and determination in taking something on."],
+        ["Shaving off a beard", "Shaving a beard is read as dropping a heavy duty or giving yourself a fresh look."],
+        ["A long white beard", "Meeting someone with a long white beard is read as wise advice and good news."],
+        ["A beard falling out", "A beard thinning out points to a small worry about your standing that passes quickly."]
+      ],
+      "good": "Usually positive: respect and being trusted.",
+      "match": ["beard", "bearded", "beards", "had a beard"]
+    }
+  },
+  {
+    "id": "mustache",
+    "cat": "body",
+    "related": ["beard", "face", "hair"],
+    "tr": {
+      "name": "Bıyık",
+      "title": "Rüyada bıyık görmek",
+      "short": "Rüyada bıyık görmek, gurura, kendini ortaya koymaya ve bazen de komik bir şekilde fazla ciddiye alınan bir konuya yorumlanır.",
+      "meaning": [
+        "Bıyık eski tabirlerde onur ve itibar sayılır. Düzgün bir bıyık, sözünün arkasında durmaya ve çevrende ciddiye alınmaya yorulur. Bıyığın uzayıp ağza girmesi ise fazla laf ve gereksiz tartışmalar olarak okunur.",
+        "Bir kadının rüyada kendinde bıyık görmesi çoğu zaman görünüşle ilgili küçük kaygıları yansıtır. Ama tabirlerde bu, inatla savunduğun bir fikre ya da sözünü geçirme isteğine de yorulur. Biraz esneklik, ilişkilerini yumuşatabilir."
+      ],
+      "variants": [
+        ["Rüyada kendinde bıyık görmek", "Kendi yüzünde bıyık görmek, inatçı bir döneme ya da görünüşünle ilgili ufak bir takıntıya yorulur."],
+        ["Rüyada bıyık kesmek", "Bıyık kesmek ya da almak, gereksiz bir gururu bırakmaya ve rahatlamaya yorulur."],
+        ["Rüyada kalın bıyık görmek", "Kalın bıyıklı birini görmek, güçlü ve korumacı birinin desteğine yorulur."],
+        ["Rüyada bıyığı beyaz görmek", "Ağarmış bıyık, yaşlı ve bilge birinden alınacak bir öğüde yorulur."]
+      ],
+      "good": "Nötr ile iyi arasıdır. İtibar ve sözünün dinlenmesiyle ilgilidir.",
+      "match": ["bıyık", "bıyıklı", "bıyığım", "bıyığı", "bıyıklar"]
+    },
+    "en": {
+      "name": "Mustache",
+      "title": "Dreaming of a mustache",
+      "short": "A mustache in a dream is read as pride, standing up for yourself, and sometimes taking a matter a bit too seriously.",
+      "meaning": [
+        "In old dream books a mustache stands for honour and standing. A tidy one is read as standing by your word and being taken seriously. A mustache growing so long it gets in your mouth is read as too much talk and needless arguments.",
+        "For a woman, seeing a mustache on her own face often just reflects small worries about appearance. But dream books also read it as clinging to an opinion or wanting to have the last word. A bit of flexibility could soften things with people around you."
+      ],
+      "variants": [
+        ["Seeing a mustache on yourself", "A mustache on your own face is read as a stubborn stretch, or a small fixation on how you look."],
+        ["Shaving or removing a mustache", "Getting rid of a mustache means letting go of pride and relaxing."],
+        ["A thick mustache", "Someone with a thick mustache is read as the support of a strong, protective person."],
+        ["A grey mustache", "A greying mustache points to advice from an older, wiser person."]
+      ],
+      "good": "Neutral to good, tied to standing and being heard.",
+      "match": ["mustache", "moustache", "mustaches"]
+    }
+  },
+  {
+    "id": "eyes",
+    "cat": "body",
+    "related": ["blindness", "eyebrows", "crying", "face"],
+    "tr": {
+      "name": "Göz",
+      "title": "Rüyada göz görmek",
+      "short": "Rüyada göz görmek, bir şeyi açıkça görmeye, sezgilerine ve sevdiklerinin değerine yorumlanır.",
+      "meaning": [
+        "Gözler tabirlerde insanın en kıymetli varlığı sayılır, bu yüzden çocuklarla ve sevdiklerle bağdaştırılır. Eski yorumlarda parlak ve sağlıklı gözler, işlerin açılmasına ve bir konuda gerçeği görmeye yorulur. Gözün ağrıması ya da kızarması ise yakınlardan biri için duyulan kaygıya işaret eder.",
+        "Son günlerde bir şeyi görmezden geldiğini ya da tam tersine yeni fark ettiğini hissediyor olabilirsin. Bu rüya sezgilerine güvenmeni söyler. Bir durumu tüm açılardan görmek, vereceğin kararı kolaylaştırır."
+      ],
+      "variants": [
+        ["Rüyada gözünün renginin değişmesi", "Göz renginin değişmesi, bir konuya bakış açının değişmesine yorulur. Yeni bir fikre açık olduğunu gösterir."],
+        ["Rüyada gözüne bir şey kaçması", "Gözüne bir şey kaçması, küçük bir rahatsızlığın kafanı meşgul etmesine yorulur. Kolayca giderilir."],
+        ["Rüyada gözünü açamamak", "Gözlerini açamamak, görmeye hazır olmadığın bir gerçeğe yorulur. Kendine zaman tanıyabilirsin."],
+        ["Rüyada üçüncü bir göz görmek", "Fazladan bir göz, güçlenen sezgilere ve detayları fark etme yeteneğine yorulur."],
+        ["Rüyada mavi göz görmek", "Mavi gözler huzura, sakinliğe ve dürüst bir ilişkiye yorulur."]
+      ],
+      "good": "Genelde iyidir. Netlik, sezgi ve sevdiklerin değeriyle ilgilidir.",
+      "match": ["göz", "gözüm", "gözlerim", "gözü", "gözleri", "gözler"]
+    },
+    "en": {
+      "name": "Eyes",
+      "title": "Dreaming of eyes",
+      "short": "Eyes in a dream are read as seeing something clearly, trusting your intuition and how precious your loved ones are.",
+      "meaning": [
+        "Dream books treat eyes as the most precious thing a person has, so they're linked to children and loved ones. Bright, healthy eyes are traditionally read as doors opening and seeing the truth of a matter. Sore or red eyes point to worry about someone close.",
+        "Lately you may feel you've been ignoring something, or you've just noticed it. This dream tells you to trust your gut. Looking at a situation from every angle will make your decision easier."
+      ],
+      "variants": [
+        ["Your eye colour changing", "A change in eye colour is read as your view of something shifting, a sign you're open to a new idea."],
+        ["Something in your eye", "Getting something in your eye points to a small annoyance on your mind, easily cleared."],
+        ["Not being able to open your eyes", "Eyes that won't open suggest a truth you're not ready to look at. You can give yourself time."],
+        ["A third eye", "An extra eye is read as sharper intuition and noticing details others miss."],
+        ["Blue eyes", "Blue eyes are read as peace, calm and an honest bond."]
+      ],
+      "good": "Usually positive. It's about clarity, intuition and valuing your loved ones.",
+      "match": ["eye", "eyes", "my eyes", "eyeball"]
+    }
+  },
+  {
+    "id": "blindness",
+    "cat": "body",
+    "related": ["eyes", "being-lost", "unable-to-speak"],
+    "tr": {
+      "name": "Kör olmak",
+      "title": "Rüyada kör olmak",
+      "short": "Rüyada kör olmak, bir konuda yolunu göremediğin hissine, eski tabirlerde ise sırrın saklanması ve iç sese kulak vermeye yorumlanır.",
+      "meaning": [
+        "Kör olmak ürkütücü bir rüya gibi görünür ama tabirlerde korkutucu bir anlamı yoktur. Eski yorumlarda görmeyen göz, dünyanın kalabalığından uzaklaşıp içe dönmeye, bir sırrı saklamaya ya da kötü sözleri duymazdan gelmeye yorulur. Görmenin geri gelmesi ise ferahlık sayılır.",
+        "Hayatında bir konuda nereye gittiğini tam göremiyor olabilirsin. Bir karar, bir ilişki ya da bir iş belirsiz görünür. Bu rüya biraz yavaşlamanı, el yordamıyla da olsa adım adım ilerlemeni söyler. Güvendiğin birine danışmak da yolunu aydınlatır."
+      ],
+      "variants": [
+        ["Rüyada bir gözün kör olması", "Tek gözün görmemesi, bir konuya yalnızca bir taraftan baktığına yorulur. Diğer tarafı dinlemek iyi gelir."],
+        ["Rüyada gözlerinin yeniden görmesi", "Görmenin geri gelmesi çok iyi bir işarettir. Kafa karışıklığının bitmesine ve aydınlanmaya yorulur."],
+        ["Rüyada kör birine yardım etmek", "Görmeyen birine yol göstermek, birine destek olacağına ve iyiliğinin karşılık bulacağına yorulur."],
+        ["Rüyada bulanık görmek", "Her şeyi bulanık görmek, yorgunluğa ve netleşmemiş planlara yorulur. Biraz dinlenince kafan da netleşir."]
+      ],
+      "good": "Korkutucu bir anlamı yoktur. Genelde içe dönme ve yavaşlama ihtiyacına yorulur.",
+      "match": ["kör", "kör olmak", "göremiyordum", "kör olmuştum", "gözlerim görmüyordu", "bulanık görmek"]
+    },
+    "en": {
+      "name": "Going blind",
+      "title": "Dreaming of going blind",
+      "short": "Going blind in a dream is read as not seeing your way forward on something, and in old books as keeping a secret or listening to your inner voice.",
+      "meaning": [
+        "Losing your sight looks frightening, but dream books don't give it a scary meaning. Traditionally, eyes that can't see stand for stepping back from the noise of the world, keeping a secret or ignoring unkind words. Sight coming back is read as relief.",
+        "You may not be able to see where something in your life is heading. A decision, a relationship or a job may look blurry. The dream asks you to slow down and go step by step, even if you're feeling your way. Asking someone you trust can light the path too."
+      ],
+      "variants": [
+        ["Going blind in one eye", "Losing sight in one eye suggests you're looking at something from only one side. Hearing the other side helps."],
+        ["Getting your sight back", "Sight returning is a lovely sign, read as confusion ending and things becoming clear."],
+        ["Helping a blind person", "Guiding someone who can't see points to supporting someone, and your kindness coming back to you."],
+        ["Blurry vision", "Everything blurry reflects tiredness and plans that aren't clear yet. Rest and your head clears too."]
+      ],
+      "good": "Nothing frightening here. It's usually about turning inward and slowing down.",
+      "match": ["blind", "went blind", "couldn't see", "blindness", "blurry vision"]
+    }
+  },
+  {
+    "id": "ears",
+    "cat": "body",
+    "related": ["deafness", "eyes", "earrings"],
+    "tr": {
+      "name": "Kulak",
+      "title": "Rüyada kulak görmek",
+      "short": "Rüyada kulak görmek, alacağın bir habere, duyduğun sözlere ve birilerini dinleme ihtiyacına yorumlanır.",
+      "meaning": [
+        "Kulak tabirlerde haberin kapısı sayılır. Eski yorumlarda temiz ve sağlıklı kulaklar güzel haberlere, kulağa fısıldanan sözler ise bir sırra ortak olmaya yorulur. Kulağın büyümesi, çevrende olanlara daha çok dikkat etmen gerektiği diye okunur.",
+        "Son zamanlarda biri sana bir şey anlatmaya çalışıyor ama sen tam duymuyor olabilirsin. Ya da tam tersine fazla sözün, dedikodunun ortasında kalmışsındır. Bu rüya neyi dinleyip neyi duymazdan geleceğini seçmenin zamanı geldiğini söyler."
+      ],
+      "variants": [
+        ["Rüyada kulağının ağrıması", "Kulak ağrısı, canını sıkan bir söze ya da hoşa gitmeyen bir habere yorulur. Çoğu zaman sandığın kadar büyük değildir."],
+        ["Rüyada kulak deldirmek", "Kulak deldirmek, yeni bir düzene ya da güzel bir habere hazırlanmaya yorulur."],
+        ["Rüyada kulağına fısıldanması", "Kulağına bir şey fısıldanması, bir sırrın sana emanet edileceğine yorulur."],
+        ["Rüyada kulağının kanaması", "Kulaktan kan gelmesi, duyduğun kırıcı bir sözün seni yorduğuna yorulur. O sözü büyütmemek iyi olur."]
+      ],
+      "good": "Genelde iyidir. Güzel haberlere yorulur.",
+      "match": ["kulak", "kulağım", "kulaklarım", "kulağı", "kulaklar"]
+    },
+    "en": {
+      "name": "Ears",
+      "title": "Dreaming of ears",
+      "short": "Ears in a dream are read as news on its way, words you've heard and a need to listen to someone.",
+      "meaning": [
+        "Dream books treat the ear as the door for news. Clean, healthy ears are traditionally read as good news, and words whispered into your ear as being let in on a secret. Ears growing bigger is read as a sign to pay more attention to what's happening around you.",
+        "Someone may be trying to tell you something lately and you're not quite hearing it. Or you're caught in the middle of too much talk and gossip. This dream says it's time to choose what to listen to and what to let pass."
+      ],
+      "variants": [
+        ["An earache", "An aching ear points to words or news that upset you. Usually it's smaller than it seems."],
+        ["Getting your ears pierced", "Piercing your ears is read as preparing for a new routine or good news."],
+        ["Someone whispering in your ear", "A whisper in your ear means a secret will be trusted to you."],
+        ["A bleeding ear", "Blood from the ear suggests hurtful words are weighing on you. It helps not to make them bigger than they are."]
+      ],
+      "good": "Usually positive, linked to good news.",
+      "match": ["ear", "ears", "my ear", "earache"]
+    }
+  },
+  {
+    "id": "deafness",
+    "cat": "body",
+    "related": ["ears", "unable-to-speak", "blindness"],
+    "tr": {
+      "name": "Sağır olmak",
+      "title": "Rüyada sağır olmak",
+      "short": "Rüyada sağır olmak, gürültüden ve kırıcı sözlerden uzaklaşma ihtiyacına ya da duyulmadığını hissetmeye yorumlanır.",
+      "meaning": [
+        "Duyamamak tabirlerde kötü sözlerden ve dedikodudan korunmak olarak okunur. Eski yorumlarda sağır olan kişinin çevresindeki kargaşadan etkilenmeyeceği, kendi işine bakacağı söylenir. Duymanın geri gelmesi ise beklenen bir haberin ulaşmasına yorulur.",
+        "Etrafında çok ses, çok fikir ve çok talep varsa bu rüya biraz sessizlik istediğini gösterebilir. Bazen de konuştuğun hâlde duyulmadığın hissini anlatır. İkisinde de kendine sakin bir alan açmak, ne istediğini netleştirmene yardım eder."
+      ],
+      "variants": [
+        ["Rüyada bir kulağının duymaması", "Tek kulağın duymaması, bir konuda yalnızca işine geleni dinlemeye yorulur."],
+        ["Rüyada aniden sağır olmak", "Birden duymaz olmak, seni yoran bir ortamdan uzaklaşma isteğine yorulur."],
+        ["Rüyada sesleri boğuk duymak", "Seslerin boğuk gelmesi, yorgunluğa ve dikkatinin dağıldığı bir döneme yorulur."],
+        ["Rüyada duymanın geri gelmesi", "Yeniden duymak, beklenen bir habere ve yanlış anlaşılmanın düzelmesine yorulur."]
+      ],
+      "good": "Kötü bir işaret sayılmaz. Sessizlik ve huzur ihtiyacına yorulur.",
+      "match": ["sağır", "duyamıyordum", "sağır olmak", "duymuyordum", "kulağım duymuyordu"]
+    },
+    "en": {
+      "name": "Going deaf",
+      "title": "Dreaming of going deaf",
+      "short": "Going deaf in a dream is read as needing a break from noise and unkind words, or feeling that nobody hears you.",
+      "meaning": [
+        "Not hearing is read in dream books as being shielded from harsh words and gossip. Traditionally, someone who goes deaf won't be shaken by the chaos around them and will mind their own business. Hearing coming back is read as awaited news arriving.",
+        "If there are too many voices, opinions and demands around you, this dream may show you want some quiet. Sometimes it's the opposite: you speak and feel unheard. Either way, carving out a calm space helps you figure out what you want."
+      ],
+      "variants": [
+        ["Not hearing in one ear", "One ear going deaf suggests only listening to what suits you on some matter."],
+        ["Suddenly going deaf", "Losing your hearing all at once points to wanting to get away from a draining setting."],
+        ["Muffled sounds", "Everything sounding muffled reflects tiredness and a scattered stretch."],
+        ["Hearing coming back", "Hearing again points to awaited news and a misunderstanding being cleared up."]
+      ],
+      "good": "Not a bad sign. It points to a need for quiet and peace.",
+      "match": ["deaf", "couldn't hear", "went deaf", "deafness", "muffled"]
+    }
+  },
+  {
+    "id": "nose",
+    "cat": "body",
+    "related": ["nosebleed", "face", "being-sick"],
+    "tr": {
+      "name": "Burun",
+      "title": "Rüyada burun görmek",
+      "short": "Rüyada burun görmek, sezgine, bir şeylerin kokusunu önceden almaya ve gururuna yorumlanır.",
+      "meaning": [
+        "Burun tabirlerde sezgi ve itibar sayılır. Eski yorumlarda düzgün ve güzel bir burun, şerefin ve gururun korunmasına, işlerin yolunda gitmesine yorulur. Burnun büyümesi bir konuda fazla gururlu davranmak, kısalması ise alçakgönüllü bir döneme girmek diye okunur.",
+        "Bir şeylerin kokusunu almış olabilirsin. İçinden bir ses bir konunun göründüğü gibi olmadığını söylüyorsa bu rüya o sezgiye dikkat çeker. Kendi burnunla uğraşıyorsan, görünüşünle ilgili küçük bir kaygıyı da yansıtabilir."
+      ],
+      "variants": [
+        ["Rüyada burnunun büyümesi", "Büyüyen burun, bir konuda fazla inat ettiğine yorulur. Bir adım geri atmak işleri yumuşatır."],
+        ["Rüyada burun estetiği yaptırmak", "Burnunu değiştirmek, kendinde bir şeyi düzeltme isteğine ve yeni bir görünüme yorulur."],
+        ["Rüyada burnunun tıkanması", "Tıkalı burun, bir durumu tam anlayamadığına ya da biraz bunaldığına yorulur. Hava değişikliği iyi gelir."],
+        ["Rüyada burun kırılması", "Kırılan burun, gururunun incinmesine yorulur. Yara gibi bu his de geçer."]
+      ],
+      "good": "Genelde iyidir. Sezgi ve itibarla ilgilidir.",
+      "match": ["burun", "burnum", "burnu", "burnumu", "burnumdan"]
+    },
+    "en": {
+      "name": "Nose",
+      "title": "Dreaming of a nose",
+      "short": "A nose in a dream is read as intuition, sensing things before they happen, and your pride.",
+      "meaning": [
+        "Dream books link the nose to intuition and standing. A neat, nice nose is traditionally read as your honour being kept and things going well. A growing nose is read as too much pride, a shrinking one as a humbler stretch.",
+        "You may have caught a whiff of something. If a voice inside says a situation isn't what it seems, this dream points to that gut feeling. If you were fussing over your own nose, it may also reflect a small worry about your looks."
+      ],
+      "variants": [
+        ["Your nose growing", "A growing nose suggests being stubborn about something. Taking a step back can soften things."],
+        ["Getting a nose job", "Changing your nose is read as wanting to fix something about yourself and trying a new look."],
+        ["A blocked nose", "A stuffy nose suggests you don't fully understand a situation, or you feel a bit smothered. A change of air helps."],
+        ["A broken nose", "A broken nose is read as hurt pride. Like the injury, the feeling heals."]
+      ],
+      "good": "Usually positive, tied to intuition and standing.",
+      "match": ["nose", "my nose", "nose job", "stuffy nose"]
+    }
+  },
+  {
+    "id": "nosebleed",
+    "cat": "body",
+    "related": ["nose", "blood", "bleeding-gums"],
+    "tr": {
+      "name": "Burun kanaması",
+      "title": "Rüyada burun kanaması",
+      "short": "Rüyada burnunun kanaması, içinde biriken gerginliğin boşalmasına, eski tabirlerde ise beklenmedik bir kazanca yorumlanır.",
+      "meaning": [
+        "Burun kanaması eski tabirlerde şaşırtıcı biçimde iyiye yorulur. Kanın az ve acısız akması, bir yerden gelecek paraya ya da işlerin açılmasına işaret sayılır. Kanın durması ise sıkıntılı bir dönemin bitmesi diye okunur.",
+        "Yine de bu rüya çoğu zaman stresin ve yorgunluğun dışa vurumudur. Son günlerde çok şeyi içinde tutmuş ve gerilmiş olabilirsin. Rüyada kanın akıp gitmesi, o gerginliğin bir şekilde boşalmak istediğini gösterir. Bir dertleşme seni hafifletebilir."
+      ],
+      "variants": [
+        ["Rüyada burundan çok kan gelmesi", "Bol kan, birikmiş duyguların bir anda dışarı çıkmasına yorulur. Bu çoğu zaman rahatlatır."],
+        ["Rüyada başkasının burnunun kanaması", "Yakın birinin burnunun kanaması, onun stresli bir dönemden geçtiğini sezmene yorulur."],
+        ["Rüyada burun kanamasını durdurmak", "Kanamayı durdurmak, bir sorunu kontrol altına almaya yorulur."],
+        ["Rüyada çocuğun burnunun kanaması", "Bir çocuğun burnunun kanaması, onunla ilgili küçük bir endişeye yorulur. Çoğu zaman yersizdir."]
+      ],
+      "good": "Eski tabirlerde iyiye yorulur. Stresi yansıtsa da rahatlamaya işaret eder.",
+      "match": ["burun kanaması", "burnum kanıyordu", "burnum kanadı", "burnumdan kan geldi", "burnu kanıyordu"]
+    },
+    "en": {
+      "name": "Nosebleed",
+      "title": "Dreaming of a nosebleed",
+      "short": "A nosebleed in a dream is read as built-up tension being released, and in old books as an unexpected gain.",
+      "meaning": [
+        "Surprisingly, old dream books read a nosebleed kindly. A small, painless bleed is linked to money coming from somewhere or things opening up. The bleeding stopping is read as a hard stretch ending.",
+        "Still, this dream is often stress and tiredness showing. You may have been holding a lot in and feeling tense. Blood flowing out in the dream suggests that tension wants to be let go. A good heart-to-heart could lighten you."
+      ],
+      "variants": [
+        ["A heavy nosebleed", "A lot of blood is read as stored-up feelings coming out at once, which often brings relief."],
+        ["Someone else's nosebleed", "A loved one's nosebleed suggests you sense they're going through a stressful time."],
+        ["Stopping a nosebleed", "Stopping the bleeding means getting a problem under control."],
+        ["A child's nosebleed", "A child with a nosebleed points to a small worry about them, usually without real cause."]
+      ],
+      "good": "Old readings call it a good sign. It may reflect stress, but it points to relief.",
+      "match": ["nosebleed", "nose bleeding", "bloody nose", "nose bled"]
+    }
+  },
+  {
+    "id": "neck",
+    "cat": "body",
+    "related": ["back", "shoulders", "face"],
+    "tr": {
+      "name": "Boyun",
+      "title": "Rüyada boyun görmek",
+      "short": "Rüyada boyun görmek, taşıdığın sorumluluklara, verdiğin sözlere ve esnekliğine yorumlanır.",
+      "meaning": [
+        "Boyun tabirlerde emanet ve sorumluluk yeri sayılır. Eski yorumlarda güçlü ve düzgün bir boyun, üzerine aldığın işleri başarıyla taşıyacağına, uzun ve zarif bir boyun ise itibara yorulur. Boyuna takılan bir kolye ya da süs, bir güzelliğin ya da bir görevin sana emanet edilmesi diye okunur.",
+        "Boynunun tutulduğunu ya da ağrıdığını gördüysen fazla yük taşıyor olabilirsin. Başını bir yöne çeviremeyecek kadar bir konuya kilitlenmek de bu rüyayı getirir. Biraz esneklik ve küçük bir mola, rüyadaki o tutukluğu çözebilir."
+      ],
+      "variants": [
+        ["Rüyada boynunun tutulması", "Boyun tutulması, bir konuda başka seçenekleri görmekte zorlandığına yorulur."],
+        ["Rüyada uzun boyun görmek", "Uzun ve zarif bir boyun, güzelliğe ve saygınlığa yorulur."],
+        ["Rüyada boynunda yara görmek", "Boyundaki yara, yerine getirmekte zorlandığın bir söze yorulur. Konuşarak hafifletilebilir."],
+        ["Rüyada boynuna sarılmak", "Birinin boynuna sarılmak, ona güvenmeye ve aranızdaki bağın güçlenmesine yorulur."]
+      ],
+      "good": "Genelde iyidir. Sorumluluk ve güvenle ilgilidir.",
+      "match": ["boyun", "boynum", "boynu", "boynuma", "boynumu"]
+    },
+    "en": {
+      "name": "Neck",
+      "title": "Dreaming of a neck",
+      "short": "A neck in a dream is read as the responsibilities you carry, promises you've made and how flexible you are.",
+      "meaning": [
+        "Dream books see the neck as the place where duties rest. A strong, straight neck is traditionally read as carrying your commitments well, a long graceful neck as standing and grace. Something hung around the neck, like a necklace, is read as a gift or a duty entrusted to you.",
+        "If your neck was stiff or sore in the dream, you may be carrying too much. Being so locked onto one thing that you can't turn your head also brings this dream. A bit of flexibility and a short break may loosen that stiffness."
+      ],
+      "variants": [
+        ["A stiff neck", "A stiff neck suggests you're struggling to see other options."],
+        ["A long neck", "A long, graceful neck points to beauty and respect."],
+        ["A wound on your neck", "A wound on the neck points to a promise that's hard to keep. Talking about it can ease it."],
+        ["Hugging someone around the neck", "Throwing your arms around someone's neck means trusting them and growing closer."]
+      ],
+      "good": "Usually positive, about responsibility and trust.",
+      "match": ["neck", "my neck", "stiff neck"]
+    }
+  },
+  {
+    "id": "head",
+    "cat": "body",
+    "related": ["headache", "hair", "bald"],
+    "tr": {
+      "name": "Baş",
+      "title": "Rüyada kafa görmek",
+      "short": "Rüyada kafa ya da baş görmek, aklına, kararlarına ve hayatının yönünü kendin belirleme isteğine yorumlanır.",
+      "meaning": [
+        "Baş tabirlerde insanın aklı ve hayatının yönetimi sayılır. Eski yorumlarda büyük ve sağlam bir baş, sözü geçen, iyi kararlar veren biri olmaya yorulur. Başın yıkanması ya da taranması ise kafayı kurcalayan düşüncelerden arınmak diye okunur.",
+        "Son zamanlarda çok düşünüyor, kafanda planlar kuruyor olabilirsin. Rüyada başına bir şey olması, o yoğunluğu gösterir. Başını dik tutuyorsan kendine güvenin yerinde. Eğik duruyorsan biraz yorgunsun ve desteğe ihtiyacın olabilir."
+      ],
+      "variants": [
+        ["Rüyada başının büyümesi", "Büyüyen baş, sorumluluğunun ve sözünün ağırlığının artmasına yorulur."],
+        ["Rüyada başını yaralamak", "Başını çarpmak ya da yaralamak, aceleyle alınmış bir karara yorulur. Bir sonraki adımı daha sakin atmak iyi olur."],
+        ["Rüyada iki başlı olmak", "İki başlı olmak, iki seçenek arasında kaldığına yorulur. Birini seçince rahatlayacaksın."],
+        ["Rüyada başını okşamak", "Birinin başını okşaması ya da senin bir çocuğun başını okşaman, şefkate ve korunmaya yorulur."]
+      ],
+      "good": "Genelde iyidir. Akıl, kararlılık ve itibarla ilgilidir.",
+      "match": ["kafa", "kafam", "başım", "başımı", "kafamı", "kafasına"]
+    },
+    "en": {
+      "name": "Head",
+      "title": "Dreaming about your head",
+      "short": "A head in a dream is read as your mind, your decisions and whether you feel in charge of where your life is going.",
+      "meaning": [
+        "Dream books see the head as your mind and how you run your life. A large, sound head is traditionally read as being heard and making good decisions. Washing or combing your head is read as clearing out nagging thoughts.",
+        "You may be thinking a lot lately and making plans in your head. Something happening to your head in the dream reflects that busyness. If you held your head high, your confidence is in good shape. If it hung low, you may be tired and need some support."
+      ],
+      "variants": [
+        ["Your head growing bigger", "A growing head is read as your responsibility and influence increasing."],
+        ["Hurting your head", "Bumping or injuring your head points to a rushed decision. Taking the next step calmly is wise."],
+        ["Having two heads", "Two heads suggest being stuck between two choices. Picking one will bring relief."],
+        ["Someone stroking your head", "Having your head stroked, or stroking a child's head, points to tenderness and protection."]
+      ],
+      "good": "Usually positive, linked to clear thinking and standing.",
+      "match": ["head", "my head", "two heads"]
+    }
+  }
+]

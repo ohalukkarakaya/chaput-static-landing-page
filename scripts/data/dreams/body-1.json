@@ -1,0 +1,751 @@
+[
+  {
+    "id": "teeth-falling-out",
+    "cat": "body",
+    "related": ["broken-tooth", "loose-tooth", "rotten-tooth", "tooth-extraction"],
+    "tr": {
+      "name": "Diş dökülmesi",
+      "title": "Rüyada dişlerin dökülmesi",
+      "short": "Rüyada dişlerin dökülmesi çoğu zaman bir dönemin kapanıp yenisinin başladığına, bazen de kontrolü elinde tutma isteğine yorumlanır.",
+      "meaning": [
+        "Diş dökülmesi en çok görülen ve en çok aranan rüyalardan biri. Eski tabirlerde ağrısız, kansız dökülen dişler uzun ömre ve borçtan kurtulmaya yorulur. Dökülen dişin yerine yenisinin çıkacağı düşünülerek bir şeyin bitip yerine daha sağlamının gelmesi diye de okunur.",
+        "Uyandığında içinde bir tedirginlik kaldıysa, son zamanlarda görünüşünle, bir sözünle ya da elinden kayıp gidiyormuş gibi hissettiğin bir konuyla meşgul olabilirsin. Bu rüya çoğu zaman hayatında bir şeyi yeniden düzenleme isteğini anlatır. Küçük bir adımla toparlanmaya başlamak bile o hissi hafifletir."
+      ],
+      "variants": [
+        ["Rüyada dişlerin elinle dökülmesi", "Dişin avucuna düşüyorsa eskiler bunu kayıp değil kazanç sayar. Elindeki bir fırsatı ya da biriktirdiğin bir şeyi değerlendirme zamanı diye yorumlanır."],
+        ["Rüyada tüm dişlerin dökülmesi", "Bütün dişlerin birden dökülmesi büyük bir yenilenmeye işaret eder. Hayatının birkaç alanında aynı anda değişiklik yapmak istediğini gösterebilir."],
+        ["Rüyada kansız diş dökülmesi", "Kan ve acı yoksa tabir neredeyse hep iyidir. Bir yükün sessizce üzerinden kalkması, bir borcun kapanması olarak okunur."],
+        ["Rüyada dişlerin dökülüp yerine yenisinin çıkması", "Yeni diş, yeni bir başlangıç demek. Bir kapının kapanıp hemen ardından daha iyisinin açılmasına yorulur."],
+        ["Rüyada dişlerin un ufak olup dökülmesi", "Dişlerin toz gibi dağılması yorgunluğu ve biraz dinlenme ihtiyacını anlatır. Kendine biraz yavaşlama izni vermen gerektiğini söyleyebilir."]
+      ],
+      "good": "Çoğunlukla iyiye yorulur. Acısız diş dökülmesi uzun ömür ve yenilenme sayılır, tedirginlik bıraktıysa da üzerinde düşündüğün bir konuyu gösterir.",
+      "match": ["diş dökülmesi", "dişim döküldü", "dişlerim döküldü", "dişlerim dökülüyordu", "dişim düştü", "dişler döküldü", "dökülen diş"]
+    },
+    "en": {
+      "name": "Teeth falling out",
+      "title": "Dreams about teeth falling out",
+      "short": "Teeth falling out in a dream usually marks the end of one chapter and the start of another, and sometimes a wish to feel more in control.",
+      "meaning": [
+        "This is one of the most common dreams people have, and one of the most searched. Old dream books read teeth that fall out without pain or blood as a sign of long life or of a debt finally being cleared. Since a lost tooth makes room for a new one, it is also read as something old ending so a stronger thing can grow.",
+        "If you woke up uneasy, you may have been thinking about how you come across, something you said, or a situation that feels like it is slipping out of your hands. Most of the time this dream is about wanting to rearrange part of your life. Even one small practical step tends to quiet that feeling."
+      ],
+      "variants": [
+        ["Teeth falling into your hand", "A tooth landing in your palm is read as a gain rather than a loss. It suggests a chance or some savings you can now put to good use."],
+        ["All your teeth falling out", "Losing every tooth at once points to a big refresh. You may want to change several parts of your life at the same time."],
+        ["Teeth falling out without blood", "No blood and no pain is almost always a good reading. Something heavy lifts quietly, or a debt is settled."],
+        ["New teeth growing in their place", "A new tooth is a new start. It is read as one door closing and a better one opening right after."],
+        ["Teeth crumbling to dust", "Teeth breaking into powder tend to reflect tiredness. It may be a hint to slow down and rest for a while."]
+      ],
+      "good": "Mostly a good sign. Painless tooth loss is linked to long life and renewal, and if it left you anxious it simply shows what's on your mind.",
+      "match": ["teeth falling out", "tooth fell out", "teeth fell out", "losing teeth", "lost my teeth", "tooth falling out"]
+    }
+  },
+  {
+    "id": "broken-tooth",
+    "cat": "body",
+    "related": ["teeth-falling-out", "front-teeth", "toothache", "rotten-tooth"],
+    "tr": {
+      "name": "Diş kırılması",
+      "title": "Rüyada dişin kırılması",
+      "short": "Rüyada dişin kırılması küçük bir aksiliğin ardından toparlanmaya, ertelenen bir konunun artık ele alınmasına yorumlanır.",
+      "meaning": [
+        "Kırılan diş, dökülen dişten biraz farklı okunur. Eski tabirlerde bir planın beklenmedik şekilde aksaması ama sonunda yoluna girmesi diye yorumlanır. Dişin bir parçası yerinde kaldığı için kaybın tam olmadığı, telafisinin mümkün olduğu düşünülür.",
+        "Son günlerde dişini sıkarak katlandığın bir durum varsa bu rüya onun yükünü hissettiğini gösterebilir. Bir şeyi fazla zorladığını, biraz daha yumuşak bir yol denemen gerektiğini söyleyebilir. Kırılan dişi rüyada fark etmen, sorunu görüp çözmeye hazır olduğun şeklinde de okunur."
+      ],
+      "variants": [
+        ["Rüyada ön dişin kırılması", "Ön diş görünen bir yer olduğu için bu rüya insanların seni nasıl gördüğüyle ilgili bir kaygıya yorulur. Çoğu zaman kendine fazla yüklendiğini gösterir."],
+        ["Rüyada dişin yarısının kırılması", "Yarım kalan diş, yarım kalmış bir işi anlatır. Onu tamamladığında rahatlayacağın söylenir."],
+        ["Rüyada sert bir şey yerken dişin kırılması", "Bir lokmayla kırılan diş, fazla büyük bir işe aynı anda girişmeye yorulur. İşi parçalara bölmek iyi gelebilir."],
+        ["Rüyada kırık dişi tükürmek", "Kırık parçayı ağzından atmak bir sıkıntıdan kurtulmak olarak okunur. Rahatsız eden bir konuyu dile getirmenin iyi geleceği söylenir."]
+      ],
+      "good": "Hafif bir uyarı gibi görünse de genelde iyi biter. Aksayan bir işin düzelmesine ve toparlanmaya yorulur.",
+      "match": ["diş kırılması", "dişim kırıldı", "kırık diş", "dişim kırılmış", "kırılan diş", "dişim kırılıyordu"]
+    },
+    "en": {
+      "name": "Broken tooth",
+      "title": "Dreaming of a broken tooth",
+      "short": "A broken tooth in a dream is usually read as a small setback followed by recovery, or a sign it's time to deal with something you've put off.",
+      "meaning": [
+        "A broken tooth is read a little differently from one that falls out. Traditional readings link it to a plan going sideways for a while and then working out. Because part of the tooth stays in place, the loss is seen as partial and fixable.",
+        "If you've been gritting your teeth through something lately, the dream may show how much strain you're carrying. It can mean you're forcing a situation and a gentler approach might work better. Noticing the broken tooth in the dream is also read as being ready to see the problem and handle it."
+      ],
+      "variants": [
+        ["A broken front tooth", "Front teeth are on show, so this is tied to worry about how others see you. Often it just means you're being too hard on yourself."],
+        ["Half a tooth breaking off", "A half-broken tooth reflects a half-finished task. Finishing it is said to bring real relief."],
+        ["Breaking a tooth on hard food", "Cracking a tooth on a bite suggests taking on too much at once. Splitting the work into smaller pieces may help."],
+        ["Spitting out a broken tooth", "Getting rid of the broken piece is read as letting go of a worry. Saying out loud what bothers you may feel good."]
+      ],
+      "good": "It looks like a warning but usually ends well. It points to a stalled matter getting fixed.",
+      "match": ["broken tooth", "tooth broke", "chipped tooth", "cracked tooth", "broke my tooth", "broken teeth"]
+    }
+  },
+  {
+    "id": "front-teeth",
+    "cat": "body",
+    "related": ["broken-tooth", "teeth-falling-out", "smile", "mouth"],
+    "tr": {
+      "name": "Ön diş",
+      "title": "Rüyada ön dişin düşmesi",
+      "short": "Rüyada ön dişin düşmesi görünüşün, sözlerin ve insanların gözündeki yerin hakkında düşündüğüne yorumlanır; çoğu zaman geçici bir mahcubiyet hissidir.",
+      "meaning": [
+        "Ön dişler gülümsediğinde ilk görünen yer olduğu için tabirlerde yakın aile ve görünür olan işlerle bağdaştırılır. Eski yorumlarda acısız düşen ön diş, ailede birinin yeni bir döneme geçmesine ya da beklenen bir haberin gelmesine yorulur.",
+        "Yakında bir sunum, bir buluşma ya da kalabalık bir ortam seni bekliyorsa bu rüya o heyecanı yansıtıyor olabilir. Gülümsemekten çekindiğin, kendini fazla eleştirdiğin günlerde sık görülür. Aynada kendine biraz daha şefkatle bakmak bu rüyanın en güzel cevabıdır."
+      ],
+      "variants": [
+        ["Rüyada üst ön dişin düşmesi", "Üst dişler tabirlerde evin büyükleriyle ilişkilendirilir. Onlarla ilgili güzel bir gelişme ya da bir yük paylaşımı olarak okunur."],
+        ["Rüyada alt ön dişin düşmesi", "Alt dişler kardeşlere ve yaşıtlara bağlanır. Yakın bir arkadaşınla ilişkinde bir şeyin yenilenmesine yorulur."],
+        ["Rüyada ön dişin sallanması", "Sallanan ön diş, vermekte zorlandığın bir kararı anlatır. Biraz daha bilgi toplayınca netleşeceği söylenir."],
+        ["Rüyada ön dişler arasında boşluk görmek", "Dişler arasında açılan boşluk, hayatında yer açılmasına yorulur. Yeni bir şeye ya da birine yer açtığın şeklinde okunur."]
+      ],
+      "good": "Genelde iyi sayılır. Ufak bir mahcubiyet hissi taşısa da yeni bir döneme geçişe yorulur.",
+      "match": ["ön diş", "ön dişim", "ön dişlerim", "ön dişim düştü", "ön dişim kırıldı"]
+    },
+    "en": {
+      "name": "Front teeth",
+      "title": "Dreaming about your front teeth falling out",
+      "short": "Losing a front tooth in a dream usually reflects thoughts about how you look, what you say and how others see you, often a passing self-conscious moment.",
+      "meaning": [
+        "Front teeth are the first thing people see when you smile, so dream books link them to close family and to the parts of life that are on display. A front tooth falling out without pain is traditionally read as a relative entering a new stage of life, or long-awaited news arriving.",
+        "If a presentation, a big meeting or a crowded event is coming up, this dream may be the nerves talking. It shows up a lot when you're holding back your smile or criticising yourself more than usual. Looking at yourself a bit more kindly is the best answer to it."
+      ],
+      "variants": [
+        ["An upper front tooth falling out", "Upper teeth are linked to older family members. It is read as good news about them or a shared load getting lighter."],
+        ["A lower front tooth falling out", "Lower teeth are tied to siblings and friends your age. Something in one of those bonds may be getting a fresh start."],
+        ["A loose front tooth", "A wobbly front tooth mirrors a decision you can't quite make. More information will likely settle it."],
+        ["A gap between your front teeth", "A new gap is read as space opening up in your life, room for something or someone new."]
+      ],
+      "good": "Usually a good sign. It may carry a small self-conscious feeling, but it points to a new stage.",
+      "match": ["front tooth", "front teeth", "front tooth fell out", "lost my front tooth"]
+    }
+  },
+  {
+    "id": "rotten-tooth",
+    "cat": "body",
+    "related": ["toothache", "tooth-extraction", "teeth-falling-out", "broken-tooth"],
+    "tr": {
+      "name": "Çürük diş",
+      "title": "Rüyada çürük diş görmek",
+      "short": "Rüyada çürük diş görmek, seni uzun süredir rahatsız eden bir konunun fark edildiğine ve ondan kurtulma zamanının geldiğine yorumlanır.",
+      "meaning": [
+        "Çürük diş tabirlerde, içten içe bozulmuş ve artık işe yaramayan bir durumu anlatır. İlk bakışta tatsız görünse de yorum iyiye çıkar, çünkü çürüğü görmek onu temizlemenin ilk adımı sayılır. Çürük dişin düşmesi ya da çekilmesi, bir dertten kurtulmaya yorulur.",
+        "Hayatında üstünü örttüğün, ama aklının bir köşesinde duran bir mesele olabilir. Bir alışkanlık, sana iyi gelmeyen bir düzen ya da konuşulmamış bir kırgınlık gibi. Bu rüya onu artık görmezden gelmek istemediğini gösterebilir. Küçük bir adım bile ferahlık getirir."
+      ],
+      "variants": [
+        ["Rüyada çürük dişin düşmesi", "Çürük dişin kendiliğinden düşmesi çok iyi sayılır. Seni yoran bir durumun kendi kendine çözülmesine yorulur."],
+        ["Rüyada siyah çürük diş görmek", "Kararmış diş, uzun süre ertelenmiş bir konuyu anlatır. Onu konuşmanın sandığından kolay olacağı söylenir."],
+        ["Rüyada başkasının dişini çürük görmek", "Birinin ağzında çürük diş görmek, ona dair içinde bir şüphe ya da endişe taşıdığına yorulur. Açık bir konuşma işleri netleştirebilir."],
+        ["Rüyada çürük dişi tedavi ettirmek", "Dişçide çürüğü temizletmek, bir sorunu kalıcı olarak çözmeye karar vermek demektir. Düzene girme isteğine yorulur."]
+      ],
+      "good": "Görüntüsü hoş olmasa da iyiye yorulur. Sorunu görmek ve ondan kurtulmak anlamına gelir.",
+      "match": ["çürük diş", "dişim çürümüş", "çürümüş diş", "dişlerim çürük", "çürük dişler"]
+    },
+    "en": {
+      "name": "Rotten tooth",
+      "title": "Dreaming of a rotten tooth",
+      "short": "A rotten tooth in a dream is read as finally noticing something that has bothered you for a while, and getting ready to be rid of it.",
+      "meaning": [
+        "In dream books a decayed tooth stands for a situation that has gone bad on the inside and no longer serves you. It sounds unpleasant, but the reading turns out kind, because seeing the decay is the first step to clearing it. A rotten tooth that falls out or gets pulled is read as relief from a worry.",
+        "There may be something you've been covering up that still sits at the back of your mind. A habit, a routine that drains you, or a hurt nobody has talked about. The dream can mean you don't want to ignore it anymore, and even a small step will feel like fresh air."
+      ],
+      "variants": [
+        ["A rotten tooth falling out", "A decayed tooth dropping out on its own is a very good sign. Something that wore you down may sort itself out."],
+        ["A black rotten tooth", "A blackened tooth points to a matter left too long. Talking about it may be easier than you expect."],
+        ["Seeing someone else's rotten tooth", "Noticing decay in another person's mouth suggests a doubt or worry about them. An honest chat may clear things up."],
+        ["Getting a rotten tooth treated", "Having the decay cleaned at the dentist means deciding to fix a problem for good. It reflects a wish to get your life in order."]
+      ],
+      "good": "Not pretty, but read positively. It means spotting the problem and getting free of it.",
+      "match": ["rotten tooth", "rotten teeth", "decayed tooth", "cavity", "cavities", "tooth decay"]
+    }
+  },
+  {
+    "id": "tooth-extraction",
+    "cat": "body",
+    "related": ["rotten-tooth", "toothache", "teeth-falling-out", "loose-tooth"],
+    "tr": {
+      "name": "Diş çekmek",
+      "title": "Rüyada diş çekmek",
+      "short": "Rüyada diş çekmek ya da dişinin çekilmesi, seni yoran bir şeyi bilinçli olarak hayatından çıkarmaya ve rahatlamaya yorumlanır.",
+      "meaning": [
+        "Dökülen dişten farklı olarak çekilen diş, senin kararınla giden bir şeyi anlatır. Eski tabirlerde ağrıyan ya da çürük bir dişin çekilmesi dertten kurtulmaya, borcun ödenmesine ve ferahlamaya yorulur. Sağlam bir dişin çekilmesi ise biraz aceleyle verilmiş bir karar olarak okunur.",
+        "Son zamanlarda bir şeyi bırakmayı, bir düzeni değiştirmeyi ya da bir konuyu kapatmayı düşünüyorsan rüyan bu isteği gösteriyor olabilir. Kısa süreli bir acı ardından gelen rahatlık bu rüyanın özü. Bazı vedalar sonradan insanın içini hafifletir."
+      ],
+      "variants": [
+        ["Rüyada dişçide diş çektirmek", "Dişçide diş çektirmek, bir sorunu çözmek için yardım almaya yorulur. Bir uzmana ya da güvendiğin birine danışmanın iyi geleceği söylenir."],
+        ["Rüyada kendi dişini çekmek", "Dişini kendi elinle çekmek, cesur bir adım atmak demektir. İçini kemiren bir şeye kendi başına son vermeye yorulur."],
+        ["Rüyada acısız diş çekmek", "Acı hissetmeden çekilen diş, beklediğinden kolay geçecek bir değişikliği anlatır."],
+        ["Rüyada sağlam dişin çekilmesi", "Sağlam dişin gitmesi, bir şeyi gereğinden erken bırakmaktan duyulan kaygıya yorulur. Kararlarını acele etmeden tartmak iyi olur."],
+        ["Rüyada yirmi yaş dişi çekmek", "Yirmi yaş dişi tabirlerde olgunlaşmayla bağdaştırılır. Onu çektirmek, artık sana dar gelen bir alışkanlığı bırakmak olarak okunur."]
+      ],
+      "good": "Genelde iyidir. Kısa bir zorluğun ardından rahatlamaya ve bir yükten kurtulmaya yorulur.",
+      "match": ["diş çekmek", "diş çektirmek", "dişimi çektim", "dişimi çektirdim", "dişim çekildi", "diş çekimi", "yirmi yaş dişi"]
+    },
+    "en": {
+      "name": "Tooth extraction",
+      "title": "Dreaming of getting a tooth pulled",
+      "short": "Pulling a tooth in a dream is read as choosing to remove something that wears you down, and the relief that follows.",
+      "meaning": [
+        "Unlike a tooth that falls out by itself, a pulled tooth is something that leaves because you decided so. Old readings link pulling an aching or decayed tooth to the end of a worry, a paid-off debt and a sense of ease. Pulling a healthy tooth is read as a decision made a little too fast.",
+        "If you've been thinking about quitting something, changing a routine or closing a chapter, the dream may be showing that wish. A short sting followed by relief is the heart of it. Some goodbyes leave you lighter afterwards."
+      ],
+      "variants": [
+        ["Having a tooth pulled at the dentist", "Letting a dentist pull it means getting help to solve a problem. Talking to someone who knows the subject may be a good idea."],
+        ["Pulling out your own tooth", "Yanking it out yourself is a brave move. It is read as ending something that nags at you, on your own terms."],
+        ["A painless extraction", "A tooth that comes out without pain suggests a change that will go more smoothly than you think."],
+        ["A healthy tooth being pulled", "Losing a sound tooth reflects worry about letting go too early. It's a nudge to weigh decisions without rushing."],
+        ["Getting a wisdom tooth out", "Wisdom teeth are tied to growing up. Having one removed is read as dropping a habit you've outgrown."]
+      ],
+      "good": "Usually positive. It points to relief after a short, uncomfortable step.",
+      "match": ["tooth pulled", "pulling a tooth", "pulled my tooth", "tooth extraction", "wisdom tooth", "extracted tooth"]
+    }
+  },
+  {
+    "id": "toothache",
+    "cat": "body",
+    "related": ["rotten-tooth", "tooth-extraction", "broken-tooth", "being-sick"],
+    "tr": {
+      "name": "Diş ağrısı",
+      "title": "Rüyada diş ağrısı çekmek",
+      "short": "Rüyada diş ağrısı, kafanı kurcalayan ve bir türlü dile getirmediğin bir konuya, çoğu zaman da çözülmeye yakın bir derde yorumlanır.",
+      "meaning": [
+        "Eski tabirlerde ağrıyan diş, yakın çevrende biriyle yaşanan küçük bir gerginlik ya da ödenmemiş bir borç gibi zamanla büyüyebilecek dertlere yorulur. Ağrının geçmesi ise o meselenin tatlıya bağlanacağına işaret sayılır.",
+        "Uzun süredir ertelediğin bir konuşma ya da içinde biriktirdiğin bir söz varsa, rüyadaki o sızı ona benziyor olabilir. Bu rüya sana konuyu sakin bir anda açmanın iyi geleceğini söyler. Gerçek bir diş rahatsızlığın varsa da rüyalara yansıması çok doğaldır."
+      ],
+      "variants": [
+        ["Rüyada şiddetli diş ağrısı", "Dayanılmaz bir ağrı, bekletmeye gelmeyen bir konuyu anlatır. Onu hallettiğinde büyük bir rahatlama yaşayacağına yorulur."],
+        ["Rüyada diş ağrısının geçmesi", "Ağrının kesilmesi çok iyi bir işarettir. Bir derdin sona ermesine, bir küslüğün bitmesine yorulur."],
+        ["Rüyada başkasının dişinin ağrıması", "Yakın birinin diş ağrısı çektiğini görmek, onun sıkıntısını hissettiğini gösterir. Ona bir telefon açmak iyi gelebilir."],
+        ["Rüyada diş ağrısı için ilaç içmek", "Ağrıyı dindirmek için ilaç almak, bir sorunu geçici olarak idare ettiğini anlatır. Kalıcı çözüm aramanın zamanı gelmiş olabilir."]
+      ],
+      "good": "Ufak bir uyarı gibi görünür ama çoğu zaman çözümün yakın olduğunu söyler.",
+      "match": ["diş ağrısı", "dişim ağrıyordu", "dişim ağrıdı", "diş ağrım", "dişim sızlıyordu"]
+    },
+    "en": {
+      "name": "Toothache",
+      "title": "Dreaming of a toothache",
+      "short": "A toothache in a dream usually points to something on your mind that you haven't said out loud yet, and often to a worry close to being solved.",
+      "meaning": [
+        "Old dream books read an aching tooth as a small tension with someone close, or an unpaid debt, the kind of thing that grows if left alone. The pain going away is seen as that matter ending on good terms.",
+        "If there's a talk you've been putting off or words you've been holding in, that throbbing in the dream may feel a lot like it. The dream suggests raising it at a calm moment. And if your teeth really do hurt, it's perfectly normal for that to show up in your sleep."
+      ],
+      "variants": [
+        ["A severe toothache", "Unbearable pain points to something that can't wait. Dealing with it is said to bring big relief."],
+        ["A toothache going away", "The ache stopping is a lovely sign, read as a worry ending or a falling-out being mended."],
+        ["Someone else with a toothache", "Seeing a loved one in tooth pain shows you sense their trouble. A quick call might mean a lot to them."],
+        ["Taking a painkiller for a toothache", "Numbing the pain suggests you're only managing a problem for now. It may be time to look for a lasting fix."]
+      ],
+      "good": "It feels like a warning but usually says the solution is near.",
+      "match": ["toothache", "tooth ache", "tooth hurt", "tooth pain", "aching tooth"]
+    }
+  },
+  {
+    "id": "loose-tooth",
+    "cat": "body",
+    "related": ["teeth-falling-out", "front-teeth", "tooth-extraction"],
+    "tr": {
+      "name": "Sallanan diş",
+      "title": "Rüyada dişin sallanması",
+      "short": "Rüyada dişin sallanması, kararsız kaldığın bir konuya ya da değişmek üzere olan bir duruma yorumlanır.",
+      "meaning": [
+        "Sallanan diş, henüz düşmemiş ama yerinde de sağlam durmayan bir şeyi anlatır. Eski tabirlerde bir işin belirsizliğine, birinin gidip gitmemek arasında kalmasına yorulur. Dişin sonunda yerine oturması işlerin düzelmesi, düşmesi ise beklenen değişikliğin gelmesi sayılır.",
+        "Bu aralar ne yapacağını tam kestiremediğin bir konu var gibi. Bir iş, bir taşınma ya da bir arkadaşlık. Rüya acele etmemeni, ama sonsuza kadar da beklemememi söyler. Kendine bir tarih koymak kararsızlığı hafifletebilir."
+      ],
+      "variants": [
+        ["Rüyada dişin sallanıp düşmemesi", "Sallanıp yerinde kalan diş, korktuğun değişikliğin olmayacağına ya da hafif atlatılacağına yorulur."],
+        ["Rüyada dilinle sallanan dişi oynatmak", "Dişi dilinle sürekli yoklamak, bir konuyu kafanda tekrar tekrar çevirdiğini anlatır. Bir mola vermek iyi gelebilir."],
+        ["Rüyada birçok dişin sallanması", "Birden fazla dişin oynaması, aynı anda birkaç şeyin değişmek üzere olduğunu gösterir. Öncelik sıralamak işini kolaylaştırır."],
+        ["Rüyada çocuğun dişinin sallanması", "Bir çocuğun süt dişinin sallanması büyümeye ve güzel bir gelişmeye yorulur. Evde sevindirici bir haber olarak okunur."]
+      ],
+      "good": "Ne iyi ne kötü bir işaret, daha çok bir geçiş anını anlatır. Genelde rahat atlatılır.",
+      "match": ["sallanan diş", "dişim sallanıyordu", "dişim sallandı", "oynayan diş", "dişim oynuyordu"]
+    },
+    "en": {
+      "name": "Loose tooth",
+      "title": "Dreaming of a loose tooth",
+      "short": "A loose tooth in a dream is read as indecision, or as a situation that is just about to change.",
+      "meaning": [
+        "A wobbly tooth is something that hasn't fallen yet but isn't firm either. Old dream books link it to an unsettled matter or to someone torn between staying and going. If the tooth settles back in, things improve. If it falls, the expected change arrives.",
+        "There may be something you can't quite make up your mind about these days, like a job, a move or a friendship. The dream says not to rush, but not to wait forever either. Giving yourself a deadline can take the edge off."
+      ],
+      "variants": [
+        ["A loose tooth that stays in", "A tooth that wobbles but holds is read as a feared change not happening, or passing lightly."],
+        ["Pushing a loose tooth with your tongue", "Poking at it again and again shows you keep turning a thought over in your head. A break from it could help."],
+        ["Many loose teeth", "Several teeth wobbling suggest a few things changing at once. Putting them in order of importance makes it easier."],
+        ["A child's loose tooth", "A child's baby tooth wiggling is read as growth and happy news at home."]
+      ],
+      "good": "Neither good nor bad, more a moment of transition. Usually it passes easily.",
+      "match": ["loose tooth", "loose teeth", "wobbly tooth", "tooth was loose", "wiggly tooth"]
+    }
+  },
+  {
+    "id": "growing-new-teeth",
+    "cat": "body",
+    "related": ["teeth-falling-out", "loose-tooth", "getting-younger"],
+    "tr": {
+      "name": "Yeni diş çıkması",
+      "title": "Rüyada yeni diş çıkması",
+      "short": "Rüyada yeni diş çıkması bereket, aileye katılan biri ya da kendinde yeni bir gücü keşfetmek olarak yorumlanır.",
+      "meaning": [
+        "Yeni diş çıkarmak tabirlerde hep sevindirici sayılır. Eski yorumlarda aileye yeni birinin katılması, evde bir kısmet açılması ya da uzun süredir beklenen bir işin başlaması diye okunur. Yetişkin birinin rüyada diş çıkarması, ömrün uzaması ve tazelenme olarak da yorumlanır.",
+        "Son zamanlarda kendinde yeni bir yan keşfediyor, yeni bir şey öğreniyor ya da bir konuda daha cesur davranıyor olabilirsin. Bu rüya o büyümeyi gösterir. Biraz acı ya da kaşıntı hissettiysen de bu, alıştığın düzenin dışına çıkarken duyduğun doğal sızıdır."
+      ],
+      "variants": [
+        ["Rüyada bebeğin diş çıkarması", "Bir bebeğin ilk dişini görmek evde neşeye ve güzel bir habere yorulur."],
+        ["Rüyada fazladan diş çıkması", "Dişlerin arasında fazladan bir diş belirmesi, beklenmedik bir kazanç ya da ek bir sorumluluk olarak okunur."],
+        ["Rüyada düşen dişin yerine yenisinin çıkması", "Boşluğun hemen dolması, kaybettiğin bir şeyin telafi edileceğine yorulur."],
+        ["Rüyada yaşlı birinin diş çıkarması", "Yaşlı birinin yeniden diş çıkarması uzun ömür ve sağlıkla ilgili iyi bir işaret sayılır."]
+      ],
+      "good": "Çok iyiye yorulur. Bereket, yenilenme ve sevindirici haber anlamına gelir.",
+      "match": ["yeni diş", "diş çıkarmak", "dişim çıktı", "diş çıktı", "yeni dişim"]
+    },
+    "en": {
+      "name": "New teeth",
+      "title": "Dreaming of growing new teeth",
+      "short": "Growing new teeth in a dream is read as abundance, someone joining the family, or discovering a new strength in yourself.",
+      "meaning": [
+        "New teeth are always a happy symbol in dream books. Traditionally they stand for a new family member, good fortune coming into the home or a long-awaited project getting started. An adult growing teeth in a dream is also read as long life and a fresh start.",
+        "Lately you may be finding a new side of yourself, learning something or being braver about something. This dream reflects that growth. If it ached or itched a little, that's the natural discomfort of stepping out of your usual routine."
+      ],
+      "variants": [
+        ["A baby cutting a first tooth", "Seeing a baby's first tooth is read as joy and good news in the home."],
+        ["An extra tooth appearing", "A spare tooth popping up between the others suggests an unexpected gain or a new responsibility."],
+        ["A new tooth replacing a lost one", "The gap filling quickly means something you lost will be made up for."],
+        ["An elderly person growing new teeth", "An older person getting new teeth is a lovely sign for long life and health."]
+      ],
+      "good": "A very good sign. It means abundance, renewal and welcome news.",
+      "match": ["new tooth", "new teeth", "growing teeth", "teeth growing", "teething"]
+    }
+  },
+  {
+    "id": "mouth",
+    "cat": "body",
+    "related": ["lips", "tongue", "unable-to-speak", "teeth-falling-out"],
+    "tr": {
+      "name": "Ağız",
+      "title": "Rüyada ağız görmek",
+      "short": "Rüyada ağız görmek, söyleyeceğin ya da söylemekten çekindiğin sözlere, bazen de rızık ve beslenmeye yorumlanır.",
+      "meaning": [
+        "Ağız tabirlerde hem söz hem de rızık kapısı sayılır. Eski yorumlarda temiz ve güzel bir ağız, tatlı dilin karşılığını görmeye ve evine bereket girmesine yorulur. Ağzın kapalı kalması ya da açılmaması ise bir sırrı saklamak diye okunur.",
+        "Söylemek istediğin ama doğru anı beklediğin bir şey olabilir. Ya da son günlerde ağzından çıkan bir sözü düşünüp duruyorsundur. Bu rüya sözlerinin gücünü hissettiğini gösterir. Aklındakini sakin ve nazik bir dille söylemenin vakti gelmiş olabilir."
+      ],
+      "variants": [
+        ["Rüyada ağzın açılmaması", "Ağzını açamamak, dile getirmekte zorlandığın bir düşünceye yorulur. Önce yazıya dökmek işini kolaylaştırabilir."],
+        ["Rüyada ağızdan bir şey çıkarmak", "Ağzından saç, iplik ya da başka bir şey çekmek, içinde birikmiş sözlerden kurtulmak olarak okunur. Rahatlamaya işaret eder."],
+        ["Rüyada ağzın kanaması", "Ağızdan kan gelmesi, söylediğin bir sözden pişmanlık duymaya yorulur. Bir özür ya da açıklama işleri yumuşatabilir."],
+        ["Rüyada ağzını yıkamak", "Ağzını çalkalamak, bir dedikodudan ya da kırgınlıktan uzak durmaya karar vermek diye yorumlanır."]
+      ],
+      "good": "Genelde iyidir. Sözlerin ve rızkınla ilgili tatlı bir dönemi gösterir.",
+      "match": ["ağız", "ağzım", "ağzımdan", "ağzımı", "ağzı"]
+    },
+    "en": {
+      "name": "Mouth",
+      "title": "Dreaming about your mouth",
+      "short": "A mouth in a dream points to words you want to say or are holding back, and sometimes to food and everyday blessings.",
+      "meaning": [
+        "Dream books treat the mouth as the door for both words and nourishment. A clean, healthy mouth is traditionally read as kind words coming back to you and plenty on your table. A mouth that stays shut or won't open is read as keeping a secret.",
+        "There may be something you want to say and you're waiting for the right moment. Or you keep replaying something you said recently. The dream shows you feel the weight of your words. It might be time to say what's on your mind, calmly and kindly."
+      ],
+      "variants": [
+        ["Not being able to open your mouth", "A mouth that won't open reflects a thought that's hard to put into words. Writing it down first can help."],
+        ["Pulling something out of your mouth", "Drawing hair, thread or anything else out of your mouth is read as getting rid of words that piled up inside. It points to relief."],
+        ["A bleeding mouth", "Blood from the mouth suggests regret over something you said. An apology or a quick explanation can soften it."],
+        ["Rinsing your mouth", "Rinsing out your mouth is read as deciding to stay away from gossip or an old hurt."]
+      ],
+      "good": "Usually good. It points to a sweet stretch around your words and your daily life.",
+      "match": ["mouth", "my mouth", "mouths"]
+    }
+  },
+  {
+    "id": "lips",
+    "cat": "body",
+    "related": ["mouth", "makeup", "smile", "tongue"],
+    "tr": {
+      "name": "Dudak",
+      "title": "Rüyada dudak görmek",
+      "short": "Rüyada dudak görmek, tatlı sözlere, yakın ilişkilerde sıcaklığa ve kendini ifade etme isteğine yorumlanır.",
+      "meaning": [
+        "Dudaklar tabirlerde yakınlığı ve güzel sözü temsil eder. Eski yorumlarda dolgun ve sağlıklı dudaklar, aile içinde sevginin artmasına ve dostlardan güzel haber almaya yorulur. Çatlak ya da kuru dudaklar ise biraz ilgiye ihtiyaç duyulan bir dönemi anlatır.",
+        "Son zamanlarda sevdiklerine söyleyemediğin güzel sözler birikmiş olabilir. Bu rüya içindeki sıcaklığı paylaşma isteğini gösterir. Bir arkadaşına kısa bir mesaj atmak ya da annene teşekkür etmek bile bu rüyanın iyi bir karşılığıdır."
+      ],
+      "variants": [
+        ["Rüyada dudağın kanaması", "Kanayan dudak, kırıcı bir sözün ardından duyulan üzüntüye yorulur. Arayı düzeltmek için güzel bir fırsat yakındır."],
+        ["Rüyada dudağın şişmesi", "Şişen dudak, fazla konuşulan ya da büyütülen bir konuyu anlatır. Biraz geri durmak iyi gelebilir."],
+        ["Rüyada çatlak dudak görmek", "Kurumuş, çatlamış dudaklar ilgi ve şefkat ihtiyacına yorulur. Kendine iyi bakma zamanı olarak okunur."],
+        ["Rüyada kırmızı dudak görmek", "Kırmızı dudaklar özgüvene ve dikkat çekme isteğine yorulur. Sesini duyurmak için güzel bir döneme girdiğin söylenir."]
+      ],
+      "good": "Çoğu zaman iyidir. Sevgi dolu sözlere ve yakınlarla güzel anlara işaret eder.",
+      "match": ["dudak", "dudağım", "dudaklarım", "dudakları", "dudaklar"]
+    },
+    "en": {
+      "name": "Lips",
+      "title": "Dreaming of lips",
+      "short": "Lips in a dream are read as kind words, warmth in close relationships and a wish to express yourself.",
+      "meaning": [
+        "Dream books link lips to closeness and good words. Full, healthy lips are traditionally read as love growing in the family and good news from friends. Dry or cracked lips suggest a stretch where you need a bit more care.",
+        "You may have kind things saved up that you haven't said to people you love. This dream reflects a wish to share that warmth. A short message to a friend or a thank-you to your mum is a good answer to it."
+      ],
+      "variants": [
+        ["Bleeding lips", "A bleeding lip is read as sadness after hurtful words. A good chance to make up is close."],
+        ["Swollen lips", "Puffy lips point to a topic that's been talked about too much or blown up. Stepping back a little may help."],
+        ["Cracked lips", "Dry, split lips are read as a need for care and gentleness, a sign to look after yourself."],
+        ["Red lips", "Red lips are tied to confidence and wanting to be noticed. It is a good time to make your voice heard."]
+      ],
+      "good": "Usually good. It points to loving words and warm moments with people close to you.",
+      "match": ["lips", "lip", "my lips"]
+    }
+  },
+  {
+    "id": "tongue",
+    "cat": "body",
+    "related": ["mouth", "lips", "unable-to-speak"],
+    "tr": {
+      "name": "Dil",
+      "title": "Rüyada dil görmek",
+      "short": "Rüyada dil görmek, konuşma biçimine, sözlerinin etkisine ve bazen de yeni bir şey öğrenmeye yorumlanır.",
+      "meaning": [
+        "Dil tabirlerde sözün kendisi sayılır. Eski yorumlarda uzun ve sağlıklı bir dil, iyi konuşan, derdini anlatabilen ve sözü dinlenen biri olmaya yorulur. Dilin tutulması ya da kısalması ise bir konuda susmayı seçmek diye okunur.",
+        "Son günlerde bir tartışmada ne diyeceğini bilememiş ya da tam tersine fazla konuşmuş olabilirsin. Bu rüya kelimelerinle ilgili bir farkındalığı gösterir. Yabancı bir dil öğreniyorsan ya da yeni bir ortama giriyorsan da rüyada dil görmek çok doğaldır."
+      ],
+      "variants": [
+        ["Rüyada dilini ısırmak", "Dilini ısırmak, son anda söylemekten vazgeçtiğin bir söze yorulur. Sabrının işe yarayacağı söylenir."],
+        ["Rüyada dilin uzaması", "Dilin uzaması, sözünün geçmesine ve ikna gücüne yorulur. Ama dedikoduya karışmamak için bir uyarı olarak da okunur."],
+        ["Rüyada dilin tutulması", "Konuşamamak, bir ortamda kendini ifade etmekte zorlandığını anlatır. Hazırlıklı gitmek özgüvenini artırabilir."],
+        ["Rüyada dilin yanması", "Dilini yakmak, aceleyle söylenen bir sözü anlatır. Bir şeyi söylemeden önce biraz beklemeyi hatırlatır."]
+      ],
+      "good": "Genelde iyidir. Sözünün dinleneceği, derdini anlatabileceğin bir döneme yorulur.",
+      "match": ["dilim", "dilimi", "dilin", "dilini", "dilim tutuldu", "dilimi ısırdım"]
+    },
+    "en": {
+      "name": "Tongue",
+      "title": "Dreaming about your tongue",
+      "short": "A tongue in a dream is read as the way you speak, the effect of your words, and sometimes learning something new.",
+      "meaning": [
+        "In dream books the tongue is the spoken word itself. A long, healthy tongue is traditionally read as being well spoken, able to explain yourself and listened to. A tied or shortened tongue is read as choosing to stay quiet about something.",
+        "You may have been lost for words in an argument recently, or said a bit more than you meant to. The dream shows you're paying attention to your words. If you're learning a new language or settling into a new place, dreaming of a tongue is very natural too."
+      ],
+      "variants": [
+        ["Biting your tongue", "Biting your tongue is read as something you decided not to say at the last second. Your patience is likely to pay off."],
+        ["A long tongue", "A lengthening tongue is tied to persuasive power and being heard, and also a gentle warning to stay out of gossip."],
+        ["Being tongue-tied", "Not being able to speak reflects struggling to express yourself somewhere. Going in prepared can boost your confidence."],
+        ["Burning your tongue", "A burnt tongue points to words said in a hurry. It's a reminder to pause before speaking."]
+      ],
+      "good": "Usually positive. It suggests a time when people will listen and you'll find the right words.",
+      "match": ["tongue", "my tongue", "tongues", "bit my tongue", "tongue-tied"]
+    }
+  },
+  {
+    "id": "bleeding-gums",
+    "cat": "body",
+    "related": ["mouth", "blood", "toothache", "rotten-tooth"],
+    "tr": {
+      "name": "Diş eti kanaması",
+      "title": "Rüyada diş etinin kanaması",
+      "short": "Rüyada diş etinin kanaması, aile içinde biraz ilgi bekleyen bir konuya ya da içinde tuttuğun küçük bir kırgınlığa yorumlanır.",
+      "meaning": [
+        "Diş eti dişleri taşıyan yer olduğu için tabirlerde ailenin ve evin düzeniyle bağdaştırılır. Eski yorumlarda kanayan diş eti, evde konuşulması gereken bir meseleye ya da bir yakınının senden destek beklemesine yorulur. Kanamanın durması işlerin yatışacağı şeklinde okunur.",
+        "Yakın çevrende üstünde durulmamış küçük bir gerginlik varsa bu rüya onu fark ettiğini gösterebilir. Belki de kendine yeterince özen göstermediğin yoğun bir dönemdesin. Bir akşamı sadece dinlenmeye ve sevdiklerinle oturmaya ayırmak iyi gelebilir."
+      ],
+      "variants": [
+        ["Rüyada diş fırçalarken kanama", "Dişlerini fırçalarken kan görmek, bir şeyi düzeltmeye çalışırken bir başka konuya dokunmaya yorulur. Sabırla devam etmek iyi sonuç verir."],
+        ["Rüyada diş etinin şişmesi", "Şişen diş eti, büyümeden halledilebilecek küçük bir sıkıntıyı anlatır."],
+        ["Rüyada diş etinin iyileşmesi", "Kanamanın durup diş etinin pembeleşmesi, evdeki havanın düzeleceğine yorulur."],
+        ["Rüyada çok kan gelmesi", "Bol kan, içinde biriken bir duygunun dışarı çıkmak istediğine yorulur. Konuşmak rahatlatır."]
+      ],
+      "good": "Hafif bir uyarı gibidir ama çoğu zaman kolayca toparlanan durumları anlatır.",
+      "match": ["diş eti", "dişetim", "diş etim kanıyordu", "dişetim kanadı", "diş eti kanaması"]
+    },
+    "en": {
+      "name": "Bleeding gums",
+      "title": "Dreaming of bleeding gums",
+      "short": "Bleeding gums in a dream are read as a family matter that needs a little attention, or a small hurt you've been keeping to yourself.",
+      "meaning": [
+        "Gums hold the teeth in place, so dream books connect them to home and family. Traditionally, bleeding gums point to something at home that needs talking about, or a relative who quietly wants your support. The bleeding stopping means things will settle down.",
+        "If there's a small tension nobody has addressed, this dream may show you've noticed it. Or you might be in a busy stretch and not looking after yourself much. An evening of simply resting with people you love could help."
+      ],
+      "variants": [
+        ["Gums bleeding while brushing", "Seeing blood as you brush is read as touching a second issue while trying to fix the first. Keep going patiently and it works out."],
+        ["Swollen gums", "Puffy gums point to a small trouble you can handle before it grows."],
+        ["Gums healing", "Bleeding stopping and gums turning pink again is read as the mood at home improving."],
+        ["A lot of blood from the gums", "Plenty of blood suggests a feeling that wants to come out. Talking about it will help."]
+      ],
+      "good": "A mild nudge, usually about things that are easy to put right.",
+      "match": ["gums", "gum bleeding", "bleeding gums", "my gums"]
+    }
+  },
+  {
+    "id": "dentures",
+    "cat": "body",
+    "related": ["teeth-falling-out", "getting-old", "front-teeth"],
+    "tr": {
+      "name": "Takma diş",
+      "title": "Rüyada takma diş görmek",
+      "short": "Rüyada takma diş görmek, eksik kalan bir şeyi tamamlamaya, bir boşluğu çözümle doldurmaya yorumlanır.",
+      "meaning": [
+        "Takma diş tabirlerde bir eksikliğin telafisi sayılır. Eski yorumlarda kaybedilen bir şeyin yerine başka bir şeyin gelmesine, ailede büyüklerden gelen bir desteğe ya da bir işin yamalı da olsa yürümesine yorulur.",
+        "Kendinde eksik bulduğun bir yanı kapatmaya çalışıyor olabilirsin. Bazen insan, olduğundan farklı görünmek için çaba harcar. Bu rüya biraz da bunu sorgular. Kendinle barışık olduğunda takma bir şeye ihtiyaç kalmadığını hatırlatır."
+      ],
+      "variants": [
+        ["Rüyada takma dişin düşmesi", "Takma dişin ağızdan düşmesi, bir rolü taşımaktan yorulduğuna yorulur. Biraz daha doğal davranmak sana iyi gelebilir."],
+        ["Rüyada takma diş taktırmak", "Yeni takma diş yaptırmak, bir eksikliği gidermek için somut bir adım atmaya yorulur."],
+        ["Rüyada büyükannenin takma dişini görmek", "Büyüklerin takma dişini görmek, ailenden gelen bir öğüdü ya da desteği anlatır. Sıcak bir hatıraya da işaret edebilir."],
+        ["Rüyada takma dişin kırılması", "Kırılan takma diş, geçici bir çözümün artık yetmediğini söyler. Daha kalıcı bir yol aramak iyi olur."]
+      ],
+      "good": "Nötr ile iyi arası bir işarettir. Eksikliklerin tamamlanacağına yorulur.",
+      "match": ["takma diş", "takma dişim", "protez diş", "protez", "damak"]
+    },
+    "en": {
+      "name": "Dentures",
+      "title": "Dreaming of dentures",
+      "short": "Dentures in a dream are read as filling a gap, finding a workable fix for something that's missing.",
+      "meaning": [
+        "Dream books see false teeth as making up for something lost. Traditionally they point to a loss being replaced by something else, support from older family members, or a plan that works even if it's patched together.",
+        "You may be trying to cover a part of yourself you feel is lacking. Sometimes people put in effort to look different from how they really are. This dream gently questions that, and hints that when you're at peace with yourself, you won't need anything fake."
+      ],
+      "variants": [
+        ["Dentures falling out", "Dentures slipping out are read as being tired of playing a role. Being a bit more natural might feel good."],
+        ["Getting new dentures", "Having dentures fitted means taking a real step to fix something that's missing."],
+        ["Seeing your grandmother's dentures", "An older relative's false teeth point to advice or support from family, and maybe a warm memory."],
+        ["Dentures breaking", "Broken dentures say a temporary fix isn't enough anymore. Looking for a lasting solution helps."]
+      ],
+      "good": "Neutral to good. It suggests gaps getting filled.",
+      "match": ["dentures", "false teeth", "denture"]
+    }
+  },
+  {
+    "id": "face",
+    "cat": "body",
+    "related": ["changed-face", "acne", "wrinkles", "makeup", "being-beautiful"],
+    "tr": {
+      "name": "Yüz",
+      "title": "Rüyada kendi yüzünü görmek",
+      "short": "Rüyada kendi yüzünü görmek, kendine bakışına, özgüvenine ve insanlara nasıl göründüğünü düşünmene yorumlanır.",
+      "meaning": [
+        "Yüz tabirlerde insanın itibarı ve şansı sayılır. Eski yorumlarda parlak, temiz ve güleç bir yüz, şerefin artmasına ve işlerin açılmasına yorulur. Solgun ya da yorgun bir yüz ise biraz dinlenmeye ihtiyaç duyulan bir dönemi anlatır.",
+        "Rüyada kendi yüzüne dikkatle bakmak, son zamanlarda kendinle ilgili bir şeyi yeniden değerlendirdiğini gösterir. Belki yeni bir iş, yeni bir çevre ya da yeni bir görünüm. Yüzün sana hoş geldiyse kendinle barışık bir dönemdesin. Garip geldiyse de değişimin henüz alışılmadık hissettirmesi normal."
+      ],
+      "variants": [
+        ["Rüyada yüzünün parlak görünmesi", "Işıl ışıl bir yüz, itibarın artmasına ve güzel bir haber almaya yorulur."],
+        ["Rüyada yüzünü yıkamak", "Yüzünü yıkamak, bir sıkıntıdan arınmaya ve temiz bir sayfa açmaya yorulur."],
+        ["Rüyada yüzünün kirli olması", "Kirli bir yüz, seni mahcup eden küçük bir konuya yorulur. Kolayca temizlenecek bir durum olarak okunur."],
+        ["Rüyada yüzünün şişmesi", "Şişmiş yüz, yorgunluk ve biraz dinlenme ihtiyacına yorulur. Bazı tabirlerde bolluk olarak da okunur."]
+      ],
+      "good": "Yüzün nasıl göründüğüne bağlı, ama genelde iyiye yorulur. Kendine bakışını gösterir.",
+      "match": ["yüzüm", "yüzümü", "kendi yüzümü", "yüzüme"]
+    },
+    "en": {
+      "name": "Your face",
+      "title": "Dreaming of your own face",
+      "short": "Seeing your own face in a dream is read as how you see yourself, your confidence, and how you think others see you.",
+      "meaning": [
+        "Dream books tie the face to reputation and luck. A bright, clean, smiling face is traditionally read as respect growing and things opening up for you. A pale or tired face suggests a period that calls for rest.",
+        "Looking closely at your own face in a dream shows you're re-thinking something about yourself. Maybe a new job, new people or a new look. If your face looked good to you, you're at ease with yourself. If it felt odd, change often feels unfamiliar at first."
+      ],
+      "variants": [
+        ["A glowing face", "A bright, glowing face is read as rising respect and good news."],
+        ["Washing your face", "Washing your face means clearing away a worry and starting a clean page."],
+        ["A dirty face", "A smudged face points to a small embarrassment that's easy to wipe away."],
+        ["A puffy face", "A swollen face is tied to tiredness and needing rest, and in some readings to plenty."]
+      ],
+      "good": "Depends on how it looked, but usually positive. It reflects how you see yourself.",
+      "match": ["my face", "own face", "face"]
+    }
+  },
+  {
+    "id": "changed-face",
+    "cat": "body",
+    "related": ["face", "getting-old", "wrinkles", "being-beautiful"],
+    "tr": {
+      "name": "Değişmiş yüz",
+      "title": "Rüyada kendi yüzünü farklı görmek",
+      "short": "Rüyada kendi yüzünü farklı ya da başkasının yüzü gibi görmek, içinde olan bir değişime ve kendini yeniden tanımaya yorumlanır.",
+      "meaning": [
+        "Kendi yüzünün yerinde başka bir yüz görmek ilk anda ürkütücü gelebilir ama tabirlerde genelde bir dönüşüm olarak okunur. Eski yorumlarda yüzün güzelleşmesi itibar ve sevinç, yabancılaşması ise hayatında bir rolün değişmesi diye yorumlanır.",
+        "Son zamanlarda kendini farklı hissediyor olabilirsin. Yeni bir şehir, yeni bir iş, biten bir ilişki ya da büyüyen bir sorumluluk insanın kendine bakışını değiştirir. Rüya bu geçişte kendini tanımaya çalıştığını gösterir. Biraz zaman tanıdıkça yeni hâline de alışırsın."
+      ],
+      "variants": [
+        ["Rüyada yüzünü başkasının yüzü olarak görmek", "Kendi yerine tanıdık birinin yüzünü görmek, ondan bir özelliği kendinde fark etmeye yorulur. Ona benzediğin yanı düşünmek ilginç olabilir."],
+        ["Rüyada yüzünün yaşlanmış olması", "Yaşlı görünen yüz, olgunlaşmaya ve ağır bir sorumluluğu hissetmeye yorulur. Kendine dinlenme payı bırakmak iyi olur."],
+        ["Rüyada yüzünün çocuk yüzüne dönmesi", "Çocuklaşan yüz, içindeki neşeyi ve oyunbazlığı özlediğine yorulur."],
+        ["Rüyada yüzünün güzelleşmesi", "Daha güzel bir yüz görmek, özgüvenin artmasına ve güzel günlere yorulur."],
+        ["Rüyada yüzünün silik olması", "Yüz hatlarının bulanık görünmesi, kim olduğunla ilgili bir belirsizliğe yorulur. Kendine ait küçük alışkanlıklar seni toparlar."]
+      ],
+      "good": "Çoğunlukla iyi bir değişime yorulur. Tedirgin edici olsa da büyümeyi anlatır.",
+      "match": ["yüzüm değişmişti", "başka bir yüz", "yüzüm farklıydı", "yüzümü tanımadım", "yüzüm başkasının"]
+    },
+    "en": {
+      "name": "Changed face",
+      "title": "Dreaming your face has changed",
+      "short": "Seeing your own face changed, or looking like someone else, is read as an inner change and getting to know yourself again.",
+      "meaning": [
+        "Seeing a different face where yours should be can feel eerie at first, but dream books mostly read it as a transformation. A face that turns more beautiful is linked to respect and joy, while a stranger's face is read as a role in your life shifting.",
+        "You may be feeling different lately. A new city, a new job, a relationship ending or growing responsibilities all change how you see yourself. The dream shows you're getting to know yourself during that shift. With a little time, the new version will feel like home."
+      ],
+      "variants": [
+        ["Seeing someone else's face as yours", "A familiar person's face in place of yours suggests noticing one of their traits in yourself. Thinking about how you're alike can be interesting."],
+        ["Your face looking older", "An aged face is read as growing up and feeling the weight of responsibility. Leave yourself some room to rest."],
+        ["Your face turning childlike", "A face that becomes a child's points to missing your playful, light-hearted side."],
+        ["Your face becoming more beautiful", "A lovelier face points to rising confidence and good days."],
+        ["A blurry face", "Features you can't make out suggest uncertainty about who you are right now. Small routines of your own help you find your feet."]
+      ],
+      "good": "Mostly read as a good change. It can be unsettling, but it's about growth.",
+      "match": ["face changed", "different face", "someone else's face", "didn't recognise my face", "didn't recognize my face"]
+    }
+  },
+  {
+    "id": "acne",
+    "cat": "body",
+    "related": ["face", "skin", "makeup"],
+    "tr": {
+      "name": "Sivilce",
+      "title": "Rüyada sivilce görmek",
+      "short": "Rüyada sivilce görmek, küçük ama göze batan bir endişeye, bazı tabirlerde de beklenmedik bir kazanca yorumlanır.",
+      "meaning": [
+        "Sivilce eski tabirlerde şaşırtıcı biçimde iyiye yorulur. Yüzde çıkan kabarcıkların para ve bereket getirdiği, küçük ama sevindirici bir kazanca işaret ettiği söylenir. Sivilcenin geçmesi ise bir sıkıntının bitmesi diye okunur.",
+        "Yine de rüya, son zamanlarda görünüşünle ya da başkalarının fark edeceğini düşündüğün küçük bir kusurla meşgul olduğunu da gösterebilir. Genelde o kusuru en çok sen görürsün. Kendine biraz daha yumuşak davranmak bu rüyanın sana söylediği şey olabilir."
+      ],
+      "variants": [
+        ["Rüyada sivilce sıkmak", "Sivilce sıkmak, içinde birikmiş bir rahatsızlığı dışarı atmaya yorulur. Bir konuyu açıp rahatlayacağın söylenir."],
+        ["Rüyada yüzünün sivilceyle dolması", "Yüzün sivilceyle kaplanması, bolluk ve kazanç olarak okunur. Aynı zamanda biraz stresli bir dönemi de yansıtabilir."],
+        ["Rüyada sivilcenin geçmesi", "Sivilcelerin kaybolması, seni utandıran bir durumun geride kalmasına yorulur."],
+        ["Rüyada başkasının yüzünde sivilce görmek", "Bir başkasının sivilcesini görmek, onun bir derdini fark ettiğine yorulur. Ona destek olabilirsin."]
+      ],
+      "good": "Eski tabirlerde iyiye, kazanca yorulur. Kaygı taşıyorsa da geçici bir şeydir.",
+      "match": ["sivilce", "sivilceler", "sivilcem", "akne", "sivilceli"]
+    },
+    "en": {
+      "name": "Acne",
+      "title": "Dreaming of acne",
+      "short": "Pimples in a dream are read as a small worry that feels very visible, and in old dream books, surprisingly, as an unexpected gain.",
+      "meaning": [
+        "Surprisingly, old dream books read spots and pimples kindly. Bumps on the face were said to bring money and plenty, a small but cheerful gain. Pimples clearing up are read as a worry coming to an end.",
+        "Still, the dream may show you've been fixated on how you look, or on a small flaw you think others will notice. Usually you're the one who notices it most. Being a little gentler with yourself may be the point of this dream."
+      ],
+      "variants": [
+        ["Popping a pimple", "Squeezing a spot is read as letting out something that's been bothering you. Raising a topic will bring relief."],
+        ["A face covered in acne", "A face full of pimples is read as plenty and gain, though it can also mirror a stressful stretch."],
+        ["Acne clearing up", "Spots disappearing point to an embarrassing situation being left behind."],
+        ["Pimples on someone else's face", "Noticing someone else's spots means you've picked up on their worry. You could be a support to them."]
+      ],
+      "good": "Old readings call it a sign of gain. If it worries you, it's a passing thing.",
+      "match": ["acne", "pimple", "pimples", "zit", "zits", "spots on my face"]
+    }
+  },
+  {
+    "id": "wrinkles",
+    "cat": "body",
+    "related": ["getting-old", "face", "grey-hair", "changed-face"],
+    "tr": {
+      "name": "Kırışıklık",
+      "title": "Rüyada yüzünde kırışıklık görmek",
+      "short": "Rüyada yüzünde kırışıklık görmek, tecrübeye, olgunlaşmaya ve bazen de zamanın hızlı geçtiği hissine yorumlanır.",
+      "meaning": [
+        "Kırışıklıklar tabirlerde yaşanmışlığı ve bilgeliği anlatır. Eski yorumlarda yüzünde kırışıklık gören kişinin sözüne daha çok kulak verileceği, saygınlığının artacağı söylenir. Gülerken oluşan kırışıklıklar ise mutlu günlere yorulur.",
+        "Zamanın hızla geçtiğini, yetişmen gereken işlerin biriktiğini hissediyor olabilirsin. Bu rüya bazen yaşla ilgili küçük kaygıları da yansıtır. Ama genelde bir şeyler öğrendiğin, büyüdüğün bir döneme işaret eder. O çizgiler biraz da hikâyeni anlatır."
+      ],
+      "variants": [
+        ["Rüyada alnında kırışıklık görmek", "Alında beliren çizgiler, kafanı yoran düşüncelere yorulur. Biraz mola vermek iyi gelir."],
+        ["Rüyada göz kenarında kırışıklık görmek", "Gülme çizgileri, sevdiklerinle geçireceğin neşeli günlere işaret eder."],
+        ["Rüyada kırışıklıkların kaybolması", "Kırışıkların açılması, bir derdin geçip içinin ferahlamasına yorulur."],
+        ["Rüyada genç yaşta kırışıklık görmek", "Henüz gençken kırışıklık görmek, yaşından fazla sorumluluk taşıdığına yorulur. Yükünü paylaşmak iyi olabilir."]
+      ],
+      "good": "Genelde iyiye, saygınlığa ve tecrübeye yorulur. Kaygı uyandırsa da korkutucu bir anlamı yoktur.",
+      "match": ["kırışıklık", "kırışıklıklar", "kırışık", "yüzüm kırışmıştı", "kırışmış"]
+    },
+    "en": {
+      "name": "Wrinkles",
+      "title": "Dreaming of wrinkles",
+      "short": "Wrinkles on your face in a dream are read as experience and growing wiser, and sometimes the feeling that time is moving fast.",
+      "meaning": [
+        "Dream books link wrinkles to a life well lived and to wisdom. Traditionally, someone who sees wrinkles on their face will be listened to more and respected more. Laugh lines in particular are read as happy days ahead.",
+        "You may feel that time is flying and things are piling up. The dream sometimes mirrors small worries about age too. But mostly it points to a stretch where you're learning and growing. Those lines tell a bit of your story."
+      ],
+      "variants": [
+        ["Wrinkles on your forehead", "Lines on your forehead point to thoughts that tire you out. A short break will help."],
+        ["Lines around your eyes", "Laugh lines are read as cheerful days with people you love."],
+        ["Wrinkles disappearing", "Wrinkles smoothing out are read as a worry passing and a lighter heart."],
+        ["Wrinkles at a young age", "Seeing wrinkles while still young suggests you're carrying more than your share. Sharing the load may help."]
+      ],
+      "good": "Usually read as respect and experience. Nothing frightening about it.",
+      "match": ["wrinkles", "wrinkle", "wrinkled", "wrinkly face"]
+    }
+  },
+  {
+    "id": "makeup",
+    "cat": "body",
+    "related": ["face", "lips", "being-beautiful", "acne"],
+    "tr": {
+      "name": "Makyaj",
+      "title": "Rüyada makyaj yapmak",
+      "short": "Rüyada makyaj yapmak, kendini güzel hissetme isteğine, yeni bir ortama hazırlanmaya ya da bir duyguyu saklamaya yorumlanır.",
+      "meaning": [
+        "Makyaj tabirlerde süslenmek ve hazırlanmak sayılır. Eski yorumlarda güzel ve uyumlu bir makyaj, sevinçli bir davete, güzel bir habere ya da bir kutlamaya yorulur. Abartılı makyaj ise olduğundan farklı görünme çabası diye okunur.",
+        "Yakında önemli bir gün, bir görüşme ya da bir buluşma seni bekliyor olabilir. Bu rüya o heyecanı gösterir. Bazen de makyaj, yorgunluğunu ya da üzüntünü saklama isteğini anlatır. Kendini nasıl hissettiğine dürüstçe bakmak sana iyi gelir."
+      ],
+      "variants": [
+        ["Rüyada makyajın akması", "Akan makyaj, saklamaya çalıştığın bir duygunun ortaya çıkmasına yorulur. Bu çoğu zaman rahatlatıcı olur."],
+        ["Rüyada makyaj silmek", "Makyajını silmek, rolleri bırakıp doğal hâlinle rahat etmeye yorulur."],
+        ["Rüyada başkasına makyaj yapmak", "Birini süslemek, ona destek olmaya ve onu öne çıkarmaya yorulur."],
+        ["Rüyada kötü makyaj yapmak", "Makyajın beceriksizce olması, yeni bir rolde kendini acemi hissetmeye yorulur. Alıştıkça rahatlarsın."],
+        ["Rüyada makyaj malzemesi almak", "Yeni makyaj malzemeleri almak, kendine yatırım yapmaya ve yeni bir döneme hazırlanmaya yorulur."]
+      ],
+      "good": "Genelde iyidir. Sevinçli bir hazırlığa ve kendine özen göstermeye yorulur.",
+      "match": ["makyaj", "makyaj yapıyordum", "ruj", "rimel", "fondöten", "makyajım"]
+    },
+    "en": {
+      "name": "Makeup",
+      "title": "Dreaming of putting on makeup",
+      "short": "Putting on makeup in a dream is read as wanting to feel beautiful, getting ready for something new, or covering a feeling.",
+      "meaning": [
+        "Dream books see makeup as dressing up and getting ready. Neat, flattering makeup is traditionally read as a happy invitation, good news or a celebration. Heavy, overdone makeup is read as trying to look different from how you are.",
+        "An important day, an interview or a meet-up may be coming, and the dream shows the excitement around it. Sometimes makeup also reflects wanting to hide tiredness or sadness. An honest look at how you really feel will do you good."
+      ],
+      "variants": [
+        ["Makeup running down your face", "Smudged, running makeup is read as a hidden feeling coming out, which often brings relief."],
+        ["Taking makeup off", "Wiping it all off means dropping a role and being comfortable as you are."],
+        ["Doing someone else's makeup", "Making someone else up is read as supporting them and helping them shine."],
+        ["Badly done makeup", "Clumsy makeup suggests feeling new to a role. It gets easier as you settle in."],
+        ["Buying makeup", "Buying new makeup is read as investing in yourself and getting ready for a new stage."]
+      ],
+      "good": "Usually positive. It points to happy preparations and taking care of yourself.",
+      "match": ["makeup", "make-up", "lipstick", "mascara", "foundation", "putting on makeup"]
+    }
+  },
+  {
+    "id": "eyebrows",
+    "cat": "body",
+    "related": ["face", "eyes", "makeup"],
+    "tr": {
+      "name": "Kaş",
+      "title": "Rüyada kaş görmek",
+      "short": "Rüyada kaş görmek, itibar, korunma ve yüzündeki ifade gibi insanlara verdiğin izlenime yorumlanır.",
+      "meaning": [
+        "Kaşlar tabirlerde gözleri koruyan bir perde gibi düşünülür, bu yüzden korunmaya ve itibara bağlanır. Eski yorumlarda gür ve düzgün kaşlar saygınlığın, güzel bir şöhretin ve aileden gelen desteğin işareti sayılır. Kaşların dökülmesi ise geçici bir mahcubiyet diye okunur.",
+        "Kaşlar yüz ifadesini belirlediği için bu rüya, insanların seni nasıl okuduğuyla ilgilendiğini gösterebilir. Yanlış anlaşıldığını düşündüğün bir durum olabilir. Bir konuda kendini net ifade etmek, rüyadaki o huzursuzluğu giderebilir."
+      ],
+      "variants": [
+        ["Rüyada kaş aldırmak", "Kaşlarını aldırmak ya da şekillendirmek, kendine çeki düzen vermeye, yeni bir görünüme hazırlanmaya yorulur."],
+        ["Rüyada kaşların dökülmesi", "Kaşların dökülmesi, kısa süreli bir utanç ya da yorgunluk hissine yorulur. Kolay atlatılır."],
+        ["Rüyada kaşların birleşmesi", "Birleşen kaşlar, eski tabirlerde bereket ve güçlü bir aile bağı olarak okunur."],
+        ["Rüyada gür kaş görmek", "Gür kaşlar, sözünün geçmesine ve itibarının artmasına yorulur."]
+      ],
+      "good": "Çoğu zaman iyidir. Saygınlığa ve korunmaya yorulur.",
+      "match": ["kaş", "kaşım", "kaşlarım", "kaşları", "kaşlar", "kaşımı"]
+    },
+    "en": {
+      "name": "Eyebrows",
+      "title": "Dreaming of eyebrows",
+      "short": "Eyebrows in a dream are read as reputation, protection and the impression your face gives to other people.",
+      "meaning": [
+        "Dream books picture eyebrows as a shield over the eyes, so they're linked to protection and standing. Thick, tidy brows are traditionally read as respect, a good name and family support. Brows falling out point to a brief embarrassment.",
+        "Since eyebrows shape your expression, the dream may show you care about how people read you. Maybe you feel misunderstood somewhere. Saying clearly what you mean could clear up that uneasy feeling."
+      ],
+      "variants": [
+        ["Getting your eyebrows done", "Shaping or plucking your brows is read as tidying up your life and getting ready for a new look."],
+        ["Eyebrows falling out", "Losing your brows is read as a short-lived embarrassment or tiredness, easy to get past."],
+        ["A unibrow", "Brows meeting in the middle are an old sign of plenty and strong family ties."],
+        ["Thick eyebrows", "Full, thick brows are read as your word carrying weight and your standing growing."]
+      ],
+      "good": "Usually positive, tied to respect and protection.",
+      "match": ["eyebrows", "eyebrow", "brows", "unibrow"]
+    }
+  }
+]

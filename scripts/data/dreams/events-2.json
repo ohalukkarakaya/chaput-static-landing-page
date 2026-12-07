@@ -1,0 +1,1706 @@
+[
+  {
+    "id": "getting-married",
+    "cat": "events",
+    "related": [
+      "own-wedding",
+      "engagement",
+      "trying-on-wedding-dress",
+      "friends-wedding"
+    ],
+    "tr": {
+      "name": "Evlenmek",
+      "title": "Rüyada evlenmek",
+      "short": "Rüyada evlenmek, hayatında yeni bir dönemin başlamasına, bir işe ya da karara bağlanmaya ve gönül ferahlığına yorulur.",
+      "meaning": [
+        "Evlenmek rüyası, gerçekte bir evlilik planın olmasa da sık görülür. Eski tabirlerde evlilik, iki şeyin bir araya gelmesi demektir: yeni bir iş, yeni bir arkadaşlık ya da uzun süredir düşündüğün bir karar. Huzurlu geçen bir evlilik rüyası, bir sözün yerine geleceğine ve güzel bir başlangıca işaret eder.",
+        "Bir okula, işe ya da şehre bağlanmak üzere olduğun bir dönemdeysen bu rüya o bağlılığı anlatıyor olabilir. Rüyada mutluysan, verdiğin karara içinden güveniyorsun demektir. Tedirginsen, biraz daha düşünme vakti istediğin bir konu olabilir; bu da gayet doğal."
+      ],
+      "variants": [
+        [
+          "Rüyada tanımadığın biriyle evlenmek",
+          "Yüzünü bilmediğin biriyle evlenmek, hayatına yeni ve tanımadığın bir şeyin gireceğine yorulur. Çoğu zaman yeni bir fırsattır."
+        ],
+        [
+          "Rüyada istemeden evlenmek",
+          "Zorla ya da istemeden evlenmek, üstüne verilmiş bir sorumluluktan bunaldığını gösterir. Hayır demeyi denemek iyi gelir."
+        ],
+        [
+          "Rüyada evli olduğunu görmek",
+          "Kendini zaten evli görmek, bir konuda yerleşmiş ve güvende hissetme isteğine yorulur."
+        ],
+        [
+          "Rüyada tekrar evlenmek",
+          "Evliyken tekrar evlenmek, mevcut bağlarının tazelenmesine ve yeni bir heyecana işaret eder."
+        ]
+      ],
+      "good": "Çoğunlukla iyiye yorulur. Yeni bir dönem, bağlılık ve sevinç olarak okunur.",
+      "match": [
+        "evlenmek",
+        "evleniyordum",
+        "evlendim",
+        "evleniyor",
+        "evlenmiştim",
+        "evliydim",
+        "nikah",
+        "nikâh",
+        "nikahım"
+      ]
+    },
+    "en": {
+      "name": "Getting married",
+      "title": "Dreaming of getting married",
+      "short": "Getting married in a dream usually points to a new chapter, committing to a plan or decision, and a happy heart.",
+      "meaning": [
+        "You don't need any real wedding plans to dream of getting married; it's a very common dream. In old readings marriage means two things joining together, whether that's a new job, a new friendship or a decision you've been weighing. A peaceful marriage dream is said to mean a promise will be kept and something good is starting.",
+        "If you're about to commit to a school, a job or a city, the dream may be about that commitment. Feeling happy in the dream suggests you trust your choice. Feeling uneasy may mean you want a little more time to think, which is completely fine."
+      ],
+      "variants": [
+        [
+          "Marrying a stranger",
+          "Marrying someone you don't recognise means something new and unfamiliar is coming into your life, usually a chance."
+        ],
+        [
+          "Being forced to marry",
+          "An unwanted marriage reflects feeling trapped by a responsibility. Practising saying no could help."
+        ],
+        [
+          "Seeing yourself already married",
+          "Waking up married in the dream points to wanting to feel settled and secure."
+        ],
+        [
+          "Getting married again",
+          "Marrying again while already married is read as old bonds being refreshed with new energy."
+        ]
+      ],
+      "good": "Mostly a good sign of a new chapter, commitment and joy.",
+      "match": [
+        "married",
+        "getting married",
+        "got married",
+        "marry",
+        "marrying",
+        "marriage",
+        "wedding ceremony"
+      ]
+    }
+  },
+  {
+    "id": "own-wedding",
+    "cat": "events",
+    "related": [
+      "getting-married",
+      "trying-on-wedding-dress",
+      "engagement",
+      "dancing"
+    ],
+    "tr": {
+      "name": "Kendi düğünün",
+      "title": "Rüyada kendi düğününü görmek",
+      "short": "Rüyada kendi düğününü görmek, sevinçli bir haberin, kutlanacak bir başarının ve etrafındaki insanlarla güzel günlerin işareti sayılır.",
+      "meaning": [
+        "Davul zurna, halay, gelinlik ve kalabalık bir aile: kendi düğününü görmek renkli bir rüyadır. Eski tabirlerde düğün, kalabalık ve sevinçli bir toplantıya, emeğinin kutlanacağı bir güne yorulur. Bazı yorumlarda çok gürültülü bir düğün, tersine sakin bir dönem geçireceğin şeklinde okunur.",
+        "Bu rüya çoğu zaman görülmek, sevilmek ve önemsenmek isteğinden gelir. Hayatında bir başarıyı paylaşmak istediğin ya da ailenle daha çok bir arada olmayı özlediğin bir dönemde olabilirsin. Rüyada kimlerin orada olduğuna bak, onlar şu an yanında olmasını istediğin insanlar olabilir."
+      ],
+      "variants": [
+        [
+          "Rüyada düğününde damadın yüzünü görmemek",
+          "Eşin belli olmayan bir düğün, kişiden çok kutlama hissine odaklandığını gösterir. Yeni bir döneme hazırlığa yorulur."
+        ],
+        [
+          "Rüyada düğünde halay çekmek",
+          "Halay çekmek, ailenle ve arkadaşlarınla birlik olacağın neşeli günlere işaret eder."
+        ],
+        [
+          "Rüyada düğünün iptal olması",
+          "Düğünün yarıda kalması, bir planın ertelenmesinden kaygılandığını anlatır. Gerçekte bir şeyin bozulacağı anlamına gelmez."
+        ],
+        [
+          "Rüyada düğününde ağlamak",
+          "Kendi düğününde ağlamak, sevinç gözyaşı olarak okunur ve mutlu bir haberin geleceği söylenir."
+        ],
+        [
+          "Rüyada kına gecesi",
+          "Kına gecesi görmek, kadın dostlarınla dolu, şarkılı ve duygusal bir buluşmaya yorulur."
+        ]
+      ],
+      "good": "Genelde çok iyiye yorulur. Kutlama, sevinç ve sevdiklerinle bir arada olmak olarak okunur.",
+      "match": [
+        "düğünüm",
+        "kendi düğünüm",
+        "düğünümde",
+        "gelin oldum",
+        "gelin olmuşum",
+        "kına gecem",
+        "düğünümüz"
+      ]
+    },
+    "en": {
+      "name": "Your own wedding",
+      "title": "Dreaming of your own wedding",
+      "short": "Dreaming of your own wedding is read as happy news, an achievement to celebrate and good days with the people around you.",
+      "meaning": [
+        "Music, dancing, a white dress and a crowd of relatives: your own wedding is a colourful dream. Old readings link a wedding with a big, cheerful gathering and a day when your efforts get celebrated. Some say a very loud wedding in a dream actually means a calm stretch ahead.",
+        "Often this dream comes from wanting to be seen and cared about. You may want to share a success, or miss having the family all together. Look at who was there in the dream; those are probably the people you want close to you right now."
+      ],
+      "variants": [
+        [
+          "Not seeing the groom's face",
+          "A wedding where the partner is a blur shows you're focused on the celebration more than on a person. It's about getting ready for a new phase."
+        ],
+        [
+          "Dancing at your wedding",
+          "Dancing in a line with family, as at Turkish weddings, points to cheerful days spent together."
+        ],
+        [
+          "Your wedding being called off",
+          "A cancelled wedding reflects worry about a plan being delayed, not a real break-up."
+        ],
+        [
+          "Crying at your own wedding",
+          "Tears at your wedding are read as tears of joy and a sign of happy news."
+        ],
+        [
+          "A henna night",
+          "A henna night, the women-only party before a Turkish wedding, points to an emotional, song-filled evening with your friends."
+        ]
+      ],
+      "good": "Usually a very good sign of celebration, joy and togetherness.",
+      "match": [
+        "my wedding",
+        "my own wedding",
+        "i was the bride",
+        "our wedding",
+        "my wedding day",
+        "henna night"
+      ]
+    }
+  },
+  {
+    "id": "friends-wedding",
+    "cat": "events",
+    "related": [
+      "own-wedding",
+      "getting-married",
+      "dancing",
+      "reunion"
+    ],
+    "tr": {
+      "name": "Arkadaşın düğünü",
+      "title": "Rüyada arkadaşın düğününü görmek",
+      "short": "Rüyada bir arkadaşının düğününe gitmek, onunla aranın güzelleşeceğine ve yakında birlikte sevineceğiniz bir habere yorulur.",
+      "meaning": [
+        "Bir arkadaşının gelin olduğunu ya da düğününde dans ettiğini görmek, çoğu zaman o kişiye duyduğun sevgiyi anlatır. Eski tabirlerde başkasının düğününe katılmak, sevinçli bir davete, kalabalık bir sofraya ve güzel bir habere işaret eder. Düğünde mutlu olduysan, bu sevincin senin hayatına da yansıyacağı söylenir.",
+        "Bazen bu rüya, arkadaşının hayatında bir şeyler değişirken senin geride kalacağın endişesini de taşır. Okul bitince, biri taşınınca ya da bir arkadaş yeni bir gruba girince bu his doğaldır. Ona bir mesaj atmak ya da birlikte vakit planlamak, aradaki bağı tazeler."
+      ],
+      "variants": [
+        [
+          "Rüyada en yakın arkadaşının düğünü",
+          "En yakın arkadaşının düğünü, onun hayatındaki bir başarıya ortak olacağına yorulur. Aranızdaki bağın güçleneceği söylenir."
+        ],
+        [
+          "Rüyada arkadaşın düğününde nedime olmak",
+          "Nedime olmak, birinin sana güvendiğini ve önemli bir anında yanında olmanı istediğini gösterir."
+        ],
+        [
+          "Rüyada arkadaşın düğününe davet edilmemek",
+          "Davet edilmemek, dışarıda kalma korkusunu anlatır. Çoğu zaman gerçek bir dışlanmaya işaret etmez."
+        ],
+        [
+          "Rüyada kardeşin düğünü",
+          "Kardeşinin evlendiğini görmek, ailede sevinçli bir gelişmeye ve kardeşinle daha yakın olacağına yorulur."
+        ]
+      ],
+      "good": "İyiye yorulur. Sevinçli haber, davet ve arkadaşlığın güçlenmesi olarak okunur.",
+      "match": [
+        "arkadaşımın düğünü",
+        "arkadaşımın düğününe",
+        "düğüne gittim",
+        "düğündeydim",
+        "düğün",
+        "nedime",
+        "kardeşimin düğünü",
+        "kuzenimin düğünü"
+      ]
+    },
+    "en": {
+      "name": "A friend's wedding",
+      "title": "Dreaming of a friend's wedding",
+      "short": "Going to a friend's wedding in a dream suggests your bond with them will grow and some shared good news is on the way.",
+      "meaning": [
+        "Seeing a friend as a bride, or dancing at her wedding, usually reflects how much you care about her. Old readings say attending someone else's wedding means a happy invitation, a full table and good news. If you were happy at the wedding, that joy is said to spill into your own life too.",
+        "Sometimes the dream also carries a worry about being left behind while a friend's life changes. When school ends, someone moves away or a friend joins a new circle, that feeling is natural. Sending her a message or planning time together keeps the bond fresh."
+      ],
+      "variants": [
+        [
+          "Your best friend's wedding",
+          "Your best friend getting married means you'll share in one of her big wins, and your friendship will grow stronger."
+        ],
+        [
+          "Being a bridesmaid",
+          "Being a bridesmaid shows someone trusts you and wants you there for an important moment."
+        ],
+        [
+          "Not being invited to a friend's wedding",
+          "Missing an invitation reflects fear of being left out, rarely an actual snub."
+        ],
+        [
+          "Your sibling's wedding",
+          "A brother or sister marrying points to happy family news and getting closer to them."
+        ]
+      ],
+      "good": "A good sign of happy news, invitations and a stronger friendship.",
+      "match": [
+        "friend's wedding",
+        "friends wedding",
+        "went to a wedding",
+        "at a wedding",
+        "bridesmaid",
+        "sister's wedding",
+        "wedding guest"
+      ]
+    }
+  },
+  {
+    "id": "engagement",
+    "cat": "events",
+    "related": [
+      "getting-married",
+      "own-wedding",
+      "receiving-gift",
+      "holding-hands"
+    ],
+    "tr": {
+      "name": "Nişanlanmak",
+      "title": "Rüyada nişanlanmak",
+      "short": "Rüyada nişanlanmak, verdiğin ya da sana verilen bir sözün tutulacağına ve yeni bir başlangıcın ilk adımına yorulur.",
+      "meaning": [
+        "Nişan, düğünden önceki o heyecanlı bekleme dönemidir; rüyada da çoğu zaman bir şeyin eşiğinde olmayı anlatır. Eski tabirlerde nişanlanmak, bir anlaşmanın yapılacağına, bir işin sözünün alınacağına ve aileyle ilgili güzel bir habere yorulur. Parmağına yüzük takılması uğurlu bir bağlantı sayılır.",
+        "Bir başvurunun sonucunu, bir teklifin cevabını ya da kesinleşmemiş bir planı bekliyor olabilirsin. Nişan rüyası, işlerin doğru yöne gittiğini ama biraz daha zaman istediğini söyler. Heyecanlıysan beklediğin şey sana iyi gelecek demektir."
+      ],
+      "variants": [
+        [
+          "Rüyada nişan yüzüğü takmak",
+          "Yüzük takmak, birine ya da bir hedefe söz verdiğini gösterir. O söze sadık kalacağına yorulur."
+        ],
+        [
+          "Rüyada nişanın atılması",
+          "Nişanın bozulması, bir planın değişebileceği kaygısını anlatır. Çoğu zaman sadece bir tedirginliktir."
+        ],
+        [
+          "Rüyada söz kesilmesi",
+          "Söz ya da kız isteme töreni görmek, iki aile ya da iki çevre arasında güzel bir yakınlaşmaya işaret eder."
+        ],
+        [
+          "Rüyada arkadaşının nişanlandığını görmek",
+          "Bir arkadaşının nişanlanması, onun hayatındaki güzel bir gelişmeye ortak olacağın şeklinde okunur."
+        ]
+      ],
+      "good": "İyiye yorulur. Söz, anlaşma ve yeni bir dönemin başlangıcı olarak okunur.",
+      "match": [
+        "nişanlanmak",
+        "nişanlandım",
+        "nişanlanıyordum",
+        "nişanım",
+        "nişan töreni",
+        "nişan yüzüğü",
+        "söz kesildi",
+        "kız isteme"
+      ]
+    },
+    "en": {
+      "name": "Engagement",
+      "title": "Dreaming of getting engaged",
+      "short": "Getting engaged in a dream points to a promise being kept and the first step of a new beginning.",
+      "meaning": [
+        "An engagement is the excited waiting time before a wedding, and in dreams it usually means being on the edge of something. Old readings link it with an agreement being made, a deal being promised and good family news. A ring slipped onto your finger is read as a lucky connection.",
+        "You might be waiting for an application result, the answer to an offer or a plan that isn't settled yet. The dream suggests things are heading the right way but need a little more time. If you felt excited, whatever you're waiting for will likely be good for you."
+      ],
+      "variants": [
+        [
+          "Putting on an engagement ring",
+          "Wearing the ring means you've made a promise to someone or to a goal, and you'll keep it."
+        ],
+        [
+          "An engagement being broken off",
+          "A broken engagement reflects worry that a plan might change. It's usually just nerves."
+        ],
+        [
+          "A family asking for your hand",
+          "A formal visit to ask for a bride's hand, a Turkish custom, points to two families or circles growing closer."
+        ],
+        [
+          "A friend getting engaged",
+          "A friend's engagement means you'll share in some lovely news in her life."
+        ]
+      ],
+      "good": "A good sign of promises, agreements and new beginnings.",
+      "match": [
+        "engaged",
+        "engagement",
+        "got engaged",
+        "engagement ring",
+        "proposal",
+        "proposed to me",
+        "engagement party"
+      ]
+    }
+  },
+  {
+    "id": "trying-on-wedding-dress",
+    "cat": "events",
+    "related": [
+      "own-wedding",
+      "getting-married",
+      "shopping",
+      "engagement"
+    ],
+    "tr": {
+      "name": "Gelinlik denemek",
+      "title": "Rüyada gelinlik denemek",
+      "short": "Rüyada gelinlik denemek, kendini yeni bir rolde hayal ettiğini ve hayatında bir değişime hazırlandığını gösterir; genelde sevince yorulur.",
+      "meaning": [
+        "Aynanın karşısında bir gelinliği üstüne geçirip kendine bakmak, evlilikten çok kendini yeni bir halde görme isteğini anlatır. Eski tabirlerde gelinlik giymek, temizliğe, saygınlığa ve yakında gelecek bir sevince yorulur. Gelinliğin üstüne tam oturması, planlarının sana uyduğu şeklinde okunur.",
+        "Görünüşünde, tarzında ya da hayatındaki yerinde bir değişiklik düşünüyor olabilirsin. Rüyada gelinlikle kendini güzel bulduysan özgüvenin artıyor demektir. Gelinlik dar ya da rahatsız geldiyse, sana ait olmayan bir beklentiye uymaya çalışıyor olabilirsin."
+      ],
+      "variants": [
+        [
+          "Rüyada gelinliğin olmaması",
+          "Gelinliğin bir türlü olmaması, bir şeyin sana uymadığı hissini anlatır. Kendi tarzını aramaya yorulur."
+        ],
+        [
+          "Rüyada gelinlik seçmek",
+          "Birçok gelinlik arasında seçim yapmak, önündeki seçenekler arasında karar verme aşamasında olduğunu gösterir."
+        ],
+        [
+          "Rüyada annenle gelinlik bakmak",
+          "Annenle gelinlik denemek, onunla aranızdaki yakınlığa ve onun desteğine yorulur."
+        ],
+        [
+          "Rüyada gelinliğin yırtılması",
+          "Gelinliğin yırtılması, bir planın beklediğin gibi gitmeyeceği endişesini anlatır. Küçük bir aksilik olarak okunur."
+        ]
+      ],
+      "good": "İyiye yorulur. Yeni bir dönem, özgüven ve yaklaşan bir sevinç olarak okunur.",
+      "match": [
+        "gelinlik denedim",
+        "gelinlik denemek",
+        "gelinlik giydim",
+        "gelinlik giyiyordum",
+        "gelinlik bakıyordum",
+        "gelinlikçi",
+        "gelinlik prova"
+      ]
+    },
+    "en": {
+      "name": "Trying on a wedding dress",
+      "title": "Dreaming of trying on a wedding dress",
+      "short": "Trying on a wedding dress in a dream shows you're picturing yourself in a new role and getting ready for change; it usually points to joy.",
+      "meaning": [
+        "Standing in front of a mirror in a wedding dress says less about marriage and more about seeing yourself differently. Old readings link wearing a bridal gown with respect, a fresh start and happiness coming soon. A dress that fits perfectly is read as plans that suit you well.",
+        "You may be thinking about changing your look, your style or your place in things. If you liked what you saw in the mirror, your confidence is growing. If the dress felt tight or wrong, you might be trying to fit an expectation that isn't really yours."
+      ],
+      "variants": [
+        [
+          "Nothing fitting you",
+          "No dress fitting suggests something in your life doesn't suit you. You're looking for your own style."
+        ],
+        [
+          "Choosing between dresses",
+          "Picking from many dresses shows you're deciding between several options."
+        ],
+        [
+          "Trying on dresses with your mum",
+          "Shopping for a dress with your mother points to closeness and her support."
+        ],
+        [
+          "The dress tearing",
+          "A ripped dress reflects worry that a plan won't go as hoped. Read as a small hiccup."
+        ]
+      ],
+      "good": "A good sign of a new phase, confidence and joy on the way.",
+      "match": [
+        "trying on a wedding dress",
+        "tried on a wedding dress",
+        "wearing a wedding dress",
+        "wedding dress shopping",
+        "bridal shop",
+        "bridal fitting"
+      ]
+    }
+  },
+  {
+    "id": "divorce",
+    "cat": "events",
+    "related": [
+      "breaking-up",
+      "arguing",
+      "getting-married",
+      "forgiving"
+    ],
+    "tr": {
+      "name": "Boşanmak",
+      "title": "Rüyada boşanmak",
+      "short": "Rüyada boşanmak, hayatında bir şeyi geride bırakma isteğini anlatır; eski tabirlerde ise çoğu zaman bir sıkıntıdan ayrılmaya ve rahatlamaya yorulur.",
+      "meaning": [
+        "Boşanma rüyası evli olmayanlar tarafından da görülür, çünkü burada konu çoğu zaman bir eş değil, bir bağdır. Eski tabirlerde boşanmak, seni yoran bir işten, bir alışkanlıktan ya da bir ortamdan ayrılmaya yorulur. Sakin geçen bir boşanma, bir derdin kendi kendine çözülmesi olarak okunur.",
+        "Bu aralar bir arkadaşlıktan, bir gruptan ya da bir plandan uzaklaşmayı düşünüyor olabilirsin. Ailende bir gerginlik varsa da bu rüya onu yansıtabilir. Rüyadaki duygu yol gösterir: hafiflediysen bırakmaya hazırsın, üzüldüysen o bağa hâlâ değer veriyorsun demektir."
+      ],
+      "variants": [
+        [
+          "Rüyada anne ve babanın boşanması",
+          "Ebeveynlerinin ayrıldığını görmek, evdeki bir gerginlikten etkilendiğini gösterir. Gerçekte bir ayrılık anlamına gelmez, konuşmak rahatlatır."
+        ],
+        [
+          "Rüyada arkadaşının boşanması",
+          "Bir arkadaşının boşanması, onun bir değişiklik yaşayacağına ve senin desteğine ihtiyaç duyacağına yorulur."
+        ],
+        [
+          "Rüyada boşanıp sevinmek",
+          "Boşandıktan sonra rahatlamak, üstündeki bir yükten kurtulacağın şeklinde çok iyiye yorulur."
+        ],
+        [
+          "Rüyada boşanmak isteyip boşanamamak",
+          "Ayrılmak isteyip izin verilmemesi, kendine alan açmakta zorlandığını gösterir."
+        ]
+      ],
+      "good": "Tersine okunur ve çoğu zaman rahatlamaya yorulur. Gerçek bir ayrılığın habercisi sayılmaz.",
+      "match": [
+        "boşanmak",
+        "boşandım",
+        "boşanıyordum",
+        "boşanıyorlardı",
+        "boşanma",
+        "boşanmışlar",
+        "ayrıldılar",
+        "annemle babam boşanıyordu"
+      ]
+    },
+    "en": {
+      "name": "Divorce",
+      "title": "Dreaming of divorce",
+      "short": "Dreaming of divorce reflects a wish to leave something behind; old readings mostly see it as stepping away from a worry and feeling relief.",
+      "meaning": [
+        "People who aren't married dream of divorce too, because the dream is usually about a bond, not a spouse. Old readings say divorce means parting from a tiring job, habit or situation. A calm divorce in a dream is read as a problem quietly solving itself.",
+        "You might be thinking of stepping back from a friendship, a group or a plan. Tension at home can also show up this way. Let the feeling guide you: if you felt lighter, you're ready to let go; if you felt sad, that bond still matters to you."
+      ],
+      "variants": [
+        [
+          "Your parents divorcing",
+          "Seeing your parents split up shows tension at home is affecting you. It doesn't predict a real separation, and talking helps."
+        ],
+        [
+          "A friend getting divorced",
+          "A friend's divorce means she'll go through a change and might lean on you."
+        ],
+        [
+          "Getting divorced and feeling happy",
+          "Feeling relieved after a divorce is a very good sign of a burden lifting."
+        ],
+        [
+          "Wanting a divorce but not getting one",
+          "Being refused a divorce shows you're finding it hard to make space for yourself."
+        ]
+      ],
+      "good": "Read in reverse, usually as relief. It isn't a sign of a real separation.",
+      "match": [
+        "divorce",
+        "divorced",
+        "divorcing",
+        "getting divorced",
+        "parents divorcing",
+        "split up"
+      ]
+    }
+  },
+  {
+    "id": "breaking-up",
+    "cat": "events",
+    "related": [
+      "divorce",
+      "being-cheated-on",
+      "arguing",
+      "making-up"
+    ],
+    "tr": {
+      "name": "Ayrılmak",
+      "title": "Rüyada ayrılmak",
+      "short": "Rüyada biriyle ayrılmak, o bağla ilgili bir kaygıyı ya da değişim isteğini anlatır; tabirlerde ise çoğu zaman bağın güçlenmesine tersine yorulur.",
+      "meaning": [
+        "Sevdiğin biriyle yollarını ayırdığını görmek, uyandığında bile insanın içinde bir burukluk bırakır. Eski tabirlerde ayrılık rüyası çoğu zaman tersine okunur ve araya giren küçük bir küskünlüğün geçeceğine, ilişkinin tazeleneceğine yorulur. Ağlayarak ayrılmak ise içteki bir sıkıntının akıp gideceği şeklinde yorumlanır.",
+        "Bir arkadaşınla ya da sevdiğin biriyle aranızda konuşulmamış bir mesele varsa bu rüya onu öne çıkarabilir. Bazen de sadece kaybetme korkusudur. Rüyadan sonra o kişiyle küçük bir sohbet etmek, büyüttüğün endişenin gerçekte o kadar büyük olmadığını gösterebilir."
+      ],
+      "variants": [
+        [
+          "Rüyada en yakın arkadaşınla ayrılmak",
+          "En yakın arkadaşınla bozuşmak, aranızdaki bağın sana ne kadar önemli olduğunu gösterir. Tersine, dostluğun güçlenmesine yorulur."
+        ],
+        [
+          "Rüyada sevgilinden ayrılmak",
+          "Sevgilinden ayrılmak, ilişkide söylenmemiş bir isteğin olduğunu düşündürür. Açık konuşmak aranızı güzelleştirir."
+        ],
+        [
+          "Rüyada ayrılıp barışmak",
+          "Ayrılıp sonra barışmak çok iyiye yorulur. Bir küskünlüğün tatlıya bağlanacağı söylenir."
+        ],
+        [
+          "Rüyada ayrılık mektubu almak",
+          "Bir veda mesajı almak, bir dönemin kapandığını ve yenisine yer açıldığını anlatır."
+        ]
+      ],
+      "good": "Kötüye yorulmaz. Çoğu zaman tersine, bağın tazelenmesi olarak okunur.",
+      "match": [
+        "ayrılmak",
+        "ayrıldık",
+        "ayrıldım",
+        "ayrılıyorduk",
+        "benden ayrıldı",
+        "terk etti",
+        "terk edildim",
+        "küstük",
+        "bozuştuk"
+      ]
+    },
+    "en": {
+      "name": "Breaking up",
+      "title": "Dreaming of breaking up",
+      "short": "Breaking up in a dream reflects worry about a bond or a wish for change; old readings often see it in reverse, as the bond growing stronger.",
+      "meaning": [
+        "Parting ways with someone you love leaves a little ache even after you wake. Old dream books often read break-ups in reverse: a small falling-out will pass and the relationship will feel fresh again. Crying as you say goodbye is read as a hidden sadness finally flowing away.",
+        "If there's something unspoken between you and a friend or someone close, this dream can bring it up. Sometimes it's simply fear of losing them. A short, honest chat after the dream often shows the worry was much smaller than it seemed at night."
+      ],
+      "variants": [
+        [
+          "Falling out with your best friend",
+          "Breaking up with your best friend shows how much she means to you. It's read in reverse as the friendship getting stronger."
+        ],
+        [
+          "Breaking up with your partner",
+          "A break-up with a partner hints at an unspoken wish in the relationship. Saying it out loud helps."
+        ],
+        [
+          "Breaking up and getting back together",
+          "Splitting and making up is a lovely sign that a quarrel will end sweetly."
+        ],
+        [
+          "Receiving a goodbye message",
+          "Getting a farewell note means a chapter is closing and making room for a new one."
+        ]
+      ],
+      "good": "Not a bad sign. It's often read in reverse, as the bond being renewed.",
+      "match": [
+        "break up",
+        "breaking up",
+        "broke up",
+        "dumped",
+        "left me",
+        "we split",
+        "falling out",
+        "fell out"
+      ]
+    }
+  },
+  {
+    "id": "kissing",
+    "cat": "events",
+    "related": [
+      "hugging",
+      "holding-hands",
+      "forgiving",
+      "making-up"
+    ],
+    "tr": {
+      "name": "Öpmek",
+      "title": "Rüyada öpmek",
+      "short": "Rüyada birini öpmek ya da öpülmek, sevgiye, barışa ve o kişiyle aranızdaki yakınlığın artmasına yorulur.",
+      "meaning": [
+        "Eski tabirlerde öpmek, sevgi ve iyi niyet göstermek demektir. Annenin elini öpmek, bir arkadaşı yanaktan öpmek ya da birinin alnından öpmesi, aranızda bir gönül borcunun ve karşılıklı iyiliğin olduğuna yorulur. Öpüldüğün kişiden sana bir fayda ya da güzel bir söz geleceği söylenir.",
+        "Bu rüya çoğu zaman şefkat ve yakınlık isteğini anlatır. Birine sevgini göstermek isteyip çekiniyorsan ya da birinden takdir bekliyorsan rüya bunu dile getirebilir. Öpücük sıcak geldiyse ilişkilerinde huzurlu bir dönem var, tuhaf geldiyse birine sınır koyman gerekebilir."
+      ],
+      "variants": [
+        [
+          "Rüyada el öpmek",
+          "Bir büyüğün elini öpmek, saygıya ve ondan alacağın içten bir iyi dileğe yorulur. Bayram sabahı gibi sıcak bir sevinç sayılır."
+        ],
+        [
+          "Rüyada yanaktan öpmek",
+          "Yanaktan öpmek, dostluğun ve samimiyetin artacağına işaret eder."
+        ],
+        [
+          "Rüyada alnından öpülmek",
+          "Alnından öpülmek, birinin seni koruduğuna ve sana güvendiğine yorulur."
+        ],
+        [
+          "Rüyada tanımadığın birini öpmek",
+          "Yabancı birini öpmek, hayatına girecek yeni bir arkadaşlığa ya da yeni bir fikre işaret eder."
+        ],
+        [
+          "Rüyada bebek öpmek",
+          "Bir bebeği öpmek, saf ve temiz bir sevince, küçük ama içten bir mutluluğa yorulur."
+        ]
+      ],
+      "good": "Genelde iyiye yorulur. Sevgi, barış ve karşılıklı iyilik olarak okunur.",
+      "match": [
+        "öpmek",
+        "öptüm",
+        "öpüyordum",
+        "öptü",
+        "öpüştük",
+        "öpücük",
+        "el öptüm",
+        "yanağımdan öptü"
+      ]
+    },
+    "en": {
+      "name": "Kissing",
+      "title": "Dreaming of kissing",
+      "short": "Kissing or being kissed in a dream points to affection, peace and growing closeness with that person.",
+      "meaning": [
+        "In old readings a kiss stands for love and goodwill. Kissing your mother's hand, a friend's cheek or being kissed on the forehead means there is kindness flowing both ways between you. The person who kisses you is said to bring you something good, often a kind word or a helping hand.",
+        "Most of the time this dream is about wanting warmth and closeness. If you'd like to show someone you care but feel shy, or you're hoping for some appreciation, the dream may be saying so. A warm kiss suggests calm relationships; an odd one may mean a boundary needs setting."
+      ],
+      "variants": [
+        [
+          "Kissing an elder's hand",
+          "Kissing an elder's hand, a Turkish gesture of respect, is read as receiving their warm good wishes."
+        ],
+        [
+          "A kiss on the cheek",
+          "A cheek kiss points to friendship and warmth growing."
+        ],
+        [
+          "Being kissed on the forehead",
+          "A forehead kiss means someone is looking out for you and trusts you."
+        ],
+        [
+          "Kissing a stranger",
+          "Kissing someone you don't know points to a new friendship or a new idea arriving."
+        ],
+        [
+          "Kissing a baby",
+          "Kissing a baby means a small, sincere happiness."
+        ]
+      ],
+      "good": "Usually a good sign of affection, peace and kindness.",
+      "match": [
+        "kiss",
+        "kissed",
+        "kissing",
+        "kisses",
+        "kiss on the cheek",
+        "kissed my hand"
+      ]
+    }
+  },
+  {
+    "id": "hugging",
+    "cat": "events",
+    "related": [
+      "kissing",
+      "holding-hands",
+      "reunion",
+      "making-up"
+    ],
+    "tr": {
+      "name": "Sarılmak",
+      "title": "Rüyada sarılmak",
+      "short": "Rüyada birine sarılmak, o kişiyle aranızdaki sevginin, desteğin ve özlemin işareti olarak yorumlanır.",
+      "meaning": [
+        "Sarılmak, sözsüz söylenen en sıcak şeydir ve rüyada da çoğu zaman öyle okunur. Eski tabirlerde birine sarılmak, onunla uzun ömürlü bir dostluğa, karşılıklı yardımlaşmaya ve hasretin bitmesine yorulur. Uzaktaki birine sarılmak, ondan yakında haber alacağın şeklinde yorumlanır.",
+        "Bu aralar birinin yanında olmasına ya da sadece anlaşılmaya ihtiyaç duyuyor olabilirsin. Sarıldığın kişi rüyada kimdi, ona bak: belki onu özlüyorsun, belki de ona bir şey söylemen gerekiyor. Rüyada içinin ısındığını hissettiysen, çevrende sana destek olacak insanlar var demektir."
+      ],
+      "variants": [
+        [
+          "Rüyada annene sarılmak",
+          "Annene sarılmak, ondan güç alacağın ve aranızdaki bağın derinleşeceği bir döneme yorulur."
+        ],
+        [
+          "Rüyada küs olduğun biriyle sarılmak",
+          "Küs olduğun biriyle sarılmak, barışın yakın olduğunu gösterir."
+        ],
+        [
+          "Rüyada sarılıp ağlamak",
+          "Sarılıp ağlamak, içindeki bir yükü paylaşınca hafifleyeceğine işaret eder."
+        ],
+        [
+          "Rüyada uzun süre görmediğin birine sarılmak",
+          "Özlediğin birine sarılmak, bir kavuşmaya ya da ondan gelecek güzel bir habere yorulur."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Sevgi, destek ve kavuşma olarak okunur.",
+      "match": [
+        "sarılmak",
+        "sarıldım",
+        "sarılıyordum",
+        "sarıldı",
+        "sarıldık",
+        "kucaklaştık",
+        "bana sarıldı",
+        "sarılıp"
+      ]
+    },
+    "en": {
+      "name": "Hugging",
+      "title": "Dreaming of hugging someone",
+      "short": "Hugging someone in a dream is read as love, support and missing that person, and often as a reunion to come.",
+      "meaning": [
+        "A hug says the warmest things without words, and dream books read it that way too. Old readings link hugging someone with a long friendship, helping each other out and an end to missing them. Hugging someone who lives far away is said to mean news from them soon.",
+        "You may need someone beside you right now, or simply to feel understood. Think about who you hugged in the dream. Maybe you miss them, or maybe there's something you want to tell them. If the hug left you warm inside, there are people around you ready to support you."
+      ],
+      "variants": [
+        [
+          "Hugging your mother",
+          "Hugging your mum means drawing strength from her and growing closer."
+        ],
+        [
+          "Hugging someone you've fallen out with",
+          "A hug with someone you're not speaking to means making up is close."
+        ],
+        [
+          "Hugging and crying",
+          "Crying in someone's arms means sharing a burden will make it lighter."
+        ],
+        [
+          "Hugging someone you haven't seen in years",
+          "Hugging someone you miss points to a reunion or happy news from them."
+        ]
+      ],
+      "good": "A very good sign of love, support and coming back together.",
+      "match": [
+        "hug",
+        "hugged",
+        "hugging",
+        "hugs",
+        "embraced me",
+        "held me tight",
+        "cuddle"
+      ]
+    }
+  },
+  {
+    "id": "holding-hands",
+    "cat": "events",
+    "related": [
+      "hugging",
+      "kissing",
+      "barefoot",
+      "being-saved"
+    ],
+    "tr": {
+      "name": "El ele tutuşmak",
+      "title": "Rüyada el ele tutuşmak",
+      "short": "Rüyada biriyle el ele tutuşmak, o kişiyle aranızdaki güvene, dayanışmaya ve birlikte atılacak bir adıma yorulur.",
+      "meaning": [
+        "Birinin elini tutmak, onun yanında olduğunu söylemenin en basit yoludur. Eski tabirlerde el ele yürümek, bir işte ortaklığa, yardımlaşmaya ve yalnız kalmayacağına işaret eder. Bir çocuğun elini tutmak, sana emanet edilen bir sorumluluğu güzelce taşıyacağın şeklinde okunur.",
+        "Yeni bir okul, yeni bir iş ya da yeni bir şehir gibi bir başlangıçtaysan bu rüya, yanında güvenebileceğin birini istediğini gösterebilir. El ele tuttuğun kişi tanıdıksa, ona gerçekten güvenebileceğine yorulur. Elin bırakıldıysa, biraz kendi ayaklarının üstünde durma zamanı gelmiş olabilir."
+      ],
+      "variants": [
+        [
+          "Rüyada annenin elini tutmak",
+          "Annenin elini tutmak, çocukluktaki güven duygusuna ve onun desteğine yorulur."
+        ],
+        [
+          "Rüyada arkadaşınla el ele yürümek",
+          "Bir arkadaşınla el ele yürümek, ortak bir hedef ya da birlikte yapacağınız güzel bir işe işaret eder."
+        ],
+        [
+          "Rüyada elini bırakmak",
+          "Birinin elini bırakması, bir konuda bağımsız olman gerektiğine yorulur. Kötü bir ayrılık anlamına gelmez."
+        ],
+        [
+          "Rüyada halka olup el ele tutuşmak",
+          "Birçok kişiyle el ele halka olmak, kalabalık bir dost çevresine ve birlik duygusuna işaret eder."
+        ]
+      ],
+      "good": "İyiye yorulur. Güven, ortaklık ve yalnız olmadığın hissi olarak okunur.",
+      "match": [
+        "el ele",
+        "elimi tuttu",
+        "elini tuttum",
+        "el ele tutuştuk",
+        "el ele yürüdük",
+        "elimi tutuyordu",
+        "el ele tutuşmak"
+      ]
+    },
+    "en": {
+      "name": "Holding hands",
+      "title": "Dreaming of holding hands",
+      "short": "Holding hands in a dream points to trust, teamwork and a step you'll take together with someone.",
+      "meaning": [
+        "Taking someone's hand is the simplest way to say you're with them. Old readings say walking hand in hand means partnership, helping each other and not being left alone. Holding a child's hand means you'll carry a responsibility you've been trusted with very well.",
+        "If you're starting something new, like a school, a job or life in a new city, the dream may show you want someone dependable beside you. If you knew the person, it's read as a sign you really can rely on them. If they let go, it may be time to stand on your own feet a bit."
+      ],
+      "variants": [
+        [
+          "Holding your mother's hand",
+          "Holding your mum's hand brings back childhood safety and points to her support."
+        ],
+        [
+          "Walking hand in hand with a friend",
+          "Walking with a friend hand in hand points to a shared goal or project."
+        ],
+        [
+          "Someone letting go of your hand",
+          "Having your hand released means you need some independence in an area. It doesn't mean a painful parting."
+        ],
+        [
+          "Holding hands in a circle",
+          "A circle of people holding hands points to a wide group of friends and a sense of belonging."
+        ]
+      ],
+      "good": "A good sign of trust, partnership and not being alone.",
+      "match": [
+        "holding hands",
+        "held hands",
+        "held my hand",
+        "holding my hand",
+        "hand in hand",
+        "took my hand"
+      ]
+    }
+  },
+  {
+    "id": "being-cheated-on",
+    "cat": "events",
+    "related": [
+      "cheating-on-partner",
+      "breaking-up",
+      "arguing",
+      "forgiving"
+    ],
+    "tr": {
+      "name": "Aldatılmak",
+      "title": "Rüyada aldatılmak",
+      "short": "Rüyada aldatılmak çoğu zaman gerçek bir ihaneti değil, değer görmeme ya da ihmal edilme kaygısını anlatır; tabirlerde tersine sadakate yorulur.",
+      "meaning": [
+        "Sevdiğin birinin seni aldattığını görmek, uyanınca bile insanın canını sıkar. Eski tabirlerde bu rüya tersine okunur: aldatıldığını görmek, karşındakinin sana bağlılığına ve aranızdaki güvenin artacağına yorulur. Rüyanın gerçekte olacak bir şeyi haber verdiği düşünülmez.",
+        "Bu rüya genelde biraz geri planda kaldığını, yeterince ilgi görmediğini hissettiğin dönemlerde gelir. Bir arkadaşının başka biriyle daha çok vakit geçirmesi bile bu hissi uyandırabilir. Neye ihtiyacın olduğunu sakin bir dille söylemek, rüyadaki o kırgınlığı gerçekte gereksiz kılar."
+      ],
+      "variants": [
+        [
+          "Rüyada sevgilinin aldattığını görmek",
+          "Sevgilinin aldatması, ilişkide daha fazla ilgi ve güvence istediğini gösterir. Tersine bağlılığa yorulur."
+        ],
+        [
+          "Rüyada eşin aldattığını görmek",
+          "Eşin aldatması, gündelik koşuşturmada ihmal edildiğini hissetmene yorulur. Birlikte vakit geçirmek iyi gelir."
+        ],
+        [
+          "Rüyada en yakın arkadaşının arkandan iş çevirmesi",
+          "Bir arkadaşın güvenini boşa çıkarması, o dostluğun sana ne kadar önemli olduğunu gösterir."
+        ],
+        [
+          "Rüyada aldatıldığını öğrenip affetmek",
+          "Aldatıldığını öğrenip affetmek, kalbinin geniş olduğuna ve bir kırgınlığın geçeceğine işaret eder."
+        ]
+      ],
+      "good": "Kötüye yorulmaz. Tersine sadakat olarak okunur ve genelde ilgi ihtiyacını yansıtır.",
+      "match": [
+        "aldatılmak",
+        "aldatıldım",
+        "beni aldattı",
+        "beni aldatıyordu",
+        "aldatıyormuş",
+        "ihanet etti",
+        "beni başkasıyla"
+      ]
+    },
+    "en": {
+      "name": "Being cheated on",
+      "title": "Dreaming of being cheated on",
+      "short": "Being cheated on in a dream rarely means real betrayal; it usually reflects feeling overlooked, and old readings see it as loyalty.",
+      "meaning": [
+        "Dreaming that someone you love betrayed you can sour your whole morning. Traditional readings take it in reverse: being cheated on in a dream means the other person is loyal and trust between you will grow. The dream isn't seen as predicting anything that will really happen.",
+        "It tends to show up when you feel a little sidelined or not given enough attention. Even a friend spending more time with someone else can spark it. Saying calmly what you need usually makes that dream hurt disappear."
+      ],
+      "variants": [
+        [
+          "Your partner cheating on you",
+          "A cheating partner reflects wanting more attention and reassurance. Traditionally it means loyalty."
+        ],
+        [
+          "Your spouse cheating",
+          "A cheating spouse points to feeling neglected in the daily rush. Time together helps."
+        ],
+        [
+          "Your best friend betraying you",
+          "A friend going behind your back shows how much that friendship matters to you."
+        ],
+        [
+          "Being cheated on and forgiving",
+          "Forgiving a betrayal points to a big heart and a hurt that will pass."
+        ]
+      ],
+      "good": "Not a bad sign. Read in reverse as loyalty, and mostly about needing attention.",
+      "match": [
+        "cheated on me",
+        "being cheated on",
+        "he cheated",
+        "she cheated",
+        "cheating on me",
+        "betrayed me",
+        "unfaithful"
+      ]
+    }
+  },
+  {
+    "id": "cheating-on-partner",
+    "cat": "events",
+    "related": [
+      "being-cheated-on",
+      "apologizing",
+      "breaking-up",
+      "arguing"
+    ],
+    "tr": {
+      "name": "Aldatmak",
+      "title": "Rüyada aldatmak",
+      "short": "Rüyada birini aldatmak, kendine ya da bir sözüne ihanet etmiş gibi hissettiğin bir durumu anlatır; gerçek bir isteğe yorulmaz.",
+      "meaning": [
+        "Rüyada sevdiğin birini aldattığını görüp suçluluk duygusuyla uyanmak çok yaygındır ve kimseyi korkutmamalı. Eski tabirlerde bu rüya, bir işte verdiğin sözü yerine getirmekte zorlanacağına ya da enerjini iki şey arasında böldüğüne yorulur. Pişman olduğun bir rüya, vicdanının sağlam olduğunu gösterir.",
+        "Bir hobi, bir arkadaş grubu ya da yeni bir iş yüzünden birine eskisi kadar vakit ayıramıyor olabilirsin. Kendi istediğin şeylerle başkalarının beklentisi arasında kaldığın bir dönemin rüyası da olabilir. Neye öncelik vermek istediğini düşünmek, bu rüyanın tekrar etmesini azaltır."
+      ],
+      "variants": [
+        [
+          "Rüyada aldatıp pişman olmak",
+          "Pişmanlık duymak, bir konuda doğruyu yapmak istediğini ve dürüstlüğüne önem verdiğini gösterir."
+        ],
+        [
+          "Rüyada aldatırken yakalanmak",
+          "Yakalanmak, gizlediğin bir duygunun ya da kararın açığa çıkacağına yorulur. Genelde rahatlatıcı olur."
+        ],
+        [
+          "Rüyada aldattığını itiraf etmek",
+          "İtiraf etmek, içindeki bir yükü paylaşınca hafifleyeceğine işaret eder."
+        ],
+        [
+          "Rüyada tanıdık biriyle aldatmak",
+          "Tanıdık biri, o kişinin sahip olduğu bir özelliğe özendiğini gösterebilir. Romantik bir anlam taşımaz."
+        ]
+      ],
+      "good": "Kötüye yorulmaz. Genelde bölünmüş dikkatin ve vicdanın rüyası sayılır.",
+      "match": [
+        "aldatmak",
+        "aldattım",
+        "aldatıyordum",
+        "onu aldattım",
+        "sevgilimi aldattım",
+        "eşimi aldattım",
+        "ihanet ettim"
+      ]
+    },
+    "en": {
+      "name": "Cheating",
+      "title": "Dreaming of cheating on your partner",
+      "short": "Cheating in a dream reflects feeling you've let yourself or a promise down; it isn't read as a hidden wish.",
+      "meaning": [
+        "Waking up guilty after dreaming you cheated on someone is very common and nothing to panic about. Old readings link it with struggling to keep a promise, or with splitting your energy between two things. Feeling sorry in the dream shows your conscience is in good shape.",
+        "You might be spending less time with someone because of a hobby, a friend group or a new job. Or you could be caught between what you want and what others expect. Deciding what you want to put first tends to make this dream fade."
+      ],
+      "variants": [
+        [
+          "Cheating and feeling guilty",
+          "Regret shows you care about doing the right thing and value honesty."
+        ],
+        [
+          "Getting caught cheating",
+          "Being caught means a feeling or decision you've kept quiet will come out, usually to your relief."
+        ],
+        [
+          "Confessing that you cheated",
+          "Confessing points to a weight that lifts once you share it."
+        ],
+        [
+          "Cheating with someone you know",
+          "Someone familiar may stand for a quality of theirs you admire. It has no romantic meaning."
+        ]
+      ],
+      "good": "Not a bad sign. It's mostly about divided attention and a working conscience.",
+      "match": [
+        "i cheated",
+        "cheating on him",
+        "cheating on her",
+        "cheated on my partner",
+        "i was cheating",
+        "i was unfaithful"
+      ]
+    }
+  },
+  {
+    "id": "apologizing",
+    "cat": "events",
+    "related": [
+      "forgiving",
+      "making-up",
+      "arguing",
+      "hugging"
+    ],
+    "tr": {
+      "name": "Özür dilemek",
+      "title": "Rüyada özür dilemek",
+      "short": "Rüyada özür dilemek, içinde kalmış bir pişmanlığı bırakmaya hazır olduğunu ve bir ilişkinin onarılacağını gösterir.",
+      "meaning": [
+        "Rüyada birinden özür dilemek, gerçekte söyleyemediğin bir şeyi söyleme isteğini anlatır. Eski tabirlerde özür dilemek, gönlün temiz olduğuna, kırgınlıkların sona ereceğine ve iki kişi arasındaki bağın düzeleceğine yorulur. Özrün kabul edilmesi, çok tatlı bir barışa işaret eder.",
+        "Birine karşı kendini suçlu hissettiğin ya da yarım kalmış bir konuşman varsa bu rüya o konuyu kapatmak istediğini gösterir. Bazen de kendinden özür dilemen gerekir: fazla yorduğun, hor gördüğün yanlarından. Rüyadan sonra o kişiye küçük bir adım atmak sandığından kolay olabilir."
+      ],
+      "variants": [
+        [
+          "Rüyada annenden özür dilemek",
+          "Annenden özür dilemek, ona karşı bir mahcubiyet hissettiğine ve aranızın daha da yumuşayacağına yorulur."
+        ],
+        [
+          "Rüyada özrün kabul edilmemesi",
+          "Özrünün kabul edilmemesi, kendi kendini affetmekte zorlandığını gösterir. Biraz zaman ver."
+        ],
+        [
+          "Rüyada birinin senden özür dilemesi",
+          "Birinin senden özür dilemesi, hakkının teslim edileceğine ve bir kırgınlığın biteceğine işaret eder."
+        ],
+        [
+          "Rüyada ağlayarak özür dilemek",
+          "Ağlayarak özür dilemek, içindeki ağırlığın hafifleyeceği ve rahat bir döneme gireceğin şeklinde okunur."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Barış, temiz bir gönül ve onarılan bağlar olarak okunur.",
+      "match": [
+        "özür dilemek",
+        "özür diledim",
+        "özür diliyordum",
+        "özür diledi",
+        "benden özür diledi",
+        "affet beni dedim",
+        "kusura bakma"
+      ]
+    },
+    "en": {
+      "name": "Apologizing",
+      "title": "Dreaming of apologizing",
+      "short": "Apologizing in a dream shows you're ready to let go of a regret and that a relationship is about to mend.",
+      "meaning": [
+        "Saying sorry in a dream usually means you want to say something you haven't managed to say in real life. Old readings link apologizing with a clean heart, hurt feelings ending and two people getting back on good terms. Having your apology accepted is a particularly good sign.",
+        "If you feel guilty toward someone or there's a conversation left hanging, the dream shows you want to close it. Sometimes the apology is owed to yourself, for the parts of you you've pushed too hard. Taking a small step toward that person after the dream may be easier than you expect."
+      ],
+      "variants": [
+        [
+          "Apologizing to your mother",
+          "Saying sorry to your mum reflects a little guilt and points to things softening between you."
+        ],
+        [
+          "Your apology not being accepted",
+          "A refused apology suggests you're struggling to forgive yourself. Give it time."
+        ],
+        [
+          "Someone apologizing to you",
+          "Someone saying sorry to you means you'll be given your due and a hurt will end."
+        ],
+        [
+          "Apologizing in tears",
+          "A tearful apology means a heavy feeling will lift and calmer days will follow."
+        ]
+      ],
+      "good": "A very good sign of peace and mended bonds.",
+      "match": [
+        "apologize",
+        "apologise",
+        "apologized",
+        "apologised",
+        "apologizing",
+        "said sorry",
+        "saying sorry",
+        "apology"
+      ]
+    }
+  },
+  {
+    "id": "forgiving",
+    "cat": "events",
+    "related": [
+      "apologizing",
+      "making-up",
+      "hugging",
+      "being-cheated-on"
+    ],
+    "tr": {
+      "name": "Affetmek",
+      "title": "Rüyada affetmek",
+      "short": "Rüyada birini affetmek, içinde taşıdığın bir kırgınlığı bırakmaya başladığını ve gönlünün hafifleyeceğini gösterir.",
+      "meaning": [
+        "Affetmek rüyası, uyandığında insanı hafiflemiş hissettiren rüyalardandır. Eski tabirlerde birini bağışlamak, kalbin genişlemesine, bir düşmanlığın bitmesine ve çevrende saygının artmasına yorulur. Seni kıran birini rüyada affetmek, gerçekte de o konunun etkisinin azalacağı şeklinde okunur.",
+        "Belki birine karşı uzun süredir küssün ya da kendine bir hatayı yediremiyorsun. Bu rüya, o yükü taşımaktan yorulduğunu ve bırakmaya hazırlandığını anlatabilir. Affetmek her şeyi unutmak demek değildir, sadece o konunun seni yormasına izin vermemektir."
+      ],
+      "variants": [
+        [
+          "Rüyada kendini affetmek",
+          "Kendini affetmek, geçmişteki bir hatayla barıştığına ve yeni bir sayfa açacağına yorulur."
+        ],
+        [
+          "Rüyada eski bir arkadaşını affetmek",
+          "Eski bir arkadaşı affetmek, onunla yeniden konuşmaya başlayabileceğin ya da en azından içinin rahatlayacağı anlamına gelir."
+        ],
+        [
+          "Rüyada affedilmek",
+          "Birinin seni affetmesi, üzerindeki bir mahcubiyetin kalkacağına işaret eder."
+        ],
+        [
+          "Rüyada affedememek",
+          "Affetmek isteyip yapamamak, o kırgınlığın hâlâ taze olduğunu gösterir. Zorlamadan zaman tanımak iyi gelir."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Gönül ferahlığı ve kırgınlıkların sona ermesi olarak okunur.",
+      "match": [
+        "affetmek",
+        "affettim",
+        "affediyordum",
+        "affetti",
+        "beni affetti",
+        "bağışladım"
+      ]
+    },
+    "en": {
+      "name": "Forgiving",
+      "title": "Dreaming of forgiving someone",
+      "short": "Forgiving someone in a dream shows you're starting to let go of a hurt and your heart is about to feel lighter.",
+      "meaning": [
+        "Forgiveness dreams are the kind you wake from feeling lighter. Old readings say pardoning someone means a bigger heart, an old feud ending and more respect from people around you. Forgiving someone who hurt you in the dream is read as that hurt losing its grip in real life too.",
+        "Maybe you've been at odds with someone for a long time, or you can't let yourself off for a mistake. The dream may show you're tired of carrying that and getting ready to set it down. Forgiving doesn't mean forgetting; it means not letting it wear you out any more."
+      ],
+      "variants": [
+        [
+          "Forgiving yourself",
+          "Forgiving yourself means making peace with an old mistake and turning a page."
+        ],
+        [
+          "Forgiving an old friend",
+          "Forgiving a former friend means you could talk again, or at least feel at ease about it."
+        ],
+        [
+          "Being forgiven",
+          "Being forgiven means a sense of embarrassment or guilt will lift."
+        ],
+        [
+          "Not being able to forgive",
+          "Wanting to forgive but failing shows the hurt is still fresh. Give it time without forcing it."
+        ]
+      ],
+      "good": "A very good sign of relief and hurt coming to an end.",
+      "match": [
+        "forgive",
+        "forgave",
+        "forgiven",
+        "forgiving",
+        "forgiveness",
+        "i forgave"
+      ]
+    }
+  },
+  {
+    "id": "arguing",
+    "cat": "events",
+    "related": [
+      "fighting",
+      "making-up",
+      "apologizing",
+      "being-slapped"
+    ],
+    "tr": {
+      "name": "Tartışmak",
+      "title": "Rüyada tartışmak",
+      "short": "Rüyada biriyle tartışmak, içinde biriken sözlerin dışarı çıkmak istediğini anlatır; eski tabirlerde ise tersine, aranın düzelmesine yorulur.",
+      "meaning": [
+        "Rüyada sesini yükseltip biriyle ağız kavgası etmek, çoğu zaman gerçekte söyleyemediğin şeylerin bir yolunu bulmasıdır. Eski tabirlerde tartışma rüyası tersine okunur ve tartıştığın kişiyle aranızın daha iyi olacağına, hatta ondan bir fayda göreceğine yorulur. Tartışmanın sakinleşmesi, bir anlaşmazlığın çözüleceği şeklinde yorumlanır.",
+        "Bu aralar biri seni kırdı ya da sınırlarını zorladıysa ve sen sessiz kaldıysan, bu rüya o birikmiş duyguyu gösterebilir. Tartışmayı kazanman özgüvenine, kaybetmen de biraz yorgunluğuna işaret eder. Duygularını sakin bir anda söylemek, rüyadaki gerginliği azaltır."
+      ],
+      "variants": [
+        [
+          "Rüyada annenle tartışmak",
+          "Annenle tartışmak, ondan daha fazla anlayış beklediğini gösterir. Tersine, aranızın yumuşayacağına yorulur."
+        ],
+        [
+          "Rüyada arkadaşınla tartışmak",
+          "Bir arkadaşla tartışmak, aranızdaki küçük bir kırgınlığın konuşulmayı beklediğini anlatır."
+        ],
+        [
+          "Rüyada tanımadığın biriyle tartışmak",
+          "Yabancıyla tartışmak, gündelik hayatın küçük sinir bozucu şeylerinin seni yorduğuna yorulur."
+        ],
+        [
+          "Rüyada tartışıp barışmak",
+          "Tartışıp barışmak, gerçekte de bir anlaşmazlığın tatlıya bağlanacağına işaret eder."
+        ]
+      ],
+      "good": "Kötüye yorulmaz. Tersine aranın düzelmesi ve içteki sıkıntının çıkması olarak okunur.",
+      "match": [
+        "tartışmak",
+        "tartıştık",
+        "tartışıyorduk",
+        "tartıştım",
+        "kavga ettik",
+        "ağız kavgası",
+        "bağırıştık",
+        "atıştık"
+      ]
+    },
+    "en": {
+      "name": "Arguing",
+      "title": "Dreaming of arguing with someone",
+      "short": "Arguing in a dream lets out words you've been holding in; old readings see it in reverse, as things between you getting better.",
+      "meaning": [
+        "Raising your voice in a dream argument is often just your mind letting out what you couldn't say in real life. Traditional readings take it in reverse and say you'll get on better with that person, and may even benefit from them. An argument that cools down is read as a disagreement being settled.",
+        "If someone has hurt you or pushed your limits lately and you stayed quiet, this dream may show those built-up feelings. Winning the argument hints at confidence, losing it at tiredness. Saying how you feel at a calm moment usually takes the heat out of these dreams."
+      ],
+      "variants": [
+        [
+          "Arguing with your mother",
+          "Arguing with your mum shows you want more understanding from her. It's read as things softening between you."
+        ],
+        [
+          "Arguing with a friend",
+          "A row with a friend means a small hurt between you is waiting to be talked about."
+        ],
+        [
+          "Arguing with a stranger",
+          "Arguing with someone you don't know points to small daily annoyances wearing you down."
+        ],
+        [
+          "Arguing and then making up",
+          "Making up after an argument means a real disagreement will end sweetly."
+        ]
+      ],
+      "good": "Not a bad sign. Read in reverse, as relationships improving and tension being released.",
+      "match": [
+        "argue",
+        "argued",
+        "arguing",
+        "argument",
+        "row",
+        "shouting at each other",
+        "quarrel",
+        "quarrelled"
+      ]
+    }
+  },
+  {
+    "id": "fighting",
+    "cat": "events",
+    "related": [
+      "arguing",
+      "being-slapped",
+      "being-in-war",
+      "making-up"
+    ],
+    "tr": {
+      "name": "Kavga etmek",
+      "title": "Rüyada kavga etmek",
+      "short": "Rüyada kavga etmek, bir konuda kendini savunma ihtiyacını anlatır; tabirlerde kavgadan galip çıkmak bir zorluğu yenmeye yorulur.",
+      "meaning": [
+        "Rüyada birini itmek, birinin seni çekiştirmesi ya da kalabalık bir arbedenin içinde kalmak gergin bir rüyadır. Eski tabirlerde kavga, bir hakkını aramaya ve bir zorlukla mücadele etmeye yorulur. Kavgadan galip çıkmak, bir işte üstün geleceğin şeklinde okunur, yenilmek ise biraz dinlenme ihtiyacına işaret eder.",
+        "Bu aralar bir konuda haksızlığa uğradığını ya da kendini sürekli savunmak zorunda kaldığını hissediyor olabilirsin. Rüya, içinde biriken öfkenin bir çıkış aradığını gösterir. Bunu güvenli bir şekilde dışarı vermek, mesela yürümek ya da yazmak, uykunu da rahatlatır."
+      ],
+      "variants": [
+        [
+          "Rüyada kardeşinle kavga etmek",
+          "Kardeşinle kavga etmek, aranızdaki rekabetin ya da kıskançlığın konuşulması gerektiğini anlatır. Tersine, yakınlaşmaya yorulur."
+        ],
+        [
+          "Rüyada birini korumak için kavga etmek",
+          "Birini korumak için kavga etmek, sadakatine ve cesaretine işaret eder."
+        ],
+        [
+          "Rüyada kavgayı izlemek",
+          "Başkalarının kavgasını izlemek, çevrendeki bir gerginlikte arada kaldığını gösterir."
+        ],
+        [
+          "Rüyada kavgayı kazanmak",
+          "Kavgadan galip çıkmak, bir sorunun üstesinden geleceğine ve hakkını alacağına yorulur."
+        ]
+      ],
+      "good": "Genelde mücadele ve güç olarak okunur. Kazanmak iyiye, kaybetmek dinlenmeye yorulur.",
+      "match": [
+        "kavga etmek",
+        "kavga ettim",
+        "kavga ediyordum",
+        "kavga",
+        "dövüştüm",
+        "dövüşüyordum",
+        "itiştik",
+        "yumruk attım"
+      ]
+    },
+    "en": {
+      "name": "Fighting",
+      "title": "Dreaming of fighting",
+      "short": "Fighting in a dream reflects a need to stand up for yourself; winning the fight is read as beating a difficulty.",
+      "meaning": [
+        "Shoving someone, being grabbed or getting caught in a scuffle makes for a tense dream. Old readings link a fight with claiming what's yours and struggling against a difficulty. Winning means you'll come out on top in something; losing points to needing rest.",
+        "You may feel treated unfairly, or like you have to defend yourself all the time. The dream suggests built-up anger is looking for an exit. Letting it out safely, like going for a long walk or writing it down, usually helps you sleep better too."
+      ],
+      "variants": [
+        [
+          "Fighting with your sibling",
+          "Fighting with a brother or sister shows rivalry that could use a talk. It's read as getting closer."
+        ],
+        [
+          "Fighting to protect someone",
+          "Fighting for someone else points to loyalty and courage."
+        ],
+        [
+          "Watching a fight",
+          "Watching others fight means you're caught in the middle of tension around you."
+        ],
+        [
+          "Winning a fight",
+          "Winning means you'll overcome a problem and get what you deserve."
+        ]
+      ],
+      "good": "Mostly about struggle and strength. Winning is a good sign; losing suggests rest.",
+      "match": [
+        "fight",
+        "fighting",
+        "fought",
+        "punched",
+        "punching",
+        "scuffle",
+        "brawl",
+        "pushed me"
+      ]
+    }
+  },
+  {
+    "id": "being-slapped",
+    "cat": "events",
+    "related": [
+      "fighting",
+      "arguing",
+      "apologizing",
+      "forgiving"
+    ],
+    "tr": {
+      "name": "Tokat yemek",
+      "title": "Rüyada tokat yemek",
+      "short": "Rüyada tokat yemek, birden uyanmanı gerektiren bir gerçeği fark etmene yorulur; bazı tabirlerde ise tersine, güzel bir habere işaret eder.",
+      "meaning": [
+        "Rüyada yüzüne bir tokat inmesi, insanı sarsan ama çoğu zaman kötüye yorulmayan bir rüyadır. Eski tabirlerde tokat yemek, gözünü açan bir öğüde ya da gaflet uykusundan uyanmaya yorulur. Bazı yorumlarda tokatı atan kişiden sana bir iyilik ya da kazanç geleceği söylenir.",
+        "Son zamanlarda biri sana sert bir söz söylediyse ya da bir eleştiri seni çok etkilediyse rüya onu yansıtıyor olabilir. Bazen de kendine yönelik bir uyarıdır: göz ardı ettiğin bir şeye bakma zamanı. Rüyadaki acı geçicidir, bıraktığı ders ise işine yarayabilir."
+      ],
+      "variants": [
+        [
+          "Rüyada annenden tokat yemek",
+          "Annenden tokat yemek, ondan bir öğüt alacağına ve bu öğüdün işine yarayacağına yorulur."
+        ],
+        [
+          "Rüyada birine tokat atmak",
+          "Birine tokat atmak, söyleyemediğin bir öfkeyi ya da sınır koyma isteğini anlatır."
+        ],
+        [
+          "Rüyada tanımadığın birinden tokat yemek",
+          "Yabancıdan tokat yemek, beklemediğin bir yerden gelecek bir uyarıya yorulur."
+        ],
+        [
+          "Rüyada tokat yiyip ağlamak",
+          "Tokat yiyip ağlamak, kırgınlığını dışarı vereceğine ve rahatlayacağına işaret eder."
+        ]
+      ],
+      "good": "Kötüye yorulmaz. Uyanış, öğüt ve bazen beklenmedik bir fayda olarak okunur.",
+      "match": [
+        "tokat yemek",
+        "tokat yedim",
+        "tokat attı",
+        "tokat attım",
+        "bana tokat",
+        "yüzüme vurdu",
+        "tokatladı"
+      ]
+    },
+    "en": {
+      "name": "Being slapped",
+      "title": "Dreaming of being slapped",
+      "short": "Being slapped in a dream points to a wake-up moment about something; some old readings see it as good news in disguise.",
+      "meaning": [
+        "A slap across the face in a dream is jarring, but it's rarely read as a bad sign. Old readings link it with advice that opens your eyes, or with snapping out of carelessness. Some say whoever slapped you will bring you a favour or a gain.",
+        "If someone recently said something harsh to you, or criticism hit you hard, the dream may be replaying it. Sometimes it's a nudge from yourself to look at something you've been ignoring. The sting in the dream fades; the lesson may stay useful."
+      ],
+      "variants": [
+        [
+          "Being slapped by your mother",
+          "A slap from your mum means advice from her that will turn out useful."
+        ],
+        [
+          "Slapping someone",
+          "Slapping someone shows anger you haven't voiced, or a wish to set a boundary."
+        ],
+        [
+          "Being slapped by a stranger",
+          "A slap from a stranger means a warning from an unexpected place."
+        ],
+        [
+          "Being slapped and crying",
+          "Crying after a slap means you'll let out a hurt and feel relief."
+        ]
+      ],
+      "good": "Not a bad sign. It's read as a wake-up call, advice or even an unexpected benefit.",
+      "match": [
+        "slapped",
+        "slap",
+        "slapping",
+        "slapped me",
+        "hit me in the face",
+        "smacked"
+      ]
+    }
+  },
+  {
+    "id": "reunion",
+    "cat": "events",
+    "related": [
+      "hugging",
+      "laughing-with-friends",
+      "making-up",
+      "visiting-someone"
+    ],
+    "tr": {
+      "name": "Kavuşmak",
+      "title": "Rüyada eski dostlarla buluşmak",
+      "short": "Rüyada uzun zamandır görmediğin insanlarla buluşmak, bir özlemin giderileceğine ve geçmişten gelecek güzel bir habere yorulur.",
+      "meaning": [
+        "Eski sınıf arkadaşların, çocukluk komşuların ya da uzakta yaşayan akrabalarınla bir masada buluşmak, rüyalar içinde en sıcaklarındandır. Eski tabirlerde kavuşma rüyası, hasretin sona ermesine ve kopmuş bağların yeniden kurulmasına yorulur. Buluşmanın neşeli geçmesi, yakın zamanda bir davet ya da toplanma olacağı şeklinde okunur.",
+        "Bu rüya genelde değişim dönemlerinde gelir, çünkü insan yeniye adım atarken eskiden güç alır. Özlediğin bir dönem ya da bir arkadaş varsa ona bir mesaj atmak için iyi bir işaret olabilir. Rüyada kimi görmeye sevindiysen, belki o kişi de seni düşünüyordur."
+      ],
+      "variants": [
+        [
+          "Rüyada sınıf arkadaşlarıyla buluşmak",
+          "Eski sınıf arkadaşlarını görmek, okul yıllarındaki rahatlığı özlediğini gösterir. Bir arkadaşla yeniden görüşmeye yorulur."
+        ],
+        [
+          "Rüyada gurbetteki biriyle kavuşmak",
+          "Uzakta yaşayan biriyle kavuşmak, ondan gelecek bir habere ya da yakında yapılacak bir ziyarete işaret eder."
+        ],
+        [
+          "Rüyada ailece toplanmak",
+          "Bütün ailenin bir arada olduğunu görmek, bayram sofrası gibi bereketli ve sevinçli günlere yorulur."
+        ],
+        [
+          "Rüyada buluşmada kimsenin seni tanımaması",
+          "Kimsenin seni tanımaması, çok değiştiğini ve bunu kendinin de fark ettiğini anlatır."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Özlemin giderilmesi ve bağların tazelenmesi olarak okunur.",
+      "match": [
+        "kavuşmak",
+        "kavuştuk",
+        "kavuştum",
+        "eski arkadaşlarımla buluştum",
+        "yıllar sonra gördüm",
+        "sınıf arkadaşlarım",
+        "toplandık",
+        "hasret"
+      ]
+    },
+    "en": {
+      "name": "Reunion",
+      "title": "Dreaming of a reunion",
+      "short": "A reunion with people you haven't seen in years points to a longing being eased and good news from the past.",
+      "meaning": [
+        "Sitting around a table with old classmates, childhood neighbours or relatives who live far away is one of the warmest dreams you can have. Old readings say a reunion means missing someone comes to an end and broken ties are rebuilt. A cheerful get-together is read as an invitation or gathering coming soon.",
+        "This dream often shows up during times of change, because stepping into something new makes us lean on the old. If you miss a certain friend or a certain time, it might be a good moment to send a message. Whoever you were happy to see in the dream may be thinking of you too."
+      ],
+      "variants": [
+        [
+          "Meeting old classmates",
+          "Seeing old classmates shows you miss the ease of school days and may reconnect with someone."
+        ],
+        [
+          "Reuniting with someone who lives abroad",
+          "Meeting someone who lives far away points to news from them or a visit soon."
+        ],
+        [
+          "The whole family gathering",
+          "The entire family together suggests abundant, happy days, like a big holiday meal."
+        ],
+        [
+          "No one recognising you at a reunion",
+          "Not being recognised shows you've changed a lot and you're noticing it yourself."
+        ]
+      ],
+      "good": "A very good sign of longing eased and bonds renewed.",
+      "match": [
+        "reunion",
+        "reunited",
+        "old friends",
+        "old classmates",
+        "saw after years",
+        "school reunion",
+        "family gathering"
+      ]
+    }
+  },
+  {
+    "id": "laughing-with-friends",
+    "cat": "events",
+    "related": [
+      "reunion",
+      "dancing",
+      "birthday-party",
+      "hugging"
+    ],
+    "tr": {
+      "name": "Arkadaşlarla gülmek",
+      "title": "Rüyada arkadaşlarla gülmek",
+      "short": "Rüyada arkadaşlarınla kahkahalarla gülmek, neşeli günlere, güçlü dostluklara ve içindeki bir gerginliğin çözülmesine yorulur.",
+      "meaning": [
+        "Bir masada arkadaşlarınla gözünden yaş gelene kadar gülmek, uyandığında bile yüzünde gülümseme bırakan bir rüyadır. Bazı eski tabirlerde yüksek sesli kahkaha tersine okunsa da, sevdiklerinle birlikte gülmek hemen her zaman iyiye, bereketli bir sofraya ve güzel bir habere yorulur.",
+        "Belki çok yoğun bir dönemden geçiyorsun ve biraz kafanı dağıtmaya ihtiyacın var. Belki de arkadaşlarını özlüyorsun. Rüya, sana iyi gelen insanların kim olduğunu hatırlatıyor olabilir. Onlarla yakında bir buluşma ayarlamak için iyi bir sebep."
+      ],
+      "variants": [
+        [
+          "Rüyada gülme krizine girmek",
+          "Durduramadığın bir gülme krizi, içinde biriken bir gerginliğin boşalacağına yorulur."
+        ],
+        [
+          "Rüyada eski arkadaşlarla gülmek",
+          "Eski arkadaşlarla gülmek, geçmişten güzel bir anının ya da bir dostun hayatına geri döneceğine işaret eder."
+        ],
+        [
+          "Rüyada arkadaşların sana gülmesi",
+          "Arkadaşlarının sana gülmesi, biraz alay edilmekten çekindiğini gösterir. Çoğu zaman yersiz bir kaygıdır."
+        ],
+        [
+          "Rüyada şakalaşmak",
+          "Arkadaşlarla şakalaşmak, rahat ve samimi bir ortama gireceğine yorulur."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Neşe, dostluk ve ferahlık olarak okunur.",
+      "match": [
+        "gülmek",
+        "güldük",
+        "gülüyorduk",
+        "kahkaha",
+        "kahkahalarla",
+        "gülüşüyorduk",
+        "şakalaştık",
+        "gülme krizi"
+      ]
+    },
+    "en": {
+      "name": "Laughing with friends",
+      "title": "Dreaming of laughing with friends",
+      "short": "Laughing hard with friends in a dream points to cheerful days, strong friendships and some tension finally loosening.",
+      "meaning": [
+        "Laughing with friends until you cry is a dream that leaves you smiling even after you wake. A few old readings take loud laughter in reverse, but laughing together with people you love is almost always read as a good sign: a full table, good company and happy news.",
+        "You might be in a busy patch and in need of a break. Or you simply miss your friends. The dream may be pointing to the people who do you good. That's a fine reason to set up a get-together soon."
+      ],
+      "variants": [
+        [
+          "Getting the giggles",
+          "Laughing so hard you can't stop means pent-up tension is about to release."
+        ],
+        [
+          "Laughing with old friends",
+          "Laughing with old friends points to a happy memory or a friend returning to your life."
+        ],
+        [
+          "Friends laughing at you",
+          "Friends laughing at you shows a fear of being teased. It's usually unfounded."
+        ],
+        [
+          "Joking around",
+          "Joking with friends means you'll find yourself somewhere easy and relaxed."
+        ]
+      ],
+      "good": "A very good sign of joy, friendship and relief.",
+      "match": [
+        "laugh",
+        "laughing",
+        "laughed",
+        "laughter",
+        "giggling",
+        "joking",
+        "cracking up"
+      ]
+    }
+  },
+  {
+    "id": "making-up",
+    "cat": "events",
+    "related": [
+      "apologizing",
+      "forgiving",
+      "hugging",
+      "arguing"
+    ],
+    "tr": {
+      "name": "Barışmak",
+      "title": "Rüyada barışmak",
+      "short": "Rüyada küs olduğun biriyle barışmak, aranızdaki buzların eriyeceğine ve gönlünün ferahlayacağına yorulur.",
+      "meaning": [
+        "Küs olduğun biriyle rüyada konuşmaya başlamak, el sıkışmak ya da sarılmak, çok sevilen rüyalardandır. Eski tabirlerde barışmak, bir anlaşmazlığın sona ermesine, ortak işlerin yoluna girmesine ve evde huzura yorulur. Barıştığın kişiyle bir şey paylaşmak, aranızın eskisinden de iyi olacağı şeklinde okunur.",
+        "Bu rüya genelde sen de o kişiyi özlediğinde ya da kırgınlığın hafiflediğinde gelir. İlk adımı kimin atacağını düşünüyorsan, rüya senin hazır olduğunu söylüyor olabilir. Küçük bir mesaj bile beklediğinden daha sıcak karşılanabilir."
+      ],
+      "variants": [
+        [
+          "Rüyada eski arkadaşla barışmak",
+          "Yıllardır görüşmediğin bir arkadaşla barışmak, ondan haber alacağına ya da onunla ilgili içinin rahatlayacağına yorulur."
+        ],
+        [
+          "Rüyada kardeşinle barışmak",
+          "Kardeşinle barışmak, ailede huzurun artacağına ve birbirinize daha çok destek olacağınıza işaret eder."
+        ],
+        [
+          "Rüyada barışmak isteyip reddedilmek",
+          "Barışmak isteyip geri çevrilmek, karşı tarafın da biraz zamana ihtiyacı olduğunu gösterir. Sabırlı olmak iyi gelir."
+        ],
+        [
+          "Rüyada başkalarını barıştırmak",
+          "İki kişiyi barıştırmak, çevrende arabulucu olacağına ve sözünün dinleneceğine yorulur."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Kırgınlıkların bitmesi ve huzur olarak okunur.",
+      "match": [
+        "barışmak",
+        "barıştık",
+        "barıştım",
+        "barışıyorduk",
+        "barıştırdım",
+        "küslüğümüz bitti",
+        "aramız düzeldi"
+      ]
+    },
+    "en": {
+      "name": "Making up",
+      "title": "Dreaming of making up with someone",
+      "short": "Making up with someone you've fallen out with in a dream points to the ice melting between you and a lighter heart.",
+      "meaning": [
+        "Talking again, shaking hands or hugging someone you haven't been speaking to is one of the most welcome dreams. Old readings say making up means a quarrel ends, shared plans get back on track and home feels peaceful. Sharing something with that person in the dream suggests you'll be closer than before.",
+        "This dream often comes once you miss the person too, or once the hurt has faded a little. If you've been wondering who should make the first move, the dream may be saying you're ready. Even a short message could be received more warmly than you expect."
+      ],
+      "variants": [
+        [
+          "Making up with an old friend",
+          "Patching things up with a friend you lost touch with means news from them or peace of mind about them."
+        ],
+        [
+          "Making up with your sibling",
+          "Making up with a sibling points to more calm at home and more support for each other."
+        ],
+        [
+          "Trying to make up and being refused",
+          "Being turned down shows the other person needs time too. Patience helps."
+        ],
+        [
+          "Helping others make up",
+          "Bringing two people back together means you'll be a peacemaker whose word carries weight."
+        ]
+      ],
+      "good": "A very good sign of hurt ending and peace returning.",
+      "match": [
+        "make up",
+        "made up",
+        "making up",
+        "reconciled",
+        "reconciling",
+        "we made peace",
+        "patched things up"
+      ]
+    }
+  }
+]

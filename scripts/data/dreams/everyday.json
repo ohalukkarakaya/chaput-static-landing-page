@@ -1,0 +1,674 @@
+[
+  {
+    "id": "friend",
+    "cat": "people",
+    "related": [
+      "conversation",
+      "old-friend",
+      "classmates",
+      "best-friend"
+    ],
+    "tr": {
+      "name": "Arkadaş",
+      "title": "Rüyada arkadaş görmek",
+      "short": "Rüyanda bir arkadaşın varsa aklında kalan şey çoğu zaman o kişinin yanında nasıl hissettiğindir. Rahatça gülebildin mi, yoksa söyleyecek bir şey mi aradın?",
+      "meaning": [
+        "Arkadaşının yüzünü hatırlayıp konuşmayı unutmuş olabilirsin. Bazen birkaç saniyelik bir karşılaşmadan geriye yalnızca tanıdık bir gülüş kalır. Rüyanı anlatırken ilk hangi ayrıntıyı seçtiğin, o arkadaşlığı nasıl hatırladığına dair bir ipucu olabilir.",
+        "Kalabalık bir masada özellikle bir kişiye dönmenle, kapıyı açıp bütün arkadaşlarını karşında bulman farklı sahneler. İlkinde bire bir konuşmayı özlemiş olabilirsin. İkincisinde belki de sana iyi gelen şey, masada sana da bir yer açılmasıydı."
+      ],
+      "good": "Bir arkadaşına ulaşmak için hoş bir bahane olabilir.",
+      "match": [
+        "arkadaş",
+        "ahbap",
+        "dost",
+        "arkadaş grubu",
+        "arkadaş çevresi"
+      ],
+      "variants": [
+        [
+          "Rüyada arkadaşlarla buluşmak",
+          "Seni bekleyen birilerini görmek, davet edildiğin bir yere gönül rahatlığıyla gitmeyi çağrıştırabilir."
+        ],
+        [
+          "Rüyada bir arkadaşını tanıyamamak",
+          "Yüzü değişmiş olsa da sesinden tanıdıysan, arkadaşında senin için asıl tanıdık olan şey bu olabilir."
+        ],
+        [
+          "Rüyada arkadaşının yanında oturmak",
+          "Konuşmadan da rahat ettiğin birini özlemiş olabilirsin."
+        ],
+        [
+          "Rüyada arkadaş edinmek",
+          "İlk selamı kimin verdiğini hatırla. Belki de rüyanın en güzel yanı karşılık almaktı."
+        ]
+      ]
+    },
+    "en": {
+      "name": "Friend",
+      "title": "Dreaming of a friend",
+      "short": "Sometimes the detail that stays with you is how easy it felt to be around someone. Did you laugh straight away or struggle to find the words?",
+      "meaning": [
+        "You might remember your friend’s face and forget every word you exchanged. A familiar laugh, an empty chair or an old nickname can bring a whole friendship back for a moment.",
+        "Turning to one person at a crowded table feels different from finding all your friends at the door. You might miss a private conversation, or simply the pleasure of someone making room for you."
+      ],
+      "good": "It can be a lovely excuse to catch up.",
+      "match": [
+        "friend",
+        "friends",
+        "pal",
+        "buddy",
+        "buddies",
+        "mates",
+        "friend group"
+      ],
+      "variants": [
+        [
+          "Meeting up with friends",
+          "Seeing people waiting for you can bring back the pleasure of showing up somewhere you feel welcome."
+        ],
+        [
+          "Not recognising a friend",
+          "If you recognised their voice before their face, that might be the part of them you carry with you."
+        ],
+        [
+          "Sitting beside a friend",
+          "You may miss someone you can sit with without having to fill the silence."
+        ],
+        [
+          "Making a friend",
+          "Remember who said hello first. Maybe the best part was getting a hello back."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "conversation",
+    "cat": "events",
+    "related": [
+      "friend",
+      "old-friend",
+      "family-gathering"
+    ],
+    "tr": {
+      "name": "Sohbet",
+      "title": "Rüyada sohbet etmek",
+      "short": "Bazen bir rüyadan tek bir cümle kalır, bazen de yalnızca iyi bir sohbetin sıcaklığı. Kiminle konuştuğun kadar seni nasıl dinlediği de anlamlı olabilir.",
+      "meaning": [
+        "Sohbet ederken sözünü kimse kesmediyse, gün içinde anlatmaya fırsat bulamadığın bir şeye rüyanda yer açmış olabilirsin. Konu aklına gelmiyorsa kendini zorlama. Yanında kimin olduğunu ve konuşma bitince içinden ne geçtiğini düşün.",
+        "Çok sevdiğin biriyle havadan sudan konuşmak da bir özlem biçimi. Belki aradığın şey büyük bir itiraf ya da cevap değildi. Onunla yan yana oturup bildiğin bir hikâyeye bir daha gülmek yetiyordu."
+      ],
+      "good": "İçinden birini aramak geçiyorsa bir selamla başlayabilirsin.",
+      "match": [
+        "sohbet",
+        "muhabbet",
+        "konuşmak",
+        "laflamak",
+        "dertleşmek",
+        "sohbet ettik",
+        "muhabbet ettik"
+      ],
+      "variants": [
+        [
+          "Rüyada arkadaşlarla sohbet etmek",
+          "Arkadaşlarınla rahat rahat konuşmak, lafını tartmadan kendin olabildiğin bir ortamı özlediğini düşündürebilir. Bazen en güzel kısım, ne anlattığından çok masada kimlerin olduğudur."
+        ],
+        [
+          "Rüyada bir yabancıyla dertleşmek",
+          "Seni önceden tanımayan birinin karşısında konuşmak daha kolay gelmiş olabilir."
+        ],
+        [
+          "Rüyada telefonda uzun uzun konuşmak",
+          "Sesini duyduğunda kimin yanında gibi hissettiğini düşün. Aradaki mesafe o anda önemini kaybetmiş olabilir."
+        ],
+        [
+          "Rüyada fısıldayarak konuşmak",
+          "Duyulmak isteyen ama herkesin bilmesini istemediğin bir söz aklında olabilir."
+        ]
+      ]
+    },
+    "en": {
+      "name": "Conversation",
+      "title": "Dreaming of having a conversation",
+      "short": "You may remember a single sentence or just the warmth of being heard. The way someone listened can matter as much as the words.",
+      "meaning": [
+        "If nobody interrupted you, perhaps the dream made room for something you have been meaning to say. If the words have gone, try remembering who stayed to listen and what happened when you fell silent.",
+        "Chatting about nothing in particular can be a way of missing someone. Perhaps you wanted ten more minutes at a familiar table, laughing at a story you both know by heart."
+      ],
+      "good": "It might be a good day to say hello.",
+      "match": [
+        "conversation",
+        "chat",
+        "chatting",
+        "talk",
+        "talking",
+        "catching up",
+        "chatted",
+        "heart to heart"
+      ],
+      "variants": [
+        [
+          "Chatting with friends",
+          "Talking easily with friends may bring back a place where you could be yourself. The people at the table can matter more than the topic."
+        ],
+        [
+          "Confiding in a stranger",
+          "It may have felt easier to open up to someone who had no expectations of you."
+        ],
+        [
+          "A long phone conversation",
+          "Whose voice made them feel close? For a moment the distance between you may have slipped away."
+        ],
+        [
+          "Whispering to someone",
+          "You may have something to say that feels right for just one pair of ears."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "military-service",
+    "cat": "events",
+    "related": [
+      "soldier",
+      "friend",
+      "reunion"
+    ],
+    "tr": {
+      "name": "Askerlik",
+      "title": "Rüyada askere gitmek",
+      "short": "Askere gittiğini görmek, alıştığın ev düzeninden çıkıp bir topluluğun parçası olma fikrini akla getirebilir. Vedalaşma ve ilk gün aynı rüyada farklı hisler bırakabilir.",
+      "meaning": [
+        "Çantanı kim hazırladı, seni kim yolcu etti? Yola çıkmadan önceki o telaş bazen asıl konuyu saklar. Aklında kalan şey yeni görevden çok kapının önündeki son sarılma olabilir.",
+        "Kışlada birinin yanına kayıp sana yer açtığını düşün. Yabancı bir ortam o anda biraz daha tanıdık hâle gelir. Yeni bir işe, okula veya eve alışırken yaşadığın benzer bir anı hatırlatabilir."
+      ],
+      "good": "Yanında duran insanları fark etmek bu rüyanın güzel tarafı olabilir.",
+      "match": [
+        "askerlik",
+        "kışla",
+        "koğuş",
+        "terhis",
+        "acemi birliği",
+        "askere gittim",
+        "askere gidiyordum",
+        "asker ocağı"
+      ],
+      "variants": [
+        [
+          "Rüyada asker arkadaşlarını görmek",
+          "Seni aynı şartlarda tanımış biriyle yeniden karşılaşmak, ortak bir geçmişin verdiği rahatlığı akla getirebilir."
+        ],
+        [
+          "Rüyada kışlada sıraya girmek",
+          "Nerede duracağını bilmek mi rahattı, yoksa sıranın sana gelmesini mi bekliyordun? Ayrım, rüyadaki hissi açıklayabilir."
+        ],
+        [
+          "Rüyada terhis olmak",
+          "Eşyalarını toplarken duyduğun hafiflik, uzun süren bir sorumluluğu sonunda bırakabilmenin hayali olabilir."
+        ],
+        [
+          "Rüyada asker üniforması giymek",
+          "Üniformanın sana ait gibi gelmesiyle bol gelmesi farklı şeyler anlatabilir. Üstlendiğin role ne kadar alıştığını düşün."
+        ]
+      ]
+    },
+    "en": {
+      "name": "Military service",
+      "title": "Dreaming of going away for military service",
+      "short": "Leaving for military service can bring up the change from home life to a shared routine. Saying goodbye and arriving somewhere new may feel quite different.",
+      "meaning": [
+        "Who helped pack your bag, and who came to see you off? The bustle before departure can hide the detail you remember most clearly, perhaps a last hug at the door.",
+        "Picture someone moving over to make room for you in the barracks. A strange place can feel familiar in an instant. You might remember a similar welcome at work, at school or in a new home."
+      ],
+      "good": "A small welcome can be the best part of the dream.",
+      "match": [
+        "military service",
+        "joining the army",
+        "enlisting",
+        "boot camp",
+        "barracks",
+        "discharge papers"
+      ],
+      "variants": [
+        [
+          "Seeing friends from the army",
+          "Meeting someone who knew you in the same circumstances can bring back a particular kind of ease."
+        ],
+        [
+          "Lining up in the barracks",
+          "Knowing where to stand can feel reassuring. Waiting for your turn might feel quite different."
+        ],
+        [
+          "Finishing military service",
+          "Packing for home can express the relief of finally putting down a long responsibility."
+        ],
+        [
+          "Wearing a military uniform",
+          "Feeling at home in the uniform is different from finding it too big. Think about how a new role fits."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "housework",
+    "cat": "events",
+    "related": [
+      "house",
+      "kitchen",
+      "broom"
+    ],
+    "tr": {
+      "name": "Ev işleri",
+      "title": "Rüyada ev işi yapmak",
+      "short": "Rüyada ev işi bazen tam da göründüğü şeydir. Gözünde büyüyen bir işi bitirip tezgâhı boş görmenin rahatlığı.",
+      "meaning": [
+        "Bir masayı silmekle hiç bitmeyen bulaşıkları yıkamak farklı hisler bırakır. İlkinde yaptığın işin sonucunu hemen görürsün. İkincisinde belki de birinin gelip havluyu almasını ve yanında durmasını beklersin.",
+        "Odanın sonunda nasıl göründüğünden çok işe başlarken ve işi bırakırken nasıl hissettiğine bak. Bazen bir çekmeceyi boşaltmak, evde uzun zamandır kendine açmak istediğin küçücük bir yeri hatırlatır."
+      ],
+      "good": "Bir işi paylaşmanın ya da bitirmenin ferahlığını anlatabilir.",
+      "match": [
+        "temizlik",
+        "ev işi",
+        "evi toplamak",
+        "temizlemek",
+        "temizliyordum",
+        "ev işleri"
+      ],
+      "variants": [
+        [
+          "Rüyada bulaşık yıkamak",
+          "Temiz bir tabağı rafa koymak küçücük bir tamamlanma anı. Yığının azalıp azalmadığı rüyanın havasını değiştirir."
+        ],
+        [
+          "Rüyada çamaşır asmak",
+          "Yan yana asılmış giysiler ev halkını akla getirebilir. Aralarında kimin giysisini tanıdın?"
+        ],
+        [
+          "Rüyada ütü yapmak",
+          "Bir gömleği özenle hazırlamak buluşacağın kişiye ya da gideceğin yere verdiğin değeri çağrıştırabilir."
+        ],
+        [
+          "Rüyada yerleri silmek",
+          "Bir iz bırakmadan odayı baştan başa geçmek sana yeni bir başlangıç hissi vermiş olabilir."
+        ],
+        [
+          "Rüyada toz almak",
+          "Tozun altından çıkan fotoğraf ya da eşya, uzun süredir uğramadığın bir anıyı hatırlatabilir."
+        ]
+      ]
+    },
+    "en": {
+      "name": "Housework",
+      "title": "Dreaming of doing housework",
+      "short": "Sometimes the pleasure of a dream about chores is simply seeing the counter clear at last. Finishing one small job can feel surprisingly good.",
+      "meaning": [
+        "Wiping a table clean feels quite different from standing before a sink that never empties. In the first scene you see progress. In the second you might wish someone would pick up a towel and help.",
+        "Think about how you felt when you started and when you stopped. An empty drawer can stand for a little space you have been wanting to make for yourself at home."
+      ],
+      "good": "It may recall the relief of sharing or finishing a task.",
+      "match": [
+        "housework",
+        "chores",
+        "cleaning",
+        "tidying up",
+        "tidied"
+      ],
+      "variants": [
+        [
+          "Washing the dishes",
+          "Putting a clean plate away gives you a moment of completion. Did the pile shrink?"
+        ],
+        [
+          "Hanging out laundry",
+          "Clothes on a line can call a whole household to mind. Whose shirt did you recognise?"
+        ],
+        [
+          "Ironing a shirt",
+          "Taking care over a shirt may say something about the person or occasion you were getting ready for."
+        ],
+        [
+          "Mopping the floor",
+          "Working across the room and leaving it clear may have felt like a fresh start."
+        ],
+        [
+          "Dusting a shelf",
+          "A photograph uncovered on a shelf may bring a neglected memory back into view."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "kitchen-appliances",
+    "cat": "objects",
+    "related": [
+      "kitchen",
+      "bread",
+      "housework"
+    ],
+    "tr": {
+      "name": "Mutfak aletleri",
+      "title": "Rüyada mutfak aletleri görmek",
+      "short": "Mutfakta ne hazırladığın kadar kullandığın alet de akılda kalabilir. Çaydanlığın sesi bazen bir kişiyi yüzünden daha çabuk hatırlatır.",
+      "meaning": [
+        "Bir aleti ilk kez kullanırken düğmesini aramakla gözün kapalı bulmak arasında fark var. Kendi mutfağında mıydın, yoksa başka birinin evinde işe yarayan bir şey yapmaya mı çalışıyordun?",
+        "Ses durduğunda ne yaptığını düşün. Fırının önünde beklemek, kapıyı açıp güzel bir koku almak ya da masaya bir tabak götürmek, yaptığın emeği biriyle paylaşma isteğini anlatabilir."
+      ],
+      "good": "Evin içindeki küçük keyiflere ve alışkanlıklara yorulabilir.",
+      "match": [
+        "mutfak aleti",
+        "mutfak robotu",
+        "beyaz eşya"
+      ],
+      "variants": [
+        [
+          "Rüyada buzdolabı açmak",
+          "İçi dolu bir dolaptan birine yiyecek seçmek, ona nasıl bakmak istediğini anlatabilir. Boş raflar ise neyin eksik geldiğini düşündürebilir."
+        ],
+        [
+          "Rüyada fırın görmek",
+          "Fırın kapağını açmak için doğru anı beklemek, emek verdiğin bir şeye biraz zaman tanımayı çağrıştırabilir."
+        ],
+        [
+          "Rüyada çaydanlık görmek",
+          "Çayın demlenmesini beklerken aklına masadaki boş sandalye geldiyse belki de özlediğin şey sohbettir."
+        ],
+        [
+          "Rüyada blender kullanmak",
+          "Ayrı ayrı koyduğun şeylerin tek renge dönüşmesi, dağınık fikirlerini bir araya getirmeyi hatırlatabilir."
+        ],
+        [
+          "Rüyada tost makinesi görmek",
+          "Alelacele hazırlanan bir tost, yoğun bir günün ortasında kendine ayırdığın küçük molayı çağrıştırabilir."
+        ],
+        [
+          "Rüyada bulaşık makinesi görmek",
+          "Son bardağı da yerleştirip kapağı kapatmak, günün bittiğini hissettiğin o küçük an olabilir."
+        ]
+      ]
+    },
+    "en": {
+      "name": "Kitchen appliances",
+      "title": "Dreaming of kitchen appliances",
+      "short": "The sound of a kettle can recall someone more clearly than a face. Think about what was cooking and who you hoped would join you.",
+      "meaning": [
+        "Finding a switch without looking feels different from struggling to use a machine for the first time. Were you in your own kitchen or trying to make yourself useful in somebody else’s home?",
+        "Think of the instant the sound stopped. Waiting by the oven, opening the door to a lovely smell or carrying a plate to the table might express the pleasure of sharing your work."
+      ],
+      "good": "It can recall the small comforts of a familiar kitchen.",
+      "match": [
+        "kitchen appliance",
+        "kitchen gadget",
+        "food processor"
+      ],
+      "variants": [
+        [
+          "Opening a fridge",
+          "Choosing food for someone can be an act of care. Empty shelves may draw attention to what you miss."
+        ],
+        [
+          "Seeing an oven",
+          "Waiting for the right moment to open the door can recall letting your work take its time."
+        ],
+        [
+          "Seeing a teapot",
+          "If the empty chair caught your eye while the tea brewed, perhaps what you missed was the conversation."
+        ],
+        [
+          "Using a blender",
+          "Watching different ingredients turn one colour can recall bringing scattered ideas together."
+        ],
+        [
+          "Using a sandwich press",
+          "A quick toasted sandwich might recall the small break you made for yourself on a busy day."
+        ],
+        [
+          "Seeing a dishwasher",
+          "Closing the door on the last glass may be the little moment that tells you the day is done."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "musical-instrument",
+    "cat": "objects",
+    "related": [
+      "song-in-dream",
+      "theatre",
+      "famous-singer"
+    ],
+    "tr": {
+      "name": "Müzik aleti",
+      "title": "Rüyada müzik aleti çalmak",
+      "short": "Rüyada bir enstrümanın başına geçmek, kelimelerle anlatamadığın bir hissin sesini aramaya benzeyebilir. Hatırladığın ilk nota sana kimi ya da nereyi düşündürüyor?",
+      "meaning": [
+        "Ezbere bildiğin bir parçayı çalarken parmakların kendi kendine yolunu bulmuş olabilir. Hiç tanımadığın bir alette güzel bir ses çıkarmaksa daha farklı bir sevinçtir. Bazen denemeye cesaret ettiğin o ilk an yeter.",
+        "Seni dinleyen biri var mıydı, yoksa odada yalnız mıydın? Birine şarkı çalmak ile kapıyı kapatıp kendi kendine çalmak arasında, rüyanın duygusunu tümüyle değiştirecek kadar büyük bir fark olabilir."
+      ],
+      "good": "Kendi sesini duyurmanın keyifli bir yolu olarak okunabilir.",
+      "match": [
+        "müzik aleti",
+        "enstrüman",
+        "çalgı"
+      ],
+      "variants": [
+        [
+          "Rüyada gitar çalmak",
+          "Bildik bir akoru basmak, yıllar önce öğrenip hâlâ içinde taşıdığın bir şeyi yeniden bulmak gibi gelebilir."
+        ],
+        [
+          "Rüyada piyano çalmak",
+          "İki elin aynı melodide buluşması, zorlandığın bir işte sonunda ritmi yakalamanın keyfini anlatabilir."
+        ],
+        [
+          "Rüyada keman çalmak",
+          "Yayın ilk dokunuşunda çıkan sese dikkat et. Deneyip yeniden ayarlamak, kendine tanıdığın sabrı düşündürebilir."
+        ],
+        [
+          "Rüyada davul çalmak",
+          "Bir grubun senin ritmine ayak uydurması, birlikte hareket etmenin bedende hissedilen yanını çağrıştırabilir."
+        ],
+        [
+          "Rüyada saz çalmak",
+          "Telin tınısı bir evi ya da insanı hatırlattıysa, rüyanın anlamı çaldığın parçadan çok o hatırada olabilir."
+        ],
+        [
+          "Rüyada flüt çalmak",
+          "Nefesini ayarlayıp tek bir temiz nota çıkarmak, küçük bir denemenin verdiği mutluluğu çağrıştırabilir."
+        ]
+      ]
+    },
+    "en": {
+      "name": "Musical instrument",
+      "title": "Dreaming of playing an instrument",
+      "short": "Playing an instrument in a dream may feel like finding a sound for something you cannot put into words. Where did the first note take you?",
+      "meaning": [
+        "Your fingers might find their way through a tune you know by heart. Getting a good sound out of an unfamiliar instrument brings a different pleasure. Sometimes trying that first note is the whole story.",
+        "Was somebody listening or were you alone? Playing a song for someone and closing the door to play for yourself can give the same piece of music a completely different feeling."
+      ],
+      "good": "It can be a lovely image of finding your own voice.",
+      "match": [
+        "musical instrument",
+        "instrument",
+        "making music"
+      ],
+      "variants": [
+        [
+          "Playing guitar",
+          "A familiar chord can bring back something you learned years ago and still carry with you."
+        ],
+        [
+          "Playing piano",
+          "Both hands finding the tune together may recall the pleasure of finally getting the rhythm of a difficult task."
+        ],
+        [
+          "Playing violin",
+          "Remember the sound of the first bow stroke. Trying again can say something about the patience you give yourself."
+        ],
+        [
+          "Playing drums",
+          "A group keeping your beat can bring out the physical pleasure of doing something together."
+        ],
+        [
+          "Playing the bağlama",
+          "If the sound took you back to a person or place, that memory may matter more than the tune."
+        ],
+        [
+          "Playing flute",
+          "Getting one clear note out of a breath can recall the satisfaction of a small experiment."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "mythical-creatures",
+    "cat": "creatures",
+    "related": [
+      "horse",
+      "talking-animals",
+      "witch"
+    ],
+    "tr": {
+      "name": "Masal yaratıkları",
+      "title": "Rüyada bir masal yaratığı görmek",
+      "short": "Bir masal yaratığını ilk kez rüyanda görsen bile ona nasıl sesleneceğini biliyor olabilirsin. Karşına çıkınca ne yaptığın, görünüşü kadar akılda kalabilir.",
+      "meaning": [
+        "Küçükken dinlediğin bir hikâyeden tanıdığın yaratık, yıllar sonra bambaşka bir yerde karşına çıkabilir. Kitapta korkutucu gelen bir sesi bu kez sevimli bulman, o hikâyeyle ilişkinin değiştiğini düşündürebilir.",
+        "Onunla aranda geçen en sıradan şeyi hatırla. Bir perinin çantanı bulması ya da devin masaya sana da bir tabak koyması, rüyayı bütün o olağanüstü görüntülerden daha kişisel yapabilir."
+      ],
+      "good": "Beklemediğin bir karşılaşmanın eğlenceli ya da şaşırtıcı yanını hatırlatabilir.",
+      "match": [
+        "masal yaratığı",
+        "efsanevi yaratık",
+        "mitolojik yaratık"
+      ],
+      "variants": [
+        [
+          "Rüyada bir periyle konuşmak",
+          "Peri sana bir dilek hakkı verdiğinde aklına ilk ne geldi? Cevap, o sıralar en çok neye yer açmak istediğini düşündürebilir."
+        ],
+        [
+          "Rüyada anka kuşu görmek",
+          "Küllerden kalkan kuşun ilk kanat çırpışı, ara verdiğin bir şeye yeniden başlama cesaretini çağrıştırabilir."
+        ],
+        [
+          "Rüyada vampirle karşılaşmak",
+          "Vampir kapıyı çaldığında onu içeri alıp almamaya karar vermen, kendi alanına kimin gireceğini seçebilmenin bir resmi olabilir."
+        ],
+        [
+          "Rüyada bir devle arkadaş olmak",
+          "Senden kat kat büyük birinin yanına oturup konuşabilmek, başta gözünde büyüttüğün bir karşılaşmanın sonradan kolaylaşmasını hatırlatabilir."
+        ]
+      ]
+    },
+    "en": {
+      "name": "Mythical creature",
+      "title": "Dreaming of a mythical creature",
+      "short": "Even if you have never seen this creature before, you might know exactly what to say to it. Your first reaction can matter as much as its appearance.",
+      "meaning": [
+        "A creature you remember from a childhood story may turn up years later in an entirely different place. A voice that once seemed frightening might sound oddly familiar or even friendly this time.",
+        "Remember the most ordinary thing that happened between you. A fairy finding your bag or a giant setting an extra place at the table can make a fantastic scene feel especially personal."
+      ],
+      "good": "It may recall the surprise or delight of an unexpected encounter.",
+      "match": [
+        "mythical creature",
+        "legendary beast",
+        "fairy tale creature"
+      ],
+      "variants": [
+        [
+          "Talking to a fairy",
+          "If the fairy offered you a wish, what came to mind first? Your answer may bring a current hope into focus."
+        ],
+        [
+          "Seeing a phoenix",
+          "The first beat of its wings may recall working up the courage to return to something you set aside."
+        ],
+        [
+          "Meeting a vampire",
+          "Deciding whether to invite it in can be a vivid picture of choosing who gets to enter your space."
+        ],
+        [
+          "Befriending a giant",
+          "Sitting down together might recall a meeting that felt intimidating beforehand and easy once it began."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "ataturk",
+    "cat": "people",
+    "related": [
+      "teacher",
+      "school",
+      "flag"
+    ],
+    "tr": {
+      "name": "Atatürk",
+      "title": "Rüyada Atatürk’ü görmek",
+      "short": "Atatürk’ü rüyanda görmek bir okul anısını, aile içinde dinlediğin bir hikâyeyi ya da Cumhuriyet Bayramı’nda hissettiğin heyecanı geri getirebilir. Aklında hangi sahne kaldı?",
+      "meaning": [
+        "Bir sınıfta portresine bakmakla karşında oturup seni dinlediğini görmek aynı his değil. İlkinde çocukluğundaki bir sabaha dönebilirsin. İkincisinde ise belki de önemli bulduğun bir fikri sesli söylemek için kendine yer açıyorsundur.",
+        "Uyandığında en iyi hatırladığın ayrıntıyı seç. Bir kalabalığın içinde miydin, sessiz bir odada mı? Aynı figür birine okul bahçesini, bir başkasına dedesinin sakladığı eski bir fotoğrafı hatırlatabilir."
+      ],
+      "good": "Cesaret, merak ya da ortak bir hatıraya duyduğun yakınlıkla ilişkilendirebilirsin.",
+      "match": [
+        "atatürk",
+        "mustafa kemal",
+        "mustafa kemal paşa",
+        "atamı gördüm",
+        "atatürkle"
+      ],
+      "variants": [
+        [
+          "Rüyada Atatürk ile konuşmak",
+          "Ona ne anlatmak istediğini düşün. Rüyada asıl aklında kalan, cevap beklediğin bir soru ya da ilk kez sesli söylediğin bir fikir olabilir."
+        ],
+        [
+          "Rüyada Atatürk’ün fotoğrafını görmek",
+          "Fotoğrafın nerede asılı olduğu seni belirli bir okula, eve ya da çocukluk gününe götürebilir."
+        ],
+        [
+          "Rüyada Anıtkabir’i ziyaret etmek",
+          "Kalabalık içinde bir an durup sessiz kalmak, ortak bir hatıraya kendi duygunla katılmanın bir yolu olabilir."
+        ],
+        [
+          "Rüyada Cumhuriyet Bayramı’nda Atatürk’ü görmek",
+          "Bayramdaki sesleri ve yanında kimlerin olduğunu hatırla. Sahnenin sıcaklığı birlikte yaşadığınız bir kutlamadan geliyor olabilir."
+        ]
+      ]
+    },
+    "en": {
+      "name": "Atatürk",
+      "title": "Dreaming of Atatürk",
+      "short": "A dream about Atatürk might bring back a school memory, a family story or the excitement of a Republic Day celebration. Which scene stayed with you?",
+      "meaning": [
+        "Looking at his portrait in a classroom feels different from finding him sitting across from you, listening. One scene might take you back to a childhood morning. The other might give you a chance to voice something you care about.",
+        "Pick the detail you remember most clearly. Were you in a crowd or in a quiet room? The same figure might recall a schoolyard for one person and a photograph kept by a grandparent for another."
+      ],
+      "good": "You might connect the dream with courage, curiosity or a memory you share with others.",
+      "match": [
+        "ataturk",
+        "atatürk",
+        "mustafa kemal",
+        "mustafa kemal pasha"
+      ],
+      "variants": [
+        [
+          "Talking with Atatürk",
+          "What did you want to tell him? The thing that stayed with you might be a question you have been carrying or an idea you finally said aloud."
+        ],
+        [
+          "Seeing a photograph of Atatürk",
+          "Where the photograph was hanging might take you back to a particular school, home or childhood morning."
+        ],
+        [
+          "Visiting Anıtkabir",
+          "A moment of silence among other visitors can express taking part in a shared memory in your own way."
+        ],
+        [
+          "Seeing Atatürk at a Republic Day celebration",
+          "Remember the sounds and the people beside you. The warmth of the scene might come from a celebration you once shared."
+        ]
+      ]
+    }
+  }
+]

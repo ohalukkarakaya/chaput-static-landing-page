@@ -16,7 +16,7 @@ const site = 'https://chaput.app';
 const ios = 'https://apps.apple.com/us/app/chaput/id6777180189';
 const android = 'https://play.google.com/store/apps/details?id=com.goktigin.chaput';
 const supportEmail = (process.env.CHAPUT_SUPPORT_EMAIL || '').trim();
-const version = '14';
+const version = '15';
 
 const protectedBlock = await readFile(join(partials, 'protected.html'), 'utf8');
 const headIcons = await readFile(join(partials, 'head-icons.html'), 'utf8');
@@ -133,6 +133,17 @@ function page(c, other) {
   const rules = c.admission.rules.map((r) => `        <li>${esc(r)}</li>`).join('\n');
   const faq = c.faq.items.map(([q, a], i) => `      <details class="faq-item"${i === 0 ? ' open' : ''}><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('\n');
   const safety = c.safety.items.map(([t, d]) => `      <div class="safe"><h3>${esc(t)}</h3><p>${esc(d)}</p></div>`).join('\n');
+  const explore = c.lang === 'tr' ? {
+    title: 'Rüyalar ve burçlar', cards: [
+      ['moonpillow','Rüyanda ne gördün?', 'Aklında kalan bir ayrıntıyı ara. Belki bir yılan, belki de sana mesaj atan bir kedi.', '/ruya-tabirleri/', 'Sözlüğü aç', '/ruya-yorumla/', 'Rüyamı yorumla'],
+      ['zodiacwheel','Sizin burçlar ne diyor?', 'Bugünün yorumunu oku ya da en yakın arkadaşınla ne kadar anlaştığınıza bak.', '/burclar/', 'Burcumu seç', '/burc-uyumu/', 'Uyumumuza bak'],
+    ],
+  } : {
+    title: 'Dreams and zodiac signs', cards: [
+      ['moonpillow','What did you dream about?', 'Look up the detail you remember. Maybe it was a snake. Maybe it was a cat texting you.', '/en/dream-meaning/', 'Open the dictionary', '/en/dream-interpreter/', 'Read my dream'],
+      ['zodiacwheel','What do your signs say?', 'Read today’s horoscope or look up your best friend’s sign and see what rings true.', '/en/zodiac/', 'Pick my sign', '/en/zodiac-compatibility/', 'Compare our signs'],
+    ],
+  };
   const guides = c.guides.links.map(([href, label]) => `        <li><a href="${href}">${esc(label)}</a></li>`).join('\n');
   const shots = [1, 2, 3, 4, 5].map((n, i) => `    <figure class="shot"><img src="/assets/images/screenshots/${c.shotLang}_${n}.png" alt="${esc(c.shots.alts[i])}" width="1242" height="2688" loading="lazy" decoding="async"></figure>`).join('\n');
   const legal = c.footer.legal.map(([href, label]) => `      <li><a href="${href}">${esc(label)}</a></li>`).join('\n');
@@ -208,6 +219,7 @@ ${headIcons}
 ${c.nav.listings ? `    <a href="${c.listings.base}">${esc(c.nav.listings)}</a>\n` : ''}    <a href="#nasil">${esc(c.nav.how)}</a>
     <a href="#kabul">${esc(c.nav.admission)}</a>
     <a href="#oyunlar">${esc(c.nav.games)}</a>
+    <a href="#kesfet">${esc(explore.title)}</a>
     <a href="#sss">${esc(c.nav.faq)}</a>
   </nav>
   <a class="lang" href="${other.href}" hreflang="${other.lang}" data-lang-switch="${other.lang}" aria-label="${esc(other.name)}">${esc(other.label)}</a>
@@ -343,6 +355,14 @@ ${safety}
   </div>
 </section>
 
+<section class="discovery wrap" id="kesfet" aria-labelledby="h-explore">
+  <h2 id="h-explore">${esc(explore.title)}</h2>
+  <div class="discovery__grid">${explore.cards.map(([fig,title,desc,href,label,tool,action]) => `<article class="discovery__card">
+    <div data-hairline="${fig}" class="hl" aria-hidden="true"></div>
+    <h3>${esc(title)}</h3><p>${esc(desc)}</p>
+    <div class="discovery__links"><a href="${href}">${esc(label)} <span aria-hidden="true">↗</span></a><a href="${tool}">${esc(action)}</a></div>
+  </article>`).join('')}</div>
+</section>
 <section class="faq" id="sss" aria-labelledby="h-faq">
   <div class="wrap faq__inner">
     <div class="faq__head">
@@ -392,7 +412,7 @@ ${guides}
 ${legal}
         </ul>
       </nav>
-      ${figure('wishtree', c.footer.tagline, 'hl--foot')}
+      ${figure('wishtree', c.lang === 'tr' ? 'Dallarına çaput bağlanmış bir ağaç' : 'A tree with cloth strips tied to its branches', 'hl--foot')}
     </div>
     <figure class="foot__quote" tabindex="0">
       <blockquote>“${esc(c.footer.quote)}”</blockquote>

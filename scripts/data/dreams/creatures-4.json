@@ -1,0 +1,767 @@
+[
+  {
+    "id": "seal",
+    "cat": "creatures",
+    "related": ["dolphin", "penguin", "sea"],
+    "tr": {
+      "name": "Fok",
+      "title": "Rüyada fok görmek",
+      "short": "Rüyada fok görmek oyunculuk, iki dünya arasında rahat hareket etmek ve sıcak bir dostluk olarak yorumlanır.",
+      "meaning": [
+        "Fok hem karada hem suda yaşayan, sevimli ve oyuncu bir hayvandır. Rüya tabirlerinde fok görmek, farklı ortamlara kolay uyum sağlamaya, neşeli bir arkadaş çevresine ve beklenmedik bir yakınlığa yorulur. Kayalarda güneşlenen foklar, hak ettiğin bir dinlenme dönemi olarak okunur.",
+        "Belki iş ile özel hayatın, ya da iki farklı çevre arasında gidip geliyorsun. Fok, ikisinde de kendin kalabildiğini gösterir. Bir de biraz tembellik etmeye, güneşin tadını çıkarmaya ihtiyacın olabilir, buna izin ver."
+      ],
+      "variants": [
+        ["Rüyada yavru fok görmek", "Beyaz tüylü yavru fok, korumak istediğin tatlı bir ilişki ya da yeni bir başlangıç olarak yorumlanır."],
+        ["Rüyada fokla yüzmek", "Fokla yüzmek, oyuncu ve rahat bir dönem diye okunur."],
+        ["Rüyada güneşlenen foklar görmek", "Kayalarda yatan foklar, dinlenme ve kendine vakit ayırma ihtiyacını anlatır."],
+        ["Rüyada fok sesi duymak", "Fokların sesi, neşeli bir davet ya da kalabalık bir buluşma olarak yorumlanır."]
+      ],
+      "good": "İyiye yorulur. Fok neşe, uyum ve dinlenme demektir.",
+      "match": ["fok", "foku", "foklar", "fokları", "fokun", "deniz aslanı"]
+    },
+    "en": {
+      "name": "Seal",
+      "title": "Dreaming of seals",
+      "short": "A seal in a dream is read as playfulness, moving easily between two worlds and a warm friendship.",
+      "meaning": [
+        "Seals live both on land and in water, and they are famously playful. Dream books read them as adapting easily to different settings, a cheerful circle of friends and closeness that takes you by surprise. Seals sunbathing on rocks point to a rest you have earned.",
+        "You may be going back and forth between work and home life, or between two different groups. The seal shows you can stay yourself in both. You might also need some lazy time in the sun, so let yourself have it."
+      ],
+      "variants": [
+        ["A baby seal", "A fluffy seal pup is read as a sweet relationship or new start you want to protect."],
+        ["Swimming with seals", "Swimming with a seal means a playful, easy-going time."],
+        ["Seals sunbathing", "Seals lying on rocks reflect a need to rest and take time for yourself."],
+        ["Hearing seals bark", "Barking seals point to a lively invitation or a big get-together."]
+      ],
+      "good": "A good sign. Seals mean joy, adaptability and rest.",
+      "match": ["seal pup", "seals", "sea lion", "sea lions", "a seal"]
+    }
+  },
+  {
+    "id": "turtle",
+    "cat": "creatures",
+    "related": ["snail", "frog", "sea", "crocodile"],
+    "tr": {
+      "name": "Kaplumbağa",
+      "title": "Rüyada kaplumbağa görmek",
+      "short": "Rüyada kaplumbağa görmek uzun ömür, sabırla gelen başarı ve sağlam adımlarla ilerleyen bir hayat olarak yorumlanır.",
+      "meaning": [
+        "Kaplumbağa, uzun yaşayan ve acele etmeyen bir hayvan olarak rüya tabirlerinde uzun ömre, sağlığa ve sabırla elde edilen başarıya yorulur. Masaldaki tavşanla kaplumbağa yarışında olduğu gibi, yavaş ama kararlı olanın sonunda kazanacağı söylenir. Kabuğu da güvenli bir evi ve korunmayı anlatır.",
+        "Hedeflerine başkaları kadar hızlı ulaşamadığını düşünüp üzülüyorsan kaplumbağa sana iyi bir haber getirir. Kendi hızında ilerlemek bir eksiklik değil. Biraz daha sabır, istediğin yere seni sağ salim götürecektir."
+      ],
+      "variants": [
+        ["Rüyada deniz kaplumbağası görmek", "Deniz kaplumbağası, uzun ve keyifli bir tatil ya da ferah bir dönem olarak yorumlanır."],
+        ["Rüyada yavru kaplumbağa görmek", "Yavru kaplumbağa, yeni başlayan ama uzun soluklu güzel bir iş diye okunur."],
+        ["Rüyada kaplumbağanın kabuğuna çekilmesi", "Kabuğuna çekilen kaplumbağa, kendini korumak için biraz geri çekilme ihtiyacını anlatır."],
+        ["Rüyada büyük kaplumbağa görmek", "Kocaman kaplumbağa, uzun ömür ve sağlam bir düzen olarak yorumlanır."],
+        ["Rüyada kaplumbağa ısırması", "Kaplumbağanın ısırması, sabrının sınandığı küçük bir an olarak okunur."]
+      ],
+      "good": "Çok iyiye yorulur. Kaplumbağa uzun ömür ve sağlam başarı demektir.",
+      "match": ["kaplumbağa", "kaplumbağalar", "kaplumbağayı", "deniz kaplumbağası", "caretta"]
+    },
+    "en": {
+      "name": "Turtle",
+      "title": "Dreaming of turtles",
+      "short": "A turtle in a dream is read as long life, success that comes with patience and a life built on steady steps.",
+      "meaning": [
+        "Turtles live long and never hurry, so dream books link them to long life, good health and success earned through patience. As in the tortoise and the hare, the slow and determined one is said to win in the end. Its shell also stands for a safe home and being protected.",
+        "If you are upset that you are not reaching your goals as fast as others, the turtle brings good news. Moving at your own pace is not a flaw. A little more patience will get you where you want to go, safe and sound."
+      ],
+      "variants": [
+        ["A sea turtle", "A sea turtle is read as a long, lovely holiday or a spacious, easy time."],
+        ["A baby turtle", "A baby turtle means a new venture that will last."],
+        ["A turtle hiding in its shell", "A turtle pulling in suggests stepping back a bit to protect yourself."],
+        ["A giant tortoise", "A huge tortoise is read as long life and a solid routine."],
+        ["A turtle biting you", "A turtle bite points to a small moment that tests your patience."]
+      ],
+      "good": "A very good sign. Turtles mean long life and lasting success.",
+      "match": ["turtle", "turtles", "tortoise", "tortoises", "sea turtle"]
+    }
+  },
+  {
+    "id": "frog",
+    "cat": "creatures",
+    "related": ["lake", "rain", "lizard", "turtle"],
+    "tr": {
+      "name": "Kurbağa",
+      "title": "Rüyada kurbağa görmek",
+      "short": "Rüyada kurbağa görmek değişim, bir aşamadan diğerine geçmek ve bereketli bir dönem olarak yorumlanır.",
+      "meaning": [
+        "Kurbağa, iribaştan yetişkine büyük bir değişim geçiren bir canlıdır. Rüya tabirlerinde kurbağa görmek, hayatında bir aşamadan diğerine geçmeye ve yağmurla gelen bereket gibi kazanca yorulur. Gölde vıraklayan kurbağalar, kalabalık ve neşeli bir ortamın işareti sayılır.",
+        "Bir değişimin eşiğindeysen ve nasıl sonuçlanacağını merak ediyorsan kurbağa bu geçişi anlatır. Masallardaki prense dönüşen kurbağa gibi, ilk bakışta sıradan görünen bir şey sana sürpriz yapabilir. Ön yargısız bakmak iyi gelir."
+      ],
+      "variants": [
+        ["Rüyada yeşil kurbağa görmek", "Yeşil kurbağa, büyüme ve canlanan işler olarak yorumlanır."],
+        ["Rüyada zıplayan kurbağa görmek", "Zıplayan kurbağa, ani ama güzel bir değişiklik diye okunur."],
+        ["Rüyada evde kurbağa görmek", "Evdeki kurbağa, ev içinde beklenmedik ama sevindirici bir gelişme olarak yorumlanır."],
+        ["Rüyada kurbağa sesi duymak", "Vıraklama sesi, kalabalık bir sohbet ya da gelecek misafirler olarak okunur."],
+        ["Rüyada kurbağa öpmek", "Kurbağa öpmek, sıradan görünen birinin ya da bir şeyin seni şaşırtacağı şeklinde yorumlanır."]
+      ],
+      "good": "İyiye yorulur. Kurbağa değişim ve bereket getirir.",
+      "match": ["kurbağa", "kurbağalar", "kurbağayı", "iribaş", "kara kurbağası"]
+    },
+    "en": {
+      "name": "Frog",
+      "title": "Dreaming of frogs",
+      "short": "A frog in a dream is read as change, moving from one stage of life to the next and a fruitful time.",
+      "meaning": [
+        "Frogs go through a big change from tadpole to adult. Dream books read them as moving from one stage of life to another, and as gains that arrive like rain on dry ground. Frogs croaking by a pond suggest a lively, crowded setting.",
+        "If you are on the edge of a change and wondering how it will turn out, the frog reflects that transition. Like the fairy-tale frog that becomes a prince, something ordinary-looking may surprise you. Looking without prejudice helps."
+      ],
+      "variants": [
+        ["A green frog", "A green frog is read as growth and things coming back to life."],
+        ["A frog jumping", "A leaping frog means a sudden but welcome change."],
+        ["A frog in the house", "A frog indoors points to an unexpected happy development at home."],
+        ["Hearing frogs croak", "Croaking frogs suggest a noisy chat or guests on the way."],
+        ["Kissing a frog", "Kissing a frog means someone or something ordinary will surprise you."]
+      ],
+      "good": "A good sign. Frogs bring change and plenty.",
+      "match": ["frog", "frogs", "toad", "toads", "tadpole", "tadpoles"]
+    }
+  },
+  {
+    "id": "eel",
+    "cat": "creatures",
+    "related": ["snake", "fish", "leech"],
+    "tr": {
+      "name": "Yılan balığı",
+      "title": "Rüyada yılan balığı görmek",
+      "short": "Rüyada yılan balığı görmek elden kayıp giden bir fırsat, kaygan bir durum ve onu yakalamak için gereken beceri olarak yorumlanır.",
+      "meaning": [
+        "Yılan balığı kaygan bedeni yüzünden tutulması zor bir balıktır. Rüya tabirlerinde yılan balığı, yakalaması güç ama değerli bir fırsata, bazen de net olmayan, kaygan bir duruma yorulur. Yılan balığını sıkıca tutmak, zor bir işi becerinle halletmek olarak okunur.",
+        "Bir konuda tam tutunacak yer bulamadığını, her şeyin elinden kaydığını hissediyor olabilirsin. Yılan balığı, sıkıca kavramak yerine doğru anı kollamanın daha işe yarayacağını anlatır. Sakin kalırsan kaygan görünen durum da avucuna gelir."
+      ],
+      "variants": [
+        ["Rüyada yılan balığı tutmak", "Yılan balığı tutmak, zor yakalanan bir fırsatı ele geçirmek olarak yorumlanır."],
+        ["Rüyada yılan balığının elden kaçması", "Elden kayan yılan balığı, aceleyle değil sabırla yaklaşman gerektiğini anlatır."],
+        ["Rüyada elektrikli yılan balığı görmek", "Elektrikli yılan balığı, beklenmedik bir heyecan ya da sarsıcı bir haber diye okunur."],
+        ["Rüyada yılan balığı yemek", "Yılan balığı yemek, alışılmadık bir yoldan gelen kazanç olarak yorumlanır."]
+      ],
+      "good": "Çoğunlukla iyiye yorulur. Yılan balığı zor ama değerli bir fırsatı anlatır.",
+      "match": ["yılan balığı", "yılanbalığı", "yılan balıkları", "müren"]
+    },
+    "en": {
+      "name": "Eel",
+      "title": "Dreaming of eels",
+      "short": "An eel in a dream is read as an opportunity slipping through your fingers, a slippery situation and the skill to catch it.",
+      "meaning": [
+        "Eels are slippery and hard to hold. Dream books read them as a valuable chance that is tricky to grab, or as a murky, slippery situation. Holding an eel firmly is read as handling a hard task with skill.",
+        "You may feel that you cannot get a grip on something and it keeps sliding away. The eel suggests that waiting for the right moment works better than squeezing tighter. Stay calm and even a slippery situation will land in your hands."
+      ],
+      "variants": [
+        ["Catching an eel", "Catching an eel means getting hold of a chance that is hard to grab."],
+        ["An eel slipping away", "An eel sliding out of your hands suggests patience over haste."],
+        ["An electric eel", "An electric eel points to sudden excitement or startling news."],
+        ["Eating eel", "Eating eel is read as gains from an unusual source."]
+      ],
+      "good": "Mostly a good sign. Eels stand for a tricky but valuable chance.",
+      "match": ["eel", "eels", "moray"]
+    }
+  },
+  {
+    "id": "shrimp",
+    "cat": "creatures",
+    "related": ["crab", "mussels", "fish"],
+    "tr": {
+      "name": "Karides",
+      "title": "Rüyada karides görmek",
+      "short": "Rüyada karides görmek küçük ama keyifli kazançlar, güzel bir sofra ve kendine iyi bakma isteği olarak yorumlanır.",
+      "meaning": [
+        "Karides küçük ama lezzetli bir deniz ürünü olarak rüya tabirlerinde küçük keyiflere ve ufak ama tatlı kazançlara yorulur. Bol karides görmek, sevdiklerinle kurulacak güzel bir sofranın, bir kutlamanın işareti sayılır. Canlı karides, yeni başlayan küçük bir işin büyüyebileceğini anlatır.",
+        "Kendini ödüllendirmeyi uzun süredir ertelediysen karides bunu hatırlatıyor olabilir. Küçük bir şımartma, güzel bir yemek ya da sevdiğin bir yere gitmek sana iyi gelecek. Büyük kazançlar kadar küçük keyifler de önemli."
+      ],
+      "variants": [
+        ["Rüyada canlı karides görmek", "Canlı karides, küçük ama gelişmeye açık bir fırsat olarak yorumlanır."],
+        ["Rüyada karides yemek", "Karides yemek, sevdiklerinle keyifli bir kutlama diye okunur."],
+        ["Rüyada karides tutmak", "Karides tutmak, küçük ama tatlı bir kazanç olarak yorumlanır."],
+        ["Rüyada kırmızı karides görmek", "Pişmiş kırmızı karides, emeğinin keyifli bir sonuca dönüşmesi anlamına gelir."]
+      ],
+      "good": "İyiye yorulur. Karides küçük keyifler ve güzel sofralar demektir.",
+      "match": ["karides", "karidesler", "karidesi", "istakoz"]
+    },
+    "en": {
+      "name": "Shrimp",
+      "title": "Dreaming of shrimp",
+      "short": "Shrimp in a dream are read as small but pleasant gains, a lovely meal with others and a wish to treat yourself.",
+      "meaning": [
+        "Shrimp are small but tasty, and dream books read them as little pleasures and modest, sweet gains. Plenty of shrimp is said to point to a happy table shared with loved ones or a celebration. Live shrimp suggest a small new venture that could grow.",
+        "If you have been putting off treating yourself, the shrimp may be a reminder. A small indulgence, a nice meal or a trip somewhere you love would do you good. Little pleasures matter as much as big wins."
+      ],
+      "variants": [
+        ["Live shrimp", "Live shrimp are read as a small chance with room to grow."],
+        ["Eating shrimp", "Eating shrimp means a fun celebration with people you love."],
+        ["Catching shrimp", "Catching shrimp points to a small but sweet gain."],
+        ["Cooked red shrimp", "Pink cooked shrimp mean your effort turning into something enjoyable."]
+      ],
+      "good": "A good sign. Shrimp mean small pleasures and good meals.",
+      "match": ["shrimp", "shrimps", "prawn", "prawns", "lobster"]
+    }
+  },
+  {
+    "id": "mussels",
+    "cat": "creatures",
+    "related": ["shrimp", "crab", "pearls", "sea"],
+    "tr": {
+      "name": "Midye",
+      "title": "Rüyada midye görmek",
+      "short": "Rüyada midye görmek içinde gizli bir değer taşıyan bir fırsat, açılmayı bekleyen bir kalp ve küçük kazançlar olarak yorumlanır.",
+      "meaning": [
+        "Midye, kabuğunun içinde gizli bir lezzet taşır ve bazen de içinden inci çıkar. Rüya tabirlerinde midye görmek, ilk bakışta sıradan görünen ama içinde değer saklayan bir fırsata yorulur. Kayalara tutunmuş midyeler, sağlam bağlara ve kolay kolay kopmayan dostluklara işaret sayılır.",
+        "Kendini kapalı bir kabukta hissediyorsan, birine açılmak isteyip çekiniyorsan midye bunu gösterir. İçinde güzel şeyler taşıyorsun, onları paylaşmak seni korkuttuğu kadar zor değil. Bir de sokakta midye yemenin keyfini düşün, bazen basit şeyler en mutlu anlardır."
+      ],
+      "variants": [
+        ["Rüyada midye yemek", "Midye yemek, arkadaşlarla keyifli ve plansız bir akşam olarak yorumlanır."],
+        ["Rüyada midye toplamak", "Midye toplamak, emeğinle biriktirdiğin küçük kazançlar diye okunur."],
+        ["Rüyada midyeden inci çıkması", "Midyeden inci çıkması, beklenmedik değerli bir sürpriz olarak yorumlanır."],
+        ["Rüyada açılmayan midye görmek", "Açılmayan midye, biraz zaman isteyen bir konuyu zorlamaman gerektiğini anlatır."],
+        ["Rüyada midye dolma yemek", "Midye dolma, gündelik hayattaki küçük keyiflerin tadını çıkarmak diye yorumlanır."]
+      ],
+      "good": "İyiye yorulur. Midye gizli değer ve küçük keyifler demektir.",
+      "match": ["midye", "midyeler", "midyeyi", "midye dolma", "istiridye"]
+    },
+    "en": {
+      "name": "Mussels",
+      "title": "Dreaming of mussels",
+      "short": "Mussels in a dream are read as an opportunity with hidden value, a heart waiting to open and small gains.",
+      "meaning": [
+        "A mussel hides its treasure inside a shell, and now and then a pearl turns up. Dream books read mussels as an ordinary-looking chance that holds real value. Mussels clinging to rocks point to strong ties and friendships that do not break easily.",
+        "If you feel closed up in a shell, wanting to open up to someone but holding back, the mussel reflects that. You carry good things inside, and sharing them is not as hard as it seems. In Turkey, stuffed mussels from a street vendor are a much-loved snack, and simple pleasures like that are often the happiest ones."
+      ],
+      "variants": [
+        ["Eating mussels", "Eating mussels is read as a fun, unplanned evening with friends."],
+        ["Gathering mussels", "Collecting mussels means small gains saved through your own effort."],
+        ["A pearl in a mussel", "Finding a pearl inside is read as a precious, unexpected surprise."],
+        ["A mussel that won't open", "A closed mussel suggests not forcing something that needs more time."],
+        ["Stuffed mussels", "Midye dolma, spiced rice in a mussel shell, means enjoying everyday pleasures."]
+      ],
+      "good": "A good sign. Mussels mean hidden value and small pleasures.",
+      "match": ["mussel", "mussels", "oyster", "oysters", "clam", "clams"]
+    }
+  },
+  {
+    "id": "starfish",
+    "cat": "creatures",
+    "related": ["sea", "beach", "crab"],
+    "tr": {
+      "name": "Deniz yıldızı",
+      "title": "Rüyada deniz yıldızı görmek",
+      "short": "Rüyada deniz yıldızı görmek iyileşme, yeniden toparlanma ve küçük ama güzel bir dileğin gerçekleşmesi olarak yorumlanır.",
+      "meaning": [
+        "Deniz yıldızı, kaybettiği kolunu yeniden çıkarabilen ilginç bir canlıdır. Rüya tabirlerinde bu yüzden iyileşmeye, kırgınlıkların onarılmasına ve yeniden güç toplamaya yorulur. Kumda ya da suyun dibinde görülen deniz yıldızı, gökteki yıldız gibi bir dileğin karşılık bulacağı diye okunur.",
+        "Yakın zamanda bir şey seni yorduysa ya da üzdüyse deniz yıldızı toparlanma sürecinde olduğunu gösterir. İyileşmek zaman alır ama her gün biraz daha güçleniyorsun. Kendine karşı sabırlı ve şefkatli ol."
+      ],
+      "variants": [
+        ["Rüyada kumsalda deniz yıldızı bulmak", "Kumsalda deniz yıldızı bulmak, küçük ama mutlu bir tesadüf olarak yorumlanır."],
+        ["Rüyada deniz yıldızını denize atmak", "Deniz yıldızını suya bırakmak, yaptığın bir iyiliğin bir hayata dokunacağı diye okunur."],
+        ["Rüyada renkli deniz yıldızı görmek", "Renkli deniz yıldızı, neşeli bir tatil ya da güzel bir haber olarak yorumlanır."],
+        ["Rüyada çok sayıda deniz yıldızı görmek", "Bir sürü deniz yıldızı, birden fazla dileğinin yavaş yavaş gerçekleşmesine işaret sayılır."]
+      ],
+      "good": "İyiye yorulur. Deniz yıldızı iyileşme ve dilek demektir.",
+      "match": ["deniz yıldızı", "deniz yıldızları", "denizyıldızı"]
+    },
+    "en": {
+      "name": "Starfish",
+      "title": "Dreaming of a starfish",
+      "short": "A starfish in a dream is read as healing, getting back on your feet and a small but lovely wish coming true.",
+      "meaning": [
+        "A starfish can grow back a lost arm, which is why dream books link it to healing, mending hurt feelings and regaining strength. A starfish on the sand or the seabed is read like a star in the sky: a wish that will be answered.",
+        "If something has worn you out or hurt you recently, the starfish shows you are in the middle of recovering. Healing takes time, but you are getting stronger every day. Be patient and kind with yourself."
+      ],
+      "variants": [
+        ["Finding a starfish on the beach", "Finding one on the sand is read as a small, happy coincidence."],
+        ["Throwing a starfish back", "Returning a starfish to the sea means a kindness of yours will truly matter to someone."],
+        ["A colourful starfish", "A bright starfish points to a cheerful holiday or good news."],
+        ["Lots of starfish", "Many starfish suggest several wishes slowly coming true."]
+      ],
+      "good": "A good sign. Starfish mean healing and wishes.",
+      "match": ["starfish", "sea star", "sea stars"]
+    }
+  },
+  {
+    "id": "leech",
+    "cat": "creatures",
+    "related": ["tick", "worm", "mosquito"],
+    "tr": {
+      "name": "Sülük",
+      "title": "Rüyada sülük görmek",
+      "short": "Rüyada sülük görmek eski tabirlerde şifa ve rahatlama, bazen de enerjini çeken birini fark etmek olarak yorumlanır.",
+      "meaning": [
+        "Sülük, eskiden hekimlikte kullanıldığı için eski rüya tabirlerinde şifaya ve kötü olanın çekilip gitmesine yorulur. Vücuttan sülük almak, uzun süredir taşıdığın bir sıkıntının hafiflemesi olarak okunur. Bazı tabirlerde ise sülük, sana yapışıp enerjini çeken bir kişiyi ya da alışkanlığı anlatır.",
+        "Kendini sebepsiz yorgun hissediyorsan çevrende sürekli senden bir şey isteyen biri olup olmadığına bakmak isteyebilirsin. Sülük, bunu fark etmenin ilk adım olduğunu gösterir. Nazik ama net bir sınır, ikiniz için de daha sağlıklı olur."
+      ],
+      "variants": [
+        ["Rüyada vücutta sülük görmek", "Üstüne yapışmış sülük, sana fazla yaslanan biri olarak yorumlanır."],
+        ["Rüyada sülük çıkarmak", "Sülüğü koparmak, seni yoran bir bağdan kurtulup ferahlamak diye okunur."],
+        ["Rüyada suda sülük görmek", "Sudaki sülükler, girmeden önce iyice tartman gereken bir iş olarak yorumlanır."],
+        ["Rüyada sülükle tedavi olmak", "Sülükle tedavi, eski tabirlerde iyileşme ve şifa olarak okunur."]
+      ],
+      "good": "Karışık ama olumlu yanı ağır basar. Sülük şifa ve sınır koymayı anlatır.",
+      "match": ["sülük", "sülükler", "sülüğü", "sülüğün"]
+    },
+    "en": {
+      "name": "Leech",
+      "title": "Dreaming of leeches",
+      "short": "Leeches in a dream are traditionally read as healing and relief, and sometimes as noticing someone who drains you.",
+      "meaning": [
+        "Leeches were used in old medicine, so traditional dream books link them to healing and drawing out what is bad. Pulling a leech off the body is read as a long-carried burden getting lighter. Some readings, though, see a leech as a person or habit that clings to you and saps your energy.",
+        "If you feel tired for no clear reason, it might be worth asking whether someone keeps asking more and more of you. The leech shows noticing it is the first step. A kind but clear boundary is healthier for both of you."
+      ],
+      "variants": [
+        ["A leech on your body", "A leech stuck to you is read as someone leaning on you too heavily."],
+        ["Pulling off a leech", "Removing a leech means breaking free of a draining tie and feeling relief."],
+        ["Leeches in water", "Leeches in the water suggest weighing a decision carefully before diving in."],
+        ["Leech therapy", "Being treated with leeches is read, in old books, as recovery and healing."]
+      ],
+      "good": "Mixed, leaning positive. Leeches stand for healing and setting boundaries.",
+      "match": ["leech", "leeches"]
+    }
+  },
+  {
+    "id": "snake",
+    "cat": "creatures",
+    "related": ["black-snake", "snake-bite", "killing-a-snake", "lizard", "sahmeran"],
+    "tr": {
+      "name": "Yılan",
+      "title": "Rüyada yılan görmek",
+      "short": "Rüyada yılan görmek çoğu zaman bir değişimin, kendini yenilemenin ve içindeki gücün işareti olarak yorumlanır.",
+      "meaning": [
+        "Yılan, rüya tabirlerinde en çok aranan sembollerden biridir. Eski tabirlerde uzun süredir beklenen bir değişimin habercisi sayılır. Derisini değiştiren bir hayvan olduğu için yenilenmeyi, eski bir alışkanlığı bırakmayı ve toparlanmayı anlatır. Sakin duran ya da senden uzaklaşan bir yılan, üstündeki bir yükün hafiflemesi diye yorumlanır.",
+        "Son günlerde kafanı kurcalayan bir konu varsa yılan onu ciddiye aldığını gösterebilir. Yılan seni korkutmadıysa o konuyu çözebilecek gücün olduğuna işaret eder. Korktuysan da bu genelde yaklaşan bir karar öncesindeki doğal gerginliktir."
+      ],
+      "variants": [
+        ["Rüyada evde yılan görmek", "Evde yılan, ev içinde bir değişikliğe ya da yenilenmeye işaret sayılır. Taşınma ya da düzen değişikliği olabilir."],
+        ["Rüyada büyük yılan görmek", "Kocaman bir yılan, büyük bir fırsat ya da güçlü bir dönüşüm olarak yorumlanır."],
+        ["Rüyada küçük yılan görmek", "Küçük yılan, kolayca halledilecek ufak bir sorun diye okunur."],
+        ["Rüyada çok sayıda yılan görmek", "Bir sürü yılan, aynı anda birçok şeyin değiştiği hareketli bir dönem olarak yorumlanır."],
+        ["Rüyada yılanın kovalaması", "Seni kovalayan yılan, ertelediğin bir konunun artık ele alınmak istediğini anlatır."],
+        ["Rüyada yılan deri değiştirmesi", "Deri değiştiren yılan, eskiyi bırakıp tazelenmenin en açık işareti sayılır."]
+      ],
+      "good": "Genelde iyiye yorulur. Yılan değişim, yenilenme ve güç demektir.",
+      "match": ["yılan", "yılanlar", "yılanı", "engerek", "kobra", "piton", "boa"]
+    },
+    "en": {
+      "name": "Snake",
+      "title": "Dreaming of snakes",
+      "short": "Dreaming of a snake usually points to change, healing and a strength you haven't fully used yet.",
+      "meaning": [
+        "Snakes are one of the most searched dream symbols of all. Old dream books treat them as heralds of a change you have been waiting for. Because snakes shed their skin, they stand for renewal, dropping an old habit and getting back on your feet. A calm snake, or one moving away from you, is read as a weight lifting.",
+        "If something has been on your mind lately, a snake may show you are taking it seriously. If it did not frighten you, you likely have what it takes to deal with it. If it did, that is usually just the natural nerves that come before a decision."
+      ],
+      "variants": [
+        ["A snake in the house", "A snake at home points to change or renewal in the household, maybe a move or a new routine."],
+        ["A huge snake", "A big snake is read as a major opportunity or a powerful transformation."],
+        ["A small snake", "A little snake means a small problem that is easy to fix."],
+        ["Many snakes", "Lots of snakes point to a busy time when many things change at once."],
+        ["A snake chasing you", "Being chased suggests something you put off now wants your attention."],
+        ["A snake shedding its skin", "A shedding snake is the clearest sign of leaving the old behind and starting fresh."]
+      ],
+      "good": "Mostly a good sign. Snakes stand for change, renewal and strength.",
+      "match": ["snake", "snakes", "serpent", "viper", "cobra", "python", "boa"]
+    }
+  },
+  {
+    "id": "black-snake",
+    "cat": "creatures",
+    "related": ["snake", "white-snake", "yellow-snake", "killing-a-snake"],
+    "tr": {
+      "name": "Siyah yılan",
+      "title": "Rüyada siyah yılan görmek",
+      "short": "Rüyada siyah yılan görmek güçlü bir rakip ya da derin bir endişe, ama onun üstesinden gelecek bir güç olarak yorumlanır.",
+      "meaning": [
+        "Siyah yılan, rüya tabirlerinde yılanların en güçlüsü sayılır ve genelde ciddiye alınan bir konuyu anlatır. Eski tabirlerde güçlü bir rakibe, seni zorlayan bir duruma ya da derinlerde taşıdığın bir endişeye yorulur. Ama siyah yılanı yenmek, ondan uzaklaşmak ya da sakinleştiğini görmek, bu konunun üstesinden geleceğin şeklinde okunur.",
+        "İçinde uzun süredir dile getirmediğin bir kaygı varsa siyah yılan onu görünür kılıyor olabilir. Korkunun kendisi genelde gerçekte olandan büyük görünür. Bunu biriyle konuştuğunda ya da adım adım ele aldığında, yılanın da küçüldüğünü göreceksin."
+      ],
+      "variants": [
+        ["Rüyada evde siyah yılan görmek", "Evde siyah yılan, ev içinde konuşulmamış bir meselenin açılıp rahatlatacağı diye yorumlanır."],
+        ["Rüyada siyah yılan öldürmek", "Siyah yılanı öldürmek, seni uzun süredir yoran bir sıkıntıyı yenmek olarak okunur."],
+        ["Rüyada büyük siyah yılan görmek", "Kocaman siyah yılan, büyük görünen ama başa çıkabileceğin bir sorumluluk olarak yorumlanır."],
+        ["Rüyada siyah yılanın sokması", "Siyah yılanın sokması, ani bir sarsıntının ardından gelen kararlılık ve güçlenme olarak okunur."],
+        ["Rüyada siyah yılanın kovalaması", "Peşinden gelen siyah yılan, kaçtığın bir korkuyla yüzleşme zamanının geldiğini anlatır."]
+      ],
+      "good": "Ciddi ama korkutucu değil. Siyah yılanı yenmek ya da sakin görmek iyiye yorulur.",
+      "match": ["siyah yılan", "kara yılan", "siyah bir yılan", "simsiyah yılan"]
+    },
+    "en": {
+      "name": "Black snake",
+      "title": "Dreaming of a black snake",
+      "short": "A black snake in a dream is read as a strong rival or deep worry, and the strength you have to overcome it.",
+      "meaning": [
+        "Dream books treat the black snake as the most powerful of snakes, pointing to something you take seriously. Old readings link it to a strong rival, a tough situation or a worry carried deep down. Yet beating it, getting away from it or seeing it grow calm means you will get the better of that matter.",
+        "If there is a worry you have not put into words for a long time, the black snake may be making it visible. Fear usually looks bigger than what is actually happening. Talk it through with someone or take it step by step, and you will see the snake shrink."
+      ],
+      "variants": [
+        ["A black snake in the house", "A black snake at home suggests an unspoken family matter will be aired and bring relief."],
+        ["Killing a black snake", "Killing it is read as overcoming a trouble that has worn you down for a while."],
+        ["A huge black snake", "A giant black snake points to a responsibility that looks big but that you can handle."],
+        ["Being bitten by a black snake", "A bite is read as a sudden jolt followed by resolve and growing stronger."],
+        ["A black snake chasing you", "Being chased means it is time to face a fear you keep running from."]
+      ],
+      "good": "Serious but not scary. Beating a black snake or seeing it calm is a good sign.",
+      "match": ["black snake", "black snakes", "black mamba", "dark snake"]
+    }
+  },
+  {
+    "id": "white-snake",
+    "cat": "creatures",
+    "related": ["snake", "black-snake", "sahmeran"],
+    "tr": {
+      "name": "Beyaz yılan",
+      "title": "Rüyada beyaz yılan görmek",
+      "short": "Rüyada beyaz yılan görmek şifa, temiz bir yenilenme ve beklenmedik bir yerden gelecek iyilik olarak yorumlanır.",
+      "meaning": [
+        "Beyaz yılan, rüya tabirlerinde yılanların en uğurlusu sayılır. Eski tabirlerde iyileşmeye, temiz bir başlangıca ve beklenmedik bir yerden gelecek iyiliğe yorulur. Anadolu masallarındaki bilge yılanlar gibi, beyaz yılan bazen sana yol gösterecek akıllı bir insanı da anlatır.",
+        "Bir dönemin yorgunluğunu atmaya ve kendini yenilemeye hazırsan beyaz yılan bu isteğin rüyadaki halidir. İçinde iyileşen bir şey var. Kendine iyi bakmaya, temiz bir sayfa açmaya devam ettiğinde bunun etkisini çevrendekiler de fark edecek."
+      ],
+      "variants": [
+        ["Rüyada evde beyaz yılan görmek", "Evdeki beyaz yılan, evde huzur ve bereketin artacağı diye yorumlanır."],
+        ["Rüyada beyaz yılanın sokması", "Beyaz yılanın sokması, eski tabirlerde şifa ve iyileşme olarak okunur."],
+        ["Rüyada büyük beyaz yılan görmek", "Kocaman beyaz yılan, önemli bir kazanç ya da itibar olarak yorumlanır."],
+        ["Rüyada beyaz yılanla konuşmak", "Beyaz yılanla konuşmak, bilge birinden alacağın güzel bir tavsiye diye okunur."],
+        ["Rüyada beyaz yılan öldürmek", "Beyaz yılanı öldürmek, gelen bir fırsatı korkuyla geri çevirmemen gerektiğini anlatır."]
+      ],
+      "good": "Çok iyiye yorulur. Beyaz yılan şifa, temiz başlangıç ve iyi haber demektir.",
+      "match": ["beyaz yılan", "bembeyaz yılan", "beyaz bir yılan", "albino yılan"]
+    },
+    "en": {
+      "name": "White snake",
+      "title": "Dreaming of a white snake",
+      "short": "A white snake in a dream is read as healing, a clean fresh start and kindness from an unexpected place.",
+      "meaning": [
+        "Of all snakes, the white one is considered the luckiest in dream lore. Old readings link it to recovery, a clean beginning and good things arriving from an unexpected direction. Like the wise snakes of Anatolian folk tales, a white snake can also stand for a clever person who will guide you.",
+        "If you are ready to shake off a tiring period and renew yourself, the white snake is that wish in dream form. Something in you is healing. As you keep taking care of yourself and turning a fresh page, the people around you will notice too."
+      ],
+      "variants": [
+        ["A white snake in the house", "A white snake at home is read as more peace and plenty in the household."],
+        ["Being bitten by a white snake", "A white snake's bite is traditionally read as healing and recovery."],
+        ["A huge white snake", "A giant white snake points to an important gain or growing respect."],
+        ["Talking with a white snake", "Speaking with a white snake means getting good advice from someone wise."],
+        ["Killing a white snake", "Killing a white snake suggests not turning down a good chance out of fear."]
+      ],
+      "good": "A very good sign. White snakes mean healing, fresh starts and good news.",
+      "match": ["white snake", "white snakes", "albino snake"]
+    }
+  },
+  {
+    "id": "yellow-snake",
+    "cat": "creatures",
+    "related": ["snake", "black-snake", "green-snake"],
+    "tr": {
+      "name": "Sarı yılan",
+      "title": "Rüyada sarı yılan görmek",
+      "short": "Rüyada sarı yılan görmek kıskanç bakışlara karşı dikkat, ama aynı zamanda parlak bir fikir ve kazanç olarak yorumlanır.",
+      "meaning": [
+        "Sarı yılan, rüya tabirlerinde iki yönlü yorumlanır. Bir yandan sarı renk kıskançlıkla anıldığı için çevrendeki birinin sana imrenerek baktığına işaret sayılır. Öte yandan sarı, altının ve güneşin rengidir. Bu yüzden sarı yılan parlak bir fikre, para ile ilgili bir gelişmeye ve dikkat çeken bir başarıya da yorulur.",
+        "Başarıların görünür olmaya başladıysa birilerinin bunu kıskanması doğal. Sarı yılan, bunu dert etmeden ama planlarını da herkese anlatmadan ilerlemeni söyler. Kendi parıltını kısmana gerek yok, sadece biraz seçici ol."
+      ],
+      "variants": [
+        ["Rüyada sarı yılan öldürmek", "Sarı yılanı öldürmek, kıskanç bir sözün etkisini kırmak olarak yorumlanır."],
+        ["Rüyada evde sarı yılan görmek", "Evde sarı yılan, ev ekonomisinde olumlu bir değişiklik diye okunur."],
+        ["Rüyada sarı yılanın sokması", "Sarı yılanın sokması, küçük bir kırgınlığın ardından gelen maddi bir rahatlama olarak yorumlanır."],
+        ["Rüyada sarı siyah yılan görmek", "Sarı siyah yılan, hem fırsat hem dikkat gerektiren bir durum olarak okunur."]
+      ],
+      "good": "Karışık ama iyiye yakın. Sarı yılan kazanç getirir, sadece biraz dikkat ister.",
+      "match": ["sarı yılan", "sarı bir yılan", "sapsarı yılan"]
+    },
+    "en": {
+      "name": "Yellow snake",
+      "title": "Dreaming of a yellow snake",
+      "short": "A yellow snake in a dream is read as a hint to watch for envy, and also as a bright idea and money coming in.",
+      "meaning": [
+        "Dream books read the yellow snake two ways. Yellow is tied to envy in Turkish folk culture, so it can point to someone looking at you with a bit of jealousy. But yellow is also the colour of gold and sunshine, so a yellow snake is read as a bright idea, a money matter going well or an achievement that gets noticed.",
+        "If your successes are starting to show, it is natural that someone will be a little envious. The yellow snake says not to worry about it, just do not share every plan with everyone. You do not need to dim your shine, only be a bit selective."
+      ],
+      "variants": [
+        ["Killing a yellow snake", "Killing it means breaking the effect of an envious remark."],
+        ["A yellow snake in the house", "A yellow snake at home points to a positive change in household finances."],
+        ["Being bitten by a yellow snake", "A bite is read as a small hurt followed by money relief."],
+        ["A yellow and black snake", "A striped yellow and black snake means a chance that also needs care."]
+      ],
+      "good": "Mixed, leaning good. Yellow snakes bring gain and ask for a little care.",
+      "match": ["yellow snake", "yellow snakes", "golden snake"]
+    }
+  },
+  {
+    "id": "green-snake",
+    "cat": "creatures",
+    "related": ["snake", "yellow-snake", "white-snake", "chameleon"],
+    "tr": {
+      "name": "Yeşil yılan",
+      "title": "Rüyada yeşil yılan görmek",
+      "short": "Rüyada yeşil yılan görmek büyüme, taze bir başlangıç ve bereketli bir dönem olarak yorumlanır.",
+      "meaning": [
+        "Yeşil, doğanın ve baharın rengi olduğu için yeşil yılan rüya tabirlerinde yılanların en umut verenlerinden sayılır. Eski tabirlerde yeşil yılan bereketli bir döneme, yeni filizlenen bir işe ve iyileşmeye yorulur. Çimenlerde ya da ağaç dalında sakince duran yeşil yılan, işlerin kendiliğinden yoluna gireceği diye okunur.",
+        "Bir şeye yeniden başlamak ya da kendini tazelemek istiyorsan yeşil yılan bunu destekler. Hayatında büyümeye hazır bir alan var. Ona biraz zaman ve ilgi ayırırsan baharda açan bir bahçe gibi karşılık verecektir."
+      ],
+      "variants": [
+        ["Rüyada küçük yeşil yılan görmek", "Küçük yeşil yılan, yeni başlayan ve büyümeye açık bir iş olarak yorumlanır."],
+        ["Rüyada ağaçta yeşil yılan görmek", "Daldaki yeşil yılan, emeğinin meyve vereceği bir dönem diye okunur."],
+        ["Rüyada yeşil yılanın sokması", "Yeşil yılanın sokması, kısa bir sarsıntının ardından gelen tazelenme olarak yorumlanır."],
+        ["Rüyada yeşil yılan öldürmek", "Yeşil yılanı öldürmek, sabırsızlıkla bir fırsatı harcamamaya dikkat etmeyi öğütler."]
+      ],
+      "good": "Çok iyiye yorulur. Yeşil yılan büyüme ve bereket demektir.",
+      "match": ["yeşil yılan", "yeşil bir yılan", "yemyeşil yılan"]
+    },
+    "en": {
+      "name": "Green snake",
+      "title": "Dreaming of a green snake",
+      "short": "A green snake in a dream is read as growth, a fresh start and a fruitful season.",
+      "meaning": [
+        "Green is the colour of nature and spring, so the green snake counts among the most hopeful snakes in dream lore. Old readings link it to a fruitful time, a new venture sprouting and healing. A green snake resting calmly in the grass or on a branch means things will fall into place on their own.",
+        "If you want to start over or refresh yourself, the green snake backs you up. There is an area of your life ready to grow. Give it a little time and care, and it will answer like a garden in spring."
+      ],
+      "variants": [
+        ["A small green snake", "A little green snake is read as a new project with room to grow."],
+        ["A green snake in a tree", "A green snake on a branch means a time when your work bears fruit."],
+        ["Being bitten by a green snake", "A bite is read as a brief jolt followed by feeling refreshed."],
+        ["Killing a green snake", "Killing it warns against wasting a chance through impatience."]
+      ],
+      "good": "A very good sign. Green snakes mean growth and plenty.",
+      "match": ["green snake", "green snakes", "grass snake"]
+    }
+  },
+  {
+    "id": "snake-bite",
+    "cat": "creatures",
+    "related": ["snake", "black-snake", "killing-a-snake", "scorpion"],
+    "tr": {
+      "name": "Yılan sokması",
+      "title": "Rüyada yılan sokması",
+      "short": "Rüyada yılan sokması eski tabirlerde beklenmedik bir kazanç ya da ani bir uyanış, korkunun ardından gelen rahatlama olarak yorumlanır.",
+      "meaning": [
+        "Yılanın sokması rüyada korkutucu bir an olsa da eski tabirlerde şaşırtıcı biçimde iyiye yorulur. Yılan sokması, ani gelen bir kazanca, bir anda gözünün açılmasına ve uzun süredir beklenen bir değişimin nihayet başlamasına işaret sayılır. Sokulan yerin acımaması ise bu değişimin sanıldığından kolay geçeceği diye okunur.",
+        "Belki birinin sözü seni beklemediğin bir anda incitti ya da bir gerçekle aniden yüzleştin. Rüya bu sarsıntıyı yansıtıyor olabilir. İlk şok geçince bu olayın sana neyi gösterdiğini fark edeceksin ve sonrası çok daha net olacak."
+      ],
+      "variants": [
+        ["Rüyada yılanın elden sokması", "Elden sokulmak, eline geçecek bir para ya da iş olarak yorumlanır."],
+        ["Rüyada yılanın ayaktan sokması", "Ayaktan sokulmak, bir süre yavaşlayıp nereye gittiğine bakman gerektiğini anlatır."],
+        ["Rüyada yılanın başkasını sokması", "Yılanın bir yakınını sokması, ona destek olacağın bir dönem diye okunur."],
+        ["Rüyada yılan sokmasından kurtulmak", "Sokulduktan sonra iyileşmek, bir sıkıntıyı tamamen geride bırakmak olarak yorumlanır."],
+        ["Rüyada yılanın boyundan sokması", "Boyundan sokulmak, kafanı meşgul eden bir konuda ani bir netlik olarak okunur."]
+      ],
+      "good": "Korkutucu görünse de çoğunlukla iyiye yorulur. Kazanç ve uyanış anlamına gelir.",
+      "match": ["yılan soktu", "yılan sokması", "yılan ısırdı", "yılan ısırması", "yılan beni soktu", "yılan sokuyor"]
+    },
+    "en": {
+      "name": "Snake bite",
+      "title": "Dreaming of a snake bite",
+      "short": "A snake bite in a dream is traditionally read as an unexpected gain or a sudden wake-up call, with relief after the fright.",
+      "meaning": [
+        "Being bitten by a snake feels frightening in the dream, yet old dream books surprisingly read it as a good sign. It is linked to a sudden gain, your eyes opening all at once and a long-awaited change finally starting. If the bite did not hurt, the change is said to go more easily than you fear.",
+        "Perhaps someone's words hurt you out of the blue, or you suddenly had to face a truth. The dream may be reflecting that jolt. Once the first shock fades, you will see what it showed you, and things will feel much clearer after."
+      ],
+      "variants": [
+        ["A snake biting your hand", "A bite on the hand is read as money or work coming into your hands."],
+        ["A snake biting your foot", "A bite on the foot suggests slowing down to check where you are heading."],
+        ["A snake biting someone else", "A snake biting a loved one points to a time when you will support them."],
+        ["Recovering from a snake bite", "Healing after a bite means leaving a trouble fully behind."],
+        ["A snake biting your neck", "A bite on the neck is read as sudden clarity about something on your mind."]
+      ],
+      "good": "It looks scary but is mostly read as positive: gain and a wake-up call.",
+      "match": ["snake bit", "snake bite", "bitten by a snake", "snake bit me", "snakebite"]
+    }
+  },
+  {
+    "id": "killing-a-snake",
+    "cat": "creatures",
+    "related": ["snake", "black-snake", "snake-bite"],
+    "tr": {
+      "name": "Yılan öldürmek",
+      "title": "Rüyada yılan öldürmek",
+      "short": "Rüyada yılan öldürmek bir sıkıntıyı yenmek, korkunun üstesinden gelmek ve kendi gücünü fark etmek olarak yorumlanır.",
+      "meaning": [
+        "Yılan öldürmek, rüya tabirlerinde en net iyiye yorulan yılan rüyalarından biridir. Eski tabirlerde seni uğraştıran bir sorunu çözmeye, bir rakibi geride bırakmaya ya da uzun süredir taşıdığın bir korkuyu yenmeye işaret sayılır. Yılanın başını ezmek, meseleyi kökünden halletmek olarak okunur.",
+        "Son zamanlarda bir konuda cesaret toplamaya çalışıyorsan bu rüya o cesaretin geldiğini gösterir. Kendine sandığından daha çok güvenebilirsin. Sadece yenmek istediğin şeyin gerçekten bir tehlike mi, yoksa sadece değişim korkusu mu olduğunu bir kez düşün."
+      ],
+      "variants": [
+        ["Rüyada siyah yılan öldürmek", "Siyah yılanı öldürmek, büyük bir endişeden kurtulmak olarak yorumlanır."],
+        ["Rüyada yılanın başını kesmek", "Yılanın başını kesmek, bir sorunu kesin olarak çözmek diye okunur."],
+        ["Rüyada yılanı sopayla öldürmek", "Sopayla yılan öldürmek, kararlı bir tavırla bir meseleyi bitirmek olarak yorumlanır."],
+        ["Rüyada yılan öldürememek", "Yılanı öldürememek, o konuyla savaşmak yerine başka bir yol denemenin daha iyi olacağını anlatır."],
+        ["Rüyada başkasının yılan öldürmesi", "Başkasının yılanı öldürmesi, birinin sana beklenmedik bir yardım eli uzatacağı diye okunur."]
+      ],
+      "good": "Çok iyiye yorulur. Yılan öldürmek sıkıntıyı yenmek demektir.",
+      "match": ["yılan öldürmek", "yılanı öldürdüm", "yılan öldürdüm", "yılanı öldürüyordum", "yılanın başını ezdim"]
+    },
+    "en": {
+      "name": "Killing a snake",
+      "title": "Dreaming of killing a snake",
+      "short": "Killing a snake in a dream is read as beating a problem, overcoming a fear and realising your own strength.",
+      "meaning": [
+        "Of all snake dreams, killing one is among the most clearly positive. Old readings link it to solving a troublesome problem, leaving a rival behind or finally beating a fear you have carried for a long time. Crushing a snake's head is read as dealing with a matter at its root.",
+        "If you have been gathering courage for something, this dream shows that courage has arrived. You can trust yourself more than you think. Just take a moment to ask whether what you want to defeat is a real threat or simply fear of change."
+      ],
+      "variants": [
+        ["Killing a black snake", "Killing a black snake is read as getting rid of a big worry."],
+        ["Cutting off a snake's head", "Beheading a snake means settling a problem once and for all."],
+        ["Killing a snake with a stick", "Using a stick points to ending a matter with a firm attitude."],
+        ["Failing to kill a snake", "Not managing to kill it suggests trying another approach instead of fighting."],
+        ["Someone else killing a snake", "Another person killing it means someone will lend you unexpected help."]
+      ],
+      "good": "A very good sign. Killing a snake means beating your troubles.",
+      "match": ["killed a snake", "killing a snake", "kill the snake", "killed the snake"]
+    }
+  },
+  {
+    "id": "lizard",
+    "cat": "creatures",
+    "related": ["chameleon", "snake", "crocodile", "dinosaur"],
+    "tr": {
+      "name": "Kertenkele",
+      "title": "Rüyada kertenkele görmek",
+      "short": "Rüyada kertenkele görmek çabuk toparlanma, uyum yeteneği ve kaybettiğin bir şeyi yeniden kazanmak olarak yorumlanır.",
+      "meaning": [
+        "Kertenkele, kuyruğunu bırakıp kaçabilen ve sonra yenisini çıkarabilen bir hayvandır. Rüya tabirlerinde bu yüzden çabuk toparlanmaya, bir kayıptan sonra yeniden ayağa kalkmaya yorulur. Güneşlenen bir kertenkele, sakin ve rahat bir dönemin, kendine vakit ayırmanın işareti sayılır.",
+        "Yakın zamanda bir şeyi kaybettiysen ya da bir şeyden vazgeçmek zorunda kaldıysan kertenkele bunun telafi edileceğini anlatır. Bazen kendini kurtarmak için bir şeyi bırakmak gerekir. Bıraktığın şeyin yerine yenisinin geleceğine güven."
+      ],
+      "variants": [
+        ["Rüyada yeşil kertenkele görmek", "Yeşil kertenkele, tazelenme ve canlanan işler olarak yorumlanır."],
+        ["Rüyada evde kertenkele görmek", "Evdeki kertenkele, ev içinde küçük ama hoş bir değişiklik diye okunur."],
+        ["Rüyada kertenkelenin kuyruğunu bırakması", "Kopan kuyruk, bir şeyi bırakıp kendini rahatlatman olarak yorumlanır."],
+        ["Rüyada kertenkele ısırması", "Kertenkele ısırması, kısa süren bir huzursuzluk olarak okunur."],
+        ["Rüyada kertenkele öldürmek", "Kertenkele öldürmek, seni oyalayan küçük bir meseleyi bitirmek diye yorumlanır."]
+      ],
+      "good": "İyiye yorulur. Kertenkele toparlanma ve yenilenme demektir.",
+      "match": ["kertenkele", "kertenkeleler", "kertenkeleyi", "keler", "iguana", "gekko"]
+    },
+    "en": {
+      "name": "Lizard",
+      "title": "Dreaming of lizards",
+      "short": "A lizard in a dream is read as bouncing back quickly, adaptability and regaining something you lost.",
+      "meaning": [
+        "A lizard can drop its tail to escape and grow a new one later. Dream books therefore link it to quick recovery and getting back up after a loss. A lizard basking in the sun is read as a calm, easy time and a cue to take time for yourself.",
+        "If you have recently lost something or had to give something up, the lizard suggests it will be made up for. Sometimes you have to let go of one thing to save yourself. Trust that something new will grow back in its place."
+      ],
+      "variants": [
+        ["A green lizard", "A green lizard is read as freshness and things picking up."],
+        ["A lizard in the house", "A lizard indoors means a small, pleasant change at home."],
+        ["A lizard dropping its tail", "A lost tail means letting something go and feeling relief."],
+        ["Being bitten by a lizard", "A lizard bite points to a brief bit of unease."],
+        ["Killing a lizard", "Killing a lizard is read as ending a small matter that keeps distracting you."]
+      ],
+      "good": "A good sign. Lizards mean recovery and renewal.",
+      "match": ["lizard", "lizards", "gecko", "geckos", "iguana"]
+    }
+  },
+  {
+    "id": "crocodile",
+    "cat": "creatures",
+    "related": ["lizard", "shark", "dinosaur", "river"],
+    "tr": {
+      "name": "Timsah",
+      "title": "Rüyada timsah görmek",
+      "short": "Rüyada timsah görmek güçlü bir rakip, sabırla bekleyen bir fırsat ve kendini koruma becerisi olarak yorumlanır.",
+      "meaning": [
+        "Timsah, suyun altında sessizce bekleyen güçlü bir hayvandır. Eski tabirlerde timsah görmek, karşına çıkacak güçlü bir rakibe ya da dikkatli olunması gereken bir ortama yorulur. Ama timsahtan uzak durmak, onu yenmek ya da sadece kıyıdan izlemek, bu durumu kolayca atlatacağın şeklinde okunur.",
+        "Timsah, senin de doğru anı sabırla bekleyebildiğini gösterebilir. Bir konuda acele etmek yerine durumu izliyorsan bu iyi bir strateji. Kendini korumayı bilen biri olarak ne zaman harekete geçeceğine sen karar verirsin."
+      ],
+      "variants": [
+        ["Rüyada timsah saldırısı", "Timsahın saldırması, beklenmedik bir zorluğa hızlı tepki vereceğin diye yorumlanır."],
+        ["Rüyada timsahtan kaçmak", "Timsahtan kaçmak, gerilimli bir durumdan zararsız çıkmak olarak okunur."],
+        ["Rüyada timsah öldürmek", "Timsahı yenmek, güçlü bir rakibe karşı başarı olarak yorumlanır."],
+        ["Rüyada yavru timsah görmek", "Yavru timsah, henüz küçük ama büyüyebilecek bir meseleyi erken çözmek olarak okunur."],
+        ["Rüyada evde timsah görmek", "Evde timsah, ev içinde konuşulmamış bir gerginliğin açılması gerektiğini anlatır."]
+      ],
+      "good": "Ürkütücü ama genelde kontrol sende. Timsahtan kurtulmak iyiye yorulur.",
+      "match": ["timsah", "timsahlar", "timsahı", "aligatör"]
+    },
+    "en": {
+      "name": "Crocodile",
+      "title": "Dreaming of crocodiles",
+      "short": "A crocodile in a dream is read as a strong rival, a chance waiting patiently and your skill at protecting yourself.",
+      "meaning": [
+        "Crocodiles wait silently under the water, full of power. Old readings link them to a strong rival or a setting that calls for care. But keeping your distance, beating the crocodile or simply watching it from the bank means you will get past the situation easily.",
+        "The crocodile might also be showing your own ability to wait for the right moment. If you are watching a situation instead of rushing it, that is a good strategy. You know how to protect yourself, so you get to choose when to move."
+      ],
+      "variants": [
+        ["A crocodile attack", "An attack is read as reacting quickly to an unexpected challenge."],
+        ["Escaping a crocodile", "Getting away means leaving a tense situation unharmed."],
+        ["Killing a crocodile", "Beating a crocodile is read as a win against a strong rival."],
+        ["A baby crocodile", "A baby croc suggests solving a small problem before it grows."],
+        ["A crocodile in the house", "A crocodile at home points to an unspoken family tension that needs airing."]
+      ],
+      "good": "Scary but you are in control. Escaping a crocodile is a good sign.",
+      "match": ["crocodile", "crocodiles", "alligator", "alligators", "croc"]
+    }
+  },
+  {
+    "id": "chameleon",
+    "cat": "creatures",
+    "related": ["lizard", "green-snake", "crocodile"],
+    "tr": {
+      "name": "Bukalemun",
+      "title": "Rüyada bukalemun görmek",
+      "short": "Rüyada bukalemun görmek uyum sağlama yeteneği, değişen koşullara ayak uydurmak ve kimin gerçekten ne olduğunu görmek olarak yorumlanır.",
+      "meaning": [
+        "Bukalemun, bulunduğu yere göre renk değiştirebilen bir hayvandır. Rüya tabirlerinde bu yüzden uyum yeteneğine, farklı ortamlarda rahat hareket edebilmeye yorulur. Ama bazı tabirlerde ortama göre kılık değiştiren birine, sözü ve davranışı tutmayan bir tanıdığa da işaret sayılır.",
+        "Belki farklı insanlara farklı yüzler göstermek zorunda kaldığın, her yere uymaya çalıştığın bir dönemdesin. Bukalemun, uyum sağlamanın güzel ama yorucu olabileceğini hatırlatır. Arada bir kendi gerçek renginde kalmak sana iyi gelecek."
+      ],
+      "variants": [
+        ["Rüyada renk değiştiren bukalemun görmek", "Renk değiştiren bukalemun, yeni bir ortama hızla alışacağın diye yorumlanır."],
+        ["Rüyada yeşil bukalemun görmek", "Yeşil bukalemun, uyum içinde ve huzurlu bir dönem olarak okunur."],
+        ["Rüyada bukalemun tutmak", "Bukalemunu elinde tutmak, birinin gerçek yüzünü fark edeceğin diye yorumlanır."],
+        ["Rüyada kendini bukalemun olarak görmek", "Bukalemuna dönüşmek, herkese uymaya çalışmaktan yorulduğunu anlatır."]
+      ],
+      "good": "Çoğunlukla iyiye yorulur. Bukalemun uyum yeteneği ve sezgi anlatır.",
+      "match": ["bukalemun", "bukalemunlar", "bukalemunu"]
+    },
+    "en": {
+      "name": "Chameleon",
+      "title": "Dreaming of a chameleon",
+      "short": "A chameleon in a dream is read as adaptability, keeping up with changing conditions and seeing who people really are.",
+      "meaning": [
+        "Chameleons change colour to match their surroundings. Dream books read them as the ability to adapt and move comfortably in different settings. Some readings also see a chameleon as someone who changes face depending on the company, whose words and actions do not match.",
+        "You may be in a period where you show different sides of yourself to different people and try to fit in everywhere. The chameleon says adapting is a gift, but it can also be tiring. Now and then, staying in your own true colour will feel good."
+      ],
+      "variants": [
+        ["A chameleon changing colour", "A colour-changing chameleon means you will quickly get used to a new place."],
+        ["A green chameleon", "A green chameleon is read as a calm, balanced time."],
+        ["Holding a chameleon", "Holding one means you will see someone's true face."],
+        ["Turning into a chameleon", "Becoming a chameleon suggests you are tired of trying to fit in everywhere."]
+      ],
+      "good": "Mostly a good sign. Chameleons stand for adaptability and intuition.",
+      "match": ["chameleon", "chameleons"]
+    }
+  },
+  {
+    "id": "dinosaur",
+    "cat": "creatures",
+    "related": ["dragon", "crocodile", "lizard", "giant"],
+    "tr": {
+      "name": "Dinozor",
+      "title": "Rüyada dinozor görmek",
+      "short": "Rüyada dinozor görmek eskide kalmış bir konunun yeniden gündeme gelmesi, büyük bir güç ya da geçmişe ait bir alışkanlık olarak yorumlanır.",
+      "meaning": [
+        "Dinozorlar çok eski zamanlardan kalma dev canlılar olduğu için rüyada geçmişle ilgili konulara yorulur. Dinozor görmek, eskide kaldığını düşündüğün bir meselenin ya da bir anının yeniden önüne çıkmasına işaret sayılır. Kocaman ama zararsız bir dinozor ise içindeki büyük gücün ve sabrın simgesidir.",
+        "Belki artık işe yaramayan eski bir alışkanlığa ya da düşünce biçimine tutunuyorsun. Dinozor bunu biraz esprili bir şekilde gösterir. Eskiyi tamamen silmen gerekmiyor, sadece bugüne uymayan kısmını bırakman yeterli."
+      ],
+      "variants": [
+        ["Rüyada dinozordan kaçmak", "Dinozordan kaçmak, geçmişten gelen bir konuyla yüzleşmeyi ertelediğin diye yorumlanır."],
+        ["Rüyada dinozor yumurtası görmek", "Dinozor yumurtası, eski bir fikrin yeni bir şekilde hayat bulması olarak okunur."],
+        ["Rüyada uçan dinozor görmek", "Uçan dinozor, eski bir hayalinin yeniden canlanması olarak yorumlanır."],
+        ["Rüyada dinozor iskeleti görmek", "Dinozor iskeleti, geçmişten ders alıp yoluna devam etmek diye okunur."],
+        ["Rüyada evcil dinozor görmek", "Evcil dinozor, büyük görünen bir konuyu kontrol altına aldığını anlatır."]
+      ],
+      "good": "Çoğunlukla iyiye yorulur. Dinozor geçmişle barışmak ve güç demektir.",
+      "match": ["dinozor", "dinozorlar", "dinozoru", "t-rex", "tiranozor"]
+    },
+    "en": {
+      "name": "Dinosaur",
+      "title": "Dreaming of dinosaurs",
+      "short": "A dinosaur in a dream is read as an old matter resurfacing, great strength or a habit from the past.",
+      "meaning": [
+        "Dinosaurs are giants from a very distant past, so dreams about them tend to point backwards. Seeing one is read as an issue or memory you thought was long gone coming up again. A huge but friendly dinosaur stands for the big strength and patience inside you.",
+        "Perhaps you are holding on to an old habit or way of thinking that no longer works. The dinosaur points this out with a bit of humour. You do not need to erase the past, only drop the part that does not fit today."
+      ],
+      "variants": [
+        ["Running from a dinosaur", "Fleeing a dinosaur suggests you are putting off facing something from the past."],
+        ["A dinosaur egg", "A dinosaur egg is read as an old idea coming back to life in a new form."],
+        ["A flying dinosaur", "A pterodactyl points to an old dream of yours waking up again."],
+        ["A dinosaur skeleton", "A fossil skeleton means learning from the past and moving on."],
+        ["A pet dinosaur", "A pet dinosaur suggests you have a big-looking matter well under control."]
+      ],
+      "good": "Mostly a good sign. Dinosaurs mean making peace with the past and strength.",
+      "match": ["dinosaur", "dinosaurs", "t-rex", "t rex", "raptor", "pterodactyl"]
+    }
+  }
+]

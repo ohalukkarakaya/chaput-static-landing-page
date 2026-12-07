@@ -1,0 +1,790 @@
+[
+  {
+    "id": "helva",
+    "cat": "food",
+    "related": ["sweets", "baklava", "sugar"],
+    "tr": {
+      "name": "Helva",
+      "title": "Rüyada helva görmek",
+      "short": "Rüyada helva görmek bir dileğin kabulü, gönül ferahlığı ve sevdiklerle bir araya gelmek olarak yorumlanır.",
+      "meaning": [
+        "Helva, Anadolu'da hem sevinçte hem de birini anmak için kavrulan, paylaşmak için yapılan bir tatlıdır. Tabirlerde helva görmek, bir dileğin yerine geleceği, gönlünün ferahlayacağı ve sevdiklerinle aynı sofrada buluşacağın şeklinde yorumlanır. Komşuya dağıtılan helva, yaptığın iyiliklerin karşılık bulacağına işaret eder.",
+        "Helva rüyası korkutucu değildir, aksine özlem ve yakınlık anlatır. Uzaktaki bir büyüğünü ya da bir dostunu düşünüyorsan onu aramak, birlikte bir şeyler paylaşmak iyi gelecek. Helvayı kavururken sabırla karıştırmak gibi, bekleyen bir işin de ağır ağır ama güzel bir kıvama geleceğini söyler."
+      ],
+      "variants": [
+        ["Rüyada helva kavurmak", "Helva kavurmak, sabırla emek verdiğin bir işin tatlı bir sonuca varacağı diye yorumlanır."],
+        ["Rüyada helva yemek", "Helva yemek, içini rahatlatan bir haber ya da yerine gelen küçük bir dilek olarak okunur."],
+        ["Rüyada helva dağıtmak", "Helva dağıtmak, komşularınla ve çevrenle bağlarının güçleneceğini, iyiliğinin geri döneceğini anlatır."],
+        ["Rüyada tahin helvası görmek", "Tahin helvası, sade ama uzun süren bir huzur ve evde bereket şeklinde yorumlanır."]
+      ],
+      "good": "İyiye yorulur. Helva, kabul olan dilekler ve gönül yakınlığı demektir.",
+      "match": ["helva", "helvası", "irmik helvası", "un helvası", "tahin helvası", "helva kavurmak"]
+    },
+    "en": {
+      "name": "Helva",
+      "title": "Dreaming of helva",
+      "short": "Dreaming of helva is read as a wish coming true, a lighter heart and coming together with people you love.",
+      "meaning": [
+        "Helva is a sweet made by slowly toasting semolina or flour with butter and sugar. In Turkey it is cooked both for happy occasions and to remember someone, and it is always shared with neighbours. Dream books read it as a wish being granted, a lighter mood and a table shared with loved ones.",
+        "Helva is not a sad sign. It usually speaks of missing someone and wanting closeness. If an older relative or an old friend is on your mind, calling them would do you both good. Like helva that needs patient stirring, something you are waiting on is slowly getting to the right point."
+      ],
+      "variants": [
+        ["Making helva", "Stirring helva in a pan means patient effort will end sweetly."],
+        ["Eating helva", "Eating helva is read as relieving news or a small wish fulfilled."],
+        ["Handing out helva", "Sharing helva with neighbours points to stronger ties and kindness that comes back to you."],
+        ["Tahini helva", "Tahini halva, the sesame kind, points to quiet, lasting peace at home."]
+      ],
+      "good": "A good sign of granted wishes and closeness.",
+      "match": ["helva", "halva", "halvah", "semolina halva", "tahini halva"]
+    }
+  },
+  {
+    "id": "lokum",
+    "cat": "food",
+    "related": ["turkish-coffee", "sweets", "candy"],
+    "tr": {
+      "name": "Lokum",
+      "title": "Rüyada lokum görmek",
+      "short": "Rüyada lokum görmek tatlı bir söz, güzel bir misafirlik ve ilişkilerde yumuşayan bir dönem olarak yorumlanır.",
+      "meaning": [
+        "Lokum, kahvenin yanında ikram edilen, misafire gösterilen özenin tatlısıdır. Tabirlerde lokum görmek, insanlarla aranın tatlılaşacağına, sana güzel sözler söyleneceğine ve sıcak bir misafirliğe yorulur. Pudra şekerine bulanmış lokum, ufak bir sürprizin günü güzelleştireceği şeklinde okunur.",
+        "Son zamanlarda biriyle aranda bir soğukluk varsa lokum, bunun yumuşayacağını ve küçük bir jestin işe yarayacağını söyleyebilir. Kendine de biraz tatlı davranman gerektiğini hatırlatır. Bir kutu lokumla gittiğin bir ev ziyareti, uzun süredir ertelediğin bir görüşmeyi anlatıyor olabilir."
+      ],
+      "variants": [
+        ["Rüyada lokum yemek", "Lokum yemek, gönlünü hoş edecek güzel bir söz ya da iltifat olarak yorumlanır."],
+        ["Rüyada lokum ikram etmek", "Lokum ikram etmek, evine gelecek bir misafirin ya da yakınlaşacağın birinin işaretidir."],
+        ["Rüyada kutu dolusu lokum görmek", "Bir kutu lokum, birden fazla küçük sevincin art arda geleceği şeklinde okunur."],
+        ["Rüyada güllü lokum görmek", "Güllü lokum, sevgi dolu ve nazik bir ilgiye işaret eder."]
+      ],
+      "good": "İyiye yorulur. Lokum, tatlı dil ve sıcak misafirlik demektir.",
+      "match": ["lokum", "lokumu", "türk lokumu", "güllü lokum", "fıstıklı lokum"]
+    },
+    "en": {
+      "name": "Turkish delight",
+      "title": "Dreaming of Turkish delight",
+      "short": "Dreaming of Turkish delight is read as sweet words, warm hospitality and a softer time in your relationships.",
+      "meaning": [
+        "Turkish delight, lokum, is the soft sweet served next to coffee when guests come round, a small sign of care. Dream books link it to relations getting sweeter, kind words coming your way and a warm visit. Pieces dusted with powdered sugar point to a small surprise that brightens the day.",
+        "If things have felt a bit cold with someone, lokum suggests it will thaw and that a small gesture will help. It can also mean you should be gentler with yourself. Arriving somewhere with a box of lokum may point to a visit you have been putting off."
+      ],
+      "variants": [
+        ["Eating Turkish delight", "Eating lokum is read as a compliment or a kind word that cheers you up."],
+        ["Offering Turkish delight", "Offering lokum points to a guest coming over or getting closer to someone."],
+        ["A box of Turkish delight", "A full box means several small joys will come one after another."],
+        ["Rose Turkish delight", "Rose-flavoured lokum points to tender, loving attention."]
+      ],
+      "good": "A good sign of kindness and warm hospitality.",
+      "match": ["turkish delight", "lokum", "rahat lokum"]
+    }
+  },
+  {
+    "id": "simit",
+    "cat": "food",
+    "related": ["bread", "fresh-bread", "tea"],
+    "tr": {
+      "name": "Simit",
+      "title": "Rüyada simit görmek",
+      "short": "Rüyada simit görmek sade ama içten bir mutluluk, kolay gelen bir kazanç ve dostlarla paylaşılan güzel bir sabah olarak yorumlanır.",
+      "meaning": [
+        "Simit, yuvarlak ve susamlı haliyle tabirlerde döngünün tamamlanmasına ve küçük ama sürekli kazanca yorulur. Rüyada taze simit görmek, işlerinin yolunda gideceği, gündelik hayatında hoş bir rahatlık olacağı şeklinde okunur. Simitçi tablasında dizili simitler bolluğun işareti sayılır.",
+        "Simit, vapurda çayla yenen, martılara atılan, arkadaşla bölüşülen bir şeydir. Bu yüzden rüyada simit, şehir hayatının sade keyiflerine ve paylaşmaya özlemini de anlatır. Bir sabah erken çıkıp sevdiğin biriyle simit çay yapmak, sandığından iyi gelebilir."
+      ],
+      "variants": [
+        ["Rüyada simit yemek", "Simit yemek, küçük ama içten bir sevinç ve rahat bir gün olarak yorumlanır."],
+        ["Rüyada simit almak", "Simitçiden simit almak, kolay gelen bir kazancın ya da beklenmedik bir küçük fırsatın işaretidir."],
+        ["Rüyada martıya simit atmak", "Martılara simit atmak, paylaştıkça huzur bulacağın, içinin hafifleyeceği şeklinde okunur."],
+        ["Rüyada simit bölüşmek", "Simidi biriyle bölüşmek, o kişiyle sade ve sağlam bir dostluk kuracağını anlatır."]
+      ],
+      "good": "İyiye yorulur. Simit, sade mutluluklar ve küçük kazançlar demektir.",
+      "match": ["simit", "simidi", "simitçi", "gevrek", "açma", "poğaça"]
+    },
+    "en": {
+      "name": "Simit",
+      "title": "Dreaming of simit",
+      "short": "Dreaming of simit points to simple, honest happiness, small easy gains and a good morning shared with friends.",
+      "meaning": [
+        "Simit is a ring of bread covered in sesame, sold from street carts all over Turkey. Its round shape is linked to things coming full circle and to small but steady earnings. Seeing fresh simit suggests daily life will run smoothly, and a vendor's tray stacked with them is a sign of plenty.",
+        "Simit is eaten with tea on ferries, tossed to seagulls and split with a friend, so it often reflects a longing for those plain city pleasures. Going out early one morning for simit and tea with someone you like might do you more good than you expect."
+      ],
+      "variants": [
+        ["Eating simit", "Eating simit is read as a small, sincere joy and an easy day."],
+        ["Buying simit", "Buying simit from a street vendor points to a small, unexpected bit of luck."],
+        ["Feeding simit to seagulls", "Throwing simit to seagulls means sharing will lighten your mood."],
+        ["Sharing a simit", "Splitting a simit with someone points to an unfussy, solid friendship."]
+      ],
+      "good": "A good sign of simple joys and small gains.",
+      "match": ["simit", "sesame bagel", "sesame bread ring"]
+    }
+  },
+  {
+    "id": "borek",
+    "cat": "food",
+    "related": ["cheese", "manti", "bread"],
+    "tr": {
+      "name": "Börek",
+      "title": "Rüyada börek görmek",
+      "short": "Rüyada börek görmek ev sıcaklığı, emekle hazırlanan güzellikler ve kat kat artan bereket olarak yorumlanır.",
+      "meaning": [
+        "Börek, kat kat yufkası ve içindeki harcıyla tabirlerde birikerek artan bereketin ve özenin simgesi sayılır. Rüyada börek görmek, evine huzur ve bolluk gireceğine, sevdiklerinin sana değer verdiğini göstereceğine yorulur. Fırından yeni çıkmış, kızarmış börek sevindirici bir habere işaret eder.",
+        "Börek açmak emek ister, bu yüzden bu rüya çoğu zaman birinin sana gösterdiği ilgiyi ya da senin başkalarına harcadığın emeği anlatır. Annenin ya da anneannenin börekleri aklına geldiyse ailene ve onların sıcaklığına özlem duyuyor olabilirsin. Bir hafta sonu onları ziyaret etmek iyi gelir."
+      ],
+      "variants": [
+        ["Rüyada börek yemek", "Börek yemek, rahat ve keyifli bir dönemin ve ev içinde mutluluğun işareti sayılır."],
+        ["Rüyada börek yapmak", "Börek açmak, sabırla emek verdiğin bir işin herkesin takdirini toplayacağı diye yorumlanır."],
+        ["Rüyada su böreği görmek", "Su böreği, zahmetli ama sonunda çok güzel olacak bir işe işaret eder."],
+        ["Rüyada börek ikram etmek", "Börek ikram etmek, evine gelecek misafirleri ve kuracağın sıcak bir bağı anlatır."]
+      ],
+      "good": "İyiye yorulur. Börek, ev sıcaklığı ve emeğin karşılığı demektir.",
+      "match": ["börek", "böreği", "su böreği", "sigara böreği", "kol böreği", "gözleme", "yufka"]
+    },
+    "en": {
+      "name": "Borek",
+      "title": "Dreaming of borek",
+      "short": "Dreaming of borek points to the warmth of home, care that goes into things and blessings that build up layer by layer.",
+      "meaning": [
+        "Börek is a savoury pastry made from layers of thin dough with cheese, spinach or meat inside. Because of all those layers, dream books link it to plenty that accumulates and to care. Seeing börek suggests comfort coming into your home and people showing how much they value you. Golden börek fresh from the oven points to good news.",
+        "Making börek takes real effort, so the dream often reflects someone's care for you or the care you give others. If it reminded you of your mother's or grandmother's cooking, you may be missing family warmth. A weekend visit would probably do everyone good."
+      ],
+      "variants": [
+        ["Eating borek", "Eating börek is read as a cosy, happy stretch at home."],
+        ["Making borek", "Rolling out dough for börek means patient work that everyone will appreciate."],
+        ["Water borek", "Su böreği, the boiled-layer kind, points to a fiddly job that turns out beautifully."],
+        ["Offering borek", "Serving börek to others points to guests and a warm new connection."]
+      ],
+      "good": "A good sign of home comfort and rewarded effort.",
+      "match": ["borek", "börek", "burek", "savory pastry", "pastry", "gozleme"]
+    }
+  },
+  {
+    "id": "manti",
+    "cat": "food",
+    "related": ["yogurt", "pasta", "borek"],
+    "tr": {
+      "name": "Mantı",
+      "title": "Rüyada mantı görmek",
+      "short": "Rüyada mantı görmek sabırla gelen bereket, kalabalık bir aile sofrası ve küçük küçük biriken kazanç olarak yorumlanır.",
+      "meaning": [
+        "Mantı, minicik hamurların tek tek kapatılmasıyla yapılan, sabır isteyen bir yemektir. Tabirlerde mantı görmek, küçük emeklerin birikip büyük bir bereket getireceğine yorulur. Yoğurtlu ve tereyağlı bir tabak mantı, evde huzurun ve kalabalık bir sofranın işareti sayılır.",
+        "Mantı genelde birkaç kişinin birlikte, sohbet ederek yaptığı bir yemektir. Bu yüzden rüyada mantı, birlikte çalışmanın ya da aile kadınlarıyla bir araya gelmenin özlemini anlatabilir. Uğraştığın işin çok ayrıntılı olduğunu düşünüyorsan, bu rüya o emeğin boşa gitmeyeceğini söyler."
+      ],
+      "variants": [
+        ["Rüyada mantı yapmak", "Mantı kapatmak, ince işçilik isteyen bir işi sabırla bitireceğin ve takdir göreceğin diye yorumlanır."],
+        ["Rüyada mantı yemek", "Mantı yemek, emeğinin karşılığını rahatça yiyeceğin keyifli bir döneme işaret eder."],
+        ["Rüyada birlikte mantı açmak", "Kadınlarla birlikte mantı açmak, dayanışmanın ve güzel bir dostluğun işareti sayılır."],
+        ["Rüyada yoğurtlu mantı görmek", "Yoğurtlu mantı, ferahlık ve aile içinde tatlı bir uyum olarak okunur."]
+      ],
+      "good": "İyiye yorulur. Mantı, sabırla gelen bereket ve dayanışma demektir.",
+      "match": ["mantı", "mantıyı", "kayseri mantısı", "mantı yapmak"]
+    },
+    "en": {
+      "name": "Manti",
+      "title": "Dreaming of manti",
+      "short": "Dreaming of manti points to plenty that comes through patience, a crowded family table and small gains adding up.",
+      "meaning": [
+        "Mantı are tiny Turkish dumplings, each one folded by hand, served with garlic yogurt and melted butter. Because they take so much patience, dream books link them to small efforts adding up to real plenty. A plate of mantı is also read as peace at home and a full table.",
+        "Mantı is usually made by several women together, chatting while they fold. So the dream may reflect a wish to work alongside others or to spend time with the women in your family. If your current work feels fiddly and slow, it says the detail is worth it."
+      ],
+      "variants": [
+        ["Making manti", "Folding mantı means finishing delicate work patiently and being appreciated for it."],
+        ["Eating manti", "Eating mantı points to enjoying the results of your effort."],
+        ["Making manti with others", "Making mantı together is read as solidarity and a warm friendship."],
+        ["Manti with yogurt", "Mantı with yogurt points to relief and sweet harmony at home."]
+      ],
+      "good": "A good sign of patient plenty and togetherness.",
+      "match": ["manti", "mantı", "dumplings", "dumpling"]
+    }
+  },
+  {
+    "id": "cake",
+    "cat": "food",
+    "related": ["birthday-cake", "sweets", "chocolate", "eggs"],
+    "tr": {
+      "name": "Pasta",
+      "title": "Rüyada pasta görmek",
+      "short": "Rüyada pasta görmek kutlanacak bir haber, emeğin ödüllendirilmesi ve sevdiklerle paylaşılan bir mutluluk olarak yorumlanır.",
+      "meaning": [
+        "Pasta, kutlamaların ve özel günlerin tatlısı olduğu için tabirlerde sevinçli bir olaya yorulur. Rüyada güzel süslenmiş bir pasta görmek, bir başarının, bir müjdenin ya da ailecek sevineceğiniz bir gelişmenin işareti sayılır. Kat kat yüksek bir pasta, mutluluğun büyüyeceğini anlatır.",
+        "Bir hedefe yaklaştıysan pasta, onu kutlamayı hak ettiğini söylüyor olabilir. Bazen de hayatına biraz daha tatlılık, keyif ve renk katma isteğini gösterir. Kek ya da ev yapımı bir pasta ise gösterişsiz ama içten bir ilgiye işaret eder."
+      ],
+      "variants": [
+        ["Rüyada pasta yemek", "Pasta yemek, kendini ödüllendireceğin ve güzel bir haberi kutlayacağın şeklinde yorumlanır."],
+        ["Rüyada pasta yapmak", "Pasta yapmak, birini mutlu etmek için uğraşacağını ve bunun karşılık bulacağını anlatır."],
+        ["Rüyada pasta kesmek", "Pastayı dilimleyip dağıtmak, bir başarıyı sevdiklerinle paylaşacağın diye yorumlanır."],
+        ["Rüyada kek görmek", "Ev yapımı kek, sade ama sıcak bir mutluluk ve ev içi huzur olarak okunur."],
+        ["Rüyada pastanın düşmesi", "Pastanın düşmesi, bir planın son dakikada küçük bir değişiklik isteyeceğini söyler. Sonuç yine güzel olur."]
+      ],
+      "good": "Çok iyiye yorulur. Pasta, kutlama ve sevinç demektir.",
+      "match": ["yaş pasta", "kek", "pastane", "pasta kesmek", "pasta yemek", "pasta yaptım", "cheesecake", "tiramisu"]
+    },
+    "en": {
+      "name": "Cake",
+      "title": "Dreaming of cake",
+      "short": "Dreaming of cake is read as news worth celebrating, effort being rewarded and happiness shared with people you love.",
+      "meaning": [
+        "Cake belongs to celebrations and special days, so dream books link it to happy events. A beautifully decorated cake points to a success, good news or something the whole family will be glad about. A tall, tiered cake suggests the happiness will grow.",
+        "If you are close to a goal, cake may be telling you that you deserve to celebrate it. Sometimes it reflects a wish for more sweetness and fun in daily life. A simple homemade cake points to quiet, sincere care rather than big gestures."
+      ],
+      "variants": [
+        ["Eating cake", "Eating cake means treating yourself and celebrating good news."],
+        ["Baking a cake", "Baking a cake shows you will go out of your way to make someone happy, and it will be returned."],
+        ["Cutting a cake", "Cutting and sharing cake means sharing a success with people you love."],
+        ["A homemade cake", "A plain homemade cake is read as warm, unfussy happiness at home."],
+        ["Dropping a cake", "A dropped cake hints that a plan will need a last-minute tweak. It still ends well."]
+      ],
+      "good": "A very good sign of celebration and joy.",
+      "match": ["cake", "cakes", "cupcake", "cheesecake", "slice of cake", "baking a cake"]
+    }
+  },
+  {
+    "id": "birthday-cake",
+    "cat": "food",
+    "related": ["cake", "candy", "sweets"],
+    "tr": {
+      "name": "Doğum günü pastası",
+      "title": "Rüyada doğum günü pastası görmek",
+      "short": "Rüyada doğum günü pastası görmek yeni bir döneme sevinçle girmek, dileklerin kabulü ve sevildiğini hissetmek olarak yorumlanır.",
+      "meaning": [
+        "Doğum günü pastası, yeni bir yaşın, yeni bir başlangıcın simgesidir. Tabirlerde mumlu bir pasta görmek, hayatında taze bir sayfa açılacağına ve tuttuğun dileklerin karşılık bulacağına yorulur. Etrafında toplanmış insanlar, sevildiğini ve değer gördüğünü gösterir.",
+        "Kendini biraz unutulmuş ya da görülmemiş hissediyorsan bu rüya, ilgi ve sevgi isteğini anlatıyor olabilir. Yakında biri seni beklemediğin bir şekilde mutlu edebilir. Başkasının doğum günü pastası ise o kişiyle aranızdaki bağın güçleneceği şeklinde okunur."
+      ],
+      "variants": [
+        ["Rüyada mum üflemek", "Pastanın mumlarını üflemek, içinden tuttuğun bir dileğin gerçekleşmeye yaklaştığı diye yorumlanır."],
+        ["Rüyada sürpriz doğum günü", "Sürpriz bir pasta getirilmesi, çevrendekilerin sana düşündüğünden çok değer verdiğini anlatır."],
+        ["Rüyada birine doğum günü pastası almak", "Birine pasta almak, o kişinin hayatında güzel bir rol oynayacağının işaretidir."],
+        ["Rüyada mumların sönmemesi", "Mumların bir türlü sönmemesi, bir dilek için biraz daha sabır gerektiğini söyler."]
+      ],
+      "good": "Çok iyiye yorulur. Yeni başlangıçlar, kabul olan dilekler ve sevgi demektir.",
+      "match": ["doğum günü pastası", "doğum günü", "mum üflemek", "pasta mumu", "yaş günü"]
+    },
+    "en": {
+      "name": "Birthday cake",
+      "title": "Dreaming of a birthday cake",
+      "short": "A birthday cake in a dream points to starting a new chapter happily, wishes coming true and feeling loved.",
+      "meaning": [
+        "A birthday cake marks a new year of life, so it is linked to fresh starts. A cake with candles suggests a new page opening and the wishes you made getting closer. People gathered around it show that you are loved and valued, even if you do not always feel it.",
+        "If you have been feeling overlooked, this dream may reflect a wish for attention and affection. Someone may soon make you happy in a way you did not expect. Seeing someone else's birthday cake is read as your bond with that person getting stronger."
+      ],
+      "variants": [
+        ["Blowing out candles", "Blowing out the candles means a private wish is getting closer to coming true."],
+        ["A surprise birthday", "Being surprised with a cake shows people value you more than you think."],
+        ["Buying someone a birthday cake", "Buying a cake for someone means you will play a lovely part in their life."],
+        ["Candles that won't go out", "Candles that keep relighting suggest a wish needs a little more patience."]
+      ],
+      "good": "A very good sign of new beginnings, wishes and love.",
+      "match": ["birthday cake", "birthday", "blowing out candles", "birthday candles"]
+    }
+  },
+  {
+    "id": "chocolate",
+    "cat": "food",
+    "related": ["candy", "sweets", "cake", "ice-cream"],
+    "tr": {
+      "name": "Çikolata",
+      "title": "Rüyada çikolata görmek",
+      "short": "Rüyada çikolata görmek küçük bir şımartılma, tatlı bir ilgi ve keyifli bir sürpriz olarak yorumlanır.",
+      "meaning": [
+        "Çikolata, modern rüya yorumlarında kendini ödüllendirmenin ve ilgi görmenin simgesi sayılır. Rüyada çikolata görmek, yakında sana gösterilecek tatlı bir jeste, bir hediyeye ya da gönlünü hoş edecek bir mesaja yorulur. Bir kutu çikolata, sevildiğini ve hatırlandığını anlatır.",
+        "Yoğun ve yorucu bir dönemdeysen çikolata, kendine küçük keyifler ayırmanın zamanı geldiğini söylüyor olabilir. Bazen de bir konuda biraz daha teselliye ihtiyacın olduğunu gösterir. Çikolatayı biriyle paylaşıyorsan, o kişiyle aranızda samimi bir yakınlık var demektir."
+      ],
+      "variants": [
+        ["Rüyada çikolata yemek", "Çikolata yemek, kendini şımartacağın keyifli bir an ya da tatlı bir haber olarak yorumlanır."],
+        ["Rüyada çikolata hediye almak", "Birinden çikolata almak, o kişinin sana ilgi gösterdiğini ve seni düşündüğünü anlatır."],
+        ["Rüyada eriyen çikolata görmek", "Eriyen çikolata, bir fırsatı fazla bekletmeden değerlendirmen gerektiğini söyler."],
+        ["Rüyada sıcak çikolata içmek", "Sıcak çikolata, içini ısıtan bir sohbete ve huzurlu bir akşama işaret eder."]
+      ],
+      "good": "İyiye yorulur. Çikolata, ilgi, hediye ve küçük keyifler demektir.",
+      "match": ["çikolata", "çikolatası", "bitter", "sıcak çikolata", "pralin", "kutu çikolata"]
+    },
+    "en": {
+      "name": "Chocolate",
+      "title": "Dreaming of chocolate",
+      "short": "Dreaming of chocolate points to a little indulgence, sweet attention from someone and a pleasant surprise.",
+      "meaning": [
+        "In modern dream reading chocolate stands for treating yourself and being cared for. Seeing it suggests a sweet gesture, a small gift or a message that makes you smile. A box of chocolates is read as being loved and remembered.",
+        "If life has been busy and tiring, chocolate may say it is time to make room for small pleasures. Sometimes it shows you could use a bit of comfort about something. If you shared the chocolate, there is real warmth between you and that person."
+      ],
+      "variants": [
+        ["Eating chocolate", "Eating chocolate is read as a treat for yourself or sweet news."],
+        ["Being given chocolate", "Receiving chocolate means that person is thinking of you fondly."],
+        ["Melting chocolate", "Melting chocolate suggests you should use a good chance before it slips away."],
+        ["Hot chocolate", "Hot chocolate points to a cosy evening and a conversation that warms you up."]
+      ],
+      "good": "A good sign of affection, gifts and small joys.",
+      "match": ["chocolate", "chocolates", "hot chocolate", "cocoa", "truffle"]
+    }
+  },
+  {
+    "id": "candy",
+    "cat": "food",
+    "related": ["sweets", "chocolate", "sugar", "lokum"],
+    "tr": {
+      "name": "Şekerleme",
+      "title": "Rüyada şeker yemek",
+      "short": "Rüyada şeker ya da şekerleme yemek çocukça bir neşe, küçük bir müjde ve tatlı sözler olarak yorumlanır.",
+      "meaning": [
+        "Renkli şekerler, akide şekerleri ve lolipoplar rüyada çoğu zaman çocukluğa ve saf bir sevince yorulur. Tabirlerde şeker yemek, gönlünü hoş edecek bir habere, bir iltifata ya da bayram gibi neşeli bir güne işaret eder. Avuç dolusu şeker, küçük ama sayısız mutluluğu anlatır.",
+        "Hayatı biraz fazla ciddiye aldığın bir dönemdeysen bu rüya, içindeki çocuğun oyun ve neşe istediğini söylüyor olabilir. Bayramda kapı kapı şeker toplamak gibi, insanlarla küçük ve tatlı temaslar sana iyi gelir. Birine şeker vermek ise onun gönlünü almanın kolay olduğunu gösterir."
+      ],
+      "variants": [
+        ["Rüyada akide şekeri görmek", "Akide şekeri, eski dostluklara, büyüklerin sevgisine ve köklü bağlara işaret eder."],
+        ["Rüyada lolipop görmek", "Lolipop, oyunbaz ve hafif bir dönemin, kendine izin verdiğin küçük keyiflerin işaretidir."],
+        ["Rüyada bayram şekeri toplamak", "Bayramda şeker toplamak, çevrenden göreceğin ilgiyi ve sevinçli günleri anlatır."],
+        ["Rüyada çocuklara şeker dağıtmak", "Çocuklara şeker vermek, iyi niyetinin karşılık bulacağı ve insanların gönlünü kazanacağın diye yorumlanır."]
+      ],
+      "good": "İyiye yorulur. Şeker, neşe, müjde ve tatlı söz demektir.",
+      "match": ["şekerleme", "akide", "lolipop", "bonbon", "jelibon", "bayram şekeri", "şeker yemek", "şeker yedim"]
+    },
+    "en": {
+      "name": "Candy",
+      "title": "Dreaming of candy",
+      "short": "Dreaming of candy or sweets is read as childlike joy, a bit of good news and kind words coming your way.",
+      "meaning": [
+        "Colourful candies, hard sweets and lollipops usually point back to childhood and simple happiness. Eating candy in a dream is linked to news that cheers you up, a compliment or a festive, light-hearted day. A handful of sweets suggests many small joys rather than one big one.",
+        "If you have been taking everything very seriously, candy may show that a playful side of you wants some room. Small, sweet contact with people does you good right now. Giving someone candy suggests winning them over is easier than you think."
+      ],
+      "variants": [
+        ["Hard candy", "Old-fashioned hard candy points to long friendships and the love of older relatives."],
+        ["A lollipop", "A lollipop suggests a playful, light period and small pleasures you allow yourself."],
+        ["Collecting holiday sweets", "Going door to door for sweets, as children do at Turkish holidays, means warmth from those around you."],
+        ["Giving candy to children", "Handing out candy to children means your good intentions will win people over."]
+      ],
+      "good": "A good sign of joy and kind words.",
+      "match": ["candy", "candies", "lollipop", "sweets", "gummy", "gummies", "bonbon"]
+    }
+  },
+  {
+    "id": "ice-cream",
+    "cat": "food",
+    "related": ["chocolate", "candy", "sweets"],
+    "tr": {
+      "name": "Dondurma",
+      "title": "Rüyada dondurma görmek",
+      "short": "Rüyada dondurma görmek kısa ama tatlı bir mutluluk, ferahlık ve yazın hafifliği olarak yorumlanır.",
+      "meaning": [
+        "Dondurma, sıcak bir günde içini serinleten bir keyif olduğu için tabirlerde ferahlamaya ve gerginliğin geçmesine yorulur. Rüyada dondurma görmek, sıkıldığın bir konunun hafifleyeceği, keyifli ve kaygısız günlerin geleceği şeklinde okunur. Renkli toplar, birden fazla küçük sevinci anlatır.",
+        "Dondurma çabuk erir, bu yüzden bu rüya anın tadını çıkarman gerektiğini de söyler. Bir şeyi mükemmel olsun diye fazla bekletiyorsan şimdi keyfini sürmek daha iyi olabilir. Biriyle dondurma yemek, o kişiyle hafif ve neşeli bir yakınlık kuracağına işaret eder."
+      ],
+      "variants": [
+        ["Rüyada dondurma yemek", "Dondurma yemek, gerginliğin geçeceği ve kendini rahat hissedeceğin bir dönem olarak yorumlanır."],
+        ["Rüyada dondurmanın erimesi", "Elindeki dondurmanın erimesi, bir fırsatı çok bekletmemen gerektiğini söyler."],
+        ["Rüyada maraş dondurması görmek", "Dondurmacının oyunlarıyla maraş dondurması almak, eğlenceli bir sürprize ve kahkahalı bir güne işaret eder."],
+        ["Rüyada dondurma ısmarlamak", "Birine dondurma ısmarlamak, küçük bir jestle büyük bir gönül kazanacağın diye yorumlanır."]
+      ],
+      "good": "İyiye yorulur. Dondurma, ferahlık ve kaygısız keyif demektir.",
+      "match": ["dondurma", "dondurması", "maraş dondurması", "külah", "dondurmacı"]
+    },
+    "en": {
+      "name": "Ice cream",
+      "title": "Dreaming of ice cream",
+      "short": "Dreaming of ice cream points to a short, sweet happiness, relief from stress and summer lightness.",
+      "meaning": [
+        "Ice cream cools you down on a hot day, so dream books link it to tension easing off. Seeing ice cream suggests something that has been bothering you will feel lighter, and carefree days are ahead. Several colourful scoops point to more than one small joy.",
+        "Ice cream melts quickly, so the dream can also ask you to enjoy the moment. If you are holding something back until it is perfect, it may be better to enjoy it now. Eating ice cream with someone points to an easy, cheerful closeness with them."
+      ],
+      "variants": [
+        ["Eating ice cream", "Eating ice cream means stress lifting and a relaxed stretch ahead."],
+        ["Melting ice cream", "Ice cream melting in your hand says not to sit on a good chance too long."],
+        ["Stretchy Turkish ice cream", "Getting teased by a Turkish ice cream vendor, who flips the chewy cone around, points to a fun surprise and lots of laughing."],
+        ["Buying someone ice cream", "Buying ice cream for someone means a small gesture will win a lot of affection."]
+      ],
+      "good": "A good sign of relief and easy joy.",
+      "match": ["ice cream", "ice-cream", "gelato", "sundae", "ice cream cone"]
+    }
+  },
+  {
+    "id": "salt",
+    "cat": "food",
+    "related": ["sugar", "bread", "sofra"],
+    "tr": {
+      "name": "Tuz",
+      "title": "Rüyada tuz görmek",
+      "short": "Rüyada tuz görmek bereketin korunması, sadakat ve hayata tat katan küçük ama önemli şeyler olarak yorumlanır.",
+      "meaning": [
+        "Tuz, yemeğe tadını veren ve onu bozulmaktan koruyan şeydir. Bu yüzden tabirlerde bereketin korunmasına, sağlam dostluklara ve verilen sözün tutulmasına yorulur. Eskiler ekmek ve tuzu paylaşmayı vefanın işareti sayar, rüyada biriyle tuz ekmek paylaşmak da güvenilir bir dostluğa işaret eder.",
+        "Hayatında her şeyin biraz tatsız geldiği bir dönemdeysen tuz, küçük bir değişikliğin günlerine tekrar tat katacağını anlatabilir. Bazen de ölçünün önemini hatırlatır: ne fazla ne az. Bir ilişkide ya da işte dengeyi bulmak sana huzur getirecek."
+      ],
+      "variants": [
+        ["Rüyada tuz dökmek", "Tuz dökülmesi, küçük bir anlaşmazlığa yorulur ama kısa sürede tatlıya bağlanır."],
+        ["Rüyada yemeğe tuz atmak", "Yemeğe tuz atmak, bir işe son dokunuşu yapıp onu tamamlayacağın diye yorumlanır."],
+        ["Rüyada çok tuzlu yemek yemek", "Fazla tuzlu yemek, bir konuda abartıya kaçtığını ve dengeyi bulman gerektiğini söyler."],
+        ["Rüyada biriyle tuz ekmek paylaşmak", "Tuz ekmek paylaşmak, vefalı ve uzun ömürlü bir dostluğun işaretidir."]
+      ],
+      "good": "Genelde iyiye yorulur. Tuz, bereket, vefa ve denge demektir.",
+      "match": ["tuz", "tuzu", "tuza", "tuzlu", "tuzluk", "kaya tuzu", "tuz ekmek"]
+    },
+    "en": {
+      "name": "Salt",
+      "title": "Dreaming of salt",
+      "short": "Dreaming of salt is read as protecting what you have, loyalty and the small things that give life flavour.",
+      "meaning": [
+        "Salt gives food its taste and keeps it from spoiling, so dream books link it to preserving your blessings, solid friendships and keeping your word. In Turkish tradition sharing bread and salt with someone creates a bond of loyalty, so sharing salt in a dream points to a friend you can trust.",
+        "If life has felt a bit bland lately, salt suggests one small change could bring the flavour back. It can also be about balance, since too much or too little spoils the dish. Finding the right measure in a relationship or at work will bring you peace."
+      ],
+      "variants": [
+        ["Spilling salt", "Spilled salt is read as a small disagreement that is soon smoothed over."],
+        ["Salting food", "Adding salt to a dish means putting the finishing touch on something."],
+        ["Food that is too salty", "Overly salty food suggests you are overdoing something and need balance."],
+        ["Sharing bread and salt", "Sharing bread and salt points to a loyal, long-lasting friendship."]
+      ],
+      "good": "Mostly a good sign of plenty, loyalty and balance.",
+      "match": ["salt", "salty", "salt shaker", "rock salt"]
+    }
+  },
+  {
+    "id": "sugar",
+    "cat": "food",
+    "related": ["salt", "candy", "honey", "tea"],
+    "tr": {
+      "name": "Toz şeker",
+      "title": "Rüyada şeker görmek",
+      "short": "Rüyada şeker görmek tatlı bir dönem, ilişkilerde yumuşama ve gönlünü hoş edecek bir haber olarak yorumlanır.",
+      "meaning": [
+        "Şeker, tabirlerde hayatın tatlı yanına ve insanlarla aranın iyileşmesine yorulur. Rüyada kesme şeker ya da toz şeker görmek, gönül alıcı sözlere, barışmalara ve keyifli bir döneme işaret eder. Bir torba dolusu şeker, evde bereketin ve sevincin artacağı şeklinde okunur.",
+        "Biriyle aranda bir gerginlik varsa şeker, tatlı dilin işe yarayacağını söylüyor olabilir. Çayına şeker atar gibi, günlerine küçük güzellikler eklemek sana iyi gelecek. Şekerin fazlası ise bir konuda kendini biraz kaptırdığını, dengeye dikkat etmen gerektiğini hatırlatır."
+      ],
+      "variants": [
+        ["Rüyada kesme şeker görmek", "Kesme şeker, misafirliklere, çay sohbetlerine ve sıcak buluşmalara yorulur."],
+        ["Rüyada şeker dökmek", "Şeker dökmek, bir tatlılığın etrafa yayılacağı, neşenin paylaşılacağı şeklinde okunur."],
+        ["Rüyada çaya şeker atmak", "Çaya şeker atmak, sıradan bir güne küçük ama güzel bir dokunuş yapacağın anlamına gelir."],
+        ["Rüyada şeker almak", "Şeker almak, evine bereketin ve neşenin gireceğine işaret eder."]
+      ],
+      "good": "İyiye yorulur. Şeker, tatlı söz, barışma ve neşe demektir.",
+      "match": ["toz şeker", "kesme şeker", "küp şeker", "şeker", "şekeri", "şekerli", "şeker torbası"]
+    },
+    "en": {
+      "name": "Sugar",
+      "title": "Dreaming of sugar",
+      "short": "Dreaming of sugar points to a sweeter stretch of life, softer relations and news that cheers you up.",
+      "meaning": [
+        "In dream books sugar stands for the sweet side of life and things getting better between people. Seeing sugar cubes or a bag of sugar is linked to kind words, making up after a quarrel and a pleasant period. A full sack points to plenty and happiness at home.",
+        "If there is tension with someone, sugar suggests a gentle approach will work. Like sugar stirred into tea, adding small good things to your days will help. Too much sugar, though, hints that you are getting carried away with something and could use some balance."
+      ],
+      "variants": [
+        ["Sugar cubes", "Sugar cubes point to visits, tea and warm conversations."],
+        ["Spilling sugar", "Spilled sugar is read as sweetness and good mood spreading to those around you."],
+        ["Sugar in tea", "Stirring sugar into tea means adding a small, lovely touch to an ordinary day."],
+        ["Buying sugar", "Buying sugar points to plenty and cheer coming into your home."]
+      ],
+      "good": "A good sign of kind words, reconciliation and joy.",
+      "match": ["sugar", "sugar cube", "sugar cubes", "sugary"]
+    }
+  },
+  {
+    "id": "sweets",
+    "cat": "food",
+    "related": ["baklava", "helva", "candy", "cake"],
+    "tr": {
+      "name": "Tatlı",
+      "title": "Rüyada tatlı yemek",
+      "short": "Rüyada tatlı yemek sevinçli bir haber, tatlıya bağlanacak bir mesele ve sevdiklerle paylaşılacak güzel anlar olarak yorumlanır.",
+      "meaning": [
+        "Türk kültüründe güzel haberler tatlıyla verilir, kırgınlıklar tatlıyla bitirilir. Tabirlerde de tatlı yemek, bir müjdeye, bir anlaşmazlığın sona ermesine ve gönlünün ferahlayacağı bir döneme yorulur. Sütlaç, kazandibi ya da şerbetli tatlılar, evdeki neşenin artacağı şeklinde okunur.",
+        "Bir süredir bir konunun tatlıya bağlanmasını bekliyorsan bu rüya, o anın yaklaştığını söylüyor olabilir. Tatlı yapmak ise sevdiklerin için emek vermekten hoşlandığını gösterir. Fazla tatlı yemek, kendini biraz ihmal ettiğini ve gerçek bir dinlenmeye ihtiyaç duyduğunu da anlatabilir."
+      ],
+      "variants": [
+        ["Rüyada tatlı yapmak", "Tatlı yapmak, birini sevindirmek için uğraşacağın ve bunun karşılık bulacağı şeklinde yorumlanır."],
+        ["Rüyada sütlü tatlı yemek", "Sütlaç ya da muhallebi gibi sütlü tatlılar, sakin bir huzur ve temiz bir kalp olarak okunur."],
+        ["Rüyada şerbetli tatlı yemek", "Şerbetli tatlılar, kutlamaya değer bir başarıya ve bol neşeli bir güne işaret eder."],
+        ["Rüyada tatlı ikram edilmesi", "Sana tatlı ikram edilmesi, birinin seninle arasını düzeltmek istediğini anlatır."]
+      ],
+      "good": "Çok iyiye yorulur. Tatlı, müjde ve barışma demektir.",
+      "match": ["tatlı yemek", "tatlı yaptım", "sütlaç", "muhallebi", "kazandibi", "revani", "şekerpare", "tulumba", "aşure", "tatlıcı"]
+    },
+    "en": {
+      "name": "Desserts",
+      "title": "Dreaming of eating desserts",
+      "short": "Dreaming of desserts is read as happy news, a problem ending on a sweet note and good moments with loved ones.",
+      "meaning": [
+        "In Turkish culture good news is shared over something sweet, and quarrels are said to be ended 'on a sweet note'. Dream books follow this: eating dessert points to good news, a disagreement coming to an end and a lighter heart. Milk puddings and syrup-soaked pastries suggest more cheer at home.",
+        "If you have been waiting for something to be resolved kindly, the moment may be close. Making desserts shows you enjoy putting effort into the people you love. Eating too many sweets can hint that you are neglecting yourself and need proper rest."
+      ],
+      "variants": [
+        ["Making dessert", "Making a dessert means effort to please someone will pay off."],
+        ["Milk pudding", "Rice pudding or other milky desserts point to calm and a clear conscience."],
+        ["Syrupy desserts", "Syrup-soaked sweets point to a success worth celebrating and a cheerful day."],
+        ["Being offered dessert", "Being offered dessert means someone wants to make peace with you."]
+      ],
+      "good": "A very good sign of good news and reconciliation.",
+      "match": ["dessert", "desserts", "pudding", "rice pudding", "pastry shop", "sweet treat"]
+    }
+  },
+  {
+    "id": "tea",
+    "cat": "food",
+    "related": ["turkish-coffee", "simit", "sugar"],
+    "tr": {
+      "name": "Çay",
+      "title": "Rüyada çay içmek",
+      "short": "Rüyada çay içmek huzurlu bir sohbet, misafir ağırlamak ve gündelik hayatta sakin bir mutluluk olarak yorumlanır.",
+      "meaning": [
+        "Çay, Türkiye'de sohbetin, misafirliğin ve günün her saatinin eşlikçisidir. Tabirlerde rüyada çay içmek, gönül rahatlığına, dostlarla bir araya gelmeye ve küçük ama sağlam bir mutluluğa yorulur. Demli, tavşan kanı bir çay, işlerinin kıvamında gideceği şeklinde okunur.",
+        "Son günlerde yoğun ve gergin geçtiyse çay, biraz oturup soluklanman gerektiğini söylüyor olabilir. Kiminle çay içtiğin önemlidir. Uzun zamandır görmediğin biriyle çay içmek, o kişiyle yeniden yakınlaşacağına, aranızdaki sohbetin kaldığı yerden devam edeceğine işaret eder."
+      ],
+      "variants": [
+        ["Rüyada çay demlemek", "Çay demlemek, misafir geleceğine ya da sabırla beklediğin bir işin kıvamına geleceğine yorulur."],
+        ["Rüyada çay dökmek", "Çay dökülmesi, küçük bir telaşı anlatır ama sohbetin tadını kaçırmaz, kısa sürede geçer."],
+        ["Rüyada ince belli bardak görmek", "İnce belli çay bardağı, sade ve köklü alışkanlıkların sana verdiği huzuru anlatır."],
+        ["Rüyada birine çay ikram etmek", "Çay ikram etmek, evine gelecek güzel insanlara ve kurulacak samimi bir bağa işaret eder."],
+        ["Rüyada soğuk çay içmek", "Soğumuş çay, ertelediğin bir görüşmeyi ya da yarım kalan bir sohbeti hatırlatır."]
+      ],
+      "good": "İyiye yorulur. Çay, huzur, sohbet ve misafir demektir.",
+      "match": ["çay", "çayı", "çaya", "çaylar", "çay içmek", "çay demlemek", "demlik", "çay bardağı", "semaver"]
+    },
+    "en": {
+      "name": "Tea",
+      "title": "Dreaming of drinking tea",
+      "short": "Dreaming of drinking tea points to a peaceful chat, having guests over and calm everyday happiness.",
+      "meaning": [
+        "In Turkey tea is poured all day long, in small tulip-shaped glasses, for every visit and every conversation. Dream books link drinking tea to peace of mind, time with friends and small but solid happiness. Strong, deep red tea suggests things are going just right.",
+        "If your days have been hectic, tea may be telling you to sit down and breathe. Who you drank it with matters. Having tea with someone you have not seen for a while suggests you will grow close again and pick up right where you left off."
+      ],
+      "variants": [
+        ["Brewing tea", "Brewing tea points to guests on the way, or to something you are waiting for coming along nicely."],
+        ["Spilling tea", "Spilled tea is a small fluster that will not spoil the company."],
+        ["A tulip-shaped tea glass", "The little Turkish tea glass points to the comfort of simple, familiar habits."],
+        ["Offering tea", "Offering tea means good people coming into your home and a warm new bond."],
+        ["Cold tea", "Tea gone cold reminds you of a talk you keep postponing."]
+      ],
+      "good": "A good sign of calm, conversation and company.",
+      "match": ["tea", "teas", "cup of tea", "teapot", "drinking tea", "black tea", "herbal tea"]
+    }
+  },
+  {
+    "id": "turkish-coffee",
+    "cat": "food",
+    "related": ["tea", "lokum", "sugar"],
+    "tr": {
+      "name": "Türk kahvesi",
+      "title": "Rüyada kahve içmek",
+      "short": "Rüyada kahve içmek uzun bir dostluk, sevindirici bir haber ve keyifli bir sohbet olarak yorumlanır.",
+      "meaning": [
+        "Türk kahvesi, 'bir fincan kahvenin kırk yıl hatırı vardır' sözüyle bilinir ve tabirlerde vefaya, dostluğa ve içten sohbetlere yorulur. Köpüklü bir kahve, yakında alacağın güzel bir habere işaret eder. Bir misafire kahve pişirmek, o kişiyle aranızdaki bağın uzun süreceğini anlatır.",
+        "Kahve rüyası çoğu zaman paylaşmak istediğin ama henüz söyleyemediğin şeylerle ilgilidir. Bir dostunla oturup uzun uzun konuşmak, kafandaki soruları netleştirebilir. Fincanın dibine bakıp merak etmek ise geleceğe dair bir beklenti içinde olduğunu gösterir, ama asıl cevap senin kararlarındadır."
+      ],
+      "variants": [
+        ["Rüyada köpüklü kahve görmek", "Bol köpüklü kahve, sevindirici bir haber ve keyifli bir buluşma olarak yorumlanır."],
+        ["Rüyada kahve pişirmek", "Cezvede kahve pişirmek, evine gelecek bir misafire ya da uzun sürecek bir dostluğa işaret eder."],
+        ["Rüyada kahve falına bakmak", "Fincan kapatmak, merakla beklediğin bir konuyu anlatır. Sonuç büyük ölçüde senin elinde."],
+        ["Rüyada kahve dökmek", "Kahve dökülmesi, eski tabirlerde bolluğa ve derdin dökülmesine yorulur."]
+      ],
+      "good": "İyiye yorulur. Kahve, vefa, haber ve güzel sohbet demektir.",
+      "match": ["kahve", "kahvesi", "türk kahvesi", "cezve", "fincan", "köpüklü kahve", "kahve falı"]
+    },
+    "en": {
+      "name": "Turkish coffee",
+      "title": "Dreaming of drinking coffee",
+      "short": "Dreaming of drinking coffee, especially Turkish coffee, points to a long friendship, good news and a good long talk.",
+      "meaning": [
+        "A Turkish saying holds that one cup of coffee is remembered for forty years, so coffee is tied to loyalty, friendship and heartfelt conversations. A cup with thick foam on top suggests good news is on the way. Making coffee for a guest points to a bond with that person that will last.",
+        "Coffee dreams are often about things you want to share but have not said yet. Sitting down with a friend and talking it through may clear up what is on your mind. Turning over the cup to read the grounds shows you are curious about what comes next, but the real answer lies in your own choices."
+      ],
+      "variants": [
+        ["Foamy coffee", "A cup with lots of foam points to good news and a fun meet-up."],
+        ["Making coffee", "Brewing coffee in a small pot, a cezve, means a guest coming or a lasting friendship."],
+        ["Reading coffee grounds", "Reading the grounds reflects waiting curiously for an answer. Much of it is in your hands."],
+        ["Spilling coffee", "Spilled coffee is read in old books as plenty and a worry being poured away."]
+      ],
+      "good": "A good sign of loyalty, news and good company.",
+      "match": ["coffee", "turkish coffee", "espresso", "latte", "cup of coffee", "coffee grounds"]
+    }
+  },
+  {
+    "id": "drinking-water",
+    "cat": "food",
+    "related": ["clean-water", "tea", "fruit-juice"],
+    "tr": {
+      "name": "Su içmek",
+      "title": "Rüyada su içmek",
+      "short": "Rüyada su içmek ferahlık, yenilenme ve ihtiyacın olan şeye kavuşmak olarak yorumlanır.",
+      "meaning": [
+        "Su içmek, tabirlerde en temiz ve iyiye yorulan rüyalardan biri sayılır. Susamışken soğuk ve berrak su içmek, bir sıkıntının geçeceğine, uzun süredir beklediğin bir isteğe kavuşacağına yorulur. Bardak bardak su içmek ise sağlığın ve enerjinin yerine geleceği şeklinde okunur.",
+        "Bu rüya çoğu zaman bir şeye susadığını anlatır: dinlenmeye, sevgiye, bir cevaba ya da değişikliğe. Neyin eksikliğini hissettiğini düşünmek iyi gelir. Suyu birine verdiysen, o kişinin hayatında rahatlatıcı bir rol oynayacağın diye de yorumlanır."
+      ],
+      "variants": [
+        ["Rüyada soğuk su içmek", "Buz gibi su içmek, içini rahatlatacak bir haber ve gerginliğin geçmesi olarak yorumlanır."],
+        ["Rüyada susamak", "Susamak, bir şeyi çok istediğini anlatır. Susuzluğun giderildiyse isteğine kavuşursun."],
+        ["Rüyada birine su vermek", "Birine su vermek, ona iyilik yapacağın ve bunun sana huzur olarak döneceğine işaret eder."],
+        ["Rüyada bulanık su içmek", "Bulanık su, bir konuyu netleştirmeden karar vermemen gerektiğini söyler."],
+        ["Rüyada çeşmeden su içmek", "Çeşmeden su içmek, köklerine, memleketine ve eski dostlarına dair güzel bir habere yorulur."]
+      ],
+      "good": "Çok iyiye yorulur. Temiz su içmek ferahlık ve yenilenme demektir.",
+      "match": ["su içmek", "su içtim", "su içiyordum", "su içiyor", "bir bardak su", "susamak", "susadım", "susuzluk", "çeşme"]
+    },
+    "en": {
+      "name": "Drinking water",
+      "title": "Dreaming of drinking water",
+      "short": "Dreaming of drinking water is read as relief, renewal and getting what you have been missing.",
+      "meaning": [
+        "Drinking water is one of the cleanest, luckiest dreams in traditional readings. Drinking cool, clear water when you are thirsty points to a worry easing and a long-held wish being met. Drinking glass after glass is read as your health and energy coming back.",
+        "This dream often says you are thirsty for something: rest, affection, an answer or a change. It helps to ask yourself what feels missing. If you gave water to someone, it suggests you will bring them relief in some way."
+      ],
+      "variants": [
+        ["Drinking cold water", "Ice-cold water points to relieving news and tension melting away."],
+        ["Being thirsty", "Thirst shows how much you want something. If you got to drink, you will get it."],
+        ["Giving someone water", "Giving someone water means you will help them, and it brings you peace too."],
+        ["Drinking cloudy water", "Cloudy water suggests getting clarity before you make a decision."],
+        ["Drinking from a fountain", "Drinking from a village fountain points to good news from your hometown or old friends."]
+      ],
+      "good": "A very good sign. Clean water means relief and renewal.",
+      "match": ["drinking water", "drank water", "drink water", "glass of water", "thirsty", "thirst"]
+    }
+  },
+  {
+    "id": "alcohol",
+    "cat": "food",
+    "related": ["grapes", "drinking-water", "sofra"],
+    "tr": {
+      "name": "İçki",
+      "title": "Rüyada içki içmek",
+      "short": "Rüyada içki içmek çoğu zaman rahatlama isteği, bir konuda kontrolü bırakma arzusu ya da kalabalık bir kutlama olarak yorumlanır.",
+      "meaning": [
+        "Şarap, rakı ya da bira gibi içkiler rüyalarda karışık yorumlanır. Bazı tabirlerde bir kutlamaya, kalabalık bir masaya ve neşeli bir buluşmaya işaret eder. Bazılarında ise dağınık bir kafaya, aceleyle alınan kararlara ve dikkatli olunması gereken bir döneme yorulur.",
+        "Bu rüya çoğu zaman gerçekte içki içip içmemenle ilgili değildir. Daha çok gevşemek, gerginliği atmak ya da bir sorumluluktan kısa bir süre uzaklaşmak istediğini anlatır. Kendine bir mola ver, ama önemli kararları kafan net olduğunda almaya çalış."
+      ],
+      "variants": [
+        ["Rüyada şarap görmek", "Şarap, bazı tabirlerde emeğin olgunlaşmasına ve bir başarının kutlanmasına yorulur."],
+        ["Rüyada sarhoş olmak", "Sarhoş olmak, kontrolü kaybettiğin hissini anlatır. Sorumluluklarını biraz paylaşmak iyi gelebilir."],
+        ["Rüyada içkiyi reddetmek", "İçki teklifini geri çevirmek, sınırlarını bildiğine ve doğru kararlar vereceğine işaret eder."],
+        ["Rüyada kadeh kaldırmak", "Kadeh kaldırmak, bir başarının ya da güzel bir haberin toplu olarak kutlanacağı şeklinde okunur."]
+      ],
+      "good": "Karışık yorumlanır. Kutlama ve rahatlama isteğine işaret eder, kararlarda dikkatli olmayı da hatırlatır.",
+      "match": ["içki", "şarap", "rakı", "bira", "alkol", "sarhoş", "kadeh", "viski", "votka"]
+    },
+    "en": {
+      "name": "Alcohol",
+      "title": "Dreaming of drinking alcohol",
+      "short": "Dreaming of drinking alcohol usually reflects a wish to unwind, to let go of control for a while, or a crowded celebration.",
+      "meaning": [
+        "Wine, beer or spirits get mixed readings in dream books. Some see them as a celebration, a busy table and a happy gathering. Others link them to a muddled head, rushed decisions and a period where it is wise to be careful.",
+        "The dream usually has little to do with whether you actually drink. It tends to say you want to relax, shake off tension or step away from responsibility for a bit. Give yourself that break, but try to make big decisions when your head is clear."
+      ],
+      "variants": [
+        ["Wine", "Wine is sometimes read as effort that has matured and a success worth toasting."],
+        ["Being drunk", "Being drunk reflects a feeling of losing control. Sharing some responsibilities could help."],
+        ["Refusing a drink", "Turning down a drink means you know your limits and will choose well."],
+        ["Raising a glass", "A toast points to a success or good news celebrated with others."]
+      ],
+      "good": "Mixed. It points to celebration and a need to relax, with a gentle nudge to decide carefully.",
+      "match": ["alcohol", "wine", "beer", "vodka", "whisky", "whiskey", "drunk", "cocktail", "champagne"]
+    }
+  },
+  {
+    "id": "fruit-juice",
+    "cat": "food",
+    "related": ["orange", "drinking-water", "pomegranate"],
+    "tr": {
+      "name": "Meyve suyu",
+      "title": "Rüyada meyve suyu içmek",
+      "short": "Rüyada meyve suyu içmek tazelenen enerji, emeğin özünü almak ve keyifli günler olarak yorumlanır.",
+      "meaning": [
+        "Meyve suyu, meyvenin özü olduğu için tabirlerde bir işin en güzel kısmını almaya ve emeğinin özünden faydalanmaya yorulur. Taze sıkılmış bir meyve suyu, enerjinin yerine geleceği, canlı ve neşeli bir dönemin başlayacağı şeklinde okunur. Rengi parlak olan meyve suları daha da uğurlu sayılır.",
+        "Kendini yorgun ve durgun hissediyorsan bu rüya, biraz tazelenmeye ihtiyacın olduğunu söylüyor olabilir. Kendine iyi bakmak, güneşe çıkmak ve sevdiğin şeyleri yapmak iyi gelecek. Hangi meyvenin suyunu içtiğin de önemli: portakal neşe, nar bereket, vişne tatlı bir hareketlilik olarak okunur."
+      ],
+      "variants": [
+        ["Rüyada portakal suyu içmek", "Portakal suyu, neşenin ve enerjinin artacağı canlı bir döneme işaret eder."],
+        ["Rüyada meyve suyu sıkmak", "Meyve sıkmak, bir işten en iyi sonucu çıkarmak için emek vereceğin diye yorumlanır."],
+        ["Rüyada nar suyu içmek", "Nar suyu, bereket ve evde çoğalan güzellikler olarak okunur."],
+        ["Rüyada şerbet içmek", "Şerbet içmek, bir kutlamaya, müjdeye ya da yeni bir başlangıca yorulur."]
+      ],
+      "good": "İyiye yorulur. Meyve suyu, tazelenme ve emeğin güzel karşılığı demektir.",
+      "match": ["meyve suyu", "portakal suyu", "nar suyu", "vişne suyu", "limonata", "şerbet", "elma suyu"]
+    },
+    "en": {
+      "name": "Fruit juice",
+      "title": "Dreaming of drinking juice",
+      "short": "Dreaming of drinking juice points to renewed energy, getting the best out of your effort and cheerful days.",
+      "meaning": [
+        "Juice is the essence of the fruit, so dream books link it to getting the best part of something and enjoying the core of what you worked for. Freshly squeezed juice suggests your energy will come back and a lively, upbeat period is starting. Brightly coloured juices are read as especially lucky.",
+        "If you feel tired and flat, this dream may say you need a bit of freshening up. Looking after yourself, getting some sun and doing things you love will help. The fruit matters too: orange for cheer, pomegranate for plenty, sour cherry for a sweet bit of excitement."
+      ],
+      "variants": [
+        ["Orange juice", "Orange juice points to more energy and a bright, cheerful time."],
+        ["Squeezing juice", "Squeezing fruit means working to get the best result out of something."],
+        ["Pomegranate juice", "Pomegranate juice is read as plenty and good things multiplying at home."],
+        ["Sherbet", "Sherbet, a traditional sweet fruit drink, points to a celebration or a fresh start."]
+      ],
+      "good": "A good sign of renewal and rewarded effort.",
+      "match": ["juice", "orange juice", "lemonade", "smoothie", "fruit juice", "apple juice"]
+    }
+  },
+  {
+    "id": "apple",
+    "cat": "food",
+    "related": ["red-apple", "fruit-tree", "pear"],
+    "tr": {
+      "name": "Elma",
+      "title": "Rüyada elma görmek",
+      "short": "Rüyada elma görmek bir dileğin gerçekleşmesi, sağlık ve emeğin tatlı karşılığı olarak yorumlanır.",
+      "meaning": [
+        "Elma, tabirlerde en çok aranan meyvelerden biridir. Taze ve sağlam elma görmek, istediğin bir şeye kavuşacağına, sağlığının iyi olacağına ve emeğinin meyvesini toplayacağına yorulur. Yeşil elma yeni başlangıçlara, sarı elma ise biraz sabır isteyen bir kazanca işaret sayılır.",
+        "Bir hedefin peşindeysen elma, ona yaklaştığını söylüyor olabilir. Ağaçtan kendi elinle koparılan elma, başarının tamamen senin emeğinle geleceğini anlatır. Birine elma vermek ise o kişiyle aranızda güzel bir yakınlık kurulacağı şeklinde okunur."
+      ],
+      "variants": [
+        ["Rüyada elma yemek", "Elma yemek, bir dileğin yerine gelmesi ve keyifli, sağlıklı günler olarak yorumlanır."],
+        ["Rüyada yeşil elma görmek", "Yeşil elma, taze bir başlangıca ve yeni öğrenilecek şeylere işaret eder."],
+        ["Rüyada ağaçtan elma toplamak", "Ağaçtan elma toplamak, emeğinin karşılığını bizzat alacağın bir dönemi anlatır."],
+        ["Rüyada kurtlu elma görmek", "Kurtlu elma, bir işte gözden kaçan küçük bir ayrıntıya dikkat etmen gerektiğini söyler."],
+        ["Rüyada elma soymak", "Elma soymak, bir konunun özüne ineceğin ve işleri sadeleştireceğin şeklinde okunur."]
+      ],
+      "good": "Çok iyiye yorulur. Elma, dileklerin kabulü ve sağlık demektir.",
+      "match": ["elma", "elması", "elmalar", "yeşil elma", "sarı elma", "elma ağacı"]
+    },
+    "en": {
+      "name": "Apple",
+      "title": "Dreaming of apples",
+      "short": "Dreaming of apples is read as a wish coming true, good health and a sweet reward for your effort.",
+      "meaning": [
+        "The apple is one of the most searched fruits in dream dictionaries. A fresh, firm apple is tied to getting what you want, good health and enjoying the results of your work. Green apples point to new beginnings, yellow ones to a gain that takes a little patience.",
+        "If you are chasing a goal, an apple suggests you are getting closer. Picking it from the tree with your own hand means the success will come through your own effort. Giving someone an apple is read as a lovely closeness forming between you."
+      ],
+      "variants": [
+        ["Eating an apple", "Eating an apple points to a wish fulfilled and healthy, happy days."],
+        ["Green apples", "Green apples suggest a fresh start and new things to learn."],
+        ["Picking apples", "Picking apples from a tree means you will reap the rewards of your work yourself."],
+        ["An apple with a worm", "A wormy apple asks you to check a small detail you might be missing."],
+        ["Peeling an apple", "Peeling an apple means getting to the heart of a matter and simplifying things."]
+      ],
+      "good": "A very good sign of wishes and health.",
+      "match": ["apple", "apples", "green apple", "apple tree"]
+    }
+  },
+  {
+    "id": "red-apple",
+    "cat": "food",
+    "related": ["apple", "cherry", "strawberry"],
+    "tr": {
+      "name": "Kırmızı elma",
+      "title": "Rüyada kırmızı elma görmek",
+      "short": "Rüyada kırmızı elma görmek sevgi, çekicilik ve gönlünce gerçekleşecek bir dilek olarak yorumlanır.",
+      "meaning": [
+        "Kırmızı elma, masallarda ve türkülerde güzelliğin, sevginin ve şansın simgesidir. Tabirlerde parlak kırmızı bir elma görmek, gönlünden geçen bir isteğin gerçekleşmesine, sevdiklerinden göreceğin ilgiye ve kendini güzel hissedeceğin bir döneme yorulur. Bir sepet kırmızı elma, bolluk ve sevinç sayılır.",
+        "Kendine güveninin arttığı ya da artmasını istediğin bir dönemdeysen kırmızı elma bunu yansıtıyor olabilir. İnsanların seni fark ettiği, sözünün dinlendiği günler yakın. Birinin sana kırmızı elma uzatması ise o kişinin sana içten bir sevgi beslediğine işaret eder."
+      ],
+      "variants": [
+        ["Rüyada kırmızı elma yemek", "Kırmızı elma yemek, gönlünce bir dileğin gerçekleşmesi ve tatlı bir mutluluk olarak yorumlanır."],
+        ["Rüyada birinden kırmızı elma almak", "Birinden kırmızı elma almak, o kişinin sevgisini ve ilgisini göreceğin anlamına gelir."],
+        ["Rüyada parlak kırmızı elma görmek", "Parıl parıl bir elma, öne çıkacağın, beğenileceğin ve takdir göreceğin bir döneme işaret eder."],
+        ["Rüyada kırmızı elma ağacı görmek", "Kırmızı elmalarla dolu bir ağaç, aile içinde bereket ve neşe olarak okunur."]
+      ],
+      "good": "Çok iyiye yorulur. Kırmızı elma, sevgi, güzellik ve kabul olan dilek demektir.",
+      "match": ["kırmızı elma", "al elma", "kırmızı elmalar"]
+    },
+    "en": {
+      "name": "Red apple",
+      "title": "Dreaming of a red apple",
+      "short": "Dreaming of a red apple is read as love, feeling attractive and a heartfelt wish coming true.",
+      "meaning": [
+        "In Turkish folk tales and songs the red apple stands for beauty, affection and good fortune. Seeing a shiny red apple is tied to a wish close to your heart coming true, attention from people you love and a time when you feel good about yourself. A basket of red apples means plenty and joy.",
+        "If your confidence is growing, or you want it to, the red apple may reflect that. Days when people notice you and listen to you are close. Someone handing you a red apple points to sincere affection from them."
+      ],
+      "variants": [
+        ["Eating a red apple", "Eating a red apple points to a heartfelt wish and sweet happiness."],
+        ["Being given a red apple", "Receiving a red apple means you will feel that person's love and care."],
+        ["A shiny red apple", "A gleaming apple suggests a time when you stand out and are appreciated."],
+        ["A tree full of red apples", "A tree heavy with red apples points to plenty and cheer in the family."]
+      ],
+      "good": "A very good sign of love, beauty and wishes granted.",
+      "match": ["red apple", "red apples", "shiny apple"]
+    }
+  }
+]

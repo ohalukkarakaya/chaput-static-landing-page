@@ -1,0 +1,788 @@
+[
+  {
+    "id": "bread",
+    "cat": "food",
+    "related": ["fresh-bread", "baking-bread", "wheat", "sofra"],
+    "tr": {
+      "name": "Ekmek",
+      "title": "Rüyada ekmek görmek",
+      "short": "Rüyada ekmek görmek bereket, emeğinin karşılığı olan kazanç ve evdeki huzurun işareti olarak yorumlanır.",
+      "meaning": [
+        "Ekmek, eski tabirlerde rızkın ve kazancın en sade hali sayılır. Rüyada ekmek görmek, emeğinin karşılığını alacağın, evine bolluk gireceği diye yorumlanır. Ekmek ne kadar bütün ve güzel kokuluysa yorum da o kadar iyidir.",
+        "Son zamanlarda para ya da iş konusunda içini rahatlatacak bir şey arıyorsan, ekmek bu arayışın karşılık bulacağına işaret edebilir. Bazen de en temel şeylerin yerinde olduğunu, gerisinin zamanla geleceğini hatırlatır. Sofrandaki ekmeği kiminle böldüğüne dikkat et, rüyanın asıl mesajı orada olabilir."
+      ],
+      "variants": [
+        ["Rüyada ekmek yemek", "Ekmeği iştahla yemek, rahat bir döneme girmenin ve kazancının tadını çıkarmanın işareti sayılır."],
+        ["Rüyada ekmek almak", "Fırından ekmek almak, yeni bir gelir kapısı ya da işte küçük ama sağlam bir adım olarak yorumlanır."],
+        ["Rüyada bayat ekmek görmek", "Bayat ekmek, ertelediğin bir işin seni beklediğini anlatır. Biraz ilgiyle toparlanacak bir konudur, büyütmeye gerek yok."],
+        ["Rüyada ekmek bölüşmek", "Ekmeğini biriyle paylaşmak, o kişiyle aranızdaki bağın güçleneceği ve iyiliğin karşılıksız kalmayacağı diye yorumlanır."],
+        ["Rüyada yere düşen ekmek görmek", "Ekmeği yerden kaldırıp öpmek, sahip olduklarının kıymetini bildiğini ve bunun sana bereket olarak döneceğini gösterir."]
+      ],
+      "good": "Çok iyiye yorulur. Ekmek rüyası genelde kazanç, bereket ve evin huzuru demektir.",
+      "match": ["ekmek", "ekmeği", "somun", "francala", "bazlama", "pide", "lavaş"]
+    },
+    "en": {
+      "name": "Bread",
+      "title": "Dreaming of bread",
+      "short": "Dreaming of bread usually points to steady income, a well-provided home and the quiet comfort of having enough.",
+      "meaning": [
+        "Bread is one of the oldest symbols of livelihood. In traditional dream books it stands for honest earnings and a home that does not go without. A whole, good-smelling loaf is read as a sign that your effort will be paid back fairly.",
+        "If money or work has been on your mind lately, bread in a dream often shows up when you need reassurance that the basics are covered. It can also be a nudge to notice what is already on your table. Who you shared the bread with in the dream may matter as much as the bread itself."
+      ],
+      "variants": [
+        ["Eating bread", "Eating bread with appetite is read as settling into a comfortable stretch where you can enjoy what you have earned."],
+        ["Buying bread", "Buying bread from a bakery suggests a new source of income or a small, solid step forward at work."],
+        ["Stale bread", "Stale bread points to something you put off that is still waiting. A little attention will sort it out."],
+        ["Sharing bread with someone", "Breaking bread with someone is read as a bond growing stronger and kindness that comes back to you."],
+        ["Bread falling on the floor", "Picking fallen bread up with care shows that you value what you have, which old books say brings more of it."]
+      ],
+      "good": "A very good sign. Bread dreams are almost always about having enough and a peaceful home.",
+      "match": ["bread", "loaf", "loaves", "baguette", "flatbread"]
+    }
+  },
+  {
+    "id": "fresh-bread",
+    "cat": "food",
+    "related": ["bread", "baking-bread", "simit"],
+    "tr": {
+      "name": "Taze ekmek",
+      "title": "Rüyada taze ekmek görmek",
+      "short": "Rüyada sıcak, taze ekmek görmek yeni bir başlangıcın, güzel bir haberin ve evde artan neşenin işareti sayılır.",
+      "meaning": [
+        "Fırından yeni çıkmış ekmek, tabirlerde ekmeğin en uğurlu hali sayılır. Sıcaklığı ve kokusu, yakında gelecek taze bir fırsata ya da sevindirici bir habere yorulur. Eski tabirciler taze ekmeği yeni kazanılan paranın, bereketin henüz ele geçtiği anın simgesi olarak görür.",
+        "Bir şeye yeniden başlamayı düşünüyorsan, taze ekmek bunun için doğru zamanda olduğunu söylüyor olabilir. Kokusu içini ısıttıysa son günlerde ihtiyaç duyduğun sıcaklığı ve ilgiyi yakında bulacağına işaret eder. Ev, aile ve yakın dostlarla geçirilecek güzel anlar da bu rüyanın sık görülen anlamları arasında."
+      ],
+      "variants": [
+        ["Rüyada sıcak ekmek koklamak", "Ekmeğin kokusunu içine çekmek, çok sevindiğin bir haberin yolda olduğu diye yorumlanır."],
+        ["Rüyada fırından taze ekmek almak", "Fırın kuyruğunda bekleyip taze ekmek almak, sabrının karşılığını alacağın anlamına gelir."],
+        ["Rüyada taze ekmeği koparıp yemek", "Ekmeğin sıcak ucunu koparıp yemek, küçük ama içten bir mutluluğun tadını çıkaracağın bir döneme işaret eder."],
+        ["Rüyada birine taze ekmek vermek", "Birine taze ekmek uzatmak, onun hayatında iyi bir rol oynayacağını ve bunun sana da huzur getireceğini anlatır."]
+      ],
+      "good": "Çok iyiye yorulur. Taze ekmek, yeni gelen bereketin ve sevindirici haberlerin simgesidir.",
+      "match": ["taze ekmek", "sıcak ekmek", "fırından ekmek", "ekmek kokusu"]
+    },
+    "en": {
+      "name": "Fresh bread",
+      "title": "Dreaming of fresh bread",
+      "short": "Warm, fresh bread in a dream is read as a fresh start, welcome news and more warmth at home.",
+      "meaning": [
+        "Bread straight from the oven is the luckiest kind of bread in old dream books. Its warmth and smell are tied to an opportunity that is about to arrive or news that will cheer you up. Some traditions see it as money that has only just come in, still warm in your hands.",
+        "If you have been thinking about starting something again, fresh bread suggests the timing is kind to you. If the smell made you feel at home, it may point to the care and company you have been missing, which is closer than it seems. Good evenings with family and close friends are a common reading too."
+      ],
+      "variants": [
+        ["Smelling warm bread", "Breathing in the smell of bread is read as good news on its way to you."],
+        ["Buying fresh bread at a bakery", "Waiting in line for a fresh loaf suggests your patience is about to pay off."],
+        ["Tearing off a warm piece", "Pulling off the warm end and eating it points to a small, honest happiness you get to enjoy."],
+        ["Giving fresh bread to someone", "Handing someone fresh bread means you will be good for them, and it will bring you peace as well."]
+      ],
+      "good": "A very good sign. Fresh bread stands for new blessings and happy news.",
+      "match": ["fresh bread", "warm bread", "smell of bread", "bakery"]
+    }
+  },
+  {
+    "id": "baking-bread",
+    "cat": "food",
+    "related": ["bread", "fresh-bread", "wheat", "cake"],
+    "tr": {
+      "name": "Ekmek yapmak",
+      "title": "Rüyada ekmek yapmak",
+      "short": "Rüyada ekmek yapmak ya da hamur yoğurmak, kendi emeğinle kuracağın düzenin ve hak ederek gelecek kazancın işareti sayılır.",
+      "meaning": [
+        "Hamuru yoğurmak, mayalanmasını beklemek ve fırına vermek, tabirlerde sabırla büyüyen bir işe yorulur. Rüyada ekmek yapmak, uğraştığın bir konunun kıvamına gelmek üzere olduğunu gösterir. Ekmek güzel kabardıysa emeğin bereketlenecek, ailen ve çevren de bundan pay alacak diye yorumlanır.",
+        "Şu sıralar bir şeyi kendi ellerinle inşa ediyorsan bu rüya doğru yolda olduğunu söyler. Acele etmeden, mayanın tutmasını bekler gibi davranmak sana iyi gelecek. Ekmeği birlikte yaptığın biri varsa, o kişiyle ortak bir işte uyumunuzun güçlü olduğuna da işaret edebilir."
+      ],
+      "variants": [
+        ["Rüyada hamur yoğurmak", "Hamur yoğurmak, bir planı şekillendirdiğin ve kontrolün sende olduğu bir dönemi anlatır."],
+        ["Rüyada hamurun kabarması", "Hamurun güzelce kabarması, beklediğin bir işin büyüyüp gelişeceği diye yorumlanır."],
+        ["Rüyada tandırda ekmek pişirmek", "Tandırda ya da köy fırınında ekmek pişirmek, köklerine, büyüklerine ve aile bağlarına dönülecek sıcak günlere işaret eder."],
+        ["Rüyada ekmeğin yanması", "Ekmeğin yanması biraz acele ettiğini söyler. Ritmini yavaşlatırsan sonuç senin lehine olur."]
+      ],
+      "good": "İyiye yorulur. Emeğinin karşılığını alacağın, sabrın bereketleneceği bir dönemi anlatır.",
+      "match": ["ekmek yapmak", "ekmek yaptım", "ekmek pişirmek", "ekmek pişiriyordum", "hamur", "hamur yoğurmak", "tandır"]
+    },
+    "en": {
+      "name": "Baking bread",
+      "title": "Dreaming of baking bread",
+      "short": "Baking bread or kneading dough in a dream points to something you are building with your own hands and earnings you will truly deserve.",
+      "meaning": [
+        "Kneading, waiting for the dough to rise and putting it in the oven are all about patience, so dream books link baking bread to work that grows slowly but surely. A loaf that rises well is read as effort that will multiply and feed the people around you too.",
+        "If you are building something yourself right now, this dream says you are on the right track. Treat it like dough: give it time and do not rush the rise. If someone baked with you, it may point to a partnership or friendship where you work together unusually well."
+      ],
+      "variants": [
+        ["Kneading dough", "Kneading suggests you are shaping a plan and the outcome is in your hands."],
+        ["Dough rising", "Dough rising nicely is read as a project or hope that will grow on its own once started."],
+        ["Baking in a clay or village oven", "Baking in a tandır, a traditional clay oven, points to warm days with family and older relatives."],
+        ["Burning the bread", "Burnt bread hints that you are hurrying. Slow down a little and things will turn out fine."]
+      ],
+      "good": "A good sign. Your effort is likely to be rewarded if you stay patient.",
+      "match": ["baking bread", "baked bread", "bake bread", "kneading", "kneaded", "dough"]
+    }
+  },
+  {
+    "id": "honey",
+    "cat": "food",
+    "related": ["milk", "sugar", "sweets", "baklava"],
+    "tr": {
+      "name": "Bal",
+      "title": "Rüyada bal görmek",
+      "short": "Rüyada bal görmek tatlı söz, kolay gelen kazanç ve şifa olarak yorumlanır.",
+      "meaning": [
+        "Bal, tabirlerde en uğurlu yiyeceklerden biri sayılır. Zahmetsiz gelen bir kazanca, gönül ferahlatan bir habere ve iyileşmeye yorulur. Petek halinde görülen bal, emeğin uzun süre birikip sonunda tatlı bir sonuç vereceğine işaret eder.",
+        "Hayatında biraz yumuşaklığa ihtiyaç duyduğun bir dönemdeysen bal, insanların sana karşı daha nazik olacağını anlatabilir. Yorgun ve hırpalanmış hissediyorsan iyileşme ve toparlanmanın yakın olduğu şeklinde de okunur. Kavgalı olduğun biriyle tatlı dille arayı düzeltmenin zamanı geldiğini de gösterebilir."
+      ],
+      "variants": [
+        ["Rüyada bal yemek", "Bal yemek, gönlünü hoş edecek bir haber ya da şifa bulacağın bir dönem olarak yorumlanır."],
+        ["Rüyada petek bal görmek", "Petek bal, uzun süredir emek verdiğin bir şeyin meyvesini toplayacağını anlatır."],
+        ["Rüyada bal kavanozu görmek", "Dolu bir bal kavanozu, evine girecek bereketin ve biriktirdiğin güzel şeylerin işaretidir."],
+        ["Rüyada bal dökülmesi", "Balın dökülmesi, bir fırsatın değerini kaçırmamak için biraz daha dikkatli olman gerektiğini söyler."],
+        ["Rüyada birine bal vermek", "Birine bal ikram etmek, tatlı dilinle bir kırgınlığı onaracağın diye yorumlanır."]
+      ],
+      "good": "Çok iyiye yorulur. Bal, kazanç, şifa ve güzel söz demektir.",
+      "match": ["bal", "balı", "bala", "baldan", "ballı", "petek", "bal kavanozu"]
+    },
+    "en": {
+      "name": "Honey",
+      "title": "Dreaming of honey",
+      "short": "Dreaming of honey is read as kind words, money that comes easily and healing after a tiring time.",
+      "meaning": [
+        "Honey is one of the luckiest foods in traditional dream books. It is linked to income that arrives without much struggle, news that lifts your mood and recovery from illness or exhaustion. Honeycomb in particular means slow, patient effort finally turning sweet.",
+        "If life has felt a bit rough lately, honey may show that people around you are about to be gentler with you. It also often appears when you are tired and close to feeling like yourself again. Sometimes it suggests that a warm word would mend a quarrel faster than being right."
+      ],
+      "variants": [
+        ["Eating honey", "Eating honey is read as heartening news or a period of feeling better."],
+        ["Honeycomb", "Honeycomb means work you have put in over a long time is about to give you something sweet."],
+        ["A jar of honey", "A full jar points to good things you have saved up and comfort at home."],
+        ["Spilling honey", "Spilled honey asks you to handle a good opportunity with a little more care."],
+        ["Giving someone honey", "Offering honey to someone suggests you will smooth over a hurt with gentle words."]
+      ],
+      "good": "A very good sign, tied to easy earnings, healing and kindness.",
+      "match": ["honey", "honeycomb", "jar of honey"]
+    }
+  },
+  {
+    "id": "milk",
+    "cat": "food",
+    "related": ["yogurt", "cheese", "honey"],
+    "tr": {
+      "name": "Süt",
+      "title": "Rüyada süt görmek",
+      "short": "Rüyada süt görmek temiz kazanç, iyi niyet ve evdeki bolluğun işareti olarak yorumlanır.",
+      "meaning": [
+        "Süt, beyazlığı ve besleyiciliği yüzünden tabirlerde temizliğe, saf niyete ve emeğinin karşılığını almaya yorulur. Bol süt görmek, evde bereketin artacağı ve geçim derdinin hafifleyeceği şeklinde okunur. Taze ve köpüklü süt ise yakında alacağın güzel bir habere işaret eder.",
+        "Süt rüyası çoğu zaman şefkat ihtiyacıyla da ilgilidir. Birini korumak, beslemek ya da kendine biraz daha iyi bakmak istiyorsan bu duygu rüyana süt olarak yansımış olabilir. Annenle ya da sana annelik eden biriyle ilgili güzel bir gelişme de bu rüyanın sık yorumları arasında."
+      ],
+      "variants": [
+        ["Rüyada süt içmek", "Süt içmek, içini rahatlatacak bir gelişme ve sağlıklı, dengeli bir dönem olarak yorumlanır."],
+        ["Rüyada süt dökmek", "Süt dökmek küçük bir aksilik gibi görünse de tabirlerde dert dökülmesi, bir sıkıntının geride kalması sayılır."],
+        ["Rüyada süt kaynatmak", "Sütün kaynaması, bekleyen bir işin olgunlaşıp sonuca varacağını anlatır. Taşarsa biraz sabır gerekir."],
+        ["Rüyada inek sağmak", "Süt sağmak, emeğinle kazancını kendin elde edeceğin bir dönemin işaretidir."]
+      ],
+      "good": "İyiye yorulur. Süt, temiz kazanç ve iç huzurunun simgesidir.",
+      "match": ["süt", "sütü", "süte", "sütten", "sütler", "sütlü", "süt içmek", "süt sağmak"]
+    },
+    "en": {
+      "name": "Milk",
+      "title": "Dreaming of milk",
+      "short": "Dreaming of milk usually means clean, honest earnings, good intentions and plenty at home.",
+      "meaning": [
+        "Because it is white and nourishing, milk is linked in dream books to purity, good intentions and money earned the right way. Plenty of milk suggests a household with more than enough. Fresh, frothy milk is often read as good news arriving soon.",
+        "Milk dreams also tend to be about care. If you want to look after someone, or know you should look after yourself a little better, that wish may show up as milk. Good things happening with your mother, or someone who mothered you, is another common reading."
+      ],
+      "variants": [
+        ["Drinking milk", "Drinking milk points to relief and a healthy, balanced stretch of time."],
+        ["Spilling milk", "Spilled milk looks like a mishap, but old books read it as a worry being poured away."],
+        ["Boiling milk", "Milk coming to the boil means something you are waiting on is nearly ready. If it boils over, be patient."],
+        ["Milking a cow", "Milking an animal suggests you will earn what you need through your own work."]
+      ],
+      "good": "A good sign, tied to honest gain and peace of mind.",
+      "match": ["milk", "milking", "glass of milk"]
+    }
+  },
+  {
+    "id": "yogurt",
+    "cat": "food",
+    "related": ["milk", "cheese", "manti"],
+    "tr": {
+      "name": "Yoğurt",
+      "title": "Rüyada yoğurt görmek",
+      "short": "Rüyada yoğurt görmek ferahlık, sağlık ve zahmetsiz gelen bereket olarak yorumlanır.",
+      "meaning": [
+        "Yoğurt, tabirlerde sütün olgunlaşmış hali olarak görülür, bu yüzden sabırla gelen bir rahatlığa yorulur. Rüyada yoğurt görmek, sıkıntılı bir dönemin ardından serinleyeceğin, işlerinin yoluna gireceği anlamına gelir. Beyaz ve kıvamlı yoğurt, sağlığın ve huzurun işareti sayılır.",
+        "Son günlerde gergin ya da tez canlı hissediyorsan yoğurt, sakinleşip olayları kendi haline bırakmanın sana iyi geleceğini anlatıyor olabilir. Yoğurt mayalamak gibi bazı şeyler kendi zamanında olur. Ev hayatında ve sofrada küçük ama sevindirici bir bolluk da bu rüyanın yorumları arasında."
+      ],
+      "variants": [
+        ["Rüyada yoğurt yemek", "Yoğurt yemek, içini serinletecek bir rahatlama ve sağlıkla geçecek günler olarak yorumlanır."],
+        ["Rüyada yoğurt mayalamak", "Yoğurt mayalamak, başladığın bir işin sabırla tutup güzel bir sonuca varacağını anlatır."],
+        ["Rüyada ayran içmek", "Ayran içmek, bunaldığın bir konuda ferahlayacağın ve kafanın netleşeceği şeklinde okunur."],
+        ["Rüyada ekşi yoğurt görmek", "Ekşimiş yoğurt, ertelenen küçük bir işin seni yorduğunu söyler. Halledince hafiflersin."]
+      ],
+      "good": "İyiye yorulur. Yoğurt, ferahlık ve sağlıkla geçen bir dönemi anlatır.",
+      "match": ["yoğurt", "ayran", "cacık", "süzme yoğurt", "yoğurt mayalamak"]
+    },
+    "en": {
+      "name": "Yogurt",
+      "title": "Dreaming of yogurt",
+      "short": "Dreaming of yogurt is read as relief, good health and comfort that comes without a fight.",
+      "meaning": [
+        "Dream books see yogurt as milk that has matured, so it stands for ease that arrives after some patience. Seeing yogurt suggests a heated or stressful period is cooling down and things are settling into place. Thick white yogurt is tied to health and calm days.",
+        "If you have been tense or impatient, yogurt may be telling you to let things set on their own, the way yogurt does overnight. In Turkish homes it is on the table almost every day, so it also points to small, steady comforts at home."
+      ],
+      "variants": [
+        ["Eating yogurt", "Eating yogurt is read as cooling relief and a healthy stretch of time."],
+        ["Making yogurt", "Making yogurt at home means something you started will set well if you leave it be."],
+        ["Drinking ayran", "Drinking ayran, a salty yogurt drink, points to clearing your head after feeling overwhelmed."],
+        ["Sour yogurt", "Soured yogurt hints at a small task you keep postponing. Deal with it and you will feel lighter."]
+      ],
+      "good": "A good sign, linked to calm and good health.",
+      "match": ["yogurt", "yoghurt", "ayran", "tzatziki"]
+    }
+  },
+  {
+    "id": "cheese",
+    "cat": "food",
+    "related": ["milk", "bread", "olive", "borek"],
+    "tr": {
+      "name": "Peynir",
+      "title": "Rüyada peynir görmek",
+      "short": "Rüyada peynir görmek biriktirilmiş kazanç, düzenli bir hayat ve uzun soluklu bereket olarak yorumlanır.",
+      "meaning": [
+        "Peynir, uzun sürede yapılan ve saklanabilen bir yiyecek olduğu için tabirlerde birikime yorulur. Rüyada peynir görmek, kenara koyduğun paranın ya da emeğinin ileride işine yarayacağını anlatır. Beyaz peynir huzura, sarı peynir ise biraz daha bol bir kazanca işaret sayılır.",
+        "Hayatını biraz daha düzene sokmak, kendine bir güvence kurmak istiyorsan peynir bu isteğin rüyana yansıması olabilir. Kahvaltı sofrasında görülen peynir, sevdiklerinle geçireceğin sakin sabahları da anlatır. Küçük ama sağlam adımların değerini bilmen gerektiğini söyleyen bir semboldür."
+      ],
+      "variants": [
+        ["Rüyada beyaz peynir görmek", "Beyaz peynir, gönül rahatlığı ve temiz kazanç olarak yorumlanır."],
+        ["Rüyada kaşar peyniri görmek", "Sarı peynir, biraz daha bereketli, bolluk getiren bir döneme işaret eder."],
+        ["Rüyada peynir yemek", "Peynir yemek, biriktirdiğin şeylerin keyfini süreceğin bir zamanın geldiğini anlatır."],
+        ["Rüyada küflü peynir görmek", "Küflü peynir, unuttuğun bir işin ya da bekleyen bir ödemenin seni beklediğini söyler. Hatırlayınca kolayca toparlarsın."]
+      ],
+      "good": "İyiye yorulur. Peynir, birikim ve düzenli bir hayatın işaretidir.",
+      "match": ["peynir", "kaşar", "beyaz peynir", "lor", "tulum peyniri", "çökelek"]
+    },
+    "en": {
+      "name": "Cheese",
+      "title": "Dreaming of cheese",
+      "short": "Dreaming of cheese points to savings that pay off, a more orderly life and lasting comfort.",
+      "meaning": [
+        "Cheese takes time to make and keeps for a long while, so dream books connect it to savings and things you have put aside. Seeing cheese suggests that money or effort you stored away will come in handy later. White cheese is linked to peace of mind, yellow cheese to a slightly richer gain.",
+        "If you want more structure in your life or a little safety net, cheese may reflect that wish. Cheese on a breakfast table, the way Turkish breakfasts are laid out, also points to slow, happy mornings with people you love. It favours small, steady steps."
+      ],
+      "variants": [
+        ["White cheese", "Soft white cheese is read as an easy mind and honest income."],
+        ["Yellow cheese", "Yellow, aged cheese points to a more generous and comfortable period."],
+        ["Eating cheese", "Eating cheese means you will get to enjoy what you have saved."],
+        ["Mouldy cheese", "Mouldy cheese hints at a forgotten task or bill. Once you remember it, it is easy to fix."]
+      ],
+      "good": "A good sign, tied to savings and a settled life.",
+      "match": ["cheese", "cheeses", "feta", "cheddar"]
+    }
+  },
+  {
+    "id": "eggs",
+    "cat": "food",
+    "related": ["chicken-meal", "seeds", "cake"],
+    "tr": {
+      "name": "Yumurta",
+      "title": "Rüyada yumurta görmek",
+      "short": "Rüyada yumurta görmek yeni bir başlangıç, büyüyecek bir fikir ve evde sevindirici bir haber olarak yorumlanır.",
+      "meaning": [
+        "Yumurta, içinde yeni bir hayat taşıdığı için tabirlerde başlangıçlara yorulur. Rüyada yumurta görmek, henüz küçük ama büyüme ihtimali yüksek bir fikre, bir işe ya da bir habere işaret eder. Bir sepet dolusu yumurta, birikim ve bereket sayılır.",
+        "Kafanda olgunlaştırdığın bir plan varsa yumurta, onun için uygun zamanın yaklaştığını söylüyor olabilir. Ama yumurta kırılgandır, bu yüzden planını erken ortaya dökmek yerine biraz daha sahiplenmek sana iyi gelir. Ailede yeni bir üye ya da sevindirici bir gelişme de sık görülen yorumlardandır."
+      ],
+      "variants": [
+        ["Rüyada yumurta kırmak", "Yumurta kırmak, bir işe cesaretle başlayacağın ve beklemeyi bırakacağın şeklinde yorumlanır."],
+        ["Rüyada yumurta pişirmek", "Yumurta pişirmek ya da omlet yapmak, bir fikri pratiğe dökeceğin ve hızlı sonuç alacağın anlamına gelir."],
+        ["Rüyada çok yumurta görmek", "Sepet dolusu yumurta, biriktirdiğin şeylerin ve fırsatların çoğalacağı diye yorumlanır."],
+        ["Rüyada çatlak yumurta görmek", "Çatlak yumurta, bir planı daha dikkatli korumanı söyler. Küçük bir özen, sonucu kurtarır."],
+        ["Rüyada yumurtadan civciv çıkması", "Yumurtadan civciv çıkması, beklediğin bir şeyin nihayet doğacağı, gerçekleşeceği şeklinde okunur."]
+      ],
+      "good": "İyiye yorulur. Yumurta, yeni başlangıçların ve büyüyecek umutların simgesidir.",
+      "match": ["yumurta", "yumurtalar", "omlet", "menemen", "haşlanmış yumurta", "sahanda yumurta"]
+    },
+    "en": {
+      "name": "Eggs",
+      "title": "Dreaming of eggs",
+      "short": "Dreaming of eggs points to a new beginning, an idea about to grow and happy news at home.",
+      "meaning": [
+        "An egg holds a life that has not started yet, so dream books link it to beginnings. Seeing eggs suggests an idea, a plan or a piece of news that is small now but likely to grow. A basket full of eggs is read as savings and plenty.",
+        "If you have a plan quietly forming, eggs may say its moment is getting close. Eggs are fragile, though, so it can help to keep the idea to yourself a little longer before showing it to everyone. News of a new family member or a happy change at home is another common reading."
+      ],
+      "variants": [
+        ["Breaking eggs", "Cracking eggs suggests you will stop waiting and finally start something."],
+        ["Cooking eggs", "Frying eggs or making an omelette means an idea will turn practical and show results quickly."],
+        ["Lots of eggs", "A basket of eggs is read as growing savings and more opportunities."],
+        ["A cracked egg", "A cracked egg asks you to protect a plan a bit more carefully."],
+        ["A chick hatching", "A chick hatching is read as something you have waited for finally arriving."]
+      ],
+      "good": "A good sign of beginnings and hopes that grow.",
+      "match": ["egg", "eggs", "omelette", "omelet", "yolk"]
+    }
+  },
+  {
+    "id": "rice",
+    "cat": "food",
+    "related": ["pilaf", "wheat", "lentils"],
+    "tr": {
+      "name": "Pirinç",
+      "title": "Rüyada pirinç görmek",
+      "short": "Rüyada pirinç görmek birikerek gelen kazanç, uzun süreli bolluk ve sakin bir ev hayatı olarak yorumlanır.",
+      "meaning": [
+        "Pirinç, tane tane biriken bir besin olduğu için tabirlerde küçük küçük gelen ama sonunda çoğalan kazanca yorulur. Çuval ya da kavanoz dolusu pirinç görmek, evde kıtlık yüzü görülmeyecek bir dönemin işareti sayılır. Bembeyaz pirinç gönül rahatlığına da işaret eder.",
+        "Şu sıralar emeğinin karşılığını yavaş aldığını düşünüyorsan pirinç, bu yavaşlığın boşa olmadığını anlatır. Her gün eklediğin küçük şeyler bir gün çuvalı doldurur. Kalabalık bir ailenin ya da arkadaş grubunun bir araya geleceği bereketli bir sofra da pirincin sık yorumlarındandır."
+      ],
+      "variants": [
+        ["Rüyada pirinç yıkamak", "Pirinç yıkamak, bir işi temize çekeceğin ve kafandaki karışıklığı ayıklayacağın diye yorumlanır."],
+        ["Rüyada çuval dolusu pirinç görmek", "Dolu bir pirinç çuvalı, uzun süre yetecek bir bolluğun ve rahatlığın işaretidir."],
+        ["Rüyada pirinç dökülmesi", "Yere dökülen pirinç, dağınık giden harcamalarını biraz toparlaman gerektiğini söyler."],
+        ["Rüyada pirinç ayıklamak", "Pirinç ayıklamak, iyiyi kötüden ayıracağın, doğru insanları seçeceğin bir döneme işaret eder."]
+      ],
+      "good": "İyiye yorulur. Pirinç, sabırla biriken bolluğun simgesidir.",
+      "match": ["pirinç", "pirinci", "çuval pirinç"]
+    },
+    "en": {
+      "name": "Rice",
+      "title": "Dreaming of rice",
+      "short": "Dreaming of rice is read as income that builds up grain by grain, lasting plenty and a calm home.",
+      "meaning": [
+        "Rice comes in tiny grains that add up, so dream books tie it to earnings that arrive in small amounts but end up being a lot. A full sack or jar of rice is read as a household that will not go short. Very white rice is also linked to peace of mind.",
+        "If your efforts feel slow to pay off, rice suggests the slowness is not wasted. Small daily additions fill the sack eventually. A big shared meal with family or a crowd of friends is another common reading, since rice is the dish that stretches to feed everyone."
+      ],
+      "variants": [
+        ["Washing rice", "Rinsing rice means you will clear up a messy situation and see it clearly."],
+        ["A full sack of rice", "A full sack points to comfort that will last a long time."],
+        ["Spilled rice", "Rice scattered on the floor suggests gathering up scattered spending a little."],
+        ["Sorting rice", "Picking through rice means you will separate the good from the bad, including in people."]
+      ],
+      "good": "A good sign of slow, steady plenty.",
+      "match": ["rice", "sack of rice", "grains of rice"]
+    }
+  },
+  {
+    "id": "pilaf",
+    "cat": "food",
+    "related": ["rice", "meat", "sofra", "eating-with-family"],
+    "tr": {
+      "name": "Pilav",
+      "title": "Rüyada pilav görmek",
+      "short": "Rüyada pilav görmek kalabalık sofralar, sevindirici bir davet ve paylaşıldıkça artan bereket olarak yorumlanır.",
+      "meaning": [
+        "Pilav, düğünlerin, bayramların ve kalabalık davetlerin vazgeçilmez yemeğidir. Bu yüzden tabirlerde toplu sevinçlere, bir kutlamaya ya da evde misafir ağırlamaya yorulur. Tane tane, tereyağlı bir pilav görmek, işlerin yolunda gideceği ve bereketin artacağı şeklinde okunur.",
+        "Yakında bir davete çağrılabilir ya da sevdiklerini kendin toplayabilirsin. Pilav rüyası çoğu zaman insanlarla bir araya gelme isteğini de anlatır. Yalnız hissettiğin bir dönemdeysen, bir telefonla başlayacak bir buluşmanın sana çok iyi geleceğini söylüyor olabilir."
+      ],
+      "variants": [
+        ["Rüyada pilav pişirmek", "Pilav pişirmek, evine misafir geleceği ya da bir kutlamaya ev sahipliği yapacağın diye yorumlanır."],
+        ["Rüyada pilav yemek", "Pilav yemek, rahat ve gönlü bol bir dönemin keyfini süreceğine işaret eder."],
+        ["Rüyada pilav dağıtmak", "Pilav dağıtmak ya da hayır yemeği vermek, yaptığın iyiliğin sana katlanarak döneceği şeklinde okunur."],
+        ["Rüyada lapa olmuş pilav görmek", "Lapa olmuş pilav, bir planı biraz aceleye getirdiğini söyler. Ölçüyü ayarlayınca düzelir."]
+      ],
+      "good": "Çok iyiye yorulur. Pilav, kutlama, misafir ve bereket demektir.",
+      "match": ["pilav", "pilavı", "bulgur pilavı", "pirinç pilavı", "iç pilav"]
+    },
+    "en": {
+      "name": "Pilaf",
+      "title": "Dreaming of pilaf",
+      "short": "Dreaming of pilaf points to a crowded table, a happy invitation and blessings that grow when shared.",
+      "meaning": [
+        "In Turkey pilaf, buttery rice cooked so every grain stays separate, is the dish of weddings, holidays and big gatherings. So dream books link it to shared celebrations, invitations and having guests over. A pot of fluffy pilaf is read as things going smoothly and plenty increasing.",
+        "You might soon be invited somewhere, or you might be the one bringing people together. Pilaf dreams often carry a wish for company. If you have been feeling a bit alone, it may be telling you that one phone call could start a gathering you would really enjoy."
+      ],
+      "variants": [
+        ["Cooking pilaf", "Cooking pilaf suggests guests are coming or you will host a celebration."],
+        ["Eating pilaf", "Eating pilaf points to a relaxed, generous stretch of time."],
+        ["Giving out pilaf", "Serving pilaf to many people means your kindness will return to you many times over."],
+        ["Mushy pilaf", "Overcooked, mushy pilaf hints that you rushed a plan. Adjust the measures and it will come right."]
+      ],
+      "good": "A very good sign of celebration, guests and plenty.",
+      "match": ["pilaf", "pilau", "pilav", "rice dish"]
+    }
+  },
+  {
+    "id": "meat",
+    "cat": "food",
+    "related": ["raw-meat", "chicken-meal", "doner", "pilaf"],
+    "tr": {
+      "name": "Et",
+      "title": "Rüyada et görmek",
+      "short": "Rüyada pişmiş et görmek kazanç, güç ve güzel bir davet olarak yorumlanır.",
+      "meaning": [
+        "Pişmiş et, tabirlerde bolluğun ve kuvvetin sembolü sayılır. Rüyada güzel pişmiş et görmek ya da yemek, işlerinde güçleneceğin ve emeğinin karşılığını tam alacağın diye yorumlanır. Kebap, kavurma ya da mangal gibi sofralar, sevindirici buluşmalara ve davetlere işaret eder.",
+        "Son günlerde enerjin düşük hissediyorsan et rüyası toparlanma isteğini anlatıyor olabilir. Kendine biraz daha iyi bakmak, düzenli yemek yemek ve dinlenmek sana hızla güç verecek. Biriyle aynı tabaktan et yemek, o kişiyle ortak bir işte birlikte kazanacağınız şeklinde de yorumlanır."
+      ],
+      "variants": [
+        ["Rüyada kebap yemek", "Kebap yemek, bir başarıyı kutlayacağın ya da keyifli bir davete katılacağın diye yorumlanır."],
+        ["Rüyada mangal yapmak", "Mangal yakıp et pişirmek, arkadaşlarla geçirilecek neşeli ve kalabalık bir güne işaret eder."],
+        ["Rüyada kurban eti dağıtmak", "Et dağıtmak, elindekini paylaşmanın sana daha büyük bir bereket olarak döneceğini anlatır."],
+        ["Rüyada kavurma görmek", "Kavurma ya da saklanmış et, ileriye dönük biriktirdiğin şeylerin işine yarayacağı şeklinde okunur."]
+      ],
+      "good": "Pişmiş et genelde iyiye yorulur. Kazanç, güç ve kalabalık sofralar demektir.",
+      "match": ["et", "eti", "ete", "etler", "etten", "kebap", "mangal", "biftek", "kavurma", "pirzola", "köfte"]
+    },
+    "en": {
+      "name": "Meat",
+      "title": "Dreaming of meat",
+      "short": "Dreaming of cooked meat is read as earnings, physical strength and a good invitation.",
+      "meaning": [
+        "Cooked meat is a symbol of plenty and strength in dream books. Seeing or eating well-cooked meat suggests you will grow stronger in your work and be paid fully for your effort. Kebabs, roasts or a barbecue usually point to happy gatherings and invitations.",
+        "If your energy has been low, a meat dream may reflect your wish to get your strength back. Regular meals, rest and a bit of self-care will help quickly. Eating meat from the same plate as someone is read as the two of you gaining together from a shared plan."
+      ],
+      "variants": [
+        ["Eating kebab", "Eating kebab suggests celebrating a success or joining a fun invitation."],
+        ["A barbecue", "Grilling meat outdoors points to a loud, happy day with friends."],
+        ["Giving out meat", "Sharing meat with others means generosity will come back to you as something bigger."],
+        ["Preserved meat", "Cured or preserved meat means what you are putting aside now will serve you later."]
+      ],
+      "good": "Cooked meat is mostly a good sign of gain, strength and crowded tables.",
+      "match": ["meat", "steak", "kebab", "barbecue", "bbq", "roast", "meatballs", "lamb chops"]
+    }
+  },
+  {
+    "id": "raw-meat",
+    "cat": "food",
+    "related": ["meat", "rotten-food", "chicken-meal"],
+    "tr": {
+      "name": "Çiğ et",
+      "title": "Rüyada çiğ et görmek",
+      "short": "Rüyada çiğ et görmek henüz olgunlaşmamış bir işi, sabır isteyen bir konuyu ve dikkat edilmesi gereken küçük bir yorgunluğu anlatır.",
+      "meaning": [
+        "Çiğ et, tabirlerde pişmiş etten farklı yorumlanır. Henüz hazır olmayan, biraz daha emek ve zaman isteyen bir işe işaret eder. Bazı eski tabirlerde çiğ et görmek, ufak bir yorgunluk ya da üzüntünün yakında geçeceği şeklinde okunur. Eti pişirdiğini görmek ise bu durumun lehine döneceğini gösterir.",
+        "Bir konuda acele ediyorsan çiğ et, sonuç almak için biraz daha beklemen gerektiğini söyler. Kendini halsiz ya da gergin hissettiğin bir dönemdeysen dinlenmeye ve kendine zaman ayırmaya ihtiyacın olabilir. Kasapta düzgünce kesilmiş et ise elindeki imkanları iyi değerlendireceğine işaret eder."
+      ],
+      "variants": [
+        ["Rüyada çiğ et yemek", "Çiğ et yemek, bir işi olgunlaşmadan bitirmeye çalıştığını anlatır. Biraz daha sabır sonucu güzelleştirir."],
+        ["Rüyada kasapta et görmek", "Kasapta et seçmek, önündeki seçenekler arasında akıllıca bir tercih yapacağın diye yorumlanır."],
+        ["Rüyada çiğ eti pişirmek", "Çiğ eti pişirmek, kafandaki bir sorunu kendi elinle çözüp lehine çevireceğin şeklinde okunur."],
+        ["Rüyada et kesmek", "Et doğramak, büyük bir işi parçalara bölüp kolayca halledeceğin bir döneme işaret eder."]
+      ],
+      "good": "Karışık yorumlanır ama korkutucu değildir. Çoğu zaman sabır ve dinlenme ihtiyacını anlatır, pişirildiğinde iyiye döner.",
+      "match": ["çiğ et", "kanlı et", "kasap", "kıyma", "et kesmek", "et doğramak"]
+    },
+    "en": {
+      "name": "Raw meat",
+      "title": "Dreaming of raw meat",
+      "short": "Dreaming of raw meat points to something not quite ready yet, a need for patience and a little tiredness that will pass.",
+      "meaning": [
+        "Raw meat is read differently from cooked meat. It stands for a plan or situation that is not ready and needs more time or work. Some old dream books link it to a small weariness or worry that will soon pass. If you cook the meat in the dream, things are said to turn in your favour.",
+        "If you are rushing something, raw meat suggests waiting a bit longer for a better result. If you have felt drained or on edge, it may be a sign to rest and give yourself some time. Neatly cut meat at a butcher's points to making good use of what you have."
+      ],
+      "variants": [
+        ["Eating raw meat", "Eating raw meat hints that you are trying to finish something before it is ready."],
+        ["Meat at a butcher's", "Choosing meat at a butcher's suggests you will make a smart choice between options."],
+        ["Cooking raw meat", "Cooking raw meat means you will sort out a problem yourself and turn it around."],
+        ["Cutting meat", "Cutting meat into pieces points to breaking a big task down and handling it easily."]
+      ],
+      "good": "Mixed, but nothing to fear. It mostly asks for patience and rest, and turns positive once the meat is cooked.",
+      "match": ["raw meat", "butcher", "minced meat", "cutting meat", "bloody meat"]
+    }
+  },
+  {
+    "id": "chicken-meal",
+    "cat": "food",
+    "related": ["meat", "eggs", "soup"],
+    "tr": {
+      "name": "Tavuk eti",
+      "title": "Rüyada tavuk eti yemek",
+      "short": "Rüyada tavuk eti yemek ev içinde huzur, kolay gelen bir kazanç ve iyileşme olarak yorumlanır.",
+      "meaning": [
+        "Tavuk eti, tabirlerde evin gündelik bereketine yorulur. Rüyada pişmiş tavuk yemek, zahmetsiz bir kazanca, sağlıklı günlere ve aile içinde rahat bir döneme işaret eder. Fırında kızarmış bütün bir tavuk ise misafir ağırlamak ya da küçük bir kutlama olarak okunur.",
+        "Yorgun ya da hasta bir dönemden çıkıyorsan tavuk eti, iyileşmenin ve gücünü toplamanın yakın olduğunu anlatabilir. Bazen de evine ve ailene biraz daha zaman ayırma isteğinin yansımasıdır. Sevdiğin biri için tavuk pişirmek, onunla ilgilenmenin ikinizi de mutlu edeceğini gösterir."
+      ],
+      "variants": [
+        ["Rüyada kızarmış tavuk görmek", "Fırında kızarmış tavuk, evinde güzel bir davet ya da küçük bir kutlama olacağı diye yorumlanır."],
+        ["Rüyada tavuk pişirmek", "Tavuk pişirmek, sevdiklerine emek vereceğin ve bunun karşılığını sevgiyle alacağın şeklinde okunur."],
+        ["Rüyada tavuk döner yemek", "Tavuk döner yemek, pratik ama keyifli bir çözüm bulacağın ve işlerinin hızlanacağı anlamına gelir."],
+        ["Rüyada çiğ tavuk görmek", "Çiğ tavuk, henüz tamamlanmamış bir işi anlatır. Biraz daha özen, sonucu güzelleştirir."]
+      ],
+      "good": "İyiye yorulur. Ev içinde huzur ve sağlıkla geçen günleri anlatır.",
+      "match": ["tavuk eti", "tavuk yemek", "tavuk yedim", "kızarmış tavuk", "tavuk pişirmek", "tavuk but", "tavuk göğsü"]
+    },
+    "en": {
+      "name": "Chicken dinner",
+      "title": "Dreaming of eating chicken",
+      "short": "Dreaming of eating chicken is read as peace at home, easy earnings and getting your strength back.",
+      "meaning": [
+        "Chicken as food is tied in dream books to everyday plenty at home. Eating cooked chicken points to income that does not take a fight, healthy days and a relaxed family atmosphere. A whole roast chicken often means guests or a small celebration.",
+        "If you are coming out of a tired or unwell stretch, chicken can mean you are close to feeling strong again. Sometimes it reflects a wish to spend more time at home with family. Cooking chicken for someone you love shows that caring for them will make you both happy."
+      ],
+      "variants": [
+        ["Roast chicken", "A golden roast chicken suggests a dinner with guests or a small celebration at home."],
+        ["Cooking chicken", "Cooking chicken means the care you give your people will be returned with affection."],
+        ["Eating fried chicken", "Fried chicken points to a quick, satisfying fix for something that has been slowing you down."],
+        ["Raw chicken", "Raw chicken hints that a task is not finished yet. A little more care will get it there."]
+      ],
+      "good": "A good sign of a calm home and good health.",
+      "match": ["eating chicken", "roast chicken", "fried chicken", "chicken dinner", "chicken soup", "cooking chicken"]
+    }
+  },
+  {
+    "id": "eating-fish",
+    "cat": "food",
+    "related": ["meat", "rice", "soup"],
+    "tr": {
+      "name": "Balık yemek",
+      "title": "Rüyada balık yemek",
+      "short": "Rüyada balık yemek emeğinin karşılığı olan kazanç, beklenmedik bir fırsat ve ferah bir dönem olarak yorumlanır.",
+      "meaning": [
+        "Balık yemek, tabirlerde en uğurlu yemek rüyalarından biri sayılır. Denizden ya da nehirden gelen bu rızık, umulmadık bir yerden çıkan kazanca yorulur. Taze ve güzel pişmiş balık, işlerinin rast gideceği, gönlünün ferahlayacağı bir döneme işaret eder.",
+        "Son günlerde bir haber, bir cevap ya da bir fırsat bekliyorsan balık yemek bunun yakında geleceğini anlatabilir. Sahil kenarında, sevdiklerinle balık yemek ise uzun zamandır ihtiyaç duyduğun bir kafa dinlemeyi gösterir. Kendine küçük bir tatil ya da güzel bir akşam yemeği ayırmak iyi gelecek."
+      ],
+      "variants": [
+        ["Rüyada balık pişirmek", "Balık pişirmek, eline geçen bir fırsatı iyi değerlendireceğin diye yorumlanır."],
+        ["Rüyada balık ekmek yemek", "İskelede balık ekmek yemek, sade ama keyifli bir mutluluğa ve rahat bir güne işaret eder."],
+        ["Rüyada kılçık batması", "Boğazına kılçık takılması, küçük bir pürüzün işini biraz yavaşlatacağını ama geçeceğini anlatır."],
+        ["Rüyada balık ızgara görmek", "Izgarada balık, dostlarla geçirilecek keyifli bir akşam ve güzel sohbetler şeklinde okunur."]
+      ],
+      "good": "Çok iyiye yorulur. Balık yemek, beklenmedik bir kazanç ve ferahlık demektir.",
+      "match": ["balık yemek", "balık yedim", "balık yiyordum", "balık pişirmek", "balık ekmek", "ızgara balık", "kızarmış balık", "hamsi", "levrek", "çupra"]
+    },
+    "en": {
+      "name": "Eating fish",
+      "title": "Dreaming of eating fish",
+      "short": "Dreaming of eating fish is read as honest gain, an unexpected opportunity and a lighter, easier stretch.",
+      "meaning": [
+        "Eating fish is one of the luckiest food dreams in traditional readings. Food that comes from the sea is linked to money or chances that turn up from somewhere you did not expect. Fresh, well-cooked fish suggests your affairs will run smoothly and your mood will lift.",
+        "If you are waiting for news, an answer or an opening, eating fish may say it is close. Eating fish by the water with people you love points to a break you have needed for a while. A short trip or a nice dinner out would do you good."
+      ],
+      "variants": [
+        ["Cooking fish", "Cooking fish means you will make good use of a chance that lands in your hands."],
+        ["Eating a fish sandwich", "A fish sandwich by the pier, a classic Istanbul snack, points to a simple and happy day."],
+        ["A fish bone in your throat", "A bone stuck in your throat suggests a small snag that slows you down for a bit, then passes."],
+        ["Grilled fish", "Grilled fish points to a lovely evening with friends and long conversations."]
+      ],
+      "good": "A very good sign of unexpected gain and relief.",
+      "match": ["eating fish", "ate fish", "cooking fish", "grilled fish", "fried fish", "fish dinner", "seafood", "sushi"]
+    }
+  },
+  {
+    "id": "soup",
+    "cat": "food",
+    "related": ["lentils", "chicken-meal", "bread"],
+    "tr": {
+      "name": "Çorba",
+      "title": "Rüyada çorba görmek",
+      "short": "Rüyada çorba görmek şifa, içini ısıtan bir ilgi ve zor bir dönemin ardından gelen rahatlık olarak yorumlanır.",
+      "meaning": [
+        "Çorba, tabirlerde iyileşmenin ve ev sıcaklığının sembolü sayılır. Sıcak bir kase çorba görmek ya da içmek, yorgunluğunun geçeceği, sağlığının toparlanacağı ve sevenlerinin ilgisini göreceğin diye yorumlanır. Kaynayan büyük bir tencere çorba ise evde artan bereket olarak okunur.",
+        "Kendini üşümüş, yalnız ya da hırpalanmış hissettiğin bir dönemdeysen çorba rüyası, birinin sana iyi bakma isteğini ya da senin kendine bakma ihtiyacını anlatır. Annenin çorbası gibi tanıdık bir tat, köklerine ve sevdiklerine dönmenin iyi geleceğini söyler."
+      ],
+      "variants": [
+        ["Rüyada çorba içmek", "Çorba içmek, şifa bulacağın, gücünü toplayacağın ve rahatlayacağın bir dönemin işaretidir."],
+        ["Rüyada çorba pişirmek", "Çorba pişirmek, birilerine iyi geleceğin ve evine misafir geleceği diye yorumlanır."],
+        ["Rüyada mercimek çorbası görmek", "Mercimek çorbası, sade ama sağlam bir huzura ve sıradan günlerin kıymetine işaret eder."],
+        ["Rüyada çorbanın dökülmesi", "Çorbanın dökülmesi, küçük bir aksiliğin canını sıkacağını ama hemen toparlanacağını anlatır."]
+      ],
+      "good": "İyiye yorulur. Çorba, şifa ve ev sıcaklığı demektir.",
+      "match": ["çorba", "çorbası", "mercimek çorbası", "tarhana", "işkembe", "ezogelin", "tavuk suyu"]
+    },
+    "en": {
+      "name": "Soup",
+      "title": "Dreaming of soup",
+      "short": "Dreaming of soup is read as healing, care that warms you up and relief after a hard stretch.",
+      "meaning": [
+        "Soup stands for recovery and the warmth of home in dream books. Seeing or drinking a hot bowl of soup suggests tiredness will lift, health will settle and people who love you will show it. A big pot simmering on the stove points to plenty in the household.",
+        "If you have been feeling cold, alone or worn out, soup may reflect a wish to be looked after, or a sign that you should look after yourself. A familiar taste, like your mother's soup, says going back to your people and your roots would do you good."
+      ],
+      "variants": [
+        ["Eating soup", "Eating soup points to recovering, gathering your strength and finally relaxing."],
+        ["Cooking soup", "Making soup suggests you will be a comfort to others or have guests over."],
+        ["Lentil soup", "Lentil soup, the everyday Turkish favourite, points to plain but solid peace and the value of ordinary days."],
+        ["Spilling soup", "Spilled soup means a small mishap will annoy you, then quickly be put right."]
+      ],
+      "good": "A good sign of healing and home comfort.",
+      "match": ["soup", "soups", "broth", "stew", "lentil soup"]
+    }
+  },
+  {
+    "id": "pasta",
+    "cat": "food",
+    "related": ["manti", "pizza", "wheat"],
+    "tr": {
+      "name": "Makarna",
+      "title": "Rüyada makarna görmek",
+      "short": "Rüyada makarna görmek pratik çözümler, rahat bir dönem ve arkadaşlarla paylaşılan keyifli anlar olarak yorumlanır.",
+      "meaning": [
+        "Makarna, hızlı hazırlanan ve herkesi doyuran bir yemek olduğu için tabirlerde pratik çözümlere yorulur. Rüyada makarna görmek, karmaşık görünen bir işin sandığından kolay çözüleceğini anlatır. Bol soslu, dolu bir tabak, keyifli ve gönlü bol bir döneme işaret eder.",
+        "Öğrencilik yıllarını, ev arkadaşlarını ya da gece yarısı pişirilen makarnaları hatırlatan bu rüya, rahat ve samimi bir ortama özlem duyduğunu da gösterebilir. Birbirine dolanmış uzun makarnalar ise kafanda düğümlenmiş bir konuyu anlatır. Sabırla tek tek ele alırsan çözülür."
+      ],
+      "variants": [
+        ["Rüyada makarna pişirmek", "Makarna pişirmek, beklenmedik bir misafir ya da hızlıca toparlayacağın bir iş olarak yorumlanır."],
+        ["Rüyada makarna yemek", "Makarna yemek, rahat ve keyifli bir dönemin tadını çıkaracağın şeklinde okunur."],
+        ["Rüyada spagetti görmek", "Spagettinin birbirine dolanması, kafanı karıştıran bir konunun yavaş yavaş çözüleceğini anlatır."],
+        ["Rüyada makarnanın lapa olması", "Lapa olmuş makarna, bir işte biraz fazla beklediğini söyler. Zamanlamana dikkat etmen yeter."]
+      ],
+      "good": "İyiye yorulur. Makarna, kolay çözümler ve keyifli paylaşımlar demektir.",
+      "match": ["makarna", "spagetti", "erişte", "fettuccine", "penne", "lazanya"]
+    },
+    "en": {
+      "name": "Pasta",
+      "title": "Dreaming of pasta",
+      "short": "Dreaming of pasta points to easy fixes, a relaxed stretch and cosy moments shared with friends.",
+      "meaning": [
+        "Pasta is quick to make and feeds everyone, so it is linked to practical solutions. Seeing pasta suggests something that looks complicated will be easier to sort out than you think. A generous plate with plenty of sauce points to a comfortable, satisfied period.",
+        "Pasta can also bring back student days, flatmates and late-night cooking, so it may show you miss easy, unfussy company. Long noodles tangled together reflect a knot in your thoughts. Taken one strand at a time, it comes apart."
+      ],
+      "variants": [
+        ["Cooking pasta", "Cooking pasta suggests a surprise guest or a task you will wrap up quickly."],
+        ["Eating pasta", "Eating pasta points to enjoying a relaxed, comfortable time."],
+        ["Tangled spaghetti", "Tangled spaghetti means a confusing issue will slowly untangle."],
+        ["Overcooked pasta", "Mushy pasta hints that you waited too long on something. Watch your timing."]
+      ],
+      "good": "A good sign of easy solutions and shared good times.",
+      "match": ["pasta", "spaghetti", "noodles", "lasagna", "macaroni", "penne"]
+    }
+  },
+  {
+    "id": "pizza",
+    "cat": "food",
+    "related": ["pasta", "burger", "cheese"],
+    "tr": {
+      "name": "Pizza",
+      "title": "Rüyada pizza görmek",
+      "short": "Rüyada pizza görmek paylaşılan keyif, arkadaşlarla neşeli bir buluşma ve birkaç fırsatın aynı anda gelmesi olarak yorumlanır.",
+      "meaning": [
+        "Pizza, dilim dilim paylaşılan bir yemek olduğu için rüyalarda paylaşmaya ve birlikteliğe yorulur. Pizza görmek, yakın arkadaşlarla neşeli bir akşam ya da ortak bir işte herkesin payını alacağı güzel bir sonuç olarak okunur. Üstü bol malzemeli pizza, aynı anda birkaç fırsatın önüne çıkacağını anlatır.",
+        "Modern bir rüya sembolü olan pizza, çoğu zaman günlük koşuşturmaya biraz ara verme isteğinden doğar. Kendine rahat bir film gecesi ayırmak ya da arkadaşlarını davet etmek iyi gelebilir. Pizzanın son dilimini kime verdiğin, kime değer verdiğini de gösterebilir."
+      ],
+      "variants": [
+        ["Rüyada pizza yemek", "Pizza yemek, keyifli ve rahat bir döneme gireceğin, kendini şımartacağın şeklinde yorumlanır."],
+        ["Rüyada pizza sipariş etmek", "Pizza sipariş etmek, beklediğin bir şeyin kapına kadar geleceği, zahmetsiz bir kolaylık olarak okunur."],
+        ["Rüyada pizza yapmak", "Kendi pizzanı yapmak, hayatını kendi zevkine göre şekillendirme isteğini anlatır."],
+        ["Rüyada pizzayı paylaşmak", "Pizzayı dilim dilim paylaşmak, bir ekipte ya da arkadaş grubunda herkesin memnun kalacağı bir sonuca işaret eder."]
+      ],
+      "good": "İyiye yorulur. Pizza, paylaşılan keyif ve sosyal bir dönem demektir.",
+      "match": ["pizza", "pizzası", "dilim pizza"]
+    },
+    "en": {
+      "name": "Pizza",
+      "title": "Dreaming of pizza",
+      "short": "Dreaming of pizza points to shared fun, a cheerful night with friends and several good chances arriving together.",
+      "meaning": [
+        "Pizza is cut into slices and passed around, so in dreams it is about sharing and being together. Seeing pizza is read as a fun evening with close friends, or a group effort where everyone gets their fair share. A pizza loaded with toppings suggests several opportunities showing up at once.",
+        "As a modern dream symbol, pizza often comes from wanting a break from routine. A lazy movie night or having friends over might be exactly what you need. Who you gave the last slice to in the dream can say a lot about who matters to you."
+      ],
+      "variants": [
+        ["Eating pizza", "Eating pizza means a relaxed stretch where you treat yourself a little."],
+        ["Ordering pizza", "Ordering pizza suggests something you are waiting for will be delivered right to your door."],
+        ["Making pizza", "Making your own pizza reflects a wish to shape life the way you like it."],
+        ["Sharing pizza", "Sharing slices points to a group or team ending up happy with the result."]
+      ],
+      "good": "A good sign of fun, friends and a sociable period.",
+      "match": ["pizza", "pizzas", "slice of pizza"]
+    }
+  },
+  {
+    "id": "burger",
+    "cat": "food",
+    "related": ["pizza", "meat", "being-hungry"],
+    "tr": {
+      "name": "Hamburger",
+      "title": "Rüyada hamburger görmek",
+      "short": "Rüyada hamburger görmek hızlı gelen bir sonuç, anlık keyifler ve biraz rahatlama ihtiyacı olarak yorumlanır.",
+      "meaning": [
+        "Hamburger, modern rüya yorumlarında hızlı tatmine ve pratik kazanca yorulur. Rüyada hamburger görmek, uzun süredir beklediğin bir işin beklediğinden çabuk sonuçlanacağını anlatabilir. Katlı ve dolu bir hamburger, aynı anda birkaç işi birden idare ettiğini gösterir.",
+        "Çok yoğun bir dönemdeysen hamburger, ayakta yediğin yemekler gibi kendine yeterince zaman ayırmadığını söylüyor olabilir. Bazen de sadece canının bir şeyler istediğini, kendini biraz şımartmaya ihtiyacın olduğunu anlatır. Hafta sonu kendine keyifli bir mola vermek iyi gelecek."
+      ],
+      "variants": [
+        ["Rüyada hamburger yemek", "Hamburger yemek, hızlı bir sonuç ya da istediğine kısa yoldan ulaşacağın şeklinde yorumlanır."],
+        ["Rüyada çok büyük hamburger görmek", "Kocaman bir hamburger, üstlendiğin işlerin biraz fazla olduğunu ama altından kalkacağını anlatır."],
+        ["Rüyada hamburgerci görmek", "Hamburgercide sıra beklemek, arkadaşlarla yapılacak plansız ve eğlenceli bir buluşmaya işaret eder."],
+        ["Rüyada patates kızartması yemek", "Yanında patates kızartması, küçük ama keyifli sürprizler olarak okunur."]
+      ],
+      "good": "Genelde iyiye yorulur. Hızlı gelen sonuçları ve biraz mola ihtiyacını anlatır.",
+      "match": ["hamburger", "burger", "cheeseburger", "patates kızartması", "fast food"]
+    },
+    "en": {
+      "name": "Burger",
+      "title": "Dreaming of burgers",
+      "short": "Dreaming of a burger points to quick results, small pleasures and a need to slow down for a moment.",
+      "meaning": [
+        "In modern dream reading a burger stands for quick satisfaction and practical gains. Seeing one can mean something you have waited on will wrap up sooner than you expected. A tall stacked burger suggests you are juggling several things at once and coping well.",
+        "If you have been very busy, a burger may point out that you are eating on the go and not giving yourself enough time. Sometimes it just means you want a treat. A slow, lazy weekend meal would probably do you a lot of good."
+      ],
+      "variants": [
+        ["Eating a burger", "Eating a burger suggests a fast result or a shortcut to something you want."],
+        ["A huge burger", "A giant burger means you have taken on a lot, but you can handle it."],
+        ["A burger place", "Queuing at a burger joint points to an unplanned, fun meet-up with friends."],
+        ["Fries", "Fries on the side are read as small, happy surprises."]
+      ],
+      "good": "Mostly a good sign of quick results, with a hint to take a break.",
+      "match": ["burger", "burgers", "hamburger", "cheeseburger", "fries", "fast food"]
+    }
+  },
+  {
+    "id": "doner",
+    "cat": "food",
+    "related": ["meat", "bread", "chicken-meal"],
+    "tr": {
+      "name": "Döner",
+      "title": "Rüyada döner görmek",
+      "short": "Rüyada döner görmek dönüp dolaşıp sana gelecek bir kazanç, hareketli bir dönem ve keyifli bir buluşma olarak yorumlanır.",
+      "meaning": [
+        "Döner, ateşin karşısında dönerek pişen bir yemek olduğu için tabirlerde dönüp dolaşıp gelen kazanca yorulur. Rüyada döner görmek, bir süredir beklediğin paranın ya da hakkın sonunda eline geçeceğini anlatabilir. Usta bir dönercinin keskin bıçakla et kestiğini görmek, işlerin hızlanacağı şeklinde okunur.",
+        "Hayatında işlerin biraz döngüde gittiğini, aynı şeylerin tekrarlandığını hissediyorsan döner bu ritmin sonunda bir sonuç vereceğini söyler. Arkadaşlarla gece çıkışında yenen bir döner ise rahat, samimi ve kahkahalı bir buluşmaya işaret eder."
+      ],
+      "variants": [
+        ["Rüyada döner yemek", "Döner yemek, kısa yoldan gelen bir kazanç ya da keyifli bir dostluk anı olarak yorumlanır."],
+        ["Rüyada dürüm yemek", "Dürüm yemek, işlerini toparlayıp tek pakette halledeceğin bir dönemi anlatır."],
+        ["Rüyada döner kesmek", "Döner kesmek, bir işi ustalıkla parçalara ayırıp kolayca bitireceğin şeklinde okunur."],
+        ["Rüyada iskender yemek", "İskender yemek, kendini ödüllendireceğin ve hak ettiğin bir keyfi süreceğin diye yorumlanır."]
+      ],
+      "good": "İyiye yorulur. Döner, gelen kazancı ve keyifli buluşmaları anlatır.",
+      "match": ["döner", "dürüm", "iskender", "et döner", "dönerci"]
+    },
+    "en": {
+      "name": "Doner",
+      "title": "Dreaming of doner kebab",
+      "short": "Dreaming of doner kebab is read as money that comes back around to you, a busy stretch and a fun get-together.",
+      "meaning": [
+        "Doner is meat stacked on a vertical spit that slowly turns in front of the fire, then is sliced thin. Because it turns, dream readers link it to gains that come back around, like money or credit you have been waiting for finally reaching you. A skilled cook slicing quickly suggests things will speed up.",
+        "If life feels like it is going in circles, doner says the circling is cooking something and a result is coming. A doner wrap after a night out with friends points to easy, laughter-filled company and the kind of evening you remember."
+      ],
+      "variants": [
+        ["Eating doner", "Eating doner suggests a quick gain or a happy moment with friends."],
+        ["Eating a durum wrap", "A dürüm, doner rolled in thin flatbread, points to wrapping up loose ends in one go."],
+        ["Slicing doner", "Slicing doner means you will skilfully break a job into parts and finish it easily."],
+        ["Eating iskender", "İskender, doner over bread with yogurt and butter, means treating yourself to something you have earned."]
+      ],
+      "good": "A good sign of returning gains and good company.",
+      "match": ["doner", "döner", "kebab", "durum", "gyro", "shawarma"]
+    }
+  },
+  {
+    "id": "baklava",
+    "cat": "food",
+    "related": ["sweets", "honey", "walnut", "helva"],
+    "tr": {
+      "name": "Baklava",
+      "title": "Rüyada baklava görmek",
+      "short": "Rüyada baklava görmek bayram sevinci, tatlı bir haber ve katmerli gelecek bereket olarak yorumlanır.",
+      "meaning": [
+        "Baklava, bayramların, kutlamaların ve müjdelerin tatlısıdır. Tabirlerde baklava görmek, sevindirici bir haberin, bir başarının ya da ailece kutlanacak bir olayın işareti sayılır. Kat kat açılmış yufkası yüzünden, üst üste gelecek güzelliklere ve katlanarak artan berekete de yorulur.",
+        "Bir sonuç, bir onay ya da bir müjde bekliyorsan baklava bunun tatlıya bağlanacağını anlatabilir. Büyüklerin elini öptüğün bayram sabahlarını hatırlatan bu rüya, aileyle bir araya gelme isteğini de gösterir. Birine baklava götürmek ise kırgınlıkları tatlıya bağlama vaktinin geldiğini söyler."
+      ],
+      "variants": [
+        ["Rüyada baklava yemek", "Baklava yemek, çok sevineceğin bir haber ya da kutlamaya değer bir başarı olarak yorumlanır."],
+        ["Rüyada baklava yapmak", "Baklava açmak, sabır isteyen bir işi incelikle tamamlayacağın ve takdir göreceğin şeklinde okunur."],
+        ["Rüyada tepsi dolusu baklava görmek", "Bir tepsi baklava, evinde kalabalık ve neşeli bir kutlama olacağına işaret eder."],
+        ["Rüyada birine baklava ikram etmek", "Baklava ikram etmek, bir dargınlığı tatlıya bağlayacağın, arayı düzelteceğin diye yorumlanır."]
+      ],
+      "good": "Çok iyiye yorulur. Baklava, müjde ve kutlama demektir.",
+      "match": ["baklava", "baklavası", "fıstıklı baklava", "cevizli baklava", "şöbiyet", "kadayıf"]
+    },
+    "en": {
+      "name": "Baklava",
+      "title": "Dreaming of baklava",
+      "short": "Dreaming of baklava is read as holiday joy, sweet news and blessings stacking up layer on layer.",
+      "meaning": [
+        "Baklava, thin layers of pastry with nuts and syrup, is the sweet of Turkish holidays, celebrations and good news. Dream books read it as a happy announcement, a success or a family event worth celebrating. Its many layers also stand for good things piling up one after another.",
+        "If you are waiting for a result or an answer, baklava suggests it will end on a sweet note. It can bring back holiday mornings visiting older relatives, so it may show a wish to gather the family. Taking baklava to someone points to patching up a hurt with a kind gesture."
+      ],
+      "variants": [
+        ["Eating baklava", "Eating baklava points to news that will delight you or a success worth celebrating."],
+        ["Making baklava", "Making baklava means finishing a delicate, patient task and being appreciated for it."],
+        ["A tray of baklava", "A full tray suggests a big, cheerful celebration at home."],
+        ["Offering baklava to someone", "Offering baklava means you will sweeten a strained relationship and set it right."]
+      ],
+      "good": "A very good sign of good news and celebration.",
+      "match": ["baklava", "pistachio baklava", "kadayif"]
+    }
+  }
+]

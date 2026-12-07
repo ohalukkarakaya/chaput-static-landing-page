@@ -1,0 +1,786 @@
+[
+  {
+    "id": "mountain",
+    "cat": "nature",
+    "related": ["hill", "cliff", "avalanche", "valley", "horizon"],
+    "tr": {
+      "name": "Dağ",
+      "title": "Rüyada dağ görmek",
+      "short": "Rüyada dağ görmek büyük bir hedefin, güçlü bir duruşun ve emekle ulaşılacak bir başarının işareti olarak yorumlanır.",
+      "meaning": [
+        "Dağ, eski tabirlerde yüksek hedeflere, itibara ve sağlam bir desteğe yorulur. Uzaktan görünen heybetli bir dağ, önünde duran büyük ama ulaşılabilir bir amacı anlatır. Dağın zirvesinde durmak, uzun süredir uğraştığın bir işte başarıya ulaşmanın en net işareti sayılır. Yeşil, ağaçlı bir dağ ise bolluk ve huzur getiren bir döneme işaret eder.",
+        "Önünde seni biraz korkutan bir hedef varsa, bir sınav, bir taşınma ya da yeni bir iş, dağ onun boyunu gösterir. Dağı izlerken huzurlu hissettiysen o hedefe hazırsın demektir. Zirveyi düşünmek yerine bugün atacağın adıma odaklanmak yolu kısaltır. Yanında yürüyecek birini bulmak da işini kolaylaştırır."
+      ],
+      "variants": [
+        ["Rüyada dağa tırmanmak", "Dağa tırmanmak, emek isteyen bir işte yavaş ama emin adımlarla ilerlediğine yorulur."],
+        ["Rüyada dağın zirvesine çıkmak", "Zirveye ulaşmak, bir hedefe varmaya, takdir görmeye ve içinin rahatlamasına işaret sayılır."],
+        ["Rüyada karlı dağ görmek", "Karla kaplı dağ, temiz bir niyetle başlayan bir işin zamanla bereket getireceği şeklinde yorumlanır."],
+        ["Rüyada dağdan inmek", "Dağdan inmek, bir işi bitirip dinlenmeye geçmeye ya da evine, sevdiklerine dönmeye yorulur."],
+        ["Rüyada dağın yıkılması", "Dağın çökmesi, büyük sandığın bir engelin ortadan kalkacağına işaret eder."]
+      ],
+      "good": "Çoğunlukla iyiye yorulur. Dağ güç, kararlılık ve başarı anlatır.",
+      "match": ["dağ", "dağa", "dağda", "dağın", "zirve", "dağlar"]
+    },
+    "en": {
+      "name": "Mountain",
+      "title": "Dreaming of mountains",
+      "short": "Dreaming of a mountain is read as a big goal, a strong sense of yourself and success that comes through steady effort.",
+      "meaning": [
+        "Dream lore ties mountains to high goals, standing and solid support. A towering peak seen from afar suggests a large but reachable aim in front of you. Standing on the summit is one of the clearest signs of success after long effort. A green, wooded mountain points to a calm and plentiful stretch.",
+        "If there is a goal ahead that scares you a little, an exam, a move or a new job, the mountain shows its size. Feeling peaceful as you looked at it means you are ready. Thinking about today's step rather than the summit makes the path shorter, and so does finding someone to walk it with."
+      ],
+      "variants": [
+        ["Climbing a mountain", "Climbing is read as slow, sure progress on something that takes effort."],
+        ["Reaching the summit", "Making it to the top points to reaching a goal, being recognised and finally breathing out."],
+        ["A snowy mountain", "A snow-capped peak suggests something started with good intentions that pays off over time."],
+        ["Coming down a mountain", "Descending is linked to finishing a task and going back to rest, home and your people."],
+        ["A mountain collapsing", "A mountain crumbling suggests an obstacle you thought was huge will disappear."]
+      ],
+      "good": "Mostly a good sign. Mountains speak of strength, determination and success.",
+      "match": ["mountain", "mountains", "summit", "peak", "mountaintop"]
+    }
+  },
+  {
+    "id": "hill",
+    "cat": "nature",
+    "related": ["mountain", "field", "path", "valley"],
+    "tr": {
+      "name": "Tepe",
+      "title": "Rüyada tepe görmek",
+      "short": "Rüyada tepe görmek ulaşılabilir bir hedefin, küçük ama tatlı bir başarının ve geniş bir bakış açısının işareti olarak yorumlanır.",
+      "meaning": [
+        "Tepe, dağa göre daha yumuşak ve yakın bir yükselti olduğu için eski tabirlerde kolay ulaşılacak hedeflere yorulur. Yeşil bir tepe, huzurlu ve bereketli bir döneme işaret sayılır. Tepenin üstünden aşağıya bakmak, işlerini yukarıdan görüp daha iyi plan yapacağın şeklinde yorumlanır.",
+        "Bazen büyük değişikliklere değil, küçük bir ilerlemeye ihtiyaç duyarız. Tepe rüyası, şu an yapabileceğin küçük bir adımın sana iyi bir manzara açacağını anlatır. Bir tepeye çıkıp etrafa bakar gibi, hayatına biraz uzaktan bakmak, neyin önemli olduğunu görmeni kolaylaştırır."
+      ],
+      "variants": [
+        ["Rüyada tepeye çıkmak", "Tepeye rahatça çıkmak, önündeki işin sandığından kolay olacağına yorulur."],
+        ["Rüyada tepeden aşağı yuvarlanmak", "Gülerek yuvarlanmak, kontrolü bir anlığına bırakmanın sana iyi geleceğini anlatır."],
+        ["Rüyada yeşil tepe görmek", "Yemyeşil bir tepe, sağlığın ve neşenin yerinde olduğu bir döneme işaret sayılır."],
+        ["Rüyada tepeden şehre bakmak", "Yukarıdan şehri izlemek, olaylara geniş açıdan bakıp doğru karar vereceğine yorulur."]
+      ],
+      "good": "İyiye yorulur. Ulaşılabilir hedefleri ve ferahlığı anlatır.",
+      "match": ["tepe", "tepeye", "tepede", "yamaç", "bayır"]
+    },
+    "en": {
+      "name": "Hill",
+      "title": "Dreaming of a hill",
+      "short": "A hill in a dream is read as a reachable goal, a small but sweet success and a wider view of your life.",
+      "meaning": [
+        "A hill is gentler and closer than a mountain, so dream books link it to goals you can reach without too much strain. A green hill points to a calm, fruitful time. Looking down from the top is read as seeing your affairs from above and planning better.",
+        "Sometimes what you need is not a big change but a little progress. A hill dream suggests one small step now could open up a lovely view. Like climbing a hill to look around, stepping back from your life for a moment makes it easier to see what matters."
+      ],
+      "variants": [
+        ["Climbing a hill", "Walking up easily suggests the task ahead is lighter than you think."],
+        ["Rolling down a hill", "Tumbling down laughing hints that letting go of control for a moment would do you good."],
+        ["A green hill", "A lush hill points to good health and cheerful days."],
+        ["Looking at a city from a hill", "Watching the town below is linked to seeing the big picture and choosing well."]
+      ],
+      "good": "A good sign. It speaks of reachable goals and an open view.",
+      "match": ["hill", "hills", "hilltop", "hillside", "slope"]
+    }
+  },
+  {
+    "id": "cave",
+    "cat": "nature",
+    "related": ["darkness", "mountain", "light", "well"],
+    "tr": {
+      "name": "Mağara",
+      "title": "Rüyada mağara görmek",
+      "short": "Rüyada mağara görmek içe dönmenin, korunaklı bir sığınağın ve keşfedilmeyi bekleyen bir yanının işareti olarak yorumlanır.",
+      "meaning": [
+        "Mağara eski tabirlerde sığınak ve saklı hazine olarak iki şekilde okunur. Serin ve güvenli bir mağara, dış dünyanın gürültüsünden korunacağın sakin bir döneme yorulur. Mağaranın içinde ışık, su ya da parlayan taşlar görmek, kendinde henüz fark etmediğin bir yeteneği ya da gizli bir fırsatı bulacağın şeklinde yorumlanır.",
+        "Biraz kendine çekilmek, kimseyle konuşmadan dinlenmek istiyorsan mağara bu ihtiyacı anlatır. Bunda yanlış bir şey yok; insan bazen içeri dönüp güç toplar. Mağaradan çıkışı bulduysan, bu mola bitince daha net ve dinç bir hâlde dışarı çıkacağını gösterir."
+      ],
+      "variants": [
+        ["Rüyada mağaraya girmek", "Mağaraya girmek, kendini daha iyi tanıyacağın bir döneme ve yeni bir keşfe yorulur."],
+        ["Rüyada mağarada kaybolmak", "Mağarada yolunu kaybetmek, bir konuda fazla düşündüğünü anlatır. Işığa doğru yürüdüysen çözüm yakın."],
+        ["Rüyada mağaradan çıkmak", "Mağaradan aydınlığa çıkmak, sıkıntılı bir dönemin bitmesine işaret sayılır."],
+        ["Rüyada mağarada hazine bulmak", "Mağarada değerli bir şey bulmak, beklenmedik bir kazanca ya da kendinde keşfedeceğin bir güce yorulur."]
+      ],
+      "good": "Genelde iyiye yorulur. Korunma ve keşif anlatır.",
+      "match": ["mağara", "mağaraya", "mağarada", "oyuk"]
+    },
+    "en": {
+      "name": "Cave",
+      "title": "Dreaming of a cave",
+      "short": "A cave in a dream is read as turning inward, a safe hideaway and a part of you still waiting to be discovered.",
+      "meaning": [
+        "Older dream books read a cave two ways: as shelter and as hidden treasure. A cool, safe cave is tied to a quiet stretch away from the noise of the world. Finding light, water or glittering stones inside is read as discovering a talent you had not noticed or a chance hidden in plain sight.",
+        "If you want to withdraw a little and rest without talking to anyone, the cave mirrors that need. There is nothing wrong with it; people turn inward to gather strength. Finding the way out means you will come back from this pause clearer and more rested."
+      ],
+      "variants": [
+        ["Going into a cave", "Stepping inside is linked to getting to know yourself better and a new discovery."],
+        ["Getting lost in a cave", "Losing your way suggests overthinking something. Walking toward light means the answer is close."],
+        ["Coming out of a cave", "Walking out into daylight is read as a heavy period ending."],
+        ["Finding treasure in a cave", "Finding something precious points to unexpected gain or a strength you will find in yourself."]
+      ],
+      "good": "Usually positive. It speaks of shelter and discovery.",
+      "match": ["cave", "caves", "cavern", "grotto"]
+    }
+  },
+  {
+    "id": "desert",
+    "cat": "nature",
+    "related": ["sand", "sandstorm", "drought", "hot-day"],
+    "tr": {
+      "name": "Çöl",
+      "title": "Rüyada çöl görmek",
+      "short": "Rüyada çöl görmek sadeleşme isteğinin, sabır gerektiren bir dönemin ve sonunda bulunacak bir vahanın işareti olarak yorumlanır.",
+      "meaning": [
+        "Çöl, eski tabirlerde geniş ve sessiz bir sınav alanı olarak görülür. Ucu bucağı olmayan kumlar, sabır isteyen bir işe ya da biraz yalnız geçecek bir döneme yorulur. Çölde bir vaha, su ya da gölge bulmak ise beklenen yardımın ve rahatlamanın geleceğine dair en güzel işaret sayılır.",
+        "Hayatında her şey biraz kuru ve tekdüze geliyorsa çöl bu hissi anlatır. Belki daha fazla neşe, daha fazla insan ya da yeni bir heves arıyorsun. Çölde yürümeye devam ettiysen bu dönemi atlatacak dayanıklılığın var. Kendine küçük keyif molaları, yani kendi vahalarını yaratmak iyi gelir."
+      ],
+      "variants": [
+        ["Rüyada çölde vaha bulmak", "Vahaya ulaşmak, uzun bir bekleyişin sonunda gelecek ferahlığa yorulur."],
+        ["Rüyada çölde kaybolmak", "Çölde yolunu kaybetmek, yön arayışını anlatır. Güvendiğin birinden fikir almak iyi gelir."],
+        ["Rüyada çölde deveyle gitmek", "Deveyle ilerlemek, sabırla ve dayanıklılıkla hedefe varacağına işaret sayılır."],
+        ["Rüyada çölde yağmur yağması", "Çöle yağmur yağması, kurak bir dönemin bitip bereketin başlamasına yorulur."]
+      ],
+      "good": "Karışık ama umutlu. Vaha ya da su gördüysen iyiye yorulur.",
+      "match": ["çöl", "çölde", "çöle", "vaha", "kum tepesi"]
+    },
+    "en": {
+      "name": "Desert",
+      "title": "Dreaming of a desert",
+      "short": "A desert in a dream points to a wish to simplify, a stretch that asks for patience and an oasis waiting at the end.",
+      "meaning": [
+        "Dream lore sees the desert as a wide, quiet testing ground. Endless sand is tied to a task that needs patience or a time spent somewhat on your own. Finding an oasis, water or shade is the best part of the dream: help and relief arriving.",
+        "If life feels a bit dry and samey lately, the desert captures that. Maybe you want more joy, more company or a new spark. If you kept walking in the dream, you have the stamina to get through this. Building small oases for yourself, little moments of pleasure, helps a lot."
+      ],
+      "variants": [
+        ["Finding an oasis", "Reaching an oasis is read as relief after a long wait."],
+        ["Getting lost in the desert", "Losing your way points to looking for direction. Advice from someone you trust helps."],
+        ["Riding a camel across the desert", "Travelling by camel suggests reaching your goal through patience and stamina."],
+        ["Rain in the desert", "Rain on the sand is linked to a dry spell ending and plenty beginning."]
+      ],
+      "good": "Mixed but hopeful. Water or an oasis turns it positive.",
+      "match": ["desert", "deserts", "oasis", "sand dunes", "dunes"]
+    }
+  },
+  {
+    "id": "forest",
+    "cat": "nature",
+    "related": ["jungle", "wildfire", "path", "field"],
+    "tr": {
+      "name": "Orman",
+      "title": "Rüyada orman görmek",
+      "short": "Rüyada orman görmek bereketin, korunaklı bir çevrenin ve keşfedilmeyi bekleyen yeni olasılıkların işareti olarak yorumlanır.",
+      "meaning": [
+        "Yemyeşil bir orman, eski tabirlerde bolluk ve kalabalık bir aileye, güçlü bir dost çevresine yorulur. Ağaçların arasından süzülen güneş ışığı, karışık görünen bir dönemin içinde bile önünün aydınlık olduğunu anlatır. Ormanda kuş sesleri duymak, yakında güzel haberler alacağın şeklinde yorumlanır.",
+        "Orman rüyası bazen hayatında çok fazla seçenek olduğu, hangi yöne gideceğini bilemediğin dönemlerde gelir. Patikayı bulduysan içgüdülerin seni doğru yere götürüyor demektir. Ormanda kendini huzurlu hissettiysen, doğada biraz vakit geçirmek gerçekten de sana iyi gelebilir."
+      ],
+      "variants": [
+        ["Rüyada ormanda kaybolmak", "Ormanda kaybolmak, kararsız kaldığın bir konuyu anlatır. Sakin kalıp yolu aradıysan çıkışı bulursun."],
+        ["Rüyada karanlık orman görmek", "Sık ve karanlık bir orman, henüz netleşmemiş bir konuya işaret eder. Işığa doğru yürümek çözüme yorulur."],
+        ["Rüyada ormanda yürümek", "Ormanda keyifle yürümek, kendini dinlendireceğin ve kafanı toplayacağın bir döneme işaret sayılır."],
+        ["Rüyada karlı orman görmek", "Karla örtülü bir orman, sakin ve masalsı günlere, temiz bir başlangıca yorulur."]
+      ],
+      "good": "Çoğunlukla iyiye yorulur. Yeşil bir orman bereket ve güven anlatır.",
+      "match": ["orman", "ormanda", "ormana", "koru", "ağaçlık"]
+    },
+    "en": {
+      "name": "Forest",
+      "title": "Dreaming of a forest",
+      "short": "A forest in a dream is read as abundance, a protective circle of people and new possibilities waiting to be explored.",
+      "meaning": [
+        "A lush green forest is tied in dream lore to plenty, a big family and a strong group of friends. Sunlight slipping between the trees says that even in a confusing time, the way ahead is bright. Hearing birdsong in the woods is read as good news coming soon.",
+        "Forest dreams sometimes come when you have lots of options and cannot tell which way to go. Finding a path means your instincts are guiding you well. If you felt peaceful among the trees, spending some real time outdoors might genuinely do you good."
+      ],
+      "variants": [
+        ["Getting lost in a forest", "Being lost in the woods points to indecision. Staying calm and looking for the way means you will find it."],
+        ["A dark forest", "A thick, dark forest suggests something not yet clear. Walking toward light is read as the answer."],
+        ["Walking in a forest", "A pleasant walk among trees is linked to rest and clearing your head."],
+        ["A snowy forest", "Woods covered in snow point to quiet, fairytale-like days and a clean start."]
+      ],
+      "good": "Mostly a good sign. A green forest means plenty and safety.",
+      "match": ["forest", "forests", "woods", "woodland"]
+    }
+  },
+  {
+    "id": "jungle",
+    "cat": "nature",
+    "related": ["forest", "rain", "path", "island"],
+    "tr": {
+      "name": "Balta girmemiş orman",
+      "title": "Rüyada balta girmemiş orman görmek",
+      "short": "Rüyada balta girmemiş orman ya da tropik orman görmek canlı bir enerjinin, macera isteğinin ve kalabalık bir dönemin işareti olarak yorumlanır.",
+      "meaning": [
+        "Sık, nemli ve rengârenk bir orman eski tabirlerde coşkun bir bolluğa yorulur. Her yerin yeşil ve canlı olması, hayatına yeni insanların, fikirlerin ve fırsatların gireceğine işaret sayılır. Bu ormanda rahatça ilerlemek, karmaşık görünen bir ortamda bile yolunu bulacağın şeklinde yorumlanır.",
+        "Rutinden sıkıldıysan, yeni bir şey denemek, bir yere gitmek, bir hobiye başlamak istiyorsan bu rüya o macera isteğini anlatır. Biraz da kalabalık bir dönemin içinde olabilirsin; herkes bir şey istiyor gibi. Kendi temponu korumak bu canlılığın tadını çıkarmanı sağlar."
+      ],
+      "variants": [
+        ["Rüyada tropik ormanda yürümek", "Yemyeşil bir ormanda yürümek, heyecanlı ve verimli bir döneme yorulur."],
+        ["Rüyada ormanda yol açmak", "Önündeki dalları açarak ilerlemek, kendi yolunu kendin çizeceğine işaret sayılır."],
+        ["Rüyada ormanda şelale bulmak", "Sık ormanın içinde bir şelale bulmak, beklenmedik bir sevince ve ferahlığa yorulur."],
+        ["Rüyada ormanda kaybolmak", "Tropik ormanda kaybolmak, çok fazla seçenek arasında kaldığını anlatır. Birini seçmek rahatlatır."]
+      ],
+      "good": "Genelde iyiye yorulur. Canlılık, bolluk ve macera anlatır.",
+      "match": ["balta girmemiş orman", "tropik orman", "yağmur ormanı", "cangıl", "orman çok sıktı"]
+    },
+    "en": {
+      "name": "Jungle",
+      "title": "Dreaming of a jungle",
+      "short": "A jungle in a dream points to lively energy, a craving for adventure and a busy, crowded stretch of life.",
+      "meaning": [
+        "Dense, humid, colourful jungle is tied in dream books to overflowing plenty. Everything being green and alive suggests new people, ideas and chances coming into your life. Moving through it with ease is read as finding your way even when things look tangled.",
+        "If routine bores you and you want to try something new, go somewhere or pick up a hobby, the jungle mirrors that taste for adventure. You may also be in a crowded phase where everyone wants something from you. Keeping your own pace lets you enjoy all that life around you."
+      ],
+      "variants": [
+        ["Walking through a rainforest", "Walking in deep green jungle is linked to an exciting, productive time."],
+        ["Cutting a path through the jungle", "Clearing branches as you go suggests you will make your own way."],
+        ["Finding a waterfall in the jungle", "A waterfall hidden in the trees points to unexpected joy and relief."],
+        ["Getting lost in the jungle", "Being lost there shows you are juggling too many options. Choosing one brings relief."]
+      ],
+      "good": "Usually positive. It speaks of vitality, plenty and adventure.",
+      "match": ["jungle", "jungles", "rainforest", "tropical forest"]
+    }
+  },
+  {
+    "id": "field",
+    "cat": "nature",
+    "related": ["hill", "soil", "spring-season", "forest"],
+    "tr": {
+      "name": "Çayır",
+      "title": "Rüyada yeşil çayır görmek",
+      "short": "Rüyada yeşil çayır görmek huzurun, ferah bir dönemin ve emeğinin karşılığını alacağın bereketli günlerin işareti olarak yorumlanır.",
+      "meaning": [
+        "Uçsuz bucaksız yeşil bir çayır ya da tarla, eski tabirlerde bolluk ve sağlığa yorulur. Rüzgârda dalgalanan otlar, gönlünün ferahlayacağı ve işlerinin rahatça ilerleyeceği bir döneme işaret sayılır. Ekili bir tarla görmek ise emek verdiğin bir şeyin zamanla ürün vereceği şeklinde yorumlanır.",
+        "Geniş, açık bir alan görmek, hayatında daha fazla nefes alma ve özgürce hareket etme isteğini anlatabilir. Çayırda koştuysan ya da uzandıysan, içindeki neşe yerinde demektir. Biraz açık havaya çıkmak, yeşile bakmak bile bu rüyanın verdiği hissi gerçek hayatta tamamlar."
+      ],
+      "variants": [
+        ["Rüyada çayırda koşmak", "Çayırda özgürce koşmak, üstündeki bir yükün kalkacağına ve neşeli günlere yorulur."],
+        ["Rüyada ekili tarla görmek", "Ekili bir tarla, emeğinin boşa gitmeyeceğine ve bereketli bir hasada işaret sayılır."],
+        ["Rüyada kurumuş tarla görmek", "Sararmış bir tarla, biraz dinlenip kendini yeniden beslemen gerektiğini anlatır."],
+        ["Rüyada çayırda uzanmak", "Otların üstüne uzanmak, gönül rahatlığına ve huzurlu bir döneme yorulur."]
+      ],
+      "good": "Çok iyiye yorulur. Yeşil bir çayır huzur ve bereket anlatır.",
+      "match": ["çayır", "tarla", "çimen", "yeşillik", "otlak", "kır"]
+    },
+    "en": {
+      "name": "Meadow",
+      "title": "Dreaming of a green meadow",
+      "short": "A green meadow or field in a dream is read as peace, an open and easy stretch and fruitful days when your effort pays off.",
+      "meaning": [
+        "A wide green meadow or field is linked in older dream books to plenty and good health. Grass swaying in the wind points to a lighter heart and work moving along smoothly. A planted field is read as something you have put effort into bearing fruit over time.",
+        "Seeing a wide, open space can reflect a wish for more room to breathe and move freely. If you ran or lay down in the grass, your sense of joy is in good shape. Getting outside for a while, even just looking at something green, completes the feeling the dream gave you."
+      ],
+      "variants": [
+        ["Running through a meadow", "Running freely suggests a weight lifting and cheerful days."],
+        ["A planted field", "Rows of crops point to effort that will not be wasted and a good harvest."],
+        ["A dried-out field", "A yellowed field hints that you need to rest and refuel."],
+        ["Lying in the grass", "Stretching out on the grass is linked to an easy mind and a peaceful time."]
+      ],
+      "good": "A very good sign. A green meadow means peace and plenty.",
+      "match": ["meadow", "meadows", "field", "fields", "grassland", "grass"]
+    }
+  },
+  {
+    "id": "rocks",
+    "cat": "nature",
+    "related": ["mountain", "cliff", "sand", "soil"],
+    "tr": {
+      "name": "Taş",
+      "title": "Rüyada taş görmek",
+      "short": "Rüyada taş ya da kaya görmek sağlamlığın, kalıcı bir dayanağın ve yoldaki küçük engellerin işareti olarak yorumlanır.",
+      "meaning": [
+        "Taş ve kaya eski tabirlerde sağlamlık ve dayanıklılıkla bir tutulur. Büyük bir kayanın üstünde durmak, güvenebileceğin bir desteğe ya da sarsılmayacak bir karara yorulur. Yoldaki taşlar küçük engelleri anlatır; onları kenara çekmek ya da üstünden geçmek, bu engelleri kolayca aşacağın şeklinde yorumlanır.",
+        "Hayatında sağlam bir zemin arıyorsan, bir kişi, bir iş ya da bir alışkanlık, taş rüyası bu isteği anlatabilir. Kendini taş gibi sağlam hissettiysen, zor bir dönemde dimdik durabildiğini gösterir. Taşı ağır taşıdıysan da biraz yükünü hafifletmenin zamanı gelmiş olabilir."
+      ],
+      "variants": [
+        ["Rüyada büyük kaya görmek", "Dev bir kaya, ya güçlü bir dayanağa ya da aşılacak büyük bir engele yorulur. Kayanın üstündeysen ilki geçerlidir."],
+        ["Rüyada taş toplamak", "Taş toplamak, küçük küçük birikim yapacağına ve sabırla ilerleyeceğine işaret sayılır."],
+        ["Rüyada renkli taş görmek", "Parlak, renkli taşlar, beklenmedik bir yerden gelecek küçük bir kazanca yorulur."],
+        ["Rüyada taş taşımak", "Ağır taş taşımak, üstüne fazla sorumluluk aldığını anlatır. Paylaşmak hafifletir."],
+        ["Rüyada taşların düşmesi", "Yukarıdan taş düşmesi, dikkat isteyen bir duruma işaret eder. Zarar görmediysen kolayca atlatırsın."]
+      ],
+      "good": "Genelde iyiye yorulur. Taş sağlamlık ve dayanıklılık anlatır.",
+      "match": ["taş", "taşlar", "kaya", "kayalar", "çakıl", "kayalık"]
+    },
+    "en": {
+      "name": "Rocks",
+      "title": "Dreaming of rocks and stones",
+      "short": "Rocks and stones in a dream are read as stability, something solid to lean on and small obstacles along the way.",
+      "meaning": [
+        "Dream lore links rocks and stones to firmness and endurance. Standing on a big boulder is tied to support you can count on or a decision that will not waver. Stones on the road stand for small obstacles, and moving them aside or stepping over them is read as getting past those obstacles with ease.",
+        "If you are looking for solid ground in your life, a person, a job or a routine, a rock dream may reflect that wish. Feeling rock-steady in the dream shows you can stand firm in a hard time. If the stone felt heavy to carry, it may be time to lighten your load."
+      ],
+      "variants": [
+        ["A huge boulder", "A giant rock means either strong support or a big obstacle. If you were standing on it, it is the first."],
+        ["Collecting stones", "Picking up stones points to building savings bit by bit and steady progress."],
+        ["Colourful stones", "Bright, coloured stones are linked to a small gain from an unexpected place."],
+        ["Carrying heavy stones", "Hauling rocks suggests you have taken on too much. Sharing it lightens the load."],
+        ["Rocks falling", "Falling stones point to something that needs care. If you were unhurt, you will get through it easily."]
+      ],
+      "good": "Usually positive. Stone stands for stability and endurance.",
+      "match": ["rock", "rocks", "stone", "stones", "boulder", "pebbles"]
+    }
+  },
+  {
+    "id": "sand",
+    "cat": "nature",
+    "related": ["beach", "desert", "sandstorm", "quicksand"],
+    "tr": {
+      "name": "Kum",
+      "title": "Rüyada kum görmek",
+      "short": "Rüyada kum görmek akan zamanın, birikimin ve bazen sabır isteyen, kolayca dağılabilecek planların işareti olarak yorumlanır.",
+      "meaning": [
+        "Kum, eski tabirlerde sayısız tanesiyle bolluğa ve birikime yorulur. Ilık ve temiz bir kumsal, rahatlık ve keyifli günler anlatır. Avuçtan kayan kum ise zamanın nasıl geçtiğine dair bir işaret sayılır. Kumdan bir şey yapmak, yaratıcılığına ama dikkatli kurulması gereken bir plana yorulur.",
+        "Bir şey parmaklarının arasından kayıp gidiyor gibi hissediyorsan, zaman, bir fırsat ya da bir ilişki, kum rüyası bunu anlatır. Bu his seni harekete geçirebilir: önemli olana biraz daha vakit ayırmak gibi. Kumda keyifle oynadıysan ise küçük şeylerden mutlu olabildiğini gösterir."
+      ],
+      "variants": [
+        ["Rüyada kumdan kale yapmak", "Kumdan kale yapmak, hayallerini kurduğun bir projeye yorulur. Sağlam temel atarsan ayakta kalır."],
+        ["Rüyada avuçtan kum kayması", "Kumun avucundan kayması, zamanı daha bilinçli kullanmak istediğini anlatır."],
+        ["Rüyada kuma gömülmek", "Kumun içine gömülmek, yorgunluktan biraz dinlenme ihtiyacına işaret sayılır."],
+        ["Rüyada sıcak kumda yürümek", "Sıcak kumda yürümek, keyifli bir tatile ya da rahat günlere yorulur."]
+      ],
+      "good": "Karışık ama yumuşak. Temiz, sıcak kum iyiye yorulur.",
+      "match": ["kum", "kumda", "kumu", "kumdan kale"]
+    },
+    "en": {
+      "name": "Sand",
+      "title": "Dreaming of sand",
+      "short": "Sand in a dream points to time slipping by, slow accumulation and plans that need patience to hold their shape.",
+      "meaning": [
+        "With its countless grains, sand is tied in dream lore to plenty and to savings that build up. Warm, clean sand speaks of comfort and pleasant days. Sand running through your fingers is read as a sign of how time passes. Building something out of sand points to creativity and to a plan that needs a careful base.",
+        "If something feels like it is slipping through your fingers, time, a chance or a relationship, a sand dream describes that. The feeling can be useful, nudging you to give a little more time to what matters. If you played happily in the sand, you know how to enjoy small things."
+      ],
+      "variants": [
+        ["Building a sandcastle", "A sandcastle stands for a project you dream about, which holds up with a solid base."],
+        ["Sand slipping through your hands", "Sand running out of your palm suggests wanting to use your time more mindfully."],
+        ["Being buried in sand", "Lying buried in sand points to needing a break from tiredness."],
+        ["Walking on hot sand", "Warm sand underfoot is linked to a fun holiday or easy days."]
+      ],
+      "good": "Mixed but gentle. Clean, warm sand leans positive.",
+      "match": ["sand", "sandy", "sandcastle", "grains of sand"]
+    }
+  },
+  {
+    "id": "mud",
+    "cat": "nature",
+    "related": ["muddy-water", "soil", "rain", "quicksand"],
+    "tr": {
+      "name": "Çamur",
+      "title": "Rüyada çamur görmek",
+      "short": "Rüyada çamur görmek ağır ilerleyen bir işin, temizlenmesi gereken bir meselenin ve ardından gelecek rahatlamanın işareti olarak yorumlanır.",
+      "meaning": [
+        "Çamur eski tabirlerde ağır ilerleyen işlere ve biraz uğraştıran durumlara yorulur. Çamura bata çıka yürümek, bir hedefe varmak için emek harcadığını anlatır. Ama çamurdan çıkıp temizlenmek, sıkıntının bittiğine ve rahatlamanın başladığına işaret sayılır. Bazı tabirlerde toprakla karışık çamur, bereketli bir yağmurun ardından gelen bolluğa da yorulur.",
+        "Bir konuda ilerleyememek, ayağının saplanması gibi hissediyorsan çamur bu durumu resmeder. Belki çok fazla şeyi aynı anda düzeltmeye çalışıyorsun. Tek bir şeye odaklanmak çoğu zaman en hızlı çıkış yoludur. Rüyada çamurla oynadıysan da bu, ciddiyeti biraz bırakıp eğlenme ihtiyacını anlatır."
+      ],
+      "variants": [
+        ["Rüyada çamura batmak", "Çamura batıp çıkabilmek, zorlu bir işi sabırla bitireceğine yorulur."],
+        ["Rüyada üstünün çamur olması", "Kıyafetinin çamurlanması, birinin sözüne alındığını anlatır. Üstünü temizlediysen bu kırgınlık geçer."],
+        ["Rüyada çamurdan temizlenmek", "Çamuru yıkayıp temizlenmek, bir sıkıntıdan tamamen kurtulmaya işaret sayılır."],
+        ["Rüyada çamurla oynamak", "Çocuk gibi çamurla oynamak, içindeki neşeyi ve rahatlama isteğini anlatır."]
+      ],
+      "good": "Karışık bir rüya. Çamurdan çıkıp temizlendiysen iyiye yorulur.",
+      "match": ["çamur", "çamura", "çamurlu", "balçık", "batak"]
+    },
+    "en": {
+      "name": "Mud",
+      "title": "Dreaming of mud",
+      "short": "Mud in a dream points to slow-moving progress, something that needs cleaning up and the relief that follows.",
+      "meaning": [
+        "Older dream books tie mud to things that move slowly and situations that take some work. Trudging through it shows you are putting in effort to get somewhere. Climbing out and getting clean is read as trouble ending and relief starting. Some readings also link earthy mud after rain to plenty.",
+        "If you feel stuck in place, like your feet keep sinking, mud draws that picture. Maybe you are trying to fix too many things at once. Focusing on one is often the quickest way out. If you were playing in the mud, you may need to drop the seriousness for a while and have fun."
+      ],
+      "variants": [
+        ["Sinking in mud", "Sinking and pulling free is read as finishing a tough task through patience."],
+        ["Getting mud on your clothes", "Muddy clothes point to feeling hurt by someone's words. Cleaning up means it passes."],
+        ["Washing off mud", "Washing mud away is linked to being completely free of a worry."],
+        ["Playing in mud", "Playing in mud like a child shows your playful side and a need to unwind."]
+      ],
+      "good": "Mixed. If you got out and cleaned up, it leans good.",
+      "match": ["mud", "muddy", "sludge", "mire"]
+    }
+  },
+  {
+    "id": "soil",
+    "cat": "nature",
+    "related": ["field", "mud", "rocks", "earthquake"],
+    "tr": {
+      "name": "Toprak",
+      "title": "Rüyada toprak görmek",
+      "short": "Rüyada toprak görmek köklerinin, sağlam bir temelin ve ektiğini biçeceğin bereketli bir dönemin işareti olarak yorumlanır.",
+      "meaning": [
+        "Toprak, eski tabirlerde bereketin ve kalıcı kazancın kaynağı sayılır. Verimli, kara bir toprak; emeğinin karşılığını alacağına, evinde ve işinde sağlam bir düzen kuracağına yorulur. Toprağı kazmak ya da ekmek, uzun vadeli bir plana başladığın şeklinde yorumlanır. Toprak kokusu almak ise huzurlu ve içini rahatlatan bir haberin işareti sayılır.",
+        "Köklerini, aileni, memleketini ya da kendini ait hissettiğin yeri düşündüğün dönemlerde toprak rüyası sık görülür. Belki bir yere yerleşmek ya da hayatına sağlam bir temel atmak istiyorsun. Toprağı ellerinle tuttuysan bu isteğin olgunlaştığını ve bunun için hazır olduğunu gösterir."
+      ],
+      "variants": [
+        ["Rüyada toprak kazmak", "Toprak kazmak, uğraşla ulaşacağın bir kazanca ya da keşfedeceğin bir şeye yorulur."],
+        ["Rüyada toprağa tohum ekmek", "Tohum ekmek, bugün başladığın bir işin ileride güzel sonuç vereceğine işaret sayılır."],
+        ["Rüyada kuru toprak görmek", "Çatlamış, kuru toprak, biraz ilgi ve dinlenme isteyen bir döneme yorulur."],
+        ["Rüyada toprak kokusu almak", "Yağmur sonrası toprak kokusu, ferahlığa ve iç huzuruna işaret sayılır."]
+      ],
+      "good": "Çoğunlukla iyiye yorulur. Verimli toprak bereket anlatır.",
+      "match": ["toprak", "toprağı", "toprağa", "kara toprak", "toprakta"]
+    },
+    "en": {
+      "name": "Soil",
+      "title": "Dreaming of soil",
+      "short": "Soil in a dream is read as your roots, a solid foundation and a fruitful time when you reap what you have sown.",
+      "meaning": [
+        "Dream lore treats soil as the source of plenty and of gains that last. Rich, dark earth is tied to getting the reward for your work and building a steady life at home and work. Digging or planting is read as starting a long-term plan. Smelling the earth is linked to calming, reassuring news.",
+        "Soil dreams often come when you are thinking about your roots: family, hometown or the place you feel you belong. Maybe you want to settle somewhere or lay a firm foundation for your life. Holding the earth in your hands suggests that wish has ripened and you are ready for it."
+      ],
+      "variants": [
+        ["Digging in soil", "Digging is linked to gain that comes with effort or something you will uncover."],
+        ["Planting seeds", "Sowing seeds suggests something you start today will turn out beautifully later."],
+        ["Dry, cracked earth", "Parched ground points to a time that needs some care and rest."],
+        ["The smell of earth after rain", "That fresh earthy smell is read as relief and inner calm."]
+      ],
+      "good": "Mostly a good sign. Rich soil means plenty.",
+      "match": ["soil", "earth", "dirt", "topsoil"]
+    }
+  },
+  {
+    "id": "avalanche",
+    "cat": "nature",
+    "related": ["snow", "mountain", "blizzard", "glacier"],
+    "tr": {
+      "name": "Çığ",
+      "title": "Rüyada çığ düşmesi",
+      "short": "Rüyada çığ düşmesi birikmiş işlerin ya da duyguların bir anda gelmesinin ve bunları atlatabilecek gücünün işareti olarak yorumlanır.",
+      "meaning": [
+        "Çığ, eski tabirlerde küçük şeylerin birikip büyük bir yüke dönüşmesine yorulur. Uzaktan düşen bir çığı izlemek, çevrende birikmiş bir meselenin sana dokunmadan çözüleceği şeklinde okunur. Çığın altından kurtulmak ise ağır bir dönemin ardından nefes alacağın, rahatlayacağın anlamına gelir.",
+        "Ertelediğin işler, cevaplamadığın mesajlar ya da söylemediğin sözler üst üste biriktiyse çığ bu hissi büyütür. Hepsini bir anda çözmek zorunda değilsin; birinden başlamak bile çığın hızını keser. Rüyada güvenli bir yere ulaştıysan, bu yükün altında kalmayacağını gösterir."
+      ],
+      "variants": [
+        ["Rüyada çığdan kaçmak", "Çığdan kaçıp kurtulmak, büyüyen bir sorunu zamanında fark edip önleyeceğine yorulur."],
+        ["Rüyada çığ altında kalmak", "Çığ altında kalıp kurtulmak, yorucu bir dönemin sonunda gelecek ferahlığa işaret sayılır."],
+        ["Rüyada uzaktan çığ izlemek", "Çığı uzaktan izlemek, başkalarının telaşına kapılmayacağını anlatır."],
+        ["Rüyada çığın evi kapatması", "Evin karla kapanması, bir süre içeride dinlenip güç toplamana yorulur."]
+      ],
+      "good": "Karışık bir rüya. Kurtulduysan ya da uzaktan izlediysen iyiye döner.",
+      "match": ["çığ", "çığ düştü", "çığın", "çığdan"]
+    },
+    "en": {
+      "name": "Avalanche",
+      "title": "Dreaming of an avalanche",
+      "short": "An avalanche in a dream points to tasks or feelings piling up and arriving at once, and to your strength to come through it.",
+      "meaning": [
+        "Dream lore ties an avalanche to small things building into a heavy load. Watching one from a distance is read as a built-up issue around you resolving without touching you. Getting out from under the snow means you will breathe freely again after a draining stretch.",
+        "If put-off tasks, unanswered messages or unsaid words have been stacking up, an avalanche magnifies that feeling. You do not have to clear it all at once; starting with one thing already slows the slide. Reaching safety in the dream shows you will not be buried under it."
+      ],
+      "variants": [
+        ["Escaping an avalanche", "Outrunning it is read as spotting a growing problem in time and heading it off."],
+        ["Being buried by an avalanche", "Being buried and getting out points to relief after a tiring period."],
+        ["Watching an avalanche from afar", "Seeing it from far away suggests you will not get swept up in other people's panic."],
+        ["Snow burying your house", "Snow sealing the house is linked to staying in for a while to rest and regroup."]
+      ],
+      "good": "Mixed. If you escaped or watched from afar, it leans good.",
+      "match": ["avalanche", "avalanches", "snowslide"]
+    }
+  },
+  {
+    "id": "sandstorm",
+    "cat": "nature",
+    "related": ["desert", "sand", "wind", "tornado"],
+    "tr": {
+      "name": "Kum fırtınası",
+      "title": "Rüyada kum fırtınası görmek",
+      "short": "Rüyada kum fırtınası görmek görüşünü bulandıran bir karmaşanın, geçici bir şaşkınlığın ve ardından gelecek açıklığın işareti olarak yorumlanır.",
+      "meaning": [
+        "Kum fırtınası, eski tabirlerde göz gözü görmeyen bir karmaşaya yorulur. Ama bu fırtına da diğerleri gibi geçer; ardından gökyüzü açılır. Kum fırtınasından bir yere sığınarak kurtulmak, kafa karıştıran bir durumu sakin kalarak atlatacağın şeklinde yorumlanır.",
+        "Çevrende çok fazla ses, fikir ya da talep varsa ve neye odaklanacağını bilemiyorsan bu rüya tam o hâli anlatır. Gözlerini korumak gibi, kendini de bu gürültüden biraz korumak iyi gelir. Fırtına dindiğinde neyin gerçekten önemli olduğu daha net görünür."
+      ],
+      "variants": [
+        ["Rüyada kum fırtınasında kalmak", "Fırtınanın ortasında kalmak, yoğun ama kısa sürecek bir karmaşaya yorulur."],
+        ["Rüyada kum fırtınasından sığınmak", "Bir yere sığınmak, zor bir anda seni koruyacak birine ya da bir yere işaret sayılır."],
+        ["Rüyada kum fırtınasının dinmesi", "Fırtınanın dinmesi, karışık bir konunun netleşeceğine yorulur."],
+        ["Rüyada şehre kum fırtınası gelmesi", "Şehri kaplayan toz bulutu, çevrende genel bir telaşa işaret eder. Sakin kalırsan etkilenmezsin."]
+      ],
+      "good": "Karışık ama geçici. Fırtına dindiğinde yorum iyiye döner.",
+      "match": ["kum fırtınası", "toz fırtınası", "toz bulutu"]
+    },
+    "en": {
+      "name": "Sandstorm",
+      "title": "Dreaming of a sandstorm",
+      "short": "A sandstorm in a dream points to confusion that blurs your view, a passing daze and clarity that returns afterwards.",
+      "meaning": [
+        "Dream books tie a sandstorm to chaos where you cannot see your hand in front of your face. But like any storm it passes, and the sky clears. Finding shelter and riding it out is read as staying calm through a confusing situation.",
+        "If there are too many voices, opinions or demands around you and you cannot tell what to focus on, the dream captures that exactly. Just as you would shield your eyes, it helps to shield yourself a little from the noise. When the storm drops, what really matters is easier to see."
+      ],
+      "variants": [
+        ["Being caught in a sandstorm", "Being in the middle of it points to intense but short-lived confusion."],
+        ["Sheltering from a sandstorm", "Finding shelter suggests a person or place that protects you at a hard moment."],
+        ["A sandstorm dying down", "The wind dropping is read as a muddled matter becoming clear."],
+        ["A dust storm over a city", "Dust swallowing the town hints at general fuss around you. Staying calm keeps you out of it."]
+      ],
+      "good": "Mixed but passing. When the storm settles, so does the reading.",
+      "match": ["sandstorm", "sandstorms", "dust storm", "dust cloud"]
+    }
+  },
+  {
+    "id": "island",
+    "cat": "nature",
+    "related": ["sea", "beach", "ocean", "jungle"],
+    "tr": {
+      "name": "Ada",
+      "title": "Rüyada ada görmek",
+      "short": "Rüyada ada görmek kendine ait bir alanın, huzurlu bir kaçışın ve bağımsızlık isteğinin işareti olarak yorumlanır.",
+      "meaning": [
+        "Ada, eski tabirlerde dünyanın telaşından uzak, korunaklı bir yer olarak görülür. Yeşil ve güzel bir ada, dinleneceğin, kendini toparlayacağın bir döneme yorulur. Bir adaya ulaşmak, uzun süredir hayalini kurduğun bir hedefe varmak ya da istediğin özgürlüğü bulmak şeklinde yorumlanır.",
+        "Kendine ait bir alan, sadece sana ait birkaç saat istiyorsan ada bunu anlatır. Bu bir kaçış değil, nefes alma ihtiyacı. Adada yalnız ve mutluysan kendi kendine yetebildiğini gösterir. Yalnız ve huzursuzsan, biraz daha insanların arasına karışmak sana iyi gelebilir."
+      ],
+      "variants": [
+        ["Rüyada ıssız adada kalmak", "Issız bir adada kalmak, kendinle baş başa kalıp dinlenme ihtiyacına yorulur."],
+        ["Rüyada adaya yüzmek", "Adaya yüzerek ulaşmak, kendi emeğinle bir hedefe varacağına işaret sayılır."],
+        ["Rüyada adada tatil yapmak", "Adada tatil, emeklerinin karşılığında gelecek keyifli bir molaya yorulur."],
+        ["Rüyada uzaktan ada görmek", "Ufukta beliren bir ada, yaklaşmakta olan bir fırsatı ya da hedefi anlatır."]
+      ],
+      "good": "Genelde iyiye yorulur. Huzur ve bağımsızlık anlatır.",
+      "match": ["ada", "adada", "adaya", "ıssız ada", "adalar"]
+    },
+    "en": {
+      "name": "Island",
+      "title": "Dreaming of an island",
+      "short": "An island in a dream is read as a space of your own, a peaceful escape and a wish for independence.",
+      "meaning": [
+        "Older dream lore sees an island as a sheltered place far from the rush of the world. A green, beautiful island is tied to a time of rest and recovery. Reaching an island is read as arriving at a goal you have long dreamed of or finding the freedom you want.",
+        "If you want a space of your own, a few hours that belong only to you, the island describes that. It is less about running away and more about needing air. Being alone and happy on it shows you are good company for yourself. Feeling lonely there suggests mixing with people a bit more would help."
+      ],
+      "variants": [
+        ["Being on a deserted island", "A desert island points to needing time alone to rest."],
+        ["Swimming to an island", "Reaching it by swimming suggests getting to a goal through your own effort."],
+        ["A holiday on an island", "An island holiday is linked to a well-earned, enjoyable break."],
+        ["Seeing an island in the distance", "An island on the horizon stands for a chance or goal drawing closer."]
+      ],
+      "good": "Usually positive. It speaks of peace and independence.",
+      "match": ["island", "islands", "desert island", "deserted island"]
+    }
+  },
+  {
+    "id": "cliff",
+    "cat": "nature",
+    "related": ["mountain", "rocks", "sea", "horizon"],
+    "tr": {
+      "name": "Uçurum",
+      "title": "Rüyada uçurum görmek",
+      "short": "Rüyada uçurum görmek önemli bir karar anının, cesaret isteyen bir adımın ve dikkatle atlatılacak bir eşiğin işareti olarak yorumlanır.",
+      "meaning": [
+        "Uçurum, eski tabirlerde bir dönemin kenarına gelmeyi anlatır. Uçurumun kenarında güvenle durmak, önemli bir karar öncesinde sakin ve dikkatli olacağına yorulur. Uçurumdan aşağı bakıp korkmamak, yeni bir başlangıca hazır olduğun şeklinde okunur. Uçurumdan geri çekilmek ise seni zorlayacak bir durumdan zamanında uzaklaşacağın anlamına gelir.",
+        "Hayatında bir eşikte duruyor gibiysen, bir iş, bir taşınma ya da bir ilişkide yeni bir adım, uçurum bu hissi verir. Hem heyecan hem korku normaldir. Rüyada sağlam bir zeminde durduysan, gerçek hayatta da acele etmeden ve kendini koruyarak karar verebilirsin."
+      ],
+      "variants": [
+        ["Rüyada uçurumdan düşmek", "Düşerken uyanmak ya da yumuşak bir yere düşmek, kontrolü bırakma korkusunu anlatır. Çoğu zaman korktuğun kadar sert olmaz."],
+        ["Rüyada uçurumun kenarında durmak", "Kenarda durmak, bir karar anına yorulur. Sakinsen doğru seçimi yaparsın."],
+        ["Rüyada uçurumdan atlamak", "Uçurumdan atlayıp uçmak ya da suya düşmek, cesur bir adımın iyi sonuçlanacağına işaret sayılır."],
+        ["Rüyada deniz kenarında uçurum görmek", "Denize bakan bir uçurum, geniş bir manzara gibi önünde açılan fırsatlara yorulur."]
+      ],
+      "good": "Karışık bir rüya. Güvende kaldıysan cesaret ve doğru karar anlatır.",
+      "match": ["uçurum", "uçurumdan", "uçurumun", "sarp kaya"]
+    },
+    "en": {
+      "name": "Cliff",
+      "title": "Dreaming of a cliff",
+      "short": "A cliff in a dream points to a key moment of decision, a step that takes courage and a threshold to cross with care.",
+      "meaning": [
+        "In older dream books a cliff stands for reaching the edge of one phase. Standing safely at the edge is tied to staying calm and careful before a big choice. Looking down without fear is read as being ready for a new start. Stepping back from the edge means moving away from a draining situation in time.",
+        "If you feel you are standing on a threshold, a job, a move or a new step in a relationship, a cliff gives you that feeling. Both excitement and fear are normal. If you stood on solid ground in the dream, you can decide without rushing and while looking after yourself."
+      ],
+      "variants": [
+        ["Falling off a cliff", "Waking mid-fall or landing softly points to a fear of losing control, which is rarely as harsh as it seems."],
+        ["Standing at the edge of a cliff", "Standing at the edge is a moment of choice. If you were calm, you will choose well."],
+        ["Jumping off a cliff", "Jumping and flying or landing in water suggests a bold step that turns out well."],
+        ["A cliff above the sea", "A cliff over the water is linked to wide views and chances opening up."]
+      ],
+      "good": "Mixed. If you stayed safe, it speaks of courage and good choices.",
+      "match": ["cliff", "cliffs", "edge of a cliff", "precipice"]
+    }
+  },
+  {
+    "id": "path",
+    "cat": "nature",
+    "related": ["crossroads", "forest", "horizon", "mountain"],
+    "tr": {
+      "name": "Patika",
+      "title": "Rüyada patika görmek",
+      "short": "Rüyada patika ya da toprak yol görmek kendi yönünü bulmanın, adım adım ilerlemenin ve önündeki yeni imkânların işareti olarak yorumlanır.",
+      "meaning": [
+        "Doğada uzanan bir patika, eski tabirlerde insanın kendi seçtiği yolu temsil eder. Düz, açık ve güneşli bir yol, işlerin rahatça ilerleyeceğine yorulur. Kıvrılan ama güzel manzaralı bir patika, sürprizli ama keyifli bir döneme işaret sayılır. Yolun sonunu görebilmek, hedefinin netleştiği şeklinde yorumlanır.",
+        "Hayatında yön arıyorsan ya da bir yola yeni çıktıysan, patika rüyası bunu anlatır. Yolda kendini rahat hissettiysen doğru yerdesin demektir. Taşlı ya da dik bir yoldaysan biraz zorlanacak ama varacaksın. Yanında kim yürüyordu, ona da bak: o kişi bu dönemde sana destek olabilir."
+      ],
+      "variants": [
+        ["Rüyada uzun bir yolda yürümek", "Uzun bir yolda yürümek, sabır isteyen ama sonunda güzel bir yere varan bir sürece yorulur."],
+        ["Rüyada yolun kapanması", "Yolun önünün kapanması, kısa bir engele işaret eder. Başka bir yol bulduysan sorun hızla aşılır."],
+        ["Rüyada çiçekli patika görmek", "Çiçeklerle çevrili bir patika, neşeli ve uğurlu bir döneme işaret sayılır."],
+        ["Rüyada yolda kaybolmak", "Yolu kaybetmek, bir konuda kararsız kaldığını anlatır. Durup etrafına bakmak yönü gösterir."]
+      ],
+      "good": "Genelde iyiye yorulur. Açık bir yol, açık bir gelecek anlatır.",
+      "match": ["patika", "toprak yol", "keçi yolu", "yolda yürüyordum", "orman yolu"]
+    },
+    "en": {
+      "name": "Path",
+      "title": "Dreaming of a path",
+      "short": "A path or trail in a dream is read as finding your own direction, moving forward step by step and new options ahead.",
+      "meaning": [
+        "A trail winding through nature is linked in dream lore to the way you choose for yourself. A straight, open, sunny path suggests things will move along easily. A twisting trail with a lovely view points to a time full of surprises, mostly good ones. Being able to see where the path ends is read as your goal becoming clear.",
+        "If you are looking for direction, or have just set out on something new, a path dream reflects that. Feeling at ease on it means you are in the right place. A rocky or steep path means some effort, but you will get there. Notice who was walking beside you: they may be your support right now."
+      ],
+      "variants": [
+        ["Walking a long path", "A long walk is linked to a process that takes patience and ends somewhere good."],
+        ["A blocked path", "A blocked trail points to a short obstacle. If you found another way, you will get around it quickly."],
+        ["A path lined with flowers", "Flowers along the way point to a cheerful, lucky stretch."],
+        ["Getting lost on a path", "Losing the trail suggests indecision. Stopping to look around will show you the way."]
+      ],
+      "good": "Usually positive. An open path means an open future.",
+      "match": ["path", "paths", "trail", "footpath", "dirt road"]
+    }
+  },
+  {
+    "id": "crossroads",
+    "cat": "nature",
+    "related": ["path", "horizon", "cliff"],
+    "tr": {
+      "name": "Yol ayrımı",
+      "title": "Rüyada yol ayrımı görmek",
+      "short": "Rüyada yol ayrımı görmek önünde duran bir seçimin, yeni seçeneklerin ve kendi kararını verme gücünün işareti olarak yorumlanır.",
+      "meaning": [
+        "Yol ayrımı, eski tabirlerde önemli bir karar anına yorulur. İki ya da daha fazla yolun ayrıldığı yerde durmak, hayatında birden fazla güzel seçeneğin olduğunu anlatır. Yollardan birini güvenle seçip yürümek, vereceğin kararın seni memnun edeceği şeklinde yorumlanır. Yol ayrımında bir yol gösterici, bir tabela ya da bir ışık görmek, doğru yönü bulmana yardım edecek birinin işareti sayılır.",
+        "Şu sıralar bir seçimin eşiğindeysen, okul, iş, şehir ya da bir ilişki, bu rüya kararını ciddiye aldığını gösterir. İki seçeneğin de artı ve eksilerini yazmak, kalbinin hangisine yattığını görmeni kolaylaştırır. Acele etmene gerek yok; yol ayrımında biraz durmak da yolun bir parçası."
+      ],
+      "variants": [
+        ["Rüyada yol ayrımında kalmak", "Yol ayrımında kararsız kalmak, seçenekleri tartma ihtiyacını anlatır. Zamanla netleşir."],
+        ["Rüyada yol ayrımında birini görmek", "Yol ayrımında karşılaştığın biri, kararında sana fikir verecek bir kişiye yorulur."],
+        ["Rüyada yol seçip yürümek", "Bir yolu seçip yürümek, kararını verdiğine ve onunla barışık olduğuna işaret sayılır."],
+        ["Rüyada dört yol ağzı görmek", "Dört yolun kesiştiği yer, önünde birçok seçenek olan hareketli bir döneme yorulur."]
+      ],
+      "good": "İyiye yorulur. Seçme özgürlüğünü ve yeni imkânları anlatır.",
+      "match": ["yol ayrımı", "kavşak", "dört yol ağzı", "iki yol", "yol ağzı"]
+    },
+    "en": {
+      "name": "Crossroads",
+      "title": "Dreaming of a crossroads",
+      "short": "A crossroads in a dream points to a choice in front of you, new options and your power to make your own decision.",
+      "meaning": [
+        "Dream lore ties a crossroads to an important moment of decision. Standing where two or more roads split suggests you have more than one good option in life. Picking one confidently and walking on is read as a choice you will be happy with. A signpost, a guide or a light at the junction points to someone who will help you find the right way.",
+        "If you are on the edge of a choice right now, school, work, a city or a relationship, the dream shows you take it seriously. Writing down the pros and cons of each makes it easier to see which one your heart leans toward. There is no rush; pausing at the fork is part of the walk too."
+      ],
+      "variants": [
+        ["Being stuck at a crossroads", "Standing there unsure shows you need to weigh your options, and the answer will come."],
+        ["Meeting someone at a crossroads", "Someone you meet there stands for a person whose advice will help you decide."],
+        ["Choosing a road and walking on", "Picking a direction suggests you have decided and feel at peace with it."],
+        ["A four-way junction", "Four roads meeting points to a lively time with many options."]
+      ],
+      "good": "A good sign. It speaks of freedom to choose and new possibilities.",
+      "match": ["crossroads", "crossroad", "fork in the road", "junction", "intersection"]
+    }
+  },
+  {
+    "id": "horizon",
+    "cat": "nature",
+    "related": ["sunrise", "sunset", "sea", "sky", "path"],
+    "tr": {
+      "name": "Ufuk",
+      "title": "Rüyada ufuk çizgisi görmek",
+      "short": "Rüyada ufuk çizgisi görmek geniş bir geleceğin, uzak ama ulaşılabilir hedeflerin ve umudun işareti olarak yorumlanır.",
+      "meaning": [
+        "Ufuk, gözün görebildiği en uzak noktadır ve eski tabirlerde insanın gelecek planlarına yorulur. Açık ve aydınlık bir ufuk, önündeki günlerin ferah geçeceğine işaret sayılır. Ufukta bir gemi, bir şehir ya da bir ışık görmek, yaklaşmakta olan bir fırsatın ya da haberin işareti olarak yorumlanır.",
+        "Son zamanlarda geleceğe dair çok düşünüyorsan ufuk rüyası bunu yansıtır. Uzaklara bakmak güzel, ama bugünün adımlarını da unutmamak gerekir. Rüyada ufka doğru yürüdüysen ya da yüzdüysen, hedefine doğru zaten yola çıkmışsın demektir."
+      ],
+      "variants": [
+        ["Rüyada denizde ufuk görmek", "Denizin bittiği çizgiyi görmek, önünde uzanan geniş imkânlara yorulur."],
+        ["Rüyada ufukta ışık görmek", "Ufukta parlayan ışık, yakında gelecek güzel bir habere işaret sayılır."],
+        ["Rüyada ufka doğru yürümek", "Ufka doğru yürümek, hedefine kararlılıkla ilerlediğini anlatır."],
+        ["Rüyada bulanık ufuk görmek", "Sisli bir ufuk, planlarının henüz netleşmediğini anlatır. Zamanla açılır."]
+      ],
+      "good": "İyiye yorulur. Umut ve geniş bir gelecek anlatır.",
+      "match": ["ufuk", "ufuk çizgisi", "ufukta", "ufka"]
+    },
+    "en": {
+      "name": "Horizon",
+      "title": "Dreaming of the horizon",
+      "short": "The horizon in a dream is read as a wide future, faraway but reachable goals and hope.",
+      "meaning": [
+        "The horizon is the farthest point the eye can reach, and dream books tie it to your plans for the future. A clear, bright horizon points to open, easy days ahead. A ship, a city or a light on the horizon is read as a chance or piece of news drawing closer.",
+        "If you have been thinking a lot about the future, a horizon dream reflects that. Looking far ahead is lovely, but today's steps matter too. If you walked or swam toward the horizon, you have already set out toward your goal."
+      ],
+      "variants": [
+        ["The horizon over the sea", "The line where the sea ends is linked to the wide possibilities stretching out in front of you."],
+        ["A light on the horizon", "A glow in the distance points to good news coming soon."],
+        ["Walking toward the horizon", "Heading for the horizon shows you are moving toward your goal with purpose."],
+        ["A hazy horizon", "A blurry horizon means your plans are not clear yet, and they will sharpen with time."]
+      ],
+      "good": "A good sign. It speaks of hope and a wide future.",
+      "match": ["horizon", "horizons", "skyline", "far horizon"]
+    }
+  },
+  {
+    "id": "spring-water",
+    "cat": "nature",
+    "related": ["fountain", "clean-water", "well", "river"],
+    "tr": {
+      "name": "Pınar",
+      "title": "Rüyada pınar görmek",
+      "short": "Rüyada pınar görmek tükenmeyen bir bereketin, yeniden canlanmanın ve içinden gelen tazeliğin işareti olarak yorumlanır.",
+      "meaning": [
+        "Topraktan kendiliğinden kaynayan pınar, eski tabirlerde en uğurlu su sembollerinden biri sayılır. Sürekli akan berrak bir pınar, kesintisiz bir kazanca, sağlığa ve gönül ferahlığına yorulur. Pınardan su içmek, uzun süredir istediğin bir şeyin gerçekleşmesi ve yorgunluğunun geçmesi şeklinde yorumlanır.",
+        "Pınar, dışarıdan değil içeriden gelen bir gücü anlatır. Kendinde tükenmeyen bir enerji, bir yetenek ya da bir sabır keşfediyorsan bu rüya onu resmeder. Yorgun hissediyorsan, seni besleyen şeylere, mesela sevdiğin bir uğraşa ya da sevdiğin insanlara dönmenin zamanı gelmiş olabilir."
+      ],
+      "variants": [
+        ["Rüyada pınardan su içmek", "Pınardan kana kana su içmek, bir dileğin gerçekleşmesine ve ferahlamaya yorulur."],
+        ["Rüyada pınarın kuruması", "Kuruyan pınar, biraz dinlenip enerjini toplaman gerektiğini anlatır."],
+        ["Rüyada yerden su kaynaması", "Ayağının dibinden su fışkırması, beklenmedik bir yerden gelecek bir kısmete işaret sayılır."],
+        ["Rüyada dağda pınar bulmak", "Dağda pınar bulmak, zor bir işin ortasında gelecek bir desteğe yorulur."]
+      ],
+      "good": "Çok iyiye yorulur. Pınar bereket ve tazelik anlatır.",
+      "match": ["pınar", "kaynak suyu", "su kaynağı", "memba", "kaynayan su"]
+    },
+    "en": {
+      "name": "Spring",
+      "title": "Dreaming of a water spring",
+      "short": "A natural spring in a dream is read as plenty that never runs dry, coming back to life and freshness from within.",
+      "meaning": [
+        "Water bubbling up out of the ground by itself is one of the luckiest water symbols in dream lore. A clear spring that keeps on flowing is tied to steady income, good health and an easy heart. Drinking from it is read as a long-held wish coming true and your tiredness lifting.",
+        "A spring speaks of strength that comes from inside rather than outside. If you are discovering energy, talent or patience in yourself that seems to keep renewing, this dream draws it. If you feel tired, it may be time to go back to whatever feeds you, like a hobby you love or the people you love."
+      ],
+      "variants": [
+        ["Drinking from a spring", "Drinking deeply is read as a wish coming true and feeling refreshed."],
+        ["A spring drying up", "A dry spring suggests you need to rest and gather your energy."],
+        ["Water gushing from the ground", "Water springing up at your feet points to luck from an unexpected place."],
+        ["Finding a spring on a mountain", "A spring on a hike is linked to support arriving in the middle of hard work."]
+      ],
+      "good": "A very good sign. A spring means plenty and freshness.",
+      "match": ["spring water", "water spring", "natural spring", "springs", "spring of water"]
+    }
+  },
+  {
+    "id": "fountain",
+    "cat": "nature",
+    "related": ["spring-water", "clean-water", "well"],
+    "tr": {
+      "name": "Çeşme",
+      "title": "Rüyada çeşme görmek",
+      "short": "Rüyada çeşme görmek bolluğun, paylaşmanın ve hayatına akan güzel şeylerin işareti olarak yorumlanır.",
+      "meaning": [
+        "Çeşme, Türkiye'de köy meydanlarından şehir sokaklarına kadar herkesin su içtiği, buluştuğu bir yerdir. Eski tabirlerde akan bir çeşme bereketin, herkese yetecek bir bolluğun ve iyiliğin sembolü sayılır. Gürül gürül akan temiz bir çeşme, işlerin açılacağına ve evine ferahlık geleceğine yorulur.",
+        "Çeşme aynı zamanda paylaşmayı anlatır. Çevrendeki insanlarla bir şey paylaşmak, birine destek olmak ya da destek almak istiyorsan bu rüya onu yansıtabilir. Çeşmenin başında biriyle sohbet ettiysen, o kişiyle aranızdaki bağın güçleneceği söylenir."
+      ],
+      "variants": [
+        ["Rüyada çeşmeden su içmek", "Çeşmeden su içmek, isteklerinin karşılanacağına ve içinin rahatlayacağına yorulur."],
+        ["Rüyada akmayan çeşme görmek", "Kurumuş bir çeşme, bir işin biraz bekleyeceğini anlatır. Zamanı gelince yine akar."],
+        ["Rüyada eski taş çeşme görmek", "Tarihi bir taş çeşme, köklerine, aile büyüklerine ve güzel anılara işaret sayılır."],
+        ["Rüyada çeşmenin taşması", "Taşan çeşme, birden gelecek bolluğa ve paylaşacağın bir sevince yorulur."]
+      ],
+      "good": "Çok iyiye yorulur. Akan çeşme bolluk ve paylaşım anlatır.",
+      "match": ["çeşme", "çeşmeden", "çeşmenin", "musluk", "fıskiye", "şadırvan"]
+    },
+    "en": {
+      "name": "Fountain",
+      "title": "Dreaming of a fountain",
+      "short": "A fountain in a dream is read as plenty, sharing and good things flowing into your life.",
+      "meaning": [
+        "In Turkey a çeşme, a stone public fountain, is where everyone stops to drink and chat, from village squares to city streets. Old dream books see a running fountain as a sign of plenty, enough for everyone, and of kindness. A fountain gushing with clean water is tied to things opening up and ease coming into your home.",
+        "A fountain is also about sharing. If you want to share something with the people around you, to support someone or be supported, the dream may reflect that. If you talked with someone at the fountain, the bond between you two is said to grow stronger."
+      ],
+      "variants": [
+        ["Drinking from a fountain", "Drinking from it is read as your needs being met and your mind easing."],
+        ["A dry fountain", "A fountain with no water suggests something will wait a while, then flow again."],
+        ["An old stone fountain", "A historic stone fountain points to your roots, older relatives and fond memories."],
+        ["A fountain overflowing", "Water spilling over is linked to sudden plenty and joy you will share."]
+      ],
+      "good": "A very good sign. A flowing fountain means plenty and sharing.",
+      "match": ["fountain", "fountains", "drinking fountain", "water fountain", "tap"]
+    }
+  }
+]

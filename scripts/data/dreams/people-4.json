@@ -1,0 +1,782 @@
+[
+  {
+    "id": "president",
+    "cat": "people",
+    "related": ["king", "queen", "boss", "celebrity"],
+    "tr": {
+      "name": "Devlet başkanı",
+      "title": "Rüyada cumhurbaşkanı görmek",
+      "short": "Rüyada cumhurbaşkanı ya da bir devlet başkanı görmek itibar, sözünün dinlenmesi ve önemli bir işte destek bulmak olarak yorumlanır.",
+      "meaning": [
+        "Bir ülkenin başındaki kişiyi rüyada görmek, tabirlerde makam, saygınlık ve işlerin resmi olarak yoluna girmesi diye okunur. Onunla tokalaşmak ya da konuşmak, bir başvurunun, bir dosyanın ya da beklediğin bir onayın olumlu sonuçlanacağına yorulur. Güler yüzlü bir devlet büyüğü, işlerinde bir kapının açılmasına işaret sayılır.",
+        "Bu rüya genelde sorumluluğun arttığı ya da kendi hayatında karar verici olduğun dönemlerde gelir. Belki bir grubu, bir projeyi ya da evini yönetiyorsun ve sözünün geçmesini istiyorsun. Rüyada nasıl hissettiğine bak: rahatsan bu role hazırsın demektir."
+      ],
+      "variants": [
+        ["Rüyada cumhurbaşkanıyla konuşmak", "Onunla konuşmak, sesini doğru yere duyuracağına ve bir talebinin karşılık bulacağına yorulur."],
+        ["Rüyada cumhurbaşkanıyla tokalaşmak", "Tokalaşmak, önemli bir anlaşmanın ya da resmi bir işin tamamlanacağına işaret eder."],
+        ["Rüyada cumhurbaşkanının evine gelmesi", "Evine gelmesi, ailene itibar ve sevindirici bir haber getireceği şeklinde okunur."],
+        ["Rüyada kendini devlet başkanı olarak görmek", "Kendini ülkenin başında görmek, liderlik etme isteğini ve sorumluluk alacağın bir dönemi anlatır."]
+      ],
+      "good": "İyiye yorulur. Devlet başkanı görmek itibar ve işlerde açılma demektir.",
+      "match": ["cumhurbaşkanı", "devlet başkanı", "başbakan", "lider", "devlet büyüğü"]
+    },
+    "en": {
+      "name": "President",
+      "title": "Dreaming of a president or national leader",
+      "short": "Dreaming of a president or national leader is read as prestige, being listened to and finding backing for something important.",
+      "meaning": [
+        "Seeing the head of a country in a dream is traditionally read as status, respect and official matters going your way. Shaking hands or talking with them suggests an application, paperwork or approval you're waiting on will come through. A friendly leader points to a door opening.",
+        "This dream usually comes when your responsibilities grow, or when you're the decision-maker in your own corner of life. Maybe you're running a team, a project or a household and want your word to count. If you felt at ease in the dream, you're ready for that role."
+      ],
+      "variants": [
+        ["Talking with a president", "Getting your voice to the right place and a request being answered."],
+        ["Shaking hands with a president", "An important deal or official matter being completed."],
+        ["A president visiting your home", "Prestige and happy news for your family."],
+        ["Being president yourself", "A wish to lead and a period of taking charge."]
+      ],
+      "good": "A good sign: prestige and doors opening.",
+      "match": ["president", "prime minister", "leader", "head of state"]
+    }
+  },
+  {
+    "id": "king",
+    "cat": "people",
+    "related": ["queen", "prince", "president", "father"],
+    "tr": {
+      "name": "Kral",
+      "title": "Rüyada kral görmek",
+      "short": "Rüyada kral görmek güç, kendi hayatının kontrolünü eline almak ve büyük bir başarı olarak yorumlanır.",
+      "meaning": [
+        "Kral, eski rüya tabirlerinde gücün ve bolluğun sembolüdür. Taçlı, görkemli bir kral görmek, işlerinde yükseleceğine ve hak ettiğin bir mevkiye geleceğine yorulur. Kralın sana bir şey bağışlaması ya da seni huzuruna kabul etmesi, beklenmedik bir şans olarak okunur.",
+        "Bir masal figürü gibi görünse de kral, rüyada çoğu zaman kendi alanına hakim olma isteğini anlatır. Son zamanlarda bir konuda söz hakkının olmadığını hissediyorsan rüya bunu dengelemeye çalışıyor olabilir. Küçük bir alanda bile olsa karar vermeyi sen üstlen."
+      ],
+      "variants": [
+        ["Rüyada kralla konuşmak", "Kralla konuşmak, güçlü birinin desteğini alacağına ve işinin kolaylaşacağına yorulur."],
+        ["Rüyada kral olmak", "Kendini kral görmek, bir konuda kontrolü ele alacağına ve başarıya işaret eder."],
+        ["Rüyada kralın tacını görmek", "Taç görmek, emeğinin taçlanacağına, yani bir işin en güzel şekilde tamamlanacağına yorulur."],
+        ["Rüyada tahttan inen kral görmek", "Tahttan inen kral, bir dönemin kapanıp yerine yenisinin geleceğini anlatır."]
+      ],
+      "good": "İyiye yorulur. Kral rüyası güç ve yükselme demektir.",
+      "match": ["kral", "kralı", "hükümdar", "padişah", "sultan"]
+    },
+    "en": {
+      "name": "King",
+      "title": "Dreaming of a king",
+      "short": "Dreaming of a king points to power, taking charge of your own life and a big success.",
+      "meaning": [
+        "In old dream books a king stands for power and abundance. A grand, crowned king suggests you'll rise in your work and reach a position you deserve. If the king grants you something or receives you, an unexpected stroke of luck is on the way.",
+        "He may feel like a fairy-tale figure, but in dreams a king often reflects a wish to rule your own territory. If you've felt you don't have a say in something lately, the dream may be balancing that out. Take charge of a decision, even a small one."
+      ],
+      "variants": [
+        ["Talking with a king", "Support from someone powerful and things getting easier."],
+        ["Being a king", "Taking control of a situation and succeeding."],
+        ["A king's crown", "Your effort being crowned: something ending in the best possible way."],
+        ["A king stepping down", "One era closing and a new one starting."]
+      ],
+      "good": "A good sign: power and rising up.",
+      "match": ["king", "kings", "monarch", "sultan", "emperor"]
+    }
+  },
+  {
+    "id": "queen",
+    "cat": "people",
+    "related": ["king", "princess", "unknown-woman", "future-self"],
+    "tr": {
+      "name": "Kraliçe",
+      "title": "Rüyada kraliçe görmek",
+      "short": "Rüyada kraliçe görmek özgüven, saygı görmek ve hayatında söz sahibi olmak olarak yorumlanır.",
+      "meaning": [
+        "Kraliçe, rüya tabirlerinde zarafetle birleşen güç olarak görülür. Taçlı, sakin bir kraliçe görmek, çevrende saygı göreceğine ve önemli bir konuda sözünün geçeceğine yorulur. Kraliçenin sana iltifat etmesi, emeğinin değer bulacağına işaret sayılır.",
+        "Kraliçe, bir kadının rüyasında çoğu zaman kendi gücünü sahiplenme zamanının geldiğini anlatır. Kendini küçük gördüğün ya da hep başkalarını öne aldığın bir dönemdeysen rüya sana başını dik tutmayı hatırlatıyor. Bu hafta kendin için net bir karar ver ve arkasında dur."
+      ],
+      "variants": [
+        ["Rüyada kraliçe olmak", "Kendini kraliçe görmek, özgüveninin yükseleceğine ve liderlik edeceğin bir duruma yorulur."],
+        ["Rüyada kraliçeyle konuşmak", "Kraliçeyle konuşmak, güçlü bir kadından alacağın destek ya da ilham olarak okunur."],
+        ["Rüyada kraliçenin tacını takmak", "Taç takmak, bir başarının sana ait olduğunu herkesin göreceğine işaret eder."],
+        ["Rüyada kızgın bir kraliçe görmek", "Kızgın kraliçe, sınırlarını daha net çizmen gerektiğini anlatır."]
+      ],
+      "good": "Çok iyiye yorulur. Kraliçe rüyası özgüven ve saygınlık demektir.",
+      "match": ["kraliçe", "kraliçeyi", "sultan hanım", "hükümdar kadın"]
+    },
+    "en": {
+      "name": "Queen",
+      "title": "Dreaming of a queen",
+      "short": "Dreaming of a queen points to confidence, being respected and having a real say in your own life.",
+      "meaning": [
+        "A queen in dream books stands for strength that comes with grace. A calm, crowned queen suggests you'll be respected and your voice will count in something important. If she compliments you, your efforts are about to be valued.",
+        "For a woman dreamer a queen often says it's time to own your power. If you've been playing small, or always putting others first, the dream is reminding you to hold your head high. Make one clear decision for yourself this week and stand by it."
+      ],
+      "variants": [
+        ["Being a queen", "Rising confidence and a situation where you'll lead."],
+        ["Talking with a queen", "Support or inspiration from a strong woman."],
+        ["Wearing a queen's crown", "Everyone seeing that a success is yours."],
+        ["An angry queen", "A sign to draw your boundaries more clearly."]
+      ],
+      "good": "A very good sign: confidence and respect.",
+      "match": ["queen", "queens", "empress"]
+    }
+  },
+  {
+    "id": "prince",
+    "cat": "people",
+    "related": ["princess", "king", "crush", "groom"],
+    "tr": {
+      "name": "Prens",
+      "title": "Rüyada prens görmek",
+      "short": "Rüyada prens görmek yükselen bir şans, umut verici bir fırsat ve hayalini kurduğun bir şeyin yaklaşması olarak yorumlanır.",
+      "meaning": [
+        "Prens, eski tabirlerde gelecekte büyüyecek bir şans ve yükselen bir değer olarak görülür. Rüyada yakışıklı ve nazik bir prens görmek, önüne çıkacak parlak bir fırsata yorulur. Prensle konuşmak ya da onun davetine katılmak, yeni ve etkili bir çevreye girmek olarak okunur.",
+        "Masallardan tanıdığımız prens, rüyada çoğu zaman bir kurtarıcıdan çok bir hayali temsil eder. Bekliyormuş gibi hissettiğin bir şey varsa rüya, ona kendi adımlarınla yürüyebileceğini hatırlatıyor olabilir. En güzel masallar, kahramanın kendisinin harekete geçtiği masallardır."
+      ],
+      "variants": [
+        ["Rüyada beyaz atlı prens görmek", "Beyaz atlı prens, hayallerinle ilgili umut verici bir gelişmeye yorulur."],
+        ["Rüyada prensle dans etmek", "Prensle dans, şık bir davet ya da hayatında parlak bir an olarak yorumlanır."],
+        ["Rüyada kendini prens olarak görmek", "Kendini prens görmek, yükselişe geçeceğin ve takdir göreceğin bir döneme işaret eder."],
+        ["Rüyada prensin seni kurtarması", "Kurtarılmak, desteğe ihtiyaç duyduğunu anlatır. Tabirlerde yardımın geleceğine yorulur."]
+      ],
+      "good": "İyiye yorulur. Prens rüyası şans ve umut demektir.",
+      "match": ["prens", "prensi", "şehzade"]
+    },
+    "en": {
+      "name": "Prince",
+      "title": "Dreaming of a prince",
+      "short": "Dreaming of a prince points to rising luck, a promising opportunity and something you've dreamed of drawing closer.",
+      "meaning": [
+        "Old dream books see a prince as luck that will grow with time. A handsome, kind prince suggests a bright opportunity is about to appear. Talking with him or attending his invitation is read as stepping into a new, influential circle.",
+        "The fairy-tale prince usually stands for a hope rather than a rescuer. If you feel you've been waiting for something, the dream may remind you that you can walk toward it on your own. The best stories are the ones where the hero makes the first move."
+      ],
+      "variants": [
+        ["A prince on a white horse", "Hopeful news about your dreams."],
+        ["Dancing with a prince", "An elegant invitation or a shining moment in your life."],
+        ["Being a prince", "A period of rising up and being appreciated."],
+        ["A prince rescuing you", "You need support. Traditionally read as help arriving."]
+      ],
+      "good": "A good sign: luck and hope.",
+      "match": ["prince", "princes"]
+    }
+  },
+  {
+    "id": "princess",
+    "cat": "people",
+    "related": ["prince", "queen", "younger-self", "bride"],
+    "tr": {
+      "name": "Prenses",
+      "title": "Rüyada prenses görmek",
+      "short": "Rüyada prenses görmek kendine değer vermek, zarif bir dönem ve dileklerinin gerçeğe yaklaşması olarak yorumlanır.",
+      "meaning": [
+        "Prenses, rüya tabirlerinde zarafet, şans ve korunmuşluk olarak görülür. Güzel giyimli, mutlu bir prenses görmek, hayatına güzel bir şeyin gireceğine ve uzun süredir istediğin bir dileğin gerçekleşeceğine yorulur. Kendini prenses olarak görmek, çevrende el üstünde tutulacağına işaret sayılır.",
+        "Prenses rüyası genelde kendine biraz daha özen göstermek istediğin dönemlerde gelir. Belki yorgunsun ve biraz şımartılmayı hak ettiğini düşünüyorsun. Haklısın. Bu hafta kendine güzel bir şey al ya da sevdiğin bir şeyi sırf keyif için yap."
+      ],
+      "variants": [
+        ["Rüyada kendini prenses olarak görmek", "Kendini prenses görmek, değer göreceğin ve kendini özel hissedeceğin bir döneme yorulur."],
+        ["Rüyada prenses elbisesi giymek", "Prenses elbisesi, şık bir davet ya da kutlanacak bir başarı olarak yorumlanır."],
+        ["Rüyada şatoda prenses görmek", "Şatodaki prenses, hayallerine yaklaştığını ama bir adımı daha senin atman gerektiğini anlatır."],
+        ["Rüyada küçük bir kız çocuğunu prenses görmek", "Prenses kılığında bir kız çocuğu, içindeki çocuğun neşesine ve aileye gelecek sevince işaret eder."]
+      ],
+      "good": "İyiye yorulur. Prenses rüyası değer görmek ve şans demektir.",
+      "match": ["prenses", "prensesi", "prenses elbisesi"]
+    },
+    "en": {
+      "name": "Princess",
+      "title": "Dreaming of a princess",
+      "short": "Dreaming of a princess points to valuing yourself, a graceful phase and your wishes coming closer to real life.",
+      "meaning": [
+        "In dream readings a princess stands for grace, luck and being looked after. A happy, beautifully dressed princess suggests something lovely entering your life and a wish you've held for a long time coming true. Seeing yourself as a princess means people around you will treat you as special.",
+        "Princess dreams often show up when you want to take a bit more care of yourself. Maybe you're tired and feel you deserve some spoiling. You do. Buy yourself something nice this week, or do something you love just for the pleasure of it."
+      ],
+      "variants": [
+        ["Being a princess", "A time when you'll feel valued and special."],
+        ["Wearing a princess dress", "An elegant invitation or an achievement worth celebrating."],
+        ["A princess in a castle", "Your dreams are close, but the next step is yours to take."],
+        ["A little girl dressed as a princess", "Your inner child's joy and happy news for the family."]
+      ],
+      "good": "A good sign: feeling valued and lucky.",
+      "match": ["princess", "princesses"]
+    }
+  },
+  {
+    "id": "old-woman",
+    "cat": "people",
+    "related": ["old-man", "grandmother", "wise-old-man", "unknown-woman"],
+    "tr": {
+      "name": "Yaşlı kadın",
+      "title": "Rüyada yaşlı kadın görmek",
+      "short": "Rüyada yaşlı bir kadın görmek tecrübe, sabır ve işine yarayacak bir tavsiye almak olarak yorumlanır.",
+      "meaning": [
+        "Yaşlı kadın, eski tabirlerde bilgelik ve uzun ömür olarak görülür. Temiz yüzlü, güler yüzlü bir yaşlı kadın, işlerinin yoluna gireceğine ve uzun süredir beklediğin bir dileğin gerçekleşeceğine yorulur. Ondan bir şey almak ya da yemek yemek, bolluk ve güzel bir haber olarak okunur.",
+        "Yaşlı bir kadın rüyada çoğu zaman içindeki bilge sesi temsil eder. Bir konuda ne yapacağını biliyorsun ama kendine güvenmekte zorlanıyor olabilirsin. Ona kulak ver. Ayrıca çevrendeki yaşlı bir tanıdığını ziyaret etmek de sana düşündüğünden çok iyi gelebilir."
+      ],
+      "variants": [
+        ["Rüyada yaşlı kadınla konuşmak", "Yaşlı bir kadınla sohbet, sana yol gösterecek bir öğüt alacağına yorulur."],
+        ["Rüyada yaşlı kadının sana bir şey vermesi", "Ondan hediye almak, eskiden kalan değerli bir şeyin ya da bilginin sana geçeceğine işaret eder."],
+        ["Rüyada ağlayan yaşlı kadın görmek", "Ağlayan yaşlı kadın, uzun süredir taşıdığın bir yükün bitmek üzere olduğunu anlatır."],
+        ["Rüyada kendini yaşlı kadın olarak görmek", "Kendini yaşlanmış görmek uzun ömre ve olgunlaştığın bir döneme yorulur."]
+      ],
+      "good": "İyiye yorulur. Yaşlı kadın rüyası tecrübe ve iyi tavsiye demektir.",
+      "match": ["yaşlı kadın", "yaşlı bir kadın", "ihtiyar kadın", "nineye benzeyen", "kocakarı"]
+    },
+    "en": {
+      "name": "Old woman",
+      "title": "Dreaming of an old woman",
+      "short": "Dreaming of an old woman points to experience, patience and getting advice that turns out to be useful.",
+      "meaning": [
+        "Old dream books see an elderly woman as wisdom and long life. A kind, smiling old woman suggests your affairs will settle and a wish you've held for a long time will come true. Taking something from her or eating with her is read as plenty and good news.",
+        "In dreams an old woman often stands for your own wise inner voice. You may already know what to do about something but find it hard to trust yourself. Listen to her. Visiting an older person you know could also do you more good than you'd expect."
+      ],
+      "variants": [
+        ["Talking with an old woman", "Advice that will point you the right way."],
+        ["An old woman giving you something", "Something valuable or some knowledge being passed on to you."],
+        ["An old woman crying", "A long-carried weight is nearly ready to be put down."],
+        ["Seeing yourself as an old woman", "Long life and a period of growing wiser."]
+      ],
+      "good": "A good sign: experience and good advice.",
+      "match": ["old woman", "elderly woman", "old lady", "old women"]
+    }
+  },
+  {
+    "id": "old-man",
+    "cat": "people",
+    "related": ["old-woman", "wise-old-man", "grandfather", "unknown-man"],
+    "tr": {
+      "name": "Yaşlı adam",
+      "title": "Rüyada yaşlı adam görmek",
+      "short": "Rüyada yaşlı bir adam görmek akıl, deneyim ve beklediğin bir işin olgunlaşması olarak yorumlanır.",
+      "meaning": [
+        "Yaşlı adam, rüya tabirlerinde tecrübe ve kalıcı başarı olarak görülür. Güler yüzlü, düzgün giyimli bir yaşlı adam, işlerinde sağlam bir ilerlemeye ve uzun vadeli bir planın tutacağına yorulur. Onun sana yol tarif etmesi, kafandaki karışıklığın çözüleceğine işaret sayılır.",
+        "Bu rüya çoğu zaman acele ettiğin bir konuyu yavaşlatman gerektiğini anlatır. Yaşlı adamın sakinliği, bazı işlerin zamanla oturacağını hatırlatır. Bir karar için tecrübeli birinin fikrini almak, bu hafta işini kolaylaştırabilir."
+      ],
+      "variants": [
+        ["Rüyada yaşlı adamla konuşmak", "Yaşlı bir adamla konuşmak, işine yarayacak bir bilgi ya da tavsiye alacağına yorulur."],
+        ["Rüyada yaşlı adamın yol göstermesi", "Yol göstermesi, kararsız kaldığın bir konuda doğru yönü bulacağına işaret eder."],
+        ["Rüyada hasta yaşlı adam görmek", "Hasta bir yaşlı, biraz yavaşlayıp dinlenmen gerektiğini anlatır."],
+        ["Rüyada yaşlı adamın gülmesi", "Gülen yaşlı adam, uzun süren bir sıkıntının tatlı bir sonla biteceğine yorulur."]
+      ],
+      "good": "İyiye yorulur. Yaşlı adam rüyası akıl ve olgunluk demektir.",
+      "match": ["yaşlı adam", "yaşlı bir adam", "ihtiyar", "ihtiyar adam", "amca yaşında"]
+    },
+    "en": {
+      "name": "Old man",
+      "title": "Dreaming of an old man",
+      "short": "Dreaming of an old man stands for good sense, experience and something you've been waiting on finally ripening.",
+      "meaning": [
+        "Dream books read an elderly man as experience and lasting success. A smiling, neatly dressed old man suggests steady progress and a long-term plan that will hold. If he gives you directions, the confusion in your head is about to clear.",
+        "This dream often says to slow down on something you're rushing. His calm is a hint that some things settle with time. Asking someone experienced for their view on a decision could make your week easier."
+      ],
+      "variants": [
+        ["Talking with an old man", "Useful information or advice."],
+        ["An old man showing you the way", "Finding the right direction when you're unsure."],
+        ["A sick old man", "A cue to slow down and rest."],
+        ["An old man laughing", "A long worry ending on a sweet note."]
+      ],
+      "good": "A good sign: wisdom and maturity.",
+      "match": ["old man", "elderly man", "old men", "old guy"]
+    }
+  },
+  {
+    "id": "neighbour",
+    "cat": "people",
+    "related": ["guest", "stranger", "sister-in-law-elti", "crowd"],
+    "tr": {
+      "name": "Komşu",
+      "title": "Rüyada komşu görmek",
+      "short": "Rüyada komşu görmek yakın çevrende dayanışma, kapına gelecek bir haber ve günlük hayatında küçük güzellikler olarak yorumlanır.",
+      "meaning": [
+        "Komşu, rüya tabirlerinde gündelik hayatın ve yakın çevrenin aynasıdır. Güler yüzlü bir komşu, mahallende ya da apartmanında huzura, ihtiyaç anında yardım bulacağına yorulur. Komşunun sana yemek getirmesi, kapına bolluk ve güzel bir haber geleceği şeklinde okunur.",
+        "Komşu rüyası genelde evinde ve çevrende ne kadar rahat hissettiğinle ilgilidir. Yeni taşındıysan ya da çevrene yabancı hissediyorsan rüya bağ kurma isteğini anlatabilir. Bir selam, bir tabak kurabiye ya da kapıda iki dakikalık sohbet çok şeyi değiştirir."
+      ],
+      "variants": [
+        ["Rüyada komşuyla kavga etmek", "Komşuyla kavga, tabirlerde tersine yorulur ve aradaki bir sorunun çözüleceğine işaret eder."],
+        ["Rüyada komşunun evine gitmek", "Komşuya gitmek, çevrende yeni bir dostluk kuracağına ya da keyifli bir sohbete yorulur."],
+        ["Rüyada komşunun taşınması", "Komşunun taşınması, yakın çevrende bir değişiklik ve yeni yüzler olarak yorumlanır."],
+        ["Rüyada eski komşunu görmek", "Eski komşu, geçmişte yaşadığın bir yere ve o günlerin rahatlığına özlemi anlatır."]
+      ],
+      "good": "İyiye yorulur. Komşu rüyası dayanışma ve gündelik huzur demektir.",
+      "match": ["komşu", "komşum", "komşular", "komşumuz", "üst kat komşusu", "alt kat komşusu"]
+    },
+    "en": {
+      "name": "Neighbour",
+      "title": "Dreaming of a neighbour",
+      "short": "Dreaming of a neighbour points to support close to home, news arriving at your door and small everyday joys.",
+      "meaning": [
+        "Neighbours in dream books mirror your everyday life and the people closest to your door. A friendly neighbour suggests calm in your building or street and help when you need it. A neighbour bringing you food is read as plenty and good news at your door.",
+        "This dream is usually about how at home you feel where you live. If you've just moved, or feel like a stranger in your area, it may show a wish to connect. A hello, a plate of biscuits or a two-minute chat on the landing changes a lot."
+      ],
+      "variants": [
+        ["Arguing with a neighbour", "Read in reverse: a problem between you getting solved."],
+        ["Visiting a neighbour", "A new friendship nearby or a nice chat."],
+        ["A neighbour moving away", "Change in your close surroundings and new faces."],
+        ["A former neighbour", "Missing a place you used to live and how easy it felt."]
+      ],
+      "good": "A good sign: solidarity and everyday peace.",
+      "match": ["neighbour", "neighbor", "neighbours", "neighbors", "next door"]
+    }
+  },
+  {
+    "id": "enemy",
+    "cat": "people",
+    "related": ["someone-who-hurt-you", "fighting-with-friend", "ex-friend", "thief"],
+    "tr": {
+      "name": "Düşman",
+      "title": "Rüyada düşman görmek",
+      "short": "Rüyada düşman görmek tabirlerde çoğunlukla zorlukların üstesinden gelmeye ve sana karşı olan bir durumun lehine dönmesine yorulur.",
+      "meaning": [
+        "Eski tabirlerde düşmanı rüyada görmek, ona karşı üstün geleceğine ve seni yoran bir meselenin sonunda senin lehine biteceğine yorulur. Düşmanla barışmak, uzun süren bir gerginliğin yumuşamasına, ondan kaçmak ise artık o meseleye enerji harcamayacağına işaret sayılır.",
+        "Rüyadaki düşman her zaman gerçek bir kişi değildir. Bazen bir alışkanlık, bir korku ya da kendi içindeki eleştirel sestir. Kimi ya da neyi temsil ettiğini düşün. Gerçek biriyse, sınırlarını korumak ve gereksiz tartışmaya girmemek seni en çok rahatlatacak şey."
+      ],
+      "variants": [
+        ["Rüyada düşmanla barışmak", "Barışmak, bir anlaşmazlığın sona ereceğine ve içinde bir rahatlama olacağına yorulur."],
+        ["Rüyada düşmanı yenmek", "Düşmanı yenmek, zorlandığın bir işte başarıya ve özgüvenin artmasına işaret eder."],
+        ["Rüyada düşmanın gülmesi", "Gülen düşman, kafana taktığın bir dedikodunun aslı astarı olmadığının ortaya çıkacağına yorulur."],
+        ["Rüyada düşmandan kaçmak", "Kaçmak, gereksiz bir çatışmadan uzak durmayı seçtiğini ve bunun doğru olduğunu anlatır."]
+      ],
+      "good": "Çoğunlukla iyiye yorulur. Düşman rüyası zorluğun lehine dönmesi demektir.",
+      "match": ["düşman", "düşmanım", "düşmanlar", "rakibim", "bana düşman"]
+    },
+    "en": {
+      "name": "Enemy",
+      "title": "Dreaming of an enemy",
+      "short": "Dreaming of an enemy is mostly read as overcoming difficulties and a situation that was against you turning in your favour.",
+      "meaning": [
+        "Old dream books say seeing an enemy means you'll come out on top and a draining matter will end in your favour. Making peace with them points to a long tension softening. Running from them means you won't waste more energy on it.",
+        "The enemy in a dream isn't always a real person. Sometimes it's a habit, a fear or your own inner critic. Think about who or what it stands for. If it is someone real, protecting your boundaries and skipping pointless arguments will bring you the most relief."
+      ],
+      "variants": [
+        ["Making peace with an enemy", "A disagreement ending and relief inside you."],
+        ["Defeating an enemy", "Success in something hard and a boost in confidence."],
+        ["An enemy laughing", "Gossip you've worried about turning out to be baseless."],
+        ["Running from an enemy", "Choosing to stay out of a pointless conflict, which is the right call."]
+      ],
+      "good": "Mostly a good sign: difficulties turning your way.",
+      "match": ["enemy", "enemies", "rival", "nemesis"]
+    }
+  },
+  {
+    "id": "someone-who-hurt-you",
+    "cat": "people",
+    "related": ["enemy", "ex-partner", "ex-friend", "fighting-with-friend"],
+    "tr": {
+      "name": "Seni üzen biri",
+      "title": "Rüyada seni üzen birini görmek",
+      "short": "Rüyada seni kırmış birini görmek, o yaranın iyileşmeye başladığını ve duygularını yeniden düzenlediğini anlatır.",
+      "meaning": [
+        "Seni üzmüş, kırmış birini rüyada görmek eski tabirlerde o kişiden gelecek bir özrün ya da aradaki meselenin kapanmasının işareti sayılır. Rüyada ona karşı sakin kalabildiysen bu, artık o olayın seni eskisi kadar etkilemeyeceğine yorulur.",
+        "Zihin, yarım kalan duyguları uykuda işler. Bu kişiyi görmek, onu affetmen ya da onunla görüşmen gerektiği anlamına gelmez. Sadece içindeki duygunun hâlâ bir yeri olduğunu gösterir. Ona söylemek istediklerini bir kâğıda yazmak, göndermesen bile içini hafifletir."
+      ],
+      "variants": [
+        ["Rüyada seni üzen kişinin özür dilemesi", "Özür dilemesi, içindeki kırgınlığın yumuşadığına ve rahatlayacağına yorulur."],
+        ["Rüyada seni üzen kişiyle tartışmak", "Tartışmak, söyleyemediğin şeyleri dile getirme ihtiyacını anlatır. Söyleyince hafiflersin."],
+        ["Rüyada seni üzen kişiyi mutsuz görmek", "Onu mutsuz görmek, olayın onun için de kolay olmadığını sezdiğini gösterir."],
+        ["Rüyada seni üzen kişiyi görmezden gelmek", "Onu görmezden gelmek, o sayfayı kapatmaya hazır olduğuna işaret eder."]
+      ],
+      "good": "İyiye yorulur. Bu rüya çoğu zaman bir yaranın kapanmaya başladığını gösterir.",
+      "match": ["beni üzen", "beni kıran", "kalbimi kıran", "beni incitmiş", "bana kötülük yapan"]
+    },
+    "en": {
+      "name": "Someone who hurt you",
+      "title": "Dreaming of someone who hurt you",
+      "short": "Dreaming of someone who hurt you usually shows the wound starting to heal and your feelings finding a new order.",
+      "meaning": [
+        "In old dream readings, seeing someone who hurt you points to an apology coming or the matter between you finally closing. If you stayed calm around them in the dream, the episode won't affect you the way it used to.",
+        "The mind works on unfinished feelings while you sleep. Seeing them doesn't mean you must forgive or contact them. It shows the feeling still takes up some room. Writing down what you'd like to say to them, even if you never send it, can lighten that."
+      ],
+      "variants": [
+        ["Them apologising", "Your hurt softening and relief coming."],
+        ["Arguing with them", "A need to say what you never got to. Saying it, even on paper, helps."],
+        ["Seeing them unhappy", "You sense it wasn't easy for them either."],
+        ["Ignoring them", "You're ready to close that chapter."]
+      ],
+      "good": "A good sign: often a wound beginning to close.",
+      "match": ["someone who hurt me", "person who hurt me", "broke my heart", "who betrayed me"]
+    }
+  },
+  {
+    "id": "someone-who-died",
+    "cat": "people",
+    "related": ["deceased-relative-talking", "deceased-alive", "deceased-friend", "lost-touch"],
+    "tr": {
+      "name": "Ölmüş biri",
+      "title": "Rüyada ölmüş birini görmek",
+      "short": "Rüyada ölmüş birini görmek tabirlerde uzun ömür, özlem ve o kişiyle ilgili güzel bir hatıranın canlanması olarak yorumlanır.",
+      "meaning": [
+        "Halk arasında ölmüş birini rüyada görmek iyiye yorulur. Kişi sakin, güler yüzlü ve temiz giyimliyse bu, onun huzurlu olduğuna ve senin de bir sıkıntıdan kurtulacağına işaret sayılır. Eski tabirlerde bu rüya, rüyayı görene uzun ömür olarak da okunur.",
+        "Kaybettiğimiz insanlar rüyaya en çok onları özlediğimizde ya da onların varlığına ihtiyaç duyduğumuzda gelir. Bir kokusu, bir şarkısı, bir yıldönümü bu rüyayı getirebilir. Onunla ilgili güzel bir anıyı birine anlatmak, özlemi biraz hafifletir."
+      ],
+      "variants": [
+        ["Rüyada ölmüş birinin gülmesi", "Gülen biri, onun rahat olduğuna ve seninle ilgili içinin rahat olduğuna yorulur."],
+        ["Rüyada ölmüş birine sarılmak", "Sarılmak, özlemin dinmesi ve uzun ömür olarak tabir edilir."],
+        ["Rüyada ölmüş birinin seni ziyaret etmesi", "Ziyaret etmesi, evine huzur gelmesine ve güzel bir haber almana işaret eder."],
+        ["Rüyada ölmüş birinin üzgün olması", "Üzgün görünmesi, onu daha sık anmak istediğini ya da içinde söylenmemiş bir şey kaldığını anlatır."]
+      ],
+      "good": "İyiye yorulur. Ölmüş birini huzurlu görmek uzun ömür ve rahatlama demektir.",
+      "match": ["ölmüş biri", "ölen biri", "ölü", "vefat eden", "ölmüş birini", "rahmetli"]
+    },
+    "en": {
+      "name": "Someone who died",
+      "title": "Dreaming of someone who has died",
+      "short": "Dreaming of someone who has passed away is read as long life, missing them and a fond memory coming back to life.",
+      "meaning": [
+        "In Turkish folk tradition dreaming of someone who has died is a good sign. If they look calm, smiling and well dressed, they're said to be at peace and you'll be free of a worry. Old dream books also read it as long life for the dreamer.",
+        "The people we've lost tend to visit when we miss them or need them close. A smell, a song or an anniversary can bring them back at night. Telling someone a happy story about them makes the missing easier to carry."
+      ],
+      "variants": [
+        ["Them smiling", "They're at ease, and so is their heart about you."],
+        ["Hugging them", "Longing easing, and long life."],
+        ["Them visiting you", "Peace coming into your home and good news."],
+        ["Them looking sad", "You'd like to remember them more, or something was left unsaid."]
+      ],
+      "good": "A good sign: long life and relief.",
+      "match": ["someone who died", "dead person", "deceased", "person who passed away"]
+    }
+  },
+  {
+    "id": "future-self",
+    "cat": "people",
+    "related": ["younger-self", "seeing-yourself", "old-woman", "unknown-woman"],
+    "tr": {
+      "name": "Gelecekteki sen",
+      "title": "Rüyada kendini yaşlanmış görmek",
+      "short": "Rüyada geleceğin ya da yaşlanmış hâlinle karşılaşmak uzun ömür, olgunluk ve şu anki kararlarının önemini anlatır.",
+      "meaning": [
+        "Kendini yaşlanmış görmek eski tabirlerde uzun ömür ve ileride rahat bir hayat olarak yorumlanır. Gelecekteki hâlin mutlu ve sakinse, bugün attığın adımların seni iyi bir yere götüreceğine işaret sayılır. Ondan bir öğüt duymak, içindeki sezginin doğru yolu bildiğine yorulur.",
+        "Bu tür rüyalar çoğu zaman büyük bir kararın eşiğindeyken gelir: okul, iş, taşınma. Zihnin, on yıl sonraki seni düşünerek bugünü tartıyor. Kendine şu soruyu sormayı dene: o hâlim bu kararım için bana teşekkür eder miydi. Cevap çoğu zaman netleşir."
+      ],
+      "variants": [
+        ["Rüyada gelecekteki kendinle konuşmak", "Gelecekteki hâlinle konuşmak, bir konuda doğru kararı vereceğine ve içinin rahatlayacağına yorulur."],
+        ["Rüyada kendini çok yaşlı görmek", "Çok yaşlı görmek, uzun ve dolu bir ömre işaret eder."],
+        ["Rüyada gelecekteki hâlini mutsuz görmek", "Mutsuz bir gelecek hâli, değiştirmek istediğin bir alışkanlığı anlatır. Bugünden küçük bir değişiklik yeter."],
+        ["Rüyada kendini başarılı biri olarak görmek", "Gelecekte başarılı görmek, emeğinin karşılığını alacağına ve hedefine yaklaştığına yorulur."]
+      ],
+      "good": "İyiye yorulur. Gelecekteki hâlini görmek uzun ömür ve doğru yol demektir.",
+      "match": ["gelecekteki ben", "kendimi yaşlı", "yaşlanmış halim", "gelecekteki halim", "kendimi yaşlanmış"]
+    },
+    "en": {
+      "name": "Future self",
+      "title": "Dreaming of your future self",
+      "short": "Meeting your future or older self in a dream points to long life, maturity and how much today's choices matter.",
+      "meaning": [
+        "Seeing yourself older is traditionally read as long life and comfort later on. If your future self looks happy and calm, the steps you're taking now are leading somewhere good. Hearing advice from them suggests your instincts already know the way.",
+        "These dreams often come on the edge of a big decision: school, work, a move. Your mind is weighing today by imagining you in ten years. Try asking: would that version of me thank me for this choice? The answer often becomes clear."
+      ],
+      "variants": [
+        ["Talking with your future self", "Making the right call and feeling settled about it."],
+        ["Seeing yourself very old", "A long, full life."],
+        ["Your future self looking unhappy", "A habit you'd like to change. One small change today is enough."],
+        ["Seeing yourself successful", "Your effort will pay off and you're closer to your goal than you think."]
+      ],
+      "good": "A good sign: long life and the right path.",
+      "match": ["future self", "older self", "older version of me", "myself old", "future me"]
+    }
+  },
+  {
+    "id": "younger-self",
+    "cat": "people",
+    "related": ["future-self", "childhood-friend", "child", "seeing-yourself"],
+    "tr": {
+      "name": "Çocukluk hâlin",
+      "title": "Rüyada kendini çocuk olarak görmek",
+      "short": "Rüyada kendini çocuk olarak görmek yenilenme, saf bir sevinç ve kendine şefkat göstermen gerektiği şeklinde yorumlanır.",
+      "meaning": [
+        "Kendini çocuk ya da genç hâlinle görmek, tabirlerde dertlerin hafifleyeceğine ve yeni bir başlangıca yorulur. Çocukluk hâlinin neşeli olması, önünde kaygısız ve rahat günler olduğuna işaret sayılır. Eski evinde ya da okulunda kendini küçük görmek, köklerinden güç alacağın bir döneme yorulur.",
+        "Bu rüya çoğu zaman yetişkin hayatın yükü ağırlaştığında gelir. Küçük sen, belki oyun, belki dinlenme, belki de sadece sarılmak istiyor. Çocukken sevdiğin bir şeyi bu hafta yeniden yap: resim çizmek, bisiklete binmek, bir çizgi film izlemek. Kendine o yaşta nasıl davranılmasını isterdiysen öyle davran."
+      ],
+      "variants": [
+        ["Rüyada çocukluk hâlinle konuşmak", "Küçük hâlinle konuşmak, eski bir kırgınlığı onarmaya ve kendinle barışmaya işaret eder."],
+        ["Rüyada kendini ağlayan bir çocuk olarak görmek", "Ağlayan çocuk hâlin, ihmal ettiğin bir duygunun ilgi beklediğini anlatır."],
+        ["Rüyada kendini lise çağında görmek", "Lise yıllarına dönmek, yarım kalmış bir hevesi tamamlama fırsatı olarak yorumlanır."],
+        ["Rüyada küçük hâline sarılmak", "Küçük hâline sarılmak, kendine karşı daha şefkatli olacağın bir döneme yorulur."]
+      ],
+      "good": "İyiye yorulur. Çocukluk hâlini görmek yenilenme ve hafiflik demektir.",
+      "match": ["kendimi çocuk", "çocukluğum", "küçüklüğüm", "çocukken ben", "kendimi küçük"]
+    },
+    "en": {
+      "name": "Younger self",
+      "title": "Dreaming of your younger self",
+      "short": "Seeing yourself as a child in a dream points to renewal, simple joy and a need to be kinder to yourself.",
+      "meaning": [
+        "Seeing yourself as a child or teenager is traditionally read as worries easing and a fresh start. If your younger self is cheerful, carefree days are ahead. Seeing yourself small in your old house or school suggests drawing strength from your roots.",
+        "This dream tends to come when adult life gets heavy. The little you may want play, rest or simply a hug. Do something you loved as a kid this week: draw, ride a bike, watch a cartoon. Treat yourself the way you wished to be treated at that age."
+      ],
+      "variants": [
+        ["Talking with your younger self", "Mending an old hurt and making peace with yourself."],
+        ["Seeing yourself as a crying child", "A feeling you've neglected wants attention."],
+        ["Being back in your teens", "A chance to finish an old passion you dropped."],
+        ["Hugging your younger self", "A kinder period with yourself ahead."]
+      ],
+      "good": "A good sign: renewal and lightness.",
+      "match": ["younger self", "myself as a child", "myself as a kid", "me as a child", "younger me", "inner child"]
+    }
+  },
+  {
+    "id": "thief",
+    "cat": "people",
+    "related": ["police-officer", "enemy", "stranger", "unknown-man"],
+    "tr": {
+      "name": "Hırsız",
+      "title": "Rüyada hırsız görmek",
+      "short": "Rüyada hırsız görmek tabirlerde çoğu zaman tersine yorulur ve kaybettiğin bir şeyin geri gelmesi ya da vaktini çalan bir şeyi fark etmek olarak okunur.",
+      "meaning": [
+        "Eski rüya tabirlerinde hırsız korkutucu değil, aksine bir uyarı ve fırsat olarak görülür. Hırsızı yakalamak, kaybettiğin bir şeyi ya da hakkını geri alacağına yorulur. Evden bir şey çalınması ise eve yeni bir şeyin gireceği şeklinde, tersinden okunur.",
+        "Hırsız rüyası çoğu zaman enerjini, zamanını ya da huzurunu çalan bir şeyi anlatır: bitmeyen bir telefon kaydırması, seni yoran bir ilişki, yetişemediğin işler. Bu hafta seni en çok neyin tükettiğine bak. Ona küçük bir sınır koymak bile iyi gelir."
+      ],
+      "variants": [
+        ["Rüyada hırsızı yakalamak", "Hırsızı yakalamak, hakkını alacağına ve bir sorunu çözeceğine yorulur."],
+        ["Rüyada eve hırsız girmesi", "Eve hırsız girmesi, tabirlerde tersine, eve gelecek bir bolluk ya da misafir olarak okunur."],
+        ["Rüyada hırsızın bir şey çalması", "Çalınan şey neyse, ona daha çok özen göstermen gerektiğini anlatır."],
+        ["Rüyada hırsızdan kaçmak", "Kaçmak, seni yoran bir durumdan uzaklaşma isteğini gösterir. Bunu yapmak senin elinde."]
+      ],
+      "good": "Kötüye yorulmaz. Hırsız rüyası çoğunlukla kaybın telafisi ve dikkat demektir.",
+      "match": ["hırsız", "hırsızlar", "hırsızlık", "soyguncu", "eve hırsız"]
+    },
+    "en": {
+      "name": "Thief",
+      "title": "Dreaming of a thief",
+      "short": "Dreaming of a thief is often read in reverse: something lost coming back, or noticing what's stealing your time.",
+      "meaning": [
+        "Old dream books don't treat a thief as frightening, more as a warning and an opportunity. Catching a thief means you'll get back something you lost, or what's fairly yours. Something being stolen from your home is read the other way round: something new coming in.",
+        "A thief dream often points to what's stealing your energy, time or peace: endless scrolling, a draining relationship, a to-do list you can't keep up with. Look at what wears you down most this week. Even a small limit on it helps."
+      ],
+      "variants": [
+        ["Catching a thief", "Getting what's yours and solving a problem."],
+        ["A burglar in your home", "Read in reverse: plenty or a guest arriving."],
+        ["A thief stealing something", "Whatever was taken deserves more care from you."],
+        ["Running from a thief", "A wish to step away from something draining. That's within your power."]
+      ],
+      "good": "Not a bad sign: mostly loss made good and a nudge to pay attention.",
+      "match": ["thief", "thieves", "burglar", "robber", "robbery", "stolen"]
+    }
+  },
+  {
+    "id": "beggar",
+    "cat": "people",
+    "related": ["stranger", "old-man", "wise-old-man", "thief"],
+    "tr": {
+      "name": "Dilenci",
+      "title": "Rüyada dilenci görmek",
+      "short": "Rüyada dilenci görmek tabirlerde tersine yorulur ve bolluğa, iyilik yapma fırsatına ve bir yükten kurtulmaya işaret eder.",
+      "meaning": [
+        "Eski tabirlerde dilenci görmek, şaşırtıcı biçimde bolluğa yorulur. Dilenciye bir şey vermek, yaptığın iyiliğin kat kat geri döneceğine ve işlerinin açılacağına işaret sayılır. Dilencinin teşekkür etmesi, yakında sevineceğin bir haber olarak okunur.",
+        "Dilenci rüyası bazen yardım istemekte zorlandığın dönemlerde gelir. Belki bir konuda desteğe ihtiyacın var ama kimseye yük olmak istemiyorsun. İstemek zayıflık değil. Bazen de rüya, çevrende gerçekten yardıma ihtiyacı olan birini fark etmeni ister."
+      ],
+      "variants": [
+        ["Rüyada dilenciye para vermek", "Dilenciye para vermek, iyiliğin karşılığını alacağına ve bolluğa yorulur."],
+        ["Rüyada kendini dilenci olarak görmek", "Kendini dilenci görmek, tabirlerde tersine, maddi durumunun düzeleceğine işaret eder."],
+        ["Rüyada dilencinin evine gelmesi", "Kapıya gelen dilenci, eve gelecek bir misafir ya da beklenmedik bir kazanç olarak yorumlanır."],
+        ["Rüyada dilenciyi geri çevirmek", "Geri çevirmek, birine karşı fazla sert davrandığını düşündüğünü anlatabilir."]
+      ],
+      "good": "İyiye yorulur. Dilenci rüyası çoğunlukla bolluk ve iyiliğin karşılığı demektir.",
+      "match": ["dilenci", "dilenciler", "dilenen", "dileniyordu", "evsiz"]
+    },
+    "en": {
+      "name": "Beggar",
+      "title": "Dreaming of a beggar",
+      "short": "Dreaming of a beggar is read in reverse, as plenty, a chance to be kind and a weight being lifted.",
+      "meaning": [
+        "Surprisingly, old dream books read a beggar as a sign of plenty. Giving a beggar something means your kindness will come back to you many times over and things will open up. A beggar thanking you points to happy news soon.",
+        "This dream sometimes appears when asking for help feels hard. You might need support with something but don't want to be a burden. Asking isn't weakness. Sometimes the dream simply wants you to notice someone nearby who genuinely needs a hand."
+      ],
+      "variants": [
+        ["Giving money to a beggar", "Kindness rewarded and plenty."],
+        ["Being a beggar yourself", "Read in reverse: your finances improving."],
+        ["A beggar at your door", "A guest or an unexpected gain."],
+        ["Turning a beggar away", "You feel you were too harsh with someone."]
+      ],
+      "good": "A good sign: mostly plenty and kindness returned.",
+      "match": ["beggar", "beggars", "begging", "homeless person"]
+    }
+  },
+  {
+    "id": "wise-old-man",
+    "cat": "people",
+    "related": ["old-man", "grandfather", "teacher", "deceased-grandfather"],
+    "tr": {
+      "name": "Aksakallı dede",
+      "title": "Rüyada aksakallı dede görmek",
+      "short": "Rüyada aksakallı bir dede görmek yol gösterilmek, beklenen bir müjde ve zor bir konuda doğru cevabı bulmak olarak yorumlanır.",
+      "meaning": [
+        "Anadolu masallarında ve halk anlatılarında aksakallı dede, zor anda ortaya çıkıp kahramana yol gösteren bilge kişidir. Rüyada onu görmek de bu yüzden iyiye yorulur: sıkıştığın bir konuda bir çıkış yolu bulacağına, beklediğin bir müjdenin geleceğine işaret sayılır. Onun söylediği söz, dikkatle hatırlanacak bir ipucu kabul edilir.",
+        "Aksakallı dede çoğu zaman senin içindeki sakin ve bilge sesi temsil eder. Kafan karışıkken rüyana girmesi, cevabın zaten sende olduğunu gösterir. Uyanınca aklında kalan cümleyi yaz. Gün içinde bir yürüyüş yapıp o cümleyi düşünmek işini kolaylaştırabilir."
+      ],
+      "variants": [
+        ["Rüyada aksakallı dedenin konuşması", "Söyledikleri, masallardaki gibi işine yarayacak bir ipucu ya da öğüt olarak yorumlanır."],
+        ["Rüyada aksakallı dedenin bir şey vermesi", "Ondan bir şey almak, sana gelecek bir şans ya da beklenmedik bir yardım olarak tabir edilir."],
+        ["Rüyada aksakallı dedenin yol göstermesi", "Yol göstermesi, kararsız kaldığın bir konuda doğru yönü bulacağına işaret eder."],
+        ["Rüyada beyaz giyimli yaşlı adam görmek", "Beyazlar içinde bir yaşlı, ferahlık, temiz bir sayfa ve iç huzuru olarak yorumlanır."]
+      ],
+      "good": "Çok iyiye yorulur. Aksakallı dede yol gösterme ve müjde demektir.",
+      "match": ["aksakallı", "aksakallı dede", "beyaz sakallı", "nur yüzlü", "bilge"]
+    },
+    "en": {
+      "name": "Wise old man",
+      "title": "Dreaming of a wise old man with a white beard",
+      "short": "Dreaming of a wise, white-bearded old man points to guidance, good news on its way and finding the answer to a hard question.",
+      "meaning": [
+        "In Anatolian folk tales the white-bearded old man, the aksakallı dede, is the wise figure who appears at the hardest moment and shows the hero the way. So seeing him in a dream is a good sign: you'll find a way out of a tight spot and some welcome news is coming. Whatever he says is treated as a clue worth remembering.",
+        "He often stands for the calm, wise voice inside you. If he showed up while you're confused, the answer is probably already yours. Write down whatever sentence you remember. Thinking it over on a walk could make things much clearer."
+      ],
+      "variants": [
+        ["The old man speaking to you", "As in the tales, a useful clue or piece of advice."],
+        ["The old man giving you something", "Luck or unexpected help coming your way."],
+        ["The old man showing you the way", "Finding the right direction on something you're torn about."],
+        ["An old man dressed in white", "Relief, a clean page and inner calm."]
+      ],
+      "good": "A very good sign: guidance and good news.",
+      "match": ["wise old man", "white beard", "white-bearded", "sage", "old wise man"]
+    }
+  },
+  {
+    "id": "guest",
+    "cat": "people",
+    "related": ["neighbour", "crowd", "stranger", "lost-touch"],
+    "tr": {
+      "name": "Misafir",
+      "title": "Rüyada misafir görmek",
+      "short": "Rüyada misafir görmek eve gelecek bir haber, bolluk ve hayatına girecek yeni bir gelişme olarak yorumlanır.",
+      "meaning": [
+        "Misafir, Türk kültüründe hep sevinçle karşılanır ve rüya tabirlerinde de iyiye yorulur. Kapına güler yüzlü misafirler gelmesi, evine bolluk ve güzel haberler gireceğine işaret sayılır. Misafire ikram etmek, cömertliğinin karşılığını alacağın şeklinde okunur.",
+        "Misafir rüyası bazen hayatına girecek yeni bir fikri, insanı ya da durumu anlatır. Evini hazırlamak gibi, kendini de yeni bir şeye hazırlıyor olabilirsin. Kalabalık bir misafirlik seni yorduysa, sınırlarına dikkat etmen gerektiğini de hatırlatabilir."
+      ],
+      "variants": [
+        ["Rüyada eve çok misafir gelmesi", "Çok misafir, bolluk, kalabalık bir kutlama ya da sevinçli bir haber olarak yorumlanır."],
+        ["Rüyada habersiz misafir gelmesi", "Habersiz misafir, beklemediğin bir yerden gelecek sürpriz bir gelişmeye işaret eder."],
+        ["Rüyada misafirliğe gitmek", "Misafirliğe gitmek, yeni bir çevreye girmek ya da güzel bir davet olarak tabir edilir."],
+        ["Rüyada misafire yemek hazırlamak", "Misafire yemek hazırlamak, emeğinin takdir göreceğine ve evine neşe geleceğine yorulur."]
+      ],
+      "good": "İyiye yorulur. Misafir rüyası bolluk ve güzel haber demektir.",
+      "match": ["misafir", "misafirler", "misafirlik", "konuk", "eve misafir"]
+    },
+    "en": {
+      "name": "Guest",
+      "title": "Dreaming of guests",
+      "short": "Dreaming of guests points to news arriving at your home, plenty and something new entering your life.",
+      "meaning": [
+        "Guests are always welcomed warmly in Turkish culture, and dream books read them kindly too. Smiling guests at your door suggest plenty and good news coming into the house. Serving them food or tea means your generosity will be returned.",
+        "A guest in a dream can also stand for a new idea, person or situation arriving in your life. Just as you'd tidy the house, you may be getting yourself ready for something. If the crowd of guests wore you out, it might be a gentle note about your own limits."
+      ],
+      "variants": [
+        ["Lots of guests arriving", "Plenty, a big celebration or happy news."],
+        ["Unexpected guests", "A surprise development from where you didn't expect it."],
+        ["Visiting someone as a guest", "Joining a new circle or a lovely invitation."],
+        ["Cooking for guests", "Your effort being appreciated and laughter at home."]
+      ],
+      "good": "A good sign: plenty and good news.",
+      "match": ["guest", "guests", "visitor", "visitors", "company over"]
+    }
+  },
+  {
+    "id": "stepmother",
+    "cat": "people",
+    "related": ["mother", "father", "mother-in-law", "aunt-teyze"],
+    "tr": {
+      "name": "Üvey anne",
+      "title": "Rüyada üvey anne görmek",
+      "short": "Rüyada üvey anne görmek aile içinde yeni dengeler, uyum sağlamak ve beklemediğin bir yerden şefkat görmek olarak yorumlanır.",
+      "meaning": [
+        "Masallar üvey anneyi sert gösterse de rüya tabirleri daha yumuşaktır. Güler yüzlü bir üvey anne, aile içinde yeni bir düzene alışacağına ve beklemediğin birinden destek göreceğine yorulur. Onunla anlaşmak, değişen bir duruma kolayca uyum sağlayacağına işaret sayılır.",
+        "Üvey annen olsun ya da olmasın, bu rüya genelde hayatındaki bir değişikliğe uyum sağlamaya çalıştığında gelir: yeni bir iş ortamı, yeni bir ev, yeni insanlar. Kendini dışarıda hissettiysen bu doğal. Zaman tanıdıkça yeni dengeler oturur."
+      ],
+      "variants": [
+        ["Rüyada üvey annenin iyi davranması", "İyi davranması, beklemediğin bir yerden şefkat ve anlayış göreceğine yorulur."],
+        ["Rüyada üvey anneyle kavga etmek", "Kavga, aile içinde biriken bir konunun konuşularak çözüleceğine işaret eder."],
+        ["Rüyada üvey annen yokken üvey anne görmek", "Olmayan bir üvey anne, hayatında sana yabancı gelen yeni bir duruma alışmayı anlatır."],
+        ["Rüyada masaldaki gibi kötü bir üvey anne görmek", "Masal gibi bir üvey anne, bir ortamda kendini değersiz hissettiğini gösterir. Kendi değerini hatırlamak iyi gelir."]
+      ],
+      "good": "Çoğunlukla iyiye yorulur. Üvey anne rüyası uyum ve yeni dengeler demektir.",
+      "match": ["üvey anne", "üvey annem", "babamın eşi"]
+    },
+    "en": {
+      "name": "Stepmother",
+      "title": "Dreaming of a stepmother",
+      "short": "Dreaming of a stepmother points to new family balances, adapting to change and kindness from an unexpected place.",
+      "meaning": [
+        "Fairy tales give stepmothers a hard time, but dream readings are gentler. A friendly stepmother suggests you'll get used to a new order in the family and find support from someone you didn't expect. Getting along with her means adapting easily to a changing situation.",
+        "Whether or not you have one, this dream usually comes while you're adjusting to change: a new workplace, a new home, new people. Feeling a bit on the outside is natural. Given time, new balances settle in."
+      ],
+      "variants": [
+        ["A kind stepmother", "Tenderness and understanding from an unexpected source."],
+        ["Arguing with a stepmother", "A built-up family matter being talked through."],
+        ["A stepmother you don't have", "Getting used to something unfamiliar in your life."],
+        ["A wicked, fairy-tale stepmother", "Feeling undervalued somewhere. Remembering your own worth helps."]
+      ],
+      "good": "Mostly a good sign: adapting and finding new balance.",
+      "match": ["stepmother", "stepmom", "step-mother", "stepmum"]
+    }
+  },
+  {
+    "id": "nephew-niece",
+    "cat": "people",
+    "related": ["child", "sister", "brother", "cousin"],
+    "tr": {
+      "name": "Yeğen",
+      "title": "Rüyada yeğenini görmek",
+      "short": "Rüyada yeğenini görmek aileden gelecek tatlı bir haber, neşe ve yeni neslin getirdiği umut olarak yorumlanır.",
+      "meaning": [
+        "Yeğen, rüya tabirlerinde aile bağlarının devamı ve neşe olarak görülür. Yeğenini sağlıklı ve güler yüzlü görmek, kardeşinden ya da aileden sevindirici bir haber alacağına yorulur. Yeğeninle oyun oynamak, kaygısız ve keyifli günlere işaret sayılır.",
+        "Teyze, hala ya da abla olmanın tatlı bir sorumluluğu vardır. Bu rüya, yeğeninle ilgilenme isteğini ya da ona örnek olma duygusunu yansıtabilir. Yeğenin küçükse ona küçük bir sürpriz yapmak, büyükse bir mesaj atmak ikinizi de sevindirir."
+      ],
+      "variants": [
+        ["Rüyada yeğeninle oynamak", "Yeğeninle oynamak, neşeli günler ve aile içinde yakınlaşma olarak yorumlanır."],
+        ["Rüyada yeğeninin ağlaması", "Ağlayan yeğen, onun küçük bir derdinin olduğunu ve senin desteğinin iyi geleceğini anlatır."],
+        ["Rüyada yeğeninin doğması", "Yeni bir yeğen, aileye gelecek bereket ve büyük bir sevinç olarak tabir edilir."],
+        ["Rüyada yeğenini büyümüş görmek", "Yeğenini büyümüş görmek, zamanın hızını fark etmen ve ailede yeni bir dönem olarak yorumlanır."]
+      ],
+      "good": "İyiye yorulur. Yeğen rüyası neşe ve aileden güzel haber demektir.",
+      "match": ["yeğen", "yeğenim", "yeğenler", "yeğenimi"]
+    },
+    "en": {
+      "name": "Niece or nephew",
+      "title": "Dreaming of your niece or nephew",
+      "short": "Dreaming of a niece or nephew points to sweet family news, laughter and the hope a new generation brings.",
+      "meaning": [
+        "Nieces and nephews in dreams stand for family ties carrying on, and for cheer. A healthy, smiling niece or nephew suggests happy news from a sibling or relative. Playing with them points to carefree, fun days.",
+        "Being an aunt comes with a sweet kind of responsibility. The dream may reflect a wish to spend time with them or to be a good example. If they're small, a little surprise would delight them. If they're older, a quick message works just as well."
+      ],
+      "variants": [
+        ["Playing with your niece or nephew", "Cheerful days and getting closer as a family."],
+        ["Your niece or nephew crying", "They have a small worry and your support would help."],
+        ["A new niece or nephew being born", "Blessings and real joy for the family."],
+        ["Seeing them all grown up", "Noticing how fast time moves and a new chapter in the family."]
+      ],
+      "good": "A good sign: laughter and happy family news.",
+      "match": ["niece", "nephew", "nieces", "nephews"]
+    }
+  },
+  {
+    "id": "grandchild",
+    "cat": "people",
+    "related": ["grandmother", "baby", "child", "nephew-niece"],
+    "tr": {
+      "name": "Torun",
+      "title": "Rüyada torun görmek",
+      "short": "Rüyada torun görmek uzun ömür, emeğin meyvesini görmek ve ailenin büyüyüp çoğalması olarak yorumlanır.",
+      "meaning": [
+        "Torun, eski tabirlerde uzun ve dolu bir ömrün en tatlı ödülü olarak görülür. Rüyada torun sevmek, emeğinin karşılığını göreceğine ve ailene sevinç geleceğine yorulur. Torununla oyun oynamak, gönül rahatlığı ve huzurlu yıllar demektir.",
+        "Henüz torun yaşında değilsen bu rüya, uzun vadeli planlarını, ileride kurmak istediğin hayatı anlatıyor olabilir. Bugün ektiğin tohumların yıllar sonra nasıl büyüyeceğini düşünüyorsun. Sabırlı olursan o meyveyi göreceksin."
+      ],
+      "variants": [
+        ["Rüyada torununu kucağına almak", "Torunu kucağa almak, uzun ömre ve ailede büyük bir sevince yorulur."],
+        ["Rüyada torunun doğması", "Torun doğması, ailenin büyümesine ve yeni bir neşeli döneme işaret eder."],
+        ["Rüyada torununla konuşmak", "Torunla konuşmak, genç birinden öğreneceğin taze bir bakış açısı olarak yorumlanır."],
+        ["Rüyada genç yaşta torun sahibi olmak", "Genç yaşta torun görmek, uzun vadeli bir planın beklenenden erken meyve vereceğine yorulur."]
+      ],
+      "good": "Çok iyiye yorulur. Torun rüyası uzun ömür ve aile sevinci demektir.",
+      "match": ["torun", "torunum", "torunlar", "torunlarım"]
+    },
+    "en": {
+      "name": "Grandchild",
+      "title": "Dreaming of a grandchild",
+      "short": "Dreaming of a grandchild points to long life, seeing your efforts bear fruit and the family growing.",
+      "meaning": [
+        "Old dream books treat a grandchild as the sweetest reward of a long, full life. Cuddling a grandchild in a dream means your efforts will pay off and joy will come to the family. Playing with them points to peace of mind and calm years.",
+        "If you're nowhere near grandparent age, the dream may be about your long-term plans and the life you want to build. You're thinking about how today's seeds will grow years from now. Be patient and you'll see the harvest."
+      ],
+      "variants": [
+        ["Holding a grandchild", "Long life and a big family celebration."],
+        ["A grandchild being born", "The family growing and a cheerful new chapter."],
+        ["Talking with a grandchild", "A fresh perspective you'll learn from someone younger."],
+        ["Having grandchildren while still young", "A long-term plan paying off sooner than expected."]
+      ],
+      "good": "A very good sign: long life and family joy.",
+      "match": ["grandchild", "grandchildren", "grandson", "granddaughter", "grandkids"]
+    }
+  }
+]

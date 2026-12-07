@@ -1,0 +1,1705 @@
+[
+  {
+    "id": "moving-house",
+    "cat": "events",
+    "related": [
+      "packing",
+      "buying-a-house",
+      "going-abroad",
+      "cleaning-house"
+    ],
+    "tr": {
+      "name": "Taşınmak",
+      "title": "Rüyada taşınmak",
+      "short": "Rüyada yeni bir eve taşınmak, hayatında yeni bir döneme geçişe yorulur; ev ne kadar ferahsa dönem de o kadar rahat geçer derler.",
+      "meaning": [
+        "Koliler, boşalan odalar ve yeni bir evin kapısı: taşınma rüyası çoğu zaman bir değişimin habercisi sayılır. Eski tabirlerde daha geniş ve aydınlık bir eve geçmek, işlerin açılmasına ve gönül ferahlığına yorulur. Daha küçük bir eve taşınmak ise sadeleşme ve gereksiz yüklerden kurtulma olarak okunur.",
+        "Okul, iş, arkadaş çevresi ya da kendi bakış açın değişiyor olabilir. Taşınma rüyası, eski düzeninden çıkıp yenisine alışmaya çalıştığını gösterir. Yeni evde nasıl hissettiğine dikkat et: rahatsan değişime hazırsın, yabancı geldiyse biraz zamana ihtiyacın var."
+      ],
+      "variants": [
+        [
+          "Rüyada eski evine taşınmak",
+          "Eski evine dönmek, geçmişteki bir dönemi ya da bir alışkanlığı özlediğine yorulur."
+        ],
+        [
+          "Rüyada büyük bir eve taşınmak",
+          "Ferah bir eve geçmek, işlerinin genişleyeceğine ve rahat bir döneme gireceğine işaret eder."
+        ],
+        [
+          "Rüyada başka şehre taşınmak",
+          "Başka bir şehre taşınmak, hayatında köklü bir değişiklik düşündüğünü gösterir. Yeni fırsatlara yorulur."
+        ],
+        [
+          "Rüyada taşınmak istememek",
+          "Taşınmaya direnmek, bir değişime henüz hazır olmadığını anlatır. Acele etmemek iyi olur."
+        ]
+      ],
+      "good": "Genelde iyiye yorulur. Yeni bir dönem ve ferahlama olarak okunur.",
+      "match": [
+        "taşınmak",
+        "taşındım",
+        "taşınıyordum",
+        "taşınıyorduk",
+        "yeni eve taşındık",
+        "ev değiştirdim",
+        "nakliye",
+        "koliler"
+      ]
+    },
+    "en": {
+      "name": "Moving house",
+      "title": "Dreaming of moving house",
+      "short": "Moving house in a dream points to entering a new phase of life; the roomier the new place, the easier that phase is said to be.",
+      "meaning": [
+        "Boxes, emptying rooms and the door of a new home: moving dreams usually announce change. Old readings say moving to a bigger, brighter place means things opening up and peace of mind. Moving somewhere smaller is read as simplifying and dropping unnecessary weight.",
+        "School, work, your friends or the way you see things might be changing. A moving dream shows you're leaving an old routine and settling into a new one. Notice how the new home felt: comfortable means you're ready, strange means you need a bit more time."
+      ],
+      "variants": [
+        [
+          "Moving back to your old home",
+          "Returning to an old home shows you miss a past period or habit."
+        ],
+        [
+          "Moving into a bigger house",
+          "A bigger house means your life will open up and a comfortable stretch will follow."
+        ],
+        [
+          "Moving to another city",
+          "Moving to a new city shows you're thinking of a big change. It points to new opportunities."
+        ],
+        [
+          "Not wanting to move",
+          "Resisting a move means you're not ready for a change yet. No need to rush."
+        ]
+      ],
+      "good": "Usually a good sign of a new chapter and more breathing room.",
+      "match": [
+        "moving house",
+        "moved house",
+        "moving",
+        "moved to a new house",
+        "new home",
+        "boxes",
+        "moving day"
+      ]
+    }
+  },
+  {
+    "id": "travelling",
+    "cat": "events",
+    "related": [
+      "packing",
+      "going-abroad",
+      "missing-a-flight",
+      "getting-lost"
+    ],
+    "tr": {
+      "name": "Yolculuk yapmak",
+      "title": "Rüyada yolculuk yapmak",
+      "short": "Rüyada bir yere gitmek ya da yolda olmak, hayatında bir hareketlenmeye ve yeni bir hedefe doğru ilerlemeye yorulur.",
+      "meaning": [
+        "Otobüs camından akan manzara, uzun bir tren yolu ya da yol kenarında bir mola: yolda olma rüyaları genelde hareketin işaretidir. Eski tabirlerde rahat geçen bir seyahat, işlerin kolaylaşmasına ve yeni insanlarla tanışmaya yorulur. Engebeli bir yol ise biraz sabır isteyen ama sonunda iyi biten bir süreç olarak okunur.",
+        "Yerinde saydığını hissettiğin bir dönemde bu rüya, bir değişiklik istediğini söylüyor olabilir. Ya da zaten bir şeyler başladı ve sen yoldasın. Kiminle gittiğine bak: yalnızsan kendi kararlarına güvenmeye başlıyorsun, kalabalıksan çevrenden destek göreceksin."
+      ],
+      "variants": [
+        [
+          "Rüyada trenle seyahat etmek",
+          "Trenle gitmek, planlı ve düzenli ilerleyen bir sürece yorulur."
+        ],
+        [
+          "Rüyada arabayla uzun yola çıkmak",
+          "Uzun bir araba yolculuğu, kendi hızında ilerleyeceğin bir döneme işaret eder."
+        ],
+        [
+          "Rüyada ailenle seyahat etmek",
+          "Ailenle yola çıkmak, birlikte geçireceğiniz güzel günlere ve aile içinde yakınlaşmaya yorulur."
+        ],
+        [
+          "Rüyada yolda kalmak",
+          "Yolda kalmak, bir işin kısa süre duraklayacağını anlatır. Yardım gelmesi hayırsız değil, iyi bir işarettir."
+        ],
+        [
+          "Rüyada nereye gittiğini bilmemek",
+          "Varış yerini bilmeden yolda olmak, yön arayışına ve merakına yorulur."
+        ]
+      ],
+      "good": "Genelde iyiye yorulur. Hareket, değişim ve yeni insanlar olarak okunur.",
+      "match": [
+        "yolculuk",
+        "seyahat",
+        "yola çıktım",
+        "yoldaydım",
+        "seyahat ediyordum",
+        "gezmeye gittik",
+        "tatile gittim",
+        "trenle gidiyordum"
+      ]
+    },
+    "en": {
+      "name": "Travelling",
+      "title": "Dreaming of travelling",
+      "short": "Travelling in a dream points to movement in your life and steady progress toward a new goal.",
+      "meaning": [
+        "Scenery sliding past a bus window, a long train line, a roadside stop: dreams of being on the road usually signal movement. Old readings say a smooth trip means things getting easier and meeting new people. A bumpy road is read as a process that asks for patience but ends well.",
+        "If you've felt stuck, the dream may be saying you want change. Or things have already started and you're on your way. Notice who you travelled with: alone means you're learning to trust your own choices, with a group means support from those around you."
+      ],
+      "variants": [
+        [
+          "Travelling by train",
+          "A train trip points to a planned, orderly process."
+        ],
+        [
+          "A long road trip",
+          "A long drive means you'll move forward at your own pace."
+        ],
+        [
+          "Travelling with your family",
+          "A family trip points to good days together and getting closer."
+        ],
+        [
+          "Breaking down on the road",
+          "Getting stuck on the road means a short pause in a plan. Help arriving is a good sign."
+        ],
+        [
+          "Travelling without knowing where to",
+          "Being on the road with no destination points to curiosity and looking for direction."
+        ]
+      ],
+      "good": "Usually a good sign of movement, change and new people.",
+      "match": [
+        "travel",
+        "travelling",
+        "traveling",
+        "trip",
+        "road trip",
+        "on holiday",
+        "on vacation",
+        "train ride"
+      ]
+    }
+  },
+  {
+    "id": "packing",
+    "cat": "events",
+    "related": [
+      "travelling",
+      "moving-house",
+      "missing-a-flight",
+      "going-abroad"
+    ],
+    "tr": {
+      "name": "Valiz hazırlamak",
+      "title": "Rüyada valiz hazırlamak",
+      "short": "Rüyada valiz hazırlamak, bir değişime hazırlandığını ve neyi yanına alıp neyi bırakacağına karar verdiğini anlatır.",
+      "meaning": [
+        "Bavulu açıp kıyafetleri katlamak, neyin sığıp neyin sığmayacağını düşünmek, rüyada hazırlık dönemini anlatır. Eski tabirlerde valiz hazırlamak, yakında bir yere gideceğine ya da hayatında bir sayfanın değişeceğine yorulur. Bavulun kolayca kapanması, planının sorunsuz ilerleyeceği şeklinde okunur.",
+        "Bu rüya, hangi alışkanlıkları ve hangi insanları yeni dönemine taşımak istediğini düşündüğün zamanlarda gelir. Valizin çok dolu ve ağırsa, biraz fazla sorumluluk taşıyorsun demektir. Gerçekten ihtiyacın olanı seçmek, hem bavulu hem hayatı hafifletir."
+      ],
+      "variants": [
+        [
+          "Rüyada valizin kapanmaması",
+          "Bavulun kapanmaması, üstüne fazla şey aldığını gösterir. Bazılarını bırakmak rahatlatır."
+        ],
+        [
+          "Rüyada aceleyle valiz hazırlamak",
+          "Aceleyle eşya toplamak, bir değişikliğin beklediğinden hızlı geleceğine yorulur."
+        ],
+        [
+          "Rüyada valizi unutmak",
+          "Valizi unutmak, geçmişin yüklerini geride bırakmaya hazır olduğunu anlatır. Çoğu zaman iyiye yorulur."
+        ],
+        [
+          "Rüyada boş valiz görmek",
+          "Boş bir bavul, yeni deneyimlere açık olduğuna ve hayatına yeni şeyler katacağına işaret eder."
+        ]
+      ],
+      "good": "İyiye yorulur. Hazırlık, değişim ve sadeleşme olarak okunur.",
+      "match": [
+        "valiz hazırladım",
+        "valiz hazırlamak",
+        "bavul hazırladım",
+        "bavulumu topluyordum",
+        "eşyalarımı topladım",
+        "valiz topluyordum",
+        "bavul"
+      ]
+    },
+    "en": {
+      "name": "Packing",
+      "title": "Dreaming of packing a suitcase",
+      "short": "Packing in a dream shows you're getting ready for change and deciding what to take with you and what to leave behind.",
+      "meaning": [
+        "Opening a suitcase, folding clothes and working out what will fit is how dreams show a preparation phase. Old readings say packing means you'll soon go somewhere or turn a page in life. A suitcase that closes easily is read as a plan going smoothly.",
+        "This dream often comes when you're thinking about which habits and which people you want to bring into a new chapter. A heavy, overstuffed case means you're carrying too much responsibility. Choosing only what you really need lightens both the bag and your days."
+      ],
+      "variants": [
+        [
+          "A suitcase that won't close",
+          "A case that won't shut shows you've taken on too much. Letting some things go will help."
+        ],
+        [
+          "Packing in a hurry",
+          "Rushed packing means a change will arrive faster than you expect."
+        ],
+        [
+          "Forgetting your suitcase",
+          "Leaving your luggage behind shows you're ready to drop old baggage. Usually a good sign."
+        ],
+        [
+          "An empty suitcase",
+          "An empty case means you're open to new experiences and things to add to your life."
+        ]
+      ],
+      "good": "A good sign of preparation, change and simplifying.",
+      "match": [
+        "packing",
+        "packed",
+        "pack my suitcase",
+        "suitcase",
+        "luggage",
+        "packing my bags"
+      ]
+    }
+  },
+  {
+    "id": "going-abroad",
+    "cat": "events",
+    "related": [
+      "travelling",
+      "packing",
+      "missing-a-flight",
+      "moving-house",
+      "airport",
+      "plane",
+      "city",
+      "hotel"
+    ],
+    "tr": {
+      "name": "Yurt dışına gitmek",
+      "title": "Rüyada yurt dışına gitmek",
+      "short": "Rüyada yurt dışına gitmek, ufkunu genişletme isteğine ve hayatına gelecek yeni fırsatlara yorulur.",
+      "meaning": [
+        "Bilmediğin bir dilin konuşulduğu sokaklarda yürümek ya da bir havalimanında pasaport kontrolünden geçmek, merak ve değişim dolu bir rüyadır. Eski tabirlerde gurbete çıkmak, kazanç için yeni bir yola girmek olarak yorumlanır. Gittiğin yerde rahat etmek, yeni ortamlara kolay uyum sağlayacağına işaret eder.",
+        "Belki gerçekten yurt dışında okumayı, çalışmayı ya da gezmeyi düşünüyorsun. Belki de sadece gündelik hayattan biraz uzaklaşmak istiyorsun. Rüya, sana yeni bir şey öğrenmenin, yeni bir dil ya da yeni bir hobi denemenin iyi geleceğini söylüyor olabilir."
+      ],
+      "variants": [
+        [
+          "Rüyada Avrupa'ya gitmek",
+          "Avrupa'da gezmek, kültürel merakına ve yeni şeyler öğrenme isteğine yorulur."
+        ],
+        [
+          "Rüyada yurt dışında kaybolmak",
+          "Yabancı bir ülkede kaybolmak, yeni bir ortamda kendini biraz yalnız hissedeceğini ama yolunu bulacağını anlatır."
+        ],
+        [
+          "Rüyada yurt dışında yaşamak",
+          "Başka bir ülkede yaşamak, hayatında köklü bir değişiklik düşündüğünü gösterir."
+        ],
+        [
+          "Rüyada yurt dışından dönmek",
+          "Memlekete dönmek, kendi köklerine ve ailene duyduğun özleme işaret eder."
+        ],
+        [
+          "Rüyada yabancı dil konuşmak",
+          "Yeni bir beceri kazanacağına ve kendini daha iyi ifade edeceğine işaret sayılır."
+        ]
+      ],
+      "good": "İyiye yorulur. Yeni fırsatlar, merak ve genişleyen bir ufuk olarak okunur.",
+      "match": [
+        "yurt dışı",
+        "yurt dışına gittim",
+        "yurtdışı",
+        "yurtdışına",
+        "başka bir ülke",
+        "pasaport",
+        "gurbet",
+        "avrupa",
+        "yurt dışında",
+        "yurt dışına",
+        "yurtdışında",
+        "yabancı ülke",
+        "amerika"
+      ]
+    },
+    "en": {
+      "name": "Going abroad",
+      "title": "Dreaming of going abroad",
+      "short": "Going abroad in a dream points to a wish to widen your horizons and new opportunities coming into your life.",
+      "meaning": [
+        "Walking streets where people speak a language you don't know, or passing through passport control, is a dream full of curiosity and change. Old readings link going to a far-off land with starting a new path toward gain. Feeling at home there means you'll adapt easily to new places.",
+        "Maybe you really are thinking about studying, working or travelling abroad. Or you just want a break from everyday life. The dream may be saying that learning something new, a language or a hobby, would do you good."
+      ],
+      "variants": [
+        [
+          "Travelling to Europe",
+          "Exploring Europe points to cultural curiosity and a wish to learn."
+        ],
+        [
+          "Getting lost abroad",
+          "Being lost in a foreign country means you may feel a bit alone somewhere new, but you'll find your way."
+        ],
+        [
+          "Living abroad",
+          "Living in another country shows you're thinking about a big life change."
+        ],
+        [
+          "Coming home from abroad",
+          "Returning home points to missing your roots and your family."
+        ],
+        [
+          "Speaking a foreign language",
+          "You will gain a new skill and express yourself better."
+        ]
+      ],
+      "good": "A good sign of new opportunities, curiosity and wider horizons.",
+      "match": [
+        "abroad",
+        "going abroad",
+        "another country",
+        "foreign country",
+        "passport",
+        "overseas",
+        "living abroad",
+        "foreign city"
+      ]
+    }
+  },
+  {
+    "id": "graduating",
+    "cat": "events",
+    "related": [
+      "taking-an-exam",
+      "failing-an-exam",
+      "getting-a-job",
+      "going-back-to-school"
+    ],
+    "tr": {
+      "name": "Mezun olmak",
+      "title": "Rüyada mezun olmak",
+      "short": "Rüyada mezun olmak, bir dönemi başarıyla tamamlayacağına ve emeğinin karşılığını göreceğine yorulur.",
+      "meaning": [
+        "Kep atmak, diploma almak ya da mezuniyet töreninde ailenin seni alkışlaması, gurur dolu bir rüyadır. Eski tabirlerde mezun olmak, uzun süren bir çabanın sonuca ulaşmasına ve yeni bir mertebeye geçmeye yorulur. Diplomayı eline almak, beklediğin bir onayın geleceği şeklinde okunur.",
+        "Bir projeyi, bir dönemi ya da zor bir süreci bitirmek üzereysen bu rüya o rahatlamayı önceden hissettirir. Okulu çoktan bitirdiysen de, hayatın başka bir alanında bir şeyi tamamladığını anlatır. Kendini tebrik etmeyi unutma, bu rüya emeğini görmeni istiyor."
+      ],
+      "variants": [
+        [
+          "Rüyada kep atmak",
+          "Kep atmak, bir başarıyı sevdiklerinle kutlayacağına yorulur."
+        ],
+        [
+          "Rüyada diploma almak",
+          "Diploma almak, emeğinin resmen tanınacağına ve bir onay alacağına işaret eder."
+        ],
+        [
+          "Rüyada mezuniyet törenine geç kalmak",
+          "Törene geç kalmak, bir başarının tadını çıkarmaya vakit bulamadığını gösterir."
+        ],
+        [
+          "Rüyada tekrar mezun olmak",
+          "Okulu bitirmiş olmana rağmen yeniden mezun olmak, hayatında yeni bir aşamayı tamamlayacağına yorulur."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Başarı, tamamlama ve gurur olarak okunur.",
+      "match": [
+        "mezun olmak",
+        "mezun oldum",
+        "mezuniyet",
+        "diploma",
+        "kep attık",
+        "mezuniyet töreni",
+        "okulu bitirdim"
+      ]
+    },
+    "en": {
+      "name": "Graduating",
+      "title": "Dreaming of graduating",
+      "short": "Graduating in a dream means you'll successfully finish a stage of life and see your effort rewarded.",
+      "meaning": [
+        "Throwing your cap, taking your diploma or hearing your family cheer at the ceremony is a proud dream. Old readings link graduating with long effort finally paying off and moving up a level. Holding the diploma in your hands means some approval you've been waiting for will come.",
+        "If you're about to finish a project, a term or a difficult process, this dream lets you feel the relief early. If school is long behind you, it points to completing something in another part of your life. Don't forget to congratulate yourself; the dream wants you to notice your effort."
+      ],
+      "variants": [
+        [
+          "Throwing your graduation cap",
+          "Throwing your cap means celebrating a success with people you love."
+        ],
+        [
+          "Receiving your diploma",
+          "Getting a diploma means your work will be formally recognised."
+        ],
+        [
+          "Being late for graduation",
+          "Missing your graduation suggests you haven't had time to enjoy a success."
+        ],
+        [
+          "Graduating again",
+          "Graduating again when you've already finished school means completing a new stage of life."
+        ]
+      ],
+      "good": "A very good sign of achievement and pride.",
+      "match": [
+        "graduate",
+        "graduating",
+        "graduated",
+        "graduation",
+        "diploma",
+        "graduation ceremony",
+        "cap and gown"
+      ]
+    }
+  },
+  {
+    "id": "getting-a-job",
+    "cat": "events",
+    "related": [
+      "job-interview",
+      "getting-fired",
+      "graduating",
+      "being-famous"
+    ],
+    "tr": {
+      "name": "İşe girmek",
+      "title": "Rüyada işe girmek",
+      "short": "Rüyada yeni bir işe girmek, hayatında yeni bir sorumluluk ve fırsat dönemine yorulur; kendine güveninin arttığını gösterir.",
+      "meaning": [
+        "İlk iş gününde masana oturmak ya da işe alındığını öğrenmek, heyecanlı bir rüyadır. Eski tabirlerde yeni bir işe başlamak, kazancın artmasına, yeni insanlarla tanışmaya ve saygınlığın yükselmesine yorulur. İş yerinde rahat ve mutlu hissetmek, yeni dönemin sana iyi geleceği şeklinde okunur.",
+        "Gerçekten bir iş arıyorsan bu rüya umudunu canlı tutar. Aramıyorsan da hayatında yeni bir rol üstleniyor olabilirsin: bir kulüpte görev, bir projede liderlik ya da evde yeni bir sorumluluk. Rüya bu role hazır olduğunu söylüyor."
+      ],
+      "variants": [
+        [
+          "Rüyada hayalindeki işe girmek",
+          "Hayal ettiğin işe başlamak, bir isteğinin gerçeğe yaklaştığına yorulur."
+        ],
+        [
+          "Rüyada eski işine dönmek",
+          "Eski işine dönmek, geçmişte bıraktığın bir yeteneği ya da arkadaşlığı yeniden kullanacağına işaret eder."
+        ],
+        [
+          "Rüyada yeni işte zorlanmak",
+          "Yeni işte zorlanmak, değişime alışma sürecindeki doğal kaygıyı anlatır."
+        ],
+        [
+          "Rüyada patron olmak",
+          "Kendi işinin patronu olmak, liderlik yeteneğine ve bağımsızlık isteğine yorulur."
+        ]
+      ],
+      "good": "İyiye yorulur. Yeni fırsat, kazanç ve özgüven olarak okunur.",
+      "match": [
+        "işe girmek",
+        "işe girdim",
+        "işe alındım",
+        "yeni işe başladım",
+        "iş buldum",
+        "ilk iş günüm",
+        "işe başladım"
+      ]
+    },
+    "en": {
+      "name": "Getting a job",
+      "title": "Dreaming of getting a new job",
+      "short": "Getting a new job in a dream points to a time of fresh responsibility and opportunity, and growing confidence.",
+      "meaning": [
+        "Sitting at your desk on the first day or hearing that you got the job is an exciting dream. Old readings say starting a new job means more income, new people and growing respect. Feeling comfortable and happy at the new workplace means this phase will suit you.",
+        "If you're really job hunting, this dream keeps your hope alive. If not, you might be taking on a new role elsewhere: a position in a club, leading a project or a new duty at home. The dream says you're ready for it."
+      ],
+      "variants": [
+        [
+          "Getting your dream job",
+          "Landing your dream job means a wish is getting closer to real."
+        ],
+        [
+          "Going back to an old job",
+          "Returning to an old job means you'll use a skill or friendship from the past again."
+        ],
+        [
+          "Struggling at a new job",
+          "Finding a new job hard reflects normal nerves while adjusting to change."
+        ],
+        [
+          "Becoming the boss",
+          "Being the boss points to leadership skills and a wish for independence."
+        ]
+      ],
+      "good": "A good sign of new opportunities, gain and confidence.",
+      "match": [
+        "new job",
+        "got a job",
+        "getting a job",
+        "hired",
+        "got hired",
+        "first day at work",
+        "started a job"
+      ]
+    }
+  },
+  {
+    "id": "getting-fired",
+    "cat": "events",
+    "related": [
+      "getting-a-job",
+      "job-interview",
+      "failing-an-exam",
+      "being-late"
+    ],
+    "tr": {
+      "name": "İşten kovulmak",
+      "title": "Rüyada işten kovulmak",
+      "short": "Rüyada işten kovulmak, başarısız olma korkusunu yansıtır; eski tabirlerde ise tersine, işinde yükselmeye ve yeni bir kapının açılmasına yorulur.",
+      "meaning": [
+        "Patronun seni odasına çağırıp işine son verdiğini görmek, sabah işe giderken bile insanın aklından çıkmaz. Eski tabirlerde bu rüya tersine okunur ve işte yükselmeye, emeğinin fark edilmesine yorulur. Bazı yorumlarda da sana uymayan bir işten ayrılıp daha iyisini bulmak olarak okunur.",
+        "Bu rüya genelde çok çalıştığın ama yeterince takdir görmediğini düşündüğün dönemlerde gelir. Bir hata yapmaktan korkuyor ya da işini sevmediğini fark etmeye başlıyor olabilirsin. Neyin seni gerçekten mutlu ettiğini düşünmek için iyi bir işaret."
+      ],
+      "variants": [
+        [
+          "Rüyada haksız yere kovulmak",
+          "Haksız yere işten çıkarılmak, emeğinin görülmediği hissine yorulur. Tersine, hakkının teslim edileceğine işaret eder."
+        ],
+        [
+          "Rüyada kovulup sevinmek",
+          "Kovulduğuna sevinmek, sana uymayan bir şeyden kurtulmak istediğini gösterir."
+        ],
+        [
+          "Rüyada arkadaşının kovulması",
+          "Bir arkadaşının işten çıkarılması, onun bir değişim yaşayacağına ve desteğine ihtiyaç duyacağına yorulur."
+        ],
+        [
+          "Rüyada istifa etmek",
+          "Kendi isteğinle istifa etmek, kararlarını kendin vermeye başladığına ve cesaretine işaret eder."
+        ]
+      ],
+      "good": "Kötüye yorulmaz. Tersine yükselmeye ve daha iyi bir fırsata yorulur.",
+      "match": [
+        "işten kovulmak",
+        "kovuldum",
+        "işten çıkarıldım",
+        "işimden oldum",
+        "işime son verdiler",
+        "istifa ettim",
+        "işten atıldım"
+      ]
+    },
+    "en": {
+      "name": "Getting fired",
+      "title": "Dreaming of getting fired",
+      "short": "Getting fired in a dream mirrors a fear of failing; old readings read it in reverse, as promotion and a new door opening.",
+      "meaning": [
+        "Being called into the boss's office and let go can stay with you all the way to work the next morning. Old readings take it in reverse, as moving up and having your efforts noticed. Some also read it as leaving a job that doesn't suit you and finding a better one.",
+        "This dream tends to come when you're working hard but feel underappreciated. You might be afraid of making a mistake, or starting to realise you don't love what you do. It's a good prompt to think about what actually makes you happy."
+      ],
+      "variants": [
+        [
+          "Being fired unfairly",
+          "An unfair dismissal reflects feeling your work goes unseen. It's read as getting your due."
+        ],
+        [
+          "Being fired and feeling happy",
+          "Feeling glad to be fired shows you want out of something that doesn't fit you."
+        ],
+        [
+          "A friend getting fired",
+          "A friend losing her job means she'll go through a change and might need you."
+        ],
+        [
+          "Quitting your job",
+          "Resigning by choice points to courage and making your own decisions."
+        ]
+      ],
+      "good": "Not a bad sign. Read in reverse as promotion and better opportunities.",
+      "match": [
+        "fired",
+        "got fired",
+        "getting fired",
+        "lost my job",
+        "let go",
+        "sacked",
+        "quit my job",
+        "resigned"
+      ]
+    }
+  },
+  {
+    "id": "job-interview",
+    "cat": "events",
+    "related": [
+      "getting-a-job",
+      "taking-an-exam",
+      "giving-a-speech",
+      "being-late"
+    ],
+    "tr": {
+      "name": "İş görüşmesi",
+      "title": "Rüyada iş görüşmesine girmek",
+      "short": "Rüyada iş görüşmesine girmek, kendini birilerine kanıtlama isteğini anlatır; görüşmenin iyi geçmesi bir fırsatın kapını çalacağına yorulur.",
+      "meaning": [
+        "Karşında oturan birkaç kişiye kendini anlatmaya çalışmak, rüyada da tıpkı gerçekteki gibi heyecan yaratır. Eski tabirlerde iş görüşmesi, hayatında bir sınamadan geçeceğine ve sonunda yeni bir kapı açılacağına yorulur. Rahat konuşup güldüğün bir görüşme, olumlu bir haber olarak okunur.",
+        "Yakında bir mülakatın, burs başvurun ya da önemli bir tanışman varsa bu rüya hazırlığın parçasıdır. Yoksa da birinin seni değerlendirdiğini hissettiğin bir ortamdasın. Kendini olduğun gibi anlatmak, rüyada da gerçekte de en iyi sonucu verir."
+      ],
+      "variants": [
+        [
+          "Rüyada iş görüşmesinde susup kalmak",
+          "Görüşmede söyleyecek bir şey bulamamak, kendine güveninin biraz sarsıldığını anlatır. Hazırlık bu kaygıyı azaltır."
+        ],
+        [
+          "Rüyada iş görüşmesine geç kalmak",
+          "Görüşmeye geç kalmak, bir fırsatı kaçırma korkusuna yorulur. Çoğu zaman yersiz bir endişedir."
+        ],
+        [
+          "Rüyada görüşmeden sonra işe alınmak",
+          "Görüşmenin ardından kabul almak, çabalarının karşılık bulacağına işaret eder."
+        ],
+        [
+          "Rüyada görüşmeyi tanıdık birinin yapması",
+          "Görüşmecinin tanıdık olması, o kişinin fikrine ne kadar önem verdiğini gösterir."
+        ]
+      ],
+      "good": "İyiye yorulur. Sınanmak ve yeni bir kapının açılması olarak okunur.",
+      "match": [
+        "iş görüşmesi",
+        "mülakat",
+        "mülakata girdim",
+        "iş görüşmesine gittim",
+        "görüşmeye girdim",
+        "mülakattaydım"
+      ]
+    },
+    "en": {
+      "name": "Job interview",
+      "title": "Dreaming of a job interview",
+      "short": "A job interview in a dream reflects a wish to prove yourself; a good interview is read as an opportunity knocking.",
+      "meaning": [
+        "Trying to explain yourself to a few people across a table feels just as nervy in a dream as in real life. Old readings say an interview means you'll be tested in some way and a new door will open at the end. An interview where you talked easily and laughed is read as good news.",
+        "If you have an interview, a scholarship application or an important meeting coming up, the dream is part of your preparation. If not, you may be somewhere you feel judged. Being yourself gets the best result, in dreams and in life."
+      ],
+      "variants": [
+        [
+          "Freezing in a job interview",
+          "Going blank in an interview shows your confidence has dipped. Preparing eases the worry."
+        ],
+        [
+          "Being late for a job interview",
+          "Arriving late reflects fear of missing a chance. That worry is usually unfounded."
+        ],
+        [
+          "Getting the job after the interview",
+          "Being hired after the interview means your efforts will pay off."
+        ],
+        [
+          "Being interviewed by someone you know",
+          "A familiar interviewer shows how much you care about that person's opinion."
+        ]
+      ],
+      "good": "A good sign of being tested and a new door opening.",
+      "match": [
+        "job interview",
+        "interview",
+        "interviewed",
+        "interviewing",
+        "being interviewed"
+      ]
+    }
+  },
+  {
+    "id": "going-back-to-school",
+    "cat": "events",
+    "related": [
+      "taking-an-exam",
+      "graduating",
+      "being-late",
+      "reunion"
+    ],
+    "tr": {
+      "name": "Okula gitmek",
+      "title": "Rüyada okula gitmek",
+      "short": "Rüyada okula gitmek, öğrenmen gereken yeni bir şey olduğunu ya da geçmişteki bir dönemi özlediğini anlatır; tabirlerde bilgi ve gelişime yorulur.",
+      "meaning": [
+        "Okulu bitireli yıllar olsa bile kendini eski sırana oturmuş, zil çalmasını beklerken bulabilirsin. Eski tabirlerde okula gitmek, yeni bir bilgi edinmeye, bir beceri kazanmaya ve aklın açılmasına yorulur. Okulda mutlu olmak, öğrendiğin şeylerin sana fayda getireceği şeklinde okunur.",
+        "Bu rüya, hayatında yeni bir şey öğrendiğin ya da öğrenmen gereken bir dönemde gelir. Bazen de çocukluğun ya da gençliğin rahat günlerini özlediğini anlatır. Bir kursa başlamak, yeni bir kitap okumak ya da eski bir arkadaşı aramak bu rüyanın en güzel karşılığıdır."
+      ],
+      "variants": [
+        [
+          "Rüyada eski okulunu görmek",
+          "Eski okulunu görmek, o yıllardan bir anının ya da bir arkadaşın gündemine geleceğine yorulur."
+        ],
+        [
+          "Rüyada sınıfı bulamamak",
+          "Sınıfını bulamamak, yeni bir ortamda yerini arama hissini anlatır."
+        ],
+        [
+          "Rüyada öğretmenini görmek",
+          "Eski öğretmenini görmek, birinden öğüt alacağına ya da kendi deneyimini başkasına aktaracağına işaret eder."
+        ],
+        [
+          "Rüyada okulda yalnız olmak",
+          "Okulda kimsenin olmaması, biraz dışarıda kalmış hissettiğini gösterir. Yeni arkadaşlıklara açık olmak iyi gelir."
+        ]
+      ],
+      "good": "İyiye yorulur. Öğrenme, gelişim ve güzel anılar olarak okunur.",
+      "match": [
+        "okula gitmek",
+        "okula gidiyordum",
+        "okuldaydım",
+        "okula döndüm",
+        "eski okulum",
+        "sınıftaydım",
+        "teneffüs",
+        "lise"
+      ]
+    },
+    "en": {
+      "name": "Going to school",
+      "title": "Dreaming of being back at school",
+      "short": "Being back at school in a dream shows there's something new to learn, or that you miss an earlier time; it's read as growth.",
+      "meaning": [
+        "Even years after leaving, you can find yourself back at your old desk waiting for the bell. Old readings say going to school means gaining knowledge, picking up a skill and a sharper mind. Being happy at school means what you learn will benefit you.",
+        "The dream often comes when you're learning something new, or need to. Sometimes it's simply missing the easier days of childhood or your teens. Starting a course, picking up a new book or calling an old friend is a lovely response to it."
+      ],
+      "variants": [
+        [
+          "Seeing your old school",
+          "Your old school points to a memory or friend from those years coming back to mind."
+        ],
+        [
+          "Not finding your classroom",
+          "Not finding your class reflects looking for your place somewhere new."
+        ],
+        [
+          "Seeing your old teacher",
+          "An old teacher means you'll get advice, or pass your own experience on."
+        ],
+        [
+          "Being alone at school",
+          "An empty school shows you feel a little left out. Being open to new friends helps."
+        ]
+      ],
+      "good": "A good sign of learning, growth and fond memories.",
+      "match": [
+        "back at school",
+        "going to school",
+        "at school",
+        "old school",
+        "classroom",
+        "high school",
+        "school bell"
+      ]
+    }
+  },
+  {
+    "id": "buying-a-house",
+    "cat": "events",
+    "related": [
+      "moving-house",
+      "cleaning-house",
+      "getting-a-job",
+      "finding-money"
+    ],
+    "tr": {
+      "name": "Ev almak",
+      "title": "Rüyada ev almak",
+      "short": "Rüyada ev almak, hayatında sağlam bir zemin kurmaya, güvenceye ve kendine ait bir alan yaratmaya yorulur.",
+      "meaning": [
+        "Bir evin anahtarını teslim almak ya da tapuya imza atmak, uzun süreli bir hayalin rüyaya yansımasıdır. Eski tabirlerde ev almak, bereketli bir döneme, aile içinde huzura ve kalıcı bir başarıya yorulur. Evin aydınlık ve ferah olması, bu dönemin rahat geçeceği şeklinde okunur.",
+        "Kendi ayakların üzerinde durmak, kendine ait bir köşe kurmak ya da geleceğini güvenceye almak istiyor olabilirsin. Ev burada sadece bir bina değil, kendini güvende hissettiğin hayatın tamamıdır. Bu isteğe giden küçük adımları atmak için iyi bir işaret."
+      ],
+      "variants": [
+        [
+          "Rüyada eski bir ev almak",
+          "Eski bir ev almak, geçmişten gelen bir değeri ya da aile bağını koruyacağına yorulur."
+        ],
+        [
+          "Rüyada deniz manzaralı ev almak",
+          "Denize bakan bir ev, huzur ve ferahlık dolu bir döneme işaret eder."
+        ],
+        [
+          "Rüyada ev alıp beğenmemek",
+          "Aldığın evi beğenmemek, verdiğin bir karardan emin olmadığını anlatır. Acele etmemek iyi olur."
+        ],
+        [
+          "Rüyada ailene ev almak",
+          "Ailene ev almak, onlara karşı duyduğun sevgiye ve vefaya yorulur."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Güvence, bereket ve kendine ait bir alan olarak okunur.",
+      "match": [
+        "ev almak",
+        "ev aldım",
+        "ev alıyordum",
+        "ev satın aldım",
+        "tapu",
+        "yeni evim",
+        "evimiz oldu"
+      ]
+    },
+    "en": {
+      "name": "Buying a house",
+      "title": "Dreaming of buying a house",
+      "short": "Buying a house in a dream points to building solid ground, security and a space that's truly your own.",
+      "meaning": [
+        "Being handed the keys to a home or signing the deed is a long-held wish showing up in a dream. Old readings link buying a house with prosperous times, peace at home and lasting success. A bright, roomy house is read as an easy, comfortable stretch ahead.",
+        "You might want to stand on your own feet, have a corner that's yours or feel secure about the future. The house here is not just a building but the whole life you want to feel safe in. It's a good sign for taking small steps toward that."
+      ],
+      "variants": [
+        [
+          "Buying an old house",
+          "Buying an old house means you'll protect something valuable from the past or a family bond."
+        ],
+        [
+          "Buying a house with a sea view",
+          "A house overlooking the sea points to a calm, open-hearted time."
+        ],
+        [
+          "Buying a house you don't like",
+          "Disliking the house you bought shows doubt about a decision. Don't rush."
+        ],
+        [
+          "Buying a house for your family",
+          "Buying your family a home points to your love and loyalty toward them."
+        ]
+      ],
+      "good": "A very good sign of security, abundance and a place of your own.",
+      "match": [
+        "bought a house",
+        "buying a house",
+        "buy a house",
+        "new house",
+        "house keys",
+        "my own house",
+        "property"
+      ]
+    }
+  },
+  {
+    "id": "climbing",
+    "cat": "events",
+    "related": [
+      "flying",
+      "falling-from-height",
+      "graduating",
+      "barefoot"
+    ],
+    "tr": {
+      "name": "Tırmanmak",
+      "title": "Rüyada tırmanmak",
+      "short": "Rüyada bir yere tırmanmak, hedeflerine doğru emek vererek ilerlediğini anlatır; zirveye ulaşmak başarıya yorulur.",
+      "meaning": [
+        "Dağa, merdivene, ağaca ya da yüksek bir duvara tırmanmak, rüyalarda çabanın ve hedefin sembolüdür. Eski tabirlerde yukarı çıkmak, itibarın artmasına ve bir işte yükselmeye yorulur. Tırmanırken zorlansan bile sonunda tepeye varmak, emeğinin boşa gitmeyeceği şeklinde okunur.",
+        "Şu an bir hedef için uğraşıyorsan bu rüya ne kadar yol aldığını gösterir. Aşağı bakıp korktuysan, bir başarının ardından gelecek sorumluluklar seni biraz tedirgin ediyor olabilir. Adım adım gitmek ve arada dinlenmek, rüyadaki gibi gerçekte de en sağlam yoldur."
+      ],
+      "variants": [
+        [
+          "Rüyada dağa tırmanmak",
+          "Dağa tırmanmak, uzun vadeli ve büyük bir hedefe yorulur. Zirveye ulaşmak çok iyiye işarettir."
+        ],
+        [
+          "Rüyada ağaca tırmanmak",
+          "Ağaca tırmanmak, çocukluk neşesine ve bir fırsatı yakalamak için cesaretine işaret eder."
+        ],
+        [
+          "Rüyada tırmanırken kaymak",
+          "Tırmanırken kaymak, küçük bir aksiliğe ama hemen toparlanacağına yorulur."
+        ],
+        [
+          "Rüyada zirveye ulaşmak",
+          "Tepeye varmak, uzun süredir çalıştığın bir işin karşılığını alacağına işaret eder."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Emek, yükselme ve başarı olarak okunur.",
+      "match": [
+        "tırmanmak",
+        "tırmandım",
+        "tırmanıyordum",
+        "tırmanıyor",
+        "dağa çıktım",
+        "zirveye çıktım",
+        "yukarı çıkıyordum"
+      ]
+    },
+    "en": {
+      "name": "Climbing",
+      "title": "Dreaming of climbing",
+      "short": "Climbing in a dream shows you're working your way toward your goals; reaching the top is read as success.",
+      "meaning": [
+        "Climbing a mountain, a ladder, a tree or a high wall stands for effort and ambition in dreams. Old readings say going upward means more respect and rising in your work. Even if the climb is hard, reaching the top means your effort won't be wasted.",
+        "If you're working toward something, this dream shows how far you've come. If you looked down and got scared, the responsibilities that come after success may be making you nervous. Going step by step and resting along the way is the steadiest route, in the dream and in life."
+      ],
+      "variants": [
+        [
+          "Climbing a mountain",
+          "A mountain climb points to a big, long-term goal. Reaching the summit is a very good sign."
+        ],
+        [
+          "Climbing a tree",
+          "Climbing a tree points to childlike joy and the courage to grab a chance."
+        ],
+        [
+          "Slipping while climbing",
+          "Slipping means a small setback you'll quickly recover from."
+        ],
+        [
+          "Reaching the top",
+          "Making it to the top means long work is about to pay off."
+        ]
+      ],
+      "good": "A very good sign of effort, rising and success.",
+      "match": [
+        "climb",
+        "climbing",
+        "climbed",
+        "reached the top",
+        "climbing a mountain",
+        "climbing a ladder"
+      ]
+    }
+  },
+  {
+    "id": "swimming",
+    "cat": "events",
+    "related": [
+      "drowning",
+      "being-saved",
+      "barefoot",
+      "flying"
+    ],
+    "tr": {
+      "name": "Yüzmek",
+      "title": "Rüyada yüzmek",
+      "short": "Rüyada rahatça yüzmek, duygularınla barışık olduğuna ve işlerin akışında kolayca ilerleyeceğine yorulur.",
+      "meaning": [
+        "Berrak bir denizde kulaç atmak ya da havuzda süzülmek, rüyalar içinde en ferahlatıcılarındandır. Eski tabirlerde su bereket ve duygu demektir; yüzmek de bu duygular içinde rahatça ilerlemek olarak yorumlanır. Temiz suda yüzmek, sağlığa, huzura ve güzel haberlere işaret eder.",
+        "Zorlanmadan yüzüyorsan, şu an hayatının akışına uyum sağlıyorsun demektir. Akıntıya karşı yüzmek ise bir konuda direndiğini ya da çok çabaladığını gösterir. İki durumda da rüya, duygularını fark etmenin ve onlara alan açmanın sana iyi geleceğini söylüyor."
+      ],
+      "variants": [
+        [
+          "Rüyada denizde yüzmek",
+          "Denizde yüzmek, geniş ve bereketli bir döneme yorulur. Su berraksa her şey daha da iyi gider."
+        ],
+        [
+          "Rüyada havuzda yüzmek",
+          "Havuzda yüzmek, kontrol ettiğin ve güvende hissettiğin bir ortama işaret eder."
+        ],
+        [
+          "Rüyada bulanık suda yüzmek",
+          "Bulanık suda yüzmek, bir konuda kafanın biraz karışık olduğunu anlatır. Netleşmesi için zaman tanı."
+        ],
+        [
+          "Rüyada yüzme bilmeden yüzmek",
+          "Yüzme bilmediğin halde yüzebilmek, kendinde fark etmediğin bir yeteneği keşfedeceğine yorulur."
+        ],
+        [
+          "Rüyada akıntıya karşı yüzmek",
+          "Akıntıya karşı yüzmek, çok çaba harcadığını ve biraz akışa bırakmanın rahatlatacağını gösterir."
+        ]
+      ],
+      "good": "Çoğunlukla iyiye yorulur. Rahatlık, sağlık ve uyum olarak okunur.",
+      "match": [
+        "yüzmek",
+        "yüzüyordum",
+        "yüzdüm",
+        "yüzüyor",
+        "yüzerek",
+        "kulaç",
+        "denize girdim",
+        "havuzda"
+      ]
+    },
+    "en": {
+      "name": "Swimming",
+      "title": "Dreaming of swimming",
+      "short": "Swimming easily in a dream means you're at peace with your feelings and will move smoothly with whatever comes.",
+      "meaning": [
+        "Gliding through a clear sea or floating in a pool is one of the most refreshing dreams. In old readings water means abundance and emotion, so swimming is read as moving comfortably through your feelings. Swimming in clean water points to health, calm and good news.",
+        "If you swam without effort, you're going with the flow of your life right now. Swimming against the current shows you're resisting something or trying very hard. Either way, the dream suggests noticing your feelings and giving them room."
+      ],
+      "variants": [
+        [
+          "Swimming in the sea",
+          "Swimming in the sea points to a wide, prosperous time, even better if the water is clear."
+        ],
+        [
+          "Swimming in a pool",
+          "A pool points to a setting where you feel safe and in control."
+        ],
+        [
+          "Swimming in murky water",
+          "Murky water shows some confusion about a situation. Give it time to clear."
+        ],
+        [
+          "Swimming when you can't swim",
+          "Swimming without knowing how means you'll discover a talent you hadn't noticed."
+        ],
+        [
+          "Swimming against the current",
+          "Fighting the current shows you're pushing hard; easing off a bit would help."
+        ]
+      ],
+      "good": "Mostly positive: ease, health and harmony.",
+      "match": [
+        "swim",
+        "swimming",
+        "swam",
+        "swimming pool",
+        "in the sea",
+        "swimming in the sea"
+      ]
+    }
+  },
+  {
+    "id": "making-a-wish",
+    "cat": "events",
+    "related": [
+      "waiting",
+      "birthday-party",
+      "receiving-gift",
+      "being-born-again"
+    ],
+    "tr": {
+      "name": "Dilek tutmak",
+      "title": "Rüyada dilek tutmak",
+      "short": "Rüyada dilek tutmak, içinden geçen bir isteği açıkça fark ettiğine ve umudunun tazelendiğine yorulur.",
+      "meaning": [
+        "Bir kuyuya bozuk para atmak, doğum günü mumunu üflemek, bir ağaca bez bağlamak ya da gözlerini kapatıp sessizce bir şey dilemek: rüyada dilek tutmak çok huzurlu bir andır. Eski tabirlerde içten tutulan bir dilek, gönlündeki isteğin yoluna gireceğine yorulur. Dilek tutarken içinin ısınması, umudunun güçlü olduğu şeklinde okunur.",
+        "Bu rüya, gerçekte ne istediğini kendine itiraf ettiğin dönemlerde gelir. Rüyada ne dilediğini hatırlıyorsan onu bir yere yaz. Bir dileği bir hedefe çevirmek için ilk adım onu açıkça söylemektir ve rüya sana bu cesareti veriyor."
+      ],
+      "variants": [
+        [
+          "Rüyada kuyuya para atıp dilek tutmak",
+          "Dilek kuyusuna para atmak, küçük bir şansın ve sevindirici bir haberin geleceğine yorulur."
+        ],
+        [
+          "Rüyada ağaca bez bağlamak",
+          "Bir ağaca dilek bezi bağlamak, Anadolu'daki eski bir geleneğin rüyadaki halidir. Bir isteğin için sabırla beklemeye ve umuda işaret eder."
+        ],
+        [
+          "Rüyada kayan yıldıza dilek tutmak",
+          "Kayan yıldız görüp dilek tutmak, beklenmedik bir anda gelecek güzel bir habere yorulur."
+        ],
+        [
+          "Rüyada dileğin gerçekleşmesi",
+          "Dileğinin hemen gerçekleşmesi, istediğin şeye sandığından yakın olduğunu gösterir."
+        ],
+        [
+          "Rüyada birinin senin için dilek tutması",
+          "Birinin senin için iyi dilekte bulunması, seni gerçekten seven insanların çevrende olduğuna işaret eder."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Umut, iyi niyet ve isteklerin netleşmesi olarak okunur.",
+      "match": [
+        "dilek tutmak",
+        "dilek tuttum",
+        "dilek tutuyordum",
+        "dilek diledim",
+        "dilek kuyusu",
+        "dilek ağacı",
+        "kayan yıldız",
+        "dua ediyordum"
+      ]
+    },
+    "en": {
+      "name": "Making a wish",
+      "title": "Dreaming of making a wish",
+      "short": "Making a wish in a dream means you've clearly recognised something you want and your hope is renewed.",
+      "meaning": [
+        "Tossing a coin into a well, blowing out birthday candles, tying a ribbon to a tree or quietly closing your eyes to wish for something: making a wish in a dream is a deeply calm moment. Old readings say a heartfelt wish means the hope in your heart is on its way. Feeling warm inside as you wish shows your hope is strong.",
+        "This dream tends to come when you've admitted to yourself what you really want. If you remember the wish, write it down. Saying a wish clearly is the first step toward turning it into a goal, and the dream is giving you the nerve to do that."
+      ],
+      "variants": [
+        [
+          "Throwing a coin in a wishing well",
+          "A coin in a wishing well points to a small stroke of luck and happy news."
+        ],
+        [
+          "Tying a ribbon to a wishing tree",
+          "Tying a strip of cloth to a tree is an old Anatolian wishing custom. It points to hope and patient waiting for something you want."
+        ],
+        [
+          "Wishing on a shooting star",
+          "Wishing on a falling star means good news will arrive at an unexpected moment."
+        ],
+        [
+          "Your wish coming true",
+          "A wish coming true right away shows you're closer to what you want than you think."
+        ],
+        [
+          "Someone making a wish for you",
+          "Someone wishing you well means there are people around you who truly care."
+        ]
+      ],
+      "good": "A very good sign of hope, goodwill and clearer wishes.",
+      "match": [
+        "wish",
+        "making a wish",
+        "made a wish",
+        "wishing well",
+        "shooting star",
+        "wishing tree",
+        "praying",
+        "prayed"
+      ]
+    }
+  },
+  {
+    "id": "waiting",
+    "cat": "events",
+    "related": [
+      "missing-a-bus",
+      "being-late",
+      "making-a-wish",
+      "reunion"
+    ],
+    "tr": {
+      "name": "Beklemek",
+      "title": "Rüyada birini beklemek",
+      "short": "Rüyada bir şeyi ya da birini beklemek, hayatında sonucunu merak ettiğin bir konunun olduğunu anlatır; beklenenin gelmesi müjdeye yorulur.",
+      "meaning": [
+        "Bir durakta, bir kapının önünde ya da telefonun başında beklemek, rüyada zamanın hiç geçmediği hissini verir. Eski tabirlerde beklediğin kişinin gelmesi, uzun süredir umduğun bir haberin ulaşmasına yorulur. Beklerken sakin olmak, sabrının karşılığını alacağın şeklinde okunur.",
+        "Bir sınav sonucu, bir cevap ya da bir kararın netleşmesini bekliyor olabilirsin. Bu rüya, beklemenin seni ne kadar yorduğunu gösterir. Beklerken kendine güzel bir şey yapmak, mesela bir hobiyle uğraşmak, zamanı hızlandırmanın en iyi yoludur."
+      ],
+      "variants": [
+        [
+          "Rüyada gelmeyen birini beklemek",
+          "Gelmeyen birini beklemek, o kişiden beklentinin karşılanmadığını hissettiğine yorulur. Beklentini konuşmak iyi gelir."
+        ],
+        [
+          "Rüyada kuyrukta beklemek",
+          "Uzun bir kuyrukta beklemek, sıranın geleceğine ama biraz sabır gerektiğine işaret eder."
+        ],
+        [
+          "Rüyada beklediğinin gelmesi",
+          "Beklediğin kişinin ya da şeyin gelmesi, bir müjdeye ve sevince yorulur."
+        ],
+        [
+          "Rüyada telefonun çalmasını beklemek",
+          "Bir telefon ya da mesaj beklemek, birinden onay ya da ilgi istediğini gösterir."
+        ]
+      ],
+      "good": "Genelde iyiye yorulur. Sabrın karşılığı ve beklenen bir haber olarak okunur.",
+      "match": [
+        "beklemek",
+        "bekliyordum",
+        "bekledim",
+        "bekliyor",
+        "bekleyip",
+        "kuyrukta",
+        "gelmesini bekliyordum",
+        "sıra bekliyordum"
+      ]
+    },
+    "en": {
+      "name": "Waiting",
+      "title": "Dreaming of waiting for someone",
+      "short": "Waiting in a dream shows there's an outcome you're anxious to know; whatever you're waiting for arriving is read as good news.",
+      "meaning": [
+        "Waiting at a bus stop, outside a door or by the phone gives a dream that feeling of time standing still. Old readings say the person you're waiting for arriving means news you've hoped for will reach you. Waiting calmly is read as patience being rewarded.",
+        "You may be waiting on exam results, an answer or a decision. The dream shows how much the waiting is wearing on you. Doing something nice for yourself meanwhile, like picking up a hobby, is the best way to make the time pass."
+      ],
+      "variants": [
+        [
+          "Waiting for someone who never comes",
+          "Someone who never shows reflects expectations of them going unmet. Talking about it helps."
+        ],
+        [
+          "Waiting in a queue",
+          "A long queue means your turn will come but needs a little patience."
+        ],
+        [
+          "What you waited for finally arriving",
+          "The person or thing finally arriving means good news and joy."
+        ],
+        [
+          "Waiting for a phone call",
+          "Waiting for a call or message shows you want reassurance or attention from someone."
+        ]
+      ],
+      "good": "Usually positive: patience paying off and news arriving.",
+      "match": [
+        "wait",
+        "waiting",
+        "waited",
+        "waiting for",
+        "in a queue",
+        "in line",
+        "waiting room"
+      ]
+    }
+  },
+  {
+    "id": "being-invisible",
+    "cat": "events",
+    "related": [
+      "hiding",
+      "teleporting",
+      "flying",
+      "being-famous"
+    ],
+    "tr": {
+      "name": "Görünmez olmak",
+      "title": "Rüyada görünmez olmak",
+      "short": "Rüyada görünmez olmak, ya biraz göz önünden çekilme isteğini ya da fark edilmediğin hissini anlatır; rüyadaki duygun hangisi olduğunu söyler.",
+      "meaning": [
+        "Kimse seni görmeden odalarda dolaşmak, insanların konuşmalarını duymak, bir süper güç gibi eğlenceli bir rüyadır. Eski tabirlerde görünmez olmak, sırlarının korunmasına ve dedikodudan uzak kalmaya yorulur. Görünmezken huzurlu olmak, kendine ait bir alan bulacağın şeklinde okunur.",
+        "Bazen bu rüya, çevrende yeterince fark edilmediğini hissettiğin dönemlerde gelir. Konuşuyorsun ama duyulmuyor gibisin. Bazen de tam tersi, çok göz önünde olmaktan yorulmuşsun. Rüyada eğlendiysen dinlenmeye, üzüldüysen sesini biraz daha yükseltmeye ihtiyacın var."
+      ],
+      "variants": [
+        [
+          "Rüyada görünmez olup eğlenmek",
+          "Görünmezliğin tadını çıkarmak, baskıdan uzak, rahat bir dönem istediğine yorulur."
+        ],
+        [
+          "Rüyada kimsenin seni görmemesi",
+          "Çağırdığın halde kimsenin seni görmemesi, fark edilmeme hissini anlatır. Sevdiklerine ihtiyacını söylemek iyi gelir."
+        ],
+        [
+          "Rüyada görünmezken sır öğrenmek",
+          "Görünmezken bir sır duymak, yakında bir konunun iç yüzünü öğreneceğine işaret eder."
+        ],
+        [
+          "Rüyada yeniden görünür olmak",
+          "Tekrar görünür olmak, kendine güveninin geri geleceğine ve sesinin duyulacağına yorulur."
+        ]
+      ],
+      "good": "Nötr ya da iyiye yorulur. Dinlenme ya da fark edilme isteğini anlatır.",
+      "match": [
+        "görünmez",
+        "görünmez olmuştum",
+        "kimse beni görmüyordu",
+        "görünmez oldum",
+        "beni göremiyorlardı",
+        "görünmezlik"
+      ]
+    },
+    "en": {
+      "name": "Being invisible",
+      "title": "Dreaming of being invisible",
+      "short": "Being invisible in a dream reflects either wanting to step out of the spotlight or feeling unnoticed; your mood in the dream tells you which.",
+      "meaning": [
+        "Wandering through rooms unseen and overhearing people is a fun, superpower-style dream. Old readings link invisibility with your private matters staying safe and keeping clear of gossip. Feeling calm while invisible means you'll find a space of your own.",
+        "Sometimes the dream comes when you feel overlooked, as if you're talking and no one hears. Sometimes it's the opposite and you're tired of being watched. If you enjoyed it, you need rest; if it made you sad, you may need to speak up a little more."
+      ],
+      "variants": [
+        [
+          "Enjoying being invisible",
+          "Having fun while invisible shows you want a relaxed stretch away from pressure."
+        ],
+        [
+          "No one seeing you",
+          "Nobody noticing you even when you call out reflects feeling overlooked. Tell people close to you what you need."
+        ],
+        [
+          "Learning a secret while invisible",
+          "Overhearing a secret means you'll soon understand what's really going on in a situation."
+        ],
+        [
+          "Becoming visible again",
+          "Reappearing means your confidence returns and your voice will be heard."
+        ]
+      ],
+      "good": "Neutral to positive. It's about needing rest or wanting to be noticed.",
+      "match": [
+        "invisible",
+        "being invisible",
+        "no one could see me",
+        "became invisible",
+        "invisibility",
+        "nobody saw me"
+      ]
+    }
+  },
+  {
+    "id": "teleporting",
+    "cat": "events",
+    "related": [
+      "flying",
+      "being-invisible",
+      "travelling",
+      "getting-lost",
+      "time-travel",
+      "superpowers",
+      "door-to-nowhere"
+    ],
+    "tr": {
+      "name": "Işınlanmak",
+      "title": "Rüyada ışınlanmak",
+      "short": "Rüyada ışınlanmak, bir durumdan hemen kurtulma ya da bir yere çabucak ulaşma isteğini anlatır; tabirlerde işlerin hızlanmasına yorulur.",
+      "meaning": [
+        "Bir anda odadan başka bir şehre geçmek, gözünü kırpıp kendini sahilde bulmak: ışınlanma rüyası hem eğlenceli hem şaşırtıcıdır. Eski kitaplarda bu rüya yok, ama modern yorumlarda ışınlanmak, uzun süren işlerin birden hızlanmasına ve beklediğin bir haberin çabuk gelmesine yorulur.",
+        "Belki şu an bulunduğun yerden sıkıldın ya da bir şeyin bir an önce bitmesini istiyorsun. Işınlandığın yere bak: orası, şu an en çok ihtiyaç duyduğun duyguyu temsil eder. Sahil ise dinlenme, eski evin ise özlem, bilmediğin bir yer de merak demektir."
+      ],
+      "variants": [
+        [
+          "Rüyada eve ışınlanmak",
+          "Evine ışınlanmak, güvende hissetme ve ailene yakın olma isteğine yorulur."
+        ],
+        [
+          "Rüyada tanımadığın bir yere ışınlanmak",
+          "Bilmediğin bir yere düşmek, yeni bir deneyime açık olduğuna işaret eder."
+        ],
+        [
+          "Rüyada ışınlanıp geri dönememek",
+          "Gittiğin yerden dönememek, bir değişimin kalıcı olacağı endişesini anlatır. Çoğu zaman yersizdir."
+        ],
+        [
+          "Rüyada başkasını ışınlamak",
+          "Birini ışınlamak, o kişiye yardım etmek ya da onu bir dertten kurtarmak istediğini gösterir."
+        ],
+        [
+          "Rüyada yanlış yere ışınlanmak",
+          "Acele bir kararın sürpriz sonuçlar doğurabileceğini gösterir. Sonuç çoğu zaman eğlenceli olur."
+        ],
+        [
+          "Rüyada birinin yanına ışınlanmak",
+          "O kişiyi özlediğine ya da onunla konuşma isteğine yorulur."
+        ],
+        [
+          "Rüyada ışınlanamamak",
+          "Bir işin hızlanmamasından duyduğun hayal kırıklığını gösterir. Biraz sabır gerekiyor."
+        ]
+      ],
+      "good": "İyiye yorulur. İşlerin hızlanması ve kaçış isteği olarak okunur.",
+      "match": [
+        "ışınlanmak",
+        "ışınlandım",
+        "ışınlanıyordum",
+        "bir anda oradaydım",
+        "birden başka yerdeydim",
+        "ışınlanma",
+        "ışınlanıyor",
+        "bir anda başka yerdeydim"
+      ]
+    },
+    "en": {
+      "name": "Teleporting",
+      "title": "Dreaming of teleporting",
+      "short": "Teleporting in a dream reflects a wish to escape a situation quickly or reach somewhere fast; it's read as things speeding up.",
+      "meaning": [
+        "Blinking and suddenly being in another city or on a beach is both fun and startling. Old dream books never mention it, but modern readings see teleporting as slow matters suddenly speeding up and news arriving fast.",
+        "You might be bored where you are, or want something over and done with. Look at where you landed, because it often stands for the feeling you need most. A beach means rest, an old home means longing, and an unknown place means curiosity."
+      ],
+      "variants": [
+        [
+          "Teleporting home",
+          "Landing at home points to wanting safety and closeness with family."
+        ],
+        [
+          "Teleporting somewhere unknown",
+          "Arriving somewhere strange shows you're open to new experiences."
+        ],
+        [
+          "Teleporting and not getting back",
+          "Being unable to return reflects worry that a change will be permanent. Usually unfounded."
+        ],
+        [
+          "Teleporting someone else",
+          "Sending someone else away shows you want to help them out of a difficulty."
+        ],
+        [
+          "Teleporting to the wrong place",
+          "A quick decision may have surprising results, often fun ones."
+        ],
+        [
+          "Teleporting to someone",
+          "You miss that person or want to talk to them."
+        ],
+        [
+          "Trying and failing to teleport",
+          "Frustration that something isn't moving faster. A little patience is needed."
+        ]
+      ],
+      "good": "A good sign of things speeding up, and of wanting a quick escape.",
+      "match": [
+        "teleport",
+        "teleporting",
+        "teleported",
+        "suddenly i was somewhere else",
+        "appeared somewhere else",
+        "teleportation"
+      ]
+    }
+  },
+  {
+    "id": "driving-a-car",
+    "cat": "events",
+    "related": [
+      "car-accident",
+      "travelling",
+      "riding-a-bike",
+      "getting-lost",
+      "car",
+      "highway",
+      "road",
+      "new-car"
+    ],
+    "tr": {
+      "name": "Araba kullanmak",
+      "title": "Rüyada araba kullanmak",
+      "short": "Rüyada araba kullanmak, hayatının direksiyonunun ne kadar sende olduğunu anlatır; rahat sürmek kendine güvene yorulur.",
+      "meaning": [
+        "Direksiyonu tutup yolda ilerlemek, rüyada kontrol ve bağımsızlığın sembolüdür. Eski tabirlerde araç kullanmak, işlerini kendin yönetmeye, bir hedefe kararlılıkla ilerlemeye yorulur. Yolun açık ve düz olması, önündeki dönemin rahat geçeceği şeklinde okunur.",
+        "Ehliyetin olmasa bile bu rüyayı görmen, kendi kararlarını vermeye başladığın bir dönemde olduğunu gösterir. Arabayı rahatça sürdüysen kendine güvenin artıyor demektir. Direksiyonda gergin olduysan, sorumluluk biraz ağır geliyor olabilir ve bu da çok normal."
+      ],
+      "variants": [
+        [
+          "Rüyada ehliyetsiz araba kullanmak",
+          "Ehliyetin olmadan araba sürmek, hazır olmadığını düşündüğün bir sorumluluğu üstlendiğine yorulur. Sandığından iyi idare edersin."
+        ],
+        [
+          "Rüyada hızlı araba kullanmak",
+          "Hızlı sürmek, bir işi bitirmek için acele ettiğini gösterir. Biraz yavaşlamak iyi olur."
+        ],
+        [
+          "Rüyada arkadaşlarla arabada gezmek",
+          "Arkadaşlarla arabayla gezmek, neşeli ve özgür günlere işaret eder."
+        ],
+        [
+          "Rüyada direksiyonun başkasında olması",
+          "Direksiyonu başkasının tutması, kararlarını başkasına bıraktığını anlatır."
+        ],
+        [
+          "Rüyada ehliyetsiz araba sürmek",
+          "Kendinde yeni bir cesaret ya da yetenek keşfedeceğine yorulur."
+        ],
+        [
+          "Rüyada frenin tutmaması",
+          "Bir konunun hızını kontrol etmekte zorlandığını anlatır. Öncelikleri ayırmak iyi gelir."
+        ],
+        [
+          "Rüyada geri geri araba sürmek",
+          "Bir konuda geçmişe dönüp bir şeyi düzeltme isteğine işaret sayılır."
+        ],
+        [
+          "Rüyada hızlı araba sürmek",
+          "Hedeflerine hızla gitmek istediğini gösterir. Biraz dikkat her şeyi kolaylaştırır."
+        ]
+      ],
+      "good": "İyiye yorulur. Kontrol, bağımsızlık ve özgüven olarak okunur.",
+      "match": [
+        "araba kullanmak",
+        "araba kullanıyordum",
+        "araba sürüyordum",
+        "direksiyon",
+        "arabayı ben sürüyordum",
+        "araba sürdüm",
+        "araba sürmek",
+        "direksiyonda",
+        "ehliyet",
+        "fren",
+        "park etmek"
+      ]
+    },
+    "en": {
+      "name": "Driving a car",
+      "title": "Dreaming of driving a car",
+      "short": "Driving in a dream shows how much you feel in charge of your life; driving smoothly is read as growing confidence.",
+      "meaning": [
+        "Holding the wheel and moving down the road stands for control and independence in dreams. Old readings say driving means running your own affairs and heading toward a goal with determination. An open, straight road points to an easy stretch ahead.",
+        "Even without a licence, this dream shows you're starting to make your own decisions. If you drove smoothly, your confidence is rising. If you felt tense at the wheel, responsibility may feel heavy right now, which is completely normal."
+      ],
+      "variants": [
+        [
+          "Driving without a licence",
+          "Driving without a licence means taking on a responsibility you feel unready for. You'll handle it better than you think."
+        ],
+        [
+          "Driving fast",
+          "Speeding shows you're rushing to finish something. Slowing down would help."
+        ],
+        [
+          "Driving around with friends",
+          "Cruising with friends points to cheerful, free days."
+        ],
+        [
+          "Someone else at the wheel",
+          "Someone else driving shows you've handed your decisions to another person."
+        ],
+        [
+          "Brakes not working",
+          "You are struggling to set the pace of something. Sorting priorities helps."
+        ],
+        [
+          "Driving in reverse",
+          "A wish to go back and fix something from the past."
+        ],
+        [
+          "Parking a car",
+          "You will finish something properly and then get to rest."
+        ]
+      ],
+      "good": "A good sign of control, independence and confidence.",
+      "match": [
+        "driving",
+        "drive",
+        "drove",
+        "driving a car",
+        "behind the wheel",
+        "steering wheel",
+        "brakes",
+        "parking"
+      ]
+    }
+  },
+  {
+    "id": "riding-a-bike",
+    "cat": "events",
+    "related": [
+      "driving-a-car",
+      "travelling",
+      "climbing",
+      "running"
+    ],
+    "tr": {
+      "name": "Bisiklete binmek",
+      "title": "Rüyada bisiklete binmek",
+      "short": "Rüyada bisiklete binmek, hayatında dengeyi bulduğuna ve kendi emeğinle ilerlediğine yorulur.",
+      "meaning": [
+        "Pedal çevirip rüzgârı yüzünde hissetmek, çocukluk özgürlüğünü hatırlatan bir rüyadır. Eski tabirlerde bisiklete binmek, kendi çabanla ilerlemeye ve iş ile özel hayat arasında denge kurmaya yorulur. Düz bir yolda rahatça gitmek, önündeki işlerin kolay ilerleyeceği şeklinde okunur.",
+        "Bu rüya, kendi hızında ve kendi gücünle bir şeyleri yoluna koyduğun dönemlerde gelir. Bisikletten düştüysen, dengen biraz şaşmış olabilir; ama tekrar binmek hep mümkün. Biraz daha hareket etmek ve dışarıda vakit geçirmek de sana iyi gelebilir."
+      ],
+      "variants": [
+        [
+          "Rüyada bisikletten düşmek",
+          "Bisikletten düşmek, küçük bir dengesizliğe ama hızla toparlanacağına yorulur."
+        ],
+        [
+          "Rüyada yokuş yukarı bisiklet sürmek",
+          "Yokuş çıkmak, emek isteyen ama sonunda seni gururlandıracak bir işe işaret eder."
+        ],
+        [
+          "Rüyada iki kişilik bisiklete binmek",
+          "İki kişilik bisiklet, biriyle uyum içinde çalışacağına ve ortak bir işe yorulur."
+        ],
+        [
+          "Rüyada bisiklet sürmeyi öğrenmek",
+          "Bisiklet öğrenmek, yeni bir beceri kazanacağına ve kendine güveninin artacağına işaret eder."
+        ]
+      ],
+      "good": "İyiye yorulur. Denge, özgürlük ve kendi emeğiyle ilerlemek olarak okunur.",
+      "match": [
+        "bisiklete binmek",
+        "bisiklete bindim",
+        "bisiklet sürüyordum",
+        "bisikletle gidiyordum",
+        "pedal",
+        "bisikletten düştüm"
+      ]
+    },
+    "en": {
+      "name": "Riding a bike",
+      "title": "Dreaming of riding a bike",
+      "short": "Riding a bike in a dream means you've found your balance and are moving forward on your own effort.",
+      "meaning": [
+        "Pedalling with the wind on your face brings back the freedom of childhood. Old readings link cycling with making progress through your own effort and balancing different parts of your life. Rolling easily along a flat road means tasks ahead will go smoothly.",
+        "This dream tends to come when you're sorting things out at your own pace. If you fell off, your balance may be a bit off, but you can always get back on. More movement and time outdoors might also do you good."
+      ],
+      "variants": [
+        [
+          "Falling off a bike",
+          "Falling off means a small wobble you'll recover from quickly."
+        ],
+        [
+          "Cycling uphill",
+          "Riding uphill points to hard work that will make you proud."
+        ],
+        [
+          "Riding a tandem bike",
+          "A tandem means working in harmony with someone on a shared goal."
+        ],
+        [
+          "Learning to ride a bike",
+          "Learning to ride means gaining a new skill and more confidence."
+        ]
+      ],
+      "good": "A good sign of balance, freedom and moving forward on your own steam.",
+      "match": [
+        "bike",
+        "bicycle",
+        "riding a bike",
+        "cycling",
+        "rode a bike",
+        "fell off my bike"
+      ]
+    }
+  },
+  {
+    "id": "running",
+    "cat": "events",
+    "related": [
+      "running-away",
+      "unable-to-run",
+      "climbing",
+      "riding-a-bike"
+    ],
+    "tr": {
+      "name": "Koşmak",
+      "title": "Rüyada koşmak",
+      "short": "Rüyada keyifle koşmak, enerjinin yüksek olduğuna ve bir hedefe hızla yaklaştığına yorulur.",
+      "meaning": [
+        "Kimseden kaçmadan, sadece koşmanın tadını çıkararak ilerlemek, rüyada güç ve canlılık demektir. Eski tabirlerde bir yere doğru koşmak, bir isteğe hızla kavuşmaya ve işlerin hızlanmasına yorulur. Koşu yarışını kazanmak, bir rekabetten başarıyla çıkacağın şeklinde okunur.",
+        "Yeni bir şeye başladıysan ya da motivasyonun yüksekse bu rüya o enerjiyi gösterir. Yorulmadan koştuysan kendine güvenin yerinde demektir. Nefes nefese kaldıysan, biraz tempo düşürmek ve kendine dinlenme payı bırakmak iyi olabilir."
+      ],
+      "variants": [
+        [
+          "Rüyada yarışta koşmak",
+          "Bir yarışta koşmak, bir rekabete gireceğine yorulur. Birinci olmak başarıya işarettir."
+        ],
+        [
+          "Rüyada birine doğru koşmak",
+          "Birine doğru koşmak, o kişiyi özlediğine ve ona kavuşacağına işaret eder."
+        ],
+        [
+          "Rüyada sahilde koşmak",
+          "Sahilde koşmak, ferah ve özgür bir döneme yorulur."
+        ],
+        [
+          "Rüyada koşarken yorulmak",
+          "Koşarken çabuk yorulmak, enerjini fazla harcadığını gösterir. Dinlenmek iyi gelir."
+        ]
+      ],
+      "good": "İyiye yorulur. Enerji, hız ve hedefe yaklaşmak olarak okunur.",
+      "match": [
+        "koşmak",
+        "koşuyordum",
+        "koştum",
+        "koşuyor",
+        "koşarak",
+        "koşu",
+        "maraton",
+        "yarışta koşuyordum"
+      ]
+    },
+    "en": {
+      "name": "Running",
+      "title": "Dreaming of running",
+      "short": "Running for the joy of it in a dream points to high energy and getting closer to a goal fast.",
+      "meaning": [
+        "Running without fleeing anything, simply enjoying the speed, stands for strength and vitality in dreams. Old readings say running toward something means reaching a wish quickly and things picking up pace. Winning a race is read as coming out of a competition on top.",
+        "If you've started something new or your motivation is high, the dream mirrors that energy. Running without getting tired means your confidence is in good shape. If you ran out of breath, slowing the pace and leaving room for rest might be wise."
+      ],
+      "variants": [
+        [
+          "Running in a race",
+          "Racing means you'll enter a competition. Coming first is a sign of success."
+        ],
+        [
+          "Running toward someone",
+          "Running toward a person shows you miss them and will be reunited."
+        ],
+        [
+          "Running on the beach",
+          "A run along the beach points to an open, free stretch."
+        ],
+        [
+          "Getting tired while running",
+          "Tiring quickly shows you're spending too much energy. Rest helps."
+        ]
+      ],
+      "good": "A good sign of energy, momentum and getting close to your goal.",
+      "match": [
+        "running",
+        "ran",
+        "jogging",
+        "race",
+        "marathon",
+        "sprinting",
+        "went for a run"
+      ]
+    }
+  }
+]

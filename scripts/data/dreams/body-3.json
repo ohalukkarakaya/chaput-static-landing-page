@@ -1,0 +1,1658 @@
+[
+  {
+    "id": "hands",
+    "cat": "body",
+    "related": [
+      "fingers",
+      "nails",
+      "arms",
+      "tattoo"
+    ],
+    "tr": {
+      "name": "El",
+      "title": "Rüyada el görmek",
+      "short": "Rüyada el görmek emeğe, yardımlaşmaya ve hayatını kendi ellerinle şekillendirme gücüne yorumlanır.",
+      "meaning": [
+        "El, tabirlerde kazanç ve emek demektir. Eski yorumlarda temiz, sağlam ve güzel eller emeğinin karşılığını almaya, işlerin rast gitmesine ve dostluğa yorulur. Uzanan bir el yardım almak, el sıkışmak ise bir anlaşmaya ya da barışmaya işaret sayılır.",
+        "Rüyandaki ellere bakınca şu sıralar ne kadar yük taşıdığını görebilirsin. Ellerin hamarat ve güçlü göründüyse emeğinin karşılığını alacağın bir dönemdesin. Yorgun ya da yaralı göründüyse biraz yardım istemenin vakti gelmiş olabilir. Her işi tek başına yapmak zorunda değilsin."
+      ],
+      "variants": [
+        [
+          "Rüyada elini yıkamak",
+          "Ellerini yıkamak, bir işten ya da bir dertten elini çekmeye ve temiz bir sayfa açmaya yorulur."
+        ],
+        [
+          "Rüyada elinin kesilmesi",
+          "Elinin kesilmesi, emeğinin karşılığını alamadığın hissine yorulur. Hakkını nazikçe savunmak iyi olur."
+        ],
+        [
+          "Rüyada el ele tutuşmak",
+          "Biriyle el ele tutuşmak, güvene, dostluğa ve birlikte yürünecek güzel günlere yorulur."
+        ],
+        [
+          "Rüyada kına yakılmış el görmek",
+          "Kınalı eller, Türk geleneğinde kına gecesini hatırlatır ve sevinçli bir habere, bir kutlamaya yorulur."
+        ],
+        [
+          "Rüyada elinin kirli olması",
+          "Kirli eller, içine sinmeyen bir işe karıştığın hissine yorulur. O işi netleştirmek seni rahatlatır."
+        ]
+      ],
+      "good": "Genelde iyidir. Emek, kazanç ve yardımlaşmayla ilgilidir.",
+      "match": [
+        "elim",
+        "ellerim",
+        "elimi",
+        "elimde",
+        "elleri",
+        "eller",
+        "el ele"
+      ]
+    },
+    "en": {
+      "name": "Hands",
+      "title": "Dreaming of hands",
+      "short": "Hands in a dream are read as hard work, helping each other and your power to shape life with your own hands.",
+      "meaning": [
+        "Dream books link hands to earnings and effort. Clean, strong, lovely hands are traditionally read as earning what you deserve, things going smoothly and friendship. A hand reaching out to you means help, and shaking hands points to an agreement or making peace.",
+        "Looking at the hands in your dream can show how much you're carrying. If they looked capable and strong, your effort is about to pay off. If they looked tired or hurt, it may be time to ask for help. You don't have to do everything alone."
+      ],
+      "variants": [
+        [
+          "Washing your hands",
+          "Washing your hands is read as stepping away from a task or a worry and starting clean."
+        ],
+        [
+          "Cutting your hand",
+          "A cut hand suggests you feel your work isn't being rewarded. Kindly standing up for yourself helps."
+        ],
+        [
+          "Holding hands",
+          "Holding hands with someone points to trust, friendship and good days side by side."
+        ],
+        [
+          "Hands decorated with henna",
+          "Henna-stained hands recall the Turkish henna night before a wedding, and are read as happy news or a celebration."
+        ],
+        [
+          "Dirty hands",
+          "Dirty hands suggest you're involved in something that doesn't sit right. Clearing it up will ease your mind."
+        ]
+      ],
+      "good": "Usually positive, tied to effort, income and support.",
+      "match": [
+        "hand",
+        "hands",
+        "my hand",
+        "my hands",
+        "holding hands"
+      ]
+    }
+  },
+  {
+    "id": "fingers",
+    "cat": "body",
+    "related": [
+      "hands",
+      "nails",
+      "ring"
+    ],
+    "tr": {
+      "name": "Parmak",
+      "title": "Rüyada parmak görmek",
+      "short": "Rüyada parmak görmek, aileye, yakın çevreye ve küçük ama önemli ayrıntılara yorumlanır.",
+      "meaning": [
+        "Parmaklar tabirlerde ailenin bireyleri gibi düşünülür; her biri bir yakınını temsil eder. Eski yorumlarda sağlam ve düzgün parmaklar evde huzura, birbirine destek olan bir aileye yorulur. Parmakların uzaması kazancın artması diye okunur.",
+        "Belki son günlerde ayrıntılarla uğraşıyor, her şeyi kusursuz yapmaya çalışıyorsun. Parmak rüyaları bu titizliği yansıtabilir. Bir parmağın acıdığını gördüysen yakın çevrende biri için endişeleniyor olabilirsin. Ona bir mesaj atmak içini rahatlatır."
+      ],
+      "variants": [
+        [
+          "Rüyada parmağın kesilmesi",
+          "Parmak kesilmesi, yakın biriyle ufak bir kırgınlığa ya da araya giren mesafeye yorulur. Çoğu zaman bir konuşmayla düzelir."
+        ],
+        [
+          "Rüyada fazladan parmak görmek",
+          "Fazladan bir parmak, aileye katılacak birine ya da beklenmedik bir kazanca yorulur."
+        ],
+        [
+          "Rüyada parmağına yüzük takmak",
+          "Parmağa yüzük takılması, bir söze, bir bağlılığa ya da sevinçli bir habere yorulur."
+        ],
+        [
+          "Rüyada parmağını kapıya sıkıştırmak",
+          "Parmağı kapıya sıkıştırmak, aceleyle yapılan bir işin küçük bir aksilik çıkarmasına yorulur."
+        ]
+      ],
+      "good": "Genelde iyidir. Aile bağlarının ve küçük kazançların işaretidir.",
+      "match": [
+        "parmak",
+        "parmağım",
+        "parmaklarım",
+        "parmağı",
+        "parmaklar"
+      ]
+    },
+    "en": {
+      "name": "Fingers",
+      "title": "Dreaming of fingers",
+      "short": "Fingers in a dream are read as your family, the people close to you, and small but important details.",
+      "meaning": [
+        "Dream books picture the fingers like members of a family, each one standing for someone close. Healthy, straight fingers are traditionally read as peace at home and a family that holds each other up. Fingers growing longer are read as earnings growing.",
+        "You may be busy with details lately, trying to get everything just right. Finger dreams can reflect that care. If one finger hurt in the dream, you may be worried about someone close. Sending them a message could put your mind at ease."
+      ],
+      "variants": [
+        [
+          "Cutting a finger",
+          "A cut finger points to a small hurt or distance with someone close, usually mended by a talk."
+        ],
+        [
+          "An extra finger",
+          "An extra finger is read as someone joining the family or an unexpected gain."
+        ],
+        [
+          "Putting a ring on your finger",
+          "A ring slipped onto your finger points to a promise, a commitment or happy news."
+        ],
+        [
+          "Catching your finger in a door",
+          "Trapping your finger in a door suggests a rushed task causing a small mishap."
+        ]
+      ],
+      "good": "Usually positive: family bonds and small gains.",
+      "match": [
+        "finger",
+        "fingers",
+        "my finger",
+        "my fingers"
+      ]
+    }
+  },
+  {
+    "id": "nails",
+    "cat": "body",
+    "related": [
+      "fingers",
+      "hands",
+      "makeup"
+    ],
+    "tr": {
+      "name": "Tırnak",
+      "title": "Rüyada tırnak görmek",
+      "short": "Rüyada tırnak görmek, kendini koruma gücüne, düzenine ve kendine gösterdiğin özene yorumlanır.",
+      "meaning": [
+        "Tırnaklar tabirlerde insanın kendini savunma gücü sayılır. Eski yorumlarda uzun ve sağlam tırnaklar hakkını korumaya ve işlerinde güçlü olmaya, kırık tırnaklar ise geçici bir zayıflık hissine yorulur. Tırnak kesmek, borçtan ve küçük dertlerden kurtulmak olarak okunur.",
+        "Bakımlı tırnaklar gördüysen kendine özen gösterdiğin, düzenini oturttuğun bir dönemdesin. Tırnak yediğini gördüysen bir konu seni gerginleştiriyor olabilir. O gerginliğin kaynağını bulup küçük bir adım atmak, rüyadaki huzursuzluğu azaltır."
+      ],
+      "variants": [
+        [
+          "Rüyada tırnak kesmek",
+          "Tırnak kesmek, birikmiş küçük işleri halletmeye ve hafiflemeye yorulur."
+        ],
+        [
+          "Rüyada tırnağın kırılması",
+          "Kırılan tırnak, ufak bir aksiliğe ya da kendini savunmasız hissetmeye yorulur. Çabuk toparlanırsın."
+        ],
+        [
+          "Rüyada oje sürmek",
+          "Tırnaklarına oje sürmek, kendini şımartmaya, güzel bir davete ya da neşeli bir döneme yorulur."
+        ],
+        [
+          "Rüyada uzun tırnak görmek",
+          "Uzun ve güçlü tırnaklar, hakkını korumaya ve sözünü geçirmeye yorulur."
+        ],
+        [
+          "Rüyada tırnak yemek",
+          "Tırnak yemek, içinde tuttuğun bir kaygıya yorulur. Onu biriyle paylaşmak iyi gelir."
+        ]
+      ],
+      "good": "Genelde iyidir. Güç ve kendine özen anlamına gelir.",
+      "match": [
+        "tırnak",
+        "tırnağım",
+        "tırnaklarım",
+        "oje",
+        "tırnaklar",
+        "manikür"
+      ]
+    },
+    "en": {
+      "name": "Nails",
+      "title": "Dreaming of fingernails",
+      "short": "Fingernails in a dream are read as your ability to protect yourself, your sense of order and the care you give yourself.",
+      "meaning": [
+        "Dream books see nails as your means of defending yourself. Long, strong nails are traditionally read as protecting what's yours and holding your ground, and broken nails as a brief feeling of weakness. Cutting your nails is read as clearing small debts and worries.",
+        "If your nails looked well kept, you're in a stretch where you're looking after yourself and your routine is working. If you were biting them, something may be making you tense. Finding the source and taking one small step will ease that restless feeling."
+      ],
+      "variants": [
+        [
+          "Cutting your nails",
+          "Trimming your nails is read as clearing up small jobs and feeling lighter."
+        ],
+        [
+          "A broken nail",
+          "A broken nail points to a small mishap or feeling exposed. You'll bounce back quickly."
+        ],
+        [
+          "Painting your nails",
+          "Painting your nails is read as treating yourself, a nice invitation or a cheerful time."
+        ],
+        [
+          "Long nails",
+          "Long, strong nails point to protecting your rights and making yourself heard."
+        ],
+        [
+          "Biting your nails",
+          "Nail biting points to a worry you're keeping to yourself. Sharing it will help."
+        ]
+      ],
+      "good": "Usually positive: strength and self-care.",
+      "match": [
+        "nail",
+        "nails",
+        "fingernail",
+        "fingernails",
+        "nail polish",
+        "manicure"
+      ]
+    }
+  },
+  {
+    "id": "feet",
+    "cat": "body",
+    "related": [
+      "barefoot",
+      "legs",
+      "unable-to-run"
+    ],
+    "tr": {
+      "name": "Ayak",
+      "title": "Rüyada ayak görmek",
+      "short": "Rüyada ayak görmek, hayatta attığın adımlara, istikrara ve bir yere varma isteğine yorumlanır.",
+      "meaning": [
+        "Ayak tabirlerde yürünen yol ve ayakta durma gücü sayılır. Eski yorumlarda sağlam ve temiz ayaklar işlerin yolunda gitmesine, sağlığa ve bir hedefe ulaşmaya yorulur. Ayağın yaralanması ise bir planda küçük bir gecikme diye okunur.",
+        "Son zamanlarda hangi yöne gideceğini düşünüyor olabilirsin. Rüyandaki ayaklar bu konuda ne kadar sağlam hissettiğini gösterir. Rahat yürüyorsan doğru yoldasın. Ayağın ağrıyorsa biraz yavaşlayıp yükünü hafifletmek iyi olur."
+      ],
+      "variants": [
+        [
+          "Rüyada ayağının yaralanması",
+          "Ayakta yara, bir hedefe ulaşırken karşılaşacağın küçük bir engele yorulur. Kısa bir moladan sonra devam edersin."
+        ],
+        [
+          "Rüyada ayak yıkamak",
+          "Ayaklarını yıkamak, yorgunluktan kurtulmaya ve yeni bir yola temiz başlamaya yorulur."
+        ],
+        [
+          "Rüyada ayağının şişmesi",
+          "Şişen ayaklar, çok koşturduğun bir döneme yorulur. Dinlenmek sana iyi gelir."
+        ],
+        [
+          "Rüyada ayağına diken batması",
+          "Ayağa diken batması, küçük ama can sıkıcı bir pürüze yorulur. Fark edip çıkardığında rahatlarsın."
+        ]
+      ],
+      "good": "Genelde iyidir. Sağlam adımlara ve ilerlemeye yorulur.",
+      "match": [
+        "ayak",
+        "ayağım",
+        "ayaklarım",
+        "ayağı",
+        "ayaklar",
+        "ayağımı"
+      ]
+    },
+    "en": {
+      "name": "Feet",
+      "title": "Dreaming of feet",
+      "short": "Feet in a dream are read as the steps you're taking, how steady you feel and a wish to get somewhere.",
+      "meaning": [
+        "Dream books link feet to the road ahead and your ability to stand firm. Healthy, clean feet are traditionally read as things going well, good health and reaching a goal. An injured foot is read as a small delay in a plan.",
+        "You may be wondering which direction to take. The feet in your dream show how steady you feel about it. If you were walking easily, you're on the right path. If your feet hurt, it may be wise to slow down and lighten your load."
+      ],
+      "variants": [
+        [
+          "An injured foot",
+          "A hurt foot points to a small obstacle on the way to a goal. After a short pause you'll carry on."
+        ],
+        [
+          "Washing your feet",
+          "Washing your feet is read as shaking off tiredness and starting a new path clean."
+        ],
+        [
+          "Swollen feet",
+          "Swollen feet point to a period of rushing around. Rest will do you good."
+        ],
+        [
+          "A thorn in your foot",
+          "A thorn in your foot is read as a small, nagging snag. Once you spot it and pull it out, you'll feel relief."
+        ]
+      ],
+      "good": "Usually positive: steady steps and progress.",
+      "match": [
+        "foot",
+        "feet",
+        "my foot",
+        "my feet"
+      ]
+    }
+  },
+  {
+    "id": "barefoot",
+    "cat": "body",
+    "related": [
+      "feet",
+      "being-naked",
+      "legs",
+      "climbing",
+      "swimming",
+      "travelling",
+      "being-born-again"
+    ],
+    "tr": {
+      "name": "Yalınayak",
+      "title": "Rüyada yalınayak yürümek",
+      "short": "Rüyada yalınayak yürümek, sadeliğe, doğallığa ya da bir konuda hazırlıksız yakalandığın hissine yorumlanır.",
+      "meaning": [
+        "Yalınayak yürümek tabirlerde iki şekilde okunur. Eski yorumlarda yumuşak çimenlerde ya da kumda yalınayak yürümek huzura ve yükten kurtulmaya yorulur. Taşlı ya da soğuk bir yolda yalınayak kalmak ise bir işe hazırlıksız girmek diye yorumlanır.",
+        "Hayatını sadeleştirmek, gösterişten uzak bir düzen kurmak istiyor olabilirsin. Rüyada yalınayak olmak hoşuna gittiyse içinden gelen bu isteğe kulak ver. Ayakkabını kaybettiğin için yalınayak kaldıysan yeni bir duruma alışma telaşındasın, birkaç gün içinde ritmini bulursun."
+      ],
+      "variants": [
+        [
+          "Rüyada çimende yalınayak yürümek",
+          "Çimenlerde yalınayak dolaşmak, huzura, sağlığa ve doğaya yakın sakin günlere yorulur."
+        ],
+        [
+          "Rüyada kumsalda yalınayak yürümek",
+          "Kumda yalınayak yürümek, rahatlamaya ve bir tatile ya da dinlenme fırsatına yorulur."
+        ],
+        [
+          "Rüyada karda yalınayak kalmak",
+          "Karda yalınayak kalmak, kendini biraz savunmasız hissettiğin bir döneme yorulur. Sevdiklerinden destek almak iyi gelir."
+        ],
+        [
+          "Rüyada ayakkabısız sokakta kalmak",
+          "Ayakkabısız kalmak, bir konuda hazırlıksız yakalandığın hissine yorulur. Küçük bir plan bu hissi azaltır."
+        ],
+        [
+          "Rüyada yalınayak taşlı yolda yürümek",
+          "Taşlı yolda yalınayak yürümek, biraz zorlu ama sonunda seni güçlendirecek bir sürece yorulur."
+        ],
+        [
+          "Rüyada ayakkabıların kaybolup yalınayak kalmak",
+          "Ayakkabılarını bulamayıp yalınayak kalmak, alışık olduğun düzenin değişeceğini anlatır."
+        ]
+      ],
+      "good": "Çoğu zaman iyidir. Sadeliğe ve doğallığa yorulur.",
+      "match": [
+        "yalınayak",
+        "çıplak ayak",
+        "ayakkabısız",
+        "yalın ayak",
+        "çıplak ayakla",
+        "yalınayak yürüyordum",
+        "çıplak ayaklarla"
+      ]
+    },
+    "en": {
+      "name": "Barefoot",
+      "title": "Dreaming of walking barefoot",
+      "short": "Walking barefoot in a dream is read as simplicity and being natural, or feeling caught unprepared.",
+      "meaning": [
+        "Dream books read going barefoot two ways. Walking barefoot on soft grass or sand is traditionally read as peace and dropping a weight. Being barefoot on a stony or cold road is read as starting something unprepared.",
+        "You may want to simplify your life and live with less fuss. If being barefoot felt nice in the dream, listen to that wish. If you were barefoot because you lost your shoes, you're adjusting to something new, and you'll find your rhythm in a few days."
+      ],
+      "variants": [
+        [
+          "Barefoot on grass",
+          "Walking barefoot on grass points to calm, health and quiet days close to nature."
+        ],
+        [
+          "Barefoot on the beach",
+          "Bare feet in sand are read as relaxing and a chance for rest or a holiday."
+        ],
+        [
+          "Barefoot in the snow",
+          "Being barefoot in snow suggests feeling a bit exposed. Support from loved ones will help."
+        ],
+        [
+          "Stuck outside without shoes",
+          "Being out without shoes points to feeling caught off guard. A small plan eases it."
+        ],
+        [
+          "Walking barefoot on grass",
+          "Grass underfoot points to a calm, natural, easy stretch."
+        ],
+        [
+          "Walking barefoot on the beach",
+          "Sand between your toes points to holiday-like days of rest."
+        ],
+        [
+          "Walking barefoot on stones",
+          "A stony path means a slightly hard process that leaves you stronger."
+        ],
+        [
+          "Losing your shoes and going barefoot",
+          "Losing your shoes means your usual routine is about to change."
+        ]
+      ],
+      "good": "Mostly positive: simplicity and ease.",
+      "match": [
+        "barefoot",
+        "bare feet",
+        "no shoes",
+        "without shoes",
+        "walking barefoot"
+      ]
+    }
+  },
+  {
+    "id": "legs",
+    "cat": "body",
+    "related": [
+      "broken-leg",
+      "feet",
+      "knees",
+      "unable-to-run"
+    ],
+    "tr": {
+      "name": "Bacak",
+      "title": "Rüyada bacak görmek",
+      "short": "Rüyada bacak görmek, ayakta durma gücüne, bağımsızlığa ve hayatta ilerleme isteğine yorumlanır.",
+      "meaning": [
+        "Bacaklar tabirlerde insanın kendi ayakları üzerinde durması demektir. Eski yorumlarda güçlü bacaklar sağlığa, kendi işini kendin görmeye ve uzun yollara dayanıklılığa yorulur. Bacakların zayıflaması ise bir süre desteğe ihtiyaç duymak diye okunur.",
+        "Bağımsızlığınla ilgili bir şeyler düşünüyor olabilirsin. Kendi kararlarını vermek, kendi paranı kazanmak ya da bir işi tek başına götürmek gibi. Bacakların rüyada güçlü göründüyse bunu başarabileceğine dair güzel bir işarettir."
+      ],
+      "variants": [
+        [
+          "Rüyada bacağının ağrıması",
+          "Bacak ağrısı, yorulduğun ama yarıda bırakmak istemediğin bir işe yorulur. Biraz soluklanmak iyi gelir."
+        ],
+        [
+          "Rüyada bacağında yara görmek",
+          "Bacaktaki yara, ilerlerken karşılaşacağın küçük bir aksiliğe yorulur."
+        ],
+        [
+          "Rüyada bacaklarının uzaması",
+          "Bacakların uzaması, adımlarının büyümesine ve bir hedefe daha hızlı ulaşmaya yorulur."
+        ],
+        [
+          "Rüyada bacaklarını hissetmemek",
+          "Bacaklarını hissetmemek, bir konuda nereden başlayacağını bilememeye yorulur. Küçük bir ilk adım yeter."
+        ]
+      ],
+      "good": "Genelde iyidir. Güç ve bağımsızlıkla ilgilidir.",
+      "match": [
+        "bacak",
+        "bacağım",
+        "bacaklarım",
+        "bacağı",
+        "bacaklar"
+      ]
+    },
+    "en": {
+      "name": "Legs",
+      "title": "Dreaming of legs",
+      "short": "Legs in a dream are read as your ability to stand on your own, your independence and a wish to move forward.",
+      "meaning": [
+        "In dream books legs mean standing on your own two feet. Strong legs are traditionally read as good health, handling your own affairs and staying power for long roads. Weak legs are read as needing some support for a while.",
+        "You may be thinking about your independence: making your own decisions, earning your own money or carrying a project by yourself. If your legs looked strong in the dream, that's a lovely sign you can do it."
+      ],
+      "variants": [
+        [
+          "Aching legs",
+          "Sore legs point to a task you're tired of but don't want to quit. A short breather helps."
+        ],
+        [
+          "A wound on your leg",
+          "A wound on the leg is read as a small setback on the way forward."
+        ],
+        [
+          "Your legs getting longer",
+          "Lengthening legs are read as bigger strides and reaching a goal faster."
+        ],
+        [
+          "Not feeling your legs",
+          "Not being able to feel your legs suggests not knowing where to start. One small first step is enough."
+        ]
+      ],
+      "good": "Usually positive: strength and independence.",
+      "match": [
+        "leg",
+        "legs",
+        "my leg",
+        "my legs"
+      ]
+    }
+  },
+  {
+    "id": "broken-leg",
+    "cat": "body",
+    "related": [
+      "legs",
+      "broken-arm",
+      "bones",
+      "unable-to-run"
+    ],
+    "tr": {
+      "name": "Bacak kırılması",
+      "title": "Rüyada bacağın kırılması",
+      "short": "Rüyada bacağın kırılması, bir planın ertelenmesine ve dinlenmeye zorlanmaya, eski tabirlerde ise sonradan gelen bir rahatlamaya yorumlanır.",
+      "meaning": [
+        "Kırık bacak ilk bakışta tatsız bir rüya gibi görünür ama tabirlerde korkutucu bir anlamı yoktur. Eski yorumlarda bir işin bir süre durması, ardından daha sağlam şekilde devam etmesi diye okunur. Kemiğin kaynaması güçlenmek olarak yorulur.",
+        "Çok koşturduğun, durmayı kendine yasakladığın bir dönemde bu rüya sık görülür. Bedenin ve aklın sana biraz yavaşlamanı söylüyor olabilir. Bir planın gecikmesi bazen daha iyi hazırlanmana fırsat verir."
+      ],
+      "variants": [
+        [
+          "Rüyada bacağın alçıya alınması",
+          "Alçılı bacak, bir konuda sabretmen gereken bir döneme yorulur. Sonunda daha sağlam çıkarsın."
+        ],
+        [
+          "Rüyada başkasının bacağının kırılması",
+          "Yakın birinin bacağının kırılması, ona destek olman gereken bir döneme yorulur."
+        ],
+        [
+          "Rüyada düşüp bacağını kırmak",
+          "Düşüp bacak kırmak, aceleyle atılan bir adımın yavaşlatılmasına yorulur."
+        ],
+        [
+          "Rüyada kırık bacağın iyileşmesi",
+          "Kırığın iyileşmesi, ertelenen bir işin yeniden yola girmesine yorulur."
+        ]
+      ],
+      "good": "Kötüye yorulmaz. Kısa bir duraklamanın ardından toparlanmaya işaret eder.",
+      "match": [
+        "bacağım kırıldı",
+        "kırık bacak",
+        "bacak kırılması",
+        "bacağımı kırdım",
+        "alçı"
+      ]
+    },
+    "en": {
+      "name": "Broken leg",
+      "title": "Dreaming of a broken leg",
+      "short": "A broken leg in a dream is read as a plan being put on hold and being made to rest, and in old books as relief that comes later.",
+      "meaning": [
+        "A broken leg looks unpleasant, but dream books don't give it a scary meaning. Traditionally it's read as something pausing for a while and then continuing on firmer ground. A bone knitting back together is read as growing stronger.",
+        "This dream often comes in periods when you're rushing and won't let yourself stop. Your body and mind may be asking you to slow down. A delayed plan sometimes gives you time to prepare better."
+      ],
+      "variants": [
+        [
+          "A leg in a cast",
+          "A plaster cast points to a time that asks for patience. You'll come out of it stronger."
+        ],
+        [
+          "Someone else breaking a leg",
+          "A loved one with a broken leg suggests a time when you'll need to support them."
+        ],
+        [
+          "Falling and breaking your leg",
+          "Falling and breaking a leg is read as a hasty step being slowed down."
+        ],
+        [
+          "A broken leg healing",
+          "The break healing is read as a postponed plan getting back on track."
+        ]
+      ],
+      "good": "Not a bad sign. It points to recovery after a short pause.",
+      "match": [
+        "broken leg",
+        "broke my leg",
+        "leg cast",
+        "leg broke"
+      ]
+    }
+  },
+  {
+    "id": "arms",
+    "cat": "body",
+    "related": [
+      "hands",
+      "broken-arm",
+      "shoulders"
+    ],
+    "tr": {
+      "name": "Kol",
+      "title": "Rüyada kol görmek",
+      "short": "Rüyada kol görmek, güce, yakınlarından gelen desteğe ve sarılıp sarmalama isteğine yorumlanır.",
+      "meaning": [
+        "Kollar tabirlerde kardeşleri, yakın akrabaları ve insanın dayanağını temsil eder. Eski yorumlarda güçlü kollar ailenin desteğine ve işlerde başarıya yorulur. Kolların uzaması, yardımının daha çok kişiye ulaşacağı şeklinde okunur.",
+        "Kollar aynı zamanda sarılmanın ve korumanın yeridir. Rüyada kollarına dikkat ettiysen birilerini korumak ya da birileri tarafından korunmak istiyor olabilirsin. Özlediğin birine sarılma fırsatı yaratmak bu rüyanın en tatlı cevabıdır."
+      ],
+      "variants": [
+        [
+          "Rüyada kolunda yara görmek",
+          "Koldaki yara, yakın biriyle yaşanan ufak bir kırgınlığa yorulur. Kolayca iyileşir."
+        ],
+        [
+          "Rüyada kollarının güçlü olması",
+          "Güçlü kollar, zor bir işi kaldırabileceğine ve kendine güvenine yorulur."
+        ],
+        [
+          "Rüyada kolunu kaybetmek",
+          "Kol kaybetmek, bir destek kaynağından uzak kalma kaygısına yorulur. Yeni destekler bulmak mümkündür."
+        ],
+        [
+          "Rüyada birinin koluna girmek",
+          "Biriyle kol kola yürümek, güvenilir bir dostluğa ve birlikte atılacak adımlara yorulur."
+        ]
+      ],
+      "good": "Genelde iyidir. Güç ve aile desteğiyle ilgilidir.",
+      "match": [
+        "kol",
+        "kolum",
+        "kollarım",
+        "kolu",
+        "kollar",
+        "kolumu",
+        "kol kola"
+      ]
+    },
+    "en": {
+      "name": "Arms",
+      "title": "Dreaming of arms",
+      "short": "Arms in a dream are read as strength, support from people close to you and a wish to hold and protect.",
+      "meaning": [
+        "Dream books link arms to siblings, close relatives and whoever you lean on. Strong arms are traditionally read as family support and success at work. Arms growing longer are read as your help reaching more people.",
+        "Arms are also where hugs and protection live. If you noticed your arms in the dream, you may want to protect someone, or be protected. Finding a chance to hug someone you miss is the sweetest answer to this dream."
+      ],
+      "variants": [
+        [
+          "A wound on your arm",
+          "A wound on the arm points to a small hurt with someone close, which heals easily."
+        ],
+        [
+          "Strong arms",
+          "Strong arms are read as being able to lift a hard task, and as self-confidence."
+        ],
+        [
+          "Losing an arm",
+          "Losing an arm points to worry about being cut off from support. New support can always be found."
+        ],
+        [
+          "Walking arm in arm",
+          "Walking arm in arm is read as a trustworthy friendship and steps taken together."
+        ]
+      ],
+      "good": "Usually positive: strength and family support.",
+      "match": [
+        "arm",
+        "arms",
+        "my arm",
+        "my arms",
+        "arm in arm"
+      ]
+    }
+  },
+  {
+    "id": "broken-arm",
+    "cat": "body",
+    "related": [
+      "arms",
+      "broken-leg",
+      "bones"
+    ],
+    "tr": {
+      "name": "Kol kırılması",
+      "title": "Rüyada kolun kırılması",
+      "short": "Rüyada kolun kırılması, bir süreliğine el tutamaz hissetmeye, yardım istemeye ve sonra güçlenerek toparlanmaya yorumlanır.",
+      "meaning": [
+        "Kolun kırılması tabirlerde geçici bir güç kaybı sayılır. Eski yorumlarda bir yakınla yaşanan kısa süreli bir ayrılığa ya da bir işin bir süre durmasına yorulur. Kırığın kaynaması ise ilişkinin ve işin eskisinden sağlam hâle gelmesi diye okunur.",
+        "Son zamanlarda her şeyi kendin halletmeye çalışıyorsan bu rüya yardım istemeyi öğrenmenle ilgili olabilir. Kolun kırıldığında başkalarına güvenmek zorunda kalırsın. Bazen bu, insanın çevresindeki sevgiyi fark etmesini sağlar."
+      ],
+      "variants": [
+        [
+          "Rüyada sağ kolun kırılması",
+          "Sağ kolun kırılması, işte ya da kazançta kısa süreli bir yavaşlamaya yorulur."
+        ],
+        [
+          "Rüyada sol kolun kırılması",
+          "Sol kolun kırılması, duygusal bir konuda biraz kırılgan hissetmeye yorulur."
+        ],
+        [
+          "Rüyada kolun sarılması",
+          "Kolunun sarılması, birinin sana şefkatle destek olmasına yorulur."
+        ],
+        [
+          "Rüyada kırık kolun iyileşmesi",
+          "İyileşen kol, gücünü geri kazanmaya ve bir ilişkinin onarılmasına yorulur."
+        ]
+      ],
+      "good": "Kötüye yorulmaz. Yardım almayı ve toparlanmayı anlatır.",
+      "match": [
+        "kolum kırıldı",
+        "kırık kol",
+        "kol kırılması",
+        "kolumu kırdım",
+        "kolum alçıdaydı"
+      ]
+    },
+    "en": {
+      "name": "Broken arm",
+      "title": "Dreaming of a broken arm",
+      "short": "A broken arm in a dream is read as feeling unable to cope for a while, asking for help, and then recovering stronger.",
+      "meaning": [
+        "Dream books see a broken arm as a temporary loss of strength. Traditionally it's linked to a short separation from someone close or a project pausing for a while. The bone healing is read as that bond or project becoming stronger than before.",
+        "If you've been trying to handle everything yourself, this dream may be about learning to ask for help. With a broken arm you have to rely on others. Sometimes that's what makes you notice how much love is around you."
+      ],
+      "variants": [
+        [
+          "Breaking your right arm",
+          "A broken right arm points to a short slowdown at work or in earnings."
+        ],
+        [
+          "Breaking your left arm",
+          "A broken left arm is read as feeling a bit fragile emotionally."
+        ],
+        [
+          "Your arm being bandaged",
+          "Having your arm bandaged means someone supporting you tenderly."
+        ],
+        [
+          "A broken arm healing",
+          "An arm healing points to regaining strength and a relationship being mended."
+        ]
+      ],
+      "good": "Not a bad sign. It's about accepting help and recovering.",
+      "match": [
+        "broken arm",
+        "broke my arm",
+        "arm cast",
+        "arm broke"
+      ]
+    }
+  },
+  {
+    "id": "back",
+    "cat": "body",
+    "related": [
+      "shoulders",
+      "neck",
+      "being-tired"
+    ],
+    "tr": {
+      "name": "Sırt",
+      "title": "Rüyada sırt görmek",
+      "short": "Rüyada sırt görmek, taşıdığın yüklere, arkanda duran insanlara ve geride bıraktıklarına yorumlanır.",
+      "meaning": [
+        "Sırt tabirlerde insanın dayanağı ve taşıdığı yük sayılır. Eski yorumlarda güçlü ve düz bir sırt, arkanda sağlam bir aile ve dost desteği olduğuna yorulur. Sırtın kamburlaşması ya da ağrıması ise üzerine fazla yük almak diye okunur.",
+        "Kendi sırtını rüyada gördüysen omuzladığın işleri düşünüyor olabilirsin. Birinin sırtını görmek ise ondan uzaklaşmaya ya da geride kalan bir ilişkiye yorulur. Yükünü paylaşmak akıllıca bir karardır."
+      ],
+      "variants": [
+        [
+          "Rüyada sırt ağrısı çekmek",
+          "Sırt ağrısı, taşıdığın sorumlulukların ağırlaştığına yorulur. Bir kısmını devretmek iyi gelir."
+        ],
+        [
+          "Rüyada birinin sana sırtını dönmesi",
+          "Birinin sırtını dönmesi, ondan ilgi beklediğine yorulur. Açıkça söylemek arayı düzeltebilir."
+        ],
+        [
+          "Rüyada sırtında birini taşımak",
+          "Sırtında birini taşımak, ona destek olmaya ve bundan güzel bir karşılık görmeye yorulur."
+        ],
+        [
+          "Rüyada sırtına masaj yapılması",
+          "Sırt masajı, rahatlamaya ve birinin seni şefkatle desteklemesine yorulur."
+        ]
+      ],
+      "good": "Genelde iyidir. Destek ve güçle ilgilidir.",
+      "match": [
+        "sırt",
+        "sırtım",
+        "sırtımı",
+        "sırtı",
+        "sırtında",
+        "sırt ağrısı"
+      ]
+    },
+    "en": {
+      "name": "Back",
+      "title": "Dreaming about your back",
+      "short": "Your back in a dream is read as the loads you carry, the people standing behind you and what you've left behind.",
+      "meaning": [
+        "Dream books see the back as both your support and your burden. A strong, straight back is traditionally read as solid family and friends behind you. A hunched or aching back is read as taking on too much.",
+        "Seeing your own back may mean you're thinking about everything you've shouldered. Seeing someone else's back is read as drifting from them, or a relationship left behind. Sharing your load is a smart move."
+      ],
+      "variants": [
+        [
+          "Back pain",
+          "An aching back suggests your responsibilities are getting heavy. Handing some over will help."
+        ],
+        [
+          "Someone turning their back on you",
+          "Someone turning away suggests you want their attention. Saying so openly may fix things."
+        ],
+        [
+          "Carrying someone on your back",
+          "Carrying someone on your back is read as supporting them and getting kindness back."
+        ],
+        [
+          "Getting a back massage",
+          "A back rub points to relaxing and someone supporting you gently."
+        ]
+      ],
+      "good": "Usually positive, linked to support and strength.",
+      "match": [
+        "back pain",
+        "my back",
+        "turned their back",
+        "on my back"
+      ]
+    }
+  },
+  {
+    "id": "belly",
+    "cat": "body",
+    "related": [
+      "being-pregnant",
+      "gaining-weight",
+      "being-hungry"
+    ],
+    "tr": {
+      "name": "Karın",
+      "title": "Rüyada karın görmek",
+      "short": "Rüyada karın görmek bolluğa, içinde sakladıklarına ve sezgine, yani içinden gelen o hisse yorumlanır.",
+      "meaning": [
+        "Karın tabirlerde bolluk ve saklı olan şeyler demektir. Eski yorumlarda büyük ve dolgun bir karın mal ve bereket artmasına yorulur. Karın ağrısı ise içinde tuttuğun bir derdin seni yorması diye okunur.",
+        "İçinden gelen bir his, bir önsezi seni bir konuda uyarıyor olabilir. Türkçede de söylediğimiz gibi bazı şeyleri insan karnında hisseder. Bu rüya o sezgiye dikkat etmeni söyler. Karnında kelebekler uçuyorsa da heyecanla beklediğin bir şey vardır."
+      ],
+      "variants": [
+        [
+          "Rüyada karın ağrısı çekmek",
+          "Karın ağrısı, içine attığın bir kaygıya yorulur. Onu dile getirmek rahatlatır."
+        ],
+        [
+          "Rüyada karnının büyümesi",
+          "Büyüyen karın, bereket, kazanç ve bazen de yeni bir sorumluluk olarak okunur."
+        ],
+        [
+          "Rüyada karnının düz olması",
+          "Düz ve sağlıklı bir karın, kendini hafif ve dengeli hissettiğin bir döneme yorulur."
+        ],
+        [
+          "Rüyada karnının guruldaması",
+          "Guruldayan karın, karşılanmamış bir ihtiyaca yorulur. Kendine neyin eksik olduğunu sormak iyi olur."
+        ]
+      ],
+      "good": "Genelde iyiye, berekete yorulur.",
+      "match": [
+        "karın",
+        "karnım",
+        "karnımı",
+        "karnı",
+        "karın ağrısı",
+        "göbek"
+      ]
+    },
+    "en": {
+      "name": "Belly",
+      "title": "Dreaming of a belly",
+      "short": "A belly in a dream is read as plenty, the things you keep inside, and your gut feeling.",
+      "meaning": [
+        "Dream books link the belly to abundance and to what is hidden. A big, full belly is traditionally read as more wealth and plenty. A stomach ache is read as a worry you're keeping inside that tires you out.",
+        "A gut feeling may be warning you about something. As people say, some things you just feel in your stomach. This dream asks you to pay attention to that instinct. And if there were butterflies, something you're excited about is on its way."
+      ],
+      "variants": [
+        [
+          "A stomach ache",
+          "A sore belly points to a worry you've swallowed. Saying it out loud brings relief."
+        ],
+        [
+          "Your belly growing",
+          "A growing belly is read as plenty, gains and sometimes a new responsibility."
+        ],
+        [
+          "A flat belly",
+          "A flat, healthy belly points to a light, balanced stretch."
+        ],
+        [
+          "A rumbling stomach",
+          "A growling stomach suggests a need that isn't being met. Asking yourself what's missing helps."
+        ]
+      ],
+      "good": "Usually read as plenty and good fortune.",
+      "match": [
+        "belly",
+        "stomach",
+        "tummy",
+        "stomach ache",
+        "my stomach"
+      ]
+    }
+  },
+  {
+    "id": "heart",
+    "cat": "body",
+    "related": [
+      "blood",
+      "crying",
+      "being-afraid"
+    ],
+    "tr": {
+      "name": "Kalp",
+      "title": "Rüyada kalp görmek",
+      "short": "Rüyada kalp görmek, sevgiye, cesarete ve duygularını nasıl taşıdığına yorumlanır.",
+      "meaning": [
+        "Kalp tabirlerde sevginin ve cesaretin merkezidir. Eski yorumlarda güçlü atan bir kalp, gönül ferahlığına, sevdiklerle huzurlu günlere ve korkuların azalmasına yorulur. Kalbin hızlı çarpması ise heyecanla beklenen bir habere işaret sayılır.",
+        "Duygularını yoğun yaşadığın bir dönemde olabilirsin. Birini özlüyor, bir şeye heyecanlanıyor ya da bir kırgınlığı taşıyorsun. Rüyadaki kalp, bunları ne kadar içinde tuttuğunu gösterir. Sevdiğin birine içini açmak kalbini hafifletir."
+      ],
+      "variants": [
+        [
+          "Rüyada kalbinin hızlı çarpması",
+          "Çarpan kalp, heyecanla beklediğin bir habere ya da yeni bir başlangıca yorulur."
+        ],
+        [
+          "Rüyada kalp ağrısı çekmek",
+          "Kalp ağrısı, içinde taşıdığın bir kırgınlığa yorulur. Bunu biriyle paylaşmak iyi gelir. Gerçek bir rahatsızlık hissediyorsan doktora danışmak en doğrusudur."
+        ],
+        [
+          "Rüyada kalp ameliyatı olmak",
+          "Kalp ameliyatı, duygusal bir konuyu kökten çözmeye ve yenilenmeye yorulur."
+        ],
+        [
+          "Rüyada kalp şekli görmek",
+          "Kalp şekilleri, sevgiyle dolu bir döneme, bir arkadaşlığın ya da aile bağının güçlenmesine yorulur."
+        ]
+      ],
+      "good": "Çoğu zaman iyidir. Sevgi, cesaret ve gönül ferahlığına yorulur.",
+      "match": [
+        "kalp",
+        "kalbim",
+        "kalbimi",
+        "kalbi",
+        "kalp atışı",
+        "kalbim çarpıyordu"
+      ]
+    },
+    "en": {
+      "name": "Heart",
+      "title": "Dreaming of a heart",
+      "short": "A heart in a dream is read as love, courage and how you're carrying your feelings right now.",
+      "meaning": [
+        "In dream books the heart is the home of love and courage. A strong, steady heartbeat is traditionally read as a light heart, peaceful days with loved ones and fears easing. A racing heart points to news you're excited to hear.",
+        "You may be feeling things intensely lately. Missing someone, getting excited about something or carrying a hurt. The heart in your dream shows how much you're holding inside. Opening up to someone you love will make it lighter."
+      ],
+      "variants": [
+        [
+          "Your heart racing",
+          "A pounding heart is read as exciting news or a fresh start."
+        ],
+        [
+          "Heart pain",
+          "An aching heart points to a hurt you're carrying, and sharing it helps. If you notice real symptoms when awake, checking with a doctor is the right call."
+        ],
+        [
+          "Heart surgery",
+          "Heart surgery is read as resolving an emotional matter at its root and starting fresh."
+        ],
+        [
+          "Heart shapes",
+          "Seeing heart shapes points to a loving stretch and a friendship or family bond growing stronger."
+        ]
+      ],
+      "good": "Mostly positive: love, courage and a lighter heart.",
+      "match": [
+        "heart",
+        "heartbeat",
+        "my heart",
+        "heart racing",
+        "heart shape"
+      ]
+    }
+  },
+  {
+    "id": "blood",
+    "cat": "body",
+    "related": [
+      "wound",
+      "nosebleed",
+      "menstruation",
+      "heart"
+    ],
+    "tr": {
+      "name": "Kan",
+      "title": "Rüyada kan görmek",
+      "short": "Rüyada kan görmek, eski tabirlerde kazanca ve canlılığa, bugünkü hayatında ise yoğun hissettiğin bir duyguya yorumlanır.",
+      "meaning": [
+        "Kan, rüya tabirlerinde korkutucu göründüğü kadar kötü yorulmaz. Eski yorumlarda az ve acısız akan kan mala, kısmete ve hayat enerjisine işaret sayılır. Kanın durması ise bir sıkıntının sona ermesi diye okunur. Kıyafete bulaşan kan, birine karşı duyulan bir kırgınlığa yorulur.",
+        "Kan aynı zamanda tutkunun ve canlılığın rengidir. Son günlerde öfkeli, heyecanlı ya da çok yorgun hissediyor olabilirsin. Rüya bu duyguların bir şekilde dışarı çıkmak istediğini gösterir. Spor yapmak, yazmak ya da biriyle konuşmak o enerjiyi rahatlatır."
+      ],
+      "variants": [
+        [
+          "Rüyada elinde kan görmek",
+          "Elde kan görmek, emeğinle kazanacağın bir şeye ya da yaptığın bir hatayı düzeltme isteğine yorulur."
+        ],
+        [
+          "Rüyada kan kusmak",
+          "Kan kusmak, içinde biriken bir sıkıntıyı tamamen dışarı atmaya yorulur. Ardından rahatlama gelir."
+        ],
+        [
+          "Rüyada yerde kan görmek",
+          "Yerde kan görmek, geçmişte kalmış bir tartışmanın izine yorulur. Artık geride bırakabilirsin."
+        ],
+        [
+          "Rüyada kan vermek",
+          "Kan bağışlamak, birine yardım etmeye ve iyiliğinin karşılık bulmasına yorulur."
+        ],
+        [
+          "Rüyada kan tahlili yaptırmak",
+          "Kan tahlili, bir konuyu derinlemesine incelemeye ve gerçeği öğrenmeye yorulur."
+        ]
+      ],
+      "good": "Korkutucu görünse de eski tabirlerde iyiye, kazanca yorulur.",
+      "match": [
+        "kan",
+        "kanlı",
+        "kanıyordu",
+        "kan gördüm",
+        "kanlar"
+      ]
+    },
+    "en": {
+      "name": "Blood",
+      "title": "Dreaming of blood",
+      "short": "Blood in a dream is read in old dream books as gain and vitality, and in your life right now as a strong feeling.",
+      "meaning": [
+        "Blood isn't read as badly as it looks. Old dream books link a small amount of painless bleeding to money, good fortune and life energy. Bleeding that stops is read as a worry ending. Blood on clothes points to a grudge against someone.",
+        "Blood is also the colour of passion and being alive. You may be feeling angry, excited or very tired lately. The dream suggests those feelings want to come out somehow. Exercise, writing or talking to someone can release that energy."
+      ],
+      "variants": [
+        [
+          "Blood on your hands",
+          "Blood on your hands is read as something you'll earn by your own work, or a wish to set a mistake right."
+        ],
+        [
+          "Vomiting blood",
+          "Throwing up blood is read as getting a long-held worry completely out, with relief afterwards."
+        ],
+        [
+          "Blood on the floor",
+          "Blood on the floor points to traces of an old argument. You can leave it behind now."
+        ],
+        [
+          "Donating blood",
+          "Giving blood is read as helping someone and your kindness being returned."
+        ],
+        [
+          "Having a blood test",
+          "A blood test is read as looking deeply into a matter and learning the truth."
+        ]
+      ],
+      "good": "It looks scary, but old readings link it to gain and good fortune.",
+      "match": [
+        "blood",
+        "bleeding",
+        "bloody",
+        "bled"
+      ]
+    }
+  },
+  {
+    "id": "skin",
+    "cat": "body",
+    "related": [
+      "acne",
+      "scar",
+      "tattoo",
+      "face"
+    ],
+    "tr": {
+      "name": "Cilt",
+      "title": "Rüyada cilt görmek",
+      "short": "Rüyada cildini görmek, dış dünyayla aranda kurduğun sınırlara, kendini koruma biçimine ve görünüşüne yorumlanır.",
+      "meaning": [
+        "Ten ve cilt tabirlerde insanın kendini dış dünyaya karşı koruyan örtüsü sayılır. Eski yorumlarda pürüzsüz, parlak bir cilt sağlığa ve itibara, kalınlaşan bir cilt ise zorluklara karşı dayanıklılığa yorulur. Cildin soyulması bir yenilenme diye okunur.",
+        "Son zamanlarda başkalarının sözlerinden ve davranışlarından fazla etkileniyor olabilirsin. Bu rüya sınırlarını düşünmeni söyler. Cildinin güzel göründüğü bir rüya ise kendinle barışık hissettiğin, kendine özen gösterdiğin bir dönemi anlatır."
+      ],
+      "variants": [
+        [
+          "Rüyada derinin soyulması",
+          "Soyulan deri, eski bir hâli geride bırakıp yenilenmeye yorulur."
+        ],
+        [
+          "Rüyada cildinin kızarması",
+          "Kızaran cilt, utanç ya da öfke gibi yüzeye çıkan bir duyguya yorulur. Geçici bir histir."
+        ],
+        [
+          "Rüyada cildin kaşınması",
+          "Kaşınan cilt, seni huzursuz eden küçük bir konuya yorulur. Onu çözünce rahatlarsın."
+        ],
+        [
+          "Rüyada pürüzsüz cilt görmek",
+          "Pürüzsüz ve parlak bir cilt, sağlığa, güzelliğe ve kendine güvene yorulur."
+        ],
+        [
+          "Rüyada cildin renginin değişmesi",
+          "Ten renginin değişmesi, kendini farklı bir şekilde görmeye başladığına yorulur."
+        ]
+      ],
+      "good": "Genelde iyidir. Yenilenmeye ve kendine özen göstermeye yorulur.",
+      "match": [
+        "cilt",
+        "cildim",
+        "derim",
+        "deri",
+        "ten",
+        "tenim",
+        "cildimi"
+      ]
+    },
+    "en": {
+      "name": "Skin",
+      "title": "Dreaming about your skin",
+      "short": "Your skin in a dream is read as the boundaries between you and the world, how you protect yourself and how you look.",
+      "meaning": [
+        "Dream books treat skin as the cover that shields you from the world. Smooth, glowing skin is traditionally read as health and standing, while thicker skin points to resilience in hard times. Peeling skin is read as renewal.",
+        "You may be taking other people's words and moods to heart a lot lately. This dream invites you to think about your boundaries. A dream where your skin looks lovely points to a time when you feel at ease with yourself and are caring for yourself well."
+      ],
+      "variants": [
+        [
+          "Peeling skin",
+          "Skin peeling away is read as shedding an old version of yourself and renewing."
+        ],
+        [
+          "Red skin",
+          "Reddened skin points to a feeling rising to the surface, like embarrassment or anger. It passes."
+        ],
+        [
+          "Itchy skin",
+          "Itchy skin is read as a small matter that makes you restless. Sort it out and you'll feel better."
+        ],
+        [
+          "Smooth, glowing skin",
+          "Smooth, glowing skin points to health, beauty and confidence."
+        ],
+        [
+          "Skin changing colour",
+          "Your skin tone changing suggests you're starting to see yourself in a new way."
+        ]
+      ],
+      "good": "Usually positive: renewal and self-care.",
+      "match": [
+        "skin",
+        "my skin",
+        "peeling skin",
+        "itchy skin"
+      ]
+    }
+  },
+  {
+    "id": "tattoo",
+    "cat": "body",
+    "related": [
+      "skin",
+      "scar",
+      "hands"
+    ],
+    "tr": {
+      "name": "Dövme",
+      "title": "Rüyada dövme yaptırmak",
+      "short": "Rüyada dövme yaptırmak, kalıcı bir karara, kendini ifade etme isteğine ve unutmak istemediğin bir şeye yorumlanır.",
+      "meaning": [
+        "Dövme kalıcı olduğu için tabirlerde uzun süre etkisini sürdürecek bir seçim sayılır. Eski yorumlarda vücuda işlenen bir şekil, hayatında iz bırakacak bir olaya ya da verilen bir söze yorulur. Dövmenin anlamı ve yeri yorumu değiştirir.",
+        "Kendini daha cesur, daha özgür ifade etmek istiyor olabilirsin. Ya da unutmak istemediğin bir anı, bir insanı içinde taşıyorsun. Dövmen hoşuna gittiyse bu karara güvenebilirsin. Pişmanlık duyduysan da acele bir seçimden önce biraz daha düşünmek iyi olur."
+      ],
+      "variants": [
+        [
+          "Rüyada dövmeden pişman olmak",
+          "Dövmeden pişmanlık, aceleyle verilmiş bir karara yorulur. Kararlarını biraz daha tartmak iyi gelir."
+        ],
+        [
+          "Rüyada isim dövmesi yaptırmak",
+          "İsim dövmesi, o kişiye duyduğun derin bağlılığa ya da onu hiç unutmama isteğine yorulur."
+        ],
+        [
+          "Rüyada çiçek dövmesi görmek",
+          "Çiçek dövmesi, kendini güzelleştirmeye ve tazelenmeye yorulur."
+        ],
+        [
+          "Rüyada dövme sildirmek",
+          "Dövme sildirmek, geçmişteki bir bağı ya da bir seçimi geride bırakmaya yorulur."
+        ],
+        [
+          "Rüyada başkasının dövmesini görmek",
+          "Birinin dövmesine dikkat etmek, onda merak ettiğin bir yan olduğuna yorulur."
+        ]
+      ],
+      "good": "Nötr ile iyi arasıdır. Kendini ifade etmeye ve kalıcı seçimlere yorulur.",
+      "match": [
+        "dövme",
+        "dövmem",
+        "dövme yaptırdım",
+        "dövmesi",
+        "tattoo"
+      ]
+    },
+    "en": {
+      "name": "Tattoo",
+      "title": "Dreaming of getting a tattoo",
+      "short": "Getting a tattoo in a dream is read as a lasting decision, a wish to express yourself, or something you never want to forget.",
+      "meaning": [
+        "Since tattoos are permanent, dream books treat them as choices with long-lasting effects. Traditionally a design on the body points to an event that will leave its mark, or a promise made. What the tattoo shows and where it sits changes the reading.",
+        "You may want to express yourself more boldly and freely. Or you're carrying a memory or a person you don't want to forget. If you liked the tattoo, you can trust that choice. If you regretted it, give a big decision a bit more thought before acting."
+      ],
+      "variants": [
+        [
+          "Regretting a tattoo",
+          "Tattoo regret points to a rushed decision. Weighing your choices a little longer helps."
+        ],
+        [
+          "A name tattoo",
+          "Getting a name inked is read as a deep bond with that person, or never wanting to forget them."
+        ],
+        [
+          "A flower tattoo",
+          "A flower tattoo points to making yourself beautiful and feeling refreshed."
+        ],
+        [
+          "Removing a tattoo",
+          "Having a tattoo removed is read as letting go of an old bond or choice."
+        ],
+        [
+          "Seeing someone else's tattoo",
+          "Noticing someone's tattoo suggests there's something about them you're curious about."
+        ]
+      ],
+      "good": "Neutral to good: self-expression and lasting choices.",
+      "match": [
+        "tattoo",
+        "tattoos",
+        "got a tattoo",
+        "tattooed"
+      ]
+    }
+  },
+  {
+    "id": "scar",
+    "cat": "body",
+    "related": [
+      "wound",
+      "skin",
+      "surgery"
+    ],
+    "tr": {
+      "name": "Yara izi",
+      "title": "Rüyada yara izi görmek",
+      "short": "Rüyada yara izi görmek, atlattığın bir zorluğa, iyileşmiş bir kırgınlığa ve tecrübeyle gelen güce yorumlanır.",
+      "meaning": [
+        "Yara izi tabirlerde geçmişte kalmış bir derdin hatırası sayılır. Eski yorumlarda iyileşmiş bir yara izi, zor bir dönemi geride bıraktığına ve ondan güçlenerek çıktığına yorulur. İzin silinmesi, o anının artık canını acıtmayacağı diye okunur.",
+        "Son günlerde eski bir kırgınlık ya da zor bir anı aklına gelmiş olabilir. Bu rüya onun artık iyileştiğini, yalnızca bir iz kaldığını söyler. O iz, neler atlatabildiğinin de bir göstergesidir. Kendinle gurur duymak için iyi bir sebep."
+      ],
+      "variants": [
+        [
+          "Rüyada yüzünde yara izi görmek",
+          "Yüzdeki iz, başkalarının gözünde iz bırakmış bir olayı düşündüğüne yorulur. Çoğu zaman insanlar onu senin kadar hatırlamaz."
+        ],
+        [
+          "Rüyada yara izinin kaybolması",
+          "İzin silinmesi, geçmişteki bir acının tamamen geride kalmasına yorulur."
+        ],
+        [
+          "Rüyada eski yara izinin açılması",
+          "Eski bir izin yeniden açılması, unuttuğunu sandığın bir konunun gündeme gelmesine yorulur. Bu kez daha kolay kapanır."
+        ],
+        [
+          "Rüyada başkasının yara izini görmek",
+          "Birinin yara izini görmek, onun yaşadıklarını anlamaya ve ona şefkat göstermeye yorulur."
+        ]
+      ],
+      "good": "İyiye yorulur. Atlatılmış zorlukları ve kazanılmış gücü anlatır.",
+      "match": [
+        "yara izi",
+        "yara izim",
+        "iz kalmış",
+        "dikiş izi",
+        "ameliyat izi"
+      ]
+    },
+    "en": {
+      "name": "Scar",
+      "title": "Dreaming of a scar",
+      "short": "A scar in a dream is read as a hardship you've come through, a hurt that has healed and the strength that comes with experience.",
+      "meaning": [
+        "Dream books see a scar as a memory of a past trouble. A healed scar is traditionally read as having left a hard time behind and come out stronger. A scar fading is read as that memory no longer hurting.",
+        "An old hurt or hard memory may have crossed your mind lately. This dream says it has healed and only a mark remains. That mark also shows how much you've been able to get through, which is a good reason to be proud of yourself."
+      ],
+      "variants": [
+        [
+          "A scar on your face",
+          "A facial scar suggests you're thinking about something that left a mark in others' eyes. Usually people remember it far less than you do."
+        ],
+        [
+          "A scar disappearing",
+          "A scar fading away is read as an old pain being fully left behind."
+        ],
+        [
+          "An old scar reopening",
+          "An old scar opening up points to a topic you thought was forgotten coming back. This time it closes more easily."
+        ],
+        [
+          "Seeing someone else's scar",
+          "Noticing someone's scar points to understanding what they've been through and being kind to them."
+        ]
+      ],
+      "good": "A good sign: hardships overcome and strength gained.",
+      "match": [
+        "scar",
+        "scars",
+        "scarred",
+        "stitches"
+      ]
+    }
+  },
+  {
+    "id": "wound",
+    "cat": "body",
+    "related": [
+      "blood",
+      "scar",
+      "surgery"
+    ],
+    "tr": {
+      "name": "Yara",
+      "title": "Rüyada yara görmek",
+      "short": "Rüyada yara görmek, ilgi bekleyen bir kırgınlığa, eski tabirlerde ise iyileşmeyle birlikte gelen kazanca yorumlanır.",
+      "meaning": [
+        "Yara, tabirlerde çoğu zaman sanıldığından iyi okunur. Eski yorumlarda kanamayan, acımayan bir yara mala ve kısmete, yaranın kapanması ise bir derdin geçmesine yorulur. Başkasının yarasını sarmak ise iyilik yapmak ve karşılığını görmek diye okunur.",
+        "İçinde henüz kapanmamış bir kırgınlık olabilir. Belki biri seni üzdü ya da sen kendini hırpaladın. Bu rüya o yaraya biraz ilgi göstermen gerektiğini söyler. Konuşmak, dinlenmek ve kendine zaman tanımak iyileşmeyi hızlandırır."
+      ],
+      "variants": [
+        [
+          "Rüyada yaranın iyileşmesi",
+          "Yaranın kapanması çok iyi bir işarettir. Bir derdin sona ermesine yorulur."
+        ],
+        [
+          "Rüyada başkasının yarasını sarmak",
+          "Birinin yarasını sarmak, ona destek olmaya ve bu iyiliğin sana geri dönmesine yorulur."
+        ],
+        [
+          "Rüyada derin yara görmek",
+          "Derin bir yara, uzun süredir taşıdığın bir üzüntüye yorulur. Onu paylaşmak yükünü azaltır."
+        ],
+        [
+          "Rüyada yaranın kanaması",
+          "Kanayan yara, hâlâ canını acıtan bir konuya yorulur. Acele etmeden kendine iyi bakmak gerekir."
+        ]
+      ],
+      "good": "Genelde iyileşmeye ve toparlanmaya yorulur.",
+      "match": [
+        "yara",
+        "yaralı",
+        "yaram",
+        "yaralanmak",
+        "yaralandım",
+        "yarası"
+      ]
+    },
+    "en": {
+      "name": "Wound",
+      "title": "Dreaming of a wound",
+      "short": "A wound in a dream is read as a hurt that needs attention, and in old books as gain arriving along with healing.",
+      "meaning": [
+        "Wounds are often read more kindly than people expect. Old dream books link a wound that doesn't bleed or hurt to money and good fortune, and a wound closing to a worry passing. Dressing someone else's wound is read as doing good and being repaid.",
+        "There may be a hurt inside you that hasn't closed yet. Maybe someone upset you, or you've been hard on yourself. This dream says that wound needs some care. Talking, resting and giving yourself time all speed up healing."
+      ],
+      "variants": [
+        [
+          "A wound healing",
+          "A wound closing is a very good sign, read as a worry coming to an end."
+        ],
+        [
+          "Dressing someone's wound",
+          "Bandaging someone's wound points to supporting them, and that kindness coming back to you."
+        ],
+        [
+          "A deep wound",
+          "A deep wound points to a sadness you've carried a long time. Sharing it lightens the load."
+        ],
+        [
+          "A bleeding wound",
+          "A bleeding wound points to something that still hurts. Take care of yourself without rushing."
+        ]
+      ],
+      "good": "Usually read as healing and recovery.",
+      "match": [
+        "wound",
+        "wounded",
+        "injury",
+        "injured"
+      ]
+    }
+  },
+  {
+    "id": "bones",
+    "cat": "body",
+    "related": [
+      "broken-leg",
+      "broken-arm",
+      "back"
+    ],
+    "tr": {
+      "name": "Kemik",
+      "title": "Rüyada kemik görmek",
+      "short": "Rüyada kemik görmek, hayatının sağlam temellerine, dayanıklılığa ve bir işin özüne inmeye yorumlanır.",
+      "meaning": [
+        "Kemikler tabirlerde insanın iskeleti gibi hayatının temel taşlarını temsil eder. Eski yorumlarda sağlam kemikler ailenin, işin ve sağlığın güçlü olmasına yorulur. Kemiğin kırılması ise bir temelin sarsılması, kaynaması da daha sağlam yeniden kurulması diye okunur.",
+        "Son zamanlarda hayatındaki temel şeyleri sorguluyor olabilirsin. Neyin gerçekten önemli olduğunu, nelerin süs olduğunu. Bu rüya bir konunun özüne inme isteğini gösterir. Sağlam bulduğun şeylere tutunmak sana güç verir."
+      ],
+      "variants": [
+        [
+          "Rüyada kemiğinin kırılması",
+          "Kırılan kemik, sağlam sandığın bir planda küçük bir sarsıntıya yorulur. Onarıldığında daha güçlü olur."
+        ],
+        [
+          "Rüyada kemik ağrısı çekmek",
+          "Kemik ağrısı, uzun süredir taşıdığın bir yorgunluğa yorulur. Dinlenmek iyi gelir."
+        ],
+        [
+          "Rüyada kemiklerinin görünmesi",
+          "Kemiklerinin belirginleşmesi, yorgun ve tükenmiş hissettiğin bir döneme yorulur. Kendine iyi bakmak gerekir."
+        ],
+        [
+          "Rüyada yerde kemik bulmak",
+          "Yerde kemik bulmak, geçmişten gelen bir bilgiyi ya da unutulmuş bir anıyı hatırlamaya yorulur."
+        ]
+      ],
+      "good": "Genelde iyidir. Sağlam temellere ve dayanıklılığa yorulur.",
+      "match": [
+        "kemik",
+        "kemiğim",
+        "kemikler",
+        "kemiklerim",
+        "kemiği"
+      ]
+    },
+    "en": {
+      "name": "Bones",
+      "title": "Dreaming of bones",
+      "short": "Bones in a dream are read as the solid foundations of your life, resilience and getting to the heart of a matter.",
+      "meaning": [
+        "Dream books picture bones as the frame of your life, its foundations. Strong bones are traditionally read as a sturdy family, steady work and good health. A broken bone is read as a foundation being shaken, and its healing as rebuilding on firmer ground.",
+        "You may be questioning the basics of your life lately: what really matters and what's just decoration. This dream shows a wish to get to the core of something. Holding on to what feels solid will give you strength."
+      ],
+      "variants": [
+        [
+          "Breaking a bone",
+          "A broken bone points to a small jolt in a plan you thought was solid. Mended, it will be stronger."
+        ],
+        [
+          "Aching bones",
+          "Bone ache points to tiredness you've carried a long time. Rest will help."
+        ],
+        [
+          "Bones showing through",
+          "Visible bones point to feeling worn out. It's a sign to take good care of yourself."
+        ],
+        [
+          "Finding bones on the ground",
+          "Finding bones is read as remembering an old piece of knowledge or a forgotten memory."
+        ]
+      ],
+      "good": "Usually positive: solid foundations and resilience.",
+      "match": [
+        "bone",
+        "bones",
+        "broken bone",
+        "skeleton"
+      ]
+    }
+  },
+  {
+    "id": "shoulders",
+    "cat": "body",
+    "related": [
+      "back",
+      "neck",
+      "arms"
+    ],
+    "tr": {
+      "name": "Omuz",
+      "title": "Rüyada omuz görmek",
+      "short": "Rüyada omuz görmek, üstlendiğin sorumluluklara, güvenilir biri olmana ve başını yaslayabileceğin insanlara yorumlanır.",
+      "meaning": [
+        "Omuz tabirlerde yük taşımanın ve güvenin yeri sayılır. Eski yorumlarda geniş ve güçlü omuzlar, çevrende güvenilen biri olmaya ve zor işleri kaldırabilmeye yorulur. Omzun ağrıması ise üstüne fazla sorumluluk almak diye okunur.",
+        "Birine omuz olduğun ya da bir omuza ihtiyaç duyduğun bir dönemde bu rüya sık görülür. Herkes sana dert anlatıyor ama sen kimseye anlatmıyorsan, belki sıra sende. Başını yaslayabileceğin birini aramak zayıflık değildir."
+      ],
+      "variants": [
+        [
+          "Rüyada omzunun ağrıması",
+          "Omuz ağrısı, taşıdığın yükün ağırlaştığına yorulur. Birazını paylaşmak iyi gelir."
+        ],
+        [
+          "Rüyada birinin omzuna başını yaslamak",
+          "Birinin omzuna yaslanmak, güvenebileceğin birinin yanında olduğuna yorulur."
+        ],
+        [
+          "Rüyada omzunda birini taşımak",
+          "Omzunda birini taşımak, ona destek olmaya ve bundan gurur duymaya yorulur."
+        ],
+        [
+          "Rüyada omzunun çıkması",
+          "Omzun çıkması, kaldıramayacağın kadar yük aldığına yorulur. Hayır demeyi denemek iyi olur."
+        ]
+      ],
+      "good": "Genelde iyidir. Güvenilirlik ve dayanışmayla ilgilidir.",
+      "match": [
+        "omuz",
+        "omzum",
+        "omuzlarım",
+        "omzuna",
+        "omzu",
+        "omuzlar"
+      ]
+    },
+    "en": {
+      "name": "Shoulders",
+      "title": "Dreaming of shoulders",
+      "short": "Shoulders in a dream are read as the responsibilities you carry, being someone people trust, and having a shoulder to lean on.",
+      "meaning": [
+        "Dream books see the shoulders as where loads and trust rest. Broad, strong shoulders are traditionally read as being someone people rely on and able to handle hard things. Aching shoulders are read as taking on too much.",
+        "This dream often comes when you're being a shoulder for someone, or need one yourself. If everyone tells you their troubles and you tell no one, maybe it's your turn. Looking for someone to lean on isn't weakness."
+      ],
+      "variants": [
+        [
+          "Sore shoulders",
+          "Shoulder pain suggests your load is getting heavy. Sharing some of it helps."
+        ],
+        [
+          "Resting your head on someone's shoulder",
+          "Leaning on someone's shoulder means someone trustworthy is by your side."
+        ],
+        [
+          "Carrying someone on your shoulders",
+          "Carrying someone on your shoulders is read as supporting them and feeling proud of it."
+        ],
+        [
+          "A dislocated shoulder",
+          "A dislocated shoulder suggests you've taken on more than you can carry. Try saying no now and then."
+        ]
+      ],
+      "good": "Usually positive: trust and solidarity.",
+      "match": [
+        "shoulder",
+        "shoulders",
+        "my shoulder"
+      ]
+    }
+  },
+  {
+    "id": "knees",
+    "cat": "body",
+    "related": [
+      "legs",
+      "broken-leg",
+      "feet"
+    ],
+    "tr": {
+      "name": "Diz",
+      "title": "Rüyada diz görmek",
+      "short": "Rüyada diz görmek, dayanma gücüne, esnekliğe ve gerektiğinde eğilip yeniden doğrulabilmeye yorumlanır.",
+      "meaning": [
+        "Dizler tabirlerde insanın ayakta kalma ve çalışma gücü sayılır. Eski yorumlarda sağlam dizler işinde dayanıklı olmaya, uzun süre emek verebilmeye yorulur. Dizlerin titremesi ise bir konuda cesaret toplamaya çalışmak diye okunur.",
+        "Dizlerinin bağının çözüldüğü bir an yaşadıysan, yakında heyecanla ya da biraz kaygıyla beklediğin bir şey var demektir. Dizlerinin üzerine çökmek ise yorulduğunu, biraz soluklanmak istediğini anlatır. Kalkmak için önce dinlenmek gerekir."
+      ],
+      "variants": [
+        [
+          "Rüyada dizinin yaralanması",
+          "Dizde yara, küçük bir düşüşe ya da hataya yorulur. Çabucak kalkıp yoluna devam edersin."
+        ],
+        [
+          "Rüyada dizlerinin titremesi",
+          "Titreyen dizler, heyecan ya da korkuyla karışık bir bekleyişe yorulur."
+        ],
+        [
+          "Rüyada diz çökmek",
+          "Diz çökmek, yorulduğuna ya da bir şeye saygıyla boyun eğdiğine yorulur."
+        ],
+        [
+          "Rüyada diz ağrısı çekmek",
+          "Diz ağrısı, uzun süredir sürdürdüğün bir emeğin yorgunluğuna yorulur."
+        ]
+      ],
+      "good": "Genelde iyidir. Dayanıklılık ve toparlanma gücüyle ilgilidir.",
+      "match": [
+        "diz",
+        "dizim",
+        "dizlerim",
+        "dizi",
+        "dizler",
+        "diz çökmek",
+        "dizimi"
+      ]
+    },
+    "en": {
+      "name": "Knees",
+      "title": "Dreaming of knees",
+      "short": "Knees in a dream are read as staying power, flexibility and the ability to bend and stand back up.",
+      "meaning": [
+        "Dream books see the knees as your strength to keep going and keep working. Sturdy knees are traditionally read as stamina at work and being able to put in long effort. Shaking knees are read as gathering courage for something.",
+        "If your knees went weak in the dream, something is coming that you're waiting for with excitement or a little fear. Falling to your knees suggests tiredness and wanting a breather. To get up again, you first need to rest."
+      ],
+      "variants": [
+        [
+          "A scraped knee",
+          "A hurt knee points to a small stumble or mistake. You'll get up quickly and carry on."
+        ],
+        [
+          "Shaking knees",
+          "Trembling knees are read as a wait mixed with excitement or fear."
+        ],
+        [
+          "Kneeling down",
+          "Kneeling is read as tiredness, or respectfully accepting something."
+        ],
+        [
+          "Knee pain",
+          "Aching knees point to the tiredness of long-running effort."
+        ]
+      ],
+      "good": "Usually positive: endurance and the strength to bounce back.",
+      "match": [
+        "knee",
+        "knees",
+        "kneeling",
+        "my knee"
+      ]
+    }
+  }
+]

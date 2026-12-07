@@ -1055,6 +1055,150 @@ hairline({
 })(HL, define);
 (function (HL, hairline) {
 /**
+ * Moonpillow: a crescent moon asleep on a soft pillow, with a few stars
+ * hanging over it on dashed threads. At rest the moon leans back into the
+ * pillow and one star is bright. The moon rocks toward the pointer like a
+ * cradle; the star nearest the pointer rises on its thread and takes the
+ * bright.
+ */
+const {
+  Cam, clamp, facing, fillet, fit, lerp, poly, prism, proj, rad, rrect, seg,
+  spring, stepS, tdone, tset, tval, tween, disposer, mk, place, pointer, put, register, solid,
+} = HL;
+
+const S = 1.9, R2 = Math.SQRT1_2, TK = 4.2;
+const W3 = (h, d, z) => [(h + d) * R2, (d - h) * R2, z];
+const PH = 20, RO = 34, REST = -9;
+// stars: [h, d, z]
+const STARS = [[-70, -12, 74], [-40, 18, 98], [38, -20, 104], [72, 8, 70], [6, -34, 118]];
+const LIT = 3, NEAR = 26, RISE = 9;
+
+/** The crescent in its own plane (h across, z up), centred on the outer circle's centre. */
+function crescent() {
+  const n = 96, inner = [16, 9, 28], outer = [], inn = [];
+  for (let k = 0; k < n; k++) {
+    const a = (k / n) * Math.PI * 2, p = [Math.cos(a) * RO, Math.sin(a) * RO];
+    if (Math.hypot(p[0] - inner[0], p[1] - inner[1]) > inner[2]) outer.push([a, p]);
+    const b = [inner[0] + Math.cos(a) * inner[2], inner[1] + Math.sin(a) * inner[2]];
+    if (Math.hypot(b[0], b[1]) < RO) inn.push([a, b]);
+  }
+  // each run is one arc; start it after its gap so it runs tip to tip
+  const arc = (list) => {
+    let cut = 0;
+    for (let i = 1; i < list.length; i++) if (list[i][0] - list[i - 1][0] > 0.1) cut = i;
+    return list.slice(cut).concat(list.slice(0, cut)).map((x) => x[1]);
+  };
+  const o = arc(outer), i = arc(inn).reverse();
+  const pts = o.concat(i);
+  const radii = pts.map((_, k) => (k === 0 || k === o.length - 1 || k === o.length || k === pts.length - 1 ? 1.6 : 0.01));
+  return fillet(pts, radii, 3);
+}
+
+function mount({ stage, svg, read }, value) {
+  const bag = disposer();
+  let reach = value;
+
+  const C = Cam(45, 0.5, S);
+  const shape = crescent();
+  const pivot = [0, PH], centre = [0, PH + RO];
+  /** The moon's points, rocked by th degrees about the point where it touches the pillow; dd pushes the back face away. */
+  const moon = (th, dd) => {
+    const c = Math.cos(rad(th)), s = Math.sin(rad(th));
+    return shape.map(([u, v]) => {
+      const x = u + centre[0] - pivot[0], z = v + centre[1] - pivot[1];
+      return W3(pivot[0] + x * c - z * s, dd, pivot[1] + x * s + z * c);
+    });
+  };
+  const box = [W3(-64, -40, 0), W3(64, 40, 0), W3(64, -40, 0), W3(-64, 40, 0)];
+  for (const th of [-24, 24]) box.push(...moon(th, 0));
+  STARS.forEach(([h, d, z]) => box.push(W3(h, d, z + RISE + 3)));
+  fit(C, box, 200, 162);
+  const P = proj(C), front = facing(C), P3 = (h, d, z) => P(...W3(h, d, z));
+
+  const g = mk("g", {}, svg);
+  // threads first: guides sit behind everything they belong to
+  const threads = STARS.map(() => mk("path", { class: "nf dash" }, g));
+  // the pillow: a long soft block with a deep round, its seam a crease, two pinches at the ends
+  const pr = 22, pillow = [];
+  for (const [a, b] of [[0, 0], [1.8, 1.8]]) {
+    const ring = rrect(-64 + a, -40 + b, 64 - a, 40 - b, pr - a, 14);
+    pillow.push(ring.map((q) => ({ ...q, u: (q.u + q.v) * R2, v: (q.v - q.u) * R2, nu: (q.nu + q.nv) * R2, nv: (q.nv - q.nu) * R2 })));
+  }
+  put(solid(g), prism(P, front, pillow[0], pillow[1], 0, PH));
+  mk("path", { d: seg(P3(-50, 40, PH * 0.5), P3(50, 40, PH * 0.5)), class: "nf lo" }, g);
+
+  // the moon: back face dim, front face the silhouette
+  const mg = mk("g", {}, g);
+  const mb = mk("path", { class: "lo" }, mg), mf = mk("path", { class: "sil" }, mg);
+  const stars = STARS.map((p, i) => ({ dot: mk("circle", { r: 2.3, class: "dot " + (i === LIT ? "" : "m") }, g), z: tween(0), p }));
+
+  const th = spring(REST, { eps: 0.02 });
+  let drawn = NaN;
+  function draw(now) {
+    if (!(Math.abs(th.x - drawn) <= 0.01)) {
+      drawn = th.x;
+      mb.setAttribute("d", poly(moon(th.x, -TK).map((p) => P(...p))));
+      mf.setAttribute("d", poly(moon(th.x, 0).map((p) => P(...p))));
+    }
+    stars.forEach((s, i) => {
+      const [h, d, z] = s.p, lift = tval(s.z, now), top = P3(h, d, z + lift);
+      place(s.dot, top);
+      threads[i].setAttribute("d", seg(top, P3(h, d, z > 100 ? 40 : 20)));
+    });
+  }
+  const B = register(stage, (dt, now) => {
+    const m = stepS(th, dt);
+    draw(now);
+    return m || stars.some((s) => !tdone(s.z, now));
+  });
+  bag.add(B.unregister);
+
+  // hit areas: the stars' rest points, and the moon's rest box; neither moves
+  const rest = STARS.map(([h, d, z]) => P3(h, d, z));
+  const mc = P3(0, 0, PH + RO);
+  let act = -2;
+  function choose(a) {
+    if (a === act) return;
+    act = a;
+    const now = performance.now();
+    stars.forEach((s, i) => {
+      tset(s.z, i === a ? RISE : 0, now, 0);
+      s.dot.setAttribute("class", "dot " + (i === a || (a === -2 && i === LIT) ? "" : a === -1 || a >= 0 ? "off" : "m"));
+    });
+    mf.classList.toggle("hi", a === -1);
+    read.textContent = a === -2 ? "rest" : a === -1 ? "moon" : a === -3 ? "sky" : "star " + (a + 1);
+    B.wake();
+  }
+  function move(pt) {
+    let best = -1, bd = NEAR;
+    rest.forEach((r, i) => { const d = Math.hypot(pt[0] - r[0], pt[1] - r[1]); if (d < bd) { bd = d; best = i; } });
+    const onMoon = Math.hypot(pt[0] - mc[0], pt[1] - mc[1]) < RO * S * 0.9;
+    choose(best >= 0 ? best : onMoon ? -1 : -3);
+    // where: the moon rocks toward the pointer, as far as the slider lets it
+    th.t = clamp((pt[0] - mc[0]) / 110, -1, 1) * reach;
+    B.wake();
+  }
+  function leave() { th.t = REST; choose(-2); B.wake(); }
+  leave();
+  draw(performance.now());
+
+  bag.add(pointer(stage, { move, leave }));
+  bag.add(() => svg.replaceChildren());
+  return { set: (v) => { reach = v; }, destroy: bag.dispose };
+}
+
+hairline({
+  name: "moonpillow",
+  means: "A crescent moon asleep on a pillow under hanging stars: the moon rocks toward the pointer, the nearest star rises.",
+  rules: [1, 4, 5, 8],
+  range: [8, 16, 24],
+  tour: [[110, 150], [290, 80], [200, 140], null],
+  mount,
+});
+
+})(HL, define);
+(function (HL, hairline) {
+/**
  * Recipebox: a wooden recipe-card file, its lid hinged open behind, holding
  * five bare index dividers and no cards between them. The divider under the
  * pointer stands up out of the box; the ones behind it lean back and the ones
@@ -1399,6 +1543,133 @@ hairline({
   rules: [1, 2, 4, 5],
   range: [30, 55, 80],
   tour: [[133, 173], [197, 151], [264, 152], null],
+  mount,
+});
+
+})(HL, define);
+(function (HL, hairline) {
+/**
+ * Zodiacwheel: a round dial lying on the ground, its rim cut into twelve
+ * rounded tiles around a low hub. At rest the tiles ride a slow wave, and the
+ * tile of the season carries the bright dot. The tile under the pointer rises
+ * and its neighbours follow around the ring, staggered by distance. Each tile
+ * carries its number as a single dot whose place along the tile counts it.
+ */
+const {
+  Cam, clamp, facing, fillet, fit, open, poly, prism, proj, rad, rings, rrect,
+  tdone, tset, tval, tween, unproj, disposer, mk, place, pointer, put, register, solid,
+} = HL;
+
+const N = 12, R0 = 36, R1 = 66, GAPD = 2.4, H = 4.2, LIFT = 18, SEASON = 8;
+const S = 2.02;
+const NAMES = ["koç", "boğa", "ikizler", "yengeç", "aslan", "başak", "terazi", "akrep", "yay", "oğlak", "kova", "balık"];
+
+/** The tile's outline on the ground: an annular sector with rounded corners. */
+function tileShape(i) {
+  const a0 = rad(i * 30 - 90) + GAPD / R1, a1 = rad((i + 1) * 30 - 90) - GAPD / R1;
+  const b0 = rad(i * 30 - 90) + GAPD / R0, b1 = rad((i + 1) * 30 - 90) - GAPD / R0;
+  const pts = [], n = 7;
+  for (let k = 0; k <= n; k++) { const a = a0 + (a1 - a0) * k / n; pts.push([Math.cos(a) * R1, Math.sin(a) * R1]); }
+  for (let k = n; k >= 0; k--) { const a = b0 + (b1 - b0) * k / n; pts.push([Math.cos(a) * R0, Math.sin(a) * R0]); }
+  const corners = pts.map((_, k) => (k === 0 || k === n || k === n + 1 || k === 2 * n + 1 ? 3 : 0.01));
+  return fillet(pts, corners, 3);
+}
+/** The tile's rest height: a slow wave around the ring, never flat. */
+const restZ = (i) => 1.6 + 2.4 * (0.5 + 0.5 * Math.sin(rad(i * 30 * 2 + 40)));
+
+function mount({ stage, svg, read }, value) {
+  const bag = disposer();
+  let stag = value;
+
+  const C = Cam(45, 0.5, S);
+  const box = [];
+  for (let k = 0; k < 24; k++) { const a = rad(k * 15); box.push([Math.cos(a) * (R1 + 4), Math.sin(a) * (R1 + 4), -4], [Math.cos(a) * R1, Math.sin(a) * R1, LIFT + H + 6]); }
+  fit(C, box, 200, 170);
+  const P = proj(C), front = facing(C);
+
+  const g = mk("g", {}, svg);
+  // the base: a wide low disc the tiles sit on, round enough to need its own rings
+  const base = rrect(-(R1 + 4), -(R1 + 4), R1 + 4, R1 + 4, R1 + 4, 14);
+  const baseIn = rrect(-(R1 + 2.4), -(R1 + 2.4), R1 + 2.4, R1 + 2.4, R1 + 2.4, 14);
+  put(solid(g), prism(P, front, base, baseIn, -4, 0));
+  mk("path", { d: poly(rrect(-(R0 - 3), -(R0 - 3), R0 - 3, R0 - 3, R0 - 3, 14).map((q) => P(q.u, q.v, 0))), class: "nf lo" }, g);
+
+  // the hub: a raised round boss with a crease, and a small post on it; painted between the ring's far and near halves
+  const hubG = mk("g", {}, g);
+  put(solid(hubG), prism(P, front, rrect(-20, -20, 20, 20, 20, 14), rrect(-18.4, -18.4, 18.4, 18.4, 18.4, 14), 0, 7));
+  const [postR, postI] = rings(-3.2, -3.2, 3.2, 3.2, 3.2, 0.8);
+  put(solid(hubG), prism(P, front, postR, postI, 7, 16));
+
+  // tiles, far to near: each a bottom outline (the thickness) and a top face
+  const shapes = Array.from({ length: N }, (_, i) => tileShape(i));
+  const mid = (i) => { const a = rad(i * 30 - 75); return [Math.cos(a) * (R0 + R1) / 2, Math.sin(a) * (R0 + R1) / 2]; };
+  const order = shapes.map((_, i) => i).sort((a, b) => (mid(a)[0] + mid(a)[1]) - (mid(b)[0] + mid(b)[1]));
+  const tiles = [];
+  order.forEach((i) => {
+    const grp = mk("g", {}, g);
+    // hub sits in the middle of the paint order: tiles behind it are painted before it
+    const low = mk("path", { class: "lo" }, grp), top = mk("path", { class: "sil" }, grp);
+    // its number: one dot, placed along the tile's arc by its count
+    const dot = mk("circle", { r: 1.5, class: "dot " + (i === SEASON ? "" : "off") }, grp);
+    tiles[i] = { grp, low, top, dot, z: tween(restZ(i)), last: NaN };
+  });
+  g.insertBefore(hubG, tiles[order.find((i) => mid(i)[0] + mid(i)[1] > 0)].grp);
+
+  function draw(i, z) {
+    const t = tiles[i];
+    if (Math.abs(z - t.last) < 0.01) return;
+    t.last = z;
+    t.low.setAttribute("d", poly(shapes[i].map(([x, y]) => P(x, y, z))));
+    t.top.setAttribute("d", poly(shapes[i].map(([x, y]) => P(x, y, z + H))));
+    const a = rad(i * 30 - 90 + 4 + (i / (N - 1)) * 22), r = (R0 + R1) / 2;
+    place(t.dot, P(Math.cos(a) * r, Math.sin(a) * r, z + H));
+  }
+
+  const B = register(stage, (_dt, now) => {
+    let moving = false;
+    tiles.forEach((t, i) => { draw(i, tval(t.z, now)); if (!tdone(t.z, now)) moving = true; });
+    return moving;
+  });
+  bag.add(B.unregister);
+
+  /** The tile under the pointer, read on the ground plane, which never moves. */
+  function hit(pt) {
+    const [x, y] = unproj(C, pt[0], pt[1], 0), r = Math.hypot(x, y);
+    if (r < R0 - 8 || r > R1 + 10) return -1;
+    const a = (Math.atan2(y, x) * 180 / Math.PI + 90 + 360) % 360;
+    return Math.floor(a / 30) % N;
+  }
+
+  let act = -1;
+  function setActive(a) {
+    if (a === act) return;
+    const now = performance.now(), from = a >= 0 ? a : act;
+    act = a;
+    tiles.forEach((t, i) => {
+      const d = Math.min(Math.abs(i - from), N - Math.abs(i - from));
+      const lift = a < 0 ? restZ(i) : restZ(i) + clamp(LIFT * Math.pow(0.42, d), 0, LIFT);
+      tset(t.z, lift, now, d * stag);
+      t.top.classList.toggle("hi", i === a);
+      t.dot.setAttribute("class", "dot " + (i === a || (a < 0 && i === SEASON) ? "" : "off"));
+    });
+    read.textContent = a < 0 ? "rest" : NAMES[a];
+    B.wake();
+  }
+
+  tiles.forEach((t, i) => draw(i, restZ(i)));
+  bag.add(pointer(stage, { move: (p) => setActive(hit(p)), leave: () => setActive(-1) }));
+  bag.add(() => svg.replaceChildren());
+  read.textContent = "rest";
+
+  return { set: (v) => { stag = v; }, destroy: bag.dispose };
+}
+
+hairline({
+  name: "zodiacwheel",
+  means: "A dial of twelve tiles around a hub: the sign under the pointer rises, and its neighbours follow around the ring.",
+  rules: [1, 2, 3, 5],
+  range: [0, 45, 90],
+  tour: [[290, 190], [130, 200], [220, 110], null],
   mount,
 });
 

@@ -1,0 +1,808 @@
+[
+  {
+    "id": "turkey-bird",
+    "cat": "creatures",
+    "related": ["chicken", "rooster", "goose"],
+    "tr": {
+      "name": "Hindi",
+      "title": "Rüyada hindi görmek",
+      "short": "Rüyada hindi görmek bolluk, kalabalık bir sofra ve kendini biraz fazla ciddiye alan biriyle karşılaşmak olarak yorumlanır.",
+      "meaning": [
+        "Hindi, iri gövdesi ve kabarık tüyleriyle rüya tabirlerinde bolluğa ve dolu sofralara yorulur. Bahçede gezen hindiler, ev halkının rahat edeceği bereketli bir dönemin işareti sayılır. Kabarıp gezinen bir hindi ise çevrende kendini olduğundan büyük gösteren birini de anlatabilir.",
+        "Bir ortamda birinin gereğinden fazla kabardığını ya da senin de kendini kanıtlama telaşına girdiğini fark etmiş olabilirsin. Hindi bunu hafif bir gülümsemeyle hatırlatır. Kimseyle yarışmadan kendi işine bakarsan sofranın bereketi zaten senin tarafında olur."
+      ],
+      "variants": [
+        ["Rüyada beyaz hindi görmek", "Beyaz hindi, rahat ve bereketli bir ev hayatı olarak yorumlanır."],
+        ["Rüyada kabaran hindi görmek", "Tüylerini kabartan hindi, çevrende böbürlenen birine aldırmaman gerektiğini anlatır."],
+        ["Rüyada hindinin kovalaması", "Seni kovalayan hindi, küçük bir sürtüşmenin kısa sürede tatlıya bağlanacağı diye okunur."],
+        ["Rüyada hindi kesmek", "Hindi kesmek, kalabalık bir davet ve paylaşılan bereket olarak yorumlanır."]
+      ],
+      "good": "Çoğunlukla iyiye yorulur. Hindi bolluk ve dolu sofra demektir.",
+      "match": ["hindi", "hindiler", "hindiyi", "baba hindi"]
+    },
+    "en": {
+      "name": "Turkey (bird)",
+      "title": "Dreaming of a turkey",
+      "short": "A turkey in a dream is read as plenty, a crowded dinner table and maybe someone around you puffing themselves up.",
+      "meaning": [
+        "With its heavy body and fanned feathers, the turkey stands for abundance and full tables in dream lore. Turkeys wandering a yard are read as a comfortable, well-fed time for the household. A turkey strutting and puffed up can also point to someone in your circle who acts bigger than they are.",
+        "You may have noticed someone showing off lately, or caught yourself trying a bit too hard to prove a point. The turkey makes the point with a smile. If you simply get on with your own business, the good things at the table will find you anyway."
+      ],
+      "variants": [
+        ["A white turkey", "A white turkey is read as an easy, well-provided home life."],
+        ["A turkey puffing up", "A turkey fanning its tail suggests you can ignore someone who is bragging."],
+        ["A turkey chasing you", "Being chased by a turkey means a small clash that will soon blow over."],
+        ["Preparing a turkey", "Cooking a turkey points to a big gathering and plenty to share."]
+      ],
+      "good": "Mostly a good sign. Turkeys mean plenty and a full table.",
+      "match": ["turkey", "turkeys", "gobbler"]
+    }
+  },
+  {
+    "id": "penguin",
+    "cat": "creatures",
+    "related": ["seal", "snow", "bird"],
+    "tr": {
+      "name": "Penguen",
+      "title": "Rüyada penguen görmek",
+      "short": "Rüyada penguen görmek zor şartlarda bile dayanışma, sadık dostlar ve işlerin ağır ama sağlam ilerlemesi olarak yorumlanır.",
+      "meaning": [
+        "Penguen uçamayan ama soğuğa göğüs geren, sürüsüyle birlikte hareket eden bir kuştur. Rüya tabirlerinde dayanışmaya, zor bir dönemi birlikte atlatmaya yorulur. Paytak paytak yürüyen penguenler ayrıca neşeli, kendini fazla ciddiye almayan bir ortamın işareti sayılır.",
+        "Belki şu sıralar beklediğin hızda ilerleyemediğin için sabırsızsın. Penguen, yavaş ama sağlam adımlarla da bir yere varılacağını gösterir. Yanında duran insanlara biraz daha yaslanmak, yükü paylaşmak bu dönemi kolaylaştırır."
+      ],
+      "variants": [
+        ["Rüyada yavru penguen görmek", "Yavru penguen, korunmaya ihtiyacı olan birine sahip çıkacağını anlatır."],
+        ["Rüyada çok sayıda penguen görmek", "Penguen sürüsü, kalabalık bir ekiple başarılacak bir iş olarak yorumlanır."],
+        ["Rüyada suya atlayan penguen görmek", "Suya dalan penguen, çekindiğin bir işe cesaretle başlayacağına işaret sayılır."],
+        ["Rüyada evde penguen görmek", "Evdeki penguen, gündelik hayata gelecek komik ve tatlı bir sürpriz olarak okunur."]
+      ],
+      "good": "İyiye yorulur. Penguen dayanışma ve sağlam ilerleme demektir.",
+      "match": ["penguen", "penguenler", "pengueni"]
+    },
+    "en": {
+      "name": "Penguin",
+      "title": "Dreaming of penguins",
+      "short": "A penguin in a dream is read as sticking together through hard times, loyal friends and slow but solid progress.",
+      "meaning": [
+        "Penguins cannot fly, yet they face the cold together as a colony. Dream readings tie them to solidarity and getting through a rough patch side by side. Waddling penguins also suggest a cheerful setting where nobody takes themselves too seriously.",
+        "You may be impatient because things are not moving as fast as you want. The penguin shows that slow, steady steps still get you there. Leaning a little more on the people beside you and sharing the load will make this stretch easier."
+      ],
+      "variants": [
+        ["A baby penguin", "A penguin chick suggests you will look after someone who needs protecting."],
+        ["Lots of penguins", "A colony of penguins points to a goal reached as a team."],
+        ["A penguin diving", "A penguin plunging into water means bravely starting something you were hesitant about."],
+        ["A penguin in your house", "A penguin at home is read as a funny, sweet surprise in everyday life."]
+      ],
+      "good": "A good sign. Penguins mean solidarity and steady progress.",
+      "match": ["penguin", "penguins"]
+    }
+  },
+  {
+    "id": "ostrich",
+    "cat": "creatures",
+    "related": ["bird", "bird-eggs", "hiding"],
+    "tr": {
+      "name": "Deve kuşu",
+      "title": "Rüyada deve kuşu görmek",
+      "short": "Rüyada deve kuşu görmek hızlı bir ilerleme, bazen de görmezden gelinen bir konuyla yüzleşme isteği olarak yorumlanır.",
+      "meaning": [
+        "Deve kuşu, uçamasa da çok hızlı koşan dev bir kuştur. Rüya tabirlerinde koşan deve kuşu, işlerin beklenmedik bir hızla ilerleyeceğine yorulur. Bilinen deyimdeki gibi başını kuma gömen bir deve kuşu ise ertelediğin bir meseleye bakma vaktinin geldiğini anlatır.",
+        "Bir konuyu bir süredir görmezden geliyorsan bu rüya onu nazikçe önüne koyuyor olabilir. Büyük ihtimalle korktuğundan küçüktür ve sadece ele alınmayı bekliyordur. Bir kere ele aldığında, deve kuşunun koşusu gibi hızla rahatlayacağını göreceksin."
+      ],
+      "variants": [
+        ["Rüyada koşan deve kuşu görmek", "Koşan deve kuşu, bir işin aniden hız kazanması diye yorumlanır."],
+        ["Rüyada başını kuma gömen deve kuşu görmek", "Başını saklayan deve kuşu, kaçtığın bir konuyla yüzleşince rahatlayacağını anlatır."],
+        ["Rüyada deve kuşu yumurtası görmek", "Kocaman deve kuşu yumurtası, büyük ve uzun soluklu bir planın işareti sayılır."],
+        ["Rüyada deve kuşuna binmek", "Deve kuşuna binmek, alışılmadık bir yoldan hedefe varmak olarak okunur."]
+      ],
+      "good": "Çoğunlukla iyiye yorulur. Deve kuşu hız ve yüzleşme cesareti getirir.",
+      "match": ["deve kuşu", "devekuşu", "deve kuşları"]
+    },
+    "en": {
+      "name": "Ostrich",
+      "title": "Dreaming of an ostrich",
+      "short": "An ostrich in a dream is read as sudden speed in your plans, or a gentle push to face something you have been ignoring.",
+      "meaning": [
+        "The ostrich cannot fly but it can outrun almost anything. A running ostrich is read as things moving much faster than you expected. An ostrich with its head in the sand, as the saying goes, points to a matter you have been avoiding and are now ready to look at.",
+        "If there is something you have been putting off, the dream may be placing it in front of you, kindly. It is probably smaller than it feels. Once you deal with it, relief should come about as quickly as an ostrich can run."
+      ],
+      "variants": [
+        ["An ostrich running", "A sprinting ostrich means a plan suddenly gathering speed."],
+        ["An ostrich with its head in the sand", "This suggests facing what you have been avoiding will bring relief."],
+        ["An ostrich egg", "A giant ostrich egg points to a big, long-term plan."],
+        ["Riding an ostrich", "Riding an ostrich is read as reaching a goal by an unusual route."]
+      ],
+      "good": "Mostly a good sign. Ostriches bring speed and the nerve to face things.",
+      "match": ["ostrich", "ostriches", "emu"]
+    }
+  },
+  {
+    "id": "bird-in-house",
+    "cat": "creatures",
+    "related": ["bird", "pigeon", "window", "house"],
+    "tr": {
+      "name": "Eve kuş girmesi",
+      "title": "Rüyada eve kuş girmesi",
+      "short": "Rüyada eve kuş girmesi genelde eve gelecek bir haber, misafir ya da sevindirici bir gelişme olarak yorumlanır.",
+      "meaning": [
+        "Halk arasında eve kuş girmesi, kapıya bir haberin geldiği şeklinde yorumlanır ve rüyada da aynı anlamı taşır. Pencereden süzülüp içeri giren bir kuş, uzun süredir beklenen bir misafirin, bir mektubun ya da aileyi ilgilendiren güzel bir gelişmenin işareti sayılır.",
+        "Evde ya da aile içinde bir şeyin değişmesini bekliyorsan, bu rüya o beklentiyi taşıyor olabilir. Kuş içeride sakin dolaşıyorsa gelecek haber de sakin ve tatlıdır. Telaşla çırpınıyorsa ufak bir koşuşturma olsa da sonunda her şey yerli yerine oturur."
+      ],
+      "variants": [
+        ["Rüyada pencereden kuş girmesi", "Pencereden giren kuş, kısa süre içinde duyacağın bir habere yorulur."],
+        ["Rüyada eve giren kuşu yakalamak", "İçeri giren kuşu tutmak, gelen fırsatı kaçırmayacağın diye okunur."],
+        ["Rüyada eve giren kuşun çıkamaması", "Çıkış arayan kuş, evde konuşulması gereken bir konunun açılacağını anlatır."],
+        ["Rüyada eve beyaz kuş girmesi", "Beyaz kuşun eve girmesi, ailede huzur ve sevindirici bir haber olarak yorumlanır."],
+        ["Rüyada eve siyah kuş girmesi", "Siyah kuş, kafanı kurcalayan bir sorunun evde konuşularak çözüleceğine işaret sayılır."]
+      ],
+      "good": "Çoğunlukla iyiye yorulur. Eve giren kuş haber ve misafir getirir.",
+      "match": ["eve kuş", "kuş eve girdi", "kuş içeri girdi", "pencereden kuş", "odaya kuş"]
+    },
+    "en": {
+      "name": "Bird in the house",
+      "title": "Dreaming of a bird flying into the house",
+      "short": "A bird flying into your home in a dream is usually read as news, a visitor or a happy development on its way.",
+      "meaning": [
+        "In Turkish folk belief a bird coming into the house means news is at the door, and dream books keep that reading. A bird swooping in through a window is said to announce a long-awaited guest, a letter or something good for the family.",
+        "If you are waiting for something to shift at home or in the family, the dream may carry that hope. A calm bird wandering around inside means calm, pleasant news. A frantic, flapping one suggests a bit of fuss, after which everything settles into place."
+      ],
+      "variants": [
+        ["A bird coming through the window", "A bird flying in a window suggests news you will hear very soon."],
+        ["Catching the bird", "Catching a bird that got in means you will not miss a chance that arrives."],
+        ["A bird trapped inside", "A bird searching for the way out points to a family topic that needs to be talked through."],
+        ["A white bird in the house", "A white bird indoors is read as peace at home and good tidings."],
+        ["A black bird in the house", "A dark bird indoors suggests a worry that will be resolved by talking at home."]
+      ],
+      "good": "Mostly a good sign. A bird indoors brings news and visitors.",
+      "match": ["bird in the house", "bird flew in", "bird inside", "bird came in", "bird in my room"]
+    }
+  },
+  {
+    "id": "dead-bird",
+    "cat": "creatures",
+    "related": ["bird", "bird-nest", "crow"],
+    "tr": {
+      "name": "Ölü kuş",
+      "title": "Rüyada ölü kuş görmek",
+      "short": "Rüyada ölü kuş görmek bir dönemin kapanması, yarım kalan bir beklentiyi bırakmak ve ardından gelen ferahlık olarak yorumlanır.",
+      "meaning": [
+        "Ölü kuş ilk bakışta üzücü görünse de eski tabirlerde çoğunlukla bir şeyin sona erip yerini yenisine bırakması diye yorumlanır. Uzun zamandır beklediğin ama gelmeyen bir haber ya da artık seni mutlu etmeyen bir plan, bu rüyayla geride kalır. Bazı tabirlerde uzun sürmüş bir derdin bitişi olarak da okunur.",
+        "Belki bir hayalinden ya da bir ilişkiden vazgeçmek zorunda kaldın ve içinde hâlâ bir burukluk var. Kuşun ölü görünmesi, bu üzüntüyü yaşamana izin vermen gerektiğini anlatıyor olabilir. Yas tuttuğun şeye veda ettiğinde yeni bir şeye yer açılır."
+      ],
+      "variants": [
+        ["Rüyada ölü güvercin görmek", "Ölü güvercin, kırgın olduğun birine karşı içindeki öfkenin dinmesi diye yorumlanır."],
+        ["Rüyada ölü kuşu gömmek", "Kuşu gömmek, eski bir meseleyi tamamen kapatıp rahatlamana işaret sayılır."],
+        ["Rüyada ölü kuşun canlanması", "Canlanan kuş, umudunu kestiğin bir işin yeniden hareketlenmesi olarak okunur."],
+        ["Rüyada çok sayıda ölü kuş görmek", "Yerde birçok ölü kuş görmek, üst üste gelen küçük yorgunlukların bitmek üzere olduğunu anlatır."],
+        ["Rüyada evde ölü kuş görmek", "Evde ölü kuş, ev içindeki eski bir gerginliğin sona ereceğine yorulur."]
+      ],
+      "good": "Korkulacak bir rüya değil. Çoğunlukla bir şeyin bitip rahatlamanın başlaması diye okunur.",
+      "match": ["ölü kuş", "kuş ölmüş", "ölmüş kuş", "kuş öldü", "kuş ölüsü"]
+    },
+    "en": {
+      "name": "Dead bird",
+      "title": "Dreaming of a dead bird",
+      "short": "A dead bird in a dream is usually read as a chapter closing, letting go of an old hope and the relief that follows.",
+      "meaning": [
+        "A dead bird looks sad at first, yet old dream books mostly read it as something ending so something else can begin. News that never came, or a plan that no longer makes you happy, is left behind. Some readings also see it as a long-running worry finally coming to an end.",
+        "You may have had to give up on a hope or a relationship, and some sadness is still there. The dream could be telling you it is fine to feel that. Once you say goodbye to what you are mourning, there is room for something new."
+      ],
+      "variants": [
+        ["A dead pigeon", "A dead pigeon is read as anger toward someone finally cooling down."],
+        ["Burying a dead bird", "Burying a bird means closing an old matter for good and feeling lighter."],
+        ["A dead bird coming back to life", "A bird reviving suggests a plan you had given up on starts moving again."],
+        ["Many dead birds", "Several dead birds point to a run of small strains that is about to end."],
+        ["A dead bird in the house", "A dead bird at home is read as an old tension in the household easing."]
+      ],
+      "good": "Not a frightening dream. It usually means something ending and relief beginning.",
+      "match": ["dead bird", "dead birds", "bird died", "bird was dead"]
+    }
+  },
+  {
+    "id": "bird-nest",
+    "cat": "creatures",
+    "related": ["bird-eggs", "bird", "stork", "house"],
+    "tr": {
+      "name": "Kuş yuvası",
+      "title": "Rüyada kuş yuvası görmek",
+      "short": "Rüyada kuş yuvası görmek güvenli bir ev, ailenin büyümesi ve emekle kurulan bir düzen olarak yorumlanır.",
+      "meaning": [
+        "Kuş yuvası, çöp çöp taşınarak kurulan bir ev olduğu için rüya tabirlerinde aile, yuva kurmak ve sabırla biriktirilen birikimle anılır. İçinde yumurta ya da yavru olan bir yuva bereket ve ailede bir sevince yorulur. Ağacın tepesinde sağlam duran yuva, evinin güvende olduğu şeklinde okunur.",
+        "Kendine ait bir alan kurmak, evini değiştirmek ya da bulunduğun yeri daha çok yuva gibi hissettirmek istiyor olabilirsin. Kuş yuvası bunun küçük adımlarla mümkün olduğunu gösterir. Bugün ekleyeceğin tek bir çöp bile o yuvanın parçası olur."
+      ],
+      "variants": [
+        ["Rüyada yumurtalı kuş yuvası görmek", "Yumurta dolu yuva, yakında meyvesini verecek bir emek olarak yorumlanır."],
+        ["Rüyada boş kuş yuvası görmek", "Boş yuva, bir değişiklik öncesi hazırlık ya da yeni bir başlangıç için yer açmak diye okunur."],
+        ["Rüyada yavrulu kuş yuvası görmek", "Yavrularla dolu yuva, ailede neşe ve güzel bir haber olarak yorumlanır."],
+        ["Rüyada kuş yuvasını bozmak", "Yuvayı bozmak, düzenini kendi isteğinle değiştirmek istediğini anlatır."],
+        ["Rüyada evde kuş yuvası görmek", "Evin içinde kuş yuvası, evine bereket ve huzur gireceği şeklinde yorumlanır."]
+      ],
+      "good": "Çok iyiye yorulur. Kuş yuvası güven, aile ve birikim demektir.",
+      "match": ["kuş yuvası", "yuva", "yuvada", "yuvası"]
+    },
+    "en": {
+      "name": "Bird nest",
+      "title": "Dreaming of a bird's nest",
+      "short": "A bird's nest in a dream is read as a safe home, a growing family and a life you build up patiently, piece by piece.",
+      "meaning": [
+        "A nest is built twig by twig, so dream books tie it to family, making a home and savings gathered with patience. A nest with eggs or chicks is read as plenty and happy family news. A nest sitting firmly high in a tree is said to mean your home is secure.",
+        "You may want a place of your own, a move, or simply for where you live to feel more like home. The nest says that happens in small steps. Even one twig you add today becomes part of it."
+      ],
+      "variants": [
+        ["A nest full of eggs", "A nest with eggs is read as effort that will soon pay off."],
+        ["An empty nest", "An empty nest points to getting ready for a change and making room for something new."],
+        ["A nest with chicks", "Chicks in a nest mean joy and good news in the family."],
+        ["Destroying a nest", "Pulling apart a nest suggests you want to change your routine on your own terms."],
+        ["A nest inside your house", "A nest indoors is read as luck and calm coming into the home."]
+      ],
+      "good": "A very good sign. Nests mean safety, family and savings.",
+      "match": ["bird nest", "bird's nest", "nest", "nests"]
+    }
+  },
+  {
+    "id": "bird-eggs",
+    "cat": "creatures",
+    "related": ["bird-nest", "chick", "eggs", "bird"],
+    "tr": {
+      "name": "Kuş yumurtası",
+      "title": "Rüyada kuş yumurtası görmek",
+      "short": "Rüyada kuş yumurtası görmek henüz filizlenmemiş bir fırsat, sabır isteyen bir plan ve yakında gelecek bir sevinç olarak yorumlanır.",
+      "meaning": [
+        "Kuş yumurtası, içinde hayat taşıyan ama henüz çatlamamış bir umut gibidir. Rüya tabirlerinde küçük yumurtalar, sabırla beklenen bir kazancın, bir haberin ya da yeni başlayacak bir işin işareti sayılır. Benekli ya da renkli yumurtalar, beklenmedik bir yerden gelecek güzel bir sürprize yorulur.",
+        "Kafanda olgunlaşmayı bekleyen bir fikir varsa kuş yumurtası onu gösterir. Şu an acele edip zorlamak yerine biraz daha ısıtıp beklemek gerekiyor olabilir. Vakti geldiğinde kendiliğinden çatlayacak, sen sadece ona iyi bakmaya devam et."
+      ],
+      "variants": [
+        ["Rüyada mavi kuş yumurtası görmek", "Mavi yumurta, huzurlu bir bekleyişin ardından gelen sevinç olarak yorumlanır."],
+        ["Rüyada kuş yumurtası kırmak", "Yumurtayı kırmak, bir işi erken başlatma telaşını anlatır. Biraz sabır öğütlenir."],
+        ["Rüyada kuş yumurtasının çatlaması", "Çatlayan yumurta, beklediğin haberin nihayet gelmesi diye okunur."],
+        ["Rüyada kuş yumurtası toplamak", "Yumurta toplamak, küçük küçük biriken bir kazanca işaret sayılır."]
+      ],
+      "good": "İyiye yorulur. Kuş yumurtası sabırla gelen bir sevinç demektir.",
+      "match": ["kuş yumurtası", "kuş yumurtaları", "yuvada yumurta"]
+    },
+    "en": {
+      "name": "Bird eggs",
+      "title": "Dreaming of bird eggs",
+      "short": "Bird eggs in a dream are read as a chance that has not hatched yet, a plan that needs patience and a joy on its way.",
+      "meaning": [
+        "A bird's egg is a hope with life inside that has not cracked open yet. Dream books read small eggs as earnings, news or a new venture you are waiting on patiently. Speckled or coloured eggs are said to bring a lovely surprise from an unexpected direction.",
+        "If an idea is ripening in your head, the eggs reflect it. Rather than forcing it now, it may need a little more warmth and time. It will hatch when it is ready, and your part is simply to keep looking after it."
+      ],
+      "variants": [
+        ["Blue bird eggs", "Blue eggs are read as joy after a calm wait."],
+        ["Breaking a bird egg", "Breaking an egg reflects rushing something too early, so a little patience is advised."],
+        ["An egg cracking open", "An egg starting to hatch means news you have waited for finally arrives."],
+        ["Collecting bird eggs", "Gathering eggs points to small gains adding up over time."]
+      ],
+      "good": "A good sign. Bird eggs mean joy that comes with patience.",
+      "match": ["bird egg", "bird eggs", "eggs in a nest", "robin egg"]
+    }
+  },
+  {
+    "id": "bee",
+    "cat": "creatures",
+    "related": ["honey", "wasp", "butterfly", "flowers"],
+    "tr": {
+      "name": "Arı",
+      "title": "Rüyada arı görmek",
+      "short": "Rüyada arı görmek emeğin karşılığını almak, bereket ve çalışkanlıkla gelen bir kazanç olarak yorumlanır.",
+      "meaning": [
+        "Arı, rüya tabirlerinde çalışkanlığın ve alın teriyle kazanılan paranın simgesidir. Çiçekten çiçeğe konan arılar, emek verdiğin işlerin bal gibi tatlı sonuçlar vereceğine yorulur. Kovanın etrafında uğuldayan bir arı topluluğu, kalabalık ve verimli bir çalışma ortamını, iyi bir ekibi anlatır.",
+        "Bu aralar çok çalışıyor ve sonuçlarını merak ediyorsan arı tam olarak bunu yansıtır. Emeğinin boşa gitmediğini, birikerek büyüdüğünü söyler gibidir. Yine de arılar gibi arada çiçeklerin tadını çıkarmayı, dinlenmeyi ihmal etme."
+      ],
+      "variants": [
+        ["Rüyada arı sokması", "Arı sokması, küçük bir acının ardından gelecek kazanç ya da şifa olarak yorumlanır."],
+        ["Rüyada arı kovanı görmek", "Arı kovanı, evde bereket ve iyi organize olmuş bir düzen diye okunur."],
+        ["Rüyada arı sürüsü görmek", "Arı sürüsü, çevrenden gelecek toplu destek ya da kalabalık bir iş olarak yorumlanır."],
+        ["Rüyada arı öldürmek", "Arıyı öldürmek, aceleyle verilen bir kararla bir fırsatı kaçırmamaya dikkat etmeyi öğütler."],
+        ["Rüyada kraliçe arı görmek", "Kraliçe arı, yönetici olacağın ya da sözünün geçeceği bir konuma gelmen diye yorumlanır."]
+      ],
+      "good": "Çok iyiye yorulur. Arı emek, bereket ve tatlı kazanç demektir.",
+      "match": ["arı", "arılar", "arıyı", "arının", "arıları", "arıların", "kovan", "bal arısı"]
+    },
+    "en": {
+      "name": "Bee",
+      "title": "Dreaming of bees",
+      "short": "Bees in a dream are read as hard work paying off, plenty and earnings that you truly earned.",
+      "meaning": [
+        "In dream lore the bee stands for diligence and honest earnings. Bees moving from flower to flower are read as your efforts turning into something sweet. A buzzing hive points to a busy, productive place to work and a team that pulls together.",
+        "If you have been working hard and wondering whether it will pay off, the bee mirrors that exactly. It suggests your effort is building up, not going to waste. Still, take a cue from the bees and stop for the flowers now and then."
+      ],
+      "variants": [
+        ["Being stung by a bee", "A bee sting is read as a small pain followed by gain or healing."],
+        ["A beehive", "A hive means plenty at home and a well-organised life."],
+        ["A swarm of bees", "A swarm points to support from many people at once or a big shared task."],
+        ["Killing a bee", "Killing a bee advises against rushing a decision that could cost you a chance."],
+        ["A queen bee", "A queen bee is read as stepping into a leading role where your word counts."]
+      ],
+      "good": "A very good sign. Bees mean effort, plenty and sweet rewards.",
+      "match": ["bee", "bees", "beehive", "hive", "honeybee", "bumblebee"]
+    }
+  },
+  {
+    "id": "wasp",
+    "cat": "creatures",
+    "related": ["bee", "fly", "scorpion"],
+    "tr": {
+      "name": "Eşek arısı",
+      "title": "Rüyada eşek arısı görmek",
+      "short": "Rüyada eşek arısı görmek sinir bozan bir söz ya da kişi, ama ona karşı kendini koruyabileceğin bir dönem olarak yorumlanır.",
+      "meaning": [
+        "Eşek arısı bal yapmayan ama sokan bir arı olduğu için rüya tabirlerinde can sıkıcı insanlara, iğneleyici sözlere yorulur. Etrafında vızıldayan bir eşek arısı, seni rahatsız eden bir kişinin ya da konunun varlığını anlatır. Onu kovmak ya da uzaklaşmasını izlemek, bu sıkıntının kısa süreceğine işarettir.",
+        "Son günlerde birinin sözleri seni iğneliyorsa ya da bir ortamda tetikte duruyorsan eşek arısı bunu yansıtıyor olabilir. Kendini korumak için sınır çizmen gayet doğal. Panik yapmadan, sakin bir mesafe koyduğunda o vızıltı da kendiliğinden kesilir."
+      ],
+      "variants": [
+        ["Rüyada eşek arısı sokması", "Eşek arısının sokması, kısa süreli bir kırgınlığın ardından barış olarak yorumlanır."],
+        ["Rüyada eşek arısı yuvası görmek", "Eşek arısı yuvası, uzak durman gereken bir tartışma ortamını anlatır."],
+        ["Rüyada eşek arısı öldürmek", "Eşek arısını öldürmek, seni rahatsız eden bir durumu çözmen diye okunur."],
+        ["Rüyada eşek arısının kovalaması", "Seni kovalayan eşek arısı, kaçtığın küçük bir tartışmanın kolayca kapanacağına işaret sayılır."]
+      ],
+      "good": "Karışık ama kontrol sende. Eşek arısı rahatsızlık getirir, sen de ondan kurtulursun.",
+      "match": ["eşek arısı", "eşekarısı", "yaban arısı", "sarıca arı"]
+    },
+    "en": {
+      "name": "Wasp",
+      "title": "Dreaming of wasps",
+      "short": "A wasp in a dream is read as an irritating person or remark, and your ability to protect yourself from it.",
+      "meaning": [
+        "Wasps sting without making honey, so dream books link them to annoying people and sharp, needling comments. A wasp buzzing around you points to someone or something getting under your skin. Swatting it away or watching it leave means the irritation will not last long.",
+        "If someone's words have been stinging lately, or you feel on guard in a certain setting, the wasp may be reflecting that. Setting a boundary to protect yourself is completely fair. Keep your distance calmly, without panicking, and the buzzing tends to stop on its own."
+      ],
+      "variants": [
+        ["Being stung by a wasp", "A wasp sting is read as a brief hurt followed by making peace."],
+        ["A wasp nest", "A wasp nest points to an argument you would do well to stay out of."],
+        ["Killing a wasp", "Killing a wasp means sorting out something that has been bothering you."],
+        ["A wasp chasing you", "A wasp following you suggests a small quarrel you are avoiding will be easy to settle."]
+      ],
+      "good": "Mixed, but you are in control. Wasps bring annoyance and you get rid of it.",
+      "match": ["wasp", "wasps", "hornet", "hornets", "yellow jacket"]
+    }
+  },
+  {
+    "id": "ant",
+    "cat": "creatures",
+    "related": ["bee", "cockroach", "worm"],
+    "tr": {
+      "name": "Karınca",
+      "title": "Rüyada karınca görmek",
+      "short": "Rüyada karınca görmek sabırla biriken kazanç, çalışkanlık ve kalabalık bir ailenin bereketi olarak yorumlanır.",
+      "meaning": [
+        "Karınca, kendinden büyük yükleri taşıyan, kışa hazırlık yapan bir hayvan olarak bilinir. Rüya tabirlerinde karınca görmek düzenli çalışmaya, azar azar biriken paraya ve evde bereketin artmasına yorulur. Sıra halinde yürüyen karıncalar, işlerinin bir düzene oturacağını anlatır.",
+        "Küçük işlerle uğraşırken büyük resmi göremediğin bir dönemde olabilirsin. Karınca, her gün yaptığın ufak adımların sandığından çok şey biriktirdiğini hatırlatır. Ama üstüne çok fazla yük alıyorsan bunu da gösterebilir, gerektiğinde yardım istemekten çekinme."
+      ],
+      "variants": [
+        ["Rüyada evde karınca görmek", "Evde dolaşan karıncalar, eve girecek bereket ve kalabalık misafir olarak yorumlanır."],
+        ["Rüyada karınca ısırması", "Karınca ısırması, küçük bir zahmetin ardından gelen kazanç diye okunur."],
+        ["Rüyada siyah karınca görmek", "Siyah karınca, düzenli gelir ve sağlam bir birikim olarak yorumlanır."],
+        ["Rüyada kanatlı karınca görmek", "Kanatlı karınca, yerinde saymaktan sıkıldığını ve bir değişiklik istediğini anlatır."],
+        ["Rüyada vücutta karınca görmek", "Üstünde karınca gezmesi, aklını kurcalayan ufak işlerin birikmesi olarak okunur. Tek tek halledince rahatlarsın."]
+      ],
+      "good": "İyiye yorulur. Karınca sabır, bereket ve birikim demektir.",
+      "match": ["karınca", "karıncalar", "karıncayı", "karınca yuvası"]
+    },
+    "en": {
+      "name": "Ant",
+      "title": "Dreaming of ants",
+      "short": "Ants in a dream are read as savings that build up patiently, hard work and a busy, well-provided home.",
+      "meaning": [
+        "Ants carry loads bigger than themselves and stock up for winter. Dream books read them as steady work, money saved bit by bit and plenty in the home. A neat line of marching ants suggests your affairs will settle into good order.",
+        "You might be so busy with small tasks that you cannot see the bigger picture. The ant points out that your daily small steps are adding up to more than you think. It can also hint that you are carrying too much, so do not hesitate to ask for help."
+      ],
+      "variants": [
+        ["Ants in the house", "Ants indoors are read as plenty coming into the home and lots of guests."],
+        ["Being bitten by ants", "An ant bite means a small hassle followed by a gain."],
+        ["Black ants", "Black ants point to steady income and solid savings."],
+        ["Flying ants", "Winged ants suggest you are tired of standing still and want a change."],
+        ["Ants crawling on you", "Ants on your body reflect small tasks piling up. Tackle them one by one and you will feel lighter."]
+      ],
+      "good": "A good sign. Ants mean patience, plenty and savings.",
+      "match": ["ant", "ants", "anthill", "ant colony"]
+    }
+  },
+  {
+    "id": "cockroach",
+    "cat": "creatures",
+    "related": ["ant", "fly", "bedbug", "kitchen"],
+    "tr": {
+      "name": "Hamamböceği",
+      "title": "Rüyada hamamböceği görmek",
+      "short": "Rüyada hamamböceği görmek göz ardı edilen küçük sorunlar, dayanıklılık ve temizlenip ferahlamak olarak yorumlanır.",
+      "meaning": [
+        "Hamamböceği çoğu insanın tiksindiği bir böcektir, ama rüya tabirlerinde korkulacak bir şey sayılmaz. Daha çok halının altına süpürülmüş küçük meselelere, ertelenen işlere yorulur. Öldürülen ya da kaçan bir hamamböceği, bu dağınıklığın toparlanacağını ve evin, işlerin ferahlayacağını anlatır.",
+        "Bir süredir ertelediğin, düşündükçe canını sıkan ama ele almadığın bir iş varsa hamamböceği tam onu temsil ediyor olabilir. İlginç bir şekilde bu böcek dayanıklılığın da simgesidir. Sen de sandığından daha dirençlisin, biraz düzen kurduğunda gerisi kolay gelir."
+      ],
+      "variants": [
+        ["Rüyada hamamböceği öldürmek", "Hamamböceğini öldürmek, seni rahatsız eden bir sorunu kökünden çözmen olarak yorumlanır."],
+        ["Rüyada evde hamamböceği görmek", "Evde hamamböceği, evde toparlanması gereken bir konuya işaret eder. Halledince içine su serpilir."],
+        ["Rüyada uçan hamamböceği görmek", "Uçan hamamböceği, beklenmedik bir anda çıkan ama kısa süren bir telaş diye okunur."],
+        ["Rüyada üstünde hamamböceği görmek", "Üstünde gezen hamamböceği, başkasının derdini fazla üstlendiğini anlatır."],
+        ["Rüyada çok sayıda hamamböceği görmek", "Bir sürü hamamböceği, biriken küçük işleri bir seferde temizleme isteğine yorulur."]
+      ],
+      "good": "Korkutucu görünse de çoğunlukla toparlanma ve ferahlamaya yorulur.",
+      "match": ["hamamböceği", "hamam böceği", "kalorifer böceği", "karafatma", "hamamböcekleri"]
+    },
+    "en": {
+      "name": "Cockroach",
+      "title": "Dreaming of cockroaches",
+      "short": "A cockroach in a dream is read as small problems you have been ignoring, resilience, and a fresh clean-up ahead.",
+      "meaning": [
+        "Most people find cockroaches disgusting, but dream books do not treat them as a bad omen. They are read as small issues swept under the rug and tasks you keep postponing. A cockroach that is killed or runs away means that mess will get sorted and both your home and your plans will feel lighter.",
+        "If there is something you keep avoiding that nags at you, the cockroach may stand for exactly that. Oddly enough, it is also a symbol of toughness. You are more resilient than you think, and once you put a little order in place the rest comes easily."
+      ],
+      "variants": [
+        ["Killing a cockroach", "Squashing a cockroach means dealing with an annoying problem at its root."],
+        ["Cockroaches in the house", "Roaches at home point to a household matter that needs tidying up, with relief once it is done."],
+        ["A flying cockroach", "A flying roach is read as a sudden, short-lived fuss."],
+        ["A cockroach crawling on you", "A roach on your body suggests you are taking on too much of someone else's trouble."],
+        ["Lots of cockroaches", "Many roaches reflect a wish to clear out all the small chores in one go."]
+      ],
+      "good": "It looks unpleasant, but it usually means clearing things up and feeling lighter.",
+      "match": ["cockroach", "cockroaches", "roach", "roaches"]
+    }
+  },
+  {
+    "id": "spider",
+    "cat": "creatures",
+    "related": ["scorpion", "centipede", "cockroach"],
+    "tr": {
+      "name": "Örümcek",
+      "title": "Rüyada örümcek görmek",
+      "short": "Rüyada örümcek görmek sabırla kurulan bir düzen, yaratıcılık ve bazen de seni saran bir düşünce olarak yorumlanır.",
+      "meaning": [
+        "Örümcek, ağını ilmek ilmek ören sabırlı bir yaratık olarak bilinir. Eski tabirlerde örümcek görmek, emekle kurulan bir işin ya da evin sağlam olacağına, el becerisi gerektiren bir uğraşın meyve vereceğine yorulur. Ağını ören bir örümcek, bereketin eve yavaş yavaş gireceği diye okunur.",
+        "Kafanda bir planı ince ince kurguluyorsan örümcek bunu yansıtır. Diğer yandan bir konuya fazla takılıp kendini ağın içinde sıkışmış hissediyor da olabilirsin. Bir adım geri çekilip büyük resme bakmak, düğümü çözmeyi kolaylaştırır."
+      ],
+      "variants": [
+        ["Rüyada siyah örümcek görmek", "Siyah örümcek, kafanı meşgul eden bir endişenin büyütüldüğü kadar ciddi olmadığına yorulur."],
+        ["Rüyada büyük örümcek görmek", "Kocaman bir örümcek, önündeki işin gözünde büyüdüğünü anlatır. Yaklaştıkça küçüldüğünü görürsün."],
+        ["Rüyada örümcek ağı görmek", "Örümcek ağı, sabırla kurulan bir düzen ve dikkatli ilerlenmesi gereken bir iş olarak okunur."],
+        ["Rüyada örümcek ısırması", "Örümceğin ısırması, küçük bir kırgınlığın kısa sürede geçeceği diye yorumlanır."],
+        ["Rüyada örümcek öldürmek", "Örümcek öldürmek, seni bağlayan bir düşünceden kurtulman olarak okunur."]
+      ],
+      "good": "Çoğunlukla iyiye yorulur. Örümcek sabır ve emekle kurulan bir düzen anlatır.",
+      "match": ["örümcek", "örümcekler", "örümceği", "örümcek ağı", "tarantula"]
+    },
+    "en": {
+      "name": "Spider",
+      "title": "Dreaming of spiders",
+      "short": "A spider in a dream is read as patient work, creativity and sometimes a thought you feel tangled up in.",
+      "meaning": [
+        "Spiders weave their webs thread by thread, so dream books see them as patient builders. A spider is read as a home or project made solid by effort, or handiwork that will pay off. A spider spinning its web suggests good fortune entering the home slowly but surely.",
+        "If you are carefully piecing together a plan, the spider mirrors that. On the other hand, you might be stuck on something and feel caught in your own web. Stepping back to look at the whole picture will make the knot easier to untie."
+      ],
+      "variants": [
+        ["A black spider", "A black spider is read as a worry that is less serious than it feels."],
+        ["A huge spider", "A giant spider suggests a task has grown in your mind and will shrink as you get closer."],
+        ["A spider web", "A web points to careful planning and something that needs a steady hand."],
+        ["Being bitten by a spider", "A spider bite means a small hurt that will fade quickly."],
+        ["Killing a spider", "Killing a spider is read as breaking free of a thought that has been holding you back."]
+      ],
+      "good": "Mostly a good sign. Spiders stand for patience and things built with care.",
+      "match": ["spider", "spiders", "spider web", "cobweb", "tarantula"]
+    }
+  },
+  {
+    "id": "scorpion",
+    "cat": "creatures",
+    "related": ["spider", "snake", "centipede"],
+    "tr": {
+      "name": "Akrep",
+      "title": "Rüyada akrep görmek",
+      "short": "Rüyada akrep görmek dikkatli olman gereken bir söz ya da kişi, ama zamanında fark edildiği için zarar vermeyen bir tehlike olarak yorumlanır.",
+      "meaning": [
+        "Akrep, rüya tabirlerinde sinsi sözlere ve dikkat edilmesi gereken kişilere yorulur. Ancak rüyada akrebi görmüş olman bir şanstır, çünkü fark edilen akrep sokamaz. Eski tabirlerde akrebi öldürmek ya da uzaklaştırmak, sana karşı kurulan bir oyunu bozman olarak okunur.",
+        "Çevrende sana iyi davranıp arkandan farklı konuşan biri olduğunu sezmiş olabilirsin. Akrep, bu sezgine biraz güvenmeni ama kimseyi peşin peşin suçlamamanı söyler. Özel konularını herkesle paylaşmamak ve sakin kalmak seni korur."
+      ],
+      "variants": [
+        ["Rüyada siyah akrep görmek", "Siyah akrep, gizli bir endişenin ortaya çıkıp çözüleceği şeklinde yorumlanır."],
+        ["Rüyada sarı akrep görmek", "Sarı akrep, kıskançlıkla söylenmiş sözleri kafana takmaman gerektiğini anlatır."],
+        ["Rüyada akrep sokması", "Akrep sokması, kısa süren bir kırgınlığın ardından kimin dost olduğunu net görmek diye okunur."],
+        ["Rüyada akrep öldürmek", "Akrep öldürmek, seni rahatsız eden birinin etkisinden tamamen kurtulmak olarak yorumlanır."],
+        ["Rüyada evde akrep görmek", "Evde akrep, ev içinde yanlış anlaşılmış bir konuşmanın açıklığa kavuşacağına işaret sayılır."]
+      ],
+      "good": "Uyarıcı ama korkutucu değil. Akrebi görmek, tehlikeyi zamanında fark etmek demektir.",
+      "match": ["akrep", "akrepler", "akrebi", "akrebin"]
+    },
+    "en": {
+      "name": "Scorpion",
+      "title": "Dreaming of scorpions",
+      "short": "A scorpion in a dream is read as a person or remark to watch out for, a danger that cannot hurt you once you have spotted it.",
+      "meaning": [
+        "Dream books tie the scorpion to sly words and people who need watching. Yet having seen it is lucky, because a scorpion you have spotted cannot sting you. Killing or chasing one away is read as spoiling a scheme someone had against you.",
+        "You may sense that someone is pleasant to your face and different behind your back. The scorpion says trust that instinct a little, without accusing anyone too quickly. Keeping private things private and staying calm is all the protection you need."
+      ],
+      "variants": [
+        ["A black scorpion", "A black scorpion is read as a hidden worry coming out and getting resolved."],
+        ["A yellow scorpion", "A yellow scorpion suggests not taking jealous remarks to heart."],
+        ["Being stung by a scorpion", "A sting points to a brief hurt that shows you clearly who your friends are."],
+        ["Killing a scorpion", "Killing a scorpion means breaking free of someone's influence for good."],
+        ["A scorpion in the house", "A scorpion at home suggests a misunderstanding in the family will be cleared up."]
+      ],
+      "good": "A warning, not a threat. Seeing the scorpion means spotting trouble in time.",
+      "match": ["scorpion", "scorpions"]
+    }
+  },
+  {
+    "id": "butterfly",
+    "cat": "creatures",
+    "related": ["caterpillar", "ladybug", "bee", "flowers"],
+    "tr": {
+      "name": "Kelebek",
+      "title": "Rüyada kelebek görmek",
+      "short": "Rüyada kelebek görmek güzel bir değişim, hafifleyen bir gönül ve yakında gelecek tatlı bir haber olarak yorumlanır.",
+      "meaning": [
+        "Kelebek, tırtıldan kanatlı bir güzelliğe dönüştüğü için rüya tabirlerinde değişimin en güzel simgesi sayılır. Etrafında uçuşan kelebekler, gönlünün ferahlayacağı, hafif ve neşeli bir döneme yorulur. Eline ya da omzuna konan kelebek, sevindirici bir haberin kapıda olduğunu anlatır.",
+        "Bir süredir içe kapanık geçirdiğin günlerin ardından açılmak, yeni bir şey denemek istiyor olabilirsin. Kelebek bu dönüşümün tam ortasında olduğunu gösterir. Kendine zaman tanı, kanatların kuruyunca uçmak zaten kendiliğinden gelir."
+      ],
+      "variants": [
+        ["Rüyada beyaz kelebek görmek", "Beyaz kelebek, gönül rahatlığı ve temiz bir başlangıç olarak yorumlanır."],
+        ["Rüyada siyah kelebek görmek", "Siyah kelebek, geride bırakmak istediğin bir şeyin gerçekten geride kalacağına işaret sayılır."],
+        ["Rüyada renkli kelebek görmek", "Rengarenk kelebek, neşeli bir davet ya da sevindirici bir haber diye okunur."],
+        ["Rüyada kelebek yakalamak", "Kelebek yakalamak, uzun süredir istediğin küçük bir mutluluğa kavuşmak olarak yorumlanır."],
+        ["Rüyada eve kelebek girmesi", "Eve giren kelebek, aileye gelecek hoş bir misafir ya da haber diye okunur."]
+      ],
+      "good": "Çok iyiye yorulur. Kelebek güzel bir değişim ve hafiflik getirir.",
+      "match": ["kelebek", "kelebekler", "kelebeği", "pervane"]
+    },
+    "en": {
+      "name": "Butterfly",
+      "title": "Dreaming of butterflies",
+      "short": "A butterfly in a dream is read as a beautiful change, a lighter heart and sweet news coming soon.",
+      "meaning": [
+        "Since it starts life as a caterpillar, the butterfly is the loveliest symbol of change in dream lore. Butterflies fluttering around you are read as a light, cheerful stretch where your worries ease. One landing on your hand or shoulder means happy news is close.",
+        "After a period of keeping to yourself, you might be ready to open up and try something new. The butterfly suggests you are right in the middle of that change. Give yourself time; once your wings dry, flying comes naturally."
+      ],
+      "variants": [
+        ["A white butterfly", "A white butterfly is read as peace of mind and a clean start."],
+        ["A black butterfly", "A black butterfly suggests something you want to leave behind really will stay behind."],
+        ["A colourful butterfly", "A bright butterfly points to a fun invitation or happy news."],
+        ["Catching a butterfly", "Catching a butterfly means reaching a small happiness you have wanted for a while."],
+        ["A butterfly in the house", "A butterfly indoors is read as a welcome guest or news for the family."]
+      ],
+      "good": "A very good sign. Butterflies bring lovely change and lightness.",
+      "match": ["butterfly", "butterflies", "moth wings"]
+    }
+  },
+  {
+    "id": "fly",
+    "cat": "creatures",
+    "related": ["mosquito", "cockroach", "wasp"],
+    "tr": {
+      "name": "Sinek",
+      "title": "Rüyada sinek görmek",
+      "short": "Rüyada sinek görmek can sıkan küçük meseleler, ısrarcı biri ve onlardan kurtulup rahatlamak olarak yorumlanır.",
+      "meaning": [
+        "Sinek, rüya tabirlerinde büyük bir tehlikeden çok küçük ama ısrarlı rahatsızlıklara yorulur. Kulağının dibinde vızıldayan sinek, sürekli bir şey isteyen birini ya da aklından çıkmayan ufak bir derdi anlatır. Sineği kovmak ya da öldürmek bu dertlerin kısa sürede biteceğine işaret sayılır.",
+        "Gün içinde seni yoran, tek başına önemsiz ama üst üste gelince sinir bozan işler olabilir. Sinek, bunların farkına varman için rüyana girmiş olabilir. Hangisini hemen halledebileceğini, hangisini boşverebileceğini ayırmak sana çok iyi gelir."
+      ],
+      "variants": [
+        ["Rüyada çok sayıda sinek görmek", "Bir sürü sinek, biriken küçük işlerin bir anda toparlanacağı diye yorumlanır."],
+        ["Rüyada sinek öldürmek", "Sinek öldürmek, seni rahatsız eden birinin ya da durumun etkisinden kurtulmak olarak okunur."],
+        ["Rüyada yemekte sinek görmek", "Yemeğe konan sinek, keyfini kaçırmaya çalışan küçük bir şeye aldırmaman gerektiğini anlatır."],
+        ["Rüyada ağızdan sinek çıkması", "Ağızdan sinek çıkması, içinde tuttuğun bir sözü söyleyip rahatlamak diye yorumlanır."],
+        ["Rüyada yeşil sinek görmek", "Yeşil sinek, temizlik ve düzen isteğini, ortamı ferahlatma ihtiyacını gösterir."]
+      ],
+      "good": "Hafif bir rüya. Sinek küçük sıkıntıları ve onlardan kurtulmayı anlatır.",
+      "match": ["sinek", "sinekler", "sineği", "karasinek", "yeşil sinek"]
+    },
+    "en": {
+      "name": "Fly",
+      "title": "Dreaming of flies",
+      "short": "Flies in a dream are read as small, nagging annoyances, a persistent person and the relief of getting rid of them.",
+      "meaning": [
+        "Dream books do not treat flies as danger, more as small but stubborn irritations. A fly buzzing by your ear points to someone who keeps asking for things, or a minor worry you cannot shake. Swatting it away or killing it is read as those troubles ending soon.",
+        "Your days may be full of tasks that mean little on their own but drive you mad when they pile up. The fly may have shown up so you notice them. Sorting what you can fix right away from what you can let go will make a real difference."
+      ],
+      "variants": [
+        ["Lots of flies", "A swarm of flies suggests a pile of small chores will be cleared all at once."],
+        ["Killing a fly", "Swatting a fly means getting free of someone or something annoying."],
+        ["A fly in your food", "A fly landing on food tells you not to let a small thing spoil your mood."],
+        ["A fly coming out of your mouth", "A fly from your mouth is read as finally saying something you had held in."],
+        ["A green fly", "A bluebottle or greenbottle reflects a wish to clean up and freshen your surroundings."]
+      ],
+      "good": "A light dream. Flies mean small hassles and getting free of them.",
+      "match": ["housefly", "houseflies", "a fly", "blowfly", "bluebottle", "flies buzzing"]
+    }
+  },
+  {
+    "id": "mosquito",
+    "cat": "creatures",
+    "related": ["fly", "flea", "tick"],
+    "tr": {
+      "name": "Sivrisinek",
+      "title": "Rüyada sivrisinek görmek",
+      "short": "Rüyada sivrisinek görmek enerjini emen küçük şeyler ve onlara karşı sınır koyma ihtiyacı olarak yorumlanır.",
+      "meaning": [
+        "Sivrisinek kan emdiği için rüya tabirlerinde enerjini, zamanını ya da paranı fark ettirmeden azaltan şeylere yorulur. Bu bazen bir alışkanlık, bazen sürekli iyilik bekleyen biri olabilir. Sivrisineği öldürmek ya da cibinlikle korunmak, bu kayıpların önüne geçeceğin şeklinde okunur.",
+        "Son zamanlarda nedense hep yorgun hissediyorsan ve sebebini tam bulamıyorsan sivrisinek bir ipucu olabilir. Gününü küçük parçalara ayırıp seni neyin tükettiğine bak. Bazen hayır demek, en etkili sinek kovucudur."
+      ],
+      "variants": [
+        ["Rüyada sivrisinek ısırması", "Sivrisinek ısırması, ufak bir masraf ya da zahmetin kısa sürede unutulacağı diye yorumlanır."],
+        ["Rüyada sivrisinek öldürmek", "Sivrisinek öldürmek, seni yoran bir alışkanlığı bırakman olarak okunur."],
+        ["Rüyada çok sayıda sivrisinek görmek", "Sivrisinek sürüsü, aynı anda pek çok şeyle uğraştığını ve biraz sadeleşmen gerektiğini anlatır."],
+        ["Rüyada sivrisinek vızıltısı duymak", "Kulağında sivrisinek vızıltısı, kafana takılan bir sözü bırakman gerektiği diye yorumlanır."]
+      ],
+      "good": "Hafif bir uyarı. Sivrisinek enerjini koruman gerektiğini söyler.",
+      "match": ["sivrisinek", "sivrisinekler", "sivri sinek", "sivrisineği"]
+    },
+    "en": {
+      "name": "Mosquito",
+      "title": "Dreaming of mosquitoes",
+      "short": "A mosquito in a dream is read as small things draining your energy and a need to set boundaries.",
+      "meaning": [
+        "Because mosquitoes drink blood, dream books link them to things that quietly drain your energy, time or money. It could be a habit, or someone who always expects a favour. Killing a mosquito or sleeping safely under a net is read as putting a stop to those losses.",
+        "If you have been tired for no clear reason, the mosquito might be a clue. Break your day into pieces and see what is wearing you down. Sometimes a simple no works better than any repellent."
+      ],
+      "variants": [
+        ["Being bitten by a mosquito", "A mosquito bite is read as a small cost or bother you will soon forget."],
+        ["Killing a mosquito", "Swatting a mosquito means dropping a habit that tires you out."],
+        ["Lots of mosquitoes", "A cloud of mosquitoes suggests you are juggling too much and need to simplify."],
+        ["A mosquito buzzing in your ear", "That whine in your ear means letting go of a comment that keeps bugging you."]
+      ],
+      "good": "A gentle warning. Mosquitoes tell you to protect your energy.",
+      "match": ["mosquito", "mosquitoes", "mosquitos", "gnat", "gnats"]
+    }
+  },
+  {
+    "id": "lice",
+    "cat": "creatures",
+    "related": ["bug-in-hair", "flea", "hair", "tick"],
+    "tr": {
+      "name": "Bit",
+      "title": "Rüyada bit görmek",
+      "short": "Rüyada bit görmek eski tabirlerde para ve kazanç olarak yorumlanır, bitten kurtulmak da sıkıntıların bitmesi demektir.",
+      "meaning": [
+        "Bit görmek kulağa hoş gelmese de eski rüya tabirlerinde şaşırtıcı biçimde paraya ve bolluğa yorulur. Saçta görülen bitler beklenmedik bir kazanç, miras ya da birikim olarak okunur. Biti ayıklamak ya da öldürmek ise uzun süredir kafanı meşgul eden bir derdin bitmesi diye yorumlanır.",
+        "Bu rüya gerçek hayatta biraz utanç verici bulduğun ya da kimseyle konuşmadığın küçük bir derdi de yansıtıyor olabilir. Herkesin böyle konuları var ve paylaşınca hafifler. Kendini temizlenmiş ve yenilenmiş hissetmek için bir şeyleri silkeleme vakti gelmiş olabilir."
+      ],
+      "variants": [
+        ["Rüyada saçta bit görmek", "Saçta bit, eski tabirlerde yakında eline geçecek para olarak yorumlanır."],
+        ["Rüyada bit öldürmek", "Bit öldürmek, seni uğraştıran bir sorunun ortadan kalkması diye okunur."],
+        ["Rüyada bit ayıklamak", "Bit ayıklamak, işlerini tek tek düzene sokacağına ve rahatlayacağına işaret sayılır."],
+        ["Rüyada başkasının saçında bit görmek", "Başkasında bit görmek, bir yakınının derdine ortak olacağını anlatır."],
+        ["Rüyada beyaz bit görmek", "Beyaz bit, beklenmedik bir yerden gelen temiz bir kazanç olarak yorumlanır."]
+      ],
+      "good": "Şaşırtıcı ama iyiye yorulur. Bit eski tabirlerde para ve kazanç demektir.",
+      "match": ["bit", "biti", "bitler", "bitleri", "bitlenmek", "bitlenmiş", "sirke"]
+    },
+    "en": {
+      "name": "Lice",
+      "title": "Dreaming of lice",
+      "short": "Lice in a dream are surprisingly read as money and gain in old dream books, and getting rid of them means troubles ending.",
+      "meaning": [
+        "Lice are not a pleasant thought, but traditional Turkish dream books oddly link them to money and plenty. Lice in your hair are read as an unexpected gain, an inheritance or savings. Picking them out or killing them means a worry that has bothered you for ages finally ends.",
+        "The dream might also reflect a small problem you find a bit embarrassing and have not told anyone about. Everyone has those, and they feel lighter once shared. It could be time to shake something off so you feel fresh and clean again."
+      ],
+      "variants": [
+        ["Lice in your hair", "Lice in your hair are traditionally read as money coming your way."],
+        ["Killing lice", "Killing lice means a nagging problem disappearing."],
+        ["Combing out lice", "Combing out lice points to sorting out your affairs one by one and feeling relief."],
+        ["Lice on someone else", "Seeing lice on someone else suggests you will help a loved one with their trouble."],
+        ["White lice", "White lice are read as clean earnings from an unexpected source."]
+      ],
+      "good": "Surprising, but read as positive. Old books link lice to money and gain.",
+      "match": ["lice", "louse", "head lice", "nits"]
+    }
+  },
+  {
+    "id": "worm",
+    "cat": "creatures",
+    "related": ["caterpillar", "snake", "snail", "leech"],
+    "tr": {
+      "name": "Solucan",
+      "title": "Rüyada solucan görmek",
+      "short": "Rüyada solucan görmek sessizce ilerleyen bir iş, toprağa düşen bereket ve küçük ama sabırlı bir gelişme olarak yorumlanır.",
+      "meaning": [
+        "Solucan, toprağı havalandırıp verimli hale getirdiği için rüya tabirlerinde sessiz bereketle anılır. Toprakta gezinen solucanlar, görünmeden ilerleyen bir işin ya da biriken bir kazancın işareti sayılır. Yağmurdan sonra ortaya çıkan solucanlar, zor bir dönemin ardından gelen toparlanmaya yorulur.",
+        "Emek verdiğin bir şeyin sonuçlarını henüz göremiyorsan solucan bunun içeride, sessizce olgunlaştığını gösterebilir. Bir yandan da içini kemiren küçük bir düşünce varsa onu da yansıtıyor olabilir. Sakin kalıp işine devam etmek, ikisine de iyi gelir."
+      ],
+      "variants": [
+        ["Rüyada toprakta solucan görmek", "Topraktaki solucan, bereketli bir dönem ve yavaş ama sağlam bir kazanç olarak yorumlanır."],
+        ["Rüyada vücuttan solucan çıkması", "Vücuttan solucan çıkması, içinde biriken bir sıkıntıdan kurtulup ferahlamak diye okunur."],
+        ["Rüyada solucan öldürmek", "Solucanı öldürmek, seni içten içe yoran bir düşünceyi bırakmak olarak yorumlanır."],
+        ["Rüyada çok sayıda solucan görmek", "Bir sürü solucan, birden çok küçük işin aynı anda yoluna girmesine işaret sayılır."],
+        ["Rüyada yemekte solucan görmek", "Yemekte solucan, hoşuna gitmeyen bir ayrıntıyı fark etmen ve bunu düzeltebilmen diye okunur."]
+      ],
+      "good": "Çoğunlukla iyiye yorulur. Solucan sessiz bereket ve toparlanma demektir.",
+      "match": ["solucan", "solucanlar", "solucanı", "toprak solucanı"]
+    },
+    "en": {
+      "name": "Worm",
+      "title": "Dreaming of worms",
+      "short": "Worms in a dream are read as quiet progress, fertile ground and small but steady growth.",
+      "meaning": [
+        "Earthworms keep soil healthy, so dream lore ties them to quiet abundance. Worms moving through the earth are read as work progressing out of sight or savings slowly building. Worms coming up after rain point to recovery after a hard time.",
+        "If you cannot yet see the results of something you have put effort into, the worm suggests it is ripening quietly underneath. It may also reflect a small thought that has been gnawing at you. Staying calm and carrying on is good for both."
+      ],
+      "variants": [
+        ["Worms in soil", "Worms in the earth are read as a fruitful time and slow but solid gains."],
+        ["Worms coming out of your body", "Worms leaving the body mean letting go of something that has built up inside and feeling relief."],
+        ["Killing a worm", "Killing a worm suggests dropping a thought that quietly wears you down."],
+        ["Lots of worms", "Many worms point to several small matters falling into place at once."],
+        ["A worm in your food", "A worm in food means noticing a detail you do not like and being able to fix it."]
+      ],
+      "good": "Mostly a good sign. Worms stand for quiet plenty and recovery.",
+      "match": ["worm", "worms", "earthworm", "earthworms", "maggot", "maggots"]
+    }
+  },
+  {
+    "id": "caterpillar",
+    "cat": "creatures",
+    "related": ["butterfly", "worm", "ladybug"],
+    "tr": {
+      "name": "Tırtıl",
+      "title": "Rüyada tırtıl görmek",
+      "short": "Rüyada tırtıl görmek henüz tamamlanmamış bir değişim, büyüme dönemi ve sabırla gelecek bir güzellik olarak yorumlanır.",
+      "meaning": [
+        "Tırtıl, kelebeğe dönüşmeden önceki hali olduğu için rüya tabirlerinde hazırlık ve büyüme dönemine yorulur. Yaprak üzerinde ağır ağır ilerleyen tırtıl, yavaş ama emin adımlarla gelişen bir işin işareti sayılır. Koza ören tırtıl ise büyük bir değişikliğin eşiğinde olduğunu anlatır.",
+        "Kendini şu sıralar biraz yavaş, hatta yerinde sayıyor gibi hissedebilirsin. Tırtıl, bu dönemin boşa geçmediğini, içeride bir şeylerin hazırlandığını söyler. Kendini başkalarıyla kıyaslamadan, kendi hızında devam etmen yeterli."
+      ],
+      "variants": [
+        ["Rüyada yeşil tırtıl görmek", "Yeşil tırtıl, büyümekte olan bir iş ve yakında gelecek bir ilerleme olarak yorumlanır."],
+        ["Rüyada tırtılın kelebeğe dönüşmesi", "Tırtılın kelebek olması, uzun bir emeğin güzel bir sonuca varması diye okunur."],
+        ["Rüyada üstünde tırtıl görmek", "Üstünde gezen tırtıl, biraz huzursuz ama gerekli bir değişimin içinde olduğunu anlatır."],
+        ["Rüyada tırtıl öldürmek", "Tırtılı öldürmek, sabırsızlıkla bir işi yarıda bırakmamayı öğütler."],
+        ["Rüyada koza görmek", "Koza, kendine dönüp güç topladığın sakin bir dönem olarak yorumlanır."]
+      ],
+      "good": "İyiye yorulur. Tırtıl, güzel bir dönüşümün başlangıcıdır.",
+      "match": ["tırtıl", "tırtıllar", "tırtılı", "koza"]
+    },
+    "en": {
+      "name": "Caterpillar",
+      "title": "Dreaming of caterpillars",
+      "short": "A caterpillar in a dream is read as change still in progress, a growing season and something lovely coming with patience.",
+      "meaning": [
+        "Before it becomes a butterfly, the caterpillar is all preparation, so dream books read it as a time of growth. A caterpillar inching along a leaf is read as slow but sure progress. One spinning a cocoon means you are on the edge of a big change.",
+        "You may feel slow lately, as if you are standing still. The caterpillar says this time is not wasted and something is being prepared inside you. Keep going at your own pace without comparing yourself to anyone else."
+      ],
+      "variants": [
+        ["A green caterpillar", "A green caterpillar is read as a project growing nicely and progress on the way."],
+        ["A caterpillar turning into a butterfly", "Watching the change means a long effort reaching a beautiful result."],
+        ["A caterpillar crawling on you", "A caterpillar on your skin suggests a slightly uncomfortable but needed change."],
+        ["Killing a caterpillar", "Killing a caterpillar warns against giving up on something too early."],
+        ["A cocoon", "A cocoon points to a quiet time of turning inward and gathering strength."]
+      ],
+      "good": "A good sign. Caterpillars are the start of a lovely change.",
+      "match": ["caterpillar", "caterpillars", "cocoon", "chrysalis"]
+    }
+  },
+  {
+    "id": "ladybug",
+    "cat": "creatures",
+    "related": ["butterfly", "caterpillar", "bee"],
+    "tr": {
+      "name": "Uğur böceği",
+      "title": "Rüyada uğur böceği görmek",
+      "short": "Rüyada uğur böceği görmek adı gibi şans, küçük bir dileğin gerçekleşmesi ve tatlı bir sürpriz olarak yorumlanır.",
+      "meaning": [
+        "Uğur böceği, halk arasında konduğu kişiye şans getirdiğine inanılan sevimli bir böcektir. Rüya tabirlerinde de adına yakışır şekilde iyi talihe, gerçekleşecek küçük dileklere ve hoş sürprizlere yorulur. Eline konan bir uğur böceği, yakında yüzünü güldürecek bir gelişmenin işareti sayılır.",
+        "Son zamanlarda şansının döndüğünü düşünmek istiyorsan bu rüya tam sana göre. Uğur böceği, beklentini biraz hafifletip küçük güzelliklere açık olmanı anlatır. Bir dilek tutup küçük bir adım atmanın tam zamanı olabilir."
+      ],
+      "variants": [
+        ["Rüyada eline uğur böceği konması", "Eline konan uğur böceği, dileğinin kabul olacağına yorulur."],
+        ["Rüyada çok sayıda uğur böceği görmek", "Birçok uğur böceği, üst üste gelecek küçük şanslar olarak okunur."],
+        ["Rüyada sarı uğur böceği görmek", "Sarı uğur böceği, beklenmedik bir neşe ve sıcak bir haber diye yorumlanır."],
+        ["Rüyada uğur böceğinin uçup gitmesi", "Uçup giden uğur böceği, dileğinin yola çıktığı şeklinde okunur."]
+      ],
+      "good": "Çok iyiye yorulur. Uğur böceği şans ve sevindirici sürprizler getirir.",
+      "match": ["uğur böceği", "uğurböceği", "gelin böceği", "hanım böceği"]
+    },
+    "en": {
+      "name": "Ladybug",
+      "title": "Dreaming of a ladybug",
+      "short": "A ladybug in a dream is read as good luck, a small wish coming true and a sweet surprise.",
+      "meaning": [
+        "In Turkish the ladybug is called the luck bug, and folk belief says it brings good fortune to whoever it lands on. Dream books follow suit and read it as good luck, small wishes granted and pleasant surprises. A ladybug on your hand means something is about to make you smile.",
+        "If you have been hoping your luck would turn, this one is for you. The ladybug suggests easing your expectations a little and staying open to small good things. It might be the right moment to make a wish and take one small step toward it."
+      ],
+      "variants": [
+        ["A ladybug landing on your hand", "A ladybug on your hand is read as a wish being granted."],
+        ["Lots of ladybugs", "Many ladybugs mean small strokes of luck one after another."],
+        ["A yellow ladybug", "A yellow ladybug points to unexpected cheer and warm news."],
+        ["A ladybug flying away", "A ladybug flying off means your wish is already on its way."]
+      ],
+      "good": "A very good sign. Ladybugs bring luck and happy surprises.",
+      "match": ["ladybug", "ladybugs", "ladybird", "ladybirds"]
+    }
+  }
+]

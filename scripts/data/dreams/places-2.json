@@ -1,0 +1,1711 @@
+[
+  {
+    "id": "corridor",
+    "cat": "places",
+    "related": [
+      "door",
+      "maze",
+      "hotel",
+      "hospital"
+    ],
+    "tr": {
+      "name": "Koridor",
+      "title": "Rüyada koridor görmek",
+      "short": "Rüyada koridor görmek bir aradalık dönemine, iki durum arasında beklemeye ve yakında verilecek bir karara yorumlanır.",
+      "meaning": [
+        "Koridor, bir odadan ötekine geçerken yürünen yerdir. Tabirlerde de bir dönemin bitip yenisinin henüz başlamadığı ara zamanı anlatır. Aydınlık ve kısa bir koridor, beklediğin değişikliğin yakında geleceğine yorulur. Sonunda açık bir kapı görmek ise kısmetin önünde engel olmadığı şeklinde okunur.",
+        "Uzun, bitmeyen bir koridorda yürümek, şu sıralar bir sonucu beklerken sabrının biraz zorlandığını gösterebilir. Sınav sonucu, bir başvuru ya da bir cevap olabilir. Beklerken kendini oyalayacak küçük şeyler bulmak ve günü güzel geçirmeye çalışmak zamanı daha hızlı geçirir."
+      ],
+      "variants": [
+        [
+          "Rüyada uzun koridor görmek",
+          "Bir sonucun biraz zaman alacağına ama sonunda geleceğine yorulur."
+        ],
+        [
+          "Rüyada karanlık koridorda yürümek",
+          "Bir konuda yeterince bilgin olmadığını hissettiğini anlatır. Soru sormak yolu aydınlatır."
+        ],
+        [
+          "Rüyada koridorda kapılar görmek",
+          "Önünde birden fazla seçenek olduğuna işaret eder. Acele etmeden seçebilirsin."
+        ],
+        [
+          "Rüyada koridorda koşmak",
+          "Bir şeye yetişme telaşını gösterir. Çoğu zaman sandığından fazla vaktin vardır."
+        ]
+      ],
+      "good": "Nötr ve umutlu bir rüyadır. Bekleme döneminin sona yaklaştığına yorulur.",
+      "match": [
+        "koridor",
+        "koridorda",
+        "koridoru",
+        "koridora",
+        "koridordan",
+        "hol",
+        "holde",
+        "dehliz"
+      ]
+    },
+    "en": {
+      "name": "Corridor",
+      "title": "Dreaming of a corridor",
+      "short": "A corridor in a dream is about an in-between time: waiting between two situations, with a decision coming up soon.",
+      "meaning": [
+        "A corridor is the space you walk through to get from one room to another. Dream books read it as the gap between one chapter ending and the next one starting. A short, bright corridor means the change you are waiting for is close. An open door at the end is read as nothing blocking your luck.",
+        "Walking down a long, endless hallway may show your patience is being tested while you wait for a result, a reply or an application. Finding small things to enjoy while you wait, and trying to make each day pleasant, makes the time pass faster."
+      ],
+      "variants": [
+        [
+          "A long corridor",
+          "A result will take a little time, but it will come."
+        ],
+        [
+          "Walking down a dark corridor",
+          "You feel you do not know enough about something. Asking questions lights the way."
+        ],
+        [
+          "A corridor lined with doors",
+          "You have more than one option. There is no need to choose in a hurry."
+        ],
+        [
+          "Running down a corridor",
+          "A rush to catch up. You probably have more time than you think."
+        ]
+      ],
+      "good": "Neutral to hopeful. It suggests a waiting period is nearly over.",
+      "match": [
+        "corridor",
+        "corridors",
+        "hallway",
+        "hallways",
+        "hall"
+      ]
+    }
+  },
+  {
+    "id": "living-room",
+    "cat": "places",
+    "related": [
+      "house",
+      "kitchen",
+      "bedroom",
+      "big-house"
+    ],
+    "tr": {
+      "name": "Salon",
+      "title": "Rüyada salon görmek",
+      "short": "Rüyada evin salonunu görmek aile içi ilişkilere, misafirliğe ve çevrene kendini nasıl gösterdiğine yorumlanır.",
+      "meaning": [
+        "Salon, evin herkese açık yüzüdür; misafirler orada ağırlanır, aile orada toplanır. Tabirlerde ferah ve düzenli bir salon, ailede uyuma, sevilen misafirlere ve çevrende iyi bir izlenim bırakmaya yorulur. Kalabalık ve neşeli bir salon yakında bir kutlama ya da toplantı habercisi sayılır.",
+        "Rüyandaki salon dağınık ya da soğuksa, son zamanlarda evdekilerle yeterince vakit geçiremediğini düşünüyor olabilirsin. Birlikte bir film izlemek, aynı sofraya oturmak bile o sıcaklığı geri getirir. Salonu yeniden döşediğini gördüysen, ilişkilerinde tazelenme isteğin var demektir."
+      ],
+      "variants": [
+        [
+          "Rüyada salonda misafir ağırlamak",
+          "Evine bereket ve neşe getirecek bir ziyarete yorulur."
+        ],
+        [
+          "Rüyada dağınık salon görmek",
+          "Ailede ertelenmiş küçük konuşmalara işaret eder. Konuşulunca hafifler."
+        ],
+        [
+          "Rüyada salonu değiştirmek",
+          "Çevrene kendini yeni bir yüzle tanıtma isteği olarak okunur."
+        ],
+        [
+          "Rüyada boş salon görmek",
+          "Kalabalık ve sohbet özlemine yorulur. Birini davet etmek iyi gelir."
+        ]
+      ],
+      "good": "İyiye yorulur. Aile sıcaklığı ve misafir bereketi anlamına gelir.",
+      "match": [
+        "salon",
+        "salonda",
+        "salonu",
+        "salona",
+        "oturma odası",
+        "misafir odası"
+      ]
+    },
+    "en": {
+      "name": "Living room",
+      "title": "Dreaming of a living room",
+      "short": "A living room in a dream reflects family life, hospitality and the way you present yourself to the people around you.",
+      "meaning": [
+        "The living room is the public face of a home, where guests are welcomed and the family gathers. In dream books a roomy, tidy living room means harmony at home, welcome guests and making a good impression. A lively, crowded one is read as a celebration or get-together on the way.",
+        "If the room was messy or felt cold, you may feel you have not spent enough time with the people you live with. Watching a film together or sharing one meal can bring the warmth back. Redecorating it in the dream suggests a wish to refresh your relationships."
+      ],
+      "variants": [
+        [
+          "Hosting guests in a living room",
+          "A visit that brings cheer and good things into your home."
+        ],
+        [
+          "A messy living room",
+          "Small family talks have been postponed. They feel lighter once they happen."
+        ],
+        [
+          "Redecorating a living room",
+          "A wish to show a new side of yourself to the people around you."
+        ],
+        [
+          "An empty living room",
+          "You miss company and conversation. Inviting someone over will help."
+        ]
+      ],
+      "good": "A good sign. It speaks of family warmth and happy visits.",
+      "match": [
+        "living room",
+        "lounge",
+        "sitting room",
+        "family room"
+      ]
+    }
+  },
+  {
+    "id": "secret-room",
+    "cat": "places",
+    "related": [
+      "big-house",
+      "attic",
+      "basement",
+      "door",
+      "door-to-nowhere",
+      "haunted-house",
+      "mirror-world"
+    ],
+    "tr": {
+      "name": "Gizli oda",
+      "title": "Rüyada gizli oda bulmak",
+      "short": "Rüyada evde gizli bir oda bulmak kendinde yeni bir yetenek keşfetmeye ve hayatında açılacak beklenmedik bir alana yorumlanır.",
+      "meaning": [
+        "Kendi evinde daha önce hiç görmediğin bir oda bulmak, en sevilen rüyalardan biridir. Tabirlerde bu, kişinin henüz kullanmadığı bir yeteneğini ya da gücünü fark etmesi olarak okunur. Oda güzel ve ferahsa, önünde beklemediğin bir fırsatın açılacağına yorulur.",
+        "Bu rüya sık sık hayatında bir şeylerin dar geldiği, yeni bir şey denemek istediğin dönemlerde görülür. Belki bir hobi, belki bir iş fikri, belki de içinde sakladığın bir isteğin vardır. Odada ne bulduğuna bak; çoğu zaman sana neye vakit ayırman gerektiğini söyler."
+      ],
+      "variants": [
+        [
+          "Rüyada evde yeni oda bulmak",
+          "Hayatında yeni bir alanın açılacağına, belki bir yeteneğin ortaya çıkacağına yorulur."
+        ],
+        [
+          "Rüyada gizli odada eşya bulmak",
+          "Unuttuğun bir hayale ya da değerli bir hatıraya işaret sayılır."
+        ],
+        [
+          "Rüyada gizli odaya girememek",
+          "Kendine bir şeyi denemek için izin vermediğini anlatır. Küçük bir adımla başlayabilirsin."
+        ],
+        [
+          "Rüyada gizli kapı görmek",
+          "Bir soruna beklenmedik bir çözüm yolu bulacağına yorulur."
+        ],
+        [
+          "Rüyada gizli odada eski eşyalar bulmak",
+          "Unuttuğun bir yeteneğin ya da anının geri döneceğine yorulur."
+        ],
+        [
+          "Rüyada gizli odanın boş olması",
+          "Hayatında yeni bir şeye yer açtığını ve doldurmaya hazır olduğunu gösterir."
+        ],
+        [
+          "Rüyada gizli odanın karanlık olması",
+          "Henüz netleşmemiş bir isteği anlatır. Işığı açmak, yani düşünmek, onu ortaya çıkarır."
+        ],
+        [
+          "Rüyada evde birden fazla gizli oda bulmak",
+          "Önünde birçok yeni fırsat olduğuna ve hayatının genişleyeceğine işaret sayılır."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Keşif, yeni imkan ve gizli kalmış yetenekler anlamına gelir.",
+      "match": [
+        "gizli oda",
+        "gizli odada",
+        "yeni oda",
+        "bilmediğim oda",
+        "gizli kapı",
+        "saklı oda",
+        "evde yeni oda",
+        "hiç görmediğim oda"
+      ]
+    },
+    "en": {
+      "name": "Secret room",
+      "title": "Dreaming of finding a secret room",
+      "short": "Finding a hidden room in a dream points to discovering a new talent in yourself and an unexpected space opening up in your life.",
+      "meaning": [
+        "Finding a room in your own home that you never knew was there is one of the most loved dreams. Dream books read it as noticing a talent or strength you have not used yet. If the room is lovely and airy, an opportunity you did not expect is about to open up.",
+        "This dream often comes when life feels a little cramped and you want to try something new. It might be a hobby, a business idea or a wish you keep quiet. Look at what was inside the room, because it often hints at what deserves more of your time."
+      ],
+      "variants": [
+        [
+          "Finding a new room in your house",
+          "A new area of life is opening up, perhaps a talent coming to light."
+        ],
+        [
+          "Finding things in a hidden room",
+          "A forgotten wish or a precious memory coming back."
+        ],
+        [
+          "Being unable to enter a secret room",
+          "You are not letting yourself try something. A small step is a fine start."
+        ],
+        [
+          "A hidden door",
+          "You will find an unexpected way around a problem."
+        ],
+        [
+          "Finding old things in the room",
+          "A forgotten talent or memory is coming back."
+        ],
+        [
+          "An empty secret room",
+          "You've made space for something new and you're ready to fill it."
+        ],
+        [
+          "A dark secret room",
+          "A wish that isn't clear yet. Switching on the light, thinking it over, will bring it out."
+        ],
+        [
+          "Finding several secret rooms",
+          "Plenty of new chances are ahead and your life is about to open up."
+        ]
+      ],
+      "good": "A very good sign. It means discovery, new possibilities and hidden talents.",
+      "match": [
+        "secret room",
+        "hidden room",
+        "new room",
+        "extra room",
+        "hidden door",
+        "new room in my house",
+        "room i never knew"
+      ]
+    }
+  },
+  {
+    "id": "school",
+    "cat": "places",
+    "related": [
+      "classroom",
+      "university",
+      "childhood-home",
+      "dormitory"
+    ],
+    "tr": {
+      "name": "Okul",
+      "title": "Rüyada okul görmek",
+      "short": "Rüyada okul görmek öğrenmeye, kendini kanıtlama isteğine ve hayatta şu an verdiğin bir sınava yorumlanır.",
+      "meaning": [
+        "Okul, tabirlerde bilgi, terbiye ve yeni bir şey öğrenme dönemi olarak okunur. Okula gitmek, yeni bir beceri kazanmaya ya da iyi bir öğretmenle karşılaşmaya yorulur. Mezun olduğun okulu görmek ise eski arkadaşlardan haber almak ya da o yılların neşesini hatırlamak demektir.",
+        "Okulu bitirmiş biri için bu rüya genelde iş ya da ilişkilerde kendini değerlendirilmiş hissettiği dönemlerde gelir. Biri seni not veriyormuş gibi hissediyorsan, rüya o baskıyı gösterir. Kendine karşı biraz daha anlayışlı olmak, yaptıklarını küçümsememek bu duyguyu yumuşatır."
+      ],
+      "variants": [
+        [
+          "Rüyada eski okulunu görmek",
+          "Eski dostlarla yeniden bağ kurmaya ya da o yılların bir dersini hatırlamaya yorulur."
+        ],
+        [
+          "Rüyada okula geç kalmak",
+          "Bir sorumluluğa yetişememe kaygısını anlatır. Planlamayı biraz sadeleştirmek iyi gelir."
+        ],
+        [
+          "Rüyada okulda kaybolmak",
+          "Yeni bir ortama alışmaya çalıştığını gösterir. Kısa sürede yerini bulursun."
+        ],
+        [
+          "Rüyada okula yeniden başlamak",
+          "Yeni bir şey öğrenme isteğine ve kendini geliştirme fırsatına işaret sayılır."
+        ]
+      ],
+      "good": "Genelde iyiye yorulur. Öğrenme, gelişme ve eski dostluklar anlamına gelir.",
+      "match": [
+        "okul",
+        "okulu",
+        "okulda",
+        "okula",
+        "okuldan",
+        "lise",
+        "lisede",
+        "ilkokul",
+        "ortaokul"
+      ]
+    },
+    "en": {
+      "name": "School",
+      "title": "Dreaming of school",
+      "short": "School in a dream is about learning, wanting to prove yourself and some kind of test you are facing in life right now.",
+      "meaning": [
+        "Dream books read school as knowledge, good upbringing and a time of learning something new. Going to school is linked with picking up a new skill or meeting a good teacher. Seeing your old school means news from former classmates or remembering the fun of those years.",
+        "For grown-ups this dream usually comes when you feel judged at work or in your relationships. If it feels like someone is handing out grades, the dream reflects that pressure. Being a bit kinder to yourself and not belittling what you have done softens the feeling."
+      ],
+      "variants": [
+        [
+          "Your old school",
+          "Reconnecting with old friends, or remembering a lesson from those years."
+        ],
+        [
+          "Being late for school",
+          "A worry about keeping up with a responsibility. Simplifying your schedule helps."
+        ],
+        [
+          "Getting lost at school",
+          "You are adjusting to a new setting. You will find your place soon."
+        ],
+        [
+          "Going back to school",
+          "A wish to learn and a good chance to grow."
+        ]
+      ],
+      "good": "Mostly a good sign. It means learning, growth and old friendships.",
+      "match": [
+        "school",
+        "schools",
+        "high school",
+        "primary school",
+        "schoolyard"
+      ]
+    }
+  },
+  {
+    "id": "classroom",
+    "cat": "places",
+    "related": [
+      "school",
+      "university",
+      "library",
+      "office"
+    ],
+    "tr": {
+      "name": "Sınıf",
+      "title": "Rüyada sınıf görmek",
+      "short": "Rüyada sınıf görmek bir gruba ait olma isteğine, öğrenilecek bir derse ve başkalarının gözünde nasıl göründüğüne yorumlanır.",
+      "meaning": [
+        "Sınıf, okulun içinde arkadaşlarla paylaşılan küçük dünyadır. Tabirlerde dolu ve neşeli bir sınıf, çevrende sevildiğine, bir topluluğa iyi uyum sağlayacağına yorulur. Tahtaya kalkıp doğru cevap vermek, bir konuda bilgini ve emeğini göstereceğin bir fırsata işaret sayılır.",
+        "Sınıfta yerini bulamamak ya da herkesin sana baktığını hissetmek, yeni bir ortamda kendini kanıtlama telaşını gösterir. Bu çok doğal bir his. Kendi hızında ilerlemek, tanıdığın bir iki kişiyle bağ kurmak o ortamı kısa sürede rahat bir yere çevirir."
+      ],
+      "variants": [
+        [
+          "Rüyada eski sınıf arkadaşlarını görmek",
+          "Eski bir dostlukla yeniden karşılaşmaya ya da tatlı bir nostaljiye yorulur."
+        ],
+        [
+          "Rüyada tahtaya kalkmak",
+          "Bilgini göstereceğin ve takdir göreceğin bir durumun habercisi sayılır."
+        ],
+        [
+          "Rüyada boş sınıf görmek",
+          "Bir dönemin kapandığını anlatır. Hüzünlü ama sakin bir veda gibidir."
+        ],
+        [
+          "Rüyada sınıfta öğretmen olmak",
+          "Bildiklerini başkalarıyla paylaşacağın, sözünün dinleneceği bir döneme işaret eder."
+        ]
+      ],
+      "good": "Genelde iyiye yorulur. Uyum, takdir ve yeni şeyler öğrenme anlamına gelir.",
+      "match": [
+        "sınıf",
+        "sınıfta",
+        "sınıfa",
+        "sınıfı",
+        "sınıftan",
+        "derslik",
+        "sıra",
+        "tahta",
+        "tahtaya"
+      ]
+    },
+    "en": {
+      "name": "Classroom",
+      "title": "Dreaming of a classroom",
+      "short": "A classroom in a dream reflects wanting to belong to a group, a lesson still to learn and how you think others see you.",
+      "meaning": [
+        "The classroom is the small world you share with classmates. In dream books a full, cheerful classroom means you are well liked and will settle nicely into a group. Being called to the board and getting the answer right is read as a chance to show what you know and be recognised for it.",
+        "Not finding your seat, or feeling everyone staring at you, shows the nerves of proving yourself somewhere new. That is a very normal feeling. Moving at your own pace and making a connection with one or two people turns that room into a comfortable place before long."
+      ],
+      "variants": [
+        [
+          "Old classmates in a classroom",
+          "Bumping into an old friendship again, or a sweet wave of nostalgia."
+        ],
+        [
+          "Being called to the board",
+          "A moment to show your knowledge and be appreciated is coming."
+        ],
+        [
+          "An empty classroom",
+          "A chapter has closed. A calm goodbye with a touch of sadness."
+        ],
+        [
+          "Being the teacher in a classroom",
+          "People will listen to you, and you will get to share what you know."
+        ]
+      ],
+      "good": "Mostly a good sign. It means fitting in, recognition and learning.",
+      "match": [
+        "classroom",
+        "classrooms",
+        "class",
+        "blackboard",
+        "school desk"
+      ]
+    }
+  },
+  {
+    "id": "university",
+    "cat": "places",
+    "related": [
+      "school",
+      "classroom",
+      "library",
+      "dormitory"
+    ],
+    "tr": {
+      "name": "Üniversite",
+      "title": "Rüyada üniversite görmek",
+      "short": "Rüyada üniversite görmek yeni hedeflere, kendini geliştirmeye ve bağımsızlığa doğru atılan adımlara yorumlanır.",
+      "meaning": [
+        "Üniversite, tabirlerde ilim, ilerleme ve geniş bir çevre olarak okunur. Üniversite kampüsünde dolaşmak, yeni insanlarla tanışacağın ve ufkunun açılacağı bir döneme yorulur. Bir üniversiteye kabul edilmek ise uzun süredir hayalini kurduğun bir hedefe ulaşmanın işareti sayılır.",
+        "Bu rüya bazen hayatında bir sonraki adımı düşündüğün günlerde gelir: yeni bir bölüm, yeni bir şehir ya da yeni bir iş. Kampüste rahat hissettiysen hazırsın demektir. Bina sana yabancı geldiyse biraz araştırmak, o yolu yürümüş biriyle konuşmak kararını kolaylaştırır."
+      ],
+      "variants": [
+        [
+          "Rüyada üniversiteyi kazanmak",
+          "Emeğinin karşılığını alacağına ve istediğin bir kapının açılacağına yorulur."
+        ],
+        [
+          "Rüyada üniversiteden mezun olmak",
+          "Bir dönemi başarıyla tamamlayıp yeni bir sayfa açmaya işaret sayılır."
+        ],
+        [
+          "Rüyada üniversiteye geri dönmek",
+          "Yarım kalan bir öğrenme isteğinin yeniden canlandığını anlatır."
+        ],
+        [
+          "Rüyada kampüste kaybolmak",
+          "Seçeneklerin çokluğu karşısında biraz kararsız olduğunu gösterir."
+        ]
+      ],
+      "good": "İyiye yorulur. Gelişme, yeni çevre ve hedefe ulaşma anlamına gelir.",
+      "match": [
+        "üniversite",
+        "üniversitede",
+        "üniversiteye",
+        "kampüs",
+        "kampüste",
+        "fakülte",
+        "fakültede"
+      ]
+    },
+    "en": {
+      "name": "University",
+      "title": "Dreaming of university",
+      "short": "A university in a dream points to new goals, self-improvement and steps you are taking toward more independence.",
+      "meaning": [
+        "Dream books read a university as learning, progress and a wide circle of people. Walking around a campus is linked with meeting new people and seeing your horizons widen. Being accepted to a university is taken as reaching a goal you have dreamed about for a long time.",
+        "This dream often turns up when you are thinking about your next move: a new subject, a new city or a new job. Feeling at home on campus suggests you are ready. If the buildings felt unfamiliar, a little research or a chat with someone who has walked that path will make the decision easier."
+      ],
+      "variants": [
+        [
+          "Getting into university",
+          "Your effort will pay off and a door you want will open."
+        ],
+        [
+          "Graduating from university",
+          "Finishing a chapter well and turning a new page."
+        ],
+        [
+          "Going back to university",
+          "A wish to learn that you set aside is coming back to life."
+        ],
+        [
+          "Getting lost on campus",
+          "Having so many choices is leaving you a bit undecided."
+        ]
+      ],
+      "good": "A good sign. It means growth, new people and reaching your goals.",
+      "match": [
+        "university",
+        "universities",
+        "college",
+        "campus",
+        "faculty"
+      ]
+    }
+  },
+  {
+    "id": "hospital",
+    "cat": "places",
+    "related": [
+      "ambulance",
+      "pharmacy",
+      "corridor",
+      "bedroom"
+    ],
+    "tr": {
+      "name": "Hastane",
+      "title": "Rüyada hastane görmek",
+      "short": "Rüyada hastane görmek iyileşmeye, dinlenme ihtiyacına ve yardım alıp toparlanmaya yorumlanır.",
+      "meaning": [
+        "Hastane rüyası ürkütücü gelse de tabirlerde çoğunlukla şifa ve toparlanma olarak okunur. Hastaneden çıkmak, bir sıkıntının geride kalmasına yorulur. Temiz ve aydınlık bir hastane, yardım alacağın güvenilir insanların yakınında olduğuna işaret sayılır. Birini ziyarete gitmek ise o kişiyle aranın iyi olacağı anlamına gelir.",
+        "Son günlerde çok yorulduysan bu rüya bedeninin ve zihninin biraz dinlenmek istediğini gösterebilir. Uykunu düzenlemek, kendine sakin bir gün ayırmak iyi gelir. Aklını kurcalayan bir sağlık konusu varsa, rüyayı bir uyarı gibi değil, kontrolü ertelememe hatırlatması gibi düşünebilirsin."
+      ],
+      "variants": [
+        [
+          "Rüyada hastanede yatmak",
+          "Biraz dinlenmeye ve kendine bakmaya ihtiyacın olduğuna yorulur."
+        ],
+        [
+          "Rüyada hastaneden çıkmak",
+          "Bir dertten kurtulup ferahlayacağına işaret sayılır."
+        ],
+        [
+          "Rüyada hastanede birini ziyaret etmek",
+          "O kişiye destek olacağına ve aranızdaki bağın güçleneceğine yorulur."
+        ],
+        [
+          "Rüyada hastanede çalışmak",
+          "Başkalarına yardım etme isteğini ve şefkatini anlatır."
+        ]
+      ],
+      "good": "Göründüğü kadar kötü değildir. Çoğunlukla iyileşme ve toparlanma olarak yorumlanır.",
+      "match": [
+        "hastane",
+        "hastanede",
+        "hastaneye",
+        "hastaneden",
+        "acil servis",
+        "doktor",
+        "hemşire"
+      ]
+    },
+    "en": {
+      "name": "Hospital",
+      "title": "Dreaming of a hospital",
+      "short": "A hospital in a dream is usually read as healing, a need to rest and getting help so you can recover.",
+      "meaning": [
+        "Hospital dreams can feel scary, but dream books mostly link them with healing and recovery. Leaving a hospital means a difficulty is behind you. A clean, bright hospital suggests trustworthy people who can help are close by. Visiting someone there is read as good things between you and that person.",
+        "If you have been worn out lately, the dream may be your body and mind asking for a break. Sorting out your sleep or taking a quiet day can help a lot. If a health matter is on your mind, treat the dream as a gentle nudge to book that check-up, not as a warning."
+      ],
+      "variants": [
+        [
+          "Being a patient in hospital",
+          "You need some rest and looking after yourself."
+        ],
+        [
+          "Leaving hospital",
+          "A worry is ending and relief is on its way."
+        ],
+        [
+          "Visiting someone in hospital",
+          "You will support that person and your bond will grow stronger."
+        ],
+        [
+          "Working in a hospital",
+          "Shows your kindness and wish to help others."
+        ]
+      ],
+      "good": "Not as bad as it seems. Mostly read as healing and getting back on your feet.",
+      "match": [
+        "hospital",
+        "hospitals",
+        "emergency room",
+        "ward",
+        "doctor",
+        "nurse"
+      ]
+    }
+  },
+  {
+    "id": "cemetery",
+    "cat": "places",
+    "related": [
+      "mosque",
+      "church",
+      "ruins",
+      "village"
+    ],
+    "tr": {
+      "name": "Mezarlık",
+      "title": "Rüyada mezarlık görmek",
+      "short": "Rüyada mezarlık görmek eski tabirlerde uzun ömre, bir dönemin huzurla kapanmasına ve geçmişle barışmaya yorumlanır.",
+      "meaning": [
+        "Mezarlık rüyası insanı ürpertse de eski tabirlerde iyiye yorulan semboller arasındadır. Uzun ömür, kaygıların bitmesi ve bir dönemin sakin bir şekilde kapanması olarak okunur. Yeşil, bakımlı, çiçekli bir mezarlık huzur demektir. Bir yakının mezarını ziyaret etmek, onunla ilgili güzel bir anıyı hatırlamak ve ona duyulan sevgi olarak yorulur.",
+        "Bu rüya genellikle bir şeyi bırakmaya hazırlandığın dönemlerde gelir: bir alışkanlık, bir kırgınlık, bir dönem. Kaybettiğin birini özlüyorsan, rüyada onun yanına gitmen bu özlemin doğal bir yansımasıdır. Onu anmak, sevdiği bir şeyi yapmak içini yumuşatır."
+      ],
+      "variants": [
+        [
+          "Rüyada mezarlıkta dolaşmak",
+          "Geçmişle ilgili bir konuyu huzurla kapatacağına yorulur."
+        ],
+        [
+          "Rüyada bir yakının mezarını ziyaret etmek",
+          "Ona duyduğun sevgiyi ve onu güzel anılarla hatırladığını anlatır."
+        ],
+        [
+          "Rüyada mezarlıkta kaybolmak",
+          "Geçmişte kalan bir düşünceye fazla takıldığını gösterir. Bugüne odaklanmak iyi gelir."
+        ],
+        [
+          "Rüyada çiçekli mezarlık görmek",
+          "Gönül rahatlığı ve sakin bir dönem habercisi sayılır."
+        ]
+      ],
+      "good": "Korkutucu görünse de genelde iyiye yorulur. Uzun ömür ve geçmişle barışma anlamına gelir.",
+      "match": [
+        "mezarlık",
+        "mezarlıkta",
+        "mezarlığa",
+        "mezarlıktan",
+        "mezar",
+        "mezarı",
+        "kabristan",
+        "türbe"
+      ]
+    },
+    "en": {
+      "name": "Cemetery",
+      "title": "Dreaming of a cemetery",
+      "short": "In old dream books a cemetery points to long life, a chapter closing peacefully and making peace with the past.",
+      "meaning": [
+        "A cemetery can give you a chill, yet old dream books count it among the kinder signs. It is read as long life, worries ending and a period closing calmly. A green, well-kept cemetery full of flowers means peace. Visiting the grave of someone you loved is read as remembering them fondly and the love you still feel.",
+        "This dream often comes when you are getting ready to let something go: a habit, a hurt or a whole phase of life. If you miss someone you lost, going to them in a dream is a natural echo of that longing. Remembering them, or doing something they loved, can soften your heart."
+      ],
+      "variants": [
+        [
+          "Walking in a cemetery",
+          "You will close an old matter peacefully."
+        ],
+        [
+          "Visiting a loved one's grave",
+          "Shows your love for them and that you remember them well."
+        ],
+        [
+          "Getting lost in a cemetery",
+          "You may be stuck on a thought from the past. Focusing on today helps."
+        ],
+        [
+          "A cemetery full of flowers",
+          "Read as peace of mind and a calm period ahead."
+        ]
+      ],
+      "good": "It looks gloomy but is usually read kindly. It means long life and peace with the past.",
+      "match": [
+        "cemetery",
+        "cemeteries",
+        "graveyard",
+        "grave",
+        "graves",
+        "tomb"
+      ]
+    }
+  },
+  {
+    "id": "mosque",
+    "cat": "places",
+    "related": [
+      "church",
+      "cemetery",
+      "bazaar",
+      "palace"
+    ],
+    "tr": {
+      "name": "Cami",
+      "title": "Rüyada cami görmek",
+      "short": "Rüyada cami görmek huzura, iç sükunete ve topluluk içinde kendini güvende hissetmeye yorumlanır.",
+      "meaning": [
+        "Cami, tabirlerde sakinlik ve gönül huzuru veren bir yer olarak okunur. Avlusunda oturmak, kubbesini ya da minaresini uzaktan görmek, kafandaki karmaşanın dineceğine ve iç rahatlığına kavuşacağına yorulur. Kalabalık bir cami ise ailede ve çevrede birlik, ortak bir sevinç olarak okunur.",
+        "Bu rüya çoğu zaman sessiz bir yere, biraz durup düşünmeye ihtiyaç duyduğun günlerde gelir. Gürültüden uzak bir yürüyüş, telefonsuz geçen bir saat bile o sükuneti verebilir. Rüyada içerisi aydınlık ve ferahsa, şu sıralar iyi kararlar vereceğin bir dönemdesin demektir."
+      ],
+      "variants": [
+        [
+          "Rüyada cami avlusunda oturmak",
+          "Dinlenme, yavaşlama ve gönül rahatlığına yorulur."
+        ],
+        [
+          "Rüyada büyük bir cami görmek",
+          "Çevrende saygı göreceğine ve sağlam bir topluluğa ait olacağına işaret sayılır."
+        ],
+        [
+          "Rüyada cami kubbesi görmek",
+          "Seni koruyan, sana yol gösteren birinin varlığına yorulur."
+        ],
+        [
+          "Rüyada eski bir cami görmek",
+          "Aile geleneklerine ve büyüklerden kalan güzel alışkanlıklara bağlılığı anlatır."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Huzur, sükunet ve güven anlamına gelir.",
+      "match": [
+        "cami",
+        "camii",
+        "camide",
+        "camiye",
+        "camiden",
+        "mescit",
+        "minare",
+        "kubbe",
+        "cami avlusu"
+      ]
+    },
+    "en": {
+      "name": "Mosque",
+      "title": "Dreaming of a mosque",
+      "short": "A mosque in a dream is linked with peace, inner quiet and feeling safe among people around you.",
+      "meaning": [
+        "Dream books read a mosque as a calm place that settles the heart. Sitting in its courtyard or seeing its dome and minaret from afar means the noise in your head will die down and you will find some ease. A crowded mosque is read as togetherness and shared joy in your family or community.",
+        "This dream often comes on days when you need a quiet spot to stop and think. A walk away from the noise, or an hour without your phone, can give you that stillness. If the inside felt bright and spacious, you are in a good period for making sound decisions."
+      ],
+      "variants": [
+        [
+          "Sitting in a mosque courtyard",
+          "A sign of rest, slowing down and peace of mind."
+        ],
+        [
+          "A large mosque",
+          "Respect from the people around you and belonging to a solid community."
+        ],
+        [
+          "A mosque dome",
+          "Someone who protects and guides you is close."
+        ],
+        [
+          "An old mosque",
+          "Your attachment to family traditions and good habits passed down by elders."
+        ]
+      ],
+      "good": "A very good sign. It means peace, calm and safety.",
+      "match": [
+        "mosque",
+        "mosques",
+        "minaret",
+        "dome"
+      ]
+    }
+  },
+  {
+    "id": "church",
+    "cat": "places",
+    "related": [
+      "mosque",
+      "cemetery",
+      "castle",
+      "wedding-hall"
+    ],
+    "tr": {
+      "name": "Kilise",
+      "title": "Rüyada kilise görmek",
+      "short": "Rüyada kilise görmek sakin bir sığınağa, iç huzura ve farklı insanlarla tanışıp ufkunu genişletmeye yorumlanır.",
+      "meaning": [
+        "Kilise, tabirlerde sessizliğin ve dinginliğin olduğu bir yapı olarak okunur. Taş duvarlı, vitrayları ışıl ışıl bir kilise görmek, gönlünün rahatlayacağına ve sıkıntılı bir konunun sakinleşeceğine yorulur. Turist olarak bir kiliseyi gezmek ise yeni kültürleri tanımaya ve ufkunun açılmasına işaret sayılır.",
+        "Rüyada sessiz bir kiliseye girmek, kalabalıktan uzaklaşıp kendi kendine kalma ihtiyacını gösterebilir. Çan sesi duyduysan, yakında bir haber ya da önemli bir gün yaklaşıyor olabilir. Bu rüyayı kendine sakin bir zaman ayırma hatırlatması gibi düşünebilirsin."
+      ],
+      "variants": [
+        [
+          "Rüyada kilise çanı duymak",
+          "Yakında duyacağın bir habere ya da bir davete yorulur."
+        ],
+        [
+          "Rüyada eski bir kilise gezmek",
+          "Tarihe, sanata ve yeni yerler görmeye duyulan merakı anlatır."
+        ],
+        [
+          "Rüyada kilisede düğün görmek",
+          "Çevrende bir kutlamaya, sevinçli bir haberin yayılmasına işaret sayılır."
+        ],
+        [
+          "Rüyada yıkık bir kilise görmek",
+          "Eski bir düzenin bittiğine ve yerine yenisinin kurulacağına yorulur."
+        ]
+      ],
+      "good": "Genelde iyiye yorulur. Sakinlik, iç huzur ve yeni ufuklar anlamına gelir.",
+      "match": [
+        "kilise",
+        "kilisede",
+        "kiliseye",
+        "kiliseden",
+        "şapel",
+        "katedral",
+        "çan sesi"
+      ]
+    },
+    "en": {
+      "name": "Church",
+      "title": "Dreaming of a church",
+      "short": "A church in a dream is linked with a calm refuge, inner peace and widening your horizons through new people and places.",
+      "meaning": [
+        "Dream books read a church as a building of silence and stillness. A stone church with glowing stained glass is taken as your heart settling and a tense matter calming down. Wandering around a church as a visitor points to discovering new cultures and broadening your view.",
+        "Walking into a quiet church may show a need to step away from the crowd and spend time with yourself. If you heard bells, news or an important day may be close. You can take the dream as a gentle push to set aside some calm time just for you."
+      ],
+      "variants": [
+        [
+          "Hearing church bells",
+          "News or an invitation is on its way."
+        ],
+        [
+          "Visiting an old church",
+          "Curiosity about history, art and seeing new places."
+        ],
+        [
+          "A wedding in a church",
+          "A celebration nearby, or happy news spreading in your circle."
+        ],
+        [
+          "A ruined church",
+          "An old order is ending and something new will be built in its place."
+        ]
+      ],
+      "good": "Mostly positive. It speaks of calm, inner peace and new horizons.",
+      "match": [
+        "church",
+        "churches",
+        "chapel",
+        "cathedral",
+        "church bells"
+      ]
+    }
+  },
+  {
+    "id": "prison",
+    "cat": "places",
+    "related": [
+      "police-station",
+      "courthouse",
+      "maze",
+      "wall"
+    ],
+    "tr": {
+      "name": "Hapishane",
+      "title": "Rüyada hapishane görmek",
+      "short": "Rüyada hapishane görmek kendini kısıtlanmış hissetmeye yorumlanır; hapisten çıkmak ise ferahlama ve özgürleşme işareti sayılır.",
+      "meaning": [
+        "Hapishane rüyası korkutucu olsa da eski tabirlerde iki yönlü okunur. İçeride olmak, sorumlulukların ya da başkalarının beklentilerinin seni sıkıştırdığını anlatır. Hapisten çıkmak, kapının açılması ya da bir yakınının tahliye edilmesi ise sıkıntının biteceğine, ferahlığa ve borçtan kurtulmaya yorulur.",
+        "Kendini dar bir alana sıkışmış gibi hissettiğin bir dönemdeysen bu rüya o duyguyu dile getirir. Hangi kuralların gerçekten zorunlu, hangilerinin kendi koyduğun olduğunu düşünmek iyi gelir. Çoğu zaman anahtarın bir kısmı sende durur: bir hayır demek, bir değişiklik istemek, yardım çağırmak."
+      ],
+      "variants": [
+        [
+          "Rüyada hapisten çıkmak",
+          "Bir dertten kurtulup özgürce nefes alacağına işaret sayılır."
+        ],
+        [
+          "Rüyada hapse girmek",
+          "Bir sorumluluğun seni bunalttığını anlatır. Yükü paylaşmak rahatlatır."
+        ],
+        [
+          "Rüyada hapishanede birini ziyaret etmek",
+          "Zor durumda olan birine destek olacağına yorulur."
+        ],
+        [
+          "Rüyada hapishaneden kaçmak",
+          "Sıkıldığın bir düzeni değiştirme cesaretinin geldiğini gösterir."
+        ]
+      ],
+      "good": "Karışık bir rüyadır ama çıkış ve kurtuluş görüldüyse çok iyiye yorulur.",
+      "match": [
+        "hapishane",
+        "hapishanede",
+        "hapis",
+        "hapse",
+        "hapisten",
+        "cezaevi",
+        "cezaevinde",
+        "zindan",
+        "parmaklık"
+      ]
+    },
+    "en": {
+      "name": "Prison",
+      "title": "Dreaming of prison",
+      "short": "Prison in a dream reflects feeling restricted; getting out of prison is read as relief and a new sense of freedom.",
+      "meaning": [
+        "Prison dreams are frightening, but old dream books read them two ways. Being inside shows that duties or other people's expectations are hemming you in. Getting out, seeing the gate open or a loved one being released is read as trouble ending, relief arriving and debts being cleared.",
+        "If you feel squeezed into a small space right now, the dream puts that feeling into a picture. It helps to ask which rules are truly fixed and which ones you set for yourself. Often part of the key is already in your hand: saying no, asking for a change or calling for help."
+      ],
+      "variants": [
+        [
+          "Getting out of prison",
+          "You will be free of a worry and able to breathe again."
+        ],
+        [
+          "Going to prison",
+          "A responsibility is weighing on you. Sharing the load will help."
+        ],
+        [
+          "Visiting someone in prison",
+          "You will support someone going through a hard time."
+        ],
+        [
+          "Escaping from prison",
+          "You are finding the courage to change a routine that bores you."
+        ]
+      ],
+      "good": "Mixed, but very positive if you get out or see someone freed.",
+      "match": [
+        "prison",
+        "prisons",
+        "jail",
+        "jailed",
+        "cell",
+        "behind bars"
+      ]
+    }
+  },
+  {
+    "id": "police-station",
+    "cat": "places",
+    "related": [
+      "prison",
+      "courthouse",
+      "office",
+      "street"
+    ],
+    "tr": {
+      "name": "Karakol",
+      "title": "Rüyada karakol görmek",
+      "short": "Rüyada karakol görmek düzen ve adalet arayışına, bir haksızlığın düzelmesine ve kendini güvende hissetme isteğine yorumlanır.",
+      "meaning": [
+        "Karakol, tabirlerde düzenin ve korunmanın yeridir. Karakola gidip bir şikayette bulunmak, sana yapılmış bir haksızlığın düzeleceğine ya da kaybettiğin bir hakkı geri alacağına yorulur. Karakolda yardım görmek, zor bir anda yanında güvenilir birinin olacağı şeklinde okunur.",
+        "Karakolda sorgulanmak ya da suçlanmak ise genelde vicdanının bir konuda rahat olmadığını gösterir. Çoğu zaman büyük bir şey değildir: söylenmemiş bir özür, verilmiş ama tutulmamış bir söz. O konuyu açıkça konuşmak ya da bir adım atmak içindeki o huzursuzluğu çabucak dağıtır."
+      ],
+      "variants": [
+        [
+          "Rüyada karakola şikayete gitmek",
+          "Hakkını savunacağına ve bir haksızlığın düzeleceğine yorulur."
+        ],
+        [
+          "Rüyada karakolda sorgulanmak",
+          "İçini kemiren küçük bir pişmanlığa işaret eder. Telafi etmek kolaydır."
+        ],
+        [
+          "Rüyada karakoldan çıkmak",
+          "Bir suçlamadan ya da bir dedikodudan temize çıkacağına işaret sayılır."
+        ],
+        [
+          "Rüyada karakolda birini beklemek",
+          "Bir yakının için endişelendiğini ve ona destek olmak istediğini anlatır."
+        ]
+      ],
+      "good": "Çoğu zaman iyiye çıkar. Adaletin yerini bulması ve güvende olma anlamı taşır.",
+      "match": [
+        "karakol",
+        "karakolda",
+        "karakola",
+        "karakoldan",
+        "polis",
+        "polisler",
+        "emniyet",
+        "jandarma"
+      ]
+    },
+    "en": {
+      "name": "Police station",
+      "title": "Dreaming of a police station",
+      "short": "A police station in a dream points to a search for order and fairness, a wrong being put right and a wish to feel safe.",
+      "meaning": [
+        "Dream books treat a police station as a place of order and protection. Going there to report something is read as an injustice done to you being corrected, or getting back something you lost. Being helped there means someone reliable will stand by you in a tough moment.",
+        "Being questioned or accused at a police station usually shows your conscience is a little uneasy about something. Often it is small: an apology you never made or a promise you did not keep. Talking it through openly or taking one step to fix it clears that unease quickly."
+      ],
+      "variants": [
+        [
+          "Reporting something at a police station",
+          "You will stand up for yourself and a wrong will be righted."
+        ],
+        [
+          "Being questioned by police",
+          "A small regret is nagging you. Making amends will be easy."
+        ],
+        [
+          "Walking out of a police station",
+          "You will be cleared of a blame or a piece of gossip."
+        ],
+        [
+          "Waiting for someone at a police station",
+          "You are worried about someone close and want to support them."
+        ]
+      ],
+      "good": "Usually ends well. It means fairness winning out and feeling safe.",
+      "match": [
+        "police station",
+        "police",
+        "policeman",
+        "policewoman",
+        "cop",
+        "cops"
+      ]
+    }
+  },
+  {
+    "id": "courthouse",
+    "cat": "places",
+    "related": [
+      "police-station",
+      "prison",
+      "office",
+      "palace"
+    ],
+    "tr": {
+      "name": "Mahkeme",
+      "title": "Rüyada mahkeme görmek",
+      "short": "Rüyada mahkeme görmek bir konuda karar verme aşamasına, hakkını arama isteğine ve vicdanınla hesaplaşmaya yorumlanır.",
+      "meaning": [
+        "Mahkeme ve adliye, tabirlerde adaletin ve sonuçlanan işlerin simgesidir. Davayı kazanmak, uzun süredir beklediğin bir meselenin lehine sonuçlanacağına yorulur. Hakim karşısında sakin durmak, sözünün dinleneceği ve haklı çıkacağın bir döneme işaret sayılır.",
+        "Bu rüya çoğu zaman kendinle ilgili bir karar verirken gelir. Belki iki seçenek arasında kaldın ve kendini haklı çıkarmaya çalışıyorsun. Rüyadaki mahkeme o iç konuşmayı gösterir. Kendine karşı adil olmak, hatalarını büyütmeden iyi yanlarını da saymak kararını kolaylaştırır."
+      ],
+      "variants": [
+        [
+          "Rüyada davayı kazanmak",
+          "Hakkını alacağına ve bir meselenin lehine kapanacağına yorulur."
+        ],
+        [
+          "Rüyada mahkemede tanık olmak",
+          "Başkasının işinde sözünün önemli olacağını anlatır."
+        ],
+        [
+          "Rüyada mahkemede yargılanmak",
+          "Kendini fazla sorguladığını gösterir. Biraz daha anlayışlı olabilirsin."
+        ],
+        [
+          "Rüyada adliye koridorunda beklemek",
+          "Bir sonucu beklerken sabrın sınandığına ama yakında haber geleceğine işaret eder."
+        ]
+      ],
+      "good": "Genelde iyiye yorulur. Hakkın yerini bulması ve netleşen kararlar anlamına gelir.",
+      "match": [
+        "mahkeme",
+        "mahkemede",
+        "mahkemeye",
+        "adliye",
+        "adliyede",
+        "dava",
+        "davayı",
+        "hakim",
+        "hakime"
+      ]
+    },
+    "en": {
+      "name": "Courthouse",
+      "title": "Dreaming of a courtroom",
+      "short": "A courtroom in a dream points to a decision you are weighing, a wish for fairness and an honest look at yourself.",
+      "meaning": [
+        "Dream books treat courts as a symbol of justice and matters coming to a close. Winning a case is read as something you have waited on for ages turning out in your favour. Standing calmly before a judge means you will be heard and proven right.",
+        "This dream often comes while you are making a decision about yourself. You may be stuck between two options and trying to justify one. The courtroom shows that inner debate. Being fair to yourself, counting your good points as well as your mistakes, makes the choice easier."
+      ],
+      "variants": [
+        [
+          "Winning a court case",
+          "You will get what you are owed and a matter will close in your favour."
+        ],
+        [
+          "Being a witness in court",
+          "Your word will carry weight in someone else's affairs."
+        ],
+        [
+          "Being on trial",
+          "You are questioning yourself too much. You can go a little easier."
+        ],
+        [
+          "Waiting in a courthouse corridor",
+          "Your patience is being tested, but news will come soon."
+        ]
+      ],
+      "good": "Mostly a good sign. It means fairness and decisions becoming clear.",
+      "match": [
+        "courthouse",
+        "court",
+        "courtroom",
+        "judge",
+        "trial",
+        "lawsuit"
+      ]
+    }
+  },
+  {
+    "id": "office",
+    "cat": "places",
+    "related": [
+      "skyscraper",
+      "elevator",
+      "school",
+      "bank"
+    ],
+    "tr": {
+      "name": "Ofis",
+      "title": "Rüyada ofis görmek",
+      "short": "Rüyada ofis görmek iş hayatındaki hedeflerine, sorumluluklarına ve emeğinin görülme isteğine yorumlanır.",
+      "meaning": [
+        "Ofis ya da iş yeri, tabirlerde kazanç ve düzenli emek olarak okunur. Aydınlık, düzenli bir ofiste çalışmak, işlerinin yoluna gireceğine ve emeğinin karşılığını alacağına yorulur. Yeni bir ofise geçmek ise terfi, yeni bir iş ya da sorumluluğun artması anlamına gelir.",
+        "Tatil gününde bile rüyanda ofisteysen, işin kafanda biraz fazla yer kaplıyor olabilir. Masandaki işlerin bitmediği, bilgisayarın açılmadığı rüyalar bu yorgunluğun yansımasıdır. Akşamları işi kapatmak için küçük bir alışkanlık edinmek, rüyalarını da hafifletir."
+      ],
+      "variants": [
+        [
+          "Rüyada yeni ofise taşınmak",
+          "Kariyerinde bir adım öne çıkacağına yorulur."
+        ],
+        [
+          "Rüyada ofiste kaybolmak",
+          "İşte rolünü netleştirme ihtiyacını anlatır. Kısa bir konuşma işini kolaylaştırır."
+        ],
+        [
+          "Rüyada eski iş yerini görmek",
+          "Eski iş arkadaşlarından haber almaya ya da o dönemden kalan bir dersi hatırlamaya işaret sayılır."
+        ],
+        [
+          "Rüyada kendi ofisini açmak",
+          "Kendi işini kurma ve bağımsız olma isteğine yorulur."
+        ]
+      ],
+      "good": "Genelde iyiye yorulur. Kazanç, düzen ve takdir anlamına gelir.",
+      "match": [
+        "ofis",
+        "ofiste",
+        "ofise",
+        "ofisten",
+        "iş yeri",
+        "işyeri",
+        "büro",
+        "plaza"
+      ]
+    },
+    "en": {
+      "name": "Office",
+      "title": "Dreaming of an office",
+      "short": "An office in a dream reflects your work goals, your responsibilities and a wish for your effort to be noticed.",
+      "meaning": [
+        "Dream books read an office or workplace as income and steady effort. Working in a bright, orderly office means things at work are settling and you will be paid back for your effort. Moving to a new office is linked with a promotion, a new job or growing responsibility.",
+        "If you are at the office in your dreams even on your days off, work may be taking up a lot of room in your head. Dreams where the work never ends or the computer will not start are a sign of that tiredness. A small ritual to close the workday in the evening tends to lighten your dreams too."
+      ],
+      "variants": [
+        [
+          "Moving to a new office",
+          "A step forward in your career."
+        ],
+        [
+          "Getting lost in an office",
+          "You may need to clarify your role at work. A short talk will help."
+        ],
+        [
+          "Your old workplace",
+          "News from former colleagues, or a lesson from that time coming back."
+        ],
+        [
+          "Opening your own office",
+          "A wish to start your own business and be independent."
+        ]
+      ],
+      "good": "Mostly a good sign. It means income, order and recognition.",
+      "match": [
+        "office",
+        "offices",
+        "workplace",
+        "my desk",
+        "work desk"
+      ]
+    }
+  },
+  {
+    "id": "shopping-mall",
+    "cat": "places",
+    "related": [
+      "supermarket",
+      "bazaar",
+      "cafe",
+      "cinema"
+    ],
+    "tr": {
+      "name": "Alışveriş merkezi",
+      "title": "Rüyada AVM görmek",
+      "short": "Rüyada AVM görmek önündeki seçeneklerin çokluğuna, isteklerine ve kendine bir şeyler katma arzusuna yorumlanır.",
+      "meaning": [
+        "Alışveriş merkezi, tabirlerde bolluk ve seçenek demektir. Işıklı, kalabalık bir AVM'de gezmek, hayatına yeni şeylerin gireceğine, kazancın artacağına ve keyifli bir sosyal döneme yorulur. Aradığını bulup almak, bir isteğinin gerçekleşmesine işaret sayılır.",
+        "AVM'de kaybolmak ya da çıkışı bulamamak, çok fazla seçenek arasında ne istediğini tam bilemediğin bir dönemi anlatabilir. Önce neye gerçekten ihtiyacın olduğunu yazmak, sonra seçmek iyi gelir. Arkadaşlarla gezdiğin neşeli bir AVM rüyası ise yakın çevrenle güzel vakit geçireceğini gösterir."
+      ],
+      "variants": [
+        [
+          "Rüyada AVM'de kaybolmak",
+          "Seçenekler arasında kararsız kaldığını anlatır. Önceliklerini sıralamak yol gösterir."
+        ],
+        [
+          "Rüyada AVM'de alışveriş yapmak",
+          "Kendine iyi bakmaya, bir isteğini gerçekleştirmeye yorulur."
+        ],
+        [
+          "Rüyada boş AVM görmek",
+          "Bir şeylerden beklediğin heyecanı bulamadığını gösterir. Küçük yenilikler denemek iyi gelir."
+        ],
+        [
+          "Rüyada AVM'de arkadaşlarla gezmek",
+          "Keyifli buluşmalar ve neşeli günler habercisi sayılır."
+        ]
+      ],
+      "good": "Genelde iyiye yorulur. Bolluk, seçenek ve keyifli bir dönem anlamına gelir.",
+      "match": [
+        "avm",
+        "alışveriş merkezi",
+        "avmde",
+        "mağaza",
+        "mağazada",
+        "butik",
+        "vitrin"
+      ]
+    },
+    "en": {
+      "name": "Shopping mall",
+      "title": "Dreaming of a shopping mall",
+      "short": "A shopping mall in a dream points to plenty of choices, your wishes and a desire to treat yourself to something new.",
+      "meaning": [
+        "In dream books a mall stands for abundance and options. Strolling through a bright, busy mall is read as new things entering your life, more income and a fun social stretch. Finding what you wanted and buying it means a wish of yours is about to come true.",
+        "Getting lost in a mall or not finding the exit can describe a time when there are so many options you are not sure what you want. Writing down what you really need, then choosing, helps. A cheerful mall trip with friends shows good times ahead with the people close to you."
+      ],
+      "variants": [
+        [
+          "Getting lost in a mall",
+          "You are torn between options. Listing your priorities will guide you."
+        ],
+        [
+          "Shopping at a mall",
+          "Looking after yourself and making a wish come true."
+        ],
+        [
+          "An empty mall",
+          "Something has lost its excitement for you. Trying small new things will help."
+        ],
+        [
+          "Walking around a mall with friends",
+          "Fun meet-ups and cheerful days ahead."
+        ]
+      ],
+      "good": "Mostly a good sign. It speaks of plenty, choice and an enjoyable period.",
+      "match": [
+        "shopping mall",
+        "mall",
+        "malls",
+        "shopping centre",
+        "shopping center",
+        "shop",
+        "store"
+      ]
+    }
+  },
+  {
+    "id": "bazaar",
+    "cat": "places",
+    "related": [
+      "supermarket",
+      "shopping-mall",
+      "village",
+      "street"
+    ],
+    "tr": {
+      "name": "Pazar",
+      "title": "Rüyada pazar görmek",
+      "short": "Rüyada pazar görmek bereket, kazanç ve hayatın hareketli, renkli bir döneme girmesi olarak yorumlanır.",
+      "meaning": [
+        "Semt pazarı ya da çarşı, eski tabirlerde rızkın ve alışverişin bol olduğu yer olarak okunur. Tezgahları meyve sebzeyle dolu bir pazar görmek, kazancın artmasına, evine bereket girmesine yorulur. Pazarda alışveriş yapmak, ihtiyaç duyduğun bir şeyi kolayca bulacağına işaret sayılır.",
+        "Pazar aynı zamanda kalabalığın, pazarlığın ve sohbetin yeridir. Bu rüya hayatında insanlarla daha çok temas kuracağın, belki yeni bir iş ya da anlaşma yapacağın bir dönemi gösterebilir. Pazarda bir şey satıyorsan, emeğini ve yeteneğini başkalarına gösterme zamanın gelmiş demektir."
+      ],
+      "variants": [
+        [
+          "Rüyada pazardan meyve almak",
+          "Taze bir başlangıca ve sağlıklı, bereketli günlere yorulur."
+        ],
+        [
+          "Rüyada pazarda satış yapmak",
+          "Emeğinin karşılığını alacağın bir iş fırsatı habercisi sayılır."
+        ],
+        [
+          "Rüyada boş pazar görmek",
+          "Bir konuda beklediğin ilgiyi göremediğini anlatır. Zamanlamayı değiştirmek işe yarar."
+        ],
+        [
+          "Rüyada kapalı çarşıda gezmek",
+          "Yeni insanlar ve beklenmedik güzel buluntular anlamına gelir."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Bereket, kazanç ve hareketli günler anlamına gelir.",
+      "match": [
+        "pazar",
+        "pazarda",
+        "pazara",
+        "pazardan",
+        "pazar yeri",
+        "çarşı",
+        "çarşıda",
+        "kapalı çarşı",
+        "tezgah"
+      ]
+    },
+    "en": {
+      "name": "Market",
+      "title": "Dreaming of a market",
+      "short": "A market or bazaar in a dream is read as plenty, income and life entering a busy, colourful phase.",
+      "meaning": [
+        "In Turkey the weekly street market, the pazar, is where neighbourhoods buy fresh fruit and vegetables from long rows of stalls. Old dream books read a market like this as a place of provision. Stalls piled with produce mean more income and plenty at home, and shopping there means you will easily find something you need.",
+        "A market is also about crowds, bargaining and chatting. The dream may show a time when you will deal with more people, maybe making a new deal or starting a small venture. If you were selling something, it is time to show your work and talents to others."
+      ],
+      "variants": [
+        [
+          "Buying fruit at a market",
+          "A fresh start and healthy, generous days ahead."
+        ],
+        [
+          "Selling at a market",
+          "A work opportunity where your effort will pay off."
+        ],
+        [
+          "An empty market",
+          "Something is not getting the attention you hoped for. Changing the timing can help."
+        ],
+        [
+          "Walking through a covered bazaar",
+          "New people and lovely, unexpected finds."
+        ]
+      ],
+      "good": "A very good sign. It means plenty, income and lively days.",
+      "match": [
+        "market",
+        "markets",
+        "bazaar",
+        "bazaars",
+        "street market",
+        "market stall",
+        "farmers market"
+      ]
+    }
+  },
+  {
+    "id": "supermarket",
+    "cat": "places",
+    "related": [
+      "bazaar",
+      "shopping-mall",
+      "kitchen",
+      "restaurant"
+    ],
+    "tr": {
+      "name": "Market",
+      "title": "Rüyada market görmek",
+      "short": "Rüyada market görmek günlük ihtiyaçlarının karşılanmasına, evde bolluğa ve küçük ama önemli seçimlere yorumlanır.",
+      "meaning": [
+        "Market ya da süpermarket, tabirlerde evin rızkının geldiği yer olarak okunur. Rafları dolu bir markette alışveriş yapmak, maddi açıdan rahat bir döneme ve evde huzura yorulur. Sepeti doldurup kasaya gitmek, planladığın bir işi sorunsuz tamamlayacağına işaret sayılır.",
+        "Markette bir şey arayıp bulamamak ya da cüzdanını unutmak çok sık görülen rüyalardır. Bunlar genelde günlük işlerin seni biraz yorduğunu, bir şeyi unutmaktan korktuğunu gösterir. Kısa bir liste yapmak, hem markette hem hayatta işini kolaylaştırır."
+      ],
+      "variants": [
+        [
+          "Rüyada markette alışveriş yapmak",
+          "İhtiyaçlarının kolayca karşılanacağına ve bolluğa yorulur."
+        ],
+        [
+          "Rüyada boş market rafları görmek",
+          "Bir konuda eksiklik hissettiğini anlatır. Küçük bir tasarruf planı rahatlatır."
+        ],
+        [
+          "Rüyada markette parayı yetmemek",
+          "Bütçe ya da zaman konusunda biraz sıkıştığını gösterir. Öncelik sıralamak işe yarar."
+        ],
+        [
+          "Rüyada markette çalışmak",
+          "Düzenli ve güvenilir bir kazanca işaret sayılır."
+        ]
+      ],
+      "good": "Genelde iyiye yorulur. Bolluk ve günlük işlerin yolunda gitmesi anlamına gelir.",
+      "match": [
+        "market",
+        "markette",
+        "markete",
+        "marketten",
+        "süpermarket",
+        "bakkal",
+        "bakkalda",
+        "manav",
+        "kasa"
+      ]
+    },
+    "en": {
+      "name": "Supermarket",
+      "title": "Dreaming of a supermarket",
+      "short": "A supermarket in a dream points to everyday needs being met, plenty at home and small but meaningful choices.",
+      "meaning": [
+        "Dream books read a supermarket or corner shop as the place a household's provisions come from. Shopping in a store with full shelves means a comfortable patch money-wise and calm at home. Filling your basket and heading to the till suggests a plan of yours will be finished without trouble.",
+        "Not finding what you came for, or forgetting your wallet at the checkout, are very common dreams. They usually show daily chores wearing you down a little, or a fear of forgetting something. A short list helps, both in the supermarket and in life."
+      ],
+      "variants": [
+        [
+          "Shopping at a supermarket",
+          "Your needs will be easily met, and there will be plenty."
+        ],
+        [
+          "Empty supermarket shelves",
+          "You feel something is missing. A small savings plan will ease your mind."
+        ],
+        [
+          "Not having enough money at the checkout",
+          "You feel squeezed for time or money. Sorting priorities helps."
+        ],
+        [
+          "Working at a supermarket",
+          "Read as steady, reliable income."
+        ]
+      ],
+      "good": "Mostly a good sign. It means plenty and daily life running smoothly.",
+      "match": [
+        "supermarket",
+        "supermarkets",
+        "grocery store",
+        "grocery",
+        "corner shop",
+        "checkout"
+      ]
+    }
+  },
+  {
+    "id": "restaurant",
+    "cat": "places",
+    "related": [
+      "cafe",
+      "kitchen",
+      "hotel",
+      "wedding-hall"
+    ],
+    "tr": {
+      "name": "Restoran",
+      "title": "Rüyada restoran görmek",
+      "short": "Rüyada restoran görmek sosyal hayatına, paylaşılan keyiflere ve emeğinin karşılığını tatmaya yorumlanır.",
+      "meaning": [
+        "Restoran, tabirlerde bolluk ve keyifle paylaşılan sofralar olarak okunur. Güzel bir restoranda yemek yemek, yakında bir kutlamaya, iyi bir habere ya da emeğinin ödülünü almaya yorulur. Sevdiklerinle aynı masada oturmak, aranızdaki bağın güçleneceğine işaret sayılır.",
+        "Restoranda menüye bakıp karar verememek, hayatında birkaç seçenek arasında kaldığını gösterebilir. Siparişin gelmemesi ise bir şeyi beklerken sabrının azaldığını anlatır. Kendine güzel bir akşam yemeği hazırlamak ya da bir arkadaşla dışarı çıkmak bu rüyanın iyi bir cevabı olabilir."
+      ],
+      "variants": [
+        [
+          "Rüyada restoranda yemek yemek",
+          "Keyifli bir buluşmaya ve emeğinin karşılığını almaya yorulur."
+        ],
+        [
+          "Rüyada restoranda hesap ödemek",
+          "Bir sorumluluğu üstlenip onu başarıyla kapatacağına işaret sayılır."
+        ],
+        [
+          "Rüyada restoranda yalnız oturmak",
+          "Kendi kendine vakit geçirmeye ihtiyaç duyduğunu anlatır."
+        ],
+        [
+          "Rüyada restoranda çalışmak",
+          "Başkalarını memnun etmeye fazla odaklandığını gösterebilir. Kendine de pay ayır."
+        ]
+      ],
+      "good": "Genelde iyiye yorulur. Keyif, paylaşım ve güzel haberler anlamına gelir.",
+      "match": [
+        "restoran",
+        "restoranda",
+        "restorana",
+        "lokanta",
+        "lokantada",
+        "garson",
+        "menü"
+      ]
+    },
+    "en": {
+      "name": "Restaurant",
+      "title": "Dreaming of a restaurant",
+      "short": "A restaurant in a dream reflects your social life, pleasures you share with others and enjoying the rewards of your effort.",
+      "meaning": [
+        "Dream books read a restaurant as plenty and tables shared with joy. Eating at a lovely restaurant is linked with a celebration, good news or being rewarded for your hard work. Sitting at the same table as people you love means your bond with them will grow.",
+        "Staring at a menu and not being able to choose can show you are stuck between a few options in life. Food that never arrives suggests your patience is running thin while you wait for something. Cooking yourself a nice dinner or going out with a friend is a fitting answer to this dream."
+      ],
+      "variants": [
+        [
+          "Eating at a restaurant",
+          "A fun get-together and a reward for your effort."
+        ],
+        [
+          "Paying the bill at a restaurant",
+          "You will take on a responsibility and close it well."
+        ],
+        [
+          "Sitting alone in a restaurant",
+          "You need some time to yourself."
+        ],
+        [
+          "Working in a restaurant",
+          "You may be too focused on pleasing others. Keep some for yourself."
+        ]
+      ],
+      "good": "Mostly a good sign. It speaks of enjoyment, sharing and good news.",
+      "match": [
+        "restaurant",
+        "restaurants",
+        "diner",
+        "waiter",
+        "waitress",
+        "menu"
+      ]
+    }
+  },
+  {
+    "id": "cafe",
+    "cat": "places",
+    "related": [
+      "restaurant",
+      "street",
+      "library",
+      "city"
+    ],
+    "tr": {
+      "name": "Kafe",
+      "title": "Rüyada kafe görmek",
+      "short": "Rüyada kafe görmek sohbete, arkadaşlıklara ve günün telaşından kısa bir mola verme ihtiyacına yorumlanır.",
+      "meaning": [
+        "Kafe ya da çay bahçesi, tabirlerde dostlukların ve hoş sohbetin yeri olarak okunur. Bir kafede arkadaşlarla oturmak, yakında güzel bir buluşmaya, tatlı bir haberin paylaşılmasına yorulur. Sıcak, kahve kokulu bir kafe ise gönül rahatlığı ve keyifli günler demektir.",
+        "Bu rüya çoğu zaman biraz nefes almak istediğin günlerde gelir. Belki uzun zamandır bir arkadaşınla rahatça konuşamadın. Rüyada kiminle oturduğuna bak: o kişiyi aramak iyi gelebilir. Kafede yalnızsan ve keyifliysen, kendinle vakit geçirmekten hoşlandığın bir dönemdesin."
+      ],
+      "variants": [
+        [
+          "Rüyada kafede arkadaşlarla oturmak",
+          "Neşeli bir buluşma ve güçlenen dostluklar habercisi sayılır."
+        ],
+        [
+          "Rüyada kafede birini beklemek",
+          "Birinden haber beklediğini anlatır. Yakında bir mesaj gelebilir."
+        ],
+        [
+          "Rüyada kafe açmak",
+          "Kendi işini kurma ve insanları bir araya getirme isteğine yorulur."
+        ],
+        [
+          "Rüyada çay bahçesinde oturmak",
+          "Sade, huzurlu ve dostlarla dolu günlere işaret sayılır."
+        ]
+      ],
+      "good": "Çok iyiye yorulur. Dostluk, sohbet ve dinlenme anlamına gelir.",
+      "match": [
+        "kafe",
+        "kafede",
+        "kafeye",
+        "kahveci",
+        "kahvecide",
+        "çay bahçesi",
+        "pastane",
+        "kahvehane"
+      ]
+    },
+    "en": {
+      "name": "Café",
+      "title": "Dreaming of a café",
+      "short": "A café in a dream is about conversation, friendship and needing a short break from the rush of the day.",
+      "meaning": [
+        "Dream books read a café or tea garden as a place for friendship and easy talk. Sitting with friends in a café is linked with a lovely meet-up or good news being shared. A warm café that smells of coffee means peace of mind and pleasant days.",
+        "This dream often comes when you want to catch your breath. Maybe you have not had a relaxed chat with a friend in a while. Look at who was sitting with you, and consider giving them a call. If you were alone and happy there, you are enjoying your own company these days."
+      ],
+      "variants": [
+        [
+          "Sitting in a café with friends",
+          "A cheerful meet-up and friendships getting stronger."
+        ],
+        [
+          "Waiting for someone in a café",
+          "You are waiting to hear from someone. A message may arrive soon."
+        ],
+        [
+          "Opening a café",
+          "A wish to run your own place and bring people together."
+        ],
+        [
+          "Sitting in a tea garden",
+          "Simple, peaceful days full of friends. In Turkey, tea gardens are open-air spots for long chats over small glasses of tea."
+        ]
+      ],
+      "good": "A very good sign. It means friendship, conversation and rest.",
+      "match": [
+        "cafe",
+        "café",
+        "cafes",
+        "coffee shop",
+        "coffeehouse",
+        "tea garden",
+        "bakery cafe"
+      ]
+    }
+  },
+  {
+    "id": "hotel",
+    "cat": "places",
+    "related": [
+      "airport",
+      "going-abroad",
+      "bedroom",
+      "corridor"
+    ],
+    "tr": {
+      "name": "Otel",
+      "title": "Rüyada otel görmek",
+      "short": "Rüyada otel görmek geçici bir döneme, tatil ve dinlenme isteğine ve hayatındaki bir değişiklik öncesi molaya yorumlanır.",
+      "meaning": [
+        "Otel, tabirlerde kısa süreli kalınan bir yer olduğu için geçiş dönemlerini anlatır. Lüks ve ferah bir otelde kalmak, rahat bir döneme, beklenmedik bir tatile ya da güzel bir davete yorulur. Otele giriş yapmak, yeni bir ortama kısa sürede uyum sağlayacağına işaret sayılır.",
+        "Rüyada otelde olmak bazen kendini bir yere tam ait hissetmediğin, bir sonraki adımı beklediğin zamanlarda gelir. Bunun kötü bir yanı yok; ara dönemler de dinlenmek için güzel fırsatlardır. Otelde odanı bulamıyorsan, hayatında kendine ait bir köşe aradığını düşünebilirsin."
+      ],
+      "variants": [
+        [
+          "Rüyada lüks otelde kalmak",
+          "Kendini şımartacağın keyifli günlere ve maddi rahatlığa yorulur."
+        ],
+        [
+          "Rüyada otelde odasını bulamamak",
+          "Yeni bir ortamda yerini arıyor olduğunu anlatır. Kısa sürede alışırsın."
+        ],
+        [
+          "Rüyada otelde çalışmak",
+          "Başkalarına ev sahipliği yapacağın, sorumluluk alacağın bir döneme işaret eder."
+        ],
+        [
+          "Rüyada otelden ayrılmak",
+          "Geçici bir dönemin bitip daha kalıcı bir düzene geçeceğine yorulur."
+        ]
+      ],
+      "good": "Genelde iyiye yorulur. Dinlenme, tatil ve yeni ortamlar anlamına gelir.",
+      "match": [
+        "otel",
+        "otelde",
+        "otele",
+        "otelden",
+        "pansiyon",
+        "pansiyonda",
+        "resepsiyon",
+        "otel odası"
+      ]
+    },
+    "en": {
+      "name": "Hotel",
+      "title": "Dreaming of a hotel",
+      "short": "A hotel in a dream points to a temporary phase, a wish for a holiday and rest, and a pause before a change in your life.",
+      "meaning": [
+        "Because a hotel is somewhere you stay only for a while, dream books link it with periods of transition. Staying in a spacious, luxurious hotel is read as a comfortable time, an unexpected holiday or a lovely invitation. Checking in means you will settle into a new environment quickly.",
+        "Being in a hotel can also come at times when you do not quite feel you belong anywhere and are waiting for the next step. Nothing wrong with that, since in-between times are good for resting too. If you could not find your room, you may be looking for a corner of life that is truly yours."
+      ],
+      "variants": [
+        [
+          "Staying in a luxury hotel",
+          "Treating yourself, enjoying good days and some financial ease."
+        ],
+        [
+          "Not finding your hotel room",
+          "You are finding your place somewhere new. You will settle in soon."
+        ],
+        [
+          "Working in a hotel",
+          "A period of hosting others and taking on responsibility."
+        ],
+        [
+          "Checking out of a hotel",
+          "A temporary phase ends and something more lasting begins."
+        ]
+      ],
+      "good": "Mostly a good sign. It means rest, holidays and new surroundings.",
+      "match": [
+        "hotel",
+        "hotels",
+        "hotel room",
+        "motel",
+        "hostel",
+        "reception"
+      ]
+    }
+  }
+]
