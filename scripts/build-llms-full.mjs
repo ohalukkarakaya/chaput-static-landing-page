@@ -39,7 +39,7 @@ push(
   '',
   ...copy.en.how.steps.map(([t, d], i) => `${i + 1}. ${t}: ${d}`),
   '',
-  '## Admission: three women approve new men',
+  '## Admission: three female users approve new men',
   '',
   copy.en.admission.lead,
   '',

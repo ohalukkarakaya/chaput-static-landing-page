@@ -1,6 +1,6 @@
 # Chaput
 
-> Chaput is a women-led social network where every profile is a 3D tree. People tie one-line "chaputs" to their friends' trees, and new male members join only after three women in the community approve them.
+> Chaput is a women-led social network where every profile is a 3D tree. People tie one-line "chaputs" to their friends' trees, and new male members join only after three female users approve them.
 
 Official site: https://chaput.app/ (Turkish) and https://chaput.app/en/ (English)
 
@@ -39,7 +39,7 @@ Chaput is not a dating or matchmaking service and does not promise any relations
 3. Each chaput waits 24 hours for an answer, then moves to the archive. Eligible archived chaputs can be brought back with Revive.
 4. When the person answers, the chaput becomes a story on that branch. Only the two people in it can write; profile settings decide who can read it.
 
-## Admission: three women approve new men
+## Admission: three female users approve new men
 
 - New male accounts add a clear profile photo and a few gallery photos, then wait for approval from women in the community.
 - Three approvals from women let the account in. Each woman can approve a candidate once, and only women's accounts see the approval list.

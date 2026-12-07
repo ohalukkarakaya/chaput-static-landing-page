@@ -8,27 +8,27 @@ export const additions = {
   'what-is-chaput': {
     en: {
       sections: [
-        ['A women-led community', ['New male members join Chaput only after three women in the community approve their profile. Women add their photos and start right away. Each woman can approve a candidate once, and profiles waiting for approval do not appear in search or suggestions.', 'If three approvals do not arrive within two months, the account and its photos are deleted.']],
+        ['A women-led community', ['New male members join Chaput only after three female users approve their profile. Women add their photos and start right away. Each woman can approve a candidate once, and profiles waiting for approval do not appear in search or suggestions.', 'If three approvals do not arrive within two months, the account and its photos are deleted.']],
         ['Named after the wish tree', ['In Anatolia people tie strips of cloth, called çaput, to wish trees. Chaput takes its name from that custom. Every profile is a 3D tree, and the chaputs your friends tie to it are one-line notes that can grow into a story when you answer.']],
       ],
       faq: [
-        ['How do men join Chaput?', 'New male accounts add their photos and wait until three women in the community approve them. Without three approvals in two months, the account is deleted.'],
+        ['How do men join Chaput?', 'New male accounts add their photos and wait until three female users approve them. Without three approvals in two months, the account is deleted.'],
       ],
     },
     tr: {
       sections: [
-        ['Kadınların yön verdiği bir topluluk', ['Yeni erkek üyeler Chaput’a ancak topluluktaki üç kadın profillerine onay verdikten sonra katılır. Kadınlar fotoğraflarını ekleyip hemen başlar. Her kadın bir adaya bir kez onay verebilir ve onay bekleyen profiller aramada ya da önerilerde görünmez.', 'İki ay içinde üç onay gelmezse hesap ve fotoğrafları silinir.']],
+        ['Kadınların yön verdiği bir topluluk', ['Yeni erkek üyeler Chaput’a ancak üç kadın kullanıcı profillerine onay verdikten sonra katılır. Kadınlar fotoğraflarını ekleyip hemen başlar. Her kadın bir adaya bir kez onay verebilir ve onay bekleyen profiller aramada ya da önerilerde görünmez.', 'İki ay içinde üç onay gelmezse hesap ve fotoğrafları silinir.']],
         ['Adını dilek ağacından alıyor', ['Anadolu’da insanlar dilek ağaçlarına çaput denen bez parçaları bağlar. Chaput adını bu gelenekten alıyor. Uygulamada her profil üç boyutlu bir ağaç. Arkadaşlarının bu ağaca bağladığı chaputlar tek cümlelik notlardır ve sen yanıt verdiğinde bir hikâyeye dönüşebilir.']],
       ],
       faq: [
-        ['Erkekler Chaput’a nasıl katılıyor?', 'Yeni erkek hesaplar fotoğraflarını ekler ve topluluktaki üç kadının onayını bekler. İki ay içinde üç onay gelmezse hesap silinir.'],
+        ['Erkekler Chaput’a nasıl katılıyor?', 'Yeni erkek hesaplar fotoğraflarını ekler ve üç kadın kullanıcının onayını bekler. İki ay içinde üç onay gelmezse hesap silinir.'],
       ],
     },
   },
   'how-chaput-works': {
     en: {
       sections: [
-        ['Admission for new men', ['Before a new male account can use Chaput, three women in the community have to approve it. He adds a clear profile photo and a few gallery photos first. He can share an invite link with a woman he knows so she can review his profile first. After the third approval he receives a shareable admission certificate.']],
+        ['Admission for new men', ['Before a new male account can use Chaput, three female users have to approve it. He adds a clear profile photo and a few gallery photos first. He can share an invite link with a woman he knows so she can review his profile first. After the third approval he receives a shareable admission certificate.']],
         ['Your tree and two games', ['You can change your tree model and the colours of its leaves, trunk and background in Settings > Preferences once you follow people and have an open chaput on your tree. Chaput also has two games: Rock Paper Scissors challenges and Code Hunt, where you try to guess a profile’s 4-digit code that resets every Monday.']],
       ],
       faq: [
@@ -37,7 +37,7 @@ export const additions = {
     },
     tr: {
       sections: [
-        ['Yeni erkek üyeler için kabul', ['Yeni bir erkek hesabın Chaput’u kullanabilmesi için topluluktaki üç kadının onay vermesi gerekir. Önce yüzünün net göründüğü bir profil fotoğrafı ve birkaç galeri fotoğrafı ekler. Tanıdığı bir kadına davet bağlantısını gönderirse profilini ilk o değerlendirebilir. Üçüncü onaydan sonra paylaşabileceği bir kabul sertifikası alır.']],
+        ['Yeni erkek üyeler için kabul', ['Yeni bir erkek hesabın Chaput’u kullanabilmesi için üç kadın kullanıcının onay vermesi gerekir. Önce yüzünün net göründüğü bir profil fotoğrafı ve birkaç galeri fotoğrafı ekler. Tanıdığı bir kadına davet bağlantısını gönderirse profilini ilk o değerlendirebilir. Üçüncü onaydan sonra paylaşabileceği bir kabul sertifikası alır.']],
         ['Ağacın ve iki oyun', ['İnsanları takip etmeye başladığında ve ağacında açık bir chaput olduğunda, Ayarlar > Tercihler’den ağaç modelini, yaprak, gövde ve arka plan rengini değiştirebilirsin. Chaput’ta iki de oyun var: birine meydan okuduğun Taş Kağıt Makas ve her pazartesi yenilenen 4 haneli kodları tahmin ettiğin Kod Avı.']],
       ],
       faq: [
@@ -48,13 +48,13 @@ export const additions = {
   'privacy-and-safety': {
     en: {
       sections: [
-        ['Women decide who comes in', ['New male accounts need approval from three women before they can join. Only women’s accounts see the approval list, each woman can approve a candidate once, and pending profiles stay out of search and suggestions. Photos submitted for review cannot be changed until the decision is made.']],
+        ['Women decide who comes in', ['New male accounts need approval from three female users before they can join. Only women’s accounts see the approval list, each woman can approve a candidate once, and pending profiles stay out of search and suggestions. Photos submitted for review cannot be changed until the decision is made.']],
       ],
       faq: [],
     },
     tr: {
       sections: [
-        ['Kimin gireceğine kadınlar karar verir', ['Yeni erkek hesapların katılabilmesi için üç kadının onayı gerekir. Onay listesini yalnızca kadın hesaplar görür, her kadın bir adaya bir kez onay verebilir ve onay bekleyen profiller aramada ya da önerilerde görünmez. Değerlendirmeye gönderilen fotoğraflar karar verilene kadar değiştirilemez.']],
+        ['Kimin gireceğine kadınlar karar verir', ['Yeni erkek hesapların katılabilmesi için üç kadın kullanıcının onayı gerekir. Onay listesini yalnızca kadın hesaplar görür, her kadın bir adaya bir kez onay verebilir ve onay bekleyen profiller aramada ya da önerilerde görünmez. Değerlendirmeye gönderilen fotoğraflar karar verilene kadar değiştirilemez.']],
       ],
       faq: [],
     },
@@ -66,11 +66,11 @@ export const newPages = [
     slug: 'women-led-social-network', kind: 'product', image: 2,
     en: {
       title: 'Women-Led Social Network: Men Join With Three Approvals',
-      description: 'On Chaput, new male members join only after three women approve them. See how admission works, what women see and what happens after two months.',
+      description: 'On Chaput, new male members join only after three female users approve them. See how admission works, what women see and what happens after two months.',
       eyebrow: 'Admission', h1: 'A social network where women decide who joins',
-      answer: 'Chaput is a women-led social network. Women join right away, and new male members get in only after three women in the community approve their profile.',
+      answer: 'Chaput is a women-led social network. Women join right away, and new male members get in only after three female users approve their profile.',
       sections: [
-        ['How admission works', ['A new male account adds a profile photo where his face is clear and up to four gallery photos. His profile then appears on the approval list that only women’s accounts can see. When three women approve him, the account opens and he receives a welcome screen and a shareable admission certificate.', 'Each woman can approve a candidate once. Closing the review sheet does not count as a vote, so a woman can come back to a profile later.']],
+        ['How admission works', ['A new male account adds a profile photo where his face is clear and up to four gallery photos. His profile then appears on the approval list that only women’s accounts can see. When three female users approve him, the account opens and he receives a welcome screen and a shareable admission certificate.', 'Each woman can approve a candidate once. Closing the review sheet does not count as a vote, so a woman can come back to a profile later.']],
         ['Speeding it up with an invite', ['A candidate can share an invite link with a woman he knows. When she joins Chaput, his profile is the first one she can review. On Android the link survives the install; on iPhone she taps the same link again after installing.']],
         ['What happens if approvals don’t come', ['If three approvals do not arrive within two months, the account and its photos are deleted. He can sign up again later. Profiles waiting for approval do not appear in search or suggestions, and their photos cannot be changed until the decision.']],
         ['Why we built it this way', ['We wanted a social network where women feel at ease from the first day, and we think they are the best judges of who should come in. Older accounts that joined before this system are not affected.']],
@@ -83,9 +83,9 @@ export const newPages = [
     },
     tr: {
       title: 'Kadınların Yön Verdiği Sosyal Ağ: Üç Onayla Katılım',
-      description: 'Chaput’ta yeni erkek üyeler üç kadının onayıyla katılır. Kabulün nasıl işlediğini, kadınların ne gördüğünü ve iki ay sonunda ne olduğunu öğren.',
+      description: 'Chaput’ta yeni erkek üyeler üç kadın kullanıcının onayıyla katılır. Kabulün nasıl işlediğini, kadınların ne gördüğünü ve iki ay sonunda ne olduğunu öğren.',
       eyebrow: 'Kabul', h1: 'Kimin katılacağına kadınların karar verdiği sosyal ağ',
-      answer: 'Chaput kadınların yön verdiği bir sosyal ağ. Kadınlar hemen başlar, yeni erkek üyeler ise topluluktaki üç kadın profillerine onay verdiğinde içeri girer.',
+      answer: 'Chaput kadınların yön verdiği bir sosyal ağ. Kadınlar hemen başlar, yeni erkek üyeler ise üç kadın kullanıcı profillerine onay verdiğinde içeri girer.',
       sections: [
         ['Kabul nasıl işliyor?', ['Yeni bir erkek hesap önce yüzünün net göründüğü bir profil fotoğrafı ve en fazla dört galeri fotoğrafı ekler. Ardından profili, yalnızca kadın hesapların gördüğü onay listesine düşer. Üç kadın onay verdiğinde hesap açılır; kişiyi bir karşılama ekranı ve paylaşabileceği bir kabul sertifikası bekler.', 'Her kadın bir adaya bir kez onay verebilir. Değerlendirme ekranını kapatmak oy sayılmaz, yani bir profile daha sonra dönüp onay verilebilir.']],
         ['Davetle hızlandırmak', ['Aday, tanıdığı bir kadına davet bağlantısını gönderebilir. Bu kişi Chaput’a katıldığında ilk değerlendirebileceği profil onunki olur. Android’de bağlantı kurulumdan sonra da hatırlanır; iPhone’da kurulumdan sonra aynı bağlantıya bir kez daha dokunmak gerekir.']],
@@ -214,7 +214,7 @@ export const newPages = [
       ],
       faq: [
         ['Is Chaput a dating app?', 'No. It is a social network for making friends and does not promise matches or relationships.'],
-        ['Who can join?', 'People aged 15 and older, or older where local law requires. New male members join after three women approve them.'],
+        ['Who can join?', 'People aged 15 and older, or older where local law requires. New male members join after three female users approve them.'],
         ['Is it on iPhone and Android?', 'Yes, on the App Store and Google Play.'],
       ],
     },
@@ -230,7 +230,7 @@ export const newPages = [
       ],
       faq: [
         ['Chaput bir flört uygulaması mı?', 'Hayır. Chaput arkadaş edinmek için bir sosyal ağ; eşleşme ya da ilişki vaat etmez.'],
-        ['Kimler katılabilir?', '15 yaş ve üzeri herkes; yerel hukuk daha yüksek bir yaş istiyorsa o sınır geçerli. Yeni erkek üyeler üç kadının onayıyla katılır.'],
+        ['Kimler katılabilir?', '15 yaş ve üzeri herkes; yerel hukuk daha yüksek bir yaş istiyorsa o sınır geçerli. Yeni erkek üyeler üç kadın kullanıcının onayıyla katılır.'],
         ['iPhone ve Android’de var mı?', 'Evet, App Store’da ve Google Play’de.'],
       ],
     },
