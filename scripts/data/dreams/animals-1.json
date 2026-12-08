@@ -2,43 +2,92 @@
   {
     "id": "cat",
     "cat": "animals",
-    "related": ["black-cat", "kitten", "white-cat", "many-cats", "dog"],
+    "related": [
+      "black-cat",
+      "kitten",
+      "white-cat",
+      "many-cats",
+      "dog"
+    ],
     "tr": {
       "name": "Kedi",
       "title": "Rüyada kedi görmek",
-      "short": "Rüyada kedi görmek çoğu zaman sezgilerinin güçlendiği, kendi alanına sahip çıktığın bir dönemin işareti olarak yorumlanır.",
+      "short": "Rüyada kedi görmek yakınlık ve mesafe üzerine düşündürebilir. Kendi kedini kapıda karşılamakla tanımadığın bir kedinin ilk kez eline sokulması birbirinden farklı anlardır.",
       "meaning": [
-        "Kedi, rüya tabirlerinde en çok merak edilen hayvanlardan biri. Eski tabirlerde evde rahatça dolaşan sakin bir kedi, eve gelecek bereket ve huzur diye yorumlanır. Kendi bildiğini okuyan bir hayvan olduğu için bağımsızlığı ve insanın kendine ayırdığı alanı da anlatır. Yanına kıvrılıp mırlayan bir kedi, yakın çevrenden göreceğin sıcaklık sayılır.",
-        "Son zamanlarda kimseye hesap vermeden bir şey yapmak, biraz kendi köşene çekilmek istiyorsan kedi bu isteği taşıyor olabilir. Kedi sana mesafeli davrandıysa, biriyle ne kadar yakınlaşmak istediğini tartıyor olabilirsin. Kedinin yanında keyifle vakit geçirdiysen, kendini güvende hissettiğin bir haftanın yansımasıdır."
+        "Kedi yanına kendi mi geldi, sen mi peşinden gittin? Elini uzatıp beklediğinde gelip oturduysa rüyanın en güzel tarafı güven kazanmak olabilir. Onu sürekli gözden kaçırdıysan sabah aklında kalan duygu telaş olabilir.",
+        "Kendi kedini gördüysen küçük bir alışkanlığı hatırla. Sabahları yastığının ucunda yatması ya da mama kabını patisiyle oynatması rüyaya olduğu gibi girmiş olabilir. Tanımadığın bir kediyse, nerede karşılaştığınız sana daha iyi bir başlangıç verir."
       ],
       "variants": [
-        ["Rüyada kucağına kedi almak", "Kucağına aldığın kedi, sevdiğin birinden göreceğin ilgi ve şefkat diye yorumlanır. Ev içinde keyifli günlerin işareti sayılır."],
-        ["Rüyada kedi sevmek", "Bir kediyi okşamak, kendi ihtiyaçlarına iyi bakmaya başladığını gösterir. Bazı tabirlerde yakında gelecek küçük bir sevinç diye okunur."],
-        ["Rüyada evde kedi görmek", "Evde rahatça dolaşan bir kedi, evin huzurlu olduğuna ve bereketin arttığına yorulur. Kedi bir köşeye saklanıyorsa ev halkından biri içini dökmek istiyor olabilir."],
-        ["Rüyada kedi miyavlaması duymak", "Durmadan miyavlayan bir kedi, ertelediğin bir işin ya da birinin seni beklediğini anlatır. Kısa bir mesaj bile bu huzursuzluğu dindirebilir."],
-        ["Rüyada kedi kovalamak", "Kediyi yanından kovaladığın rüya, seni yoran bir kişiyle ya da alışkanlıkla arana mesafe koymaya hazır olduğun şeklinde yorumlanır."]
+        [
+          "Rüyada kucağına kedi almak",
+          "Kucağına aldığın kedi, sevdiğin birinden göreceğin ilgi ve şefkat diye yorumlanır. Ev içinde keyifli günlerin işareti sayılır."
+        ],
+        [
+          "Rüyada kedi sevmek",
+          "Bir kediyi okşamak, kendi ihtiyaçlarına iyi bakmaya başladığını gösterir. Bazı tabirlerde yakında gelecek küçük bir sevinç diye okunur."
+        ],
+        [
+          "Rüyada evde kedi görmek",
+          "Evde rahatça dolaşan bir kedi, evin huzurlu olduğuna ve bereketin arttığına yorulur. Kedi bir köşeye saklanıyorsa ev halkından biri içini dökmek istiyor olabilir."
+        ],
+        [
+          "Rüyada kedi miyavlaması duymak",
+          "Durmadan miyavlayan bir kedi, ertelediğin bir işin ya da birinin seni beklediğini anlatır. Kısa bir mesaj bile bu huzursuzluğu dindirebilir."
+        ],
+        [
+          "Rüyada kedi kovalamak",
+          "Kediyi yanından kovaladığın rüya, seni yoran bir kişiyle ya da alışkanlıkla arana mesafe koymaya hazır olduğun şeklinde yorumlanır."
+        ]
       ],
-      "good": "Genelde iyiye yorulur. Sakin ve sevimli bir kedi evde huzur demektir; tıslayan bir kedi ise biraz dikkatli olman gerektiğini hatırlatır, o kadar.",
-      "match": ["kedi", "pisi", "pisicik", "miyavlama", "miyavlıyordu"]
+      "good": "Kedinin rengi tek başına iyi ya da kötü bir haber vermez. Onu görünce içinin ısınması ya da ondan ürkmen, yorum için daha kişisel bir ipucudur.",
+      "match": [
+        "kedi",
+        "pisi",
+        "pisicik",
+        "miyavlama",
+        "miyavlıyordu"
+      ]
     },
     "en": {
       "name": "Cat",
       "title": "Dreaming of cats",
-      "short": "A cat in a dream usually stands for independence, sharp intuition and a home that feels calm and truly yours.",
+      "short": "A cat in a dream can bring up closeness and distance. Your own cat greeting you at the door feels different from a stray trusting you for the first time.",
       "meaning": [
-        "Cats are among the most searched dream symbols, and the old dream books are mostly kind to them. A relaxed cat strolling around the house was read as comfort and small blessings arriving at home. Because cats do exactly as they please, they also stand for independence and the private space everyone needs. A cat that curls up beside you is often read as warmth from someone close.",
-        "If you've wanted a little room lately to do things your own way, the cat may be carrying that wish. A cat that kept its distance can mean you're working out how close you want to get to someone. If you simply enjoyed its company, the dream probably mirrors a week in which you feel safe and settled."
+        "Did the cat come to you, or were you trying to keep up with it? If it settled beside you after a long wait, earning its trust might be what felt good. Losing sight of it around every corner can leave an entirely different feeling.",
+        "If it was your own cat, think of a familiar habit. Perhaps it sleeps at the foot of the bed or nudges its bowl before breakfast. Ordinary moments like these can find their way into dreams almost unchanged."
       ],
       "variants": [
-        ["Holding a cat in your lap", "Usually read as affection from someone you love and a pleasant stretch at home."],
-        ["Petting a cat", "Stroking a cat suggests you're starting to take your own needs seriously. Some dream books read it as a small happy surprise on the way."],
-        ["A cat inside your house", "A cat wandering calmly around the house points to peace at home. If it was hiding, someone in the household may be wanting to talk."],
-        ["A cat meowing at you", "A cat that won't stop meowing tends to mean something you've been putting off is waiting for you. A quick message might settle it."],
-        ["Chasing a cat away", "Shooing a cat off suggests you're ready to put some distance between yourself and a person or habit that wears you out."]
+        [
+          "Holding a cat in your lap",
+          "Usually read as affection from someone you love and a pleasant stretch at home."
+        ],
+        [
+          "Petting a cat",
+          "Stroking a cat suggests you're starting to take your own needs seriously. Some dream books read it as a small happy surprise on the way."
+        ],
+        [
+          "A cat inside your house",
+          "A cat wandering calmly around the house points to peace at home. If it was hiding, someone in the household may be wanting to talk."
+        ],
+        [
+          "A cat meowing at you",
+          "A cat that won't stop meowing tends to mean something you've been putting off is waiting for you. A quick message might settle it."
+        ],
+        [
+          "Chasing a cat away",
+          "Shooing a cat off suggests you're ready to put some distance between yourself and a person or habit that wears you out."
+        ]
       ],
-      "good": "Mostly a good sign. A calm, friendly cat means comfort at home; a hissing one is a gentle nudge to be a little careful, nothing more.",
-      "match": ["cat", "cats", "kitty", "meow", "meowing"]
-    }
+      "good": "The coat colour alone tells you very little. How you felt when the cat came close is a more personal place to begin.",
+      "match": [
+        "cat",
+        "cats",
+        "kitty",
+        "meow",
+        "meowing"
+      ]
+    },
+    "modified": "2026-12-08"
   },
   {
     "id": "black-cat",
@@ -396,43 +445,92 @@
   {
     "id": "dog",
     "cat": "animals",
-    "related": ["puppy", "black-dog", "white-dog", "dog-bite", "cat"],
+    "related": [
+      "puppy",
+      "black-dog",
+      "white-dog",
+      "dog-bite",
+      "cat"
+    ],
     "tr": {
       "name": "Köpek",
       "title": "Rüyada köpek görmek",
-      "short": "Rüyada köpek görmek çoğu zaman sadık bir dosta, güvenilir bir desteğe ve korunduğunu hissettiğin bir döneme yorulur.",
+      "short": "Rüyada köpek görmek güveni, arkadaşlığı ya da temkinli davrandığın bir anı çağrıştırabilir. Seni kapıda karşılayan köpekle karanlıkta sesini duyduğun köpek aynı hissi bırakmayabilir.",
       "meaning": [
-        "Köpek, tabirlerde vefanın ve dostluğun simgesidir. Eski yorumlarda yanında yürüyen, kuyruk sallayan bir köpek, sana bağlı ve arkanı kollayan bir arkadaşa işaret eder. Köpek ne kadar sağlıklı ve neşeliyse o dostluğun da o kadar sağlam olduğu söylenir. Havlayan ama saldırmayan bir köpek, seni uyaran iyi niyetli biri diye okunur.",
-        "Son günlerde kime güvenebileceğini düşünüyorsan köpek bu soruya bir cevap gibi gelebilir. Rüyadaki köpeği tanıyorsan, belki o hayvanın sahibiyle ya da onunla ilgili anılarla ilgili bir özlem vardır. Köpekten korktuysan bir ilişkide kendini tam güvende hissetmiyor olabilirsin; bu his konuşuldukça hafifler."
+        "Köpek havladığında ilk ne yaptın? Tanıdık bir bahçede bu ses eve geldiğini duyurmak gibi gelebilir. Yabancı bir sokakta aynı havlama adımlarını hızlandırabilir. Rüyayı anlatırken köpekten önce nerede yürüdüğünü hatırlamak bu yüzden işe yarar.",
+        "Yanına sessizce oturan bir köpek gördüysen, birinin hiçbir şey söylemeden yanında durmasının iyi geldiği bir günü düşünebilirsin. Kendi köpeğinin tanıdık bir hareketi de ona duyduğun özlemi rüyana taşımış olabilir."
       ],
       "variants": [
-        ["Rüyada köpek sevmek", "Bir köpeği okşamak, bir dostlukla bağının güçleneceğine ve sevdiğin birinden destek göreceğine yorulur."],
-        ["Rüyada köpek havlaması duymak", "Havlayan köpek, gözden kaçırdığın bir konuda seni uyaracak birine işaret sayılır. Söyleneni dinlemek iyi olur."],
-        ["Rüyada köpekle oynamak", "Köpekle top oynamak ya da koşmak, keyifli ve kaygısız günlere yorulur."],
-        ["Rüyada evde köpek görmek", "Evde dolaşan sakin bir köpek, evin korunduğuna ve ev halkının birbirine bağlı olduğuna işarettir."],
-        ["Rüyada büyük köpek görmek", "İri ama uysal bir köpek, güçlü ve koruyucu birinin hayatında yer alacağına yorulur."]
+        [
+          "Rüyada köpek sevmek",
+          "Bir köpeği okşamak, bir dostlukla bağının güçleneceğine ve sevdiğin birinden destek göreceğine yorulur."
+        ],
+        [
+          "Rüyada köpek havlaması duymak",
+          "Havlayan köpek, gözden kaçırdığın bir konuda seni uyaracak birine işaret sayılır. Söyleneni dinlemek iyi olur."
+        ],
+        [
+          "Rüyada köpekle oynamak",
+          "Köpekle top oynamak ya da koşmak, keyifli ve kaygısız günlere yorulur."
+        ],
+        [
+          "Rüyada evde köpek görmek",
+          "Evde dolaşan sakin bir köpek, evin korunduğuna ve ev halkının birbirine bağlı olduğuna işarettir."
+        ],
+        [
+          "Rüyada büyük köpek görmek",
+          "İri ama uysal bir köpek, güçlü ve koruyucu birinin hayatında yer alacağına yorulur."
+        ]
       ],
-      "good": "Genelde iyiye yorulur. Dost canlısı bir köpek sadakat ve destek demektir; saldırgan köpek ise biraz temkinli olmanı söyler.",
-      "match": ["köpek", "kuçu", "havlama", "havlıyordu", "havladı"]
+      "good": "Uyandığında yüzünü güldüren bir karşılaşmayı olduğu gibi hatırlayabilirsin. Korkulu bir karşılaşma ise gerçek hayatta birinin güvenilmez olduğunu göstermez.",
+      "match": [
+        "köpek",
+        "kuçu",
+        "havlama",
+        "havlıyordu",
+        "havladı"
+      ]
     },
     "en": {
       "name": "Dog",
       "title": "Dreaming of dogs",
-      "short": "A dog in a dream usually stands for a loyal friend, reliable support and a time when you feel looked after.",
+      "short": "A dog in a dream may recall friendship, safety or a moment when you felt wary. Being greeted at the door feels different from hearing barking in the dark.",
       "meaning": [
-        "In dream books the dog is the symbol of loyalty and friendship. A dog walking beside you or wagging its tail points to a friend who is devoted to you and has your back. The healthier and happier the dog, the stronger that bond is said to be. A dog that barks but doesn't attack is read as someone who warns you because they care.",
-        "If you've been wondering lately who you can really count on, the dog may feel like an answer. If you knew the dog in the dream, there may be some longing tied to it or to its owner. Being scared of the dog can mean you don't feel completely safe in a relationship, and that feeling tends to ease once it's talked about."
+        "What did you do when the dog barked? In a familiar garden the sound might announce that you are home. On an empty street it might make you walk faster. Remembering the setting can help explain your reaction.",
+        "If a dog sat quietly beside you, perhaps the scene felt like a day when somebody kept you company without needing to say much. A familiar gesture from your own dog might simply recall how you miss them."
       ],
       "variants": [
-        ["Petting a dog", "Read as a friendship growing closer and support from someone you love."],
-        ["Hearing a dog bark", "Someone may warn you about something you've overlooked. It's worth listening."],
-        ["Playing with a dog", "Playing fetch or running with a dog points to easy, carefree days."],
-        ["A dog in your house", "A calm dog at home means the household feels protected and close."],
-        ["A big dog", "A large but gentle dog suggests a strong, protective person taking a place in your life."]
+        [
+          "Petting a dog",
+          "Read as a friendship growing closer and support from someone you love."
+        ],
+        [
+          "Hearing a dog bark",
+          "Someone may warn you about something you've overlooked. It's worth listening."
+        ],
+        [
+          "Playing with a dog",
+          "Playing fetch or running with a dog points to easy, carefree days."
+        ],
+        [
+          "A dog in your house",
+          "A calm dog at home means the household feels protected and close."
+        ],
+        [
+          "A big dog",
+          "A large but gentle dog suggests a strong, protective person taking a place in your life."
+        ]
       ],
-      "good": "Mostly a good sign. A friendly dog means loyalty and support; an aggressive one just asks you to be a little cautious.",
-      "match": ["dog", "dogs", "doggy", "barking", "barked"]
-    }
+      "good": "A happy encounter can stay a happy memory. A frightening one says little about whether someone in your life deserves your trust.",
+      "match": [
+        "dog",
+        "dogs",
+        "doggy",
+        "barking",
+        "barked"
+      ]
+    },
+    "modified": "2026-12-08"
   },
   {
     "id": "black-dog",
@@ -722,7 +820,7 @@
         "Son günlerde çok yoğunsan ve sevdiklerine yeterince vakit ayıramadığını düşünüyorsan rüya bu suçluluğu taşıyor olabilir. Bir düzen değişikliği, taşınma ya da yeni bir iş de böyle rüyaları tetikler. Hayvanına uyandığında biraz fazladan sevgi göstermek, bu kaygıyı en hızlı yatıştıran şeydir."
       ],
       "variants": [
-        ["Rüyada kaybolan kediyi bulmak", "Kaybolan kediyi bulmak, kafana takılan bir sorunun iyi bir şekilde çözüleceğine yorulur."],
+        ["Rüyada kaybolan kediyi bulmak", "Kapı açık, kedin ortada yok. Adını çağırırken duyduğun korkuyla onu koltuğun altında bulduğundaki rahatlama aynı rüyanın iki ayrı anı. Uyandığında hangisi aklında kaldı? Kendi kedini gördüysen, rüya onunla geçirdiğin sıradan bir günden de iz taşıyor olabilir."],
         ["Rüyada köpeğin kaçması", "Köpeğin kaçması, biraz özgürlük isteyen tarafını ya da kontrol edemediğin bir durumu anlatır."],
         ["Rüyada evcil hayvanını arayıp bulamamak", "Aradığın hâlde bulamamak, bir şeyin yerine oturmasını beklediğin bir dönemi gösterir. Zamanla netleşir."],
         ["Rüyada başkasının hayvanının kaybolması", "Bir tanıdığın hayvanının kaybolması, o kişinin yakında yardımına ihtiyaç duyacağına işaret sayılır."]
@@ -739,7 +837,7 @@
         "If you've been very busy and feel you haven't had enough time for the ones you love, the dream may carry that guilt. A move, a new job or any change in routine can also bring these dreams on. Giving your pet some extra attention when you wake up is the quickest way to settle the worry."
       ],
       "variants": [
-        ["Finding your lost cat", "A problem on your mind is going to be resolved well."],
+        ["Finding your lost cat", "The door is open and your cat is gone. Calling their name in a panic feels very different from finding them curled up under the sofa. Which moment stayed with you after waking? If it was your own cat, even an ordinary day together can supply details for a dream."],
         ["Your dog running away", "Points to a part of you that wants more freedom, or a situation you can't fully control."],
         ["Searching but not finding your pet", "You're waiting for something to fall into place. It'll get clearer with time."],
         ["Someone else's pet going missing", "That person may soon need your help."]

@@ -269,7 +269,11 @@
     "related": [
       "unable-to-speak",
       "sleep-paralysis",
-      "being-afraid"
+      "being-afraid",
+      "unable-to-run",
+      "being-chased",
+      "being-trapped",
+      "arguing"
     ],
     "tr": {
       "name": "Sesi çıkmamak",
@@ -295,6 +299,10 @@
         [
           "Rüyada bağırıp kimsenin duymaması",
           "Bağırdığın hâlde kimsenin duymaması, yalnız hissettiğin bir döneme yorulur. Sevdiklerine bunu söylemek bağı güçlendirir."
+        ],
+        [
+          "Rüyada konuşamamak",
+          "Hiç konuşamamak, bir konuda ne söyleyeceğini henüz bilmediğini anlatır."
         ]
       ],
       "good": "Korkutucu hissettirse de kötüye yorulmaz. Sesini bulma isteğini anlatır.",
@@ -304,7 +312,15 @@
         "sesim çıkmıyordu",
         "bağırmak",
         "bağırıyordum",
-        "çığlık"
+        "çığlık",
+        "bağıramamak",
+        "bağıramıyordum",
+        "konuşamıyordum",
+        "çığlık atamadım",
+        "sesimi duyuramadım",
+        "bağırıp sesini duyuramamak",
+        "sesimi kimse duymadı",
+        "bağırmak istedim ama sesim çıkmadı"
       ]
     },
     "en": {
@@ -331,6 +347,10 @@
         [
           "Screaming and nobody hearing",
           "Shouting with no one hearing points to a lonely stretch. Telling loved ones strengthens the bond."
+        ],
+        [
+          "Being unable to speak",
+          "Not speaking at all suggests you don't yet know what to say about something."
         ]
       ],
       "good": "It feels scary but isn't a bad sign. It's about wanting to find your voice.",
@@ -340,9 +360,17 @@
         "no voice",
         "couldn't scream",
         "no sound came out",
-        "shouting"
+        "shouting",
+        "unable to scream",
+        "can't scream",
+        "couldn't speak",
+        "lost my voice",
+        "couldn't shout",
+        "no one could hear me",
+        "i tried to scream but no sound came out"
       ]
-    }
+    },
+    "modified": "2026-12-08"
   },
   {
     "id": "unable-to-speak",
@@ -433,7 +461,7 @@
       "legs",
       "sleep-paralysis",
       "running-away",
-      "unable-to-scream",
+      "screaming-without-voice",
       "being-trapped"
     ],
     "tr": {

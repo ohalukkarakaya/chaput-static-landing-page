@@ -13,6 +13,9 @@ for (const lang of ['tr', 'en']) {
     }
   }
   const narrative = lang === 'tr' ? 'akerdim ve arkadaşlarımla sohbet ediyordum' : 'I was a soldier and I was chatting with my friends';
+  const textFromEx = lang === 'tr' ? 'eski sevgilimden mesaj aldım' : 'my ex texted me';
+  assert.equal(index.interpret(textFromEx)[0]?.e.i, 'text-from-an-ex');
+  assert.equal(index.search(textFromEx)[0]?.e.i, 'text-from-an-ex');
   const hits = index.interpret(narrative);
   assert.deepEqual(hits.map(h => h.e.i), ['soldier', 'conversation']);
   assert.match(hits[0].v[0], /asker olmak|being a soldier/i);

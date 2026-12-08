@@ -2,43 +2,90 @@
   {
     "id": "gold",
     "cat": "objects",
-    "related": ["gold-bracelet", "gold-necklace", "gold-coins", "silver", "diamond"],
+    "related": [
+      "gold-bracelet",
+      "gold-necklace",
+      "gold-coins",
+      "silver",
+      "diamond"
+    ],
     "tr": {
       "name": "Altın",
       "title": "Rüyada altın görmek",
-      "short": "Rüyada altın görmek çoğu zaman bereket, kıymet görmek ve emeğinin karşılığını almak olarak yorumlanır.",
+      "short": "Rüyada altın görmek değer verdiğin bir şeyi akla getirebilir. Altını bulan mıydın, saklayan mı, yoksa düğünde birine takan mı? Yorumu en çok bu ayrıntı değiştirir.",
       "meaning": [
-        "Altın, rüya tabirlerinde en sevilen sembollerden biri. Eski tabirlerde altın bulmak ya da altın hediye almak bolluk, kısmet ve gönül ferahlığı diye yorumlanır. Kadınlar için altın ayrıca süslenmek, değer görmek ve ailede sevilen biri olmak anlamına gelir.",
-        "Son zamanlarda bir şey için çok uğraştıysan rüyandaki altın o emeğin boşa gitmediğini hatırlatıyor olabilir. Kendini biraz değersiz hissettiğin günlerde de altın görmek sık rastlanan bir şeydir. İçindeki ses, sahip olduklarının kıymetini bilmeni istiyor olabilir."
+        "Bir düğünde altın taktığını gördüysen, aklında kalan şey o kişinin yüzü müydü, yoksa taktığın altının büyüklüğü mü? İlkinde bir sevince ortak olmanın sıcaklığı, diğerinde senden ne beklendiğini tartmanın ağırlığı öne çıkabilir.",
+        "Yolda bulduğun altını hemen cebine koymakla sahibini aramak arasında küçük bir hikâye var. Sana ait olup olmadığından emin olamadığın bir fırsatı hatırlatmış olabilir. O anda ne yapmak istediğini düşünmek, altının kaç tane olduğunu saymaktan daha çok şey söyleyebilir."
       ],
       "variants": [
-        ["Rüyada altın bulmak", "Yerde ya da toprakta altın bulmak, beklemediğin bir yerden gelen güzel bir haber ya da fırsat olarak yorumlanır."],
-        ["Rüyada altın takmak", "Üstüne altın takmak, insanların seni fark edeceği, takdir göreceğin bir döneme işaret sayılır."],
-        ["Rüyada altın çalınması", "Altınının çalınması bir şeyi kaybetme korkusunu anlatır. Genelde gerçek bir kayıptan çok, emeğinin görülmemesinden duyduğun kırgınlıkla ilgilidir."],
-        ["Rüyada altın satmak", "Altın satmak, elindeki bir imkânı başka bir hedefe çevirmek diye yorumlanır. Yakında bir değişiklik için karar verebilirsin."],
-        ["Rüyada çok altın görmek", "Yığınla altın görmek bolluk ve rahatlama olarak okunur. Ev içinde ferahlık, hesapların toparlanması gibi yorumlanır."]
+        [
+          "Rüyada altın bulmak",
+          "Yerde ya da toprakta altın bulmak, beklemediğin bir yerden gelen güzel bir haber ya da fırsat olarak yorumlanır."
+        ],
+        [
+          "Rüyada altın takmak",
+          "Üstüne altın takmak, insanların seni fark edeceği, takdir göreceğin bir döneme işaret sayılır."
+        ],
+        [
+          "Rüyada altın çalınması",
+          "Altınının çalınması bir şeyi kaybetme korkusunu anlatır. Genelde gerçek bir kayıptan çok, emeğinin görülmemesinden duyduğun kırgınlıkla ilgilidir."
+        ],
+        [
+          "Rüyada altın satmak",
+          "Altın satmak, elindeki bir imkânı başka bir hedefe çevirmek diye yorumlanır. Yakında bir değişiklik için karar verebilirsin."
+        ],
+        [
+          "Rüyada çok altın görmek",
+          "Yığınla altın görmek bolluk ve rahatlama olarak okunur. Ev içinde ferahlık, hesapların toparlanması gibi yorumlanır."
+        ]
       ],
-      "good": "Çoğunlukla iyiye yorulur. Bereket, değer görmek ve emeğin karşılığı olarak okunur.",
-      "match": ["altın", "altınlar", "altını", "altından"]
+      "good": "Altın sevincin de sorumluluğun da simgesi olabilir. Birikim ya da harcama kararını bir rüya tabirine dayandırmana gerek yok.",
+      "match": [
+        "altın",
+        "altınlar",
+        "altını",
+        "altından"
+      ]
     },
     "en": {
       "name": "Gold",
       "title": "Dreaming of gold",
-      "short": "Dreaming of gold usually points to abundance, being valued and finally getting something back for your effort.",
+      "short": "Dreaming of gold can bring up what you value. Finding a coin, hiding a bracelet and giving gold at a wedding each tell a different story.",
       "meaning": [
-        "Gold is one of the happiest things to dream about. Older dream books read finding or receiving gold as luck, plenty and a lighter heart. When a woman dreams of wearing gold, the traditional reading adds being admired and cherished by the people around her.",
-        "If you have been working hard on something lately, gold in a dream often shows up as a quiet nod that the work counts. It also tends to appear in weeks when you feel overlooked. Your mind may be pushing you to see your own worth a little more clearly."
+        "At a wedding, did you remember the look on the recipient’s face, or the weight of the gift in your hand? One detail might recall sharing somebody’s happiness. The other might bring back the pressure of choosing a gift that felt right.",
+        "Finding gold on the pavement leaves you with a decision. Did you pocket it or look around for its owner? An opportunity you felt unsure about might come to mind more readily than anything to do with money."
       ],
       "variants": [
-        ["Finding gold", "Finding gold in the ground or on the street is read as good news or an opening from a place you didn't expect."],
-        ["Wearing gold", "Wearing gold suggests a stretch where people notice you and give you credit you have earned."],
-        ["Gold being stolen", "Having your gold stolen reflects a fear of losing something you value, often the feeling that your effort goes unseen, more than a real loss."],
-        ["Selling gold", "Selling gold means turning one resource into another. You may be about to trade something old for a new plan."],
-        ["Piles of gold", "Heaps of gold are a classic sign of plenty and of money worries easing at home."]
+        [
+          "Finding gold",
+          "Finding gold in the ground or on the street is read as good news or an opening from a place you didn't expect."
+        ],
+        [
+          "Wearing gold",
+          "Wearing gold suggests a stretch where people notice you and give you credit you have earned."
+        ],
+        [
+          "Gold being stolen",
+          "Having your gold stolen reflects a fear of losing something you value, often the feeling that your effort goes unseen, more than a real loss."
+        ],
+        [
+          "Selling gold",
+          "Selling gold means turning one resource into another. You may be about to trade something old for a new plan."
+        ],
+        [
+          "Piles of gold",
+          "Heaps of gold are a classic sign of plenty and of money worries easing at home."
+        ]
       ],
-      "good": "Mostly a good sign. It stands for abundance, appreciation and effort paying off.",
-      "match": ["gold", "golden", "gold bar", "gold bars"]
-    }
+      "good": "Gold can carry pleasure or responsibility in a dream. It gives you no particular reason to expect a financial gain or loss.",
+      "match": [
+        "gold",
+        "golden",
+        "gold bar",
+        "gold bars"
+      ]
+    },
+    "modified": "2026-12-08"
   },
   {
     "id": "gold-bracelet",
@@ -60,7 +107,7 @@
         ["Rüyada çok sayıda altın bilezik görmek", "Kolunda sıra sıra bilezik görmek bereketli bir dönem, kalabalık ve mutlu bir aile ortamı olarak yorumlanır."]
       ],
       "good": "İyiye yorulur. Güvence, aile desteği ve kalıcı kazanç anlamına gelir.",
-      "match": ["altın bilezik", "bilezik", "bilezikler", "burma bilezik"]
+      "match": ["altın bilezik takmak", "altın bilezik", "bilezik", "bilezikler", "burma bilezik"]
     },
     "en": {
       "name": "Gold bracelet",

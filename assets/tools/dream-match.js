@@ -50,6 +50,7 @@ function createDreamMatcher(entries, lang) {
   }
 
   const exactTitles = new Map();
+  const exactAliases = new Map();
   const titleKey = label => fold(label.trim()).replace(tr ? /^ruyada\s+/ : /^dreaming (?:of|about)\s+/, '').replace(/\s+/g,' ');
   const inverted = new Map(), lexicon = new Set(), roles = new Set();
 
@@ -58,6 +59,12 @@ function createDreamMatcher(entries, lang) {
       const key = titleKey(label);
       if (!exactTitles.has(key)) exactTitles.set(key,[]);
       if (!exactTitles.get(key).some(h=>h.e===e && h.v===v)) exactTitles.get(key).push({e,v,related:false});
+    }
+    if (kind === 'alias') {
+      const key = titleKey(label);
+      // Ambiguous aliases still use the ordinary ranking.
+      if (!exactAliases.has(key)) exactAliases.set(key, [{e,v,related:false}]);
+      else if (exactAliases.get(key)?.[0].e !== e) exactAliases.set(key, null);
     }
     const tokens = tokenize(label).filter(t => !roleWords.has(t) && !breaks.has(t));
     if (!tokens.length) return;
@@ -143,7 +150,8 @@ function createDreamMatcher(entries, lang) {
   // Score complete phrases. A longer partial scene must never displace a specific
   // match for the same words. Separate clauses still get their own readings.
   function lookup(text, browsing) {
-    const exact = exactTitles.get(titleKey(text));
+    const key = titleKey(text);
+    const exact = exactTitles.get(key) || exactAliases.get(key);
     if (exact) return [...exact].sort((a,b)=>Number(!!a.v)-Number(!!b.v)).slice(0,8);
     const words = tokenize(tr ? text : text.replace(/\band I (were|are|went|had)\b/gi, '$1'));
     if (!words.length) return [];

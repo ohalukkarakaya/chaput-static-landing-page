@@ -320,45 +320,104 @@
   {
     "id": "snake",
     "cat": "creatures",
-    "related": ["black-snake", "snake-bite", "killing-a-snake", "lizard", "sahmeran"],
+    "related": [
+      "black-snake",
+      "snake-bite",
+      "killing-a-snake",
+      "lizard",
+      "sahmeran"
+    ],
     "tr": {
       "name": "Yılan",
       "title": "Rüyada yılan görmek",
-      "short": "Rüyada yılan görmek çoğu zaman bir değişimin, kendini yenilemenin ve içindeki gücün işareti olarak yorumlanır.",
+      "short": "Rüyada yılan görmek bazen tedirginlikle, bazen de değişimle ilişkilendirilir. Yılanın sessizce yanından geçmesiyle seni köşeye sıkıştırması insanda farklı duygular bırakır.",
       "meaning": [
-        "Yılan, rüya tabirlerinde en çok aranan sembollerden biridir. Eski tabirlerde uzun süredir beklenen bir değişimin habercisi sayılır. Derisini değiştiren bir hayvan olduğu için yenilenmeyi, eski bir alışkanlığı bırakmayı ve toparlanmayı anlatır. Sakin duran ya da senden uzaklaşan bir yılan, üstündeki bir yükün hafiflemesi diye yorumlanır.",
-        "Son günlerde kafanı kurcalayan bir konu varsa yılan onu ciddiye aldığını gösterebilir. Yılan seni korkutmadıysa o konuyu çözebilecek gücün olduğuna işaret eder. Korktuysan da bu genelde yaklaşan bir karar öncesindeki doğal gerginliktir."
+        "Evin kapısını açıp yerde bir yılan gördüğünü düşün. Dışarıda karşılaşsan belki durup izlerdin, ama kendi evindeyken ilk aklına gelen onu çıkarmak olabilir. Rüyayı yorumlarken yılanın nerede olduğu ve aranızdaki mesafe, rengi kadar işe yarayan iki ayrıntı.",
+        "Yılan hiç yaklaşmadığı hâlde sen tetikte kaldıysan, gün içinde bir şey olacakmış gibi beklediğin bir anı hatırlamış olabilirsin. Derisini bırakıp gittiğini sakince izlediysen o sahne sana daha çok değişen, geride kalan bir şeyi düşündürebilir."
       ],
       "variants": [
-        ["Rüyada evde yılan görmek", "Evde yılan, ev içinde bir değişikliğe ya da yenilenmeye işaret sayılır. Taşınma ya da düzen değişikliği olabilir."],
-        ["Rüyada büyük yılan görmek", "Kocaman bir yılan, büyük bir fırsat ya da güçlü bir dönüşüm olarak yorumlanır."],
-        ["Rüyada küçük yılan görmek", "Küçük yılan, kolayca halledilecek ufak bir sorun diye okunur."],
-        ["Rüyada çok sayıda yılan görmek", "Bir sürü yılan, aynı anda birçok şeyin değiştiği hareketli bir dönem olarak yorumlanır."],
-        ["Rüyada yılanın kovalaması", "Seni kovalayan yılan, ertelediğin bir konunun artık ele alınmak istediğini anlatır."],
-        ["Rüyada yılan deri değiştirmesi", "Deri değiştiren yılan, eskiyi bırakıp tazelenmenin en açık işareti sayılır."]
+        [
+          "Rüyada evde yılan görmek",
+          "Evde yılan, ev içinde bir değişikliğe ya da yenilenmeye işaret sayılır. Taşınma ya da düzen değişikliği olabilir."
+        ],
+        [
+          "Rüyada büyük yılan görmek",
+          "Kocaman bir yılan, büyük bir fırsat ya da güçlü bir dönüşüm olarak yorumlanır."
+        ],
+        [
+          "Rüyada küçük yılan görmek",
+          "Küçük yılan, kolayca halledilecek ufak bir sorun diye okunur."
+        ],
+        [
+          "Rüyada çok sayıda yılan görmek",
+          "Bir sürü yılan, aynı anda birçok şeyin değiştiği hareketli bir dönem olarak yorumlanır."
+        ],
+        [
+          "Rüyada yılanın kovalaması",
+          "Seni kovalayan yılan, ertelediğin bir konunun artık ele alınmak istediğini anlatır."
+        ],
+        [
+          "Rüyada yılan deri değiştirmesi",
+          "Deri değiştiren yılan, eskiyi bırakıp tazelenmenin en açık işareti sayılır."
+        ]
       ],
-      "good": "Genelde iyiye yorulur. Yılan değişim, yenilenme ve güç demektir.",
-      "match": ["yılan", "yılanlar", "yılanı", "engerek", "kobra", "piton", "boa"]
+      "good": "Sakin uyandıysan rüyayı merakla hatırlaman da mümkün. Tek başına yılan görmek, çevrende bir düşman olduğu sonucunu vermez.",
+      "match": [
+        "yılan",
+        "yılanlar",
+        "yılanı",
+        "engerek",
+        "kobra",
+        "piton",
+        "boa"
+      ]
     },
     "en": {
       "name": "Snake",
       "title": "Dreaming of snakes",
-      "short": "Dreaming of a snake usually points to change, healing and a strength you haven't fully used yet.",
+      "short": "A snake in a dream can bring to mind caution, curiosity or change. Much depends on whether it passed quietly or left you looking for a way out.",
       "meaning": [
-        "Snakes are one of the most searched dream symbols of all. Old dream books treat them as heralds of a change you have been waiting for. Because snakes shed their skin, they stand for renewal, dropping an old habit and getting back on your feet. A calm snake, or one moving away from you, is read as a weight lifting.",
-        "If something has been on your mind lately, a snake may show you are taking it seriously. If it did not frighten you, you likely have what it takes to deal with it. If it did, that is usually just the natural nerves that come before a decision."
+        "Imagine opening your front door and finding a snake on the floor. Outside you might stop to watch it. Inside your own home you might look for a way to get it out. Where it appeared and how close it came are useful details to start with.",
+        "If the snake never moved but you stayed on guard, the feeling may remind you of waiting for something to go wrong. Watching one shed its skin in peace might bring to mind something you have outgrown."
       ],
       "variants": [
-        ["A snake in the house", "A snake at home points to change or renewal in the household, maybe a move or a new routine."],
-        ["A huge snake", "A big snake is read as a major opportunity or a powerful transformation."],
-        ["A small snake", "A little snake means a small problem that is easy to fix."],
-        ["Many snakes", "Lots of snakes point to a busy time when many things change at once."],
-        ["A snake chasing you", "Being chased suggests something you put off now wants your attention."],
-        ["A snake shedding its skin", "A shedding snake is the clearest sign of leaving the old behind and starting fresh."]
+        [
+          "A snake in the house",
+          "A snake at home points to change or renewal in the household, maybe a move or a new routine."
+        ],
+        [
+          "A huge snake",
+          "A big snake is read as a major opportunity or a powerful transformation."
+        ],
+        [
+          "A small snake",
+          "A little snake means a small problem that is easy to fix."
+        ],
+        [
+          "Many snakes",
+          "Lots of snakes point to a busy time when many things change at once."
+        ],
+        [
+          "A snake chasing you",
+          "Being chased suggests something you put off now wants your attention."
+        ],
+        [
+          "A snake shedding its skin",
+          "A shedding snake is the clearest sign of leaving the old behind and starting fresh."
+        ]
       ],
-      "good": "Mostly a good sign. Snakes stand for change, renewal and strength.",
-      "match": ["snake", "snakes", "serpent", "viper", "cobra", "python", "boa"]
-    }
+      "good": "You can wake up curious, too. Seeing a snake in a dream tells you little about the intentions of the people around you.",
+      "match": [
+        "snake",
+        "snakes",
+        "serpent",
+        "viper",
+        "cobra",
+        "python",
+        "boa"
+      ]
+    },
+    "modified": "2026-12-08"
   },
   {
     "id": "black-snake",

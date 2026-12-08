@@ -1,0 +1,76 @@
+[
+  {
+    "id": "text-from-an-ex",
+    "cat": "people",
+    "related": [
+      "ex-partner",
+      "message-seen-no-reply",
+      "cant-dial-phone"
+    ],
+    "tr": {
+      "name": "Eski sevgiliden mesaj almak",
+      "title": "Rüyada eski sevgiliden mesaj almak",
+      "short": "Eski sevgilinden gelen mesaj, aranızda yarım kalmış bir konuşmayı aklına getirmiş olabilir. Bazen insanı asıl şaşırtan, o ismi ekranda görünce hâlâ ne hissettiğidir.",
+      "meaning": [
+        "Mesajda ne yazdığını hatırlıyor musun? Bir özür okuduysan, zamanında duymayı beklediğin bir cümle hâlâ aklında olabilir. Sadece adını gördüysen başka bir ayrıntı öne çıkıyor. Telefonu hemen mi açtın, yoksa bildirimi kapatıp yaptığın işe mi döndün?",
+        "Bir zamanlar her akşam aynı kişiden mesaj beklemek alışkanlığa dönüşebiliyor. Aradan yıllar geçse de tanıdık bir bildirim sesi o günleri hatırlatabilir. Uyandığında ilk aklına gelen şey onun nasıl olduğu mu, yoksa o zamanki hayatın mıydı?"
+      ],
+      "variants": [
+        [
+          "Rüyada eski sevgiliden özür mesajı almak",
+          "Okuyunca rahatladıysan, belki o günlerde birinin kırıldığını fark etmesini istiyordun. En çok hangi cümleyi okumak iyi geldi?"
+        ],
+        [
+          "Rüyada eski sevgilinin mesajına cevap yazıp silmek",
+          "Bir şey söylemek istiyor ama nasıl karşılanacağını kestiremiyor olabilirsin. Silmeden önce yazdığın ilk kelimeyi hatırlıyorsan oradan başla."
+        ],
+        [
+          "Rüyada eski sevgiliden gelen mesajı açmamak",
+          "Ekranda adını görüp telefonu cebine koyduysan, o konuşmaya yeniden girip girmeyeceğini seçmek sende. Rüyada bu seçimi yapmak nasıl hissettirdi?"
+        ]
+      ],
+      "good": "Tatlı bir heyecanla da huzursuz uyanarak da bitebilir. Rüya eski sevgilinin sana yazacağını söylemez. Sana kalan duygu, o ilişkiyi bugün nasıl hatırladığına dair bir ipucu olabilir.",
+      "match": [
+        "eski sevgiliden mesaj almak",
+        "eski sevgilimden mesaj aldım",
+        "eski sevgilim mesaj attı",
+        "eski sevgilinin mesaj atması",
+        "eski sevgilim bana yazdı",
+        "eski sevgilimden mesaj geldi"
+      ]
+    },
+    "en": {
+      "name": "A text from an ex",
+      "title": "Dreaming about a text from your ex",
+      "short": "Seeing your ex’s name light up your phone can bring back a conversation you never finished. How did it feel to see that name again?",
+      "meaning": [
+        "What do you remember about the message? If it was an apology, perhaps there was something you wanted them to acknowledge at the time. If all you saw was their name, think about what you did next. Did you open it immediately or put the phone back in your pocket?",
+        "When you used to text someone every evening, even the sound of a notification could tell you who it was. A dream can bring that habit back years later. When you woke up, were you curious about your ex, or did you find yourself thinking about your life back then?"
+      ],
+      "variants": [
+        [
+          "Getting an apology text from your ex",
+          "If you felt relieved reading it, try to recall the words that stood out. Maybe you wanted someone to notice how much a particular moment hurt."
+        ],
+        [
+          "Typing a reply to your ex and deleting it",
+          "Writing the reply gives you a moment to say what’s on your mind. Deleting it leaves the conversation in your hands. What was the first thing you typed?"
+        ],
+        [
+          "Leaving a text from your ex unopened",
+          "You recognised the name and got on with your day. Did that feel easy, or did you spend the rest of the dream wondering what the message said?"
+        ]
+      ],
+      "good": "The dream might leave you smiling or unsettled. It can tell you something about your feelings without predicting whether your ex will actually get in touch.",
+      "match": [
+        "a text from my ex",
+        "my ex texted me",
+        "my ex messaged me",
+        "getting a text from an ex",
+        "my ex sent me a message",
+        "i got a text from my ex"
+      ]
+    },
+    "published": "2026-12-08"
+  }
+]

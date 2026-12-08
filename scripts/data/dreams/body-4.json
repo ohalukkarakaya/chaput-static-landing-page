@@ -11,10 +11,10 @@
     "tr": {
       "name": "Hamile olmak",
       "title": "Rüyada hamile olmak",
-      "short": "Rüyada hamile olmak, içinde büyüyen yeni bir fikre, bir projeye ya da hayatında filizlenen güzel bir başlangıca yorumlanır.",
+      "short": "Rüyada hamile olduğunu görmek bir beklentiyi, sorumluluğu ya da beklenmedik bir habere vereceğin tepkiyi düşündürebilir. Haberi öğrendiğinde yanında kimin olmasını istedin?",
       "meaning": [
-        "Hamilelik rüyası, tabirlerde en sevindirici rüyalardan biridir. Eski yorumlarda hamile olduğunu gören kadının bereketli bir döneme gireceği, eline beklemediği bir kazanç geçeceği söylenir. Karnın büyüklüğü, gelecek iyiliğin büyüklüğüne yorulur. Bu rüyayı görmek için hamile olmak ya da bebek istemek gerekmez.",
-        "Çoğu zaman bu rüya, içinde sessizce büyüyen bir şeyi anlatır. Yeni bir iş fikri, bir okul planı, bir taşınma ya da kendinle ilgili bir değişiklik olabilir. Henüz kimseye söylemediğin ama heyecanla taşıdığın o şey ne ise, ona zaman ve özen ayırmanın vakti gelmiş olabilir."
+        "Bazı rüyalarda akılda kalan şey karnın değil, haberi birine söylemeye çalışmaktır. Telefonu eline alıp ismini aradığın kişi, sevinçli ya da zor bir haberi gerçekte kiminle paylaşmak istediğin konusunda bir ipucu olabilir.",
+        "Rüyada aylardır biliyormuş gibi sakin gezdiysen, uzun süredir hazırlanmakta olduğun bir değişiklik sana yakın gelebilir. Yeni öğrenip şaşırdıysan aklını kurcalayan şeyin hazırlıksız yakalanmak olması da mümkün. Hikâyende sana tanıdık gelen yeri en iyi sen seçebilirsin."
       ],
       "variants": [
         [
@@ -38,7 +38,7 @@
           "Yakın birini hamile görmek, onun hayatında güzel bir gelişmeye ya da sizin aranızda büyüyen bir ortak işe yorulur."
         ]
       ],
-      "good": "Çok iyiye yorulur. Bereket, yeni başlangıç ve sevindirici haber anlamına gelir.",
+      "good": "Hamilelik rüyası gerçek hayatta hamile olup olmadığını göstermez. Rüyadaki sürprizi, sevinci veya kaygıyı kendi başına ele alabilirsin.",
       "match": [
         "hamile",
         "hamileydim",
@@ -52,10 +52,10 @@
     "en": {
       "name": "Being pregnant",
       "title": "Dreaming of being pregnant",
-      "short": "Being pregnant in a dream is read as a new idea, project or lovely beginning quietly growing in your life.",
+      "short": "Dreaming that you are pregnant can bring up anticipation, responsibility or surprise at news you did not expect. Who did you want with you when you found out?",
       "meaning": [
-        "Pregnancy is one of the happiest dreams in the old books. Traditionally, a woman who dreams she's pregnant is heading into a fruitful stretch and may receive an unexpected gain. The bigger the belly, the bigger the good fortune. You don't need to be pregnant or want a baby to have this dream.",
-        "Most of the time it's about something growing quietly inside you. A business idea, a study plan, a move, or a change in yourself. Whatever you've been carrying with excitement but haven't told anyone yet, it may be time to give it time and care."
+        "Sometimes what stays with you is trying to tell someone. You might remember picking up your phone and looking for one particular name. That detail can recall who you turn to when you have news you can hardly take in.",
+        "If you moved through the dream as if you had known for months, perhaps it felt like a change you have had time to prepare for. If the news came out of nowhere, being caught off guard might feel more familiar."
       ],
       "variants": [
         [
@@ -79,7 +79,7 @@
           "Seeing a friend or relative pregnant is read as good news in their life, or something you're building together."
         ]
       ],
-      "good": "A very good sign: plenty, fresh starts and happy news.",
+      "good": "A dream cannot establish whether you are pregnant. Its joy, worry or sheer surprise can be explored on their own terms.",
       "match": [
         "pregnant",
         "pregnancy",
@@ -87,7 +87,8 @@
         "baby bump",
         "twins"
       ]
-    }
+    },
+    "modified": "2026-12-08"
   },
   {
     "id": "giving-birth",

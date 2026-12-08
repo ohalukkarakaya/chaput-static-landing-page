@@ -1,0 +1,74 @@
+[
+  {
+    "id": "teeth",
+    "cat": "body",
+    "published": "2026-12-08",
+    "related": [
+      "teeth-falling-out",
+      "growing-new-teeth",
+      "broken-tooth",
+      "loose-tooth",
+      "front-teeth"
+    ],
+    "tr": {
+      "name": "Diş",
+      "title": "Rüyada diş görmek",
+      "short": "Rüyada diş görmek görünüşünle, sesinle ya da bir değişikliği ilk fark ettiğin anla ilgili duyguları akla getirebilir. Aynada gülüşüne bakmakla yeni çıkan bir dişe dokunmak farklı deneyimlerdir.",
+      "meaning": [
+        "Aynaya bakarken her zamankinden farklı görünen bir diş mi dikkatini çekti? Belki en belirgin his gülümserken fark edilme isteğiydi. Belki de ağzındaki o tuhaflığı bir tek sen görüyordun ve kimse fark etmeden ne olduğunu anlamaya çalışıyordun.",
+        "Dişlerine bakılan bir rüyada kimin yanında olduğun da önemli olabilir. Bir çocuğun yeni dişine sevinmek, kendi dişinin sallandığını hissedip onu dilinle yoklamaktan çok farklıdır. Aklında kalan hareketi seçip o sahnenin yorumunu okuyabilirsin."
+      ],
+      "variants": [
+        [
+          "Rüyada aynada dişlerine bakmak",
+          "Gülüşüne dönüp baktığında önce neyi fark ettin? Belki başkasının sana ne söylediğinden çok, kendini nasıl gördüğün aklında kaldı."
+        ],
+        [
+          "Rüyada birinin dişlerini göstermesi",
+          "Gülümseyen birinin dişlerini fark etmekle sana öfkeyle diş gösterilmesi bambaşka sahnelerdir. Aranızdaki mesafe ve yüz ifadesi iyi bir başlangıç olabilir."
+        ],
+        [
+          "Rüyada dişlerini saymak",
+          "Bir eksik var mı diye tekrar tekrar saydıysan, rüyadaki his her şeyin yerli yerinde olduğundan emin olmak istemeye benzeyebilir."
+        ]
+      ],
+      "good": "Dişle ilgili bir rüya bir hastalık veya kayıp haberi vermez. O görüntünün sende bıraktığı hissi kendi hayatınla ilişkilendirebilirsin.",
+      "match": [
+        "diş görmek",
+        "diş gördüm",
+        "dişlerimi gördüm",
+        "dişler"
+      ]
+    },
+    "en": {
+      "name": "Teeth",
+      "title": "Dreaming about teeth",
+      "short": "Dreams about teeth may bring up how you see yourself or how you notice change. Checking a smile in the mirror feels different from finding a new tooth.",
+      "meaning": [
+        "Did one tooth catch your eye when you looked in a mirror? You might have wanted someone to notice your smile. Or perhaps you were trying to understand a strange sensation before anybody else saw it.",
+        "Whose teeth were they? Sharing the excitement of a child’s first tooth is quite different from checking a loose one with your tongue. Start with the small action you remember and follow it to a closer reading."
+      ],
+      "variants": [
+        [
+          "Looking at your teeth in a mirror",
+          "What caught your eye first? It may have been one of those moments when your own view of yourself mattered more than anybody else’s opinion."
+        ],
+        [
+          "Someone showing you their teeth",
+          "Noticing teeth in a smile and seeing someone bare their teeth in anger are very different scenes. Their expression and how close they were might help you remember how it felt."
+        ],
+        [
+          "Counting your teeth",
+          "If you counted again to make sure none were missing, the scene may recall wanting to check for yourself that everything was in its place."
+        ]
+      ],
+      "good": "A dream about teeth cannot predict illness or loss. Your feelings about the image are a more useful starting point.",
+      "match": [
+        "teeth",
+        "seeing teeth",
+        "my teeth",
+        "saw my teeth"
+      ]
+    }
+  }
+]

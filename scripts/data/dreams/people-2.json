@@ -238,43 +238,95 @@
   {
     "id": "ex-partner",
     "cat": "people",
-    "related": ["ex-partner-meeting", "ex-spouse", "partner", "someone-who-hurt-you"],
+    "related": [
+      "text-from-an-ex",
+      "ex-partner-meeting",
+      "ex-spouse",
+      "partner",
+      "someone-who-hurt-you"
+    ],
     "tr": {
       "name": "Eski sevgili",
       "title": "Rüyada eski sevgiliyi görmek",
-      "short": "Rüyada eski sevgiliyi görmek çoğu zaman geçmişle barışmayı, kapanan bir sayfayı ve yeni bir başlangıca hazır olmayı anlatır.",
+      "short": "Rüyada eski sevgiliyi görmek o kişiyi, birlikte geçirdiğin dönemi ya da yarım kalmış bir konuşmayı akla getirebilir. Karşılaşınca ne hissettiğin, onu nerede gördüğün kadar önemli.",
       "meaning": [
-        "Eski sevgiliyi rüyada görmek en çok merak edilen rüyalardan biri ve genelde onunla değil, o dönemle ilgilidir. Eski tabirlerde eski sevgilinin güler yüzle görülmesi geçmişteki bir kırgınlığın kapanmasına, uzakta durması ise artık sayfayı çevirdiğine yorulur. Onunla sakin konuşmak, içindeki bir düğümün çözüleceğine işaret sayılır.",
-        "Bu rüya geri dönme isteği anlamına gelmez. Daha çok o ilişkide hissettiğin bir duyguyu, mesela heyecanı, rahatlığı ya da kırgınlığı şu an tekrar yaşadığını gösterir. Kendine sor: o günlerden neyi özlüyorsun, neyi asla geri istemiyorsun. Cevap sana kişiden çok kendinle ilgili bir şey söyler."
+        "Bir sokakta tesadüfen karşılaştığınızı düşün. İlk dikkatini çeken yüzü müydü, yoksa yıllardır gitmediğin o sokak mı? Bazen insan birini rüyasında gördüğünü sanırken aslında o yıllardaki evini, arkadaşlarını ve gündelik hayatını hatırlar.",
+        "Rüyada konuştuysanız kendine bir soru sorabilirsin. Bugün söylemek isteyeceğin bir şeyi mi söyledin, yoksa eski bir tartışmayı aynı cümlelerle mi yaşadın? Sabah aklında kalan kelime, bu karşılaşmanın sende nereye dokunduğunu gösterebilir."
       ],
       "variants": [
-        ["Rüyada eski sevgilinle konuşmak", "Konuşmak, geçmişle ilgili kafanda kalan bir sorunun cevabını bulacağına ve rahatlayacağına yorulur."],
-        ["Rüyada eski sevgilinin seni özlemesi", "Bu rüya genelde değer görme isteğini anlatır. Kendine gösterdiğin ilgiyi artırmanın zamanı olabilir."],
-        ["Rüyada eski sevgilinin evlendiğini görmek", "Onun evlenmesi, senin için o sayfanın tamamen kapanacağına ve yeni bir döneme geçeceğine işaret eder."],
-        ["Rüyada eski sevgiliyle barışmak", "Barışmak, eski bir kırgınlığı içinde affetmen ve hafiflemen olarak yorumlanır."],
-        ["Rüyada eski sevgilinin ağlaması", "Ağlayan eski sevgili, o dönemle ilgili pişmanlıkların ya da sitemlerin yatışacağına yorulur."]
+        [
+          "Rüyada eski sevgilinle konuşmak",
+          "Konuşmak, geçmişle ilgili kafanda kalan bir sorunun cevabını bulacağına ve rahatlayacağına yorulur."
+        ],
+        [
+          "Rüyada eski sevgilinin seni özlemesi",
+          "Bu rüya genelde değer görme isteğini anlatır. Kendine gösterdiğin ilgiyi artırmanın zamanı olabilir."
+        ],
+        [
+          "Rüyada eski sevgilinin evlendiğini görmek",
+          "Onun evlenmesi, senin için o sayfanın tamamen kapanacağına ve yeni bir döneme geçeceğine işaret eder."
+        ],
+        [
+          "Rüyada eski sevgiliyle barışmak",
+          "Barışmak, eski bir kırgınlığı içinde affetmen ve hafiflemen olarak yorumlanır."
+        ],
+        [
+          "Rüyada eski sevgilinin ağlaması",
+          "Ağlayan eski sevgili, o dönemle ilgili pişmanlıkların ya da sitemlerin yatışacağına yorulur."
+        ]
       ],
-      "good": "Kötüye yorulmaz. Eski sevgili rüyası genelde geçmişle barışmak ve rahatlamak demektir.",
-      "match": ["eski sevgili", "eski sevgilim", "ex", "eski erkek arkadaşım", "eski kız arkadaşım", "eskimi"]
+      "good": "Eski sevgilini görmek, onun geri döneceğine ya da senin ona yazman gerektiğine dair bir haber değildir. Özlem de rahatlama da bu rüyaya sığar.",
+      "match": [
+        "eski sevgili",
+        "eski sevgilim",
+        "ex",
+        "eski erkek arkadaşım",
+        "eski kız arkadaşım",
+        "eskimi"
+      ]
     },
     "en": {
       "name": "Ex",
       "title": "Dreaming about your ex",
-      "short": "Dreaming about your ex usually has more to do with making peace with the past and being ready for something new than with the person.",
+      "short": "Dreaming of an ex may bring back the person, the time you spent together or a conversation you never finished. What was it like to see them again?",
       "meaning": [
-        "Ex dreams are among the most searched, and they're rarely about the ex. In dream readings a smiling ex means an old hurt is closing up, while an ex who keeps their distance means you've turned the page. A calm conversation suggests a knot inside you is loosening.",
-        "The dream doesn't mean you want them back. It usually shows a feeling from that time, excitement, ease or hurt, is active in your life again. Ask yourself what you miss from those days and what you'd never want back. The answer tells you more about you than about them."
+        "Picture running into each other on a street you used to know. Was it their face that caught your attention, or the shop behind them that closed years ago? You might be remembering a whole chapter of your life along with that person.",
+        "If you spoke, did you finally say something you had wanted to say, or did an old disagreement play out word for word? One line you remember in the morning can help explain why the meeting stayed with you."
       ],
       "variants": [
-        ["Talking with your ex", "You'll find an answer to an old question and feel lighter."],
-        ["Your ex missing you", "Usually reflects your wish to feel valued. Time to give yourself more of that attention."],
-        ["Your ex getting married", "That chapter closing for good and a new one opening for you."],
-        ["Getting back together with your ex", "Forgiving an old hurt in your own heart."],
-        ["Your ex crying", "Regrets or old blame from that time settling down."]
+        [
+          "Talking with your ex",
+          "You'll find an answer to an old question and feel lighter."
+        ],
+        [
+          "Your ex missing you",
+          "Usually reflects your wish to feel valued. Time to give yourself more of that attention."
+        ],
+        [
+          "Your ex getting married",
+          "That chapter closing for good and a new one opening for you."
+        ],
+        [
+          "Getting back together with your ex",
+          "Forgiving an old hurt in your own heart."
+        ],
+        [
+          "Your ex crying",
+          "Regrets or old blame from that time settling down."
+        ]
       ],
-      "good": "Not a bad sign. Mostly about making peace with the past and feeling lighter.",
-      "match": ["ex", "my ex", "ex-boyfriend", "ex-girlfriend", "ex boyfriend", "ex girlfriend", "former partner"]
-    }
+      "good": "The dream cannot tell you whether your ex will come back. Missing someone and feeling glad that things have moved on are both possible reactions.",
+      "match": [
+        "ex",
+        "my ex",
+        "ex-boyfriend",
+        "ex-girlfriend",
+        "ex boyfriend",
+        "ex girlfriend",
+        "former partner"
+      ]
+    },
+    "modified": "2026-12-08"
   },
   {
     "id": "ex-partner-meeting",

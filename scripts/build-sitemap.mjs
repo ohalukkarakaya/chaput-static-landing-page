@@ -28,10 +28,10 @@ async function collectHtml(dir, found = []) {
 }
 
 function urlBlock(url, priority = '0.7') {
-  return `<url>\n<loc>${url}</loc>\n<lastmod>${/^https:\/\/chaput\.app\/(en\/)?$/.test(url) ? homeUpdated : toolUrls.has(url) ? homeUpdated : isFresh(url) ? updated : lastmod}</lastmod>\n<changefreq>monthly</changefreq>\n<priority>${priority}</priority>\n</url>`;
+  return `<url>\n<loc>${url}</loc>\n<lastmod>${/^https:\/\/chaput\.app\/(en\/)?$/.test(url) ? homeUpdated : toolUrls.has(url) ? toolUrls.get(url) : isFresh(url) ? updated : lastmod}</lastmod>\n<changefreq>monthly</changefreq>\n<priority>${priority}</priority>\n</url>`;
 }
 
-const toolUrls = new Set();
+const toolUrls = new Map();
 const previous = await readFile(sitemapPath, 'utf8');
 const legalBlocks = [...previous.matchAll(/<url>\s*<loc>https:\/\/chaput\.app\/legal\/[\s\S]*?<\/url>/g)].map((match) => match[0]);
 const files = await collectHtml(root);
@@ -42,7 +42,10 @@ for (const file of files) {
   const tool = html.includes('/assets/tools/tools.css');
   if (!tool && !html.includes('/assets/content.css')) continue;
   const canonical = html.match(/<link rel="canonical" href="([^"]+)">/)?.[1];
-  if (tool) toolUrls.add(canonical);
+  if (tool) {
+    const modified = html.match(/"dateModified"\s*:\s*"(\d{4}-\d{2}-\d{2})"/)?.[1];
+    toolUrls.set(canonical, modified || homeUpdated);
+  }
   if (canonical?.startsWith('https://chaput.app/')) urls.add(canonical);
 }
 

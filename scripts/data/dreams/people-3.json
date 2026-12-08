@@ -12,10 +12,10 @@
     "tr": {
       "name": "Bebek",
       "title": "Rüyada bebek görmek",
-      "short": "Rüyada bebek görmek yeni bir başlangıç, temiz bir sayfa ve hayatına girecek sevindirici bir gelişme olarak yorumlanır.",
+      "short": "Rüyada bebek görmek bazen koruyup kollamak istediğin bir şeyi akla getirir. Bebeği ilk kucağına aldığın an mı, yoksa ağlarken sonunda neye ihtiyacı olduğunu anladığın an mı aklında kaldı?",
       "meaning": [
-        "Bebek, rüya tabirlerinde en sevilen sembollerden biridir. Sağlıklı, güler yüzlü bir bebek yeni bir işin, yeni bir fikrin ya da hayatında açılacak temiz bir sayfanın habercisi sayılır. Eski tabirlerde bebek görmek rızkın artmasına, evde neşeye ve beklenen bir haberin gelmesine yorulur.",
-        "Bebek rüyası illa çocuk sahibi olmakla ilgili değildir. Çoğu zaman yeni başladığın, henüz küçük ama özenle büyüttüğün bir şeyi anlatır: bir proje, bir alışkanlık, bir arkadaşlık. Ona sabırla emek verirsen büyüdüğünü göreceksin. Rüyada bebeğe bakmakta zorlandıysan bu sadece yeni sorumlulukların getirdiği doğal telaştır."
+        "Bebek senin kucağında ağlarken başka biri onu alıp sakinleştirdiyse, rahatladın mı yoksa biraz bozuldun mu? Aynı sahne bir insan için yardım görmenin ferahlığı, bir başkası için bir şeyi kendi başına yapabilme isteği olabilir.",
+        "Bazen bütün rüya küçücük bir ayrıntıdan ibarettir. Parmağını tutan bir el, uyanmasın diye yavaşça kapattığın bir kapı. O anda kimi ya da neyi gözettiğini hatırlamak, sana hazır bir tabirden daha tanıdık gelebilir."
       ],
       "variants": [
         [
@@ -39,7 +39,7 @@
           "Konuşan bebek, beklenmedik bir yerden gelecek akıllıca bir söz ya da şaşırtıcı bir haber olarak tabir edilir."
         ]
       ],
-      "good": "Çok uğurlu sayılır. Bebek rüyası yeni başlangıç ve sevinç demektir.",
+      "good": "Bebekle ilgili bir rüyadan hamilelik sonucu çıkarılamaz. Uyandığında kalan sevinç, özlem veya yorgunluk yoruma başlamak için yeterli.",
       "match": [
         "bebek",
         "bebeğim",
@@ -50,10 +50,10 @@
     "en": {
       "name": "Baby",
       "title": "Dreaming of a baby",
-      "short": "Dreaming of a baby usually means a fresh start, a clean page and something happy coming into your life.",
+      "short": "A baby in a dream can bring up the urge to care for someone or something. Do you remember first holding the baby, or finally working out what a crying baby needed?",
       "meaning": [
-        "Babies are among the best-loved dream symbols. A healthy, smiling baby is read as a new job, a new idea or a fresh chapter opening up. Old dream books link babies with more coming in, laughter at home and news you've been waiting for.",
-        "A baby dream isn't necessarily about having children. Most often it's about something you've just started and are carefully growing: a project, a habit, a friendship. Give it patient attention and it will grow. If you struggled to care for the baby, that's just the normal flutter of new responsibility."
+        "If someone else settled the baby after you tried, did you feel relief or disappointment? The same scene might recall the pleasure of accepting help or the wish to manage a new responsibility by yourself.",
+        "Sometimes one small detail carries the whole dream: a hand wrapped around your finger, or a door you closed very slowly to let someone sleep. Remembering what you wanted to protect can make the scene feel familiar again."
       ],
       "variants": [
         [
@@ -77,13 +77,14 @@
           "Wise words from an unlikely source, or surprising news."
         ]
       ],
-      "good": "A very good sign: new beginnings and joy.",
+      "good": "Dreaming of a baby cannot tell you whether you are pregnant. Joy, longing or exhaustion on waking are all reasonable places to start your reading.",
       "match": [
         "baby",
         "babies",
         "infant"
       ]
-    }
+    },
+    "modified": "2026-12-08"
   },
   {
     "id": "baby-girl",

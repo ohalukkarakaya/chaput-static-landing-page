@@ -2,43 +2,95 @@
   {
     "id": "teeth-falling-out",
     "cat": "body",
-    "related": ["broken-tooth", "loose-tooth", "rotten-tooth", "tooth-extraction"],
+    "related": [
+      "broken-tooth",
+      "loose-tooth",
+      "rotten-tooth",
+      "tooth-extraction"
+    ],
     "tr": {
       "name": "Diş dökülmesi",
       "title": "Rüyada dişlerin dökülmesi",
-      "short": "Rüyada dişlerin dökülmesi çoğu zaman bir dönemin kapanıp yenisinin başladığına, bazen de kontrolü elinde tutma isteğine yorumlanır.",
+      "short": "Rüyada dişlerin dökülmesi, hazırlıksız yakalanmak ya da değişen görünüşüne alışmaya çalışmak gibi duyguları çağrıştırabilir. İlk düşen dişi aynada mı gördün, avucunda mı buldun?",
       "meaning": [
-        "Diş dökülmesi en çok görülen ve en çok aranan rüyalardan biri. Eski tabirlerde ağrısız, kansız dökülen dişler uzun ömre ve borçtan kurtulmaya yorulur. Dökülen dişin yerine yenisinin çıkacağı düşünülerek bir şeyin bitip yerine daha sağlamının gelmesi diye de okunur.",
-        "Uyandığında içinde bir tedirginlik kaldıysa, son zamanlarda görünüşünle, bir sözünle ya da elinden kayıp gidiyormuş gibi hissettiğin bir konuyla meşgul olabilirsin. Bu rüya çoğu zaman hayatında bir şeyi yeniden düzenleme isteğini anlatır. Küçük bir adımla toparlanmaya başlamak bile o hissi hafifletir."
+        "Bir dişin sallandığını hissedip dilinle sürekli yoklamakla bütün dişlerini bir anda avucunda bulmak farklı sahneler. İlkinde bir değişikliğin olmasını bekliyorsun. İkincisinde çoktan olmuş bir şeyi nasıl toparlayacağını düşünüyorsun. Hangisi sabahki duyguna daha yakın?",
+        "Rüyada gülümsemekten çekindiysen, belki aklında başkalarının seni nasıl gördüğü vardı. Kimse görmeden bir peçete aradıysan, telaşı kendi kendine halletmeye çalışmak daha tanıdık gelebilir. Hatırladığın bu küçük hareket yorumu sana yaklaştırır."
       ],
       "variants": [
-        ["Rüyada dişlerin elinle dökülmesi", "Dişin avucuna düşüyorsa eskiler bunu kayıp değil kazanç sayar. Elindeki bir fırsatı ya da biriktirdiğin bir şeyi değerlendirme zamanı diye yorumlanır."],
-        ["Rüyada tüm dişlerin dökülmesi", "Bütün dişlerin birden dökülmesi büyük bir yenilenmeye işaret eder. Hayatının birkaç alanında aynı anda değişiklik yapmak istediğini gösterebilir."],
-        ["Rüyada kansız diş dökülmesi", "Kan ve acı yoksa tabir neredeyse hep iyidir. Bir yükün sessizce üzerinden kalkması, bir borcun kapanması olarak okunur."],
-        ["Rüyada dişlerin dökülüp yerine yenisinin çıkması", "Yeni diş, yeni bir başlangıç demek. Bir kapının kapanıp hemen ardından daha iyisinin açılmasına yorulur."],
-        ["Rüyada dişlerin un ufak olup dökülmesi", "Dişlerin toz gibi dağılması yorgunluğu ve biraz dinlenme ihtiyacını anlatır. Kendine biraz yavaşlama izni vermen gerektiğini söyleyebilir."]
+        [
+          "Rüyada dişlerin elinle dökülmesi",
+          "Dişin avucuna düşüyorsa eskiler bunu kayıp değil kazanç sayar. Elindeki bir fırsatı ya da biriktirdiğin bir şeyi değerlendirme zamanı diye yorumlanır."
+        ],
+        [
+          "Rüyada tüm dişlerin dökülmesi",
+          "Bütün dişlerin birden dökülmesi büyük bir yenilenmeye işaret eder. Hayatının birkaç alanında aynı anda değişiklik yapmak istediğini gösterebilir."
+        ],
+        [
+          "Rüyada kansız diş dökülmesi",
+          "Kan ve acı yoksa tabir neredeyse hep iyidir. Bir yükün sessizce üzerinden kalkması, bir borcun kapanması olarak okunur."
+        ],
+        [
+          "Rüyada dişlerin dökülüp yerine yenisinin çıkması",
+          "Yeni diş, yeni bir başlangıç demek. Bir kapının kapanıp hemen ardından daha iyisinin açılmasına yorulur."
+        ],
+        [
+          "Rüyada dişlerin un ufak olup dökülmesi",
+          "Dişlerin toz gibi dağılması yorgunluğu ve biraz dinlenme ihtiyacını anlatır. Kendine biraz yavaşlama izni vermen gerektiğini söyleyebilir."
+        ]
       ],
-      "good": "Çoğunlukla iyiye yorulur. Acısız diş dökülmesi uzun ömür ve yenilenme sayılır, tedirginlik bıraktıysa da üzerinde düşündüğün bir konuyu gösterir.",
-      "match": ["diş dökülmesi", "dişim döküldü", "dişlerim döküldü", "dişlerim dökülüyordu", "dişim düştü", "dişler döküldü", "dökülen diş"]
+      "good": "Bu rüya sevdiğin birine kötü bir şey olacağını haber vermez. Sarsıcı bir görüntünün akılda kalması anlaşılır bir şey.",
+      "match": [
+        "diş düşmesi",
+        "diş dökülmesi",
+        "dişim döküldü",
+        "dişlerim döküldü",
+        "dişlerim dökülüyordu",
+        "dişim düştü",
+        "dişler döküldü",
+        "dökülen diş"
+      ]
     },
     "en": {
       "name": "Teeth falling out",
       "title": "Dreams about teeth falling out",
-      "short": "Teeth falling out in a dream usually marks the end of one chapter and the start of another, and sometimes a wish to feel more in control.",
+      "short": "Dreams about teeth falling out may bring up feeling unprepared or getting used to a change in your appearance. Did you spot the gap in a mirror or catch a tooth in your hand?",
       "meaning": [
-        "This is one of the most common dreams people have, and one of the most searched. Old dream books read teeth that fall out without pain or blood as a sign of long life or of a debt finally being cleared. Since a lost tooth makes room for a new one, it is also read as something old ending so a stronger thing can grow.",
-        "If you woke up uneasy, you may have been thinking about how you come across, something you said, or a situation that feels like it is slipping out of your hands. Most of the time this dream is about wanting to rearrange part of your life. Even one small practical step tends to quiet that feeling."
+        "Testing a loose tooth with your tongue feels very different from suddenly finding several in your palm. In one scene you are waiting for something to happen. In the other you are working out what to do after it already has.",
+        "If you avoided smiling, perhaps being seen was what bothered you. If you hurried to find a tissue before anyone noticed, managing the surprise on your own might be the more familiar feeling. Which part stayed with you after waking?"
       ],
       "variants": [
-        ["Teeth falling into your hand", "A tooth landing in your palm is read as a gain rather than a loss. It suggests a chance or some savings you can now put to good use."],
-        ["All your teeth falling out", "Losing every tooth at once points to a big refresh. You may want to change several parts of your life at the same time."],
-        ["Teeth falling out without blood", "No blood and no pain is almost always a good reading. Something heavy lifts quietly, or a debt is settled."],
-        ["New teeth growing in their place", "A new tooth is a new start. It is read as one door closing and a better one opening right after."],
-        ["Teeth crumbling to dust", "Teeth breaking into powder tend to reflect tiredness. It may be a hint to slow down and rest for a while."]
+        [
+          "Teeth falling into your hand",
+          "A tooth landing in your palm is read as a gain rather than a loss. It suggests a chance or some savings you can now put to good use."
+        ],
+        [
+          "All your teeth falling out",
+          "Losing every tooth at once points to a big refresh. You may want to change several parts of your life at the same time."
+        ],
+        [
+          "Teeth falling out without blood",
+          "No blood and no pain is almost always a good reading. Something heavy lifts quietly, or a debt is settled."
+        ],
+        [
+          "New teeth growing in their place",
+          "A new tooth is a new start. It is read as one door closing and a better one opening right after."
+        ],
+        [
+          "Teeth crumbling to dust",
+          "Teeth breaking into powder tend to reflect tiredness. It may be a hint to slow down and rest for a while."
+        ]
       ],
-      "good": "Mostly a good sign. Painless tooth loss is linked to long life and renewal, and if it left you anxious it simply shows what's on your mind.",
-      "match": ["teeth falling out", "tooth fell out", "teeth fell out", "losing teeth", "lost my teeth", "tooth falling out"]
-    }
+      "good": "A dream about teeth cannot tell you that someone you love is in danger. A startling image can stick with you simply because it felt so vivid.",
+      "match": [
+        "teeth falling out",
+        "tooth fell out",
+        "teeth fell out",
+        "losing teeth",
+        "lost my teeth",
+        "tooth falling out"
+      ]
+    },
+    "modified": "2026-12-08"
   },
   {
     "id": "broken-tooth",
@@ -295,7 +347,7 @@
         ["Rüyada yaşlı birinin diş çıkarması", "Yaşlı birinin yeniden diş çıkarması uzun ömür ve sağlıkla ilgili iyi bir işaret sayılır."]
       ],
       "good": "Çok iyiye yorulur. Bereket, yenilenme ve sevindirici haber anlamına gelir.",
-      "match": ["yeni diş", "diş çıkarmak", "dişim çıktı", "diş çıktı", "yeni dişim"]
+      "match": ["diş çıkması", "yeni diş", "diş çıkarmak", "dişim çıktı", "diş çıktı", "yeni dişim"]
     },
     "en": {
       "name": "New teeth",

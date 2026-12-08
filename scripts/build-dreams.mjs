@@ -7,6 +7,7 @@
 // Run: node scripts/build-dreams.mjs   (node 20+)
 import { readdir, readFile, rm, writeFile, mkdir } from 'node:fs/promises';
 import { join } from 'node:path';
+import { searchNote, writeSearchNote } from './tools/dream-search-note.mjs';
 import {
   root, site, updated, esc, rich, slugify, write, page, hook, crumbs, figure, shareButton, organization, L,
 } from './tools/shared.mjs';
@@ -88,11 +89,11 @@ const T = {
     hubH1: 'Rüyanda *ne gördün?*',
     hubLead: 'Aklında kalan bir ayrıntıyı yaz. “Eski evimizdeydim” ya da “kedim konuşuyordu” gibi.',
     search: 'Sözlükte ara', searchPh: 'Örneğin yılan, diş, eski sevgili', searchNone: 'Bu ifade için ayrı bir madde yok.',
-    toolTeaserTitle: 'Rüyanı *birlikte yorumlayalım*',
+    toolTeaserTitle: 'Rüyanı yaz, *yorumunu oku*',
     toolTeaserText: 'Rüyanı birkaç cümleyle yaz, içindeki sembolleri bulup sana tek bir yorum çıkaralım. Hiçbir şey kaydedilmez, her şey tarayıcında çalışır.',
-    toolTeaserCta: 'Rüyamı yorumla',
+    toolTeaserCta: 'Rüyamı ücretsiz yorumla',
     popular: 'Sözlükten seçilen rüyalar', cats: 'Kategoriler', letters: 'A’dan Z’ye rüya tabirleri', count: '{n} rüya',
-    short: 'Kısaca', updated: 'Güncellendi: 7 Aralık 2026',
+    short: 'Kısaca', updated: 'Güncellendi: ',
     q1: '{t} ne anlama gelir?', q2: 'Senin hayatında neye işaret edebilir?', q3: '{t} iyi mi, kötü mü?',
     variants: '{n} rüyasının farklı halleri', related: 'Benzer rüyalar', more: '{c} kategorisinden diğer rüyalar', allIn: 'Tümünü gör',
     interpret: 'Rüyanın tamamını yaz, *birlikte yorumlayalım*', interpretPh: 'Rüyamda ...', interpretBtn: 'Yorumla',
@@ -108,11 +109,11 @@ const T = {
       ['Rüyamı nasıl yorumlarım?', 'Önce rüyadaki en belirgin sembolü bul ve onun anlamına bak. Sonra rüyada ne hissettiğini düşün; aynı sembol korkuyla ve sevinçle görüldüğünde farklı yorumlanır. Rüyanın tamamını rüya yorumlama aracına yazarsan sembolleri senin yerine bulur.'],
       ['Rüyalar neden çabuk unutulur?', 'Uyandıktan sonraki birkaç dakika içinde rüyaların çoğu silinir. Hatırlamak istiyorsan uyanır uyanmaz telefonuna ya da bir deftere üç beş kelime not al.'],
     ],
-    toolTitle: 'Rüya Yorumlama: Rüyanı Yaz, Anlamını Hemen Öğren | Chaput',
-    toolDesc: 'Rüyanı yaz, içindeki sembolleri bulup sana özel bir yorum çıkaralım. Ücretsiz, kayıt gerektirmeyen, {n} sembol tanıyan rüya yorumlama aracı.',
+    toolTitle: 'Ücretsiz Rüya Yorumlama – Rüyanı Yaz | Chaput',
+    toolDesc: 'Rüyanı kendi cümlelerinle yaz, aklında kalan ayrıntıların yorumunu oku. Ücretsiz kullanabilirsin. Üyelik gerekmez, yazdıkların tarayıcında kalır.',
     toolEyebrow: 'Rüya yorumlama',
     toolH1: 'Rüyanı yaz, *birlikte yorumlayalım*',
-    toolLead: 'Ne gördüğünü kendi cümlelerinle anlat. Rüyandaki sembolleri {n} rüyalık sözlükte bulup hepsini tek bir yorumda birleştiriyoruz.',
+    toolLead: 'Uyandığında aklında ne kaldı? Birkaç cümle yazman yeter. Yorumunu okumak ücretsiz, yazdıkların sende kalır.',
     toolLabel: 'Rüyanı anlat', toolPh: 'Örneğin: Rüyamda denizde yüzüyordum, sonra kıyıda siyah bir kedi gördüm ve dişim kırıldı...',
     moodLabel: 'Rüyada nasıl hissettin?', moods: [['', 'Hatırlamıyorum'], ['good', 'İyi, huzurlu'], ['scared', 'Korkmuştum'], ['sad', 'Hüzünlüydüm'], ['odd', 'Tuhaf, şaşkın']],
     toolBtn: 'Rüyamı yorumla', toolPrivacy: 'Yazdıkların hiçbir yere gönderilmez. Yorum tamamen tarayıcında hazırlanır.',
@@ -133,7 +134,7 @@ const T = {
     toolTeaserText: 'Write your dream in a few sentences and we’ll find its symbols and put them into one reading. Nothing is saved; it all runs in your browser.',
     toolTeaserCta: 'Interpret my dream',
     popular: 'Explore dream meanings', cats: 'Categories', letters: 'Dream meanings from A to Z', count: '{n} dreams',
-    short: 'In short', updated: 'Updated 7 December 2026',
+    short: 'In short', updated: 'Updated ',
     q1: 'What {does} {t} mean?', q2: 'What could it say about your life?', q3: 'Is {t} a good or bad sign?',
     variants: 'Different versions of this dream', related: 'Similar dreams', more: 'More from {c}', allIn: 'See all',
     interpret: 'Write your whole dream and *we’ll read it*', interpretPh: 'In my dream ...', interpretBtn: 'Interpret',
@@ -149,11 +150,11 @@ const T = {
       ['How do I interpret my dream?', 'Find the strongest symbol first and read its meaning. Then think about how you felt; the same symbol reads differently when you feel scared or happy. If you write your whole dream into the dream interpreter, it finds the symbols for you.'],
       ['Why do we forget dreams so quickly?', 'Most dreams fade within minutes of waking up. If you want to remember one, jot down a few words on your phone or in a notebook as soon as you wake.'],
     ],
-    toolTitle: 'Dream Interpreter: Type Your Dream, Get Its Meaning | Chaput',
-    toolDesc: 'Type your dream and get a reading built from its symbols. A free dream interpreter that knows {n} symbols, with no sign-up and nothing saved.',
+    toolTitle: 'Free Dream Interpreter – Write Down Your Dream | Chaput',
+    toolDesc: 'Write down what happened in your dream and read about the details you remember. It’s free, with no sign-up. Your words stay in your browser.',
     toolEyebrow: 'Dream interpreter',
     toolH1: 'Type your dream and *we’ll read it*',
-    toolLead: 'Describe what you saw in your own words. We look up its symbols in our {n}-dream dictionary and put them together into one reading.',
+    toolLead: 'What stayed with you when you woke up? A few lines are enough. Your reading is free and your words stay in your browser.',
     toolLabel: 'Describe your dream', toolPh: 'For example: I was swimming in the sea, then I saw a black cat on the shore and one of my teeth broke...',
     moodLabel: 'How did you feel in the dream?', moods: [['', 'I don’t remember'], ['good', 'Good, calm'], ['scared', 'Scared'], ['sad', 'Sad'], ['odd', 'Confused, strange']],
     toolBtn: 'Interpret my dream', toolPrivacy: 'What you write isn’t sent anywhere. The reading is put together in your browser.',
@@ -179,7 +180,10 @@ function q(lang, key, e) {
   return fill(T.en[key], { t: lower, does: /^dreams\b/i.test(t) ? 'do' : 'does' }).replace(/^Is dreams/, 'Are dreams');
 }
 
+const conversationDreams = new Set(['text-from-an-ex', 'message-seen-no-reply', 'cant-dial-phone']);
+
 function hookKind(e) {
+  if (conversationDreams.has(e.id)) return 'conversation';
   if (e.id === 'wish-tree') return 'wish';
   if (e.cat === 'people') return 'people';
   if (e.cat === 'strange') return 'strange';
@@ -208,15 +212,22 @@ function interpretForm(lang, place) {
 async function entryPage(e, lang) {
   const t = T[lang];
   const E = e[lang];
+  const modified = e.modified || e.published || updated;
+  const displayDate = new Intl.DateTimeFormat(lang === 'tr' ? 'tr-TR' : 'en-GB', {
+    day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC',
+  }).format(new Date(modified));
   const other = lang === 'tr' ? 'en' : 'tr';
   const vt = E.variants.map(([title]) => (lang === 'tr' ? trUpperFirst(stripRuyada(title), 'tr') : title));
   const desc = clip(fill(t.pageDesc, { s: E.short, v: vt.length > 1 ? fill(t.descTail, { a: vt[0], b: lowerFirst(vt[1]) }) : '' }));
-  const related = [...new Set(e.related || [])].map((id) => byId.get(id)).filter(Boolean).slice(0, 5);
+  const parents = [...topics].filter(([, children]) => children.includes(e.id)).map(([id]) => id);
+  const related = [...new Set([...parents, ...(e.related || [])])].map((id) => byId.get(id)).filter(Boolean).slice(0, 5);
   const sameCat = entries.filter((x) => x.cat === e.cat && x.id !== e.id && !related.includes(x));
   // a stable but different slice of the category for each page, so every page links somewhere new
   const start = sameCat.length ? (entries.indexOf(e) * 7) % sameCat.length : 0;
   const more = [...sameCat.slice(start), ...sameCat.slice(0, start)].slice(0, 10);
   const c = crumbs(lang, [[BASE[lang], lang === 'tr' ? 'Rüya tabirleri' : 'Dream meanings'], [catUrl(e.cat, lang), catName(e.cat, lang)], [url(e, lang), E.title]]);
+  const appCard = hook(lang, hookKind(e), 'entry');
+  const dreamForm = interpretForm(lang, 'entry');
   const variantsTitle = lang === 'tr' ? fill(t.variants, { n: E.name }) : t.variants;
   const faq = [[q(lang, 'q1', e), `${E.short} ${E.meaning[0]}`], [q(lang, 'q3', e), E.good]];
   if (E.variants[0]) faq.push([`${E.variants[0][0]}${lang === 'tr' ? ' ne anlama gelir?' : ': what does it mean?'}`, E.variants[0][1]]);
@@ -227,9 +238,9 @@ ${c.html}
   <p class="eyebrow">${esc(catName(e.cat, lang))}</p>
   <h1>${esc(E.title)}</h1>
   <div class="danswer"><span class="danswer__k">${esc(t.short)}</span><p>${esc(E.short)}</p></div>
-  <div class="dmeta"><span>${esc(t.updated)}</span>${shareButton(lang, E.title)}</div>
+  <div class="dmeta"><span>${esc(t.updated + displayDate)}</span>${shareButton(lang, E.title)}</div>
 </header>
-<section class="dsec">
+${topicLinks(e, lang)}<section class="dsec">
   <h2>${esc(q(lang, 'q1', e))}</h2>
   <p>${esc(E.meaning[0])}</p>
   <h2>${esc(t.q2)}</h2>
@@ -245,8 +256,7 @@ ${E.variants.map(([vt2, vx], i) => `    <div class="dvar" id="${slugify(vt2, lan
   <h2>${esc(q(lang, 'q3', e))}</h2>
   <p>${esc(E.good)}</p>
 </section>
-${interpretForm(lang, 'entry')}
-${hook(lang, hookKind(e), 'entry')}
+${(conversationDreams.has(e.id) ? [appCard, dreamForm] : [dreamForm, appCard]).join('\n')}
 ${related.length ? `<section class="dsec"><h2>${esc(t.related)}</h2><ul class="dcards">${related.map((x) => card(x, lang)).join('')}</ul></section>` : ''}
 ${more.length ? `<section class="dsec"><h2>${esc(fill(t.more, { c: catName(e.cat, lang) }))}</h2>${chipList(more, lang)}<a class="tmore" href="${catUrl(e.cat, lang)}">${esc(t.allIn)}</a></section>` : ''}
 </article>`;
@@ -258,7 +268,7 @@ ${more.length ? `<section class="dsec"><h2>${esc(fill(t.more, { c: catName(e.cat
       c.schema,
       {
         '@type': 'Article', headline: E.title, description: E.short, inLanguage: lang,
-        datePublished: updated, dateModified: updated, mainEntityOfPage: site + url(e, lang),
+        datePublished: e.published || updated, dateModified: modified, mainEntityOfPage: site + url(e, lang),
         author: organization, publisher: organization, about: E.name,
       },
       { '@type': 'FAQPage', mainEntity: faq.map(([qq, a]) => ({ '@type': 'Question', name: qq, acceptedAnswer: { '@type': 'Answer', text: a } })) },
@@ -269,7 +279,36 @@ ${more.length ? `<section class="dsec"><h2>${esc(fill(t.more, { c: catName(e.cat
 }
 
 // ---------- hub ----------
-const POPULAR = ['snake', 'teeth-falling-out', 'ex-partner', 'baby', 'being-pregnant', 'cat', 'gold', 'mouse', 'dog', 'snow', 'earthquake', 'sea', 'fish', 'crying', 'driving-a-car', 'eggs', 'olive', 'going-abroad', 'wedding-dress', 'own-wedding', 'money', 'flying', 'falling', 'deceased-mother', 'jinn', 'house', 'blood', 'hair-loss', 'black-cat', 'broken-tooth', 'own-death', 'funeral', 'rain', 'fire', 'spider', 'lice', 'bird', 'horse', 'kissing', 'crush'];
+const POPULAR = ['snake', 'teeth-falling-out', 'ex-partner', 'text-from-an-ex', 'cant-dial-phone', 'message-seen-no-reply', 'baby', 'being-pregnant', 'cat', 'gold', 'mouse', 'dog', 'snow', 'earthquake', 'sea', 'fish', 'crying', 'driving-a-car', 'eggs', 'olive', 'going-abroad', 'wedding-dress', 'own-wedding', 'money', 'flying', 'falling', 'deceased-mother', 'jinn', 'house', 'blood', 'hair-loss', 'black-cat', 'broken-tooth', 'own-death', 'funeral', 'rain', 'fire', 'spider', 'lice', 'bird', 'horse', 'kissing', 'crush'];
+
+// A reader landing on the broad term can jump to a scene or follow a more specific article.
+const topics = new Map(Object.entries({
+  snake: ['snake-bite', 'black-snake', 'killing-a-snake', 'white-snake', 'green-snake', 'yellow-snake'],
+  gold: ['gold-bracelet', 'gold-coins', 'gold-necklace', 'ring'],
+  cat: ['kitten', 'black-cat', 'white-cat', 'many-cats', 'lost-pet', 'cat-bite'],
+  dog: ['dog-bite', 'dog-chasing', 'puppy', 'stray-dog', 'black-dog', 'white-dog'],
+  'teeth-falling-out': ['teeth', 'growing-new-teeth', 'broken-tooth', 'loose-tooth', 'front-teeth', 'tooth-extraction'],
+  baby: ['newborn', 'crying-baby', 'baby-in-arms', 'breastfeeding', 'twins'],
+  'being-pregnant': ['pregnant-woman', 'pregnant-friend', 'giving-birth'],
+  'ex-partner': ['text-from-an-ex', 'ex-partner-meeting', 'ex-spouse'],
+}));
+for (const [main, children] of topics) {
+  for (const id of [main, ...children]) {
+    if (!byId.has(id)) throw Error('Unknown dream topic: ' + id);
+  }
+}
+function topicLinks(e, lang) {
+  const children = topics.get(e.id);
+  if (!children) return '';
+  const label = lang === 'tr' ? 'Rüyanda hangisi vardı?' : 'What do you remember?';
+  const sections = e[lang].variants.map(([title]) =>
+    `<li><a href="#${slugify(title, lang)}">${esc(lang === 'tr' ? trUpperFirst(stripRuyada(title), lang) : title)}</a></li>`);
+  const pages = children.map(id => {
+    const child = byId.get(id);
+    return `<li><a href="${url(child, lang)}">${esc(lang === 'tr' ? trUpperFirst(stripRuyada(child.tr.title), lang) : child.en.name)}</a></li>`;
+  });
+  return `<nav class="dsec" aria-labelledby="dream-details"><h2 id="dream-details">${label}</h2><ul class="dlinks">${[...sections, ...pages].join('')}</ul></nav>`;
+}
 
 function searchBox(lang) {
   const t = T[lang];
@@ -311,7 +350,7 @@ const faqSchema = (items) => ({ '@type': 'FAQPage', mainEntity: items.map(([qq, 
 
 async function hub(lang) {
   const t = T[lang];
-  const popular = POPULAR.map((id) => byId.get(id)).filter(Boolean);
+  const popular = POPULAR.filter(id => !topics.has(id)).map(id => byId.get(id)).filter(Boolean);
   const c = crumbs(lang, [[BASE[lang], lang === 'tr' ? 'Rüya tabirleri' : 'Dream meanings']]);
   const body = `<section class="thero wrap">
   <div class="thero__text">
@@ -324,10 +363,12 @@ async function hub(lang) {
   ${figure('moonpillow', t.hubEyebrow, 'hl--hero')}
 </section>
 <div class="wrap">
+<section class="dsec"><h2>${lang === 'tr' ? 'Konusuna göre rüya tabirleri' : 'Dream meanings by subject'}</h2>${chipList([...topics.keys()].map(id => byId.get(id)), lang)}</section>
 ${toolTeaser(lang)}
 <section class="dsec"><h2>${esc(t.popular)}</h2>${chipList(popular, lang)}</section>
 <section class="dsec"><h2>${esc(t.cats)}</h2>${catsGrid(lang)}</section>
 <section class="dsec"><h2>${esc(t.letters)}</h2>${lettersNav(lang)}</section>
+<p><a class="tmore" href="${searchNote[lang]}">${lang === 'tr' ? 'Türkiye’de rüyalar nasıl aranıyor? 8 konudan 80 Google önerisi' : 'How people search for dreams in Turkish: 80 suggestions across 8 subjects'}</a></p>
 ${hook(lang, 'default', 'hub')}
 <section class="dsec"><h2>${lang === 'tr' ? 'Sık sorulanlar' : 'Common questions'}</h2>${faqBlock(t.hubFaq)}</section>
 </div>`;
@@ -390,14 +431,13 @@ ${hook(lang, 'default', 'letter')}
 
 async function tool(lang) {
   const t = T[lang];
-  const n = entries.length;
   const c = crumbs(lang, [[BASE[lang], lang === 'tr' ? 'Rüya tabirleri' : 'Dream meanings'], [TOOL[lang], t.toolEyebrow]]);
   const body = `<section class="thero thero--tool wrap">
   <div class="thero__text">
     ${c.html}
     <p class="eyebrow">${esc(t.toolEyebrow)}</p>
     <h1>${rich(t.toolH1)}</h1>
-    <p class="lead">${esc(fill(t.toolLead, { n }))}</p>
+    <p class="lead">${esc(t.toolLead)}</p>
   </div>
   ${figure('moonpillow', t.toolEyebrow, 'hl--hero')}
 </section>
@@ -419,7 +459,7 @@ ${hook(lang, 'default', 'tool')}
 </div>`;
   await write(TOOL[lang], page({
     lang, path: TOOL[lang], alt: { tr: TOOL.tr, en: TOOL.en }, theme: 'dream', ogType: 'website',
-    title: t.toolTitle, description: fill(t.toolDesc, { n }),
+    title: t.toolTitle, description: t.toolDesc,
     schema: [c.schema, {
       '@type': 'WebApplication', name: plainTitle(t.toolH1), url: site + TOOL[lang], applicationCategory: 'LifestyleApplication',
       operatingSystem: 'Any', inLanguage: lang, offers: { '@type': 'Offer', price: '0', priceCurrency: 'TRY' }, publisher: organization,
@@ -446,9 +486,16 @@ for (const lang of ['tr', 'en']) await rm(join(root, BASE[lang].replace(/^\//, '
 for (const lang of ['tr', 'en']) {
   for (const e of entries) await entryPage(e, lang);
   await hub(lang);
+  await writeSearchNote(lang, BASE[lang], id => url(byId.get(id), lang));
   for (const cat of Object.keys(CATS)) await category(cat, lang);
   for (const l of [...ALPHA[lang], '#']) await letter(l, lang);
   await tool(lang);
+}
+for (const [lang, retired] of [['tr', 'ruyada-bagiramamak'], ['en', 'unable-to-scream']]) {
+  const entry = byId.get('screaming-without-voice');
+  const target = url(entry, lang);
+  const title = esc(entry[lang].title);
+  await write(BASE[lang] + retired + '/', `<!doctype html><html lang="${lang}"><head><meta charset="utf-8"><title>${title}</title><link rel="canonical" href="${site}${target}"><meta http-equiv="refresh" content="0;url=${target}"></head><body><a href="${target}">${title}</a></body></html>`);
 }
 await indexes();
 console.log(`Dreams: ${entries.length} entries from ${files.length} files -> ${entries.length * 2} entry pages, hubs, categories, letters, interpreter.`);
