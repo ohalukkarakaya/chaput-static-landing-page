@@ -153,6 +153,7 @@ function page(c, other) {
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="business-profile-verification" content="ZRDevqecdYjc-L7DaJAoTwZ08TDRi3XLwQv6N36EwZI">
 <title>${esc(c.title)}</title>
 <meta name="description" content="${esc(c.description)}">
 <meta name="author" content="GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ">
