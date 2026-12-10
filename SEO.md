@@ -163,7 +163,7 @@ node scripts/build-sitemap.mjs
 node scripts/seo-smoke-test.mjs
 ```
 
-Only update `lastmod` when the corresponding public content changed materially. Do not change every timestamp solely because a build ran.
+Only update `lastmod` when the corresponding public content changed materially. Do not change every timestamp solely because a build ran. The zodiac build puts a dated general reading in each sign’s HTML. The browser selects today’s reading on opening the page. Rebuild the zodiac pages and then the sitemap when publishing a new static reading for visitors with JavaScript off.
 
 ## Dreams and zodiac
 

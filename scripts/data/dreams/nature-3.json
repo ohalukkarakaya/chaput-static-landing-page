@@ -2,7 +2,7 @@
   {
     "id": "mountain",
     "cat": "nature",
-    "related": ["hill", "cliff", "avalanche", "valley", "horizon"],
+    "related": ["hill", "cliff", "avalanche", "horizon"],
     "tr": {
       "name": "Dağ",
       "title": "Rüyada dağ görmek",
@@ -43,7 +43,7 @@
   {
     "id": "hill",
     "cat": "nature",
-    "related": ["mountain", "field", "path", "valley"],
+    "related": ["mountain", "field", "path"],
     "tr": {
       "name": "Tepe",
       "title": "Rüyada tepe görmek",
@@ -121,7 +121,7 @@
   {
     "id": "desert",
     "cat": "nature",
-    "related": ["sand", "sandstorm", "drought", "hot-day"],
+    "related": ["sand", "sandstorm", "being-thirsty", "hot-day"],
     "tr": {
       "name": "Çöl",
       "title": "Rüyada çöl görmek",
@@ -318,7 +318,7 @@
   {
     "id": "sand",
     "cat": "nature",
-    "related": ["beach", "desert", "sandstorm", "quicksand"],
+    "related": ["beach", "desert", "sandstorm"],
     "tr": {
       "name": "Kum",
       "title": "Rüyada kum görmek",
@@ -357,7 +357,7 @@
   {
     "id": "mud",
     "cat": "nature",
-    "related": ["muddy-water", "soil", "rain", "quicksand"],
+    "related": ["muddy-water", "soil", "rain"],
     "tr": {
       "name": "Çamur",
       "title": "Rüyada çamur görmek",
@@ -435,7 +435,7 @@
   {
     "id": "avalanche",
     "cat": "nature",
-    "related": ["snow", "mountain", "blizzard", "glacier"],
+    "related": ["snow", "mountain", "storm", "ice"],
     "tr": {
       "name": "Çığ",
       "title": "Rüyada çığ düşmesi",
@@ -513,7 +513,7 @@
   {
     "id": "island",
     "cat": "nature",
-    "related": ["sea", "beach", "ocean", "jungle"],
+    "related": ["sea", "beach", "jungle"],
     "tr": {
       "name": "Ada",
       "title": "Rüyada ada görmek",

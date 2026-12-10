@@ -552,7 +552,6 @@
     "id": "own-name-written",
     "cat": "strange",
     "related": [
-      "seeing-numbers",
       "unreadable-text",
       "going-viral"
     ],
@@ -632,8 +631,7 @@
     "cat": "strange",
     "related": [
       "smell-in-dream",
-      "being-in-a-movie",
-      "colour-blue"
+      "being-in-a-movie"
     ],
     "tr": {
       "name": "Rüyada şarkı",
@@ -712,8 +710,7 @@
     "cat": "strange",
     "related": [
       "song-in-dream",
-      "being-in-the-past",
-      "colour-pink"
+      "being-in-the-past"
     ],
     "tr": {
       "name": "Rüyada koku",
@@ -1215,7 +1212,7 @@
           "Uzun zamandır ertelediğin bir konuşmayı yapacağına ve rahatlayacağına yorulur."
         ]
       ],
-      "good": "Kötüye yorulmaz. İletişim isteğini anlatır ve genelde bir kavuşma ya da konuşmayla sonuçlanır.",
+      "note": "Kötüye yorulmaz. İletişim isteğini anlatır ve genelde bir kavuşma ya da konuşmayla sonuçlanır.",
       "match": [
         "arayamadım",
         "numarayı çeviremedim",
@@ -1250,7 +1247,7 @@
           "You'll have a conversation you've put off for a while and feel relieved."
         ]
       ],
-      "good": "Not a bad sign. It's about wanting to connect, and usually ends with a real conversation.",
+      "note": "Not a bad sign. It's about wanting to connect, and usually ends with a real conversation.",
       "match": [
         "couldn't dial",
         "can't dial",
@@ -1264,10 +1261,9 @@
     "id": "black-and-white-dream",
     "cat": "strange",
     "related": [
-      "colour-black",
-      "colour-white",
       "being-in-the-past",
-      "inside-a-painting"
+      "inside-a-painting",
+      "photograph"
     ],
     "tr": {
       "name": "Siyah beyaz rüya",

@@ -9,25 +9,36 @@ import { readdir, readFile, rm, writeFile, mkdir } from 'node:fs/promises';
 import { join } from 'node:path';
 import { searchNote, writeSearchNote } from './tools/dream-search-note.mjs';
 import {
-  root, site, updated, esc, rich, slugify, write, page, hook, crumbs, figure, shareButton, organization, L,
+  root, site, updated, catalogueUpdated, esc, rich, slugify, write, page, hook, crumbs, figure, shareButton, organization, L,
 } from './tools/shared.mjs';
 
 const dataDir = join(root, 'scripts', 'data', 'dreams');
 const files = (await readdir(dataDir)).filter((f) => f.endsWith('.json')).sort();
 const raw = (await Promise.all(files.map(async (f) => JSON.parse(await readFile(join(dataDir, f), 'utf8'))))).flat();
 
-// De-duplicate by id and by URL (first one wins), so two writers can't produce the same page.
+// Reject duplicate IDs and URLs before writing pages.
 const entries = [];
 const seen = new Set();
 for (const e of raw) {
-  e.tr.slug = slugify(e.tr.title, 'tr');
-  e.en.slug = slugify(e.en.name, 'en');
+  e.tr.slug = e.tr.slug || slugify(e.tr.title, 'tr');
+  e.en.slug = e.en.slug || slugify(e.en.name, 'en');
+  for (const lang of ['tr', 'en']) {
+    if (!/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(e[lang].slug)) throw Error('Invalid dream slug: ' + e.id);
+  }
   const keys = [`id:${e.id}`, `tr:${e.tr.slug}`, `en:${e.en.slug}`];
   if (keys.some((k) => seen.has(k))) { throw new Error(`Duplicate dream ID or URL: ${e.id}`); }
   keys.forEach((k) => seen.add(k));
   entries.push(e);
 }
 const byId = new Map(entries.map((e) => [e.id, e]));
+const incoming = new Map();
+for (const e of entries) {
+  for (const id of e.related) {
+    if (!byId.has(id) || id === e.id) throw Error(`Invalid related dream: ${e.id} → ${id}`);
+    if (!incoming.has(id)) incoming.set(id, []);
+    incoming.get(id).push(e.id);
+  }
+}
 
 // Keep short, specific readings on their parent article. Search links directly
 // to the same section that readers and crawlers see in the static page.
@@ -51,16 +62,46 @@ const TOOL = { tr: '/ruya-yorumla/', en: '/en/dream-interpreter/' };
 const url = (e, lang) => `${BASE[lang]}${e[lang].slug}/`;
 
 const CATS = {
-  animals: { tr: ['Hayvanlar', 'hayvanlar'], en: ['Animals', 'animals'] },
-  creatures: { tr: ['Kuşlar, böcekler ve masal yaratıkları', 'kuslar-bocekler-ve-yaratiklar'], en: ['Birds, bugs and mythical creatures', 'creatures'] },
-  people: { tr: ['İnsanlar ve ilişkiler', 'insanlar'], en: ['People and relationships', 'people'] },
-  body: { tr: ['Beden ve duygular', 'beden-ve-duygular'], en: ['Body and feelings', 'body-and-feelings'] },
-  events: { tr: ['Olaylar ve yaşananlar', 'olaylar'], en: ['Things that happen', 'events'] },
-  nature: { tr: ['Doğa, hava ve gökyüzü', 'doga-ve-gokyuzu'], en: ['Nature, weather and sky', 'nature-and-sky'] },
-  places: { tr: ['Yerler, evler ve araçlar', 'yerler-ve-araclar'], en: ['Places, homes and vehicles', 'places-and-vehicles'] },
-  objects: { tr: ['Eşyalar, para ve takılar', 'esyalar'], en: ['Objects, money and jewellery', 'objects'] },
-  food: { tr: ['Yiyecekler, çiçekler ve ağaçlar', 'yiyecekler-ve-bitkiler'], en: ['Food, flowers and trees', 'food-and-plants'] },
-  strange: { tr: ['Tuhaf ve modern rüyalar', 'tuhaf-ruyalar'], en: ['Strange and modern dreams', 'strange-dreams'] },
+  animals: {
+    tr: ['Hayvanlar', 'hayvanlar', "Rüyanda kendi kedini mi gördün, yoksa peşine bir köpek mi takıldı? Hatırladığın hayvanı seçip yaklaşma, kaçma ve bakım verme gibi sahnelerin yorumunu okuyabilirsin."],
+    en: ['Animals', 'animals', "Start with the animal you remember. A dog following you home feels different from one chasing you down the street. Each entry covers several encounters."],
+  },
+  creatures: {
+    tr: ['Kuşlar, böcekler ve masal yaratıkları', 'kuslar-bocekler-ve-yaratiklar', "Eve giren bir kuş, kolunda yürüyen bir böcek ya da yolda gördüğün bir yılan. Bu bölümde hayvanın türüne ve onunla nasıl karşılaştığına göre tabir bulabilirsin."],
+    en: ['Birds, bugs and mythical creatures', 'creatures', "Look up a bird that flew indoors, an insect on your arm or a snake on the path. The entries distinguish the creature from what it did in the dream."],
+  },
+  people: {
+    tr: ['İnsanlar ve ilişkiler', 'insanlar', "Eski sevgilinle konuşmak, bir arkadaşına sarılmak, yıllar önce kaybettiğin birini görmek. Aklında kalan kişiyi ya da aranızda geçen olayı seç."],
+    en: ['People and relationships', 'people', "Did you run into an ex, hug a friend or see someone you miss? Look up the person you remember or the conversation that stayed with you."],
+  },
+  body: {
+    tr: ['Beden ve duygular', 'beden-ve-duygular', "Dişinin kırılmasıyla sallanması için ayrı yorumlar var. Burada bedeninle ilgili rüyaları ve korkmak, gülmek ya da ağlamak gibi hatırladığın duyguları bulabilirsin."],
+    en: ['Body and feelings', 'body-and-feelings', "A loose tooth and a broken tooth have separate entries. Browse changes you noticed in your body and moments you remember laughing, crying or feeling afraid."],
+  },
+  events: {
+    tr: ['Olaylar ve yaşananlar', 'olaylar', "Sınava yetişememek, bir düğüne katılmak veya taşınmak gibi rüyalarda olayın nerede kesildiği akılda kalabilir. Aşağıdan yaşadığın sahneyi bul."],
+    en: ['Things that happen', 'events', "Perhaps you missed an exam, went to a wedding or packed to move. Look up the part you remember, even if you woke before you found out how it ended."],
+  },
+  nature: {
+    tr: ['Doğa, hava ve gökyüzü', 'doga-ve-gokyuzu', "Dalgaların büyümesi, karın yağmaya başlaması veya gökyüzünün kararması aynı manzaraya başka bir hava verir. Gördüğün doğa olayından başlayabilirsin."],
+    en: ['Nature, weather and sky', 'nature-and-sky', "A rough sea has its own entry, as do calm water, heavy rain and snow. Start with the detail that best describes the landscape you remember."],
+  },
+  places: {
+    tr: ['Yerler, evler ve araçlar', 'yerler-ve-araclar', "Çocukluk evine dönmekle tanımadığın bir evde yolunu aramak farklı hisler uyandırabilir. Evleri, sokakları ve yolculukta gördüğün araçları burada bulabilirsin."],
+    en: ['Places, homes and vehicles', 'places-and-vehicles', "Returning to a childhood home can feel quite different from finding your way around a strange house. Browse homes, public places and the vehicles you travelled in."],
+  },
+  objects: {
+    tr: ['Eşyalar, para ve takılar', 'esyalar', "Kaybettiğin anahtar, sana verilen bir yüzük ya da içinde para bulduğun cüzdan. Eşyayı seçtikten sonra onu kimin kullandığına veya sana nasıl ulaştığına bak."],
+    en: ['Objects, money and jewellery', 'objects', "Start with the object you remember, such as a key, a ring or a wallet. Finding it, giving it away and searching for it are different scenes."],
+  },
+  food: {
+    tr: ['Yiyecekler, çiçekler ve ağaçlar', 'yiyecekler-ve-bitkiler', "Ekmek pişirmek, sofraya oturmak ve dalından meyve toplamak için ayrı maddeler var. Yemeği, ağacı ya da çiçeği adıyla bulabilirsin."],
+    en: ['Food, flowers and trees', 'food-and-plants', "Look up baking bread, sharing a meal or picking fruit from a tree. You can also browse by the name of the food, flower or plant you saw."],
+  },
+  strange: {
+    tr: ['Tuhaf ve modern rüyalar', 'tuhaf-ruyalar', "Telefonun bir türlü aramaması, yazıların okunmaması, bir hayvana dönüşmek. Gündelik hayatın hangi kuralı rüyanda değiştiyse oradan başlayabilirsin."],
+    en: ['Strange and modern dreams', 'strange-dreams', "Perhaps your phone refused to dial, the writing kept changing or you turned into an animal. Look for the moment the ordinary rules stopped working."],
+  },
 };
 const catUrl = (cat, lang) => `${BASE[lang]}${lang === 'tr' ? 'kategori' : 'category'}/${CATS[cat][lang][1]}/`;
 const catName = (cat, lang) => CATS[cat]?.[lang][0] || cat;
@@ -73,7 +114,6 @@ const letterOf = (e, lang) => {
   const c = e[lang].name.trim().charAt(0).toLocaleUpperCase(lang === 'tr' ? 'tr' : 'en');
   return ALPHA[lang].includes(c) ? c : '#';
 };
-const letterSlug = (c) => (c === '#' ? '0-9' : slugify(c, 'tr') + ({ 'Ç': '-c', 'Ş': '-s', 'Ö': '-o', 'Ü': '-u', 'İ': '-i' }[c] ? '' : '')).replace(/^$/, 'x');
 // Turkish letters with dots/cedillas need their own URLs: ç -> c-cedilla style names keep A-Z unique.
 const LETTER_URL = { 'Ç': 'c-', 'Ş': 's-', 'Ö': 'o-', 'Ü': 'u-', 'İ': 'i-', 'I': 'i' };
 const letterPath = (c, lang) => `${BASE[lang]}${lang === 'tr' ? 'harf' : 'letter'}/${c === '#' ? '0-9' : (lang === 'tr' && LETTER_URL[c]) || c.toLowerCase()}/`;
@@ -85,8 +125,7 @@ const T = {
   tr: {
     hubTitle: 'Rüya Tabirleri Sözlüğü | Chaput',
     hubDesc: 'Rüyanda aklında kalan kişiyi, yeri ya da olayı sözlükte ara. Birkaç ayrıntı hatırlıyorsan rüyanı kendi cümlelerinle yazıp yorumunu okuyabilirsin.',
-    hubEyebrow: 'Rüya tabirleri sözlüğü',
-    hubH1: 'Rüyanda *ne gördün?*',
+    hubH1: '*Rüya tabirleri* sözlüğü',
     hubLead: 'Aklında kalan bir ayrıntıyı yaz. “Eski evimizdeydim” ya da “kedim konuşuyordu” gibi.',
     search: 'Sözlükte ara', searchPh: 'Örneğin yılan, diş, eski sevgili', searchNone: 'Bu ifade için ayrı bir madde yok.',
     toolTeaserTitle: 'Rüyanı yaz, *yorumunu oku*',
@@ -94,17 +133,13 @@ const T = {
     toolTeaserCta: 'Rüyamı ücretsiz yorumla',
     popular: 'Sözlükten seçilen rüyalar', cats: 'Kategoriler', letters: 'A’dan Z’ye rüya tabirleri', count: '{n} rüya',
     short: 'Kısaca', updated: 'Güncellendi: ',
-    q1: '{t} ne anlama gelir?', q2: 'Senin hayatında neye işaret edebilir?', q3: '{t} iyi mi, kötü mü?',
-    variants: '{n} rüyasının farklı halleri', related: 'Benzer rüyalar', more: '{c} kategorisinden diğer rüyalar', allIn: 'Tümünü gör',
+    reading: 'Bu rüya nasıl yorumlanır?', variants: 'Rüyada hatırladığın ayrıntılar', related: 'Benzer rüyalar',
     interpret: 'Rüyanın tamamını yaz, *birlikte yorumlayalım*', interpretPh: 'Rüyamda ...', interpretBtn: 'Yorumla',
-    pageTitle: '{T} Ne Anlama Gelir? | Chaput',
-    pageDesc: '{s} {v}',
-    descTail: '{a}, {b} ve diğer yorumlar.',
-    catTitle: '{c}: Rüya Tabirleri ve Anlamları | Chaput', catDesc: '{c} kategorisindeki {n} rüyanın anlamı. {ex} ve daha fazlası.',
+    catTitle: 'Rüya tabirleri: {c} | Chaput',
     letterTitle: '{l} Harfiyle Başlayan Rüya Tabirleri | Chaput', letterDesc: '{l} harfiyle başlayan {n} rüyanın anlamı: {ex}.',
     letterH1: '*{l} harfi* ile başlayan rüyalar',
     hubFaq: [
-      ['Rüya tabiri nedir?', 'Rüya tabiri, rüyada görülen sembollerin ne anlama geldiğini yorumlamaktır. Anadolu’da yüzyıllardır anlatılan geleneksel yorumlar var; bugün bunlara insanın kendi duygularına bakan daha psikolojik bir okuma da ekleniyor. Biz ikisini birlikte ve olumlu bir dille yazıyoruz.'],
+      ['Rüya tabiri nedir?', 'Rüya tabiri, rüyada görülen sembollerin ne anlama geldiğini yorumlamaktır. Sözlükte bir simgenin geleneksel tabirini ve rüyada nasıl karşına çıktığını birlikte ele alıyoruz. Bir anahtarı bulmakla onu kaybetmek farklı duygular uyandırabilir.'],
       ['Rüyalar gerçekten bir şey anlatır mı?', 'Rüyalar geleceği bildirmez ama gün içinde yaşadıklarını, kaygılarını ve isteklerini sık sık yansıtır. Bu yüzden bir rüyayı yorumlamak, kendini dinlemenin keyifli bir yolu olabilir.'],
       ['Rüyamı nasıl yorumlarım?', 'Önce rüyadaki en belirgin sembolü bul ve onun anlamına bak. Sonra rüyada ne hissettiğini düşün; aynı sembol korkuyla ve sevinçle görüldüğünde farklı yorumlanır. Rüyanın tamamını rüya yorumlama aracına yazarsan sembolleri senin yerine bulur.'],
       ['Rüyalar neden çabuk unutulur?', 'Uyandıktan sonraki birkaç dakika içinde rüyaların çoğu silinir. Hatırlamak istiyorsan uyanır uyanmaz telefonuna ya da bir deftere üç beş kelime not al.'],
@@ -126,8 +161,7 @@ const T = {
   en: {
     hubTitle: 'Dream Dictionary | Chaput',
     hubDesc: 'Look up a person, place or moment from your dream. If you remember a few details, describe what happened and explore how they fit together.',
-    hubEyebrow: 'Dream dictionary',
-    hubH1: 'What did you *dream about?*',
+    hubH1: '*Dream* dictionary',
     hubLead: 'Start with a detail you remember, like “I was back in my old house” or “my cat could talk.”',
     search: 'Search the dictionary', searchPh: 'For example snake, teeth, ex', searchNone: 'We couldn’t find that. Write your whole dream into the interpreter and it will look for other symbols.',
     toolTeaserTitle: 'Let’s *read your dream* together',
@@ -135,17 +169,13 @@ const T = {
     toolTeaserCta: 'Interpret my dream',
     popular: 'Explore dream meanings', cats: 'Categories', letters: 'Dream meanings from A to Z', count: '{n} dreams',
     short: 'In short', updated: 'Updated ',
-    q1: 'What {does} {t} mean?', q2: 'What could it say about your life?', q3: 'Is {t} a good or bad sign?',
-    variants: 'Different versions of this dream', related: 'Similar dreams', more: 'More from {c}', allIn: 'See all',
+    reading: 'Reading the dream', variants: 'Details you might remember', related: 'Related dreams',
     interpret: 'Write your whole dream and *we’ll read it*', interpretPh: 'In my dream ...', interpretBtn: 'Interpret',
-    pageTitle: '{T}: Meaning and Interpretation | Chaput',
-    pageDesc: '{s} {v}',
-    descTail: '{a}, {b} and more.',
-    catTitle: '{c}: Dream Meanings | Chaput', catDesc: 'Meanings of {n} dreams about {cl}. {ex} and more.',
+    catTitle: 'Dream dictionary: {c} | Chaput',
     letterTitle: 'Dream Meanings Starting with {l} | Chaput', letterDesc: '{n} dream meanings that start with {l}: {ex}.',
     letterH1: 'Dreams starting with *{l}*',
     hubFaq: [
-      ['What is dream interpretation?', 'Dream interpretation means reading what the symbols in a dream might stand for. There are old traditional readings, and there is a more personal reading that looks at how you feel right now. We write both together, in a positive way.'],
+      ['What is dream interpretation?', 'Dream interpretation means reading what the symbols in a dream might stand for. Each entry explores a familiar reading and the part the symbol played in your dream. Finding a key might feel quite different from losing one.'],
       ['Do dreams really mean something?', 'Dreams don’t predict the future, but they often reflect what you lived through, worried about or wished for during the day. Reading them can be a fun way to listen to yourself.'],
       ['How do I interpret my dream?', 'Find the strongest symbol first and read its meaning. Then think about how you felt; the same symbol reads differently when you feel scared or happy. If you write your whole dream into the dream interpreter, it finds the symbols for you.'],
       ['Why do we forget dreams so quickly?', 'Most dreams fade within minutes of waking up. If you want to remember one, jot down a few words on your phone or in a notebook as soon as you wake.'],
@@ -168,17 +198,7 @@ const T = {
 
 const fill = (s, o) => String(s).replace(/\{(\w+)\}/g, (_, k) => (o[k] ?? `{${k}}`));
 const trUpperFirst = (s, lang) => s.charAt(0).toLocaleUpperCase(lang) + s.slice(1);
-const titleCase = (s, lang) => s.split(' ').map((w, i) => (i > 0 && /^(ve|ile|ya|da|de|mi|of|a|an|the|and|about|to|in|on|your|with|for)$/i.test(w) && lang === 'en' ? w : (lang === 'tr' && i > 0 && /^(ve|ile|ya|da|de)$/.test(w) ? w : trUpperFirst(w, lang)))).join(' ');
-const lowerFirst = (s) => s.charAt(0).toLowerCase() + s.slice(1);
 const stripRuyada = (s) => s.replace(/^Rüyada\s+/, '');
-const clip = (s, n = 158) => (s.length <= n ? s : s.slice(0, s.lastIndexOf(' ', n - 1)).replace(/[,;:]$/, '') + '…');
-
-function q(lang, key, e) {
-  const t = e[lang].title;
-  if (lang === 'tr') return fill(T.tr[key], { t });
-  const lower = lowerFirst(t);
-  return fill(T.en[key], { t: lower, does: /^dreams\b/i.test(t) ? 'do' : 'does' }).replace(/^Is dreams/, 'Are dreams');
-}
 
 const conversationDreams = new Set(['text-from-an-ex', 'message-seen-no-reply', 'cant-dial-phone']);
 
@@ -212,26 +232,17 @@ function interpretForm(lang, place) {
 async function entryPage(e, lang) {
   const t = T[lang];
   const E = e[lang];
-  const modified = e.modified || e.published || updated;
+  const modified = [e.modified || e.published || updated, catalogueUpdated].sort().at(-1);
   const displayDate = new Intl.DateTimeFormat(lang === 'tr' ? 'tr-TR' : 'en-GB', {
     day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC',
   }).format(new Date(modified));
-  const other = lang === 'tr' ? 'en' : 'tr';
-  const vt = E.variants.map(([title]) => (lang === 'tr' ? trUpperFirst(stripRuyada(title), 'tr') : title));
-  const desc = clip(fill(t.pageDesc, { s: E.short, v: vt.length > 1 ? fill(t.descTail, { a: vt[0], b: lowerFirst(vt[1]) }) : '' }));
-  const parents = [...topics].filter(([, children]) => children.includes(e.id)).map(([id]) => id);
-  const related = [...new Set([...parents, ...(e.related || [])])].map((id) => byId.get(id)).filter(Boolean).slice(0, 5);
-  const sameCat = entries.filter((x) => x.cat === e.cat && x.id !== e.id && !related.includes(x));
-  // a stable but different slice of the category for each page, so every page links somewhere new
-  const start = sameCat.length ? (entries.indexOf(e) * 7) % sameCat.length : 0;
-  const more = [...sameCat.slice(start), ...sameCat.slice(0, start)].slice(0, 10);
+  const children = topics.get(e.id) || [];
+  const related = [...new Set([...(topicParents.get(e.id) || []), ...e.related, ...(incoming.get(e.id) || [])])]
+    .filter(id => !children.includes(id)).slice(0, 5).map(id => byId.get(id));
+  const letter = letterOf(e, lang);
   const c = crumbs(lang, [[BASE[lang], lang === 'tr' ? 'Rüya tabirleri' : 'Dream meanings'], [catUrl(e.cat, lang), catName(e.cat, lang)], [url(e, lang), E.title]]);
   const appCard = hook(lang, hookKind(e), 'entry');
   const dreamForm = interpretForm(lang, 'entry');
-  const variantsTitle = lang === 'tr' ? fill(t.variants, { n: E.name }) : t.variants;
-  const faq = [[q(lang, 'q1', e), `${E.short} ${E.meaning[0]}`], [q(lang, 'q3', e), E.good]];
-  if (E.variants[0]) faq.push([`${E.variants[0][0]}${lang === 'tr' ? ' ne anlama gelir?' : ': what does it mean?'}`, E.variants[0][1]]);
-
   const body = `<article class="dentry wrap wrap--narrow">
 ${c.html}
 <header class="dhead">
@@ -241,29 +252,24 @@ ${c.html}
   <div class="dmeta"><span>${esc(t.updated + displayDate)}</span>${shareButton(lang, E.title)}</div>
 </header>
 ${topicLinks(e, lang)}<section class="dsec">
-  <h2>${esc(q(lang, 'q1', e))}</h2>
-  <p>${esc(E.meaning[0])}</p>
-  <h2>${esc(t.q2)}</h2>
-  <p>${esc(E.meaning[1])}</p>
+  <h2>${esc(t.reading)}</h2>
+  ${E.meaning.map(p => `<p>${esc(p)}</p>`).join('\n  ')}
+${E.note ? `  <p>${esc(E.note)}</p>` : ''}
 </section>
 <section class="dsec">
-  <h2>${esc(variantsTitle)}</h2>
+  <h2>${esc(t.variants)}</h2>
   <div class="dvars">
 ${E.variants.map(([vt2, vx], i) => `    <div class="dvar" id="${slugify(vt2, lang)}"><h3>${esc(vt2)}</h3><p>${esc(vx)}</p></div>`).join('\n')}
   </div>
 </section>
-<section class="dsec dgood">
-  <h2>${esc(q(lang, 'q3', e))}</h2>
-  <p>${esc(E.good)}</p>
-</section>
+${related.length ? `<section class="dsec"><h2>${esc(t.related)}</h2><ul class="dcards">${related.map(x => card(x, lang)).join('')}</ul></section>` : ''}
+<nav class="dsec" aria-label="${esc(t.letters)}"><a class="tmore" href="${catUrl(e.cat, lang)}">${esc(catName(e.cat, lang))}</a> · <a class="tmore" href="${letterPath(letter, lang)}">${esc(plainTitle(fill(t.letterH1, { l: letter })))}</a></nav>
 ${(conversationDreams.has(e.id) ? [appCard, dreamForm] : [dreamForm, appCard]).join('\n')}
-${related.length ? `<section class="dsec"><h2>${esc(t.related)}</h2><ul class="dcards">${related.map((x) => card(x, lang)).join('')}</ul></section>` : ''}
-${more.length ? `<section class="dsec"><h2>${esc(fill(t.more, { c: catName(e.cat, lang) }))}</h2>${chipList(more, lang)}<a class="tmore" href="${catUrl(e.cat, lang)}">${esc(t.allIn)}</a></section>` : ''}
 </article>`;
 
   const html = page({
     lang, path: url(e, lang), alt: { tr: url(e, 'tr'), en: url(e, 'en') }, theme: 'dream',
-    title: fill(t.pageTitle, { T: titleCase(E.title, lang) }), ogTitle: E.title, description: desc,
+    title: `${E.title} | Chaput`, ogTitle: E.title, description: E.short,
     schema: [
       c.schema,
       {
@@ -271,7 +277,6 @@ ${more.length ? `<section class="dsec"><h2>${esc(fill(t.more, { c: catName(e.cat
         datePublished: e.published || updated, dateModified: modified, mainEntityOfPage: site + url(e, lang),
         author: organization, publisher: organization, about: E.name,
       },
-      { '@type': 'FAQPage', mainEntity: faq.map(([qq, a]) => ({ '@type': 'Question', name: qq, acceptedAnswer: { '@type': 'Answer', text: a } })) },
     ],
     body,
   });
@@ -279,7 +284,7 @@ ${more.length ? `<section class="dsec"><h2>${esc(fill(t.more, { c: catName(e.cat
 }
 
 // ---------- hub ----------
-const POPULAR = ['snake', 'teeth-falling-out', 'ex-partner', 'text-from-an-ex', 'cant-dial-phone', 'message-seen-no-reply', 'baby', 'being-pregnant', 'cat', 'gold', 'mouse', 'dog', 'snow', 'earthquake', 'sea', 'fish', 'crying', 'driving-a-car', 'eggs', 'olive', 'going-abroad', 'wedding-dress', 'own-wedding', 'money', 'flying', 'falling', 'deceased-mother', 'jinn', 'house', 'blood', 'hair-loss', 'black-cat', 'broken-tooth', 'own-death', 'funeral', 'rain', 'fire', 'spider', 'lice', 'bird', 'horse', 'kissing', 'crush'];
+const POPULAR = ['snake', 'teeth-falling-out', 'ex-partner', 'text-from-an-ex', 'cant-dial-phone', 'message-seen-no-reply', 'baby', 'being-pregnant', 'cat', 'gold', 'mouse', 'dog', 'snow', 'earthquake', 'sea', 'fish', 'crying', 'driving-a-car', 'eggs', 'olive', 'going-abroad', 'wedding-dress', 'own-wedding', 'money', 'flying', 'falling', 'deceased-mother', 'house', 'blood', 'hair-loss', 'black-cat', 'broken-tooth', 'own-death', 'attending-funeral', 'rain', 'fire-breaking-out', 'spider', 'lice', 'bird', 'horse', 'kissing', 'crush'];
 
 // A reader landing on the broad term can jump to a scene or follow a more specific article.
 const topics = new Map(Object.entries({
@@ -292,14 +297,20 @@ const topics = new Map(Object.entries({
   'being-pregnant': ['pregnant-woman', 'pregnant-friend', 'giving-birth'],
   'ex-partner': ['text-from-an-ex', 'ex-partner-meeting', 'ex-spouse'],
 }));
+for (const id of POPULAR) if (!byId.has(id)) throw Error('Unknown featured dream: ' + id);
+const topicParents = new Map();
 for (const [main, children] of topics) {
   for (const id of [main, ...children]) {
     if (!byId.has(id)) throw Error('Unknown dream topic: ' + id);
   }
+  for (const id of children) {
+    if (!topicParents.has(id)) topicParents.set(id, []);
+    topicParents.get(id).push(main);
+  }
 }
 function topicLinks(e, lang) {
-  const children = topics.get(e.id);
-  if (!children) return '';
+  const children = topics.get(e.id) || [];
+  if (!children.length && e[lang].variants.length < 6) return '';
   const label = lang === 'tr' ? 'Rüyanda hangisi vardı?' : 'What do you remember?';
   const sections = e[lang].variants.map(([title]) =>
     `<li><a href="#${slugify(title, lang)}">${esc(lang === 'tr' ? trUpperFirst(stripRuyada(title), lang) : title)}</a></li>`);
@@ -324,7 +335,7 @@ function searchBox(lang) {
 
 function lettersNav(lang, current) {
   const used = new Set(entries.map((e) => letterOf(e, lang)));
-  return `<nav class="dletters" aria-label="${esc(T[lang].letters)}">${ALPHA[lang].filter((l) => used.has(l)).map((l) => (l === current ? `<span aria-current="page">${l}</span>` : `<a href="${letterPath(l, lang)}">${l}</a>`)).join('')}</nav>`;
+  return `<nav class="dletters" aria-label="${esc(T[lang].letters)}">${[...ALPHA[lang], '#'].filter((l) => used.has(l)).map((l) => (l === current ? `<span aria-current="page">${l}</span>` : `<a href="${letterPath(l, lang)}">${l}</a>`)).join('')}</nav>`;
 }
 
 function catsGrid(lang) {
@@ -350,17 +361,16 @@ const faqSchema = (items) => ({ '@type': 'FAQPage', mainEntity: items.map(([qq, 
 
 async function hub(lang) {
   const t = T[lang];
-  const popular = POPULAR.filter(id => !topics.has(id)).map(id => byId.get(id)).filter(Boolean);
+  const popular = POPULAR.filter(id => !topics.has(id)).map(id => byId.get(id));
   const c = crumbs(lang, [[BASE[lang], lang === 'tr' ? 'Rüya tabirleri' : 'Dream meanings']]);
   const body = `<section class="thero wrap">
   <div class="thero__text">
     ${c.html}
-    <p class="eyebrow">${esc(t.hubEyebrow)}</p>
     <h1>${rich(t.hubH1)}</h1>
     <p class="lead">${esc(t.hubLead)}</p>
     ${searchBox(lang)}
   </div>
-  ${figure('moonpillow', t.hubEyebrow, 'hl--hero')}
+  ${figure('moonpillow', plainTitle(t.hubH1), 'hl--hero')}
 </section>
 <div class="wrap">
 <section class="dsec"><h2>${lang === 'tr' ? 'Konusuna göre rüya tabirleri' : 'Dream meanings by subject'}</h2>${chipList([...topics.keys()].map(id => byId.get(id)), lang)}</section>
@@ -375,7 +385,7 @@ ${hook(lang, 'default', 'hub')}
   await write(BASE[lang], page({
     lang, path: BASE[lang], alt: { tr: BASE.tr, en: BASE.en }, theme: 'dream', ogType: 'website',
     title: t.hubTitle, description: t.hubDesc,
-    schema: [c.schema, { '@type': 'CollectionPage', name: plainTitle(t.hubH1), url: site + BASE[lang], inLanguage: lang, publisher: organization }, faqSchema(t.hubFaq)],
+    schema: [c.schema, { '@type': 'CollectionPage', dateModified: catalogueUpdated, name: plainTitle(t.hubH1), url: site + BASE[lang], inLanguage: lang, publisher: organization }, faqSchema(t.hubFaq)],
     body, scripts: ['/assets/tools/dream-match.js', '/assets/tools/dreams.js'],
   }));
 }
@@ -387,20 +397,31 @@ async function category(cat, lang) {
   if (!list.length) return;
   const name = catName(cat, lang);
   const c = crumbs(lang, [[BASE[lang], lang === 'tr' ? 'Rüya tabirleri' : 'Dream meanings'], [catUrl(cat, lang), name]]);
+  const groups = new Map();
+  for (const e of list) {
+    const letter = letterOf(e, lang);
+    if (!groups.has(letter)) groups.set(letter, []);
+    groups.get(letter).push(e);
+  }
+  const letterLabel = l => plainTitle(fill(t.letterH1, { l }));
+  const description = CATS[cat][lang][2];
+  const heading = lang === 'tr' ? 'Rüya sözlüğünde ' + name.toLocaleLowerCase(lang) : 'Dream dictionary: ' + name;
   const body = `<section class="dlist wrap">
 ${c.html}
 <p class="eyebrow">${esc(fill(t.count, { n: list.length }))}</p>
-<h1>${esc(name)}</h1>
+<h1>${esc(heading)}</h1>
+<p class="lead">${esc(description)}</p>
 ${searchBox(lang)}
-<ul class="dcards">${list.map((e) => card(e, lang)).join('')}</ul>
+<nav class="dletters" aria-label="${esc(t.letters)}">${[...groups.keys()].map(l => `<a href="#group-${l}">${l}</a>`).join('')}</nav>
+${[...groups].map(([l, group]) => `<section class="dsec" id="group-${l}"><h2>${l}</h2><ul class="dcards">${group.map(e => card(e, lang)).join('')}</ul><a class="tmore" href="${letterPath(l, lang)}">${esc(letterLabel(l))}</a></section>`).join('\n')}
 <section class="dsec"><h2>${esc(t.cats)}</h2>${catsGrid(lang)}</section>
 ${hook(lang, cat === 'people' ? 'people' : cat === 'strange' ? 'strange' : 'default', 'category')}
 </section>`;
   await write(catUrl(cat, lang), page({
     lang, path: catUrl(cat, lang), alt: { tr: catUrl(cat, 'tr'), en: catUrl(cat, 'en') }, theme: 'dream', ogType: 'website',
     title: fill(t.catTitle, { c: name }),
-    description: clip(fill(t.catDesc, { c: name, cl: name.toLowerCase(), n: list.length, ex: list.slice(0, 3).map((e) => e[lang].title).join(', ') })),
-    schema: [c.schema, { '@type': 'CollectionPage', name, url: site + catUrl(cat, lang), inLanguage: lang }],
+    description,
+    schema: [c.schema, { '@type': 'CollectionPage', dateModified: catalogueUpdated, name: heading, description, url: site + catUrl(cat, lang), inLanguage: lang }],
     body, scripts: ['/assets/tools/dream-match.js', '/assets/tools/dreams.js'],
   }));
 }
@@ -424,8 +445,8 @@ ${hook(lang, 'default', 'letter')}
 </section>`;
   await write(path, page({
     lang, path, alt: { tr: trHas ? letterPath(l, 'tr') : undefined, en: enHas ? letterPath(l, 'en') : undefined }, theme: 'dream', ogType: 'website',
-    title: fill(t.letterTitle, { l }), description: clip(fill(t.letterDesc, { l, n: list.length, ex: list.slice(0, 4).map((e) => e[lang].title).join(', ') })),
-    schema: [c.schema], body,
+    title: fill(t.letterTitle, { l }), description: fill(t.letterDesc, { l, n: list.length, ex: list.slice(0, 3).map(e => e[lang].name).join(', ') }),
+    schema: [c.schema, { '@type': 'CollectionPage', dateModified: catalogueUpdated, name: plainTitle(fill(t.letterH1, { l })), url: site + path, inLanguage: lang }], body,
   }));
 }
 

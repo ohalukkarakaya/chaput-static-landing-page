@@ -29,7 +29,7 @@
           "Ekranda adını görüp telefonu cebine koyduysan, o konuşmaya yeniden girip girmeyeceğini seçmek sende. Rüyada bu seçimi yapmak nasıl hissettirdi?"
         ]
       ],
-      "good": "Tatlı bir heyecanla da huzursuz uyanarak da bitebilir. Rüya eski sevgilinin sana yazacağını söylemez. Sana kalan duygu, o ilişkiyi bugün nasıl hatırladığına dair bir ipucu olabilir.",
+      "note": "Tatlı bir heyecanla da huzursuz uyanarak da bitebilir. Rüya eski sevgilinin sana yazacağını söylemez. Sana kalan duygu, o ilişkiyi bugün nasıl hatırladığına dair bir ipucu olabilir.",
       "match": [
         "eski sevgiliden mesaj almak",
         "eski sevgilimden mesaj aldım",
@@ -61,7 +61,7 @@
           "You recognised the name and got on with your day. Did that feel easy, or did you spend the rest of the dream wondering what the message said?"
         ]
       ],
-      "good": "The dream might leave you smiling or unsettled. It can tell you something about your feelings without predicting whether your ex will actually get in touch.",
+      "note": "The dream might leave you smiling or unsettled. It can tell you something about your feelings without predicting whether your ex will actually get in touch.",
       "match": [
         "a text from my ex",
         "my ex texted me",

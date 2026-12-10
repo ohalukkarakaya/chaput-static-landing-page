@@ -325,7 +325,7 @@
       "snake-bite",
       "killing-a-snake",
       "lizard",
-      "sahmeran"
+      "mythical-creatures"
     ],
     "tr": {
       "name": "Yılan",
@@ -338,30 +338,30 @@
       "variants": [
         [
           "Rüyada evde yılan görmek",
-          "Evde yılan, ev içinde bir değişikliğe ya da yenilenmeye işaret sayılır. Taşınma ya da düzen değişikliği olabilir."
+          "Kapıyı açınca geri mi çekildin, yoksa yılanın çıkacağı bir yol mu aradın? Evde karşılaşmak, güvende hissettiğin bir yerde ansızın tetikte olmayı akla getirebilir."
         ],
         [
           "Rüyada büyük yılan görmek",
-          "Kocaman bir yılan, büyük bir fırsat ya da güçlü bir dönüşüm olarak yorumlanır."
+          "Kocaman olduğu hâlde kıpırdamayan bir yılanı uzaktan izlemek merak uyandırabilir. Yolunu kapladıysa, rüyanın ağırlığı geçecek yer bulamamanda olabilir."
         ],
         [
           "Rüyada küçük yılan görmek",
-          "Küçük yılan, kolayca halledilecek ufak bir sorun diye okunur."
+          "Otların arasında kaybolan küçük bir yılanı gözden kaçırmamak için uğraşmış olabilirsin. Bazen insanı geren şey onun boyu değil, nerede olduğunu bilememektir."
         ],
         [
           "Rüyada çok sayıda yılan görmek",
-          "Bir sürü yılan, aynı anda birçok şeyin değiştiği hareketli bir dönem olarak yorumlanır."
+          "Hepsini birden gözünle takip etmeye çalıştıysan, gün içinde dikkatini birkaç yere bölmek zorunda kaldığın bir anı hatırlayabilirsin."
         ],
         [
           "Rüyada yılanın kovalaması",
-          "Seni kovalayan yılan, ertelediğin bir konunun artık ele alınmak istediğini anlatır."
+          "Peşinden geldiğini ne zaman fark ettin? Arkana baktığın anla saklanacak yer bulduğun an arasındaki duygu, rüyanın sende bıraktığı izi açıklayabilir."
         ],
         [
           "Rüyada yılan deri değiştirmesi",
-          "Deri değiştiren yılan, eskiyi bırakıp tazelenmenin en açık işareti sayılır."
+          "Yerde yalnızca eski deriyi bulduysan, seni düşündüren şey çoktan olup bitmiş bir değişim olabilir. Yılanı izlediysen o değişimin nasıl gerçekleştiği aklında kalmış olabilir."
         ]
       ],
-      "good": "Sakin uyandıysan rüyayı merakla hatırlaman da mümkün. Tek başına yılan görmek, çevrende bir düşman olduğu sonucunu vermez.",
+      "note": "Sakin uyandıysan rüyayı merakla hatırlaman da mümkün. Tek başına yılan görmek, çevrende bir düşman olduğu sonucunu vermez.",
       "match": [
         "yılan",
         "yılanlar",
@@ -383,30 +383,30 @@
       "variants": [
         [
           "A snake in the house",
-          "A snake at home points to change or renewal in the household, maybe a move or a new routine."
+          "Did you back out of the room or open the door to let the snake out? Meeting it at home can bring up the surprise of feeling on guard in a familiar place."
         ],
         [
           "A huge snake",
-          "A big snake is read as a major opportunity or a powerful transformation."
+          "A huge snake resting at a distance might be fascinating. If it stretched across the whole path, what stayed with you may be the lack of a way past."
         ],
         [
           "A small snake",
-          "A little snake means a small problem that is easy to fix."
+          "A small snake can disappear into the grass in a second. Losing sight of it might have felt more unsettling than first spotting it."
         ],
         [
           "Many snakes",
-          "Lots of snakes point to a busy time when many things change at once."
+          "Trying to keep track of several snakes at once may feel familiar if several things have been asking for your attention lately."
         ],
         [
           "A snake chasing you",
-          "Being chased suggests something you put off now wants your attention."
+          "When did you realise it was following you? Looking back to check and finally finding somewhere to hide can leave very different feelings on waking."
         ],
         [
           "A snake shedding its skin",
-          "A shedding snake is the clearest sign of leaving the old behind and starting fresh."
+          "Finding an empty snakeskin can suggest noticing a change after the fact. Watching the snake shed it puts you there while the change happens."
         ]
       ],
-      "good": "You can wake up curious, too. Seeing a snake in a dream tells you little about the intentions of the people around you.",
+      "note": "You can wake up curious, too. Seeing a snake in a dream tells you little about the intentions of the people around you.",
       "match": [
         "snake",
         "snakes",
@@ -417,7 +417,7 @@
         "boa"
       ]
     },
-    "modified": "2026-12-08"
+    "modified": "2026-12-10"
   },
   {
     "id": "black-snake",
@@ -463,7 +463,7 @@
   {
     "id": "white-snake",
     "cat": "creatures",
-    "related": ["snake", "black-snake", "sahmeran"],
+    "related": ["snake", "black-snake", "mythical-creatures"],
     "tr": {
       "name": "Beyaz yılan",
       "title": "Rüyada beyaz yılan görmek",
@@ -785,7 +785,7 @@
   {
     "id": "dinosaur",
     "cat": "creatures",
-    "related": ["dragon", "crocodile", "lizard", "giant"],
+    "related": ["mythical-creatures", "crocodile", "lizard", "being-a-giant"],
     "tr": {
       "name": "Dinozor",
       "title": "Rüyada dinozor görmek",

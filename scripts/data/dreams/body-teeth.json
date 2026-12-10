@@ -32,7 +32,7 @@
           "Bir eksik var mı diye tekrar tekrar saydıysan, rüyadaki his her şeyin yerli yerinde olduğundan emin olmak istemeye benzeyebilir."
         ]
       ],
-      "good": "Dişle ilgili bir rüya bir hastalık veya kayıp haberi vermez. O görüntünün sende bıraktığı hissi kendi hayatınla ilişkilendirebilirsin.",
+      "note": "Dişle ilgili bir rüya bir hastalık veya kayıp haberi vermez. O görüntünün sende bıraktığı hissi kendi hayatınla ilişkilendirebilirsin.",
       "match": [
         "diş görmek",
         "diş gördüm",
@@ -62,7 +62,7 @@
           "If you counted again to make sure none were missing, the scene may recall wanting to check for yourself that everything was in its place."
         ]
       ],
-      "good": "A dream about teeth cannot predict illness or loss. Your feelings about the image are a more useful starting point.",
+      "note": "A dream about teeth cannot predict illness or loss. Your feelings about the image are a more useful starting point.",
       "match": [
         "teeth",
         "seeing teeth",

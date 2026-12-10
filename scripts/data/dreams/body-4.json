@@ -181,6 +181,7 @@
   },
   {
     "id": "miscarriage",
+    "modified": "2026-12-10",
     "cat": "body",
     "related": [
       "being-pregnant",
@@ -190,27 +191,27 @@
     "tr": {
       "name": "Düşük yapmak",
       "title": "Rüyada düşük yapmak",
-      "short": "Rüyada düşük yapmak, bir plan ya da umutla ilgili kaygıya yorumlanır; gerçek bir kaybın habercisi sayılmaz ve yeniden başlamayı anlatır.",
+      "short": "Rüyada düşük yapmak, kaybetme korkusunu veya yaşadığın bir kaybı akla getirebilir. Rüya, bir gebeliğin sonucunu göstermez.",
       "meaning": [
-        "Bu rüya insanı çok üzebilir, o yüzden önce şunu söylemek gerekir: tabirlerde düşük rüyası gerçek bir kaybın işareti sayılmaz. Eski yorumlarda yarım kalan bir işe, ertelenen bir plana ya da bir kaygının dile gelmesine yorulur. Ardından gelen yeni bir başlangıç da hep yorumun parçasıdır.",
-        "Hamileysen bu rüyayı görmek çok yaygındır ve genelde bebeğini ne kadar önemsediğini gösterir. Hamile değilsen, emek verdiğin bir şeyin olmayacağından korkuyor olabilirsin. Bu korkuyu güvendiğin biriyle paylaşmak iyi gelir. Kaygıların gerçek dışı değil, ama rüyan bir kehanet de değil."
+        "Uyandığında aklında kalan ilk şey bir görüntü, birinin sesi ya da yanında kimsenin olmayışı olabilir. Hangisini anlatmak istiyorsan oradan başlayabilirsin.",
+        "Benzer bir kayıp yaşadıysan rüya bir anıyı canlandırmış olabilir. Kendi deneyiminle uyuşmayan bir tabire anlam vermek zorunda değilsin."
       ],
       "variants": [
         [
           "Rüyada hamileyken düşük yaptığını görmek",
-          "Hamilelikte bu rüya, bebeğine duyduğun sevginin ve onu koruma isteğinin dile gelmesidir. Kaygılarını doktorunla ya da sevdiklerinle konuşmak içini rahatlatır."
+          "Uyandığında kaygının sürmesi anlaşılır. Bu sahne gebeliğin nasıl ilerlediği hakkında bilgi vermez."
         ],
         [
           "Rüyada düşükten sonra yeniden hamile kalmak",
-          "Ardından yeniden hamile kalmak, bir planın ikinci kez ve daha sağlam şekilde başlamasına yorulur."
+          "Rüyada iki sahne arasında ne hissettiğine bakabilirsin. Yeniden hamile olduğunu öğrenmek sevinç kadar çekingenlik de uyandırmış olabilir."
         ],
         [
           "Rüyada başkasının düşük yapması",
-          "Yakın birinin düşük yaptığını görmek, onun için duyduğun endişeye ve ona destek olma isteğine yorulur."
+          "Yanında oturmak ya da söyleyecek söz aramak, önemsediğin birine nasıl destek olacağını düşünmenle ilgili olabilir."
         ],
         [
           "Rüyada düşük yapıp ağlamak",
-          "Rüyada ağlamak, içinde biriken üzüntünün boşalmasına yorulur. Uyandığında daha hafif hissedebilirsin."
+          "Aklında en çok ağladığın yer veya yanındaki kişi kalmış olabilir. Yorum ararken o anda neye ihtiyaç duyduğundan başlayabilirsin."
         ]
       ],
       "good": "Kötüye yorulmaz. Kaygıyı anlatır ve ardından gelecek yeni bir başlangıca işaret eder.",
@@ -225,27 +226,27 @@
     "en": {
       "name": "Miscarriage",
       "title": "Dreaming of a miscarriage",
-      "short": "A miscarriage dream is read as worry about a plan or hope, not as a sign of real loss, and it points toward starting again.",
+      "short": "A dream about miscarriage may bring up fear of loss or memories of a loss you have lived through. It cannot predict the outcome of a pregnancy.",
       "meaning": [
-        "This dream can be very upsetting, so it's worth saying first: dream books don't treat it as a sign of an actual loss. Traditionally it points to an unfinished task, a postponed plan or a worry finding its voice. A new beginning afterwards is always part of the reading.",
-        "If you're pregnant, this dream is very common and usually shows how much you care about your baby. If you're not, you may be afraid that something you've put your heart into won't work out. Sharing that fear with someone you trust helps. Your worries are real, but the dream isn't a prediction."
+        "You might wake with a vivid image, the sound of someone’s voice or the memory of being alone. Start with whichever part you find yourself wanting to describe.",
+        "If you have experienced a loss, the dream may have brought back a memory. You can set aside any interpretation that feels far removed from your own experience."
       ],
       "variants": [
         [
           "Dreaming of a miscarriage while pregnant",
-          "During pregnancy this dream is your love and protectiveness speaking. Talking your worries through with your doctor or loved ones can ease your mind."
+          "It can take a while for the fear to fade after you wake. The scene cannot tell you how a pregnancy is progressing."
         ],
         [
           "Getting pregnant again after a miscarriage",
-          "Becoming pregnant again is read as a plan starting a second time, on firmer ground."
+          "Think back to the change between the two scenes. Discovering another pregnancy in the dream might have felt hopeful, frightening or both."
         ],
         [
           "Someone else having a miscarriage",
-          "Seeing someone close lose a pregnancy points to worry for them and a wish to support them."
+          "Sitting with the person or trying to find words may bring up what it feels like to support someone you care about."
         ],
         [
           "Crying after a miscarriage in the dream",
-          "Crying in the dream is read as stored-up sadness being released. You may wake feeling lighter."
+          "You may remember where you were crying or who stayed beside you. What you needed from them can be a place to start."
         ]
       ],
       "good": "Not a bad sign. It reflects worry and points to a fresh start ahead.",

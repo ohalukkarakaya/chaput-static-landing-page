@@ -2,7 +2,7 @@
 
 .tools { --card-r: 20px; }
 .tools .top { background: color-mix(in srgb, var(--bg) 90%, white); box-shadow: 0 1px 0 var(--line); }
-.tools .top__nav a[aria-current="page"] { opacity: 1; font-weight: 500; }
+.tools .top__nav a[aria-current] { opacity: 1; font-weight: 500; }
 .tmain { padding-top: calc(var(--top) + 8px); min-height: 70vh; }
 .sr { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
 
@@ -16,6 +16,7 @@
 .thero { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr); align-items: center; gap: clamp(16px, 4vw, 56px); padding-top: clamp(24px, 4vw, 48px); padding-bottom: clamp(16px, 3vw, 36px); }
 .thero h1 { font-size: clamp(34px, 4.6vw, 58px); margin-bottom: 16px; }
 .thero h1 em, .dlist h1 em { color: var(--accent); }
+.tools .hl { aspect-ratio: 5 / 4; }
 .hl--hero { max-width: 520px; justify-self: center; margin: -30px 0; }
 
 /* buttons */
@@ -46,6 +47,7 @@
 .dsec h2 + p, .dsec p + h2 { margin-top: 0; }
 .dsec p { color: var(--ink); font-size: 17px; line-height: 1.7; max-width: 40em; }
 .dsec p + h2 { margin-top: 36px; }
+.dsec p + p { margin-top: 12px; }
 .tmore { display: inline-block; margin-top: 16px; font-size: 14px; font-weight: 500; color: var(--accent); text-decoration: none; }
 .tmore:hover { text-decoration: underline; text-underline-offset: 3px; }
 
@@ -179,6 +181,7 @@
 .zdaily__head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 14px; }
 .zdaily__head h2 { font-size: clamp(22px, 2.6vw, 30px); margin: 0; }
 .zdaily__date { font-size: 13px; color: var(--ink-2); }
+.zdaily__tabs[hidden] { display: none; }
 .zdaily__tabs { display: flex; gap: 4px; margin-bottom: 16px; border-bottom: 1px solid var(--line); }
 .zdaily__tabs button { border: 0; background: none; font: inherit; font-size: 14px; padding: 10px 12px; color: var(--ink-2); cursor: pointer; border-bottom: 2px solid transparent; margin-bottom: -1px; }
 .zdaily__tabs button[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--accent); font-weight: 500; }

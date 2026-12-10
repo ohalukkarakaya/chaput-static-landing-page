@@ -256,26 +256,26 @@
       "variants": [
         [
           "Rüyada eski sevgilinle konuşmak",
-          "Konuşmak, geçmişle ilgili kafanda kalan bir sorunun cevabını bulacağına ve rahatlayacağına yorulur."
+          "Tam olarak ne söylediğini hatırlıyor musun? Konuşmada ilk kez dile getirdiğin bir şey varsa, o cümle bugün geçmişe nasıl baktığını anlatabilir."
         ],
         [
           "Rüyada eski sevgilinin seni özlemesi",
-          "Bu rüya genelde değer görme isteğini anlatır. Kendine gösterdiğin ilgiyi artırmanın zamanı olabilir."
+          "Özlediğini söyleyen onun rüyandaki hâliydi. Bu sözü duyunca hissettiğin rahatlama ya da şaşkınlık, aranızda en çok neyin eksik kaldığını düşündürebilir."
         ],
         [
           "Rüyada eski sevgilinin evlendiğini görmek",
-          "Onun evlenmesi, senin için o sayfanın tamamen kapanacağına ve yeni bir döneme geçeceğine işaret eder."
+          "Düğüne davetli miydin, haberi uzaktan mı aldın? Biri seni eski çevrenin içine koyar, diğeri o hayatı artık dışarıdan izlemenin nasıl hissettirdiğini hatırlatabilir."
         ],
         [
           "Rüyada eski sevgiliyle barışmak",
-          "Barışmak, eski bir kırgınlığı içinde affetmen ve hafiflemen olarak yorumlanır."
+          "Barışınca en çok neyi özlediğini fark ettin? Bazen akılda kalan, birlikte bir yere yürümek veya birinin gününün nasıl geçtiğini sorması kadar sıradan bir andır."
         ],
         [
           "Rüyada eski sevgilinin ağlaması",
-          "Ağlayan eski sevgili, o dönemle ilgili pişmanlıkların ya da sitemlerin yatışacağına yorulur."
+          "Onu teselli etmeye çalıştıysan ilişkide eskiden üstlendiğin bir rolü hatırlamış olabilirsin. Uzakta durduysan aranıza koyduğun mesafe daha çok şey anlatabilir."
         ]
       ],
-      "good": "Eski sevgilini görmek, onun geri döneceğine ya da senin ona yazman gerektiğine dair bir haber değildir. Özlem de rahatlama da bu rüyaya sığar.",
+      "note": "Eski sevgilini görmek, onun geri döneceğine ya da senin ona yazman gerektiğine dair bir haber değildir. Özlem de rahatlama da bu rüyaya sığar.",
       "match": [
         "eski sevgili",
         "eski sevgilim",
@@ -296,26 +296,26 @@
       "variants": [
         [
           "Talking with your ex",
-          "You'll find an answer to an old question and feel lighter."
+          "Can you remember a particular line? Something you finally got to say may tell you how you see the relationship now."
         ],
         [
           "Your ex missing you",
-          "Usually reflects your wish to feel valued. Time to give yourself more of that attention."
+          "Hearing “I miss you” might have been comforting, awkward or both. Your reaction is something you can explore even if you have no idea how your ex feels today."
         ],
         [
           "Your ex getting married",
-          "That chapter closing for good and a new one opening for you."
+          "Were you at the wedding, or did someone tell you about it? Being back among old friends can feel quite different from hearing their news at a distance."
         ],
         [
           "Getting back together with your ex",
-          "Forgiving an old hurt in your own heart."
+          "What did you enjoy about being together again? Sometimes what you miss is as ordinary as the walk home or having someone ask how your day went."
         ],
         [
           "Your ex crying",
-          "Regrets or old blame from that time settling down."
+          "If you rushed to comfort your ex, you may remember often doing that when you were together. Watching from a distance might bring up how much has changed since."
         ]
       ],
-      "good": "The dream cannot tell you whether your ex will come back. Missing someone and feeling glad that things have moved on are both possible reactions.",
+      "note": "The dream cannot tell you whether your ex will come back. Missing someone and feeling glad that things have moved on are both possible reactions.",
       "match": [
         "ex",
         "my ex",
@@ -326,7 +326,7 @@
         "former partner"
       ]
     },
-    "modified": "2026-12-08"
+    "modified": "2026-12-10"
   },
   {
     "id": "ex-partner-meeting",

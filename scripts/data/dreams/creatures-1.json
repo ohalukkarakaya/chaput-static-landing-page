@@ -43,7 +43,7 @@
   {
     "id": "pigeon",
     "cat": "creatures",
-    "related": ["bird", "dove", "bird-in-house", "bird-nest"],
+    "related": ["bird", "bird-in-house", "bird-nest", "seagull"],
     "tr": {
       "name": "Güvercin",
       "title": "Rüyada güvercin görmek",
@@ -84,7 +84,7 @@
   {
     "id": "crow",
     "cat": "creatures",
-    "related": ["bird", "owl", "dead-bird", "raven"],
+    "related": ["bird", "owl", "dead-bird"],
     "tr": {
       "name": "Karga",
       "title": "Rüyada karga görmek",
@@ -246,7 +246,7 @@
   {
     "id": "parrot",
     "cat": "creatures",
-    "related": ["bird", "canary", "talking"],
+    "related": ["bird", "canary", "talking-animals"],
     "tr": {
       "name": "Papağan",
       "title": "Rüyada papağan görmek",
@@ -287,7 +287,7 @@
   {
     "id": "peacock",
     "cat": "creatures",
-    "related": ["bird", "swan", "feathers"],
+    "related": ["bird", "swan"],
     "tr": {
       "name": "Tavus kuşu",
       "title": "Rüyada tavus kuşu görmek",
@@ -367,7 +367,7 @@
   {
     "id": "stork",
     "cat": "creatures",
-    "related": ["bird", "baby", "bird-nest", "pregnancy"],
+    "related": ["bird", "baby", "bird-nest", "being-pregnant"],
     "tr": {
       "name": "Leylek",
       "title": "Rüyada leylek görmek",
@@ -529,7 +529,7 @@
   {
     "id": "nightingale",
     "cat": "creatures",
-    "related": ["bird", "canary", "rose", "singing"],
+    "related": ["bird", "canary", "rose", "song-in-dream"],
     "tr": {
       "name": "Bülbül",
       "title": "Rüyada bülbül görmek",
@@ -607,7 +607,7 @@
   {
     "id": "chicken",
     "cat": "creatures",
-    "related": ["rooster", "chick", "bird-eggs", "farm"],
+    "related": ["rooster", "chick", "bird-eggs", "village"],
     "tr": {
       "name": "Tavuk",
       "title": "Rüyada tavuk görmek",
@@ -648,7 +648,7 @@
   {
     "id": "rooster",
     "cat": "creatures",
-    "related": ["chicken", "chick", "morning"],
+    "related": ["chicken", "chick", "sunrise"],
     "tr": {
       "name": "Horoz",
       "title": "Rüyada horoz görmek",

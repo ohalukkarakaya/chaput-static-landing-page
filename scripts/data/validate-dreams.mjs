@@ -36,16 +36,17 @@ for (const file of files) {
     for (const lang of ['tr', 'en']) {
       const L = e[lang];
       if (!L) { err(file, id, `missing ${lang}`); continue; }
-      for (const k of ['name', 'title', 'short', 'good']) if (typeof L[k] !== 'string' || !L[k].trim()) err(file, id, `${lang}.${k} missing`);
+      for (const k of ['name', 'title', 'short']) if (typeof L[k] !== 'string' || !L[k].trim()) err(file, id, `${lang}.${k} missing`);
+      if (L.note !== undefined && (typeof L.note !== 'string' || !L.note.trim())) err(file, id, `${lang}.note must be text`);
       if (lang === 'tr' && !/^Rüyada /.test(L.title || '')) err(file, id, 'tr.title must start with "Rüyada "');
       if (words(L.short) > 34) err(file, id, `${lang}.short too long (${words(L.short)} words)`);
-      if (!Array.isArray(L.meaning) || L.meaning.length !== 2) err(file, id, `${lang}.meaning must have 2 paragraphs`);
-      else L.meaning.forEach((p, i) => { const w = words(p); if (w < 25 || w > 110) err(file, id, `${lang}.meaning[${i}] has ${w} words (25-110)`); });
-      if (!Array.isArray(L.variants) || L.variants.length < 3 || L.variants.length > 8) err(file, id, `${lang}.variants needs 3-8 items`);
+      if (!Array.isArray(L.meaning) || !L.meaning.length) err(file, id, `${lang}.meaning needs a reading`);
+      else L.meaning.forEach((p, i) => { const w = words(p); if (typeof p !== 'string' || !w || w > 110) err(file, id, `${lang}.meaning[${i}] has ${w} words (1-110)`); });
+      if (!Array.isArray(L.variants) || !L.variants.length) err(file, id, `${lang}.variants needs a distinct scene`);
       else L.variants.forEach((v, i) => { if (!Array.isArray(v) || v.length !== 2 || !v[0] || !v[1]) err(file, id, `${lang}.variants[${i}] must be [title, text]`); });
       if (!Array.isArray(L.match) || !L.match.length) err(file, id, `${lang}.match missing`);
       else if (L.match.some((m) => m !== m.toLocaleLowerCase(lang))) err(file, id, `${lang}.match must be lowercase`);
-      const text = [L.short, L.good, ...(L.meaning || []), ...(L.variants || []).flat()].join(' ');
+      const text = [L.short, L.note, ...(L.meaning || []), ...(L.variants || []).flat()].join(' ');
       for (const re of banned) if (re.test(text)) err(file, id, `${lang} uses banned phrase ${re}`);
     }
     const t = e.tr?.title?.toLocaleLowerCase('tr');

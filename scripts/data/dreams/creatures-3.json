@@ -515,7 +515,7 @@
   {
     "id": "goldfish",
     "cat": "creatures",
-    "related": ["fish", "aquarium", "lake"],
+    "related": ["fish", "lake", "pet-animal"],
     "tr": {
       "name": "Japon balığı",
       "title": "Rüyada japon balığı görmek",

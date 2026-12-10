@@ -92,7 +92,7 @@
       "getting-married",
       "trying-on-wedding-dress",
       "engagement",
-      "dancing"
+      "wedding-hall"
     ],
     "tr": {
       "name": "Kendi düğünün",
@@ -182,7 +182,7 @@
     "related": [
       "own-wedding",
       "getting-married",
-      "dancing",
+      "wedding-hall",
       "reunion"
     ],
     "tr": {
@@ -267,7 +267,7 @@
     "related": [
       "getting-married",
       "own-wedding",
-      "receiving-gift",
+      "gift",
       "holding-hands"
     ],
     "tr": {
@@ -352,7 +352,7 @@
     "related": [
       "own-wedding",
       "getting-married",
-      "shopping",
+      "shopping-mall",
       "engagement"
     ],
     "tr": {
@@ -1455,8 +1455,7 @@
     "related": [
       "hugging",
       "laughing-with-friends",
-      "making-up",
-      "visiting-someone"
+      "making-up"
     ],
     "tr": {
       "name": "Kavuşmak",
@@ -1539,8 +1538,8 @@
     "cat": "events",
     "related": [
       "reunion",
-      "dancing",
-      "birthday-party",
+      "best-friend",
+      "birthday-cake",
       "hugging"
     ],
     "tr": {

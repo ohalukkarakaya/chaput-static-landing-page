@@ -491,8 +491,7 @@
       "full-moon",
       "crescent-moon",
       "night",
-      "stars",
-      "blood-moon"
+      "stars"
     ],
     "tr": {
       "name": "Ay",
@@ -571,8 +570,7 @@
     "related": [
       "moon",
       "crescent-moon",
-      "night",
-      "blood-moon"
+      "night"
     ],
     "tr": {
       "name": "Dolunay",
@@ -1123,8 +1121,7 @@
     "related": [
       "sun",
       "moon",
-      "darkness",
-      "blood-moon"
+      "darkness"
     ],
     "tr": {
       "name": "Tutulma",
@@ -1288,7 +1285,7 @@
     "id": "volcano",
     "cat": "nature",
     "related": [
-      "fire",
+      "fire-breaking-out",
       "earthquake",
       "smoke",
       "mountain"
@@ -1368,10 +1365,10 @@
     "id": "wildfire",
     "cat": "nature",
     "related": [
-      "fire",
+      "fire-breaking-out",
       "smoke",
       "forest",
-      "drought"
+      "being-thirsty"
     ],
     "tr": {
       "name": "Orman yangını",
@@ -1448,7 +1445,7 @@
     "id": "smoke",
     "cat": "nature",
     "related": [
-      "fire",
+      "fire-breaking-out",
       "wildfire",
       "fog",
       "volcano"
@@ -1528,7 +1525,6 @@
       "snow",
       "winter",
       "being-cold",
-      "glacier",
       "lake"
     ],
     "tr": {

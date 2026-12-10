@@ -1464,7 +1464,7 @@
     "related": [
       "winning-lottery",
       "losing-money",
-      "receiving-gift",
+      "gift",
       "searching-for-something"
     ],
     "tr": {
@@ -1546,12 +1546,10 @@
     "cat": "events",
     "related": [
       "finding-money",
-      "receiving-gift",
-      "being-famous",
+      "gift",
+      "going-viral",
       "losing-money",
-      "number-7",
-      "seeing-numbers",
-      "colour-gold"
+      "gold"
     ],
     "tr": {
       "name": "Piyango çıkması",

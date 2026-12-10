@@ -38,7 +38,7 @@
           "Dişlerin toz gibi dağılması yorgunluğu ve biraz dinlenme ihtiyacını anlatır. Kendine biraz yavaşlama izni vermen gerektiğini söyleyebilir."
         ]
       ],
-      "good": "Bu rüya sevdiğin birine kötü bir şey olacağını haber vermez. Sarsıcı bir görüntünün akılda kalması anlaşılır bir şey.",
+      "note": "Bu rüya sevdiğin birine kötü bir şey olacağını haber vermez. Sarsıcı bir görüntünün akılda kalması anlaşılır bir şey.",
       "match": [
         "diş düşmesi",
         "diş dökülmesi",
@@ -80,7 +80,7 @@
           "Teeth breaking into powder tend to reflect tiredness. It may be a hint to slow down and rest for a while."
         ]
       ],
-      "good": "A dream about teeth cannot tell you that someone you love is in danger. A startling image can stick with you simply because it felt so vivid.",
+      "note": "A dream about teeth cannot tell you that someone you love is in danger. A startling image can stick with you simply because it felt so vivid.",
       "match": [
         "teeth falling out",
         "tooth fell out",

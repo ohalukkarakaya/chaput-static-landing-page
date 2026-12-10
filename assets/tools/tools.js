@@ -2,6 +2,25 @@
 (function () {
   try { localStorage.setItem('chaput_site_language', document.documentElement.lang === 'tr' ? 'tr' : 'en'); } catch (_) {}
 
+  // Detail pages keep their illustration below the reading.
+  const figures = document.querySelectorAll('[data-hairline]');
+  function loadFigures() {
+    const script = document.createElement('script');
+    script.src = '/assets/home/hairline/hairline.js?v=15';
+    document.head.append(script);
+  }
+  if (figures.length && !document.querySelector('script[src*="/home/hairline/hairline.js"]')) {
+    if ('IntersectionObserver' in window) {
+      const observer = new IntersectionObserver(entries => {
+        if (entries.some(entry => entry.isIntersecting)) {
+          observer.disconnect();
+          loadFigures();
+        }
+      }, { rootMargin: '350px' });
+      figures.forEach(figure => observer.observe(figure));
+    } else loadFigures();
+  }
+
   window.chaputShare = function (btn, text, url) {
     url = url || location.href.split('#')[0];
     if (navigator.share) {

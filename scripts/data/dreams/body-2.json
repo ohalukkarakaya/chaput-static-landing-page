@@ -517,7 +517,7 @@
   {
     "id": "blindness",
     "cat": "body",
-    "related": ["eyes", "being-lost", "unable-to-speak"],
+    "related": ["eyes", "getting-lost", "unable-to-speak"],
     "tr": {
       "name": "Kör olmak",
       "title": "Rüyada kör olmak",

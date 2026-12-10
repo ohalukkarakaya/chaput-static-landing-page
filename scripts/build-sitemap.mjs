@@ -41,8 +41,11 @@ for (const file of files) {
   const html = await readFile(file, 'utf8');
   const tool = html.includes('/assets/tools/tools.css');
   if (!tool && !html.includes('/assets/content.css')) continue;
+  if (/<meta name="(?:robots|googlebot)" content="[^"]*\b(?:noindex|none)\b/i.test(html)) continue;
   const canonical = html.match(/<link rel="canonical" href="([^"]+)">/)?.[1];
   if (tool) {
+    const expected = 'https://chaput.app/' + relative(root, file).replace(/index\.html$/, '');
+    if (canonical !== expected) throw Error(`Tool page canonical mismatch: ${file} → ${canonical}`);
     const modified = html.match(/"dateModified"\s*:\s*"(\d{4}-\d{2}-\d{2})"/)?.[1];
     toolUrls.set(canonical, modified || homeUpdated);
   }

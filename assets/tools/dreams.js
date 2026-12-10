@@ -3,9 +3,10 @@
 (function () {
   var lang = document.documentElement.lang === 'tr' ? 'tr' : 'en';
   var TR = lang === 'tr';
+  var indexVersion = new URL(document.currentScript.src).searchParams.get('v') || '4';
   var dataPromise = null;
   function load() {
-    if (!dataPromise) dataPromise = fetch('/assets/tools/dreams-' + lang + '.json?v=3').then(function (r) { if (!r.ok) throw Error(r.status); return r.json(); }).then(prepare).catch(function () { dataPromise = null; throw Error('dictionary'); });
+    if (!dataPromise) dataPromise = fetch('/assets/tools/dreams-' + lang + '.json?v=' + encodeURIComponent(indexVersion)).then(function (r) { if (!r.ok) throw Error(r.status); return r.json(); }).then(prepare).catch(function () { dataPromise = null; throw Error('dictionary'); });
     return dataPromise;
   }
 

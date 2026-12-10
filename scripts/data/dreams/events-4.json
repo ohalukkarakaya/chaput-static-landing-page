@@ -6,7 +6,7 @@
       "packing",
       "buying-a-house",
       "going-abroad",
-      "cleaning-house"
+      "housework"
     ],
     "tr": {
       "name": "Taşınmak",
@@ -455,7 +455,7 @@
       "job-interview",
       "getting-fired",
       "graduating",
-      "being-famous"
+      "office"
     ],
     "tr": {
       "name": "İşe girmek",
@@ -623,7 +623,7 @@
     "related": [
       "getting-a-job",
       "taking-an-exam",
-      "giving-a-speech",
+      "crowd",
       "being-late"
     ],
     "tr": {
@@ -788,7 +788,7 @@
     "cat": "events",
     "related": [
       "moving-house",
-      "cleaning-house",
+      "housework",
       "getting-a-job",
       "finding-money"
     ],
@@ -1047,8 +1047,8 @@
     "cat": "events",
     "related": [
       "waiting",
-      "birthday-party",
-      "receiving-gift",
+      "birthday-cake",
+      "gift",
       "being-born-again"
     ],
     "tr": {
@@ -1228,7 +1228,7 @@
       "hiding",
       "teleporting",
       "flying",
-      "being-famous"
+      "seeing-yourself"
     ],
     "tr": {
       "name": "Görünmez olmak",

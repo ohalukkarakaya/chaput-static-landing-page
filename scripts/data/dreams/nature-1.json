@@ -6,8 +6,7 @@
       "calm-sea",
       "stormy-sea",
       "waves",
-      "beach",
-      "ocean"
+      "beach"
     ],
     "tr": {
       "name": "Deniz",
@@ -1145,7 +1144,7 @@
     "related": [
       "winter",
       "ice",
-      "blizzard",
+      "storm",
       "avalanche",
       "being-cold"
     ],

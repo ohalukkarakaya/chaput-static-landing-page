@@ -6,8 +6,13 @@
 // The daily horoscope, the calculators and the compatibility picker run in assets/tools/zodiac.js.
 import { readFile, rm } from 'node:fs/promises';
 import { join } from 'node:path';
-import { root, site, updated, esc, rich, slugify, write, page, hook, crumbs, figure, shareButton, organization } from './tools/shared.mjs';
+import { root, site, updated, catalogueUpdated, esc, rich, slugify, write, page, hook, crumbs, figure, shareButton, organization } from './tools/shared.mjs';
 
+import dailyReading from '../assets/tools/zodiac.js';
+
+// The snapshot carries its own date when a reader has JavaScript turned off.
+const snapshot = new Date();
+const snapshotDay = snapshot.toISOString().slice(0, 10);
 const dir = join(root, 'scripts', 'data', 'zodiac');
 const signs = JSON.parse(await readFile(join(dir, 'signs.json'), 'utf8'));
 const daily = JSON.parse(await readFile(join(dir, 'daily.json'), 'utf8'));
@@ -56,30 +61,28 @@ const SIGN = Object.fromEntries(signs.map((s) => [s.id, s]));
 const T = {
   tr: {
     crumb: 'Burçlar', pairsCrumb: 'Burç uyumu',
-    hubTitle: 'Burçlar: 12 Burcun Özellikleri, Günlük Yorumu ve Uyumu | Chaput',
-    hubDesc: 'Koç’tan Balık’a 12 burcun özellikleri, tarihleri, günlük burç yorumları, burç uyumu ve yükselen burç hesaplama. Sade, olumlu ve arkadaşlık odaklı.',
-    hubEyebrow: 'Burçlar', hubH1: 'Burcunu bul, *arkadaşlarını tanı*',
+    hubTitle: 'Günlük burç yorumları ve burç özellikleri | Chaput',
+    hubDesc: 'Burcunu seçip bugünün aşk, arkadaşlık veya iş yorumunu oku. Burcundan emin değilsen doğum gününe göre tarih aralığını bul.',
+    hubEyebrow: 'Burçlar', hubH1: 'Günlük *burç yorumları*',
     hubLead: 'Burcunu seçip bugünün yorumunu oku. İstersen bir arkadaşının burcunu da seç, ikiniz için yazılanlar ne kadar tanıdık geliyor bir bak.',
     find: 'Doğum günün ne zaman?', day: 'Gün', month: 'Ay', findBtn: 'Burcumu göster',
     tools: [[RISING.tr, 'Yükselen burç hesaplama', 'Doğum saatin ve şehrinle yükselenini, güneş ve ay burcunu bul.'], [PAIRS.tr, 'Burç uyumu', 'İki burcun arkadaşlıkta ve aşkta nasıl anlaştığına bak.'], [FIND.tr, 'Hangi burçtanım?', 'Doğum tarihini seç, burcunu ve dekanını öğren.']],
-    signsH: '12 burç', toolsH: 'Burç araçları',
-    signTitle: '{n} Burcu: Özellikleri, Günlük Yorumu ve Uyumu | Chaput',
-    signDesc: '{n} burcu ({r}): {s} Günlük {n} yorumu, arkadaşlıkta ve aşkta {n}, dekanlar ve uyumlu burçlar.',
+    signsH: 'Burçlar ve tarihleri', toolsH: 'Burç araçları',
+    signTitle: '{n} burcu günlük yorumu ve özellikleri | Chaput',
     facts: { dates: 'Tarihler', el: 'Element', mo: 'Nitelik', pl: 'Yönetici gezegen', opp: 'Karşıt burç' },
-    dailyH: 'Bugün {n}', dailyTabs: ['Genel', 'Arkadaşlık', 'Aşk', 'Okul ve iş'], lucky: 'Şanslı renk', luckyN: 'Şanslı sayı', tip: 'Günün önerisi', match: 'Bugün iyi anlaşırsın',
-    dailyNote: 'Günlük yorum her gün değişir ve eğlence içindir.',
+    dailyH: '{n} burcu günlük yorumu', dailyTabs: ['Genel', 'Arkadaşlık', 'Aşk', 'Okul ve iş'], lucky: 'Şanslı renk', luckyN: 'Şanslı sayı', tip: 'Günün önerisi', match: 'Günün burç eşleşmesi',
+    dailyNote: 'Burcuna ve takvim gününe göre Chaput’un yorumlarından bir seçki görüyorsun.',
     aboutH: '{n} burcu nasıldır?', strengths: 'Güçlü yanları', challenges: 'Zorlandığı yerler',
     friendH: 'Arkadaş olarak {n}', loveH: 'Aşkta {n}', workH: 'Okulda ve işte {n}', decansH: '{n} burcunun dekanları',
     risingH: 'Yükselen {n} ne demek?', moonH: 'Ay burcu {n} ne demek?', giftH: '{n} arkadaşına hediye',
     compatH: '{n} burcu uyumu', faqH: 'Sık sorulanlar',
     colors: ['kırmızı', 'turuncu', 'sarı', 'yeşil', 'turkuaz', 'mavi', 'lacivert', 'mor', 'pembe', 'beyaz', 'krem', 'altın'],
-    pairsTitle: 'Burç Uyumu: İki Burcun Arkadaşlık ve Aşk Uyumu | Chaput',
+    pairsTitle: 'Burç uyumu: Arkadaşlık ve aşk | Chaput',
     pairsDesc: 'Burcunu ve arkadaşının burcunu seç, arkadaşlıkta ve aşkta nasıl anlaştığınızı gör. 78 burç ikilisi, puanları ve ipuçları.',
-    pairsEyebrow: 'Burç uyumu', pairsH1: 'Siz *ne kadar uyumlusunuz?*',
-    pairsLead: 'İki burç seç, ikisinin arkadaşlıkta ve aşkta nasıl anlaştığını görelim. Her ikilinin kendi yazısı var.',
+    pairsEyebrow: 'Burç uyumu', pairsH1: '*Burç uyumu*',
+    pairsLead: 'Kendi burcunu ve merak ettiğin burcu seç. Birlikte nelerden hoşlanabileceğinizi ve hangi konularda anlaşmakta zorlanabileceğinizi oku.',
     you: 'Senin burcun', friend: 'Arkadaşının burcu', pairBtn: 'Uyumumuzu göster', allPairs: 'Bütün burç ikilileri',
-    pairTitle: '{a} ve {b} Burç Uyumu: Arkadaşlık ve Aşk | Chaput',
-    pairDesc: '{a} ve {b} uyumu {s}/10. {sh} Arkadaşlıkta ve aşkta {a} ile {b}.',
+    pairTitle: '{a} ve {b} uyumu: Arkadaşlık ve aşk | Chaput',
     pairH1: '{a} ve {b} *uyumu*', score: 'Uyum puanı', friendshipH: 'Arkadaşlıkta', loveH2: 'Aşkta', sparkH: 'Birlikte en sevdikleri', watchH: 'Dikkat edecekleri', tipH: 'Küçük bir ipucu',
     otherPairs: '{n} burcunun diğer uyumları',
     risingTitle: 'Yükselen Burç Hesaplama: Doğum Saatine Göre Yükselenin | Chaput',
@@ -109,30 +112,28 @@ const T = {
   },
   en: {
     crumb: 'Zodiac', pairsCrumb: 'Compatibility',
-    hubTitle: 'Zodiac Signs: All 12 Signs, Daily Horoscope and Compatibility | Chaput',
-    hubDesc: 'Traits, dates, daily horoscopes and compatibility for all 12 zodiac signs, plus a rising sign calculator. Plain, positive and friendship-first.',
-    hubEyebrow: 'Zodiac', hubH1: 'Find your sign, *get to know your friends*',
+    hubTitle: 'Daily horoscopes for all 12 zodiac signs | Chaput',
+    hubDesc: 'Choose your sign for today’s reading on love, friendship or work. If you’re unsure of your sign, look up your birthday in the zodiac calendar.',
+    hubEyebrow: 'Zodiac', hubH1: 'Daily *horoscopes*',
     hubLead: 'Pick your sign for today’s reading, then look up a friend’s. Does the description sound like the two of you?',
     find: 'When is your birthday?', day: 'Day', month: 'Month', findBtn: 'Show my sign',
     tools: [[RISING.en, 'Rising sign calculator', 'Find your rising, sun and moon sign from your birth time and city.'], [PAIRS.en, 'Zodiac compatibility', 'See how two signs get on as friends and in love.'], [FIND.en, 'What is my zodiac sign?', 'Pick your birthday and see your sign and decan.']],
     signsH: 'The 12 signs', toolsH: 'Zodiac tools',
-    signTitle: '{n} Zodiac Sign: Traits, Daily Horoscope and Compatibility | Chaput',
-    signDesc: '{n} ({r}): {s} Today’s {n} horoscope, {n} as a friend and in love, decans and best matches.',
+    signTitle: '{n} daily horoscope, dates and traits | Chaput',
     facts: { dates: 'Dates', el: 'Element', mo: 'Modality', pl: 'Ruling planet', opp: 'Opposite sign' },
-    dailyH: '{n} today', dailyTabs: ['General', 'Friends', 'Love', 'School and work'], lucky: 'Lucky colour', luckyN: 'Lucky number', tip: 'Idea for today', match: 'You get on well today with',
-    dailyNote: 'The daily horoscope changes every day and is just for fun.',
+    dailyH: '{n} daily horoscope', dailyTabs: ['General', 'Friends', 'Love', 'School and work'], lucky: 'Lucky colour', luckyN: 'Lucky number', tip: 'Idea for today', match: 'Sign pairing for today',
+    dailyNote: 'Your sign and the calendar date determine which of Chaput’s readings appear here.',
     aboutH: 'What is {n} like?', strengths: 'Strengths', challenges: 'Where it struggles',
     friendH: '{n} as a friend', loveH: '{n} in love', workH: '{n} at school and work', decansH: 'The decans of {n}',
     risingH: 'What does {n} rising mean?', moonH: 'What does a {n} moon mean?', giftH: 'A gift for your {n} friend',
     compatH: '{n} compatibility', faqH: 'Common questions',
     colors: ['red', 'orange', 'yellow', 'green', 'turquoise', 'blue', 'navy', 'purple', 'pink', 'white', 'cream', 'gold'],
-    pairsTitle: 'Zodiac Compatibility: How Two Signs Get On as Friends and in Love | Chaput',
+    pairsTitle: 'Zodiac compatibility in friendship and love | Chaput',
     pairsDesc: 'Pick your sign and your friend’s sign and see how you get on as friends and in love. All 78 sign pairs, with scores and tips.',
-    pairsEyebrow: 'Zodiac compatibility', pairsH1: 'How well *do you match?*',
-    pairsLead: 'Pick two signs and we’ll show how they get on as friends and in love. Every pair has its own write-up.',
-    you: 'Your sign', friend: 'Your friend’s sign', pairBtn: 'Show our match', allPairs: 'All sign pairs',
-    pairTitle: '{a} and {b} Compatibility: Friendship and Love | Chaput',
-    pairDesc: '{a} and {b} compatibility: {s}/10. {sh} How {a} and {b} get on as friends and in love.',
+    pairsEyebrow: 'Zodiac compatibility', pairsH1: '*Zodiac compatibility*',
+    pairsLead: 'Pick two signs to read about the plans you might enjoy together and the things you might see differently.',
+    you: 'Your sign', friend: 'Your friend’s sign', pairBtn: 'Show our match', allPairs: 'Browse all sign pairs',
+    pairTitle: '{a} and {b} compatibility | Chaput',
     pairH1: '{a} and {b} *compatibility*', score: 'Compatibility score', friendshipH: 'As friends', loveH2: 'In love', sparkH: 'What they love doing together', watchH: 'What to watch for', tipH: 'One small tip',
     otherPairs: 'Other {n} matches',
     risingTitle: 'Rising Sign Calculator: Find Your Ascendant by Birth Time | Chaput',
@@ -167,8 +168,10 @@ const faqBlock = (items) => `<div class="tfaq">${items.map(([q, a]) => `<details
 const plainT = (s) => s.replace(/\*/g, '');
 const opposite = (id) => IDS[(IDS.indexOf(id) + 6) % 12];
 
-function signGrid(lang) {
-  return `<ul class="zgrid">${IDS.map((id) => `<li><a href="${signUrl(lang, id)}"><span class="zg" aria-hidden="true">${FACTS[id].g}&#xFE0E;</span><b>${esc(name(lang, id))}</b><span>${esc(range(lang, id))}</span></a></li>`).join('')}</ul>`;
+const dailyAnchor = lang => lang === 'tr' ? '#gunluk-yorum' : '#daily-horoscope';
+
+function signGrid(lang, dailyLinks = false) {
+  return `<ul class="zgrid">${IDS.map((id) => `<li><a href="${signUrl(lang, id)}${dailyLinks ? dailyAnchor(lang) : ''}"><span class="zg" aria-hidden="true">${FACTS[id].g}&#xFE0E;</span><b>${esc(name(lang, id))}</b><span>${esc(range(lang, id))}</span></a></li>`).join('')}</ul>`;
 }
 function toolCards(lang) {
   return `<ul class="dcards">${T[lang].tools.map(([href, t, s]) => `<li><a class="dcard" href="${href}"><span class="dcard__t">${esc(t)}</span><span class="dcard__s">${esc(s)}</span></a></li>`).join('')}</ul>`;
@@ -193,11 +196,16 @@ const DECANS = [[331,411],[430,511],[601,611],[702,713],[802,813],[903,913],
 function clientData(lang, feature, id) {
   const facts = Object.fromEntries(IDS.map((key, i) => [key, {
     n: name(lang, key), u: signUrl(lang, key), from: FACTS[key].from,
+    ...(feature === 'daily' && { pair: pairUrl(lang, id, key) }),
     ...(feature === 'find' && { cuts: DECANS[i], decans: SIGN[key][lang].decans }),
   }]));
   if (feature === 'pair') return { pairs: pairs.map(p => ({ a: p.a, b: p.b, u: pairUrl(lang, p.a, p.b) })) };
-  if (feature === 'daily') return { facts, pool: daily[lang], element: FACTS[id].el,
-    colors: T[lang].colors, tabs: T[lang].dailyTabs, labels: [T[lang].lucky, T[lang].luckyN, T[lang].tip, T[lang].match] };
+  if (feature === 'daily') {
+    const element = FACTS[id].el;
+    const pool = Object.fromEntries([element, 'friends', 'love', 'work', 'self', 'tip'].map(key => [key, daily[lang][key]]));
+    return { facts, pool, element, colors: T[lang].colors, tabs: T[lang].dailyTabs,
+      labels: [T[lang].lucky, T[lang].luckyN, T[lang].tip, T[lang].match] };
+  }
   return { facts };
 }
 
@@ -214,7 +222,7 @@ async function hub(lang) {
   ${figure('zodiacwheel', t.hubEyebrow, 'hl--hero')}
 </section>
 <div class="wrap">
-<section class="dsec"><h2>${esc(t.signsH)}</h2>${signGrid(lang)}</section>
+<section class="dsec"><h2>${esc(t.signsH)}</h2>${signGrid(lang, true)}</section>
 <section class="dsec">${finder(lang, 'hub')}</section>
 <section class="dsec"><h2>${esc(t.toolsH)}</h2>${toolCards(lang)}</section>
 ${hook(lang, 'zodiac', 'zhub')}
@@ -223,7 +231,7 @@ ${hook(lang, 'zodiac', 'zhub')}
   await write(BASE[lang], page({
     lang, path: BASE[lang], alt: { tr: BASE.tr, en: BASE.en }, theme: 'zodiac', ogType: 'website',
     title: t.hubTitle, description: t.hubDesc,
-    schema: [c.schema, { '@type': 'CollectionPage', name: plainT(t.hubH1), url: site + BASE[lang], inLanguage: lang, publisher: organization }, faqSchema(t.dashboardFaq)],
+    schema: [c.schema, { '@type': 'CollectionPage', dateModified: catalogueUpdated, name: plainT(t.hubH1), url: site + BASE[lang], inLanguage: lang, publisher: organization }, faqSchema(t.dashboardFaq)],
     body, data: clientData(lang, 'find'), scripts: ['/assets/tools/zodiac.js'],
   }));
 }
@@ -233,6 +241,10 @@ async function signPage(id, lang) {
   const c = crumbs(lang, [[BASE[lang], t.crumb], [signUrl(lang, id), lang === 'tr' ? `${n} burcu` : n]]);
   const f = (k) => fill(t[k], { n });
   const compat = IDS.map((o) => [o, pairOf(id, o)]).sort((a, b) => b[1].score - a[1].score);
+  const data = clientData(lang, 'daily', id);
+  const day = Date.parse(snapshotDay) / 86400000;
+  const reading = dailyReading(data, id, day);
+  const dateLabel = new Intl.DateTimeFormat(lang === 'tr' ? 'tr-TR' : 'en-GB', { dateStyle: 'long', timeZone: 'UTC' }).format(snapshot);
   const body = `<article class="dentry wrap wrap--narrow">
 ${c.html}
 <header class="dhead">
@@ -247,10 +259,11 @@ ${c.html}
     <div><dt>${esc(t.facts.opp)}</dt><dd><a href="${signUrl(lang, opposite(id))}">${esc(name(lang, opposite(id)))}</a></dd></div>
   </dl>
 </header>
-<section class="zdaily" data-zdaily="${id}">
-  <div class="zdaily__head"><h2>${esc(f('dailyH'))}</h2><span class="zdaily__date" data-zdate></span></div>
-  <div class="zdaily__tabs" role="tablist"></div>
-  <div class="zdaily__body"><noscript><p>${esc(s.about[0])}</p></noscript></div>
+<section class="zdaily" id="${dailyAnchor(lang).slice(1)}" data-zdaily="${id}">
+  <div class="zdaily__head"><h2>${esc(f('dailyH'))}</h2><time class="zdaily__date" data-zdate datetime="${snapshotDay}">${esc(dateLabel)}</time></div>
+  <div class="zdaily__tabs" role="tablist" aria-label="${esc(f('dailyH'))}" hidden></div>
+  <div class="zdaily__body">${reading.topics[0].map(text => `<p>${esc(text)}</p>`).join('')}</div>
+  <noscript><p class="zdaily__note">${lang === 'tr' ? 'Yukarıdaki yorum belirtilen güne aittir. Bugünün diğer yorumlarını görmek için JavaScript’i açabilirsin.' : 'This reading is for the date shown. Enable JavaScript for the current date and the other topics.'}</p></noscript>
   <dl class="zdaily__meta"></dl>
   <p class="zdaily__note">${esc(t.dailyNote)}</p>
   <div class="dmeta">${shareButton(lang, f('dailyH'))}</div>
@@ -264,7 +277,6 @@ ${c.html}
   </div>
 </section>
 <section class="dsec"><h2>${esc(f('friendH'))}</h2>${s.friendship.map((p) => `<p>${esc(p)}</p>`).join('')}</section>
-${hook(lang, 'zodiac', 'sign')}
 <section class="dsec"><h2>${esc(f('loveH'))}</h2><p>${esc(s.love)}</p><h2>${esc(f('workH'))}</h2><p>${esc(s.work)}</p></section>
 <section class="dsec"><h2>${esc(f('compatH'))}</h2><ul class="zpairs">${compat.map(([o, p]) => `<li><a href="${pairUrl(lang, id, o)}"><span>${esc(n)} + ${esc(name(lang, o))}</span><small>${p.score}/10</small></a></li>`).join('')}</ul></section>
 <section class="dsec"><h2>${esc(f('decansH'))}</h2>${s.decans.map((p) => `<p>${esc(p)}</p>`).join('')}</section>
@@ -272,13 +284,14 @@ ${hook(lang, 'zodiac', 'sign')}
 <section class="dsec"><h2>${esc(f('giftH'))}</h2><p>${esc(s.gift)}</p></section>
 <section class="dsec"><h2>${esc(t.faqH)}</h2>${faqBlock(s.faq)}</section>
 <section class="dsec"><h2>${esc(t.signsH)}</h2>${signGrid(lang)}</section>
+${hook(lang, 'zodiac', 'sign')}
 </article>`;
   await write(signUrl(lang, id), page({
     lang, path: signUrl(lang, id), alt: { tr: signUrl('tr', id), en: signUrl('en', id) }, theme: 'zodiac',
     title: fill(t.signTitle, { n }), ogTitle: lang === 'tr' ? `${n} burcu` : n,
-    description: fill(t.signDesc, { n, r: range(lang, id), s: s.short }).slice(0, 300),
-    schema: [c.schema, { '@type': 'Article', headline: fill(t.signTitle, { n }).replace(' | Chaput', ''), inLanguage: lang, datePublished: updated, dateModified: updated, author: organization, publisher: organization, mainEntityOfPage: site + signUrl(lang, id) }, faqSchema(s.faq)],
-    body, data: clientData(lang, 'daily', id), scripts: ['/assets/tools/zodiac.js'],
+    description: `${range(lang, id)}. ${s.short}`,
+    schema: [c.schema, { '@type': 'Article', headline: lang === 'tr' ? `${n} burcu` : n, description: s.short, inLanguage: lang, datePublished: updated, dateModified: snapshotDay, author: organization, publisher: organization, mainEntityOfPage: site + signUrl(lang, id) }, faqSchema(s.faq)],
+    body, data, scripts: ['/assets/tools/zodiac.js'],
   }));
 }
 
@@ -298,18 +311,18 @@ async function pairsHub(lang) {
   const t = T[lang];
   const c = crumbs(lang, [[BASE[lang], t.crumb], [PAIRS[lang], t.pairsCrumb]]);
   const body = `<section class="thero thero--zodiac wrap">
-  <div class="thero__text">${c.html}<p class="eyebrow">${esc(t.pairsEyebrow)}</p><h1>${rich(t.pairsH1)}</h1><p class="lead">${esc(t.pairsLead)}</p></div>
+  <div class="thero__text">${c.html}<h1>${rich(t.pairsH1)}</h1><p class="lead">${esc(t.pairsLead)}</p></div>
   ${figure('zodiacwheel', t.pairsEyebrow, 'hl--hero')}
 </section>
 <div class="wrap wrap--narrow">${pairPicker(lang)}</div>
 <div class="wrap">
-${hook(lang, 'pair', 'pairs')}
 <section class="dsec"><h2>${esc(t.allPairs)}</h2><ul class="zpairs">${pairs.map((p) => `<li><a href="${pairUrl(lang, p.a, p.b)}"><span>${esc(name(lang, p.a))} + ${esc(name(lang, p.b))}</span><small>${p.score}/10</small></a></li>`).join('')}</ul></section>
+${hook(lang, 'pair', 'pairs')}
 </div>`;
   await write(PAIRS[lang], page({
     lang, path: PAIRS[lang], alt: { tr: PAIRS.tr, en: PAIRS.en }, theme: 'zodiac', ogType: 'website',
     title: t.pairsTitle, description: t.pairsDesc,
-    schema: [c.schema, { '@type': 'WebApplication', name: plainT(t.pairsH1), url: site + PAIRS[lang], applicationCategory: 'LifestyleApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: 'TRY' }, inLanguage: lang }],
+    schema: [c.schema, { '@type': 'WebApplication', dateModified: catalogueUpdated, name: plainT(t.pairsH1), url: site + PAIRS[lang], applicationCategory: 'LifestyleApplication', operatingSystem: 'Any', offers: { '@type': 'Offer', price: '0', priceCurrency: 'TRY' }, inLanguage: lang }],
     body, data: clientData(lang, 'pair'), scripts: ['/assets/tools/zodiac.js'],
   }));
 }
@@ -318,7 +331,12 @@ async function pairPage(p, lang) {
   const t = T[lang], x = p[lang], a = name(lang, p.a), b = name(lang, p.b);
   const url = pairUrl(lang, p.a, p.b);
   const c = crumbs(lang, [[BASE[lang], t.crumb], [PAIRS[lang], t.pairsCrumb], [url, `${a} + ${b}`]]);
-  const others = (id) => IDS.filter((o) => o !== p.a && o !== p.b).slice(0, 10).map((o) => `<li><a href="${pairUrl(lang, id, o)}"><span>${esc(name(lang, id))} + ${esc(name(lang, o))}</span><small>${pairOf(id, o).score}/10</small></a></li>`).join('');
+  const others = (id, partner) => IDS.filter(o => o !== partner && FACTS[o].el === FACTS[partner].el).map((o) => `<li><a href="${pairUrl(lang, id, o)}"><span>${esc(name(lang, id))} + ${esc(name(lang, o))}</span><small>${pairOf(id, o).score}/10</small></a></li>`).join('');
+  const profileFacts = [...new Set([p.a, p.b])].map(id => {
+    const sign = FACTS[id];
+    const label = lang === 'tr' ? `${sign.tr} burcu` : sign.en;
+    return `<div><dt><a href="${signUrl(lang, id)}">${esc(label)}</a></dt><dd>${esc(WORD[lang][sign.el])} · ${esc(WORD[lang][sign.mo])}</dd></div>`;
+  }).join('');
   const h1 = fill(t.pairH1, { a, b });
   const body = `<article class="dentry wrap wrap--narrow">
 ${c.html}
@@ -327,22 +345,22 @@ ${c.html}
   <h1>${rich(h1)}</h1>
   <div class="zscore"><span class="zscore__n">${p.score}<small style="font-size:.4em">/10</small></span><span class="zscore__bar" role="img" aria-label="${esc(t.score)} ${p.score}/10"><i style="width:${p.score * 10}%"></i></span></div>
   <div class="danswer"><span class="danswer__k">${lang === 'tr' ? 'Kısaca' : 'In short'}</span><p>${esc(x.short)}</p></div>
-  <div class="dmeta"><span></span>${shareButton(lang, plainT(h1))}</div>
+  <div class="dmeta"><span>${lang === 'tr' ? 'Puan, Chaput’un bu ikili için yazdığı yorumu özetler.' : 'The score sums up Chaput’s reading of this pair.'}</span>${shareButton(lang, plainT(h1))}</div>
 </header>
+<section class="dsec"><h2>${lang === 'tr' ? 'Element ve nitelik' : 'Element and modality'}</h2><dl class="zfacts">${profileFacts}</dl></section>
 <section class="dsec"><h2>${esc(t.friendshipH)}</h2><p>${esc(x.friendship)}</p><h2>${esc(t.loveH2)}</h2><p>${esc(x.love)}</p></section>
-<section class="dsec"><div class="ztwo"><div><h3>${esc(t.sparkH)}</h3><p>${esc(x.spark)}</p></div><div><h3>${esc(t.watchH)}</h3><p>${esc(x.watch)}</p></div></div></section>
+<section class="dsec"><h2>${lang === 'tr' ? 'Gündelik hayatta' : 'Everyday life'}</h2><div class="ztwo"><div><h3>${esc(t.sparkH)}</h3><p>${esc(x.spark)}</p></div><div><h3>${esc(t.watchH)}</h3><p>${esc(x.watch)}</p></div></div></section>
 <section class="dsec dgood"><h2>${esc(t.tipH)}</h2><p>${esc(x.tip)}</p></section>
-${hook(lang, 'pair', 'pair')}
 <section class="dsec">${pairPicker(lang, p.a, p.b)}</section>
-<section class="dsec"><h2>${esc(fill(t.otherPairs, { n: a }))}</h2><ul class="zpairs">${others(p.a)}</ul></section>
-${p.a !== p.b ? `<section class="dsec"><h2>${esc(fill(t.otherPairs, { n: b }))}</h2><ul class="zpairs">${others(p.b)}</ul></section>` : ''}
-<section class="dsec"><a class="tmore" href="${signUrl(lang, p.a)}">${esc(lang === 'tr' ? `${a} burcu` : a)}</a> · <a class="tmore" href="${signUrl(lang, p.b)}">${esc(lang === 'tr' ? `${b} burcu` : b)}</a></section>
+<section class="dsec"><h2>${esc(fill(t.otherPairs, { n: a }))}</h2><ul class="zpairs">${others(p.a, p.b)}</ul></section>
+${p.a !== p.b ? `<section class="dsec"><h2>${esc(fill(t.otherPairs, { n: b }))}</h2><ul class="zpairs">${others(p.b, p.a)}</ul></section>` : ''}
+${hook(lang, 'pair', 'pair')}
 </article>`;
   await write(url, page({
     lang, path: url, alt: { tr: pairUrl('tr', p.a, p.b), en: pairUrl('en', p.a, p.b) }, theme: 'zodiac',
     title: fill(t.pairTitle, { a, b }), ogTitle: plainT(h1),
-    description: fill(t.pairDesc, { a, b, s: p.score, sh: x.short }).slice(0, 300),
-    schema: [c.schema, { '@type': 'Article', headline: plainT(h1), inLanguage: lang, datePublished: updated, dateModified: updated, author: organization, publisher: organization, mainEntityOfPage: site + url }],
+    description: x.short,
+    schema: [c.schema, { '@type': 'Article', headline: plainT(h1), description: x.short, inLanguage: lang, datePublished: updated, dateModified: catalogueUpdated, author: organization, publisher: organization, mainEntityOfPage: site + url }],
     body, data: clientData(lang, 'pair'), scripts: ['/assets/tools/zodiac.js'],
   }));
 }

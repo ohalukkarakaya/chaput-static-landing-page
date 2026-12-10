@@ -270,7 +270,7 @@
           "Bir ortamda sesinin duyulmadığını hissettiğini gösterir. Bire bir konuşmalar sana daha iyi gelir."
         ]
       ],
-      "good": "Kötüye yorulmaz. Gerçekte gecikmiş bir cevabın gelmesi olarak okunur.",
+      "note": "Kötüye yorulmaz. Gerçekte gecikmiş bir cevabın gelmesi olarak okunur.",
       "match": [
         "görüldü",
         "görüldü attı",
@@ -305,7 +305,7 @@
           "You feel unheard in a group. One-on-one chats suit you better right now."
         ]
       ],
-      "good": "Not a bad sign. It's often read as a delayed reply that does come.",
+      "note": "Not a bad sign. It's often read as a delayed reply that does come.",
       "match": [
         "left on read",
         "seen but no reply",

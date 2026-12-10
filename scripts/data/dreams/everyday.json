@@ -609,7 +609,7 @@
         "Bir sınıfta portresine bakmakla karşında oturup seni dinlediğini görmek aynı his değil. İlkinde çocukluğundaki bir sabaha dönebilirsin. İkincisinde ise belki de önemli bulduğun bir fikri sesli söylemek için kendine yer açıyorsundur.",
         "Uyandığında en iyi hatırladığın ayrıntıyı seç. Bir kalabalığın içinde miydin, sessiz bir odada mı? Aynı figür birine okul bahçesini, bir başkasına dedesinin sakladığı eski bir fotoğrafı hatırlatabilir."
       ],
-      "good": "Cesaret, merak ya da ortak bir hatıraya duyduğun yakınlıkla ilişkilendirebilirsin.",
+      "note": "Cesaret, merak ya da ortak bir hatıraya duyduğun yakınlıkla ilişkilendirebilirsin.",
       "match": [
         "atatürk",
         "mustafa kemal",
@@ -644,7 +644,7 @@
         "Looking at his portrait in a classroom feels different from finding him sitting across from you, listening. One scene might take you back to a childhood morning. The other might give you a chance to voice something you care about.",
         "Pick the detail you remember most clearly. Were you in a crowd or in a quiet room? The same figure might recall a schoolyard for one person and a photograph kept by a grandparent for another."
       ],
-      "good": "You might connect the dream with courage, curiosity or a memory you share with others.",
+      "note": "You might connect the dream with courage, curiosity or a memory you share with others.",
       "match": [
         "ataturk",
         "atatürk",

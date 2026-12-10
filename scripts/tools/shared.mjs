@@ -10,8 +10,10 @@ export const root = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..')
 export const site = 'https://chaput.app';
 export const ios = 'https://apps.apple.com/us/app/chaput/id6777180189';
 export const android = 'https://play.google.com/store/apps/details?id=com.goktigin.chaput';
-export const version = '3';
+export const version = '4';
 export const updated = '2026-12-07';
+// Last substantive revision of dictionary navigation, sign profiles and compatibility readings.
+export const catalogueUpdated = '2026-12-10';
 
 const partials = join(root, 'scripts', 'home-partials');
 const protectedBlock = await readFile(join(partials, 'protected.html'), 'utf8');
@@ -142,7 +144,7 @@ ${headIcons}
 <header class="top is-scrolled">
   <a class="brand" href="${t.home}" aria-label="Chaput"><img src="/assets/images/appicon.png" alt="" width="34" height="34"><span>Chaput</span></a>
   <nav class="top__nav" aria-label="${esc(t.navLabel)}">
-    ${t.nav.map(([href, label]) => `<a href="${href}"${o.path.startsWith(href) ? ' aria-current="page"' : ''}>${esc(label)}</a>`).join('\n    ')}
+    ${t.nav.map(([href, label]) => `<a href="${href}"${o.path === href ? ' aria-current="page"' : o.path.startsWith(href) ? ' aria-current="location"' : ''}>${esc(label)}</a>`).join('\n    ')}
   </nav>
   ${other ? `<a class="lang" href="${other}" hreflang="${otherLang}" lang="${otherLang}">${otherLang.toUpperCase()}</a>` : ''}
   <a class="top__cta" href="#chaput-cta" data-place="header">${esc(t.download)}</a>
@@ -170,7 +172,6 @@ ${o.body}
 </footer>
 ${o.data ? `<script type="application/json" id="tool-data">${json(o.data)}</script>\n` : ''}<script src="/assets/tools/tools.js?v=${version}" defer></script>
 ${(o.scripts || []).map((s) => `<script src="${s}?v=${version}" defer></script>`).join('\n')}
-<script src="/assets/home/hairline/hairline.js?v=15" defer></script>
 ${protectedBlock}</body>
 </html>
 `;

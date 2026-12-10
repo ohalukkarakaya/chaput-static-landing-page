@@ -91,6 +91,7 @@ function localPathForHref(pageFile, href) {
 
 const pageFiles = [join(root, 'index.html'), ...await walk(root).then((files) => files.filter((file) => file !== join(root, 'index.html')))];
 const pages = [];
+const localizedTools = new Map();
 const titles = new Map();
 const descriptions = new Map();
 const canonicals = new Map();
@@ -123,6 +124,16 @@ for (const file of pageFiles) {
     if (!value) continue;
     if (map.has(value)) fail(scope, `duplicate ${label} also used by ${map.get(value)}`);
     else map.set(value, scope);
+  }
+
+  if (toolPage) {
+    if (!canonical.startsWith(site + '/') || canonicalToLocal(canonical) !== file) fail(scope, 'canonical points away from this page');
+    const lang = matchOne(html, /<html lang="([^"]+)"/);
+    const alternates = new Map([...html.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"/g)]
+      .map(([, language, url]) => [language, url]));
+    if (alternates.get(lang) !== canonical) fail(scope, 'missing self-referencing hreflang');
+    if (!/\/(harf|letter)\//.test(canonical) && (!alternates.has('en') || !alternates.has('tr'))) fail(scope, 'missing language pair');
+    localizedTools.set(canonical, { lang, alternates });
   }
 
   const schemas = [];
@@ -191,8 +202,20 @@ for (const file of pageFiles) {
 }
 
 const sitemap = await readFile(join(root, 'sitemap.xml'), 'utf8');
+const locations = [...sitemap.matchAll(/<loc>(.*?)<\/loc>/g)].map(match => match[1]);
+const sitemapUrls = new Set(locations);
+if (sitemapUrls.size !== locations.length) fail('sitemap.xml', 'duplicate loc entries');
+for (const [url, {lang, alternates}] of localizedTools) {
+  for (const [code, target] of alternates) {
+    const other = localizedTools.get(target);
+    if (!sitemapUrls.has(target) || !other) fail(url, `non-canonical alternate: ${target}`);
+    else if (code === 'x-default') {
+      if (![alternates.get('en'), alternates.get('tr')].includes(target)) fail(url, 'unrecognized fallback');
+    } else if (code !== other.lang || other.alternates.get(lang) !== url) fail(url, `nonreciprocal ${code} alternate`);
+  }
+}
 for (const page of pages) {
-  if (!sitemap.includes(`<loc>${page.canonical}</loc>`)) fail(page.scope, 'canonical is missing from sitemap.xml');
+  if (!sitemapUrls.has(page.canonical)) fail(page.scope, 'canonical is missing from sitemap.xml');
 }
 for (const prefix of ['/me/', '/u/', '/c/', '/post/', '/profile/', '/admin/', '/api/', '/auth/', '/account/']) {
   if (sitemap.includes(`<loc>${site}${prefix}`)) fail('sitemap.xml', `private or transactional route is indexed: ${prefix}`);

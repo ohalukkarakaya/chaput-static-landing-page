@@ -1,6 +1,21 @@
 // The rising calculator uses the local MIT-licensed Astronomy Engine bundle.
 // No form values leave this page.
 (() => {
+  // Both the published snapshot and the live tabs select from the same editorial pool.
+  function dailyReading(data, sign, day) {
+    const signs = Object.keys(data.facts);
+    const index = signs.indexOf(sign);
+    const pick = (items, offset) => items[(day + index * 17 + offset) % items.length];
+    const topics = [data.element, 'friends', 'love', 'work'].map((topic, i) => [pick(data.pool[topic], i * 7)]);
+    topics[0].push(pick(data.pool.self, 3));
+    return { topics, color: pick(data.colors, 0), number: (day + index) % 9 + 1,
+      tip: pick(data.pool.tip, 11), match: pick(signs, 7) };
+  }
+  if (typeof document === 'undefined') {
+    module.exports = dailyReading;
+    return;
+  }
+
   const data = JSON.parse(document.querySelector('#tool-data').textContent);
   const tr = document.documentElement.lang === 'tr';
   const ids = Object.keys(data.facts || {});
@@ -9,9 +24,9 @@
     if (text !== undefined) node.textContent = text;
     return node;
   };
-  function signLink(id) {
+  function signLink(id, url) {
     const a = element('a', data.facts[id].n);
-    a.href = data.facts[id].u;
+    a.href = url || data.facts[id].u;
     return a;
   }
   const finder = document.querySelector('[data-zfind]');
@@ -51,15 +66,14 @@
     const today = new Date();
     const day = Date.UTC(today.getFullYear(), today.getMonth(), today.getDate()) / 86400000;
     const sign = daily.dataset.zdaily;
-    // Rotate each pool daily; use different starting points for each topic and sign.
-    function pick(pool, offset) {
-      return pool[(day + ids.indexOf(sign) * 17 + offset) % pool.length];
-    }
-    daily.querySelector('[data-zdate]').textContent = today.toLocaleDateString(tr ? 'tr-TR' : 'en-GB', { dateStyle: 'long' });
+    const reading = dailyReading(data, sign, day);
+    const date = daily.querySelector('[data-zdate]');
+    date.dateTime = new Date(day * 86400000).toISOString().slice(0, 10);
+    date.textContent = today.toLocaleDateString(tr ? 'tr-TR' : 'en-GB', { dateStyle: 'long' });
+    daily.querySelector('[role=tablist]').hidden = false;
     const body = daily.querySelector('.zdaily__body');
     body.setAttribute('role','tabpanel');
     body.id = 'daily-reading';
-    const topics = [data.element, 'friends', 'love', 'work'];
     const tabs = data.tabs.map((label, i) => {
       const btn = element('button', label);
       btn.type = 'button';
@@ -78,11 +92,10 @@
     function select(i) {
       tabs.forEach((b,j) => { b.setAttribute('aria-selected', String(i===j)); b.tabIndex = i===j ? 0 : -1; });
       body.setAttribute('aria-labelledby', tabs[i].id);
-      body.replaceChildren(element('p', pick(data.pool[topics[i]], i * 7)));
-      if (i===0) body.append(element('p',pick(data.pool.self, 3)));
+      body.replaceChildren(...reading.topics[i].map(text => element('p', text)));
     }
     select(0);
-    const values = [pick(data.colors, 0), (day + ids.indexOf(sign)) % 9 + 1, pick(data.pool.tip, 11), signLink(pick(ids, 7))];
+    const values = [reading.color, reading.number, reading.tip, signLink(reading.match, data.facts[reading.match].pair)];
     data.labels.forEach((label,i) => {
       const row = element('div'), dd = element('dd');
       dd.append(values[i]);

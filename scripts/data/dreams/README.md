@@ -34,7 +34,6 @@ friend's tree. The dictionary itself never mentions Chaput; the page template ad
       ["Rüyada yılan öldürmek", "1-2 sentences."],
       ["Rüyada evde yılan görmek", "1-2 sentences."]
     ],
-    "good": "Genelde iyiye yorulur. ... (one or two sentences answering 'iyi mi kötü mü?')",
     "match": ["yılan", "engerek", "kobra", "piton"]
   },
   "en": {
@@ -43,7 +42,6 @@ friend's tree. The dictionary itself never mentions Chaput; the page template ad
     "short": "Dreaming of a snake usually points to change, healing and a strength you haven't fully used yet.",
     "meaning": ["...", "..."],
     "variants": [["A black snake", "..."], ["Being bitten by a snake", "..."]],
-    "good": "Mostly a good sign. ...",
     "match": ["snake", "serpent", "viper", "cobra", "python"]
   }
 }
@@ -53,13 +51,14 @@ Field rules:
 
 - `id`: lowercase English kebab-case, unique across ALL files (`snake`, `ex-partner`, `teeth-falling-out`). Check the other files before you add one.
 - `cat`: the category key your brief gives you.
-- `related`: 2-5 ids of close symbols (they may live in other files; unknown ids are dropped at build time).
+- `related`: 2-5 ids of close symbols (they may live in other files; use existing IDs).
 - `tr.title`: exactly how Turks search it: "Rüyada X görmek" for things, the natural phrase for actions and situations ("Rüyada uçmak", "Rüyada dişin kırılması", "Rüyada eski sevgiliyi görmek", "Rüyada sınava girmek"). Must start with "Rüyada". The Turkish URL slug is made from this title.
 - `en.title`: how English speakers search: "Dreaming of snakes", "Dreaming about your ex", "Dreams about teeth falling out", "Dreaming of flying". The English slug is made from `en.name`, so keep `en.name` short (1-3 words).
+- `slug` (optional per language): set this to the existing slug before renaming a published Turkish title or English entry name so bookmarks keep working.
 - `short`: one sentence, max ~25 words, directly answers "what does it mean". This is the snippet Google may show.
-- `meaning`: exactly 2 paragraphs, each 2-4 sentences (about 45-80 words). First: the common/traditional reading. Second: what it may say about the dreamer's life, feelings or week, in a practical, kind way.
-- `variants`: 4-7 items. Real sub-searches people make (colour, size, number, who/where, doing what to it, it doing what to you). Each text 1-2 sentences, specific to that variant, never a repeat of `short`.
-- `good`: 1-2 sentences, honest but leaning positive.
+- `meaning`: give the interpretation and the details that support it. Use as many paragraphs as the scene needs.
+- `variants`: Distinct scenes readers might remember. Real sub-searches people make (colour, size, number, who/where, doing what to it, it doing what to you). Each text 1-2 sentences, specific to that variant, never a repeat of `short`.
+- `note` (optional): a specific clarification worth keeping, such as what seeing an ex can tell you about your own feelings. Skip generic good/bad verdicts.
 - `match`: words the offline interpreter looks for in a user's typed dream. Lowercase. Turkish: the bare stem/noun in nominative ("yılan", "diş", "eski sevgili", "uç" is BAD because it is ambiguous; use full forms "uçmak", "uçuyordum", "uçtum", "uçuyor"). Suffixes are handled by the matcher (yılanı, yılanlar, yılandan all match "yılan"), but stems of 3 letters or fewer match only exactly, so list their inflected forms if needed ("at", "atı", "ata", "atlar"). Include synonyms and common spellings without Turkish letters is NOT needed (handled). English: singular and plural, verb forms ("fly", "flying", "flew").
 
 ## Writing style (most important)
@@ -67,7 +66,7 @@ Field rules:
 Write like a smart friend who knows the old dream books, not like a robot and not like a fortune teller.
 
 - Plain, natural Turkish. Second person "sen". Present tense "-ır/-ir" or "-yor" is fine; no devrik (inverted) sentences, no poetic filler.
-- Lean positive and hopeful, but stay believable. Scary symbols (death, snakes, falling teeth, blood, earthquakes) get the kind traditional reading (long life, renewal, relief) plus a calm look at what might be worrying the dreamer. Never frighten.
+- Describe the scene and leave room for the reader’s own associations. For a frightening dream, distinguish the feeling on waking from any claim about what will happen. Attribute folk readings as interpretations. Avoid promising relief, illness, money or a reunion.
 - Hedge like real dream books do: "... olarak yorumlanır", "... işareti sayılır", "derler", "bazı tabirlerde". Never promise events as facts.
 - No religious quotes, no invented scholars or sources ("İbn-i Şirin'e göre" etc.), no hadith, no zodiac, no medical or legal advice. If a dream touches health or safety, keep it general and kind.
 - No dating framing. Relationships, friends, family and the dreamer herself are fine.
