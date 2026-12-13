@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="tr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="robots" content="noindex,follow" />
+    <meta name="referrer" content="no-referrer" />
+    <title>Chaput LinkUp · Chaput’u indir</title>
+    <link rel="icon" href="/favicon.ico" />
+    <style>
+      @font-face {
+        font-family: Qanelas;
+        font-weight: 500;
+        src: url('/assets/fonts/QanelasMedium.otf');
+      }
+      @font-face {
+        font-family: Qanelas;
+        font-weight: 700;
+        src: url('/assets/fonts/QanelasBold.otf');
+      }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        min-height: 100svh;
+        display: grid;
+        place-items: center;
+        background: #f7f6f1;
+        color: #19191b;
+        font:
+          500 17px/1.45 Qanelas,
+          system-ui,
+          sans-serif;
+      }
+      main {
+        margin: 16px;
+        max-width: 350px;
+        text-align: center;
+        padding: clamp(24px, 6vw, 42px);
+        border: 1px solid #e6e3db;
+        border-radius: 28px;
+        background: white;
+        box-shadow: 0 12px 42px -24px #463c1b33;
+      }
+      main > img {
+        border-radius: 18px;
+      }
+      h1 {
+        font-size: 34px;
+        line-height: 1.04;
+        margin: 18px 0 12px;
+        letter-spacing: -0.03em;
+      }
+      p {
+        margin: 0 0 24px;
+        color: #56554f;
+      }
+      html[lang='tr'] [lang='en'],
+      html[lang='en'] [lang='tr'] {
+        display: none;
+      }
+    </style>
+    <link rel="stylesheet" href="/assets/linkup/stores.css" />
+  </head>
+  <body>
+    <main>
+      <img width="58" height="58" src="/assets/images/appicon.png" alt="" />
+      <h1><span lang="tr">Chaput’u indir</span><span lang="en">Get Chaput</span></h1>
+      <p lang="tr">Uygulamada hesabını aç. Ardından ChatGPT’deki bağlantı ekranına dönüp giriş yap.</p>
+      <p lang="en">Create your account in the app, then return to the sign-in screen in ChatGPT.</p>
+      <div class="stores">
+        <a id="ios" href="https://apps.apple.com/us/app/chaput/id6777180189">
+          <img src="/assets/linkup/apple.svg" alt="" />
+          <span><small lang="tr">İndirin</small><small lang="en">Download on the</small>App Store</span>
+        </a>
+        <a id="android" href="https://play.google.com/store/apps/details?id=com.goktigin.chaput">
+          <img src="/assets/linkup/google-play.svg" alt="" />
+          <span><small lang="tr">İndirin</small><small lang="en">Get it on</small>Google Play</span>
+        </a>
+      </div>
+    </main>
+    <script>
+      if (!/^tr\b/i.test(navigator.language)) {
+        document.documentElement.lang = 'en';
+        document.title = 'Chaput LinkUp · Get Chaput';
+      }
+      const ua = navigator.userAgent;
+      const android = /Android/i.test(ua);
+      const ios = /iPhone|iPad|iPod/i.test(ua) || (/Macintosh/i.test(ua) && navigator.maxTouchPoints > 1);
+      // Only the two fixed store links are destinations. Ignore URL parameters and fragments.
+      if (android || ios) {
+        const store = document.getElementById(android ? 'android' : 'ios');
+        location.replace(store.href);
+      }
+    </script>
+  </body>
+</html>

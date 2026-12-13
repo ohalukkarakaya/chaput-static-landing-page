@@ -1,0 +1,97 @@
+/* Shared with chaput-static-landing-page/assets/linkup/stores.css. */
+.stores {
+  display: grid;
+  gap: 16px;
+  margin-top: 20px;
+}
+.stores a {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 11px;
+  width: 100%;
+  min-height: 60px;
+  padding: 9px 14px;
+  border-radius: 15px;
+  background-color: #000;
+  color: #fff;
+  text-decoration: none;
+  touch-action: manipulation;
+}
+.stores img {
+  flex: none;
+  display: block;
+  width: 29px;
+  height: 32px;
+  object-fit: contain;
+}
+.stores span {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  font-size: 23px;
+  font-weight: 700;
+  letter-spacing: -0.025em;
+  line-height: 1.06;
+}
+.stores small {
+  margin-bottom: 2px;
+  font-size: 12px;
+  font-weight: 500;
+  letter-spacing: 0.025em;
+  line-height: 1.1;
+}
+.stores a:focus-visible {
+  outline: 2px solid #7c3aed;
+  outline-offset: 4px;
+}
+/* Chaput GlowShimmerCard: 1.9s in each direction with a 10s rest between passes. */
+.stores a,
+.qr {
+  position: relative;
+  isolation: isolate;
+}
+:is(.stores a, .qr)::before,
+:is(.stores a, .qr)::after {
+  content: '';
+  position: absolute;
+  pointer-events: none;
+  z-index: -1;
+  border-radius: inherit;
+}
+:is(.stores a, .qr)::before {
+  inset: -2px;
+  border-radius: var(--shimmer-radius, 17px);
+  background: linear-gradient(
+      100deg,
+      transparent 32%,
+      #b86bff 39.2%,
+      #7c3aed 48.2%,
+      #ff4dff 53.6%,
+      #b86bff 60.8%,
+      transparent 68%
+    )
+    50% 50% / 340% 100% no-repeat;
+  filter: drop-shadow(0 0 7px #b86bff80);
+}
+:is(.stores a, .qr)::after {
+  inset: 0;
+  background: var(--shimmer-surface, #000);
+}
+@media (prefers-reduced-motion: no-preference) {
+  :is(.stores a, .qr)::before {
+    animation: chaput-store-pass 23.8s linear infinite;
+  }
+}
+@keyframes chaput-store-pass {
+  0%,
+  57.983%,
+  100% {
+    background-position: 100% 50%;
+  }
+  7.983%,
+  50% {
+    background-position: 0% 50%;
+  }
+}

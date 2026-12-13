@@ -44,6 +44,13 @@ When a man signs up, he adds a profile photo where his face is clear and a few m
 
 We wanted a place where women feel comfortable, so we let them decide who comes in.
 
+## Chaput LinkUp for ChatGPT
+
+Search public listings and draft one without signing in. Connect an eligible Chaput account to publish or edit with confirmation and view applications to your listings. Apply and chat in the Chaput mobile app.
+- Support in English and Turkish: https://chaput.app/chatgpt-support/ and https://chaput.app/tr/chatgpt-support/
+- Privacy: https://chaput.app/chatgpt-legal/privacy/
+- Terms: https://chaput.app/chatgpt-legal/terms/
+
 ## Games
 
 - Rock Paper Scissors: Challenge someone and you both pick a move. When the round ends, one tap starts a rematch.

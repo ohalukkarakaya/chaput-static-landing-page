@@ -39,7 +39,7 @@ const urls = new Set();
 
 for (const file of files) {
   const html = await readFile(file, 'utf8');
-  const tool = html.includes('/assets/tools/tools.css');
+  const tool = html.includes('/assets/tools/tools.css') || html.includes('/assets/linkup.css');
   if (!tool && !html.includes('/assets/content.css')) continue;
   if (/<meta name="(?:robots|googlebot)" content="[^"]*\b(?:noindex|none)\b/i.test(html)) continue;
   const canonical = html.match(/<link rel="canonical" href="([^"]+)">/)?.[1];

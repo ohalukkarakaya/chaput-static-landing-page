@@ -405,6 +405,7 @@ ${storeButtons(c, 'footer')}
         <h3>${esc(c.guides.title)}</h3>
         <ul>
 ${guides}
+        <li><a href="${c.lang === 'tr' ? '/tr' : ''}/chatgpt-support/">${c.lang === 'tr' ? 'Chaput LinkUp desteği' : 'Chaput LinkUp support'}</a></li>
         </ul>
       </nav>
       <nav class="foot__col" aria-label="${esc(c.footer.legalTitle)}">

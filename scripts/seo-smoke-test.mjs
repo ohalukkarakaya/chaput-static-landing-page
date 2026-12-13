@@ -100,7 +100,7 @@ for (const file of pageFiles) {
   const html = await readFile(file, 'utf8');
   const scope = relative(root, file) || 'index.html';
   const generated = html.includes('/assets/content.css');
-  const toolPage = html.includes('/assets/tools/tools.css');
+  const toolPage = html.includes('/assets/tools/tools.css') || html.includes('/assets/linkup.css');
   if (file !== join(root, 'index.html') && file !== join(root, 'en', 'index.html') && !generated && !toolPage) continue;
   if (toolPage) {
     for (const match of html.matchAll(/<link rel="alternate" hreflang="[^"]+" href="([^"]+)"|<meta property="og:image" content="([^"]+)"/g)) {

@@ -32,6 +32,24 @@ function mount(el) {
   var svg = HL.mk('svg', { viewBox: '0 0 400 320', 'aria-hidden': 'true' }, el);
   var read = { textContent: '' };
   el.__hl = d.mount({ stage: el, svg: svg, read: read }, d.range[1]);
+  var button = el.nextElementSibling;
+  if (button && button.matches('button.tour') && d.tour) {
+    var playing;
+    function stop() {
+      if (!playing) return;
+      playing.stop();
+      playing = null;
+      button.setAttribute('aria-pressed', 'false');
+    }
+    button.hidden = false;
+    button.addEventListener('click', function () {
+      if (playing) return stop();
+      playing = HL.tour(el, d.tour);
+      button.setAttribute('aria-pressed', 'true');
+    });
+    el.addEventListener('pointerenter', stop);
+    button.addEventListener('blur', stop);
+  }
 }
 function start() {
   var els = document.querySelectorAll('[data-hairline]');
