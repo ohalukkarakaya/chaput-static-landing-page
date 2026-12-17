@@ -33,7 +33,7 @@ image_briefs:
     description: "Özgün çizim ya da düz kurgu fotoğraf: bir günlük rota için küçük harita ve not defteri, üzerinde sayısal olmayan not başlıkları (yemek, ulaşım, giriş)."
     alt: Eskişehir günlük rota planı için harita ve not defteri
 needs_verification: []
-cta_hook: Eskişehir planını birlikte yapacak kızlar burada
+cta_hook: "Eskişehir'i birlikte gezecek kız kanka mı arıyorsun?"
 cta_sub: Chaput'ta bir etkinlik ilanı aç, ilanı yalnızca kızlar görsün. Ücretsiz, iOS ve Android'de.
 ---
 # Eskişehir'de Gezilecek Yerler: Öğrenci Bütçesiyle Kız Kıza Rota

@@ -36,7 +36,7 @@ image_briefs:
     description: "Lisanslı ya da kendi üretimimiz: bir danışma odasında karşılıklı iki koltuk ve masada kâğıt-kalem, yüz görünmeyen, sakin bir ofis fotoğrafı."
     alt: Psikolojik danışmanlık odasında karşılıklı iki koltuk
 needs_verification: []
-cta_hook: Aynı bölümü okuyan kızlar burada buluşuyor
+cta_hook: "Aynı bölümü seçen kızlarla tanışmak ister misin?"
 cta_sub: Ağacına bir chaput bağla, bölüm yolculuğundaki kızlarla yollarınız kesişsin. Ücretsiz indir.
 ---
 # Eşit Ağırlık Bölümleri: EA ile Hangi Bölümler Okunur, İş İmkânları Nasıl?

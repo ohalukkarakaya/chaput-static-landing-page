@@ -33,7 +33,7 @@ image_briefs:
     description: "Üç sütunlu sade bir şema: ilgi, yetenek, piyasa. Üçünün kesiştiği yer vurgulanmış, el çizimi hissi veren bir tasarım."
     alt: İlgi, yetenek ve piyasa ihtiyacının kesiştiği noktayı gösteren şema
 needs_verification: []
-cta_hook: Aynı yolda yürüyen kızlar ağaçlarını burada büyütüyor
+cta_hook: "Aynı mesleği hayal eden kızlarla tanışmak ister misin?"
 cta_sub: Kariyer sorularını bir cümleyle ağaca bırak, aynı bölümü okuyan kızlar görsün. Ücretsiz, iOS ve Android'de.
 ---
 # Geleceğin Meslekleri: 2030'a Kadar Öne Çıkacak 20 Meslek

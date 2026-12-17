@@ -58,7 +58,7 @@ image_briefs:
     description: Farklı kalıcı oje renklerinden oluşan renk kartelası, düz zemin üzerinde.
     alt: Kalıcı oje renk kartelası
 needs_verification: []
-cta_hook: Yeni tırnaklarını gösterecek kızlar burada
+cta_hook: "Salona birlikte gidecek kız kanka mı arıyorsun?"
 cta_sub: Chaput'ta her profil bir ağaç. Tasarımını tek cümleyle ağacına bağla, salona birlikte gidecek kız ara.
 ---
 # Kalıcı Oje Nedir, Kaç Gün Gider? 2026'nın Kalıcı Oje Renkleri

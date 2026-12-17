@@ -36,7 +36,7 @@ image_briefs:
     description: Barınaktan sahiplenilmiş bir köpekle evde kanepede oturan bir genç kadın, özgün fotoğraf.
     alt: Sahiplendiği köpekle kanepede oturan genç kadın
 needs_verification: []
-cta_hook: Köpeği seven kızlar ağaçlarını burada büyütüyor
+cta_hook: "Köpeğiyle yürüyüşe çıkacak kız kanka mı arıyorsun?"
 cta_sub: Chaput'ta her profil üç boyutlu bir ağaç. Patili dostunu seven kızlarla yürüyüş planı yapabilirsin.
 ---
 # Shih Tzu: Karakteri, Tüy Bakımı ve Sağlığı

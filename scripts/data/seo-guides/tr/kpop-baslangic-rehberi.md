@@ -28,7 +28,7 @@ image_briefs:
     description: "Özgün çizim: kulaklık takmış bir genç kadının telefonunda çalma listesi hazırlarken çizimi. Albüm kapağı ya da idol görseli yok."
     alt: Telefonunda K-pop çalma listesi hazırlayan kulaklıklı genç kadın çizimi
 needs_verification: []
-cta_hook: Bias'ını konuşacak kızları burada bul
+cta_hook: "K-pop'u birlikte keşfedecek kızlar mı arıyorsun?"
 cta_sub: Chaput'ta herkesin ağacı var. Aynı grubu seven kızların ağacına bir chaput bırak. Ücretsiz indir.
 ---
 # K-pop'a Nereden Başlanır? Yeni Başlayanlar İçin Rehber ve Fandom Sözlüğü

@@ -26,7 +26,7 @@ image_briefs:
     description: "Özgün fotoğraf ya da çizim: masada açık defter, kalem ve yanında telefon, kenarda bir fincan çay."
     alt: Defter ve telefonla hikâye yazmaya hazırlanan masa
 needs_verification: []
-cta_hook: Tek cümleyle iz bırakmayı sevenlerin ağacı
+cta_hook: "Bir cümleyle iz bırakmayı sever misin?"
 cta_sub: Her profil üç boyutlu bir ağaç, her söz bir chaput. Ücretsiz indir, kendi cümleni bağla.
 ---
 # Wattpad Alternatifleri: Hikâye Okuyup Yazabileceğin Uygulamalar

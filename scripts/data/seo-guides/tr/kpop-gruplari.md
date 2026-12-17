@@ -9,7 +9,7 @@ primary_keywords: ["kpop grupları", "kpop grubu"]
 internal_links: [{slug: "/rehber/kpop-baslangic-rehberi/", anchor: "K-pop'a nereden başlanır rehberimiz"}, {slug: "/rehber/bts-uyeleri/", anchor: "BTS üyelerini tek tek anlattığımız yazı"}, {slug: "/rehber/blackpink/", anchor: "BLACKPINK üyeleri ve grup hakkında her şey"}, {slug: "/rehber/kore-dizi-onerileri/", anchor: "en iyi Kore dizileri listemiz"}]
 image_briefs: [{placement: "H1 altı, kapak", description: "Kendi üretimimiz illüstrasyon: renkli lightstick'ler tutan, yüzleri görünmeyen bir grup genç kadın silueti, konser ışıkları arka planda. Gerçek idol, logo ya da albüm kapağı yok.", alt: "Konserde lightstick tutan kpop hayranı kızlar illüstrasyonu"}, {placement: "Kpop nesilleri bölümü", description: "Özgün infografik: 2. nesilden 5. nesle uzanan zaman çizelgesi, her nesil için yalnızca yıl aralığı ve bu yazıdaki örnek grup adları düz metin olarak. Grup logosu kullanılmaz.", alt: "Kpop nesilleri zaman çizelgesi infografiği"}, {placement: "Yeni başlayanlar bölümü", description: "Özgün illüstrasyon: kulaklıklı bir kız telefonunda çalma listesi oluşturuyor, ekranda isimsiz şarkı kartları. Gerçek uygulama arayüzü ya da marka yok.", alt: "Kpop çalma listesi hazırlayan kız illüstrasyonu"}]
 needs_verification: []
-cta_hook: "Kpop seven kızlar bias'larını ağaçlarına burada bağlıyor"
+cta_hook: "Bias'ını konuşacak kızlar mı arıyorsun?"
 cta_sub: "Profilin üç boyutlu bir ağaç. Aynı grubu seven bir kızın ağacına tek cümlelik bir chaput bağla. Ücretsiz."
 ---
 # K-pop Grupları: 2026'nın En Popüler 30 Grubu ve Üyeleri

@@ -29,7 +29,7 @@ image_briefs:
     description: Dört haftalık programı gösteren, her hafta için sade ikonlarla hazırlanmış takvim görseli. Marka rengine uygun, okunaklı yazı.
     alt: Duvar pilatesi 28 günlük program takvimi
 needs_verification: []
-cta_hook: Birlikte başlayacak bir kız arkadaş bul
+cta_hook: "Pilatese birlikte başlayacak bir kız mı arıyorsun?"
 cta_sub: Chaput'ta oyun ve spor ilanı aç, ilanını yalnızca kızlar görsün. Ücretsiz indir.
 ---
 # Duvar Pilatesi: Yeni Başlayanlar İçin 28 Günlük Program

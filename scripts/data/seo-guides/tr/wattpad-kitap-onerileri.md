@@ -31,7 +31,7 @@ image_briefs:
     description: "Özgün çizim: gece bir okul koridorunda el feneriyle ilerleyen üç genç siluet, duvarda gölgeler. Şiddet ya da silah öğesi yok."
     alt: Gece okul koridorunda el feneriyle ilerleyen gençler illüstrasyonu
 needs_verification: []
-cta_hook: Tek cümleyle iz bırakmayı sevenler burada
+cta_hook: "Okuduğun kitabı konuşacak kızlar mı arıyorsun?"
 cta_sub: Her profil kişiye özel bir ağaç, her söz ağaca bağlanan bir chaput. Ücretsiz indir.
 ---
 # Wattpad Kitap Önerileri: Wattpad'den Çıkan En Sevilen Kitaplar

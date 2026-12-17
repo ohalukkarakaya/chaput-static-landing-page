@@ -37,7 +37,7 @@ image_briefs:
     description: Barınaktan sahiplenilmiş küçük bir köpeğin yeni evinde mutlu şekilde kucaklanması. Gerçek sahiplenme anını yansıtan sıcak bir kare.
     alt: Yeni evinde sahiplenilmiş küçük köpek
 needs_verification: []
-cta_hook: Köpek sevenler Chaput'ta ağaçlarını süslüyor
+cta_hook: "Köpeğiyle yürüyüşe çıkacak kız kanka mı arıyorsun?"
 cta_sub: Patili dostunla yürüyüş ya da oyun planı yapacak kızlar bul. Chaput ücretsiz, iOS ve Android'de.
 ---
 # Toy Poodle: Karakteri, Bakımı ve Bilmen Gereken Her Şey

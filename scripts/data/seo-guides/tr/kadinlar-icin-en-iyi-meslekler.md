@@ -40,7 +40,7 @@ image_briefs:
     description: Bir kadının önünde yollara ayrılan bir patikayı gösteren basit, sıcak tonlu illüstrasyon. Her patikanın ucunda küçük bir meslek ikonu.
     alt: Meslek seçimini yol ayrımı olarak gösteren illüstrasyon
 needs_verification: []
-cta_hook: Aynı yolda yürüyen kızlar burada buluşuyor
+cta_hook: "Aynı mesleği hedefleyen kızlarla tanışmak ister misin?"
 cta_sub: Chaput'ta her profil bir ağaç. Bölümünü ya da mesleğini seven kızların ağacına bir söz bırak.
 ---
 # Kadınlar İçin En İyi Meslekler: Hem Kazandıran Hem Geleceği Olan 25 Meslek

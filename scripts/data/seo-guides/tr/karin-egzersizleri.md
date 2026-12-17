@@ -29,7 +29,7 @@ image_briefs:
     description: Sandalyede dik oturan bir kadın, bacağını yerden kaldırarak karın kaslarını çalıştırıyor. Özgün üretim.
     alt: Sandalyede oturarak bacak kaldırma hareketi yapan kadın
 needs_verification: []
-cta_hook: Spor arkadaşını Chaput'ta bul
+cta_hook: "Birlikte spor yapacak kız kanka mı arıyorsun?"
 cta_sub: Oyun ve spor ilanı aç, birlikte başlayacak bir kız bul. İlanı yalnızca kızlar görsün.
 ---
 # Göbek ve Basen İçin Egzersizler: Gerçekte Ne İşe Yarar?

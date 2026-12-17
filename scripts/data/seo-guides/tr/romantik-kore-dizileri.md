@@ -30,7 +30,7 @@ image_briefs:
     description: "Özgün illüstrasyon: üç arkadaş kız bir oturma odasında yere serilmiş minderlerde dizi maratonu yapıyor, sehpada atıştırmalıklar. Ekranda tanınabilir içerik yok."
     alt: Oturma odasında birlikte Kore dizisi maratonu yapan üç arkadaş kız
 needs_verification: []
-cta_hook: Kore dizisi seven kızlar ağaçlarını burada süslüyor
+cta_hook: "Kore dizisi konuşacak kızlar mı arıyorsun?"
 cta_sub: Favori dizini tek cümleyle bir kızın ağacına chaput olarak bağla ya da dizi maratonu için etkinlik ilanı aç.
 ---
 # Romantik Kore Dizileri: Kalbini Isıtacak 29 Dizi

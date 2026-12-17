@@ -18,8 +18,8 @@
 .gbody ul li::marker { color: var(--accent); }
 .gbody ol li::marker { color: var(--accent); font-weight: 500; }
 .gbody strong { font-weight: 600; }
-.gbody a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
-.gbody a:hover { text-decoration-thickness: 2px; }
+.gbody a:not(.store) { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; text-decoration-thickness: 1px; }
+.gbody a:not(.store):hover { text-decoration-thickness: 2px; }
 .gbody blockquote { margin: 18px 0; padding: 14px 18px; border-left: 3px solid var(--accent); background: color-mix(in srgb, var(--bg) 60%, white); border-radius: 0 12px 12px 0; font-size: 16.5px; line-height: 1.65; max-width: 40em; }
 
 .gtable { margin: 18px 0 24px; overflow-x: auto; border-radius: 14px; background: #fff; box-shadow: 0 0 0 1px var(--line); }

@@ -73,7 +73,7 @@ image_briefs:
     description: Masa üzerinde baz kat, oje, üst kat, ince fırça ve nokta kalemi düzeni, ürün markası görünmeden
     alt: Evde tırnak tasarımı için baz kat, oje, ince fırça ve nokta kalemi
 needs_verification: []
-cta_hook: Yeni tırnak tasarımını kız arkadaşlarının ağacına as
+cta_hook: "Yeni tırnaklarını kime göstereceksin?"
 cta_sub: Chaput'ta profilin kendi ağacın. Tek cümlelik bir chaput bırak ya da salon için ilan aç. Ücretsiz.
 ---
 # Tırnak Modelleri 2026: Sade ve Şık 60 Tasarım

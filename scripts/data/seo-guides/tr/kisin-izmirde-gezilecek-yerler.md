@@ -9,7 +9,7 @@ primary_keywords: ["kışın izmirde gezilecek yerler", "izmirde gezilecek yerle
 internal_links: [{slug: "/rehber/arkadaslarla-yapilacak-seyler/", anchor: "kız kıza yapılacak 50 eğlenceli şey"}, {slug: "/rehber/istanbulda-kisin-gezilecek-yerler/", anchor: "İstanbul'da kışın gezilecek yerler"}, {slug: "/rehber/nasil-arkadas-edinilir/", anchor: "yeni şehirde nasıl arkadaş edinilir"}, {slug: "/ilan/etkinlik/", anchor: "etkinlik ilanlarına"}, {slug: "/ilan/", anchor: "ilanlar sayfasına"}]
 image_briefs: [{placement: "Giriş sonrası", description: "Kış öğleden sonrasında Kordon'da denize bakan iki genç kadın, mont ve atkılı, arkada bulutlu gökyüzü ve körfez. Kendi çekimimiz.", alt: "Kışın İzmir Kordon'da yürüyen iki kız arkadaş"}, {placement: "Kemeraltı bölümü", description: "Kemeraltı'nda dar bir çarşı sokağı, tezgâhlar ve renkli ürünler, yağmur sonrası ıslak taş zemin. Lisanslı ya da kendi çekimimiz.", alt: "Kışın yağmur sonrası Kemeraltı Çarşısı sokağı"}, {placement: "Günübirlik kaçamaklar bölümü", description: "Kış mevsiminde sakin bir Ege köyü sokağı, taş evler ve çıplak ağaçlar, insan kalabalığı yok. Kendi çekimimiz.", alt: "Kışın sakin bir Ege köyü sokağı"}]
 needs_verification: []
-cta_hook: "İzmir'de kış planını birlikte yapacak kızı burada bul"
+cta_hook: "İzmir'i kışın birlikte gezecek kız kanka mı arıyorsun?"
 cta_sub: "Chaput'ta etkinlik ilanı aç, kimin göreceğini sen seç. Ücretsiz, iOS ve Android'de."
 ---
 # Kışın İzmir'de Gezilecek Yerler: Kız Kıza 20 Öneri

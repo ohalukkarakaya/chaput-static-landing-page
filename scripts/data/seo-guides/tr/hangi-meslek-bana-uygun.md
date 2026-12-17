@@ -34,7 +34,7 @@ image_briefs:
     description: Üç genç kadının bir kafede dizüstü bilgisayar ve defterlerle çalıştığı, birinin ekranı diğerlerine gösterdiği samimi bir sahne. Doğal ışık, yüzler belirgin değil. Özgün üretim fotoğraf.
     alt: Kafede birlikte çalışıp meslek seçeneklerini konuşan üç genç kadın
 needs_verification: []
-cta_hook: Aynı yolda yürüyen kızlar ağaçlarını burada büyütüyor
+cta_hook: "Aynı yolu düşünen kızlarla tanışmak ister misin?"
 cta_sub: Chaput'ta her profil üç boyutlu bir ağaç. Meslek sorunu tek cümleyle bırak, cevap verenlerle hikâyen başlasın.
 ---
 # Hangi Meslek Bana Uygun? 15 Soruluk Meslek Testi

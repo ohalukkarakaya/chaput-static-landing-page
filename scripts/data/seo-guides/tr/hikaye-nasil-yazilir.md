@@ -30,7 +30,7 @@ image_briefs:
     description: "Özgün çizim: başlangıçtan sona yükselip alçalan basit bir olay örgüsü eğrisi, üzerinde dönüm noktaları işaretli."
     alt: Dönüm noktaları işaretlenmiş hikâye olay örgüsü eğrisi
 needs_verification: []
-cta_hook: Bir cümleyle iz bırakmayı sevenler burada
+cta_hook: "İlk cümleni bir arkadaşının ağacına bırakır mısın?"
 cta_sub: Chaput'ta her profil kişiye özel bir ağaç, her söz bir chaput. Ücretsiz indir.
 ---
 # Hikâye Nasıl Yazılır? Okunan Bir Hikâye İçin 12 Adım

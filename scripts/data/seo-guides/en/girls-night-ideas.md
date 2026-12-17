@@ -28,7 +28,7 @@ image_briefs:
     description: Original illustration or photo of a simple potluck table with mismatched plates and homemade dishes, each guest's dish labeled with a handwritten card.
     alt: Potluck table with homemade dishes for a budget-friendly girls night
 needs_verification: []
-cta_hook: Plan your next girls night with girls
+cta_hook: Looking for girls to plan your next night with?
 cta_sub: Open an event listing in Chaput and choose who sees it, or browse plans from girls near you.
 ---
 # Girls' Night Ideas: 35 Plans for In and Out

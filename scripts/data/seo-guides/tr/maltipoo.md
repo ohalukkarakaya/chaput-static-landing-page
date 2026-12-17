@@ -9,7 +9,7 @@ primary_keywords: ["maltipoo", "maltipoo fiyat", "maltipoo sahiplenme"]
 internal_links: [{slug: "/rehber/kucuk-kopek-irklari/", anchor: "apartmana uygun küçük köpek ırkları"}, {slug: "/rehber/toy-poodle/", anchor: "Toy Poodle"}, {slug: "/rehber/maltese-terrier/", anchor: "Maltese Terrier"}, {slug: "/ilan/oyun-spor/", anchor: "oyun ve spor ilanlarına"}]
 image_briefs: [{placement: "Giriş sonrası, ilk H2 öncesi", description: "Krem rengi, kıvırcık tüylü bir maltipoo yetişkin, doğal ışıkta, bir evin salonunda halının üzerinde oturuyor. Özgün fotoğraf ya da lisanslı görsel.", alt: "Krem rengi kıvırcık tüylü bir maltipoo salonda halının üzerinde oturuyor"}, {placement: "Tüy bakımı bölümü", description: "Bir kadın elinde tarakla maltipoo'nun tüyünü evde tarıyor, yakın plan, tarak ve köpeğin tüyü net görünüyor. Özgün fotoğraf.", alt: "Maltipoo'nun tüyünü evde tarakla tarayan bir kadının elleri"}, {placement: "Sahiplenme bölümü", description: "Barınaktan sahiplenilmiş küçük bir melez köpek, yeni evinde yatağında uyuyor. Özgün fotoğraf ya da lisanslı görsel.", alt: "Yeni evinde yatağında uyuyan sahiplenilmiş küçük köpek"}]
 needs_verification: []
-cta_hook: "Patili dostu olan kızlar bir araya geliyor"
+cta_hook: "Köpeğiyle yürüyüşe çıkacak kız kanka mı arıyorsun?"
 cta_sub: "Chaput'ta oyun ve spor ilanı aç, köpeğinle yürüyüş yapacak kızlar ilanını görsün."
 ---
 # Maltipoo: Maltese ve Poodle Karışımı Hakkında Her Şey

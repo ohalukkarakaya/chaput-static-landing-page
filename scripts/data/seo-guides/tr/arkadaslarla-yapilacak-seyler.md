@@ -37,7 +37,7 @@ image_briefs:
     description: Sonbahar havasında park yolunda yürüyen, ellerinde termos bardaklar olan üç genç kadının arkadan çekimi. Doğal gün ışığı. Özgün ya da lisanslı görsel.
     alt: Parkta termos bardaklarla yürüyen kız arkadaşlar
 needs_verification: []
-cta_hook: Planı birlikte yapacak kızları ara, ilan aç
+cta_hook: "Plan yapacak yeni kız arkadaşlar mı arıyorsun?"
 cta_sub: Chaput'ta etkinlik ilanı aç, ilanı kimin göreceğini sen seç. İstersen yalnızca kızlar görsün.
 ---
 # Kız Kıza Yapılacak 50 Eğlenceli Şey (Evde ve Dışarıda)

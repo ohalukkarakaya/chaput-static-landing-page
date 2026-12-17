@@ -31,7 +31,7 @@ image_briefs:
     description: "Yedi küçük ikonlu bir infografik: her ikon bir rolü temsil eder (ana vokal, rap, dans, vokal). İsim ve doğum yılı metin olarak eklenir."
     alt: BTS üyelerinin rollerini gösteren yedi ikonlu infografik
 needs_verification: []
-cta_hook: Bias'ını konuşacak bir ARMY bulmak ister misin?
+cta_hook: "Bias'ını konuşacak bir ARMY mi arıyorsun?"
 cta_sub: Chaput'ta her profil bir ağaç. Sevdiğin grubu tek cümleyle ağacına bağla, aynı gruptan hoşlanan kızlar görsün.
 ---
 # BTS Üyeleri: İsimleri, Yaşları ve Gruptaki Rolleri (2026)

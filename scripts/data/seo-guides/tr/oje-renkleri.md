@@ -58,7 +58,7 @@ image_briefs:
     description: Dört mevsimi temsil eden dört farklı oje rengiyle hazırlanmış kolaj; mevsime uygun sade aksesuarlar.
     alt: Mevsimlere göre dört farklı oje rengi kolajı
 needs_verification: []
-cta_hook: Yeni ojeni göster, birlikte salona gidecek kız bul
+cta_hook: "Salona birlikte gidecek kız kanka mı arıyorsun?"
 cta_sub: Chaput'ta herkesin kendi ağacı var. Tırnak ilhamını paylaş, aynı zevkteki kızlarla bir etkinlik ilanı aç.
 ---
 # Oje Renkleri: Ten Rengine Göre En Güzel 30 Oje Rengi

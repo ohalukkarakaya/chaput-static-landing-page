@@ -33,7 +33,7 @@ image_briefs:
     description: Barınaktan sahiplenilmiş küçük ırk bir köpekle evde kanepede oturan genç bir kadın. Sıcak, gerçekçi, reklam estetiğinden uzak bir kare. Özgün çekim.
     alt: Kanepede küçük bir köpeği kucağında tutan genç kadın
 needs_verification: []
-cta_hook: Patili dostunla yürüyüş planı yapacak kız arıyorsun
+cta_hook: "Köpeğiyle yürüyüşe çıkacak kız kanka mı arıyorsun?"
 cta_sub: Chaput'ta bir oyun ve spor ilanı aç, ilanını yalnızca kadınların görmesini seçebilirsin.
 ---
 # Pomeranian Boo: Özellikleri, Bakımı ve Fiyatını Belirleyen Şeyler

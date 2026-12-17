@@ -57,7 +57,7 @@ image_briefs:
     description: Kütikül yağı sürülen ve eğelenen badem tırnak bakım anı
     alt: Badem tırnak bakımı ve kütikül yağı uygulaması
 needs_verification: []
-cta_hook: Tırnak tasarımını gösterecek kızlar burada
+cta_hook: "Yeni tırnaklarını kime göstereceksin?"
 cta_sub: Yeni tasarımını paylaş ya da salona birlikte gideceğin kızı bul. Ücretsiz indir.
 ---
 # Badem Tırnak Modelleri: Eli İnce Gösteren 30 Tasarım

@@ -33,7 +33,7 @@ image_briefs:
     description: Bir masada öğrenci kartı, termos, simit ve katlanmış İstanbul haritası düz çekim. Özgün üretim.
     alt: Öğrenci kartı, termos ve harita ile ücretsiz İstanbul gezisi hazırlığı
 needs_verification: []
-cta_hook: İstanbul planını kız kıza yapmak ister misin?
+cta_hook: "İstanbul'u kız kıza gezmek ister misin?"
 cta_sub: Chaput'ta bir etkinlik ilanı aç, ilanı yalnızca kadın üyeler görsün. Ücretsiz indir.
 ---
 # İstanbul'da Ücretsiz Gezilecek 30 Yer (Öğrenci Bütçesi Dostu)

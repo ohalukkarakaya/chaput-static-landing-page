@@ -32,7 +32,7 @@ image_briefs:
     description: Defter, kalem ve bir fincan çayın yer aldığı, kendini tanıma notları yazan eli gösteren sıcak tonlu özgün bir kadraj.
     alt: Defterine kendini tanıma notları yazan bir kadının eli
 needs_verification: []
-cta_hook: Tipini ağacına as, benzer tipleri bul
+cta_hook: "Senin tipinden kızlarla tanışmak ister misin?"
 cta_sub: Chaput'ta her profil kişiye özel bir ağaç. Tipini ve hedeflerini bir chaput ile paylaş.
 ---
 # 16 Kişilik Tipi (MBTI) Nedir? Tüm Tiplerin Kısa Açıklaması

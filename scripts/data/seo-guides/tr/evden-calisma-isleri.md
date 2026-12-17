@@ -9,7 +9,7 @@ primary_keywords: ["evden çalışma", "evden çalışma iş ilanları", "evden 
 internal_links: [{slug: "/rehber/kadinlar-icin-en-iyi-meslekler/", anchor: "kadınlar için en iyi meslekler"}, {slug: "/rehber/hangi-meslek-bana-uygun/", anchor: "meslek testi"}, {slug: "/rehber/gelecegin-meslekleri/", anchor: "geleceğin meslekleri"}, {slug: "/ilan/kiz-ev-arkadasi/", anchor: "kız ev arkadaşı ilanlarına"}]
 image_briefs: [{placement: "Giriş sonrası, ilk H2 öncesi", description: "Pencere kenarındaki sade bir çalışma masası: dizüstü bilgisayar, defter, bir fincan çay. Gün ışığı, sıcak ve düzenli bir ev ortamı, yüz görünmüyor. Kendi üretimimiz ya da lisanslı stok.", alt: "Pencere kenarında dizüstü bilgisayar ve defterle hazırlanmış evden çalışma masası"}, {placement: "Dolandırıcılık işaretleri bölümü", description: "Üç maddelik bir kontrol listesi infografiği: ön ödeme, IBAN, kimlik fotoğrafı. Pastel tonlarda, sade ikonlarla, Türkçe etiketli. Özgün tasarım.", alt: "Evden iş ilanlarında dolandırıcılık işaretlerini gösteren kontrol listesi"}, {placement: "Nereden başlanır bölümü", description: "Defter üzerinde el yazısıyla hazırlanmış haftalık plan: portfolyo, başvuru günleri, öğrenme saatleri. Üstten çekim, doğal ışık. Özgün çekim.", alt: "Haftalık başvuru ve öğrenme planının yazılı olduğu defter sayfası"}]
 needs_verification: []
-cta_hook: "Aynı yolda olan kızlarla ağacını büyüt"
+cta_hook: "Senin gibi evden çalışan kızlarla tanışmak ister misin?"
 cta_sub: "Chaput'ta her profil kişiye özel bir ağaç. Kariyer sorunu da hedefini de tek cümleyle ağacına bırak."
 ---
 # Evden Çalışma: Öğrenciler ve Genç Kadınlar İçin Gerçek Evden İş Fikirleri

@@ -34,7 +34,7 @@ image_briefs:
     description: Barınakta yeni sahibiyle buluşan küçük ırk bir köpek. Sıcak, samimi ve abartısız bir an. Lisanslı ya da özgün çekim.
     alt: Barınaktan sahiplenilen küçük ırk bir köpek ve sahibi
 needs_verification: []
-cta_hook: Patili dostunla planlarını paylaşacak kızlar burada
+cta_hook: "Köpeğiyle yürüyüşe çıkacak kız kanka mı arıyorsun?"
 cta_sub: Chaput'ta her profil kişiye özel üç boyutlu bir ağaç. Tek cümleyle ağaçlara chaput bağla.
 ---
 # Yorkshire Terrier: Küçük Ama Cesur Bir Dost

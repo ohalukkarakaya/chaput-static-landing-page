@@ -43,7 +43,7 @@ image_briefs:
     description: Bir müze ya da sergi salonunda duvardaki eseri inceleyen iki kadının silüeti, yumuşak iç mekân ışığı. Gerçek bir müzenin tanınabilir eseri kullanılmaz.
     alt: Kış günü kapalı bir sergi mekânında gezen iki arkadaş
 needs_verification: []
-cta_hook: Ankara'da planı birlikte yapacak kızları bul
+cta_hook: "Ankara'da plan yapacak kız kanka mı arıyorsun?"
 cta_sub: Chaput'ta bir etkinlik ilanı aç, ilanını yalnızca kadın üyeler görsün. Planını kızlarla paylaş.
 ---
 # Ankara'da Yapılacaklar: Kız Kıza 30 Plan (Kahvaltı, Kafe, Etkinlik)

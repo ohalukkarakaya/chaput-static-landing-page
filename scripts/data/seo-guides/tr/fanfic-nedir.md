@@ -28,7 +28,7 @@ image_briefs:
     description: Boş bir sayfa, kalem ve bölüm planı maddelerinin göründüğü üstten çekilmiş masa düzeni, özgün fotoğraf ya da illüstrasyon.
     alt: Fanfic bölüm planı yapılmış masa düzeni
 needs_verification: []
-cta_hook: Bir cümleyle iz bırakmayı sevenlere
+cta_hook: "Yazdığın tek cümleyi kime bırakırdın?"
 cta_sub: Chaput'ta her profil bir ağaç, her söz bir chaput. Ücretsiz indir, ağacına ilk sözünü bırak.
 ---
 # Fanfic Nedir? Fanfiction Yazmaya Başlama Rehberi

@@ -35,7 +35,7 @@ image_briefs:
     description: "Lisanslı fotoğraf: barınaktan yeni sahiplenilmiş küçük ırk bir köpeğin sahibiyle birlikte kucaklaşması. Yüzler görünmek zorunda değil."
     alt: Sahiplenilen küçük bir köpeğin sahibinin kucağında durması
 needs_verification: []
-cta_hook: Patili dostunu sevenlerle yürüyüşe çık
+cta_hook: "Köpeğiyle yürüyüşe çıkacak kız kanka mı arıyorsun?"
 cta_sub: Chaput'ta bir oyun ve spor ilanı aç, ilanı kimin göreceğini sen seç.
 ---
 # Maltese Terrier: Bakımı, Karakteri ve Sahiplenmeden Önce Bilmen Gerekenler

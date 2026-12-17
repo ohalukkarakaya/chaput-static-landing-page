@@ -31,7 +31,7 @@ image_briefs:
     description: Bir el sanatı atölyesinde yan yana çalışan ve gülüşen kadınlar. Masada boyalar ve fırçalar var.
     alt: Atölyede birlikte çalışan kadınlar
 needs_verification: []
-cta_hook: Yeni şehirde kız arkadaş arayanların ağacı burada
+cta_hook: "Yeni kız arkadaşlar mı arıyorsun?"
 cta_sub: Chaput'ta herkesin profili bir ağaç. Tek cümleyle bir chaput bağla, cevap gelirse hikâyeniz başlasın.
 ---
 # Nasıl Arkadaş Edinilir? Yeni Şehirde, Üniversitede ve Yurtta 15 Yol

@@ -33,7 +33,7 @@ image_briefs:
     description: "Kendi üretimimiz grafik: üzerinde 6, 8, 10 rakamları olan üç küçük kart ve bir kum saati, sade düz tasarım."
     alt: Bölüm sayısını gösteren kartlar ve kum saati ile kısa diziler grafiği
 needs_verification: []
-cta_hook: Kore dizisi seven kızlar ağaçlarını burada süslüyor
+cta_hook: "Kore dizisi konuşacak kızlar mı arıyorsun?"
 cta_sub: Favori dizini tek cümleyle bir kızın ağacına bağla. Chaput ücretsiz, iOS ve Android'de.
 ---
 # En İyi Kore Dizileri: İzlemeden Geçme 40 Kore Dizisi (2026)

@@ -61,7 +61,7 @@ image_briefs:
     description: Kütikül yağı sürülen kısa tırnaklı el, yanında eğe ve yağ şişesi.
     alt: Kısa tırnak bakımı için kütikül yağı uygulaması
 needs_verification: []
-cta_hook: Yeni tırnağını gösterecek kızlar burada
+cta_hook: "Yeni tırnaklarını kime göstereceksin?"
 cta_sub: Chaput'ta her profil bir ağaç. Tasarımını tek cümleyle ağacına as, salon planı için ilan aç.
 ---
 # Kısa Tırnak Modelleri: Kısa Tırnağa Yakışan 40 Fikir

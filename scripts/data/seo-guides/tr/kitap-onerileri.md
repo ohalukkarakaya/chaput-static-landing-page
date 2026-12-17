@@ -36,7 +36,7 @@ image_briefs:
     description: "Bir okuma köşesi illüstrasyonu: yastıklar, battaniye, küçük lamba ve kitap yığını. Özgün çizim ya da lisanslı vektör."
     alt: Yastık ve battaniyeyle hazırlanmış rahat bir okuma köşesi
 needs_verification: []
-cta_hook: Okuduğun cümleyi ağacına chaput olarak as
+cta_hook: "Okuduğun kitabı konuşacak kızlar mı arıyorsun?"
 cta_sub: Chaput'ta her profil bir ağaç, her söz bir chaput. Ücretsiz indir, iOS ve Android'de.
 ---
 # Kitap Önerileri: Gençler İçin 50 Okunacak Kitap (Roman, Fantastik, Romantik)

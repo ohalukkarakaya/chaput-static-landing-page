@@ -38,7 +38,7 @@ image_briefs:
     description: Yeşillik içinde bir yürüyüş patikası ve uzakta akan bir şelale. Spor ayakkabılı iki kişinin ayakları ve sırt çantaları.
     alt: Şelale çevresindeki yürüyüş patikasında doğa gezisi
 needs_verification: []
-cta_hook: Antalya planını yapacak kız arkadaşını bul
+cta_hook: "Antalya'da gezecek kız kanka mı arıyorsun?"
 cta_sub: Chaput'ta etkinlik ilanı aç, ilanı yalnızca kızlar görsün. Ücretsiz indir, iOS ve Android'de.
 ---
 # Antalya'da Yapılacaklar: Kız Kıza Tatil Rehberi

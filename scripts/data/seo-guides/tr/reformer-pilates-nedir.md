@@ -39,7 +39,7 @@ image_briefs:
     description: "İki karelik yan yana kolaj: solda zeminde yoga matı üzerinde pilates yapan bir kadın, sağda reformer üzerinde aynı hareketin yapıldığı kare. Tek tip, sakin renk paleti."
     alt: Mat pilates ile reformer pilates yan yana karşılaştırma görseli
 needs_verification: []
-cta_hook: Pilatese başlamak için bir arkadaş bul
+cta_hook: "Pilatese birlikte başlayacak bir kız mı arıyorsun?"
 cta_sub: Chaput'ta oyun ve spor ilanı aç, ilanını yalnızca kızlar görsün. Birlikte başlayacak biriyle motivasyon kolay.
 ---
 # Reformer Pilates Nedir? Aletli Pilates ile Farkı ve İlk Derste Seni Neler Bekliyor

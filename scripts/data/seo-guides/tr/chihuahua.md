@@ -9,7 +9,7 @@ primary_keywords: ["chihuahua", "şivava", "chihuahua fiyat"]
 internal_links: [{slug: "/rehber/kucuk-kopek-irklari/", anchor: "apartmana uygun küçük köpek ırkları"}, {slug: "/rehber/pomeranian/", anchor: "Pomeranian Boo"}, {slug: "/rehber/yorkshire-terrier/", anchor: "Yorkshire Terrier"}, {slug: "/rehber/maltese-terrier/", anchor: "Maltese Terrier"}, {slug: "/ilan/oyun-spor/", anchor: "oyun ve spor ilanlarına"}]
 image_briefs: [{placement: "Giriş sonrası, ilk H2'den önce", description: "Kısa tüylü, krem renkli bir chihuahua, açık renkli bir salon halısında oturuyor. Doğal pencere ışığı, yan profil, kulaklar dik, sakin bir bakış. Lisanslı ya da Chaput'a özel çekim.", alt: "Halıda oturan krem renkli kısa tüylü chihuahua"}, {placement: "Karakter bölümü", description: "Bir kadının kucağında battaniyeye sarılı duran chihuahua, yalnızca eller ve köpek görünüyor. Sıcak ev ortamı, yumuşak ışık.", alt: "Kucakta battaniyeye sarılmış chihuahua"}, {placement: "Bakım bölümü", description: "Chihuahua'nın dişlerinin ve tırnaklarının bakımını gösteren kadraj: bir elin yumuşak bir fırçayla köpeğin tüylerini tarıyor. Nötr arka plan.", alt: "Yumuşak fırçayla taranan chihuahua"}, {placement: "Sahiplenme bölümü", description: "Barınakta bakım görevlisinin elinde sakin bir küçük köpek. Lisanslı ya da kendi üretimimiz, yüz tanınmayacak şekilde kadrajlanmış.", alt: "Barınakta sahiplenilmeyi bekleyen küçük köpek"}]
 needs_verification: []
-cta_hook: "Patili dostunu seven kızlar burada buluşuyor"
+cta_hook: "Köpeğiyle yürüyüşe çıkacak kız kanka mı arıyorsun?"
 cta_sub: "Chaput'ta herkesin ağacı var. Köpeğinle yürüyüş planı yapmak için bir ilan aç, ilanı kimin göreceğini sen seç."
 ---
 # Chihuahua (Şivava): Dünyanın En Küçük Köpeği Hakkında Her Şey

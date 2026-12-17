@@ -27,7 +27,7 @@ image_briefs:
     description: Kraft kâğıda sarılmış küçük bir hediye, yanında kuru çiçek ve el yazısı not kartı.
     alt: Kraft kâğıda sarılmış hediye ve el yazısı not
 needs_verification: []
-cta_hook: Doğum günü planını birlikte yapacak kızlar burada
+cta_hook: "Sürprizi birlikte hazırlayacak kızlar mı lazım?"
 cta_sub: Sürprizi tek başına kurma. Chaput'ta etkinlik ilanı aç, ilanı yalnızca kadın üyeler görsün.
 ---
 # Arkadaşına Doğum Günü Sürprizi: 25 Yaratıcı Fikir

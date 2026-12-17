@@ -45,7 +45,7 @@ image_briefs:
     description: Yoga matı, küçük pilates topu ve direnç bandının ahşap zeminde düzenli durduğu üstten çekim.
     alt: Evde pilates için mat, top ve direnç bandı
 needs_verification: []
-cta_hook: Pilatese birlikte başlayacak bir kız bul
+cta_hook: "Pilatese birlikte başlayacak bir kız mı arıyorsun?"
 cta_sub: Chaput'ta oyun ve spor ilanı aç, ilanı yalnızca kadınların göreceği şekilde ayarla.
 ---
 # Evde Pilates: Yeni Başlayanlar İçin 15 Temel Hareket

@@ -46,7 +46,7 @@ image_briefs:
     description: "Lisanslı ya da kendi çekimimiz görsel: barınaktaki küçük bir köpekle gönüllünün karşılaşması, gülümseyen bir kadın ve temkinli bir köpek."
     alt: Barınakta küçük bir köpekle tanışan kadın
 needs_verification: []
-cta_hook: Patili dostunu sevenlerle birlikte yürüyüşe çık
+cta_hook: "Köpeğiyle yürüyüşe çıkacak kız kanka mı arıyorsun?"
 cta_sub: Chaput'ta oyun ve spor ilanı aç, ilanını kimin göreceğini sen seç. Ücretsiz.
 ---
 # Küçük Köpek Irkları: Apartmana Uygun 20 Küçük Irk

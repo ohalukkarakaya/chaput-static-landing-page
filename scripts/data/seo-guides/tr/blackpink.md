@@ -28,7 +28,7 @@ image_briefs:
     description: Pembe kalp biçimli bir ışık çubuğu tutan bir elin sade çizimi, arka planda kalabalık konser silueti.
     alt: Konserde pembe kalp biçimli ışık çubuğu tutan el çizimi
 needs_verification: []
-cta_hook: Bias'ını konuşacak kızlar burada
+cta_hook: "BLACKPINK'i konuşacak kızlar mı arıyorsun?"
 cta_sub: Aynı grubu seven kızların ağacına bir chaput bırak. Ücretsiz indir, iOS ve Android'de.
 ---
 # BLACKPINK Üyeleri ve BLACKPINK Hakkında Bilmen Gereken Her Şey

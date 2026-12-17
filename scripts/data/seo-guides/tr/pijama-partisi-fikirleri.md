@@ -35,7 +35,7 @@ image_briefs:
     description: Karartılmış odada projeksiyon ya da ekran ışığı, battaniyelere sarınmış arkadaş silüetleri, yanlarında mısır kâsesi. Özgün çekim.
     alt: Battaniyelere sarınmış arkadaşlarla evde film gecesi
 needs_verification: []
-cta_hook: Pijama partisine birlikte yapacak kız bul
+cta_hook: "Pijama partisine kimleri çağıracaksın?"
 cta_sub: Chaput'ta etkinlik ilanı aç, ilanı yalnızca kız üyeler görsün. İndirmesi ücretsiz.
 ---
 # Pijama Partisi Fikirleri: Kız Kıza Bir Gece İçin Oyunlar, Atıştırmalıklar ve Film Listesi

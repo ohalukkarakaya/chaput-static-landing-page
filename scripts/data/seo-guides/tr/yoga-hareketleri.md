@@ -32,7 +32,7 @@ image_briefs:
     description: Haftanın günlerini gösteren sade, elle çizilmiş tarzda bir program tablosu. Hangi gün hangi hareketlerin yapılacağı kısa notlarla yazılmış.
     alt: Haftalık yoga programı çizelgesi
 needs_verification: []
-cta_hook: Yogaya birlikte başlayacak bir kız bul
+cta_hook: "Yogaya birlikte başlayacak bir kız mı arıyorsun?"
 cta_sub: Chaput'ta oyun ve spor ilanı aç, ilanını yalnızca kadın üyeler görsün. Ücretsiz indir.
 ---
 # Yeni Başlayanlar İçin Yoga: 12 Temel Yoga Hareketi

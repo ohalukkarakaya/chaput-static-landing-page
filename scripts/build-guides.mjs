@@ -13,7 +13,7 @@ import { root, site, esc, slugify, write, page, crumbs, figure, stores, organiza
 const PUBLISHED = '2026-12-17';
 const srcDir = join(root, 'scripts', 'data', 'seo-guides');
 const BASE = { tr: '/rehber/', en: '/en/guides/' };
-const CSS = ['/assets/tools/guides.css?v=2'];
+const CSS = ['/assets/tools/guides.css?v=3'];
 
 const UI = {
   tr: {

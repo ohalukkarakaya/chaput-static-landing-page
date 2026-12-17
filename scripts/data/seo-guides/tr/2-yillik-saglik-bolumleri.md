@@ -33,7 +33,7 @@ image_briefs:
     description: "Özgün karar akışı şeması: ellerle çalışmayı sever misin, kana ve hastaya yakınlık sorun mu, laboratuvar mı hastane sahası mı gibi sorularla bölüm gruplarına yönlenen basit akış."
     alt: Sağlık ön lisans bölümü seçimi için karar akışı şeması
 needs_verification: []
-cta_hook: Aynı bölümü okuyan kızlarla yolunu birleştir
+cta_hook: "Aynı bölümü okuyan kızlarla tanışmak ister misin?"
 cta_sub: Chaput'ta bölümüne dair tek cümlelik sorunu ağacına bağla, yolu geçmiş kızlar görsün.
 ---
 # 2 Yıllık Sağlık Bölümleri: Hangi Bölüm Ne İş Yapar, İş Bulmak Kolay mı?

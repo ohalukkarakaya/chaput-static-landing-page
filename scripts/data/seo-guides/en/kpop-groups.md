@@ -37,7 +37,7 @@ image_briefs:
     description: Original illustration of a desk with a phone playing a playlist, headphones, a notebook of favorite group names, and a small paper lightstick drawn without brand marks.
     alt: A fan's desk with headphones, phone and a notebook of favorite K-pop groups
 needs_verification: []
-cta_hook: K-pop girls are hanging their bias on a tree
+cta_hook: Looking for girls to talk about your bias with?
 cta_sub: Leave one sentence on a tree for someone who loves your group. Free on iOS and Android.
 ---
 # K-pop Groups: The 30 Most Popular Groups in 2026 (and Where to Start)

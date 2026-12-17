@@ -65,7 +65,7 @@ image_briefs:
     description: Kaldırmış kenarı olan protez tırnağın yakın çekimi, doldurma ihtiyacını gösteren detay.
     alt: Kenarı kalkmış protez tırnak doldurma ihtiyacı örneği
 needs_verification: []
-cta_hook: Yeni tırnak tasarımını kızlara göster
+cta_hook: "Yeni tırnaklarını kime göstereceksin?"
 cta_sub: Chaput'ta her profil bir ağaç. Tek cümleyle bir chaput bağla, salona birlikte gideceğin kızı bul.
 ---
 # Protez Tırnak Modelleri: Badem, Küt, Balerin… Hangisi Sana Uyar?
