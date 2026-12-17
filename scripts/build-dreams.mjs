@@ -241,10 +241,10 @@ async function entryPage(e, lang) {
   const t = T[lang];
   const E = e[lang];
   const faq = v2Entries.has(e) ? E.faq : null;
-  let pageTitle = E.title;
-  if (v2Entries.has(e)) {
-    pageTitle = lang === 'tr' ? `${E.title} ne anlama gelir?` : `${E.name} Dream Meaning: ${E.title}`;
-  }
+  // Matches the search ("rüyada X görmek ne anlama gelir", "X dream meaning") on every entry.
+  // Long English pairs fall back to the shorter "X Dream Meaning" so Google doesn't cut them.
+  const enLong = `${E.name} Dream Meaning: ${E.title}`;
+  const pageTitle = lang === 'tr' ? `${E.title} ne anlama gelir?` : enLong.length <= 62 ? enLong : `${E.name} Dream Meaning`;
   const modified = [e.modified || e.published || updated, catalogueUpdated].sort().at(-1);
   const displayDate = new Intl.DateTimeFormat(lang === 'tr' ? 'tr-TR' : 'en-GB', {
     day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC',
