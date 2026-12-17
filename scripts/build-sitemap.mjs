@@ -64,3 +64,20 @@ ${legalBlocks.join('\n')}
 
 await writeFile(sitemapPath, xml);
 console.log(`Wrote sitemap.xml with ${2 + contentBlocks.length + legalBlocks.length} URLs (${contentBlocks.length} localized content pages).`);
+
+// Section sitemaps repeat sitemap.xml's URLs so Search Console reports indexing per section.
+// sitemap.xml stays the complete list (build-legal-pages.mjs and the smoke test read it).
+const sections = {
+  'sitemap-ruya-tabirleri.xml': /^https:\/\/chaput\.app\/(ruya-tabirleri|ruya-yorumla)\//,
+  'sitemap-dream-meaning.xml': /^https:\/\/chaput\.app\/en\/(dream-meaning|dream-interpreter)\//,
+  'sitemap-burclar.xml': /^https:\/\/chaput\.app\/(burclar|burc-uyumu|yukselen-burc-hesaplama|hangi-burc|en\/zodiac|en\/zodiac-compatibility|en\/rising-sign-calculator|en\/what-is-my-zodiac-sign)\//,
+};
+for (const [name, pattern] of Object.entries(sections)) {
+  const blocks = [...urls].sort().filter((u) => pattern.test(u)).map((u) => urlBlock(u));
+  await writeFile(join(root, name), `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${blocks.join('\n')}
+</urlset>
+`);
+  console.log(`Wrote ${name} with ${blocks.length} URLs.`);
+}

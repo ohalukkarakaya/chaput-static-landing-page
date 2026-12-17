@@ -80,7 +80,7 @@ for (const page of newPages) {
 push(
   '## Free tools: dream dictionary and zodiac',
   '',
-  'A free bilingual dream dictionary with more than 900 dream symbols. Every article gives the common reading, what the dream may say about feelings and daily life, the scenes people remember most and common questions. Readings are secular, drawn from psychology, everyday life and Turkish folk culture, and never predict the future.',
+  'A free bilingual dream dictionary with nearly 2,000 dream symbols. Every article gives the common reading, what the dream may say about feelings and daily life, the scenes people remember most and common questions. Readings are secular, drawn from psychology, everyday life and Turkish folk culture, and never predict the future.',
   '',
   `- Dream dictionary (Turkish, "rüya tabirleri"): ${site}/ruya-tabirleri/`,
   `- Dream dictionary (English): ${site}/en/dream-meaning/`,
