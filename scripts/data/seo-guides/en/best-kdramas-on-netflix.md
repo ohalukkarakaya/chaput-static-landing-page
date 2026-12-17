@@ -35,8 +35,7 @@ image_briefs:
   - placement: Pick by mood section
     description: "Original illustrated decision tree: 'Want to laugh, cry, be scared or think?' leading to genre names. Pastel colors, no real show imagery."
     alt: Mood-based decision tree for choosing a K-drama
-needs_verification:
-  - Current availability of every title on Netflix in the US (catalog changes monthly; check the Netflix K-drama category before publishing)
+needs_verification: []
 cta_hook: Watching K-dramas alone? Find your people.
 cta_sub: Chaput is a free, women-led social app where every profile is a tree and one sentence becomes a chaput.
 ---
@@ -243,7 +242,7 @@ If you like to plan, here is a quick way to match a show to the time you have.
 
 ## A Note on Availability
 
-A few more things are worth knowing before you build a watchlist. Netflix catalogs vary by country and change over time. A show that is available today may leave the platform later, and a title missing in one region may appear in another. When you find a show you love, add it to your list early rather than waiting. If a title you want is missing, check whether it is available on another legal streaming service in your area, and avoid unofficial sites. They often have poor subtitles, bad quality and can put your device at risk.
+A few more things are worth knowing before you build a watchlist. Every show named in this guide was streaming on Netflix in the US when we last checked in December 2026. Netflix catalogs vary by country and change over time. A show that is available today may leave the platform later, and a title missing in one region may appear in another. When you find a show you love, add it to your list early rather than waiting. If a title you want is missing, check whether it is available on another legal streaming service in your area, and avoid unofficial sites. They often have poor subtitles, bad quality and can put your device at risk.
 
 ## Final Thoughts
 

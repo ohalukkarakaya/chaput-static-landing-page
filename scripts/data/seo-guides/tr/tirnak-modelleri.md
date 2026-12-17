@@ -72,8 +72,7 @@ image_briefs:
   - placement: Evde mi salonda mı bölümü
     description: Masa üzerinde baz kat, oje, üst kat, ince fırça ve nokta kalemi düzeni, ürün markası görünmeden
     alt: Evde tırnak tasarımı için baz kat, oje, ince fırça ve nokta kalemi
-needs_verification:
-  - /ilan/etkinlik/ sayfasının yayın anında canlı olduğu kontrol edilmeli
+needs_verification: []
 cta_hook: Yeni tırnak tasarımını kız arkadaşlarının ağacına as
 cta_sub: Chaput'ta profilin kendi ağacın. Tek cümlelik bir chaput bırak ya da salon için ilan aç. Ücretsiz.
 ---

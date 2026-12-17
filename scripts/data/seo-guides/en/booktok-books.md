@@ -28,8 +28,7 @@ image_briefs:
   - placement: Near the tips section
     description: Original photo or illustration of hands holding an open paperback with a handwritten annotation on a sticky note, shot from above.
     alt: Hands holding an open paperback with a sticky note annotation
-needs_verification:
-  - The Kiss Quotient (#18) features an escort character and explicit content; confirm it is acceptable to keep in an adult-labeled slot, or swap it for a milder romcom if the editorial line prefers teen-safe picks
+needs_verification: []
 cta_hook: Share the line that stayed with you
 cta_sub: Every profile on Chaput is a 3D tree. Tie a one-sentence chaput onto someone's tree and see if they answer.
 ---
@@ -95,7 +94,7 @@ These are the books where the tension is the whole point. Many here are written 
 
 **17. Better Than the Movies by Lynn Painter.** A teen with a romcom obsession enlists her former enemy next door to help her get a crush. Light, cute YA that leans on classic romcom tropes.
 
-**18. The Kiss Quotient by Helen Hoang.** An economist hires an escort to practice romance, and the story grows from there. It features a neurodivergent lead and contains explicit content, so it is for adult readers.
+**18. Tweet Cute by Emma Lord.** Two high school seniors from rival family restaurants trade insults on Twitter while unknowingly falling for each other in an anonymous chat app. A YA enemies-to-lovers romcom that is funny, food-filled and easy for teens to pick up.
 
 ## Heartbreak and Tearjerkers
 

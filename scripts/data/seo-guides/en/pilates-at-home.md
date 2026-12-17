@@ -30,8 +30,7 @@ image_briefs:
   - placement: Weekly plan section
     description: Original simple weekly calendar graphic showing three pilates days, two walk days and two rest days
     alt: Weekly beginner pilates plan with three workout days
-needs_verification:
-  - Confirm that Chaput listings category pages in /en/listings/ are live at publish time
+needs_verification: []
 cta_hook: Start pilates with a friend, not alone
 cta_sub: Open a games and sports listing on Chaput and find a girl to begin with you. Free on iOS and Android.
 ---

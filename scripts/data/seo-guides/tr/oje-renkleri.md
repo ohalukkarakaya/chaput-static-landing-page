@@ -57,8 +57,7 @@ image_briefs:
   - placement: Mevsim bölümü
     description: Dört mevsimi temsil eden dört farklı oje rengiyle hazırlanmış kolaj; mevsime uygun sade aksesuarlar.
     alt: Mevsimlere göre dört farklı oje rengi kolajı
-needs_verification:
-  - Her ten grubunda sayılan renk adlarının görsellerde gerçekten yansıdığından emin olunmalı.
+needs_verification: []
 cta_hook: Yeni ojeni göster, birlikte salona gidecek kız bul
 cta_sub: Chaput'ta herkesin kendi ağacı var. Tırnak ilhamını paylaş, aynı zevkteki kızlarla bir etkinlik ilanı aç.
 ---

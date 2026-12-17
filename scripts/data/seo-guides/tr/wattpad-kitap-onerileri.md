@@ -2,15 +2,15 @@
 id: T15
 lang: tr
 slug: /rehber/wattpad-kitap-onerileri/
-h1: "Wattpad Kitap Önerileri: Türlere Göre 30 Hikâye Fikri"
-seo_title: "Wattpad Kitap Önerileri: Türlere Göre Hikâye Fikirleri"
-meta_description: Wattpad kitap önerileri için farklı türlerde hikâye fikirlerini, seçim yaparken dikkat edilecek noktaları ve okuma listeni nasıl hazırlayacağını keşfet.
+h1: "Wattpad Kitap Önerileri: Wattpad'den Çıkan En Sevilen Kitaplar"
+seo_title: "Wattpad Kitap Önerileri: Wattpad'den Çıkan Kitaplar"
+meta_description: Wattpad'de başlayıp kitap olarak basılan romanlar. Türk ve yabancı yazarlardan türlere göre 20 gerçek öneri, kısa konuları ve kitapçıda nasıl bulacağın.
 primary_keywords:
   - wattpad kitap önerileri
-  - wattpad oku
+  - wattpad kitapları
+  - wattpad'den çıkan kitaplar
   - wattpad türkçe
-  - wattpad giriş yapmadan oku
-  - wattpad mafya
+  - wattpad oku
 internal_links:
   - slug: /rehber/wattpad-alternatifleri/
     anchor: Wattpad alternatifleri
@@ -22,198 +22,170 @@ internal_links:
     anchor: gençler için kitap önerileri
 image_briefs:
   - placement: Giriş sonrası, ilk H2 öncesi
-    description: "Özgün çizim: yatağında telefonla okuyan bir genç kadın, yanında çay bardağı ve battaniye, sıcak lamba ışığı. Gerçek bir uygulama arayüzü gösterilmez."
-    alt: Telefonundan hikâye okuyan genç kadın illüstrasyonu
-  - placement: Hikâye seçme ipuçları bölümü
-    description: "Özgün infografik: iyi bir Wattpad hikâyesini seçerken bakılacak beş işaret (okunma sayısı, son güncelleme tarihi, bölüm uzunluğu, yorumlar, tamamlanma durumu)."
-    alt: Wattpad hikâyesi seçerken bakılacak işaretler infografiği
-  - placement: Mafya hikâyeleri bölümü
-    description: "Özgün çizim: gece şehir silüeti önünde, yüzü görünmeyen siyah paltolu bir siluet ve elinde bir kitap. Şiddet ya da silah öğesi yok."
-    alt: Gece şehir silüetinde kitap tutan siluet illüstrasyonu
+    description: "Özgün çizim: yatağında basılı bir roman okuyan genç kadın, yanında çay bardağı, battaniye ve komodinin üstünde telefon, sıcak lamba ışığı. Gerçek bir uygulama arayüzü ya da gerçek kitap kapağı gösterilmez."
+    alt: Yatağında roman okuyan genç kadın illüstrasyonu
+  - placement: Kitap seçme ipuçları bölümü
+    description: "Özgün infografik: Wattpad kökenli bir kitabı seçerken bakılacak beş işaret (tür, seri mi tek kitap mı, yaş önerisi, okur yorumları, ilk bölümün dili)."
+    alt: Wattpad kökenli kitap seçerken bakılacak işaretler infografiği
+  - placement: Gerilim ve gizem bölümü
+    description: "Özgün çizim: gece bir okul koridorunda el feneriyle ilerleyen üç genç siluet, duvarda gölgeler. Şiddet ya da silah öğesi yok."
+    alt: Gece okul koridorunda el feneriyle ilerleyen gençler illüstrasyonu
 needs_verification: []
 cta_hook: Tek cümleyle iz bırakmayı sevenler burada
 cta_sub: Her profil kişiye özel bir ağaç, her söz ağaca bağlanan bir chaput. Ücretsiz indir.
 ---
-# Wattpad Kitap Önerileri: Türlere Göre 30 Hikâye Fikri
+# Wattpad Kitap Önerileri: Wattpad'den Çıkan En Sevilen Kitaplar
 
-Wattpad kitap önerileri ararken asıl sorun hikâye bulmak değil, doğru hikâyeyi bulmak. Milyonlarca bölümün içinde ilk üç sayfada bırakmak istemeyeceğin birini seçmek için tür, ton ve yazarın düzenli güncelleme alışkanlığına bakmak gerekiyor. Bu listede 30 hikâye fikrini türlere ayırdım ve her birinin ne vaat ettiğini kısaca anlattım.
+Wattpad kitap önerileri ararken çoğu kişinin aklındaki soru şu: o kadar hikâyenin içinden hangileri gerçekten iz bıraktı? Bunun en sağlam cevabı, platformda milyonlarca kez okunduktan sonra bir yayınevi tarafından basılan kitaplar. Bu listede Wattpad'de yayımlanmaya başlayıp sonra kitapçı raflarına çıkan 20 eseri türlere ayırdım. Hepsi gerçek kitaplar, gerçek yazarlar. Yarısından fazlası Türk yazarlara ait.
 
-Bir not: Aşağıdaki başlıklar belirli yazarların hikâyeleri değil, her türde ne tür hikâyeler arayabileceğini gösteren örnek konseptler. Benzerlerini Wattpad'de tür etiketleriyle arayabilirsin. Bir hikâyeyi okumadan önce yazarın koyduğu içerik derecelendirmesine kendin de bak.
+Türk yazarların kitaplarını Türkçe adlarıyla verdim. Yabancı kitaplardan Türkçe baskısını doğrulayabildiğim olursa Türkçe adını, doğrulayamadıklarımda orijinal adını yazdım. Açıklamalar spoiler içermiyor, kitabın nasıl başladığını anlatıyor.
 
-## Wattpad Hikâyesi Nasıl Seçilir?
+## Wattpad Kökenli Kitapları Nerede Bulursun?
 
-Önerilere geçmeden önce, kendi başına keşfe çıkarken işine yarayacak birkaç pratik ölçüt var. Bunlar liste dışında da seni kurtarır.
+Wattpad'e Türkiye'den erişim, 12 Temmuz 2024'te bir mahkeme kararıyla engellendi ve bu yazının güncellendiği tarihte engelin kaldırıldığına dair bir bilgi yoktu. Bu listedeki kitapların güzel tarafı, hepsinin basılı olarak yayımlanmış olması. Türk yazarların kitaplarını büyük kitapçılarda, online kitap sitelerinde ve pek çoğunu e-kitap olarak bulabilirsin. Halk kütüphaneleri ve okul kütüphaneleri de bu tür gençlik romanlarını giderek daha çok rafına alıyor. Bulamazsan kütüphaneden istek bırakmak da bir seçenek.
 
-**Son güncelleme tarihine bak.** Yazar bir yıldır bölüm eklemiyorsa hikâye yarım kalmış olabilir. Tamamlanmış hikâyeler okuyanı yarı yolda bırakmaz, bu yüzden "tamamlandı" etiketi güvenli bir başlangıç noktası.
+Yabancı kitapların bir kısmı Türkçeye çevrildi, bir kısmı İngilizce baskısıyla okunabiliyor. İngilizcen iyiyse bu kitaplar dil pratiği için de keyifli, çünkü günlük konuşma diliyle yazılmışlar.
 
-**İlk üç bölümü deneme olarak oku.** İlk bölümde yazarın dili, diyalog temposu ve karakter kurma becerisi belli olur. Üç bölüm sonunda hâlâ merak ediyorsan devam et. Etmiyorsan hikâye popüler bile olsa sana göre değildir.
+Hikâye okuyup yazabileceğin başka platformları ayrı bir yazıda topladım: [Wattpad alternatifleri](/rehber/wattpad-alternatifleri/).
 
-**Okunma sayısına değil, yorumlara bak.** Çok okunan hikâye her zaman iyi yazılmış hikâye demek değil. Okurların bölümlere bıraktığı yorumlar, hikâyenin gerçekten sürükleyici olup olmadığını daha dürüst anlatır.
+## Wattpad'den Çıkan Bir Kitabı Nasıl Seçersin?
 
-**Etiketleri oku.** Hikâye etiketleri türü, temayı ve içeriğin ağırlığını anlatır. Okumak istemediğin bir temayı baştan eleyebilirsin.
+Önerilere geçmeden önce, kendi başına seçerken işine yarayacak birkaç ölçüt.
 
-**Bölüm uzunluğunu kontrol et.** Kısa bölümlerle ilerleyen hikâyeler telefonda tek oturuşta çok bölüm okumaya uygun. Uzun bölümler ise daha derin kurgu arayanlara hitap eder.
+**Seri mi, tek kitap mı, ona bak.** Wattpad kökenli kitapların çoğu seri olarak basılıyor. İlk kitabı çok seversen devamını hemen okumak isteyeceksin, o yüzden serinin kaç kitap olduğunu ve tamamlanıp tamamlanmadığını baştan öğren.
 
-## Wattpad Türkçe Hikâye Okumak İsteyenler İçin Başlangıç Notları
+**Yaş önerisini kontrol et.** Gençlik romanı diye bilinen her kitap aynı yaş grubuna hitap etmiyor. Arka kapak yazısı, yayınevinin yaş notu ve okur yorumları sana fikir verir.
 
-Türkçe Wattpad arayanların sayısı son yıllarda belirgin biçimde arttı ve bu kalabalığın sebebi anlaşılır: kendi dilinde, kendi kültürüne yakın hikâyeler okumak ayrı bir keyif. Türk yazarlar aşk, aile, okul, mahalle ve fantastik dünyaları kendi dillerinden anlatıyor.
+**İlk bölümü kitapçıda ya da önizlemede oku.** Wattpad yazarlarının dili genelde akıcı ve konuşma diline yakın. Bu bazılarına çok sıcak gelir, bazılarına fazla rahat. İlk birkaç sayfa sana uyup uymadığını gösterir.
 
-Burada bir uyarı gerekiyor. Wattpad'e Türkiye'den erişim, Ankara 10. Sulh Ceza Hâkimliği'nin 12 Temmuz 2024 tarihli kararıyla engellendi ve bu yazının güncellendiği tarihte engelin kaldırıldığına dair resmi bir duyuru yoktu. Bu durum bir yasağı aşma yöntemi aramanı gerektirmez. Aşağıdaki "Giriş Yapmadan Okumak" bölümünde bunun yerine ne yapabileceğine dair genel bilgileri bulacaksın. Alternatif platformları ise ayrı bir yazıda topladım: [Wattpad alternatifleri](/rehber/wattpad-alternatifleri/).
+**Basılı sürümün değişmiş olabileceğini bil.** Pek çok yazar kitabı basmadan önce baştan düzenliyor. Wattpad'de okuduğun hâliyle kitap arasında sahne, isim ya da son farkları olabilir.
 
-Önerilerde yer alan hikâye adları örnek amaçlı verilmiştir.
+**Popülerliğe değil, türe göre seç.** Yüz milyon okunan bir kitap sana sıkıcı gelebilir. Önce hangi türü sevdiğini bil, sonra o türün içinden seç.
 
-## Romantik Wattpad Hikâyeleri
+## Romantik ve Romantik Komedi
 
-Romantik türde okuyucuyu tutan şey çoğu zaman olay örgüsünden çok karakterler arasındaki gerilim. Aşağıdaki hikâyeler yavaş yanan, duygusal bağı ön plana çıkaran örnekler.
+Wattpad'in en kalabalık türü. Aşağıdaki kitaplar duygusal gerilimi ve karakterler arasındaki atışmaları öne çıkarıyor.
 
-**1. "Çatı Katındaki Komşu"** Yeni şehre taşınan bir üniversiteli kızın, çatı katında yaşayan ve gece yarıları piyano çalan komşusuyla yaşadığı yavaş yavaş açılan bir yakınlık hikâyesi. Bu hikâye acele etmiyor, bölümler boyunca küçük detaylarla ilerliyor.
+**1. Bir Kavanoz Aşk (Buket Özdal)** Yazar bu hikâyeyi takma adla Wattpad'de paylaştı, milyonlarca kez okununca Epsilon Yayınevi kitabı bastı. Hira ile Aras'ın aşkını anlatan, iki kitaplık bir seri. Duygusal ve sıcak bir okuma arayanlara göre.
 
-**2. "Mart Yağmuru"** Liseden mezun olduktan yıllar sonra memleketine dönen bir kadının eski arkadaşıyla yeniden karşılaşmasını anlatan, nostaljik tonda bir hikâye. Geçmişe dönüş ve yarım kalan duygular ana tema.
+**2. Operatöre Bağlanıyorsunuz (K. Kübra Berk)** Okur kitlesini Wattpad'de kuran yazarın Ephesus Yayınları'ndan çıkan serisi. Masum görünen bir telefon şakası Serçe Sevinç'in hayatını altüst ediyor ve Ceyhun Çapkın, genç kızın intikam listesine giriyor. Mizahı güçlü, seri hâlinde devam eden bir romantik komedi.
 
-**3. "Kitapçının Kızı"** Mahalledeki küçük bir kitapçıda çalışan genç kadın ile her hafta aynı kitabı sipariş eden gizemli müşterinin hikâyesi. Sakin, sıcak ve kitap sevenlere hitap eden bir kurgu.
+**3. Sevgili Limon Çiçeği (Betül Güçlü)** Mektup formunda ilerleyen bir aşk hikâyesi. Mektup arkadaşı olan Ecrin ile Meriç'in yazışmaları zamanla kişiselleşiyor, duyguları da değişiyor. Yavaş ilerleyen, sakin bir okuma isteyenlere iyi gelir.
 
-**4. "Sınıf Birincisi ve Ben"** Okul hayatında rakip olan iki öğrencinin bir proje yüzünden zorunlu olarak yakınlaşmasını anlatan hafif tonlu bir lise hikâyesi. Mizah ağırlıklı, bölümleri kısa.
+**4. The Kissing Booth (Beth Reekles)** Galli yazar bu romanı on beş yaşında Wattpad'de yayımlamaya başladı, kitap 2012'de Random House tarafından basıldı ve Netflix filmlerine dönüştü. Elle, okul kermesindeki öpücük standında en yakın arkadaşının ağabeyi Noah ile karşılaşınca işler karışıyor. Hafif, eğlenceli bir lise romantizmi.
 
-**5. "Dalgaların Ardında"** Deniz kenarı bir kasabada yaz tatilini geçiren iki genç arasında gelişen, mevsim bitince ne olacağı sorusuyla ilerleyen duygusal bir yaz romanı.
+**5. The Heartbreakers (Ali Novak)** Ali Novak'ın Wattpad'de çok okunan ikinci romanı, 2015'te Sourcebooks Fire tarafından basıldı. Hasta kız kardeşi için ünlü bir grubun imzasını almaya çalışan Stella'nın yolu, hiç tanımadığı bir grup üyesiyle kesişiyor. Ünlülük, aile ve kardeşlik üzerine duygusal bir hikâye.
 
-**6. "Kış Uykusu"** Bir dağ köyünde öğretmenlik yapmaya giden genç kadının, köyün yalnız yaşayan doktoruyla kurduğu temkinli arkadaşlık. Yavaş tempolu, atmosfer odaklı.
+**6. The QB Bad Boy and Me (Tay Marley)** Wattpad Books tarafından 2019'da basılan bu roman, okulun dans tutkunu ponpon kızı Dallas ile takımın asi oyun kurucusu Drayton'ın hikâyesini anlatıyor. Dallas'ın aklı dans bursunda, Drayton ise bu planların arasına giriyor. Spor ve okul ortamını seven okurlara göre.
 
-## Fantastik ve Macera Wattpad Hikâyeleri
+## Fantastik ve Bilimkurgu
 
-Fantastik türde dünya kurma becerisi her şey demek. Aşağıdaki hikâyeler kendi kurallarını koyan ve okuru içine çeken evrenler sunuyor.
+Kendi kurallarını koyan dünyalar ve doğaüstü karakterler. Wattpad'in Türk fantastik yazarları bu türde güçlü bir okur kitlesi topladı.
 
-**7. "Gölgelerin Haritası"** Doğuştan gölgeleri görebilen bir kızın, kayıp bir şehrin haritasını bulmak için yola çıkışını anlatan macera. Bulmaca ve keşif sevenlere göre.
+**7. Av Dönencesi (Büşra Toraman)** Türk okurlar arasında fantastiğin en bilinen Wattpad isimlerinden birinin, Ephesus Yayınları'ndan çıkan serisinin ilk kitabı. Kurt adamların dünyasında geçen, aksiyon ve gizemle ilerleyen bir hikâye. Serinin devamı Cellat'ın Kalbi adıyla yayımlandı.
 
-**8. "Kül ve Kehribar"** Yanmış bir krallığın son varisinin, yok olmuş sihri geri getirmek için tehlikeli bir yolculuğa çıktığı epik fantastik. Karakter sayısı fazla, takip etmek dikkat ister ama ödül veriyor.
+**8. Lacivert (T. Y. Mazer)** Yeteneği Wattpad'deki hikâyeleriyle keşfedilen yazarın serisi. Gizli bir birimin kuralları, yüksek teknoloji ve aksiyonla örülmüş bir dünyada romantizm de eksik değil. Seri Safir ve Amber kitaplarıyla devam ediyor.
 
-**9. "Yıldız Toplayıcısı"** Geceleri düşen yıldızları toplayıp satan genç bir kızın, bir gün düşen yıldızın aslında canlı olduğunu keşfetmesiyle başlayan masalsı hikâye.
+**9. Cupid's Match (Lauren Palphreyman)** Wattpad'de on milyonlarca kez okunan bu roman, 2019'da Wattpad Books tarafından basıldı. Aşka pek inanmayan Lila'nın karşısına bir gün Aşk Tanrısı Cupid'in kendisi çıkıyor ve işler hiç beklemediği bir yöne gidiyor. Mitolojiyi esprili bir dille günümüze taşıyan bir fantastik romantik komedi.
 
-**10. "Ejderhanın Çırağı"** Köyünden kaçan bir kızın, yaşlı bir ejderhanın yanında çıraklık yapmaya başlamasını anlatan sıcak ve mizahi bir fantastik. Ağır siyasi kurgudan sıkılanlara iyi gelir.
+**10. The Lost Boys (Lilian Carmine)** Brezilyalı yazarın Wattpad'de on milyonlarca kez okunan serisi Penguin Random House bünyesinde basıldı ve Türkçe dahil birkaç dile çevrildi. Yeni bir kasabaya taşınan on yedi yaşındaki Koey, bir mezarlıkta gizemli Tristan ile tanışıyor. Atmosferi güçlü, doğaüstü öğeli bir gençlik romanı.
 
-**11. "Altıncı Kapı"** Her kapının farklı bir dünyaya açıldığı bir evde büyüyen kardeşlerin hikâyesi. Altıncı kapının açılmaması gerektiği kuralı elbette ihlal edilir.
+## Gerilim ve Gizem
 
-**12. "Rüzgârın Çocukları"** Rüzgârı yönlendirebilen göçebe bir kabilenin genç kızının, şehir devletlerinin arasında ittifak kurmaya çalışmasını anlatan siyasi tonlu fantastik.
+Bu türde okuru tutan şey bir sonraki bölümde cevabı alma isteği. Bölüm sonları genelde bir soru işaretiyle bitiyor.
 
-## Gerilim ve Gizem Hikâyeleri
+**11. Karantina (Beyza Alkoç)** Beyza Alkoç, Wattpad'in en çok okunan Türk yazarlarından biri ve bu seri onu geniş kitlelere tanıttı. Ölümcül bir hastalık yüzünden karantinaya alınan yeni okulunda Zeynep, ilk gününde koridorda bir ceset buluyor ve kendini bir grup gencin arasında katili ararken buluyor. Gizem, arkadaşlık ve gerilimi birlikte isteyenlere göre.
 
-Bu türde okuru tutan şey bir sonraki bölümde cevabını alma isteği. Hikâyeler hızlı ilerliyor, bölüm sonları genellikle bir soru işaretiyle bitiyor.
+**12. Yabancı: Şahmeran (Öznur Yıldırım)** Wattpad'in en çok okunan Türk hikâyelerinden biri, Pegasus Yayınları'ndan seri olarak çıktı. Doğa'nın ağabeyi bir cinayetle suçlanıp ortadan kayboluyor, ölen adamın oğlu Ediz ise gerçeğin peşine düşüyor. Polisiye ve intikam temalı, seri Veyl ve Elyel kitaplarıyla devam ediyor.
 
-**13. "Son Mesaj"** Kaybolan bir arkadaşın bıraktığı son notu çözmeye çalışan üç kızın hikâyesi. Gençlik gerilimi, sürükleyici tempo.
+**13. Light as a Feather (Zoe Aarsen)** Önce Wattpad'de yayımlanan bu roman 2018'de Simon Pulse tarafından basıldı ve dizisi çekildi. Bir pijama partisinde oynanan "tüy kadar hafif" oyunundan sonra McKenna'nın çevresinde tuhaf olaylar başlıyor. Doğaüstü havası olan, hızlı tempolu bir gençlik gerilimi.
 
-**14. "Karanlık Apartman"** Yeni taşındığı apartmanda her katta farklı bir sır olduğunu fark eden genç bir kadının, komşularını tek tek tanıdıkça ortaya çıkan hikâye.
+## Gençlik, Okul ve Arkadaşlık
 
-**15. "Eski Fotoğraf"** Büyükannesinin eşyaları arasında bulduğu bir fotoğraftaki kişiyi araştıran torunun, ailesinin geçmişindeki kapalı kapıları açması.
+Okul koridorlarından, kalabalık ailelerden ve arkadaş gruplarından çıkan hikâyeler. Kendini en kolay tanıyabileceğin tür burası.
 
-**16. "Cam Evin İçinde"** Herkesin birbirini izlediği kapalı bir sitede yaşayan gençlerin arasında geçen psikolojik gerilim.
+**14. Kötü Çocuk (Büşra Küçük)** Yazar on sekiz yaşında Wattpad'de yazmaya başladı ve bu seri yüz milyonun üzerinde okunarak Wattpad Türkiye'nin efsaneleri arasına girdi. Ephesus Yayınları tarafından basıldı. İyi kız ile kötü çocuk kalıbını kendi diliyle yeniden kuran, okul ortamında geçen bir seri.
 
-**17. "Sessiz Anahtar"** Okulun eski kütüphanesinde bulunan kilitli bir sandığın sırrını çözmeye çalışan arkadaş grubunun hikâyesi. Hafif tonlu bir gizem.
+**15. 4N1K (Büşra Yılmaz)** Wattpad'de tanınan yazarın Epsilon Yayınevi'nden çıkan ilk kitabı, sonra film ve diziye uyarlandı. Dört erkek arkadaşın arasında büyüyen Yaprak'ın aşkı arayışını ve arkadaşlarıyla atışmalarını anlatıyor. Mizahı bol, kolay okunan bir gençlik romanı.
 
-## Wattpad Mafya Hikâyeleri
+**16. Paralel Odalar Teorisi (Ayşenur Nazlı)** Wattpad'in en çok okunan mizah hikâyelerinden biri, Ephesus Yayınları'ndan basıldı. Nihan ile Teoman zorunluluktan Kayseri'de aynı evi paylaşmaya başlıyor. Kişilik tiplerinden beslenen karakterleri ve esprili diliyle öne çıkıyor.
 
-"Wattpad mafya" aramaları gerçekten çok yapılıyor. Bu tür, güç, aile bağları, sadakat ve ihanet temalarını işleyen hikâyeleri kapsıyor. Türün sevenleri için bir uyarı: mafya hikâyelerinin bir kısmı şiddet ve yetişkin içerik barındırıyor. Buradaki örnekler genel okuyucuya uygun bir tonda, yine de okumadan önce içerik derecelendirmesine ve etiketlere bak.
+**17. Gözlük (Koray Yersüren)** Wattpad'de ödül alan, sonra Ephesus Yayınları'ndan seri olarak çıkan bir roman. Okulda zorbalığa uğrayan Ege, internette tanıştığı biriyle yazışmaya başlıyor ve onun tanıdığı biri olup olmadığını merak ediyor. Hem komik hem dokunaklı bir büyüme hikâyesi.
 
-**18. "Kardeşler Arasında"** Güçlü bir ailenin küçük kızının, ailesinin işlerinden uzak durmaya çalışırken olayların içine çekilmesini anlatan hikâye. Ağırlık aile ilişkilerinde, aksiyon ikinci planda.
+**18. Walter Erkekleriyle Hayatım (Ali Novak)** Ali Novak bu romanı on beş yaşında Wattpad'de yazmaya başladı, kitap 2012'de basıldı ve Türkçeye de çevrildi. Ailesini kaybeden Jackie, on iki erkek çocuklu Walter ailesinin yanına taşınıyor. Kalabalık bir evde yeni bir hayata alışmayı anlatan sıcak bir hikâye, dizisi de çekildi.
 
-**19. "Sadakat Borcu"** Babasının borcu yüzünden güçlü bir ailenin yanında çalışmak zorunda kalan genç kadının hikâyesi. Gerilim ve dramın dengeli olduğu bir kurgu.
-
-**20. "Gece Kulübünün Sahibi"** Şehrin bir mahallesinde kendi kurallarıyla iş yapan karakterin ve onu çözmeye çalışan bir gazetecinin karşılıklı gerilimi.
-
-**21. "Eski Dostlar"** Yıllar önce yolları ayrılan iki arkadaşın, farklı taraflarda yeniden karşılaşmasını anlatan, vefa ve ihanet sorularını işleyen bir hikâye.
-
-Chaput'ta her profil kişiye özel üç boyutlu bir ağaç ve birine bir şey söylemek için tek cümle yazıp onun ağacına bir chaput bağlıyorsun. Okuduğun hikâyeden aklında kalan bir cümleyi ya da kendi yazdığın tek satırı oraya bırakmak, bu alışkanlığa güzel bir devam. Karşı taraf cevap verirse o chaput ikinizin hikâyesi olur.
+Chaput'ta her profil kişiye özel üç boyutlu bir ağaç ve birine bir şey söylemek için tek cümle yazıp onun ağacına bir chaput bağlıyorsun. Okuduğun kitaptan aklında kalan bir cümleyi ya da kendi yazdığın tek satırı oraya bırakmak, bu alışkanlığa güzel bir devam. Karşı taraf cevap verirse o chaput ikinizin hikâyesi olur.
 
 <!-- CTA:inline -->
 
-## Gençlik, Okul ve Aile Hikâyeleri
+## Fanfic Kökenli Kitaplar
 
-Okul sıralarından, mahalle sokaklarından, aile sofralarından çıkan hikâyeler en kolay kendini tanıyabileceğin türler. Okurun "bu bana çok tanıdık geldi" dediği anlar burada yaşanıyor.
+Wattpad'in en sevilen türlerinden biri de hayran kurgusu, yani sevilen bir şarkıcının, grubun ya da kitabın evreninden yola çıkan hikâyeler. Türün ne olduğunu merak ediyorsan [fanfic nedir](/rehber/fanfic-nedir/) yazısına bakabilirsin. Bu türden kitaplaşan iki bilinen örnek var.
 
-**22. "Son Sıra"** Sınıfın en arka sırasında oturan, kimseyle konuşmayan bir öğrencinin yeni gelen kızla kurduğu arkadaşlığı anlatan sıcak bir okul hikâyesi.
+**19. After (Anna Todd)** Wattpad'den çıkan en ünlü kitap büyük ihtimalle bu. Anna Todd hikâyeyi One Direction hayranlığından yola çıkan bir fanfic olarak Wattpad'de yazdı, 2014'te Gallery Books tarafından basıldı, Türkçede Pegasus Yayınları'ndan seri olarak çıktı ve filmleri çekildi. Bir not: seri yetişkin okurlara yönelik sahneler içeriyor, bu yüzden genç okurlara önermiyorum. Listede yer alma sebebi, Wattpad'den kitaba giden yolun en bilinen örneği olması.
 
-**23. "Eylül Defteri"** Yeni bir şehirde yeni bir okula başlayan genç kızın günlük formundaki hikâyesi. Uyum sağlamak, yeni arkadaşlar edinmek ve kendini bulmak üzerine.
+**20. Imagines: Celebrity Encounters Starring You (Anna Todd ve diğerleri)** Wattpad yazarlarının kısa hayran hikâyelerini bir araya getiren, 2016'da Gallery Books tarafından basılan bir derleme. Okurun kendini ünlü biriyle karşılaşırken hayal ettiği "imagine" geleneğini kitaba taşıyor. Fanfic kültürünün kitaba nasıl dönüştüğünü görmek isteyenler için ilginç bir örnek.
 
-**24. "Anneannemin Evi"** Yaz tatilini anneannesinin yanında geçiren torunun, aile geçmişini ve mahalle hikâyelerini keşfettiği nostaljik bir anlatı.
+## Wattpad'e Girmeden Bu Hikâyeleri Okumak
 
-**25. "Üç Kız Bir Yaz"** Yaz boyunca aynı evde kalmak zorunda kalan üç kuzenin arasındaki gerilim ve zamanla büyüyen dostluk. Mizahı güçlü, bölümleri akıcı.
+"Wattpad giriş yapmadan oku" araması hâlâ çok yapılıyor. Türkiye'deki erişim engeli devam ettiği sürece bu listedeki hikâyelere ulaşmanın en kolay yolu basılı ve e-kitap sürümleri. Bunun birkaç avantajı da var: basılı sürümler genelde editörden geçmiş, yazım hataları düzeltilmiş ve bazen hikâyenin daha olgun bir hâli oluyor.
 
-## Fanfic ve Hayran Kurgusu Önerileri
+Kitapçılarda bu kitaplar çoğunlukla gençlik romanı ya da Türk romanı raflarında duruyor. Bazı kitapçılar Wattpad kökenli kitaplara ayrı bir köşe ya da katalog ayırıyor. E-kitap tercih edersen büyük kitap sitelerinin dijital mağazalarına bakabilirsin. Bütçeni zorlamak istemiyorsan halk kütüphanesi, okul kütüphanesi ya da arkadaşlarınla kitap değiş tokuşu iyi seçenekler.
 
-Wattpad'de çok sevilen bir tür de hayran kurgusu. Sevdiğin bir dünyanın içine yeni karakterler ve yeni olaylar yerleştiren bu hikâyeler, kaynak eseri sevenlere ikinci bir hayat sunuyor. Türün ne olduğunu merak ediyorsan [fanfic nedir](/rehber/fanfic-nedir/) yazısına bakabilirsin. Aşağıdakiler kaynak eserin adını anmadan, türü tanıtmak için hazırlanmış genel örnekler.
-
-**26. "Hogwarts'tan Sonra"** Bilinen bir büyücülük okulunun mezunlarının yetişkin hayatını anlatan devam hikâyesi. Hayran kurgusu geleneğinin tipik bir örneği.
-
-**27. "Gece Yarısı Okulu"** Popüler bir fantastik seriyi esinleyen bir evrende, kendi karakterleriyle yeni bir macera kuran özgün yazım.
-
-**28. "Alternatif Evren"** Sevilen bir serinin "ya şöyle olsaydı" sorusuyla yeniden kurulduğu alternatif evren hikâyesi.
-
-## Kısa Soluklu ve Tek Oturuşluk Okumalar
-
-Uzun hikâyeye girecek vaktin yoksa kısa ve kendi içinde tamamlanan hikâyeler iyi bir seçenek. Yolculukta, derslerin arasında ya da uyumadan önce okunabilir.
-
-**29. "Tek Bölümlük Mektup"** Eski bir arkadaşa yazılmış, hiç gönderilmeyen mektubun hikâyesi. Kısa ama etkili, duygusal bir okuma.
-
-**30. "Son Tren"** Gece son trende karşılaşan iki yabancının kısa bir yolculuk boyunca yaşadığı sohbetin hikâyesi. Bir oturuşta biter.
-
-## Wattpad Giriş Yapmadan Okuma Konusu
-
-"Wattpad giriş yapmadan oku" araması da oldukça yaygın. Üye olmadan okumak isteyenlerin sayısı az değil. Bu konuda doğru ve dürüst olmam lazım: siteye ya da uygulamaya hangi koşullarda üyeliksiz erişilebildiği zaman içinde değişiyor. Bazı hikâyeler tarayıcıdan açılabilirken uzun süre okumak için üyelik istenebiliyor. Güncel durumu kendi cihazında kontrol etmek en doğrusu.
-
-Üyelik açmak istemiyorsan akla gelen en mantıklı yol, hikâyeyi yazarın başka platformlarda paylaştığı sürümlerden takip etmek ya da yazarı sosyal medyadan bulup güncellemelerini oradan okumak. Pek çok yazar hikâyelerini birden fazla yerde yayınlıyor.
+Sevdiğin yazar yeni bir şey yazıyor mu diye merak ediyorsan yazarın ya da yayınevinin sosyal medya hesaplarını takip etmek, yeni kitap duyurularını kaçırmamanın en pratik yolu.
 
 ## Okuma Alışkanlığını Sürdürmek İçin İpuçları
 
-Çok sayıda hikâye başlayıp hiçbirini bitirememek yaygın bir sorun. Birkaç basit alışkanlık bunu kolaylaştırır.
+Çok kitap başlayıp hiçbirini bitirememek yaygın bir sorun. Birkaç basit alışkanlık bunu kolaylaştırır.
 
-Aynı anda en fazla iki hikâye oku. Biri uzun ve ağır, diğeri kısa ve hafif olsun. Ruh haline göre birinden diğerine geçebilirsin.
+Aynı anda en fazla iki kitap oku. Biri uzun bir serinin parçası, diğeri tek başına biten bir roman olsun. Ruh haline göre birinden diğerine geçebilirsin.
 
-Okuma listesi tut. Bölüm bölüm ilerlerken kaldığın yeri not etmek ve bitirdiğin hikâyeleri işaretlemek motivasyon verir.
+Okuma listesi tut. Bitirdiğin kitapları işaretlemek ve seride kaldığın yeri not etmek motivasyon verir.
 
-Okuduğun hikâyeye dair bir cümle not al. İlk okuduğunda seni etkileyen bir sahneyi ya da bir replik fikrini kısaca yazmak, hikâyeyi hafızanda tutar.
+Okuduğun kitaptan bir cümle not al. Seni etkileyen bir sahneyi ya da bir repliği kısaca yazmak, kitabı hafızanda tutar.
 
-Yazmak da istiyorsan, okuduğun hikâyelerin neden işe yaradığını analiz et. Bu konuda [hikâye nasıl yazılır](/rehber/hikaye-nasil-yazilir/) rehberi adım adım yol gösteriyor. Daha geniş bir okuma listesi arıyorsan [gençler için kitap önerileri](/rehber/kitap-onerileri/) yazısında basılı kitaplardan oluşan 50 öneri var.
+Yazmak da istiyorsan, sevdiğin kitapların neden işe yaradığını düşün. Bu yazarların çoğu ilk hikâyesini on beş, on sekiz yaşında yazdı. Bu konuda [hikâye nasıl yazılır](/rehber/hikaye-nasil-yazilir/) rehberi adım adım yol gösteriyor. Daha geniş bir liste arıyorsan [gençler için kitap önerileri](/rehber/kitap-onerileri/) yazısında 50 öneri var.
 
-## Hangi Hikâyeyle Başlamalı?
+## Hangi Kitapla Başlamalı?
 
-Listede kaybolmamak için kendi okuma ruh haline göre bir başlangıç noktası seç.
+Listede kaybolmamak için okuma ruh haline göre bir başlangıç noktası seç.
 
-Yoğun bir dönemdeysen ve kafanı dağıtmak istiyorsan kısa soluklu okumalardan (29, 30) ya da hafif tonlu lise hikâyelerinden (4, 25) başla. Yavaş ve atmosferik bir şeyler istiyorsan 3, 6 ve 24 numaralı hikâyeler iyi gelir.
+Kafanı dağıtmak ve gülmek istiyorsan Operatöre Bağlanıyorsunuz, Paralel Odalar Teorisi ya da 4N1K iyi bir başlangıç. Yavaş ve duygusal bir şey arıyorsan Sevgili Limon Çiçeği ile Walter Erkekleriyle Hayatım sana göre.
 
-Merak ettiren, sürükleyici bir şey arıyorsan gerilim bölümünden bir hikâye seç. Yeni bir evrende kaybolmak istiyorsan fantastik bölümüne bak. Aile ve sadakat temalarını seviyorsan mafya bölümündeki hikâyeler ilgini çekebilir.
+Merak ettiren, elinden bırakamayacağın bir şey istiyorsan gerilim bölümüne bak. Karantina bu türde Türk okurların en çok konuştuğu seri. Yeni bir dünyada kaybolmak istiyorsan Av Dönencesi ya da Lacivert ile başlayabilirsin.
 
-Hiçbirine karar veremiyorsan basit bir yöntem var: numaralara göre gözünü kapat, bir tane seç ve ilk üç bölümü oku. Tutmazsa bir sonrakine geç. Okuma listesini bu şekilde oluşturmak, mükemmel hikâyeyi aramaktan çok daha verimli.
+İngilizce okumak istiyorsan The Kissing Booth ve Cupid's Match dili sade, temposu hızlı iki seçenek. Kitaplar seri olduğu için ilkini sevmezsen devamına geçmek zorunda değilsin. Bir başka türe atla.
 
-Her hikâyenin herkese uymayacağını unutma. Birinin favorisi sana sıkıcı gelebilir, bu tamamen normal. Zevkinin nereye gittiğini fark ettikçe seçimlerin de keskinleşir.
-
-Okuduğun hikâyeden bir cümle seni vurduğunda, o cümleyi birilerine söylemek istersin. Bazen bu söz sadece bir cümle olur ama bir kız arkadaşın için bütün gün aklında kalır.
+Her kitabın herkese uymayacağını unutma. Birinin favorisi sana sıkıcı gelebilir. Zevkinin nereye gittiğini fark ettikçe seçimlerin de netleşir.
 
 ## Kapanış
 
-Böyle bir okuma listesi bir yerden sonra kendi zevkini keşfetmenin yolu oluyor. Önerilen 30 hikâyeden birkaçı sana göre olmayabilir ama bir ikisi sana uyacak ve okuma isteğini canlı tutacak. Sevdiğin bir cümle bulduğunda onu saklama, yanındakilerle paylaş. Aynı hikâyeyi seven biriyle konuşmak, okumanın en keyifli yanlarından biri. Bu yüzden bir sonraki okumanda en çok etkilendiğin tek cümleyi not et ve birine göster. Chaput'ta bir cümleyle iz bırakmayı seven kızların ağaçlarına göz atabilir, kendi ağacına da sevdiğin bir söz bağlayabilirsin. Ücretsiz, iOS ve Android'de.
+Bu kitapların ortak bir yanı var: hepsi bir gencin telefonunda ya da bilgisayarında, bölüm bölüm yazılarak başladı ve okurların yorumlarıyla büyüdü. Sevdiğin bir cümle bulduğunda onu saklama, yanındakilerle paylaş. Aynı kitabı seven biriyle konuşmak, okumanın en keyifli yanlarından biri. Bir sonraki okumanda en çok etkilendiğin cümleyi not et ve birine göster. Chaput'ta bir cümleyle iz bırakmayı seven kızların ağaçlarına göz atabilir, kendi ağacına da sevdiğin bir söz bağlayabilirsin. Ücretsiz, iOS ve Android'de.
 
 <!-- CTA:end -->
 
 ## Sık sorulan sorular
 
-### Wattpad'de ilk hangi hikâyeyi okumalıyım?
+### Wattpad'den çıkan en ünlü kitap hangisi?
 
-Yeni başlıyorsan kısa ve tamamlanmış bir hikâye ile başlamak en iyisi. Bu şekilde hem platformun işleyişine alışırsın hem de yarım kalmış bir hikâyenin hayal kırıklığını yaşamazsın. Listedeki 29 ve 30 numaralı hikâyeler bu amaçla seçildi. Sevdiğin türe göre de romantik ya da fantastik bölümlerden bir hikâye seçebilirsin.
+Dünyada en bilinen örnek Anna Todd'un After serisi. Ancak seri yetişkin okurlara yönelik. Gençler için The Kissing Booth ve Walter Erkekleriyle Hayatım daha uygun, ikisi de dizi ya da film olarak uyarlandı. Türkiye'de ise Kötü Çocuk, Karantina ve 4N1K en çok konuşulan Wattpad kökenli kitaplar arasında.
 
-### Wattpad hikâyeleri ücretsiz mi?
+### Wattpad kitapları nereden alınır?
 
-Hikâyelerin büyük çoğunluğu ücretsiz okunabiliyor. Platform bazı içerikler için ücretli özellikler sunabilir ama bu konudaki güncel durum zaman içinde değişebilir. Okumadan önce hikâyenin sayfasındaki bilgilere bakmak en doğrusu.
+Bu listedeki kitapların hepsi basılı olarak yayımlandı. Türk yazarların kitaplarını büyük kitapçılarda ve online kitap sitelerinde bulabilirsin, çoğunun e-kitap sürümü de var. Halk kütüphaneleri de bu kitapları giderek daha çok rafına alıyor.
 
-### Wattpad'de hikâyenin tamamlanıp tamamlanmadığını nasıl anlarım?
+### Türkiye'de Wattpad'e erişilebiliyor mu?
 
-Hikâye sayfasında genellikle "tamamlandı" ya da "devam ediyor" gibi bir işaret bulunur. Ayrıca son bölümün güncelleme tarihine bakmak da yardımcı olur. Uzun süredir güncellenmeyen bir hikâyenin yarım kalmış olma ihtimali yüksektir.
+Wattpad'e Türkiye'den erişim 12 Temmuz 2024'te bir mahkeme kararıyla engellendi ve bu yazının güncellendiği tarihte engelin kaldırıldığına dair bir bilgi yoktu. Wattpad'de başlayıp basılan kitaplar ise kitapçılarda satılmaya devam ediyor.
 
-### Wattpad'de okumak için üye olmak şart mı?
+### Hangi Türk yazarlar Wattpad'den çıkıp kitap yayımladı?
 
-Bu durum zaman içinde değişebiliyor. Bazı içerikler üyeliksiz açılabilirken, kesintisiz okuma ve kütüphane özellikleri için genellikle üyelik gerekiyor. Güncel durumu kendi cihazından kontrol etmek en doğru yol.
+Bu listede yer alanlar Beyza Alkoç, Büşra Küçük, Büşra Yılmaz, Büşra Toraman, Öznur Yıldırım, Buket Özdal, K. Kübra Berk, T. Y. Mazer, Ayşenur Nazlı, Koray Yersüren ve Betül Güçlü. Bu yazarların kitapları Ephesus, Epsilon, Pegasus, İndigo ve Müptela gibi yayınevlerinden çıktı.
 
-### Mafya hikâyeleri her yaşa uygun mu?
+### Wattpad kökenli kitaplar her yaşa uygun mu?
 
-Hayır, bu türün içeriği hikâyeden hikâyeye çok değişiyor. Bazıları şiddet ve yetişkin temalar içerebiliyor. Hikâyeyi okumadan önce yazarın koyduğu içerik derecelendirmesine ve etiketlere bakmak ve kendine uygun olmayanları eleyip geçmek önemli.
+Hayır, içerik kitaptan kitaba çok değişiyor. Bazıları on iki, on üç yaşındaki okurlara rahatça hitap ederken bazıları yetişkin temalar içeriyor. Almadan önce arka kapak yazısına, yayınevinin yaş notuna ve okur yorumlarına bakmak işini kolaylaştırır.
 
 ### Wattpad dışında nerede hikâye okuyabilirim?
 
-Hikâye okuyup yazabileceğin başka platformlar da var. Bunların bir kısmını [Wattpad alternatifleri](/rehber/wattpad-alternatifleri/) yazısında karşılaştırdım. Basılı kitap tercih edersen de [gençler için kitap önerileri](/rehber/kitap-onerileri/) listesine göz atabilirsin.
+Hikâye okuyup yazabileceğin başka platformlar da var. Bunların bir kısmını [Wattpad alternatifleri](/rehber/wattpad-alternatifleri/) yazısında karşılaştırdım. Basılı kitap tercih edersen [gençler için kitap önerileri](/rehber/kitap-onerileri/) listesine de göz atabilirsin.

@@ -2,9 +2,9 @@
 id: T03
 lang: tr
 slug: /rehber/romantik-kore-dizileri/
-h1: "Romantik Kore Dizileri: Kalbini Isıtacak 25 Dizi"
-seo_title: "Romantik Kore Dizileri: Kalbini Isıtacak 25 Dizi"
-meta_description: "En sevilen romantik Kore dizileri: romantik komedi, okul ve lise dizileri, duygusal aşk hikâyeleri ve yeni yapımlar. Ruh haline göre seçebileceğin 25 dizi."
+h1: "Romantik Kore Dizileri: Kalbini Isıtacak 29 Dizi"
+seo_title: "Romantik Kore Dizileri: Kalbini Isıtacak 29 Dizi"
+meta_description: "En sevilen romantik Kore dizileri: romantik komedi, okul ve lise dizileri, duygusal aşk hikâyeleri ve yeni yapımlar. Ruh haline göre seçebileceğin 29 dizi."
 primary_keywords:
   - romantik kore dizi
   - romantik komedi kore dizi
@@ -29,14 +29,13 @@ image_briefs:
   - placement: Ara köprü paragrafının yanı
     description: "Özgün illüstrasyon: üç arkadaş kız bir oturma odasında yere serilmiş minderlerde dizi maratonu yapıyor, sehpada atıştırmalıklar. Ekranda tanınabilir içerik yok."
     alt: Oturma odasında birlikte Kore dizisi maratonu yapan üç arkadaş kız
-needs_verification:
-  - "'En yeni romantik Kore dizileri' bölümü 2024 yapımlarıyla sınırlı; 2025 ve 2026'da çıkan romantik diziler doğrulanarak eklenmeli."
+needs_verification: []
 cta_hook: Kore dizisi seven kızlar ağaçlarını burada süslüyor
 cta_sub: Favori dizini tek cümleyle bir kızın ağacına chaput olarak bağla ya da dizi maratonu için etkinlik ilanı aç.
 ---
-# Romantik Kore Dizileri: Kalbini Isıtacak 25 Dizi
+# Romantik Kore Dizileri: Kalbini Isıtacak 29 Dizi
 
-Kalbini ısıtacak bir romantik Kore dizisi arıyorsan iyi başlangıç noktaları belli: romantik komedi seviyorsan Business Proposal ve What's Wrong with Secretary Kim, ağlamaya hazırsan Goblin ve Crash Landing on You, okul havası istiyorsan Twenty-Five Twenty-One ve True Beauty. Aşağıda 25 diziyi ruh haline göre dört gruba ayırdık: romantik komedi Kore dizileri, okul ve lise dizileri, duygusal aşk hikâyeleri ve yakın dönemde çıkan yapımlar. Her dizinin konusunu spoiler vermeden kısaca anlattık. Sana kalan tek iş battaniyeyi ve atıştırmalığı hazırlamak.
+Kalbini ısıtacak bir romantik Kore dizisi arıyorsan iyi başlangıç noktaları belli: romantik komedi seviyorsan Business Proposal ve What's Wrong with Secretary Kim, ağlamaya hazırsan Goblin ve Crash Landing on You, okul havası istiyorsan Twenty-Five Twenty-One ve True Beauty. Aşağıda 29 diziyi ruh haline göre dört gruba ayırdık: romantik komedi Kore dizileri, okul ve lise dizileri, duygusal aşk hikâyeleri ve yakın dönemde çıkan yapımlar. Her dizinin konusunu spoiler vermeden kısaca anlattık. Sana kalan tek iş battaniyeyi ve atıştırmalığı hazırlamak.
 
 Listeyi hazırlarken tek ölçüt, dizinin romantik hikâyesinin akılda kalması oldu. Gerilim, aksiyon ya da tarih ağırlıklı daha geniş bir liste istiyorsan [izlemeden geçmemen gereken 40 Kore dizisi](/rehber/kore-dizi-onerileri/) rehberimize de göz atabilirsin.
 
@@ -171,6 +170,22 @@ Büyük bir şirketin varisi olan bir kadın ile kasabadan gelen kocasının evl
 ### 25. Lovely Runner (2024)
 
 Hayranı olduğu ünlünün ölümüyle sarsılan bir genç kadın, zamanda geriye gidip onu kurtarmak için şansını deniyor. Byeon Woo-seok ve Kim Hye-yoon'un başrolde olduğu dizi, hayranlık kültürünü sevgiyle anlatması sayesinde çok konuşuldu. K-pop'u da seviyorsan [2026'nın en popüler K-pop grupları](/rehber/kpop-gruplari/) rehberimiz bu dizinin ruhuna iyi eşlik eder.
+
+### 26. When Life Gives You Tangerines (2025)
+
+Jeju Adası'nda büyüyen, şiir yazmayı seven inatçı bir kız ile onu çocukluğundan beri sessizce seven bir gencin hikâyesi, yaklaşık elli yıla yayılıyor. IU ve Park Bo-gum'un başrolde olduğu Netflix dizisi ilk aşkı, evliliği ve aile olmayı aynı sıcaklıkla anlatıyor. Uzun soluklu, insanı hem güldüren hem ağlatan bir aşk hikâyesi arıyorsan bu yılların en çok önerilen dizilerinden biri.
+
+### 27. Our Unwritten Seoul (2025)
+
+Birbirine tıpatıp benzeyen ama hayatları bambaşka ilerleyen ikiz kız kardeşler, bir dönem birbirlerinin yerine geçmeye karar veriyor. Park Bo-young'un ikizlerin ikisini de oynadığı dizide Park Jin-young da başrolde. Romantizmin yanında kardeşlik, aile ve kendi yolunu bulma üzerine yumuşak, iyi hissettiren bir hikâye. Netflix'te izlenebiliyor.
+
+### 28. Bon Appétit, Your Majesty (2025)
+
+Fransız mutfağında yetişmiş genç bir şef, bir anda kendini Joseon döneminin sarayında buluyor ve yemekleri konusunda son derece titiz bir kralın mutfağında çalışmak zorunda kalıyor. Lim Yoon-a ve Lee Chae-min'in başrolde olduğu dizi zamanda yolculuk, saray hayatı ve iştah açan yemek sahnelerini romantik komediyle birleştiriyor. Netflix'te var.
+
+### 29. Can This Love Be Translated? (2026)
+
+Birkaç dil konuşan bir tercüman, yıllar önce bir seyahatte tanıştığı ve artık dünyaca ünlü bir oyuncu olan kadınla bir tanışma programının çekimlerinde yeniden karşılaşıyor. Kim Seon-ho ve Go Youn-jung'un oynadığı bu 12 bölümlük Netflix dizisini, Alchemy of Souls ve Hotel Del Luna'nın senaristleri Hong kardeşler yazdı. Kelimelerin ötesinde anlaşmaya çalışan bir çift izlemek istiyorsan 2026'nın ilk büyük romantik komedilerinden biri.
 
 ## Hangi romantik Kore dizisi sana göre?
 

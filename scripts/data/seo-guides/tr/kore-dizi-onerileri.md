@@ -32,8 +32,7 @@ image_briefs:
   - placement: Kısa Kore dizileri H2 başlığının altı
     description: "Kendi üretimimiz grafik: üzerinde 6, 8, 10 rakamları olan üç küçük kart ve bir kum saati, sade düz tasarım."
     alt: Bölüm sayısını gösteren kartlar ve kum saati ile kısa diziler grafiği
-needs_verification:
-  - Her dizinin Türkiye'deki güncel yasal izleme platformu (lisanslar dönemsel olarak değişiyor; özellikle Goblin, What's Wrong with Secretary Kim, True Beauty, Mr. Queen, The Red Sleeve, Moon Lovers, Signal, Mouse, Strong Woman Do Bong-soon, Reply 1988)
+needs_verification: []
 cta_hook: Kore dizisi seven kızlar ağaçlarını burada süslüyor
 cta_sub: Favori dizini tek cümleyle bir kızın ağacına bağla. Chaput ücretsiz, iOS ve Android'de.
 ---
@@ -84,7 +83,7 @@ Güney Koreli başarılı bir iş kadını, yamaç paraşütü kazasıyla kendin
 
 ### 2. Goblin (Guardian: The Lonely and Great God)
 
-**2016–2017 · 16 bölüm · Platform: güncel kataloğu kontrol et**
+**2016–2017 · 16 bölüm · Platformlar dönemsel değişiyor, izlemeden önce kontrol et**
 Yüzyıllardır yaşayan ölümsüz bir varlık, lanetinden kurtulmak için kaderinde yer alan bir genç kızı bekler. Fantastik dünyası, şiirsel atmosferi ve unutulmaz yan karakterleriyle K-drama klasikleri arasında hep anılır.
 
 ### 3. Business Proposal
@@ -119,7 +118,7 @@ Psikiyatri hastanesinde çalışan bir bakıcı, çocuk masalları yazan sıra d
 
 ### 9. What's Wrong with Secretary Kim
 
-**2018 · 16 bölüm · Platform: güncel kataloğu kontrol et**
+**2018 · 16 bölüm · Prime Video**
 Dokuz yıldır kendini beğenmiş bir yöneticinin asistanlığını yapan Kim, istifa etmeye karar verir. Patronun bu kararı nasıl karşıladığı da dizinin komedi damarını oluşturuyor. Ofis romantiği sevenler için tatlı bir seçim.
 
 ## Okul ve gençlik Kore dizileri
@@ -128,7 +127,7 @@ Bu bölümde lise koridorlarında, üniversite yıllarında ya da hayatın ilk b
 
 ### 10. Reply 1988
 
-**2015–2016 · 20 bölüm · Platform: güncel kataloğu kontrol et**
+**2015–2016 · 20 bölüm · Netflix**
 Seul'de aynı sokakta yaşayan beş ailenin ve çocuklarının 1988'deki hayatını anlatır. Uzun bölümlerine rağmen aile ve arkadaşlık üzerine yapılmış en içten dizilerden biri olarak anılır.
 
 ### 11. All of Us Are Dead
@@ -143,7 +142,7 @@ Sessiz ve çalışkan bir öğrenci, okuldaki zorbalığa karşı zekâsını ku
 
 ### 13. True Beauty
 
-**2020–2021 · 16 bölüm · Platform: güncel kataloğu kontrol et**
+**2020–2021 · 16 bölüm · Netflix, HBO Max**
 Okulda görünüşü yüzünden dışlanan bir kız, makyaj sayesinde yeni okulunda bambaşka biri olarak görülür. Aynı adlı webtoondan uyarlanan dizi, kendini kabul etmeyi eğlenceli bir dille anlatıyor.
 
 ### 14. Itaewon Class
@@ -177,17 +176,17 @@ Ruhların beden değiştirebildiği hayalî bir krallıkta, güçlü bir büyüc
 
 ### 19. Mr. Queen
 
-**2020–2021 · 20 bölüm · Platform: güncel kataloğu kontrol et**
+**2020–2021 · 20 bölüm · Netflix**
 Günümüzde yaşayan bir adamın ruhu, Joseon döneminde bir kraliçenin bedeninde uyanır. Absürt komedisi ve beklenmedik saray entrikalarıyla tarihi dizilerin en eğlencelilerinden biri.
 
 ### 20. The Red Sleeve
 
-**2021–2022 · 17 bölüm · Platform: güncel kataloğu kontrol et**
+**2021–2022 · 17 bölüm · Platformlar dönemsel değişiyor, izlemeden önce kontrol et**
 Sarayda çalışan özgür ruhlu bir kadın ile geleceğin kralı arasındaki ilişki, saray kurallarının gölgesinde gelişir. Zarif ve dingin anlatımıyla duygusal tarihi drama arayanlara hitap ediyor.
 
 ### 21. Moon Lovers: Scarlet Heart Ryeo
 
-**2016 · 20 bölüm · Platform: güncel kataloğu kontrol et**
+**2016 · 20 bölüm · Platformlar dönemsel değişiyor, izlemeden önce kontrol et**
 Günümüzden genç bir kadın, Goryeo hanedanı dönemine düşer ve prenslerin arasında kendine yer bulmaya çalışır. Hayranları arasında dramatik etkisiyle bilinen, yıllar geçse de önerilmeye devam eden bir dizi.
 
 ### 22. Under the Queen's Umbrella
@@ -206,7 +205,7 @@ Borç içindeki yüzlerce insan, büyük bir para ödülü için çocuk oyunlar�
 
 ### 24. Signal
 
-**2016 · 16 bölüm · Platform: güncel kataloğu kontrol et**
+**2016 · 16 bölüm · Netflix, Prime Video**
 Bir dedektif, geçmişteki bir polisle eski bir telsiz aracılığıyla bağlantı kurar ve birlikte çözülmemiş davaları araştırırlar. Polisiye ile zaman temasını ustaca birleştiren bir dizi.
 
 ### 25. Stranger (Secret Forest)
@@ -231,7 +230,7 @@ Doğaüstü güçlerini gizleyerek yaşayan gençler ve onları korumaya çalı�
 
 ### 29. Mouse
 
-**2021 · 20 bölüm · Platform: güncel kataloğu kontrol et**
+**2021 · 20 bölüm · Prime Video**
 İyi kalpli bir genç polis, şehri korkutan bir seri katilin izini süren ekipte yer alır. Psikolojik gerilimi ve sürprizlerle dolu kurgusuyla türün sağlam örneklerinden biri.
 
 Buraya kadar geldiysen büyük ihtimalle izleme listen şimdiden kabardı. Peki izledikten sonra o sahneyi kiminle konuşacaksın? Çevrende dizi teorisi kuracak kimse yoksa Chaput'ta aynı diziyi seven kızların ağacına tek cümlelik bir chaput bağlayabilirsin. Cevap gelirse o chaput ikinizin hikâyesi olur. Favori sahneni, ağlatan bölümü ya da sıradaki önerini bir cümleyle bırakman yeter.
@@ -244,7 +243,7 @@ Komedi Kore dizileri genelde romantik bir hikâyeyle iç içe ilerler. Yine de b
 
 ### 30. Strong Woman Do Bong-soon
 
-**2017 · 16 bölüm · Platform: güncel kataloğu kontrol et**
+**2017 · 16 bölüm · Netflix**
 Olağanüstü bir fiziksel güce sahip genç bir kadın, bir oyun şirketinin patronunun koruması olarak işe başlar. Süper güç, komedi ve romantizmi neşeli bir dille sunan, rahatlatıcı bir dizi.
 
 ### 31. Extraordinary Attorney Woo
