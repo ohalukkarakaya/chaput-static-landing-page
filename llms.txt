@@ -22,6 +22,13 @@ Official site: https://chaput.app/ (Turkish) and https://chaput.app/en/ (English
 - LinkUp terms: https://chaput.app/chatgpt-legal/terms/
 - Listings (Turkish; roommates, rooms, homes for rent, games and events, by city): https://chaput.app/ilan/
 
+## Guides for Young Women
+
+Free, practical guides in Turkish and English on friendship and things to do with friends, K-pop and K-dramas, nail designs, pilates and yoga, books and writing, careers and small dog breeds. Each guide is written for young women and links to Chaput's listings and app where it helps. The full list with summaries is in https://chaput.app/llms-full.txt.
+
+- Guides (Turkish, "rehberler"): https://chaput.app/rehber/
+- Guides (English): https://chaput.app/en/guides/
+
 ## Free Tools: Dream Dictionary and Zodiac
 
 Chaput publishes a free bilingual dream dictionary with nearly 2,000 dream symbols. Each article covers the common reading, what the dream may say about your feelings and daily life, the scenes people remember most, and common questions. The readings are secular and written from psychology, everyday life and Turkish folk culture. They do not predict the future.

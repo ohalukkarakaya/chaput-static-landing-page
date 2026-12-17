@@ -163,6 +163,7 @@ export const copy = {
       title: 'Keşfet',
       links: [
         ['/ilan/', 'Ev arkadaşı ve etkinlik ilanları'],
+        ['/rehber/', 'Kızlar için rehberler'],
         ['/tr/women-led-social-network/', 'Kadınların yön verdiği sosyal ağ'],
         ['/tr/wish-tree-chaput-tradition/', 'Dilek ağacı ve çaput geleneği'],
         ['/tr/make-new-friends-app/', 'Chaput’ta arkadaş edinmek'],
@@ -361,6 +362,7 @@ export const copy = {
       title: 'Explore',
       links: [
         ['/en/listings/', 'Roommate and event listings'],
+        ['/en/guides/', 'Guides for girls'],
         ['/women-led-social-network/', 'A women-led social network'],
         ['/wish-tree-chaput-tradition/', 'The wish tree and çaput tradition'],
         ['/make-new-friends-app/', 'Making friends on Chaput'],

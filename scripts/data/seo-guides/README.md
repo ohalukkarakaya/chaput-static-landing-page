@@ -7,3 +7,6 @@
 - `validation.txt`: final automated validation output.
 
 Before release: resolve the `needs_verification` items, review copy against current product facts, create/license the required images, replace image placeholders, implement the page renderer/CTA tracking and route integration, and run site SEO checks. Do not deploy these drafts or submit URLs for indexing yet. No HTML, sitemap, navigation or deployment configuration is changed by this import.
+
+
+Pages: `node scripts/build-guides.mjs` renders these into /rehber/ and /en/guides/ (image placeholders are skipped until real images exist). Then run `node scripts/build-sitemap.mjs` and `node scripts/build-llms-full.mjs`.

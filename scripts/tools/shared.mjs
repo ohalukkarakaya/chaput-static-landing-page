@@ -92,6 +92,7 @@ export function crumbs(lang, items) {
 const THEMES = {
   dream: { bg: '#E9E2F3', accent: '#6a44b0', theme: '#E9E2F3' },
   zodiac: { bg: '#F2E6D6', accent: '#b4561c', theme: '#F2E6D6' },
+  guide: { bg: '#F5E6EA', accent: '#b23a68', theme: '#F5E6EA' },
 };
 
 /**
@@ -105,7 +106,10 @@ export function page(o) {
   const otherLang = o.lang === 'tr' ? 'en' : 'tr';
   const foot = homeCopy[o.lang].footer;
   const legal = foot.legal.map(([href, label]) => `<li><a href="${href}">${esc(label)}</a></li>`).join('');
-  const tools = t.tools.map(([href, label]) => `<li><a href="${href}">${esc(label)}</a></li>`).join('');
+  const nav = o.nav || t.nav;
+  const footTools = o.footTools || t.footTools;
+  const disclaimer = o.disclaimer === undefined ? t.disclaimer : o.disclaimer;
+  const tools = (o.tools || t.tools).map(([href, label]) => `<li><a href="${href}">${esc(label)}</a></li>`).join('');
   const graph = { '@context': 'https://schema.org', '@graph': o.schema || [] };
   const ogImage = o.ogImage || `${site}/assets/tools/og-${o.theme || 'dream'}-${o.lang}.png`;
   return `<!doctype html>
@@ -136,7 +140,7 @@ ${altTr ? `<link rel="alternate" hreflang="tr" href="${site}${altTr}">\n` : ''}$
 <link rel="preload" href="/assets/fonts/QanelasRegular.otf" as="font" type="font/otf" crossorigin>
 <link rel="stylesheet" href="/assets/home/home.css?v=15">
 <link rel="stylesheet" href="/assets/tools/tools.css?v=${version}">
-<style>:root{--bg:${th.bg};--accent:${th.accent}}</style>
+${(o.css || []).map((c) => `<link rel="stylesheet" href="${c}">\n`).join('')}<style>:root{--bg:${th.bg};--accent:${th.accent}}</style>
 ${headIcons}
 </head>
 <body class="tools tools--${o.theme || 'dream'}" data-lang="${o.lang}">
@@ -144,7 +148,7 @@ ${headIcons}
 <header class="top is-scrolled">
   <a class="brand" href="${t.home}" aria-label="Chaput"><img src="/assets/images/appicon.png" alt="" width="34" height="34"><span>Chaput</span></a>
   <nav class="top__nav" aria-label="${esc(t.navLabel)}">
-    ${t.nav.map(([href, label]) => `<a href="${href}"${o.path === href ? ' aria-current="page"' : o.path.startsWith(href) ? ' aria-current="location"' : ''}>${esc(label)}</a>`).join('\n    ')}
+    ${nav.map(([href, label]) => `<a href="${href}"${o.path === href ? ' aria-current="page"' : o.path.startsWith(href) ? ' aria-current="location"' : ''}>${esc(label)}</a>`).join('\n    ')}
   </nav>
   ${other ? `<a class="lang" href="${other}" hreflang="${otherLang}" lang="${otherLang}">${otherLang.toUpperCase()}</a>` : ''}
   <a class="top__cta" href="#chaput-cta" data-place="header">${esc(t.download)}</a>
@@ -154,7 +158,7 @@ ${o.body}
 </main>
 <footer class="foot">
   <div class="wrap">
-    <p class="tdisclaimer">${esc(t.disclaimer)}</p>
+    ${disclaimer ? `<p class="tdisclaimer">${esc(disclaimer)}</p>` : ''}
     <div class="foot__card">
       <div class="foot__brand">
         <a class="brand" href="${t.home}" aria-label="Chaput"><img src="/assets/images/appicon.png" alt="" width="34" height="34" loading="lazy"><span>Chaput</span></a>
@@ -164,7 +168,7 @@ ${o.body}
           <a href="${android}" class="app__button-play" data-store-target="android" data-place="foot" target="_blank" rel="noopener noreferrer">Google Play</a>
         </div>
       </div>
-      <nav class="foot__col" aria-label="${esc(t.footTools)}"><h3>${esc(t.footTools)}</h3><ul>${tools}</ul></nav>
+      <nav class="foot__col" aria-label="${esc(footTools)}"><h3>${esc(footTools)}</h3><ul>${tools}</ul></nav>
       <nav class="foot__col" aria-label="${esc(foot.legalTitle)}"><h3>${esc(foot.legalTitle)}</h3><ul>${legal}</ul></nav>
     </div>
     <p class="foot__made">${esc(foot.made).replace('Göktigin', '<a class="maker" href="https://goktigin.com" rel="noopener"><img src="/assets/home/goktigin.svg" alt="" width="14" height="15">Göktigin</a>')}</p>

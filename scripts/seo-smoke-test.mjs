@@ -132,7 +132,8 @@ for (const file of pageFiles) {
     const alternates = new Map([...html.matchAll(/<link rel="alternate" hreflang="([^"]+)" href="([^"]+)"/g)]
       .map(([, language, url]) => [language, url]));
     if (alternates.get(lang) !== canonical) fail(scope, 'missing self-referencing hreflang');
-    if (!/\/(harf|letter)\//.test(canonical) && (!alternates.has('en') || !alternates.has('tr'))) fail(scope, 'missing language pair');
+    // Guides are written separately per language, so an article has no translation to pair with.
+    if (!/\/(harf|letter)\//.test(canonical) && !/\/(rehber|en\/guides)\/[^/]+\/$/.test(canonical) && (!alternates.has('en') || !alternates.has('tr'))) fail(scope, 'missing language pair');
     localizedTools.set(canonical, { lang, alternates });
   }
 

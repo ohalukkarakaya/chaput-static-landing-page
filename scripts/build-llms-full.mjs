@@ -1,7 +1,7 @@
 // Writes llms-full.txt: the full product facts, homepage FAQ and the new topic pages in
 // plain Markdown, for AI assistants and answer engines. Built from the same copy as the
 // pages, so it never says something the site doesn't. Run: node scripts/build-llms-full.mjs
-import { writeFile } from 'node:fs/promises';
+import { readdir, readFile, writeFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 import { copy } from './home-copy.mjs';
 import { newPages } from './content-new-pages.mjs';
@@ -91,6 +91,22 @@ push(
   `- What is my zodiac sign: ${site}/hangi-burc/ and ${site}/en/what-is-my-zodiac-sign/`,
   '',
 );
+
+// Editorial guides: title, URL and summary of every built page under /rehber/ and /en/guides/.
+const unesc = (s) => s.replace(/&quot;/g, '"').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&amp;/g, '&');
+for (const [dir, heading, intro] of [
+  ['en/guides', '## Guides (English)', `Practical guides for young women on friendship, K-pop and K-dramas, nails, pilates and yoga, careers, small dogs, and books and writing. Hub: ${site}/en/guides/`],
+  ['rehber', '## Rehberler (Türkçe)', `Genç kadınlar için K-pop ve Kore dizileri, tırnak modelleri, pilates ve yoga, kitap ve yazma, meslekler, küçük köpek ırkları ve kız kıza planlar üzerine rehberler. Ana sayfa: ${site}/rehber/`],
+]) {
+  push(heading, '', intro, '');
+  for (const name of (await readdir(join(root, dir), { withFileTypes: true })).filter((d) => d.isDirectory()).map((d) => d.name).sort()) {
+    const html = await readFile(join(root, dir, name, 'index.html'), 'utf8');
+    const h1 = unesc(html.match(/<h1>([^<]+)<\/h1>/)?.[1] || name);
+    const desc = unesc(html.match(/<meta name="description" content="([^"]+)">/)?.[1] || '');
+    push(`- [${h1}](${site}/${dir}/${name}/): ${desc}`);
+  }
+  push('');
+}
 
 push('## Türkçe özet', '', `> ${copy.tr.appDescription}`, '');
 for (const [q, a] of copy.tr.faq.items) push(`### ${q}`, '', a, '');
