@@ -14,7 +14,14 @@ import {
 
 const dataDir = join(root, 'scripts', 'data', 'dreams');
 const files = (await readdir(dataDir)).filter((f) => f.endsWith('.json')).sort();
-const raw = (await Promise.all(files.map(async (f) => JSON.parse(await readFile(join(dataDir, f), 'utf8'))))).flat();
+const v2Entries = new Set();
+const raw = (await Promise.all(files.map(async (file) => {
+  const list = JSON.parse(await readFile(join(dataDir, file), 'utf8'));
+  if (file.startsWith('v2-')) {
+    for (const entry of list) if (entry.published) v2Entries.add(entry);
+  }
+  return list;
+}))).flat();
 
 // Reject duplicate IDs and URLs before writing pages.
 const entries = [];
@@ -35,6 +42,7 @@ const incoming = new Map();
 for (const e of entries) {
   for (const id of e.related) {
     if (!byId.has(id) || id === e.id) throw Error(`Invalid related dream: ${e.id} → ${id}`);
+    if (v2Entries.has(e) && !v2Entries.has(byId.get(id))) continue;
     if (!incoming.has(id)) incoming.set(id, []);
     incoming.get(id).push(e.id);
   }
@@ -232,6 +240,11 @@ function interpretForm(lang, place) {
 async function entryPage(e, lang) {
   const t = T[lang];
   const E = e[lang];
+  const faq = v2Entries.has(e) ? E.faq : null;
+  let pageTitle = E.title;
+  if (v2Entries.has(e)) {
+    pageTitle = lang === 'tr' ? `${E.title} ne anlama gelir?` : `${E.name} Dream Meaning: ${E.title}`;
+  }
   const modified = [e.modified || e.published || updated, catalogueUpdated].sort().at(-1);
   const displayDate = new Intl.DateTimeFormat(lang === 'tr' ? 'tr-TR' : 'en-GB', {
     day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC',
@@ -262,14 +275,14 @@ ${E.note ? `  <p>${esc(E.note)}</p>` : ''}
 ${E.variants.map(([vt2, vx], i) => `    <div class="dvar" id="${slugify(vt2, lang)}"><h3>${esc(vt2)}</h3><p>${esc(vx)}</p></div>`).join('\n')}
   </div>
 </section>
-${related.length ? `<section class="dsec"><h2>${esc(t.related)}</h2><ul class="dcards">${related.map(x => card(x, lang)).join('')}</ul></section>` : ''}
+${faq?.length ? `<section class="dsec"><h2>${lang === 'tr' ? 'Sık sorulanlar' : 'Common questions'}</h2>${faqBlock(faq)}</section>\n` : ''}${related.length ? `<section class="dsec"><h2>${esc(t.related)}</h2><ul class="dcards">${related.map(x => card(x, lang)).join('')}</ul></section>` : ''}
 <nav class="dsec" aria-label="${esc(t.letters)}"><a class="tmore" href="${catUrl(e.cat, lang)}">${esc(catName(e.cat, lang))}</a> · <a class="tmore" href="${letterPath(letter, lang)}">${esc(plainTitle(fill(t.letterH1, { l: letter })))}</a></nav>
 ${(conversationDreams.has(e.id) ? [appCard, dreamForm] : [dreamForm, appCard]).join('\n')}
 </article>`;
 
   const html = page({
     lang, path: url(e, lang), alt: { tr: url(e, 'tr'), en: url(e, 'en') }, theme: 'dream',
-    title: `${E.title} | Chaput`, ogTitle: E.title, description: E.short,
+    title: `${pageTitle} | Chaput`, ogTitle: E.title, description: E.short,
     schema: [
       c.schema,
       {
@@ -277,6 +290,7 @@ ${(conversationDreams.has(e.id) ? [appCard, dreamForm] : [dreamForm, appCard]).j
         datePublished: e.published || updated, dateModified: modified, mainEntityOfPage: site + url(e, lang),
         author: organization, publisher: organization, about: E.name,
       },
+      ...(faq?.length ? [faqSchema(faq)] : []),
     ],
     body,
   });
@@ -492,10 +506,11 @@ ${hook(lang, 'default', 'tool')}
 // ---------- indexes for search + interpreter ----------
 async function indexes() {
   await mkdir(join(root, 'assets', 'tools'), { recursive: true });
+  const queryAliases = JSON.parse(await readFile(join(root, 'scripts/data/dream-query-aliases.json'), 'utf8'));
   for (const lang of ['tr', 'en']) {
     const data = entries.map((e) => ({
       i: e.id, c: e.cat, n: e[lang].name, t: e[lang].title, s: e[lang].short, u: url(e, lang),
-      m: e[lang].match, v: e[lang].variants.map(([title, text, aliases]) => [title, text, slugify(title, lang), ...(aliases ? [aliases] : [])]),
+      m: [...new Set([...e[lang].match, ...(lang === 'tr' ? (queryAliases[e.id] || []) : [])])], v: e[lang].variants.map(([title, text, aliases]) => [title, text, slugify(title, lang), ...(aliases ? [aliases] : [])]),
     }));
     await writeFile(join(root, 'assets', 'tools', `dreams-${lang}.json`), JSON.stringify(data));
   }

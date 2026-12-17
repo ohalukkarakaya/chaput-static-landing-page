@@ -1,0 +1,971 @@
+[
+  {
+    "id": "delivery-courier",
+    "cat": "people",
+    "tier": "A",
+    "published": "2026-12-16",
+    "related": [
+      "waiting",
+      "door",
+      "letter",
+      "gift-box"
+    ],
+    "tr": {
+      "name": "Kargocu",
+      "title": "Rüyada kargocu görmek",
+      "match": [
+        "kargocu",
+        "kurye",
+        "kargo görevlisi",
+        "paket dağıtıcısı"
+      ],
+      "short": "Rüyada kargocu görmek, beklediğin bir yanıtın sana nasıl ulaşacağını ya da kapına gelen bir talebe ne kadar hazırlıklı olduğunu düşündürebilir.",
+      "meaning": [
+        "Halk anlatılarında kapıya gelen haberci, evin dışındaki hayatla içeride bekleyen kişi arasında bağ kurar. Rüyada kargocu görmek de bu eski temanın gündelik bir biçimi olarak yorumlanabilir. Paketi kimin gönderdiğini biliyorsan aranızdaki yarım kalmış konuşma aklına gelebilir. Göndereni hiç tanımıyorsan dikkatini çeken şey, kapalı bir kutu hakkında ne kadar az bilgiyle karar vermen gerektiği olabilir.",
+        "Zil çaldığında ilk ne yaptığına bak. Bütün gün evden çıkamayıp sesi duyunca rahatladıysan teslimat, başkasının belirlediği saatten sonunda kurtulmana benziyor olabilir. Üstünü değiştirirken kapıya koştuysan aynı ses bu kez bölünen bir özel anı hatırlatır. İki durumda da kapıda aynı kişi durur. Değişen şey, o karşılaşmaya kendi isteğinle zaman ayırıp ayıramamandır.",
+        "Etikette eski adresini okuduğun bir sahneyle adının yanlış yazıldığını gördüğün sahne birbirinden ayrılır. İlkinde paket seni daha önce yaşadığın bir yere götürür. Belki aklına oradaki komşun ya da taşınırken vedalaşamadığın biri gelir. İkincisinde ise tam önünde duran şeyin sana ait olduğunu bir yabancıya anlatmak zorundasın. O küçük yazım hatası, tanınmak için gösterdiğin çabayı görünür kılabilir.",
+        "Ev arkadaşlarınla yaşıyorsan zilin kimin için çaldığını anlamaya çalışmak başlı başına tanıdık bir telaştır. Evden çalışıyorsan görüntülü toplantının ortasında gelen kargocu, bir işten ötekine geçmek için bulamadığın arayı düşündürebilir. Kendin dağıtım yapıyorsan kapıdaki kişinin yerinde olmanın çok daha somut bir karşılığı vardır. Merdivenler, park yeri aramak veya okunmayan numaralar gününden doğrudan rüyana girmiş olabilir.",
+        "Kargocu sık sık aynı saatte geliyorsa tekrarın nerede bittiğine dikkat et. Her defasında tam imza atarken uyanmakla kutuyu açıp içinden aynı eşyayı çıkarmak farklı deneyimlerdir. Birinde teslim aldığını kabul edeceğin an uzar. Ötekinde bütün bekleyiş, eline geçen o tek şeye bağlanır. Son geceyi öncekilerden ayıran ayrıntı bazen kutunun içinden çok onu açmaya yanında kimin kaldığıdır.",
+        "Uyandığında paketi bekleyen kişiyi, kapıyı açan kişiyi ve etikette yazan adı bir yere yazabilirsin. Üçü de sen miydin, bunu kendi kendine netleştir. Sonra kapıyı kapattığında elinde ne kaldığını düşün. Sana ait olmayan ağır bir kutuyla kalmak, aylardır beklediğin ince bir zarfı alıp masanın üzerine bırakmaktan başka bir duygu taşıyabilir.",
+        "Kapının önünde geçen bu kısa karşılaşmanın kendine özgü bir yakınlığı vardır. Bir yabancı ev adresini bilir, belki sana adınla seslenir, ama çoğu zaman eşiği hiç geçmez. Rüyandaki konuşmayı belirleyen de bu mesafe olabilir. Adını duymak hoşuna gittiyse tanınmanın sıcaklığı, yarım açık kapıyı kapatmak istediysen evinde kimin ne kadar kalacağına karar verme isteğin öne çıkabilir."
+      ],
+      "variants": [
+        [
+          "Rüyada kargocudan paket almak",
+          "Kutunun ağırlığını ilk kez eline geçince fark etmek, beklediğin işin sana düşen kısmını somutlaştırabilir. Paketi hemen yere koyduysan teslim anındaki sevincin yanında onu nereye yerleştireceğini bilememen de aklında kalmış olabilir."
+        ],
+        [
+          "Rüyada kargocunun kapıyı çalması",
+          "Zil yerine kapıya vurulması, sesin ne kadar yakından geldiğini hissettirebilir. Vuruşları sayarak beklediysen kimin geldiğini anlamadan kapıyı açmak istemeyişin, açar açmaz sevindiysen beklediğin kişiye nihayet ulaşman öne çıkar."
+        ],
+        [
+          "Rüyada kargocuyu pencereden görmek",
+          "Aracın sokağın başında durduğunu gördüğünde hâlâ bekleyen taraftasın. Kuryenin tek tek diğer kapılara gitmesini izlemek, sıranın yaklaştığını bildiğin halde kendi işine dönmekte zorlandığın bir öğleden sonrayı hatırlatabilir."
+        ],
+        [
+          "Rüyada kargocunun yanlış adrese gelmesi",
+          "Adresi tarif ederken kendi işini bıraktıysan başkasının karışıklığını çözmek için verdiğin emek sahnenin merkezinde olabilir. Doğru sokağı gösterdikten sonra rahatça içeri dönmen ise bu yardıma nerede son verebildiğini anlatabilir."
+        ],
+        [
+          "Rüyada kargocuya teslimat kodu söylemek",
+          "Kutu gözünün önündeyken telefondaki birkaç rakamı bulamamak can sıkıcıdır. Özellikle ekranı karşısındaki kişiye göstermemeye çalışıyorsan sana ait bir şeyi alabilmek için ne kadar bilgi paylaşmak istediğin aklına takılmış olabilir."
+        ],
+        [
+          "Rüyada kargocunun boş kutu getirmesi",
+          "Kapıdaki telaştan sonra kutunun hafifliğini fark etmek bekleyişle elde ettiğin şey arasındaki farkı büyütebilir. Boş kutuyu saklaman da anlamlıdır, belki ilgini çeken şey içindeki eşyadan çok gönderenin seni hatırlamış olmasıdır."
+        ],
+        [
+          "Rüyada kargocuya paket vermek",
+          "Bu defa bekleyen kişi sensin ama beklediğin şey birinin senin yerine paketi götürmesi. Kutuyu elinden bırakınca hafiflediysen hazırlığını tamamladığın bir işi nihayet bir başkasına devrettiğin an aklına gelebilir."
+        ],
+        [
+          "Rüyada kargocunun imza istemesi",
+          "Okumaya zaman bulamadığın bir kâğıda adını yazman isteniyorsa teslim almak sana bir yükümlülük gibi gelmiş olabilir. Metni okuyana kadar kapıda bekletebilmen ise gündelik bir işlemde bile kendi hızını koruyabilmenin verdiği rahatlığı düşündürür."
+        ],
+        [
+          "Rüyada kargocudan yırtık paket almak",
+          "Yırtığı ilk sen fark ettiysen kuryenin yüzüne bakıp ne diyeceğini tartmış olabilirsin. Paketi birlikte incelemenizle hasarı tek başına açıklamak zorunda kalman arasındaki fark, aksilik çıktığında nasıl karşılandığınla ilgili olabilir."
+        ],
+        [
+          "Rüyada kargocuyu kaçırmak",
+          "Ayakkabını bile giymeden merdivene çıktığında aracın uzaklaştığını görmek, birkaç saniyeyle kaçan bir fırsatın sıkıntısını canlandırabilir. Kapına bırakılan ikinci teslimat tarihini okumak ise aynı sahneye yeniden plan yapacak vakit bırakır."
+        ],
+        [
+          "Rüyada kargocunun eve girmesi",
+          "Kutuyu eşikte almak isterken kuryenin doğrudan salona geçmesi evinin hangi bölümünü paylaşmak istediğini düşündürebilir. Ağır bir koliyi taşımak için onu kendin çağırdıysan içeri girmesinin sende bıraktığı duygu bambaşka olabilir."
+        ],
+        [
+          "Rüyada kargocunun komşuya paket bırakması",
+          "Komşunun kapısına gidip sana gelen şeyi istemek, teslimatın içine ikinci bir karşılaşma ekler. Paketi alırken sohbete dalmanla üstündeki yazı okunmasın diye acele etmen, komşuluk ilişkisindeki yakınlığı farklı biçimlerde anlatabilir."
+        ],
+        [
+          "Rüyada kargocu olarak çalışmak",
+          "Bir binada daire numarası ararken arkanda başka teslimatların beklediğini bilmek işin süre baskısını öne çıkarabilir. Bütün bunların ortasında birinin sana oturacak yer göstermesi, gösterdiğin çabanın fark edilmesine duyduğun sevinci hatırlatabilir."
+        ],
+        [
+          "Rüyada tanıdık birini kargocu olarak görmek",
+          "Arkadaşının iş kıyafetiyle karşına çıkması ikinizin alıştığı rolleri değiştirebilir. Paketi teslim ettikten sonra hemen gitmesine üzüldüysen özlediğin şey onun sana bir şey getirmesi kadar oturup konuşacak zaman ayırması olabilir."
+        ],
+        [
+          "Rüyada kargocunun paketi geri götürmesi",
+          "Etiketi okuduktan sonra kutuyu kendi isteğinle geri verdiysen teslimatı reddetmenin rahatlığı öne çıkabilir. Sen daha karar vermeden kutunun elinden alınması ise incelemek istediğin bir şey için yeterince vaktin olmamasını düşündürebilir."
+        ],
+        [
+          "Rüyada kargocunun para üstü araması",
+          "Kapıda ödeme yaparken ikinizin de cebinden bozukluk çıkmaması kısa bir teslimatı uzatabilir. Kendi evinin önünde senden küçük bir çözüm beklenmesi canını sıktıysa, aklında kalan şey alışverişin bedelinden çok hazırlıksız yakalandığın o bekleme anı olabilir."
+        ],
+        [
+          "Rüyada kargocunun eski evine gitmesi",
+          "Telefondan tarif ettiğin halde kuryenin yıllar önce çıktığın binaya yönelmesi, orada seni hâlâ adıyla tanıyan birini hatırlatabilir. Kutuyu almaya eski mahallene kendin gitmek istiyorsan rüyadaki adres hatası özlediğin bir sokağa yeniden uğraman için gerekçe de sunmuş olabilir."
+        ],
+        [
+          "Rüyada kargocunun ellerinin dolu olması",
+          "Üst üste dizilmiş kolilerin arkasında yüzünü göremediğin birine kapıyı senin tutman gerekir. O an sana gelen paketi bulmaktan vazgeçip önce kutuları yere indirmesine yardım ettiysen, teslimatın arkasındaki kişiyi ilk kez kendi işinden bağımsız olarak fark etmiş olabilirsin."
+        ]
+      ],
+      "faq": [
+        [
+          "Rüyada kargocu görmek ne anlama gelir?",
+          "Kargocu, bir şeyin sana ulaşması için başkasına bağlı kaldığın zamanı düşündürebilir. En açıklayıcı ayrıntı bazen beklediğin eşyanın kendisidir. Unuttuğun bir sipariş kapına geliyorsa geçmişteki bir seçiminle yeniden karşılaşırsın. Başkasının beklediği sipariş sana bırakılıyorsa bu kez emanet alan kişisin."
+        ],
+        [
+          "Rüyada kargocu görmek iyi mi kötü mü?",
+          "Teslimatın sana nasıl hissettirdiğine göre değişir. Yağmur altında kapıda kalmış birini içeri çağırmak sende yakınlık duygusu bırakabilir. Hiç sipariş vermediğin halde senden ücret istenmesi ise itirazını anlatmakta zorlandığın bir anı hatırlatabilir. Kargocunun görünmesi tek başına olumlu ya da olumsuz bir sonuç bildirmez."
+        ],
+        [
+          "Rüyamda kargocu gördüm, ne yapmalıyım?",
+          "Aklında kaldıysa kapıdaki konuşmadan hatırladığın ilk cümleyi yazabilirsin. Özellikle paketi kimin beklediğini ve kimin teslim aldığını belirtmek, sana ait bir istekle üstlendiğin bir ricayı ayırmana yardımcı olabilir. Gün içinde gerçekten bir teslimat beklediysen rüyaya o bekleyişin sesi de karışmış olabilir."
+        ],
+        [
+          "Neden rüyamda sürekli aynı kargocuyu bekliyorum?",
+          "Aynı bekleme anı, henüz cevabı gelmemiş bir başvuruyu ya da sürekli ertelenen bir buluşmayı aklına getirebilir. Tekrar eden sahnede kuryenin yüzü hiç görünmüyorsa seni meşgul eden kısım bekleme süresinin kendisi olabilir. Kapıda ne konuştuğunuzu her seferinde hatırlıyorsan o sözlere bakabilirsin."
+        ],
+        [
+          "Kargocunun getirdiği paketi açmamak ne anlama gelir?",
+          "Kutunun kapalı kalması, onu ne zaman açacağına kendin karar vermek istemenle ilgili olabilir. Başkalarının önünde açmaya çekiniyorsan içeriğini kiminle paylaşacağın önem kazanır. Kutuyu odana götürüp özenle masaya koyduysan açmadan önce o kısa merakı biraz daha sürdürmek istemiş de olabilirsin."
+        ],
+        [
+          "Kargocu görmek beklediğim haberin geleceğini gösterir mi?",
+          "Kuryeyi görmenden bir haberin gelip gelmeyeceğini çıkaramazsın. Rüyada çoktan kapıya varmış olması, gerçek hayatta cevabını bilmediğin bir bekleyişe somut bir son verebilir. Paketi aldığında sevincini paylaşmak için ilk kimi aradığını hatırlamak, o haberin senin için taşıdığı anlamı daha iyi anlatabilir."
+        ]
+      ],
+      "note": "Kargocunun elindeki küçük cihazdan çıkan teslim sesini hatırlıyorsan sahne senin için tam o anda bitmiş olabilir. Bazı bekleyişlerde kutuyu açmaktan önce teslimatın kayda geçtiğini bilmek rahatlatır."
+    },
+    "en": {
+      "name": "Delivery courier",
+      "title": "Dreaming of a delivery courier",
+      "match": [
+        "courier",
+        "couriers",
+        "delivery driver",
+        "package delivery"
+      ],
+      "short": "Dreaming of a delivery courier can reflect the strain of waiting on someone else's schedule or the relief of finally receiving something in person.",
+      "meaning": [
+        "In a folk reading, a messenger connects two people who cannot speak across the distance between them. A dream about a delivery courier gives that figure a very familiar job. The driver might know your name and address without knowing a thing about the gift inside the box. Consider which of those two people, the sender or the person at your door, you most wanted to talk to.",
+        "If you're dreaming of a delivery courier after spending a day listening for the buzzer, start with the sound itself. You can be halfway through making lunch and still have one ear on the street. That divided attention has a particular feel. It can outlast the delivery, especially if missing one knock means another afternoon spent at home.",
+        "For a delivery courier dream meaning that fits the encounter, look at the label. An old apartment number gives the driver a reason to take you back to a place you left. Your current address with somebody else's name poses a different problem. It puts a decision about another person's belongings in your hands.",
+        "Working from home can make a knock feel like an interruption at the worst possible second. If you drive a delivery route yourself, you may recognize the stop from the other side. The most vivid detail might be a porch light somebody left on for you or a building where the numbers are impossible to read from the street.",
+        "A recurring delivery scene can stop at exactly the same point each time. Notice whether the courier ever lets go of the box. Having to reach for it again and again feels different from getting it into your kitchen and never finding the scissors. Each version leaves a different piece of the transaction unfinished.",
+        "Think back to the first thing you said when you opened the door. You might have thanked the driver, disputed a charge or called upstairs for the person who placed the order. The words can tell you whose business you thought the delivery was and how willingly you took part."
+      ],
+      "variants": [
+        [
+          "Signing for a package",
+          "Putting your name on a screen can feel surprisingly formal when you haven't seen inside the box. Taking time to read the receipt may be the most satisfying part of the encounter."
+        ],
+        [
+          "A courier at the wrong house",
+          "You have information the driver needs, even if the package means nothing to you. Walking them all the way down the block can bring back the small inconvenience of becoming somebody's guide."
+        ],
+        [
+          "Missing the delivery truck",
+          "Catching sight of the tail lights puts an end to a whole afternoon of listening. If you felt relieved, consider what you could finally do once you knew the knock wasn't coming."
+        ],
+        [
+          "A box with torn wrapping",
+          "A split seam gives you a partial view before the handoff is complete. Checking the contents together may bring back a time when having a witness made a difficult conversation easier."
+        ],
+        [
+          "A driver who knows your name",
+          "Hearing your first name across the porch can be warm or startling. The difference may turn on whether you recognized the voice before you saw the person wearing the uniform."
+        ],
+        [
+          "Watching from an upstairs window",
+          "From above, you can follow the progress of a delivery without being able to speed it up. Seeing the driver circle the block might recall having an answer and no way to pass it along."
+        ],
+        [
+          "Leaving the parcel next door",
+          "The neighbor becomes part of an exchange you thought was private. Your attention might settle on the writing on the box, especially if you had hoped to surprise someone in that household."
+        ],
+        [
+          "A courier asking for a code",
+          "A string of digits stands between you and an item with your name on it. Struggling to read a dim phone screen may capture the frustration of being asked to prove the obvious."
+        ],
+        [
+          "Opening an empty package",
+          "All the packing material can make an absent item feel especially conspicuous. Keeping the handwritten label anyway suggests the sender's handwriting mattered to you quite apart from whatever you had expected inside."
+        ],
+        [
+          "Handing a return to a courier",
+          "Here the box is going out of your life. Making sure the driver scans it before leaving can reflect how much it matters to have a record that your part is finished."
+        ],
+        [
+          "Driving the delivery route",
+          "Carrying a stack of parcels up unmarked stairs puts you inside work you usually see for just a minute. Remember which customer, if any, noticed how far you had carried their order."
+        ],
+        [
+          "An unexpected nighttime delivery",
+          "The ordinary sound of a knock can feel quite different when the hallway lights are out. Waiting to hear a familiar voice before opening may reflect how carefully you choose when to be available."
+        ],
+        [
+          "A friend in a courier uniform",
+          "Someone who usually stays for coffee now has a route to finish. Trying to prolong the exchange may bring up how little unhurried time you've had with this particular friend."
+        ],
+        [
+          "A package too large for the doorway",
+          "Both of you can reach the right address and still struggle to complete the delivery. Measuring the frame together may recall the relief of sharing a practical problem with someone who understands it."
+        ],
+        [
+          "Turning down the delivery",
+          "Being able to leave the box in the driver's hands gives you a choice. Remember whether you felt comfortable saying the order was wrong or started explaining yourself long after the courier had left."
+        ]
+      ],
+      "faq": [
+        [
+          "What does it mean when you dream about a delivery courier?",
+          "It can reflect how it feels to depend on a handoff. If the courier was standing in front of you but you kept looking past them for the sender, you may have wanted direct contact with someone who has been hard to reach."
+        ],
+        [
+          "Is dreaming about a delivery courier good or bad?",
+          "The exchange can feel welcome, inconvenient or somewhere in between. A driver carrying a forgotten birthday gift might leave you smiling. Being asked to pay for a delivery you never ordered gives you a very different role, even on the same doorstep."
+        ],
+        [
+          "Why do I keep dreaming about a delivery courier?",
+          "Waiting for an important reply can give a familiar delivery scene staying power. Compare what you do while the driver approaches on different nights. Sitting down to finish your breakfast feels different from standing outside in slippers afraid to miss the truck."
+        ],
+        [
+          "Does a courier in my dream mean news is coming?",
+          "A sleeping image cannot tell you when someone will get in touch. It can give an uncertain wait a definite ending for a few minutes. The person you wanted to call after receiving the parcel may tell you what that news means to you."
+        ],
+        [
+          "Why did the driver take my picture at the door?",
+          "A proof-of-delivery photo can put you unexpectedly in the frame. If you were still in pajamas or trying to keep your apartment out of the picture, the awkwardness may have more to do with privacy than with the order."
+        ],
+        [
+          "What if I never opened the box?",
+          "You may have enjoyed being the person somebody thought to send it to. Remember where you put it down. Saving it for a quiet moment with a friend suggests a different feeling from hiding it under a pile of unopened mail."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "girl-child",
+    "cat": "people",
+    "tier": "A",
+    "published": "2026-12-16",
+    "related": [
+      "baby-girl",
+      "child",
+      "daughter",
+      "being-a-child-again",
+      "childhood-friend"
+    ],
+    "tr": {
+      "name": "Kız çocuğu",
+      "title": "Rüyada kız çocuğu görmek",
+      "match": [
+        "kız çocuğu",
+        "küçük kız",
+        "kız çocukları",
+        "küçük bir kız"
+      ],
+      "short": "Rüyada kız çocuğu görmek, bir çocuğun merakına nasıl karşılık verdiğini, kendi çocukluğundan ne hatırladığını ya da yanında birine nasıl yer açtığını düşündürebilir.",
+      "meaning": [
+        "Rüyada kız çocuğu görmek halk arasında evin neşesiyle ilişkilendirilebilir. Bu yorumun sana yakın gelip gelmediğini anlamak için çocuğun rüyanda ne yaptığını düşün. Elinde kendi çizdiği bir resimle yanına gelen bir çocuğun anlattığı şey, kalabalık bir odada söz almak için bekleyen bir çocuğunkinden farklıdır. Birinde sevincine ortak olman için sana yer açar, ötekinde aynı yeri ona sen açabilirsin.",
+        "Küçük kız kolundan çekip seni bahçeye götürdüğünde işini bırakabildiysen birinin merakına eşlik etmekten hoşlanmış olabilirsin. Aynı anda yetişmen gereken bir yer varsa onun adımlarına uymak sende sabırsızlık da yaratabilir. Uyandığında hangisini hatırladığın önemli. Çocuğun gösterdiği uğur böceğini mi, yoksa tam eğilecekken tekrar çalan telefonu mu daha iyi anlatabildiğine bakabilirsin.",
+        "Okul sırasında adını defterine yazan bir kızla evin koridorunda ayakkabılarını arayan bir çocuk iki ayrı sahne kurar. İlkinde sen durup izlesen de o kendi işini sürdürebilir. İkincisinde hangi ayakkabıyla dışarı çıkmak istediğini sana anlatması gerekebilir. Rüyada ona yardım etmenin nasıl bir karşılığı olduğunu, sen yanına gelince yaptığı işe devam edip edemediğinden anlayabilirsin.",
+        "Hayatında sık gördüğün bir çocuk varsa bir akşam önce söylediği söz beklenmedik biçimde rüyana girebilir. Çocuklarla pek vakit geçirmiyorsan da onun oturduğu sırayı, kullandığı kalemi veya saçına taktığı tokayı kendi okul yıllarından tanıyor olabilirsin. Bunların her biri kız çocuğuna yüklenen genel bir anlamdan daha kişisel bir başlangıç noktası verir.",
+        "Aynı küçük kız birkaç gece üst üste görünüyorsa yüzünü hatırlamak için kendini zorlaman gerekmez. Yanına her seferinde ne getirdiğine ve sana nasıl seslendiğine bak. İlkinde kırık bir oyuncak uzatıp sonrakinde tamir ettiği oyuncağı göstermesi, rüyadaki ilişkinizi baştan kurar. İlk karşılaşmada senden yardım isteyen kişi bu kez neler yapabildiğini seninle paylaşmak istiyor olabilir.",
+        "Uyanınca çocuğun ilk hangi sözü söylediğini ve senin cevabını bekleyip beklemediğini düşün. Sana bir şey sormuş gibi geldiği halde cümlesini hatırlamıyorsan sesinin hangi odadan geldiğini gözünün önüne getir. Bazen asıl hatırlanan, söylediklerinden çok herkes konuşurken o küçük sesi duymak için kalabalıktan bir adım uzaklaşman olur.",
+        "Çocukken sana ait olan bir köşeyi rüyandaki kıza verdiysen orada neler yaptığını izlemek özellikle dokunaklı gelebilir. Masanın altını bir dükkâna çevirmesi ya da senden izin istemeden minderleri taşıması, bir zamanlar senin de kurduğun oyunları hatırlatabilir. Onun oyuna getirdiği başka bir kural ise çocukluğundan tanıdığın bir yerde bile yeni bir şey görmene izin verir."
+      ],
+      "variants": [
+        [
+          "Rüyada küçük bir kız çocuğuyla konuşmak",
+          "Çocuk uzun bir cümle kurmaya çalışırken kelimeyi onun yerine tamamlamanla sabırla sonunu beklemen arasında bir fark vardır. Sen bekleyince bambaşka bir şey anlatması, birini tanımak için ona ne kadar süre bıraktığını düşündürebilir."
+        ],
+        [
+          "Rüyada gülen kız çocuğu görmek",
+          "İkinizin de güldüğü küçük bir sakarlık aranızda hemen yakınlık kurabilir. Çocuk odanın öbür ucunda kendi arkadaşlarıyla gülüyorsa o sevince uzaktan bakmak, bir zamanlar içinde olduğun bir oyun grubuna duyduğun özlemi hatırlatabilir."
+        ],
+        [
+          "Rüyada ağlayan kız çocuğu görmek",
+          "Dizinin mi acıdığını yoksa sıra beklerken mi üzüldüğünü anlamaya çalışman, gözyaşını dindirmekten önce sebebini öğrenmek istediğini düşündürebilir. Yanına oturduğunda konuşmadan sana yaslanması, bazen çocuğun yanında kalmanın ikinize de yettiği bir anı canlandırabilir."
+        ],
+        [
+          "Rüyada kız çocuğunun elini tutmak",
+          "Karşıdan karşıya geçerken elini sıkıca tutan çocuk kaldırıma varınca kendiliğinden bırakabilir. O kısacık ayrılık sende sevinç bıraktıysa, yanında bulunduğun birinin güvenli bir yere varınca yeniden kendi adımlarıyla yürüyebilmesinden hoşlanmış olabilirsin."
+        ],
+        [
+          "Rüyada kız çocuğuyla oyun oynamak",
+          "Kuralları sana çocuğun öğrettiği bir oyun, bilen kişi olma yükünü omzundan indirebilir. Nereye basacağını karıştırınca gülüp baştan anlatması, hata yapmanın sorun olmadığı bir ortamda öğrenmeyi ne kadar özlediğini hatırlatabilir."
+        ],
+        [
+          "Rüyada kaybolmuş kız çocuğu görmek",
+          "Kalabalıkta tek başına duran çocuğun tarif ettiği yeri bulmaya çalışırken yalnızca onun görebildiği bir ayrıntıya ihtiyaç duyabilirsin. Bir dükkânın adını bilmeyip vitrinindeki oyuncak gemiyi hatırlaması, yardım etmek için bakış açını değiştirmen gerektiğini düşündürebilir."
+        ],
+        [
+          "Rüyada kız çocuğunu sırtında taşımak",
+          "Başta manzarayı görmesi için kaldırdığın çocuk bir süre sonra omzunda uyuklayabilir. Senin için oyunun bir anda sorumluluğa dönüşmesi, başladığında ne kadar süreceğini bilmediğin bir desteği gönüllü olarak sürdürdüğün bir zamanı hatırlatabilir."
+        ],
+        [
+          "Rüyada tanımadığın kız çocuğunu evinde görmek",
+          "Sana yabancı bir çocuğun çekmecelerde boya kalemi araması şaşırtıcı bir yakınlık yaratabilir. Hangi dolabı açabileceğini gösterdiğinde hemen kendi resmine dönüyorsa evinde bir misafire alan açarken koyduğun sınırlar da rüyanın parçası olabilir."
+        ],
+        [
+          "Rüyada kız çocuğunu okulda görmek",
+          "Dersin bitmesini beklerken onun defterine eğildiğini izliyorsan dışarıdan önemli sandığın şeyle çocuğun üzerinde durduğu şey örtüşmeyebilir. Zil çaldığı halde resmindeki son çizgiyi tamamlaması, başlamış bir işe kendi istediği yerde nokta koyabilmenin keyfini hatırlatabilir."
+        ],
+        [
+          "Rüyada kız çocuğunun koştuğunu görmek",
+          "Sen daha nereye gideceğini soramadan önden koşması, yetişmekle ona güvenmek arasında kısa bir duraksama yaratabilir. Dönüp el salladığını görünce yavaşladıysan onun kendi hızını bulmasına tanıklık etmek sende rahatlık bırakmış olabilir."
+        ],
+        [
+          "Rüyada kız çocuğuna yemek vermek",
+          "Hazırladığın yiyeceğin içinden sevmediği bir şeyi tek tek ayırması sana çok tanıdık gelebilir. Kendi çocukluğunda aynı tadı sevmeyişini hatırlaman, birine özen göstermenin onun tercihine kulak vermekle nasıl birleştiğini düşündürebilir."
+        ],
+        [
+          "Rüyada kız çocuğunun sana resim vermesi",
+          "Kâğıda önce kendi gözünle bakıp ne çizdiğini anladığını sanabilirsin. Çocuk ters çevirip sana resimdeki kişileri tek tek tanıttığında, birinin anlattığını onun açısından görmek için bazen ne kadar küçük bir hareket gerektiğini fark edebilirsin."
+        ],
+        [
+          "Rüyada kız çocuğunu aynada görmek",
+          "Kendi yansımanı beklerken çocukluk fotoğrafından tanıdığın bir yüzle karşılaşmak zaman duygunu değiştirebilir. Camın ötesindeki kız senin hareketlerini tekrarlamıyorsa ona bakarken eski bir halinle aranda hissettiğin mesafe daha çok aklında kalabilir."
+        ],
+        [
+          "Rüyada kız çocuğunun adını söylemesi",
+          "Çocuk adının yanlış okunuşunu düzeltiyorsa kendisini nasıl tanıtmak istediğini dikkatle dinlediğin bir sahne olabilir. İkinci denemende adını doğru söyleyince yüzünde beliren sevinç, tanınmanın bazen bu kadar somut bir karşılığı olduğunu hatırlatabilir."
+        ],
+        [
+          "Rüyada kız çocuğunun bisiklete binmesi",
+          "Arka seleyi bıraktığın anı senden önce çocuğun fark etmesi, bir işi kendi başına yapabildiğini onun gözünden görmene izin verebilir. Sevinçle geriye bakarken senin de koşmayı bırakman, desteğinin artık nasıl değiştiğini düşündürebilir."
+        ],
+        [
+          "Rüyada kız çocuğunun yol göstermesi",
+          "Bilmediğin bir mahallede çocuğun tarif ettiği dar geçitten yürümek, yardım alan tarafı değiştirir. Yolun sonunda gerçekten tanıdığın meydana çıkarsan senden küçük birinin bilgisini ciddiye aldığında gelen rahatlama rüyanın hoş ayrıntısı olabilir."
+        ],
+        [
+          "Rüyada iki kız çocuğu görmek",
+          "Aynı oyuncağı iki ayrı oyunda kullanmak isteyen çocukların arasında kalmak, hemen birini seçmen gerekiyormuş gibi hissettirebilir. Sen konuşmaya fırsat bulmadan aralarında yeni bir oyun kurmaları, sana düşen sorumluluğun sandığından az olduğunu düşündürebilir."
+        ],
+        [
+          "Rüyada kız çocuğunun kitap okuması",
+          "Kelimeleri hecelerken duraksadığı yerde hemen yardım etmek isteyebilirsin. Parmağıyla satırı takip edip sözcüğü kendi başına tamamlaması, biraz beklediğinde onun sevincine daha yakından ortak olduğun bir anı hatırlatabilir."
+        ]
+      ],
+      "faq": [
+        [
+          "Rüyada kız çocuğu görmek ne anlama gelir?",
+          "Çocuğun kendi isteğini nasıl anlattığı ve senin buna nasıl karşılık verdiğin etrafında okunabilir. Yalnızca seni salıncağa çağırıyorsa kısa bir oyun anını paylaşmak istemiş olabilir. Gece kalabalığın içinden sana sesleniyorsa onu diğer seslerden ayırt etmeye çalışman daha belirgin bir duygu bırakabilir."
+        ],
+        [
+          "Rüyada kız çocuğu görmek iyi mi kötü mü?",
+          "Çocuğun varlığına tek başına böyle bir değer vermek gerekmez. Birlikte koştuğunuz için nefes nefese uyanmak neşeli bir oyunun sonu olabilir. Aynı yorgunluk onu kalabalıkta ararken ortaya çıktıysa uyandığında tedirginlik hissetmen anlaşılır. Duygunun nerede değiştiği daha açıklayıcı bir ayrıntıdır."
+        ],
+        [
+          "Rüyamda hiç tanımadığım bir kız çocuğu gördüm, kim olabilir?",
+          "Ona gerçek hayatta bir kimlik bulman gerekmiyor. Çocuğun kahkahası eski bir sınıf arkadaşını, oturduğu taş basamak ise yazları gittiğin bambaşka bir evi hatırlatabilir. Birkaç tanıdık ayrıntının aynı kişide toplanması, rüyadaki yüzü hem yakın hem yabancı hissettirebilir."
+        ],
+        [
+          "Kız çocuğu görmek çocuk sahibi olacağım anlamına gelir mi?",
+          "Rüya ileride çocuk sahibi olup olmayacağını göstermez. Bir çocukla vakit geçirmenin nasıl olacağını merak ediyorsan rüyanda onunla konuşmayı ya da aynı masada bir şeyler çizmeyi deneyimlemiş olabilirsin. Çocuk sahibi olmayı hiç düşünmüyorsan da çocukluğundan aklında kalan bir sahne aynı görüntüyü taşıyabilir."
+        ],
+        [
+          "Rüyada kız çocuğunun benim çocukluğuma benzemesi ne demek?",
+          "Kendi geçmişinden bir anı başka bir yere yerleştirmiş olabilirsin. Hatırladığın önlüğü giydiği halde bugünkü evinde oturuyorsa onu hangi odada rahat ettirmeye çalıştığını düşün. Çocukken sevdiğin bir oyuna şimdi ne kadar başka bir yerden bakabildiğin ilgini çekebilir."
+        ],
+        [
+          "Neden aynı kız çocuğunu rüyamda tekrar görüyorum?",
+          "Aynı yüz, dönüp durduğun bir anıyla bağlantılı olabilir. Her seferinde oyununu yarıda kesip yanına geliyor ama bir türlü ne istediğini söyleyemiyorsa karşılaşmanın eksik kalan kısmı bu olabilir. Bir gece oyunun başına seni de çağırması, aranızdaki alışılmış mesafeyi değiştirebilir."
+        ]
+      ]
+    },
+    "en": {
+      "name": "Girl child",
+      "title": "Dreaming of a little girl",
+      "match": [
+        "little girl",
+        "young girl",
+        "little girls",
+        "girl child"
+      ],
+      "short": "Dreaming of a little girl may bring back a particular childhood encounter or the pleasure of being invited into a child's way of seeing things.",
+      "meaning": [
+        "In a folk reading, a child coming into a house can be associated with the noise and company that fill an empty room. A dream about a little girl makes that image personal. She might bring an elaborate game with her, or sit quite happily on the stairs until somebody notices what she's drawing.",
+        "If you're dreaming of a little girl who wants to tell you something, think about where you were when she started. Listening on a quiet walk feels different from trying to hear a small voice across a crowded table. Remembering the moment you pulled up a chair may tell you how much the conversation mattered.",
+        "A little girl dream meaning can turn on a change of roles. In a school hallway you might kneel to tie her shoe. On the way out, she might take your hand to show you the door that sticks. Each of you knows something the other person needs for the next few steps.",
+        "If you spend much of your day with children, the line that made you laugh last Tuesday might turn up in your sleep. If you haven't set foot in a classroom for years, you may recognize the coat hooks before you recognize a face. Both kinds of familiarity give the scene a place in your own life.",
+        "When the same girl appears again, notice what she does while you're occupied. She might have a whole game going before you arrive. Being given a part in it one night and watching from the doorway another can bring up different memories of what it was like to be included.",
+        "Recall what she called you and what you called her. Notice whether you knew her name already or waited to hear how she introduced herself. Sometimes a child's firm correction of a nickname is the line you can still hear long after the room itself has faded."
+      ],
+      "variants": [
+        [
+          "A girl teaching you a game",
+          "Having to learn the rules from someone much younger gives you permission to be a beginner. Her delight when you finally get your turn right may be what made the scene stay with you."
+        ],
+        [
+          "Finding a girl on a station platform",
+          "A lost child might know her stop by the mural on the wall rather than its name. Listening for the detail she can actually provide may capture how cooperation felt in that encounter."
+        ],
+        [
+          "A girl laughing under the table",
+          "Her hiding place gives her a view the adults at dinner don't share. Catching your eye from below the tablecloth can turn a formal occasion into a small private joke."
+        ],
+        [
+          "Walking a little girl to school",
+          "The place where she wants you to say goodbye may surprise you. Stopping at the gate instead of the classroom door can bring up how a familiar kind of help changes over time."
+        ],
+        [
+          "Hearing a girl cry in the next room",
+          "Not being able to see her face leaves you listening closely for clues. Your relief when she finally explains what happened may matter more than the reason for the tears."
+        ],
+        [
+          "Two girls building a fort",
+          "Watching them disagree about where the roof should go can make you want to settle it. Seeing them solve it before you step in can be a satisfying surprise."
+        ],
+        [
+          "A little girl wearing your old coat",
+          "An unmistakable patch on the elbow can make the garment feel more familiar than the child. Consider who sewed it there and when you last saw their work up close."
+        ],
+        [
+          "Helping a girl onto a bicycle",
+          "Running alongside the rear wheel takes a different kind of attention from holding the seat. The moment she calls back to say you can stop might bring mixed feelings of pride and relief."
+        ],
+        [
+          "A girl bringing you a picture",
+          "Guessing what she drew can be half the fun until she tells you her own story. A house you took for a castle may turn out to be the place she wants you to visit."
+        ],
+        [
+          "A girl correcting her name",
+          "Being asked to pronounce a name again makes recognition a concrete act. Her willingness to repeat it slowly can give the encounter a warmth you didn't expect after making a mistake."
+        ],
+        [
+          "Sharing lunch with a little girl",
+          "Trading half a sandwich for two bright strawberries has its own sense of fairness. The exchange may call up a school lunch you remember for the company more than the food."
+        ],
+        [
+          "A girl who looks like you",
+          "Recognizing your childhood haircut in a room you've only lived in as an adult can bring two ages together. Notice which object in your current home you most wanted to show her."
+        ],
+        [
+          "A girl finding the way home",
+          "Following her down a familiar shortcut reverses the roles you might have expected. Thanking her when the street opens onto the square can reflect the pleasure of accepting her local knowledge."
+        ],
+        [
+          "Carrying a tired girl upstairs",
+          "A child talking on the first flight and asleep by the second changes the pace of the climb. Remembering the care you took at a noisy landing can explain the tenderness on waking."
+        ],
+        [
+          "A girl running just ahead",
+          "If she keeps turning around to check that you're there, the distance between you may be part of a game. Losing sight of her around a bend gives that same distance a different feel."
+        ]
+      ],
+      "faq": [
+        [
+          "What does it mean when you dream about a little girl?",
+          "It can bring up how you meet a child's curiosity or recognize something of your younger self. The interaction gives you a place to start. Being invited to watch a magic trick feels different from being asked to find a missing shoe."
+        ],
+        [
+          "Is dreaming about a little girl good or bad?",
+          "Either feeling can belong to the meeting. Painting a cardboard box together might leave you amused by the mess. Waking before you could get her attention on a busy street could leave you unsettled, even if the child herself seemed perfectly calm."
+        ],
+        [
+          "Why do I keep dreaming about the same little girl?",
+          "She may be connected to an ordinary memory you keep revisiting. Notice what changes in the background. The same child at different classroom doors might bring back several first days of school that felt alike to you at the time."
+        ],
+        [
+          "Does seeing a little girl mean I'll have a daughter?",
+          "A dream can't tell you whether you'll have a child. It can give you a detailed encounter with one even if parenthood hasn't been on your mind. The girl may remind you of a neighbor, a cousin or a person you once sat beside in class."
+        ],
+        [
+          "Why did a child I didn't recognize know me?",
+          "The setting may have supplied the familiarity. A child calling you by an old family nickname can feel close before you even see her face. Think about who used that name and where you last remember hearing it spoken aloud."
+        ],
+        [
+          "What if the girl wouldn't talk to me?",
+          "Her silence may have left you unsure how to join her activity. Remember whether she moved her crayons over to make room. Sharing a bit of table space can be a clear invitation even when neither person says a word."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "woman-in-wedding-dress",
+    "cat": "people",
+    "tier": "A",
+    "published": "2026-12-16",
+    "related": [
+      "wedding-dress",
+      "bride",
+      "friends-wedding",
+      "trying-on-wedding-dress"
+    ],
+    "tr": {
+      "name": "Gelinlik giyen kadın",
+      "title": "Rüyada gelinlik giyen kadın görmek",
+      "match": [
+        "gelinlik giyen kadın",
+        "gelinlikli kadın",
+        "gelinlik giymiş kadın",
+        "gelinlik giyen birini"
+      ],
+      "short": "Rüyada gelinlik giyen kadın görmek, birini alıştığından farklı bir ortamda görmenin sende uyandırdığı merakı veya onun önemli bir anına nasıl katıldığını düşündürebilir.",
+      "meaning": [
+        "Rüyada gelinlik giyen kadın görmek halk arasındaki yorumlarda birinin hayatındaki değişime tanıklık etmekle ilişkilendirilebilir. Yine de gördüğün sahnede bir düğün olup olmadığına bakmak gerekir. Kadının tek başına otobüs beklemesiyle salonun kapısında ailesine sarılması aynı hikâyeyi anlatmaz. İlkinde alışılmadık bir görüntü merakını çekerken ikincisinde kendine yakın birinin sevincine ne kadar yakından eşlik ettiğini hatırlayabilirsin.",
+        "Kadının yüzüne mi, elbisenin eteğine mi daha uzun süre baktığını düşün. Yüzünü gördüğünde onunla birlikte güldüysen güzel bir anı paylaşmanın sıcaklığı kalmış olabilir. Yalnızca kumaşa bakıp ne diyeceğini bilemediysen senin için önemli birini birden çok farklı bir rolde görmenin şaşkınlığı öne çıkabilir. Bazen kıyafeti hemen tanır ama onu giyen kişiyi tanımakta kısa bir süre zorlanırsın.",
+        "Gelinlik giyen kadın kapıdan geçerken yardım isterse aranızda doğrudan bir ilişki kurulur. Aynı kadını karşı kaldırımda görüp yoluna devam ettiğinde ise yalnızca birkaç saniyelik bir karşılaşmanın tanığısın. Birinci sahnede nasıl yardım edeceğine karar vermen gerekir. İkincisinde gördüğün kişinin nereye gittiği hakkında bilmediğin ne kadar çok şey olduğunu fark edebilirsin.",
+        "Yakın arkadaşın bir etkinlik hazırlıyorsa rüyanda onunla baş başa kalacak bir köşe aramanın gündelik bir karşılığı olabilir. Kalabalığın ortasında herkes fotoğraf isterken sen söylemek istediğin iki cümleyi bir türlü bitiremiyor olabilirsin. Gerçekte herhangi bir düğün gündemi yoksa tanıdığın bir kadını böyle belirgin bir kıyafetle görmek, onu hep alıştığın yerde görmeye ne kadar alışmış olduğunu düşündürebilir.",
+        "Aynı kadın rüyana birden fazla kez giriyorsa her seferinde üzerinde aynı elbisenin olup olmadığı kadar, sizin nerede durduğunuza da bak. İlkinde karşı balkondan izlediğin kişiyi sonraki gece mutfağında çay doldururken görebilirsin. Uzak ve gösterişli duran bir görüntünün sıradan bir sohbete dönüşmesi, onu seyirci olarak izlemekle yanında oturmak arasındaki farkı hissettirebilir.",
+        "Uyandığında kadının adını bilip bilmediğini ve sana ilk hangi hareketiyle kendini fark ettirdiğini hatırla. Göz göze geldiğinizde ona söylemek istediğin sözü düşün. Belki aklına gelen ilk şey kıyafeti hakkında bir yorum yapmak değil, uzun zamandır ertelediğiniz bir konuşmaya geri dönmektir. Elbisenin dikkat çekiciliği bazen o konuşmayı beklenmedik bir yerde hatırlamana yardım eder.",
+        "Bir aile albümündeki fotoğrafta herkes aynı yöne bakarken bir kadının gülerek kadrajın dışına döndüğünü görmüş olabilirsin. Rüyada aynı görüntünün devam etmesi, durmuş bir karede merak ettiğin bir ayrıntıya hareket kazandırır. Kime baktığını görmek için onun yanına geçtiğinde aklında kalan şey o gün giydiği gelinlikten çok yüzündeki tanıdık ifade olabilir."
+      ],
+      "variants": [
+        [
+          "Rüyada tanımadığın gelinlikli kadın görmek",
+          "Sokakta karşılaştığın kadının adını bilmeden ona yol vermen kısa bir yakınlık yaratabilir. Yüzüğü ya da yanında biri olup olmadığını aramadıysan ilgini çeken şey hayat hikâyesinden çok, ikinizin o kalabalıkta birbirinizi nasıl fark ettiğiniz olabilir."
+        ],
+        [
+          "Rüyada arkadaşını gelinlik giymiş görmek",
+          "Her gün gördüğün arkadaşının farklı bir kıyafet içinde bile sana aynı şakayı yapması, aranızdaki alışkanlığın sürmesine duyduğun sevinci hatırlatabilir. Ona ulaşmak için bir fotoğraf sırasını beklemen gerekiyorsa kalabalıkta baş başa kalmayı özlemiş olabilirsin."
+        ],
+        [
+          "Rüyada anneni gelinlik giymiş görmek",
+          "Anneni yalnızca eski fotoğraflardan tanıdığın bir yaşta karşında bulabilirsin. Senin hiç bulunmadığın bir güne konuk olmak, onun anlattığı aile hikâyesinde kendine yeni bir bakış yeri bulmana ve gençliğini merak etmene benzeyebilir."
+        ],
+        [
+          "Rüyada kız kardeşini gelinlik giymiş görmek",
+          "Kardeşin saç tokasını senden isterken üzerindeki elbise eski bir ortak hazırlık anını birden canlandırabilir. İkinizin kapıyı kapatıp birkaç dakika yalnız kalmanız sende en çok özlediğiniz şeyin o günkü gösterişten çok kendi aranızdaki rahatlık olduğunu düşündürebilir."
+        ],
+        [
+          "Rüyada gelinlikli bir kadının ağladığını görmek",
+          "Gözleri dolu birini görünce sebebini bildiğini sanabilirsin ama kadının gülerek peçete istemesi sahneyi değiştirebilir. Söze kendisinin başlamasını beklediysen senden beklenenin ona bir duygu yakıştırmak yerine onu dinlemek olduğunu hissetmiş olabilirsin."
+        ],
+        [
+          "Rüyada gelinlik giymiş kadının dans etmesi",
+          "Müziği kendisi açıp eteğini eliyle toplayarak dans etmeye başlaması, keyif aldığı hareketi koşullara uydurabilmesini somutlaştırabilir. Kalabalığın ona yer açarken senin de kenara çekilmen, başka birinin sevincini seyretmekten aldığın keyfi hatırlatabilir."
+        ],
+        [
+          "Rüyada gelinlikli kadını evde görmek",
+          "Gösterişli kıyafetiyle mutfak masasına oturup senden su isteyen bir kadınla karşılaşmak resmiyeti bir anda azaltabilir. Onun yanında terliklerinle rahatça dolaşabilmen, önem verdiğin bir günde de gündelik yakınlığınızı sürdürebilmene benzeyebilir."
+        ],
+        [
+          "Rüyada kırmızı gelinlik giyen kadın görmek",
+          "Uzaktan tanıdığın kişiyi önce elbisesinin renginden seçmen, alıştığın bir görüntü içinde farklı olanı ne kadar çabuk fark ettiğini anlatabilir. Kadın rengin kendisi için özel bir hatırası olduğunu söylediyse yorumun çıkış noktası onun anlattığı o anıdır."
+        ],
+        [
+          "Rüyada eski bir gelinlik giyen kadın görmek",
+          "Dantelin desenini aile albümünden tanıman, kadını görmeden önce elbiseye bir geçmiş yakıştırmana yol açabilir. Elbiseyi ona kimin verdiğini kendi ağzından duyman ise hatırladığın aile hikâyesinde bilmediğin bir bağ keşfetmenin keyfini taşıyabilir."
+        ],
+        [
+          "Rüyada yağmur altında gelinlikli kadın görmek",
+          "Kadın eteğini kaldırıp su birikintisine gülerek basıyorsa yağmur onun için senin düşündüğünden daha az sorun olabilir. Sen şemsiye ararken onun rahatça yürüyüp gitmesi, yardım gerekip gerekmediğini önce karşıdakinden öğrenmenin önemini aklına getirebilir."
+        ],
+        [
+          "Rüyada gelinlikli kadının otobüse binmesi",
+          "Geniş etekle dar kapıdan geçmek için çantasını sana uzatması, iki yabancı arasında kısa bir işbirliği kurabilir. Yan yana oturduktan sonra havadan sudan konuşmanız, dikkat çekici bir karşılaşmanın ne kadar çabuk tanıdık bir sohbet biçimi alabildiğini düşündürebilir."
+        ],
+        [
+          "Rüyada gelinlik giyen kadını yalnız görmek",
+          "Kalabalık bir salon yerine sessiz bir avluda tek başına oturan kadın, hazırlıklar arasında kendine vakit ayırmış gibi görünebilir. Sana yanındaki yeri göstermesiyle uzaktan el sallaması, onun alanına ne kadar yaklaştığını farklı biçimlerde anlatır."
+        ],
+        [
+          "Rüyada gelinlikli kadının yüzünü seçememek",
+          "Camın yansıması ya da mesafe yüzünden yüzünü göremediysen onu yürüyüşünden tanımaya çalışmış olabilirsin. Yanına geldiğinde başka biri olduğunu fark etmen, güçlü bir beklentinin tanıdık bir hareketi nasıl çabucak bir kişiye bağladığını düşündürebilir."
+        ],
+        [
+          "Rüyada birden fazla gelinlikli kadın görmek",
+          "Aynı renkte elbiseler giymiş kalabalığın içinde arkadaşını bulmanın en kolay yolu gülüşünü dinlemek olabilir. Başta birbirine benzeyen görüntülerin arasından tek bir sesi seçebilmen, yakınlığı hangi küçük ayrıntılardan tanıdığını sana hatırlatabilir."
+        ],
+        [
+          "Rüyada gelinlik giyen kadının fotoğrafını çekmek",
+          "Kadın poz vermek yerine yanında sevdiği biriyle konuşmaya devam ediyorsa senin de o doğal anı saklamak istediğini fark edebilirsin. Çektiğin kareyi önce ona göstermen, hatıranın hangi halini paylaşacağınıza birlikte karar vermenin yakınlığını taşıyabilir."
+        ],
+        [
+          "Rüyada gelinlikli kadının koştuğunu görmek",
+          "Elinde ayakkabılarıyla koşan kadının bir şeye yetiştiğini sanırken onun uzakta gördüğü arkadaşına sarılması sahnenin duygusunu değiştirebilir. Hareketin sebebini ancak durduğunda anlaman, aceleyle kurduğun bir hikâyeyi yeniden düşünmene yol açabilir."
+        ],
+        [
+          "Rüyada gelinlik giyen kadınla konuşmak",
+          "Kadın sana kıyafetinden hiç söz etmeden yıllar önceki bir oyunu anlatmaya başlayabilir. Başta hazırladığın tebrik cümlesini unutup o sohbete dalman, onu özel bir günün kişisi olarak görmenin ötesinde aranızdaki eski bağı yeniden hissetmene benzeyebilir."
+        ],
+        [
+          "Rüyada gelinlikli kadına ayna tutmak",
+          "Aynanın açısını kadın kendi eliyle düzelttiğinde nasıl görünmek istediğini sana doğrudan gösterebilir. Yüzü yerine elbisesinin arkasındaki düğmeleri kontrol etmesi, senin önemli sandığın ayrıntıyla onun görmek istediği şey arasındaki farkı belirginleştirebilir."
+        ]
+      ],
+      "faq": [
+        [
+          "Rüyada gelinlik giyen kadın görmek ne anlama gelir?",
+          "Başkasının hayatındaki bir ana nasıl tanıklık ettiğini düşündürebilir. Kadın sana bakıp içeri çağırdıysa sahnede senin de yerin vardır. Uzaktan görüp onu bir daha bulamadıysan aklında kalan şey, birinin hikâyesinden yalnızca bir görüntü yakalamış olmanın uyandırdığı merak olabilir."
+        ],
+        [
+          "Rüyada gelinlik giyen kadın görmek iyi mi kötü mü?",
+          "Elbisenin biçiminden böyle bir sonuç çıkarmak güçtür. Kadınla birlikte güldüğün bir fotoğraf çekimi sende hafiflik bırakabilir. Herkes seni iterek ona ulaşmaya çalışırken kalabalıkta sıkıştıysan rahatsızlık duyabilirsin. Bu iki duygunun kaynağı gelinliğin kendisinden çok karşılaşmanın koşullarıdır."
+        ],
+        [
+          "Rüyamda gelinlikli bir kadın gördüm ama düğün yoktu, bu ne demek?",
+          "Alışıldık kıyafeti beklenmedik yerde görmek dikkatini gündelik bir ortama yeniden çekmiş olabilir. Markette sırada beklerken önündeki kadının eteğini sepete takılmasın diye toplaması gibi bir ayrıntı hayal et. Bazen rüyada hatırlanmaya değer olan şey, yabancı iki kişinin aynı küçük durumu paylaşmasıdır."
+        ],
+        [
+          "Evli bir arkadaşımı tekrar gelinlik giymiş görmek ne anlama gelir?",
+          "Arkadaşının geçmişteki bir gününü bugünkü ilişkinize taşıyor olabilirsin. İlk düğününde söylemeye vakit bulamadığın bir sözü bu kez rahatça söylemen mümkün. Rüyada senden bugünkü hayatına ait bir şeyi ödünç istemesi de geçmiş görüntüyle şimdiki yakınlığının nasıl iç içe geçtiğini gösterebilir."
+        ],
+        [
+          "Gelinlik giyen kadını görmek yakında evlilik olacağını gösterir mi?",
+          "Bu görüntü kimin evlenip evlenmeyeceğini göstermez. Bir davet, eski bir fotoğraf ya da sevdiğin biriyle o gün yaptığın kısa bir konuşma rüyanın malzemesi olabilir. Aklında kadının söylediği belli bir söz kaldıysa o cümleyi aranızdaki tanışıklık içinde düşünmek daha kişisel bir karşılık verir."
+        ],
+        [
+          "Aynı gelinlikli kadını neden farklı yerlerde görüyorum?",
+          "Gözünün hemen tanıdığı bir kıyafet, birbirinden ayrı anıları aynı kişide bir araya getirebilir. Kadını bir gece eski okulunun önünde, başka bir gece şimdiki evinde gördüysen hangi yerde onunla konuşabildiğini hatırla. Tekrarlanan görüntünün sana ne kadar yakın geldiği ortama göre değişebilir."
+        ]
+      ]
+    },
+    "en": {
+      "name": "Woman in wedding dress",
+      "title": "Dreaming of a woman in a wedding dress",
+      "match": [
+        "woman in a wedding dress",
+        "woman wearing a wedding dress",
+        "woman in a bridal gown",
+        "woman wearing a bridal gown"
+      ],
+      "short": "Dreaming of a woman in a wedding dress may reflect what it feels like to recognize someone familiar in an unfamiliar role or setting.",
+      "meaning": [
+        "In a folk reading, a wedding party can represent a change witnessed by people who know one another. A dream about a woman in a wedding dress can strip that gathering down to one encounter. You might meet her on the stairs with no ceremony in sight and find yourselves talking about where to get a cup of coffee.",
+        "If you're dreaming of a woman in a wedding dress, recall when you first recognized her. Seeing your friend's face across a room can bring a rush of affection. Noticing the dress long before you see who's wearing it gives you time to make assumptions she might overturn with her first remark.",
+        "A wedding dress dream meaning often depends on who's looking. Holding a train so the wearer can climb some steps gives you a job in the scene. Watching from a bus window leaves you outside it. Both encounters may be brief, but only one gives the woman time to tell you what she needs.",
+        "If you've helped somebody get ready for a big occasion, you might recognize the unglamorous details first. There are safety pins in your pocket and a glass she never got to drink from. Knowing her mostly through photographs gives you a different relation to that dress. The first unexpected thing might be hearing her actual voice.",
+        "When the woman returns on different nights, note whether a crowd comes with her. The conversation you can't finish in a reception line might continue in an empty kitchen. It can be a pleasure to meet the same person twice and have a chance to ask about something other than the event.",
+        "Think about the place where your paths separated. Perhaps you stayed on the landing while she went to look for someone. Notice whether you wanted to follow or were content to hear her greeting from upstairs. Being close to a person can include knowing which parts of an occasion she wants to herself."
+      ],
+      "variants": [
+        [
+          "An unfamiliar woman in a bridal gown",
+          "You may see the dress clearly enough to describe the sleeves and still know nothing about its wearer. A short exchange over a stuck door can give the encounter its own story."
+        ],
+        [
+          "A friend in a wedding dress",
+          "Your friend's familiar laugh might carry across the room before you recognize her clothes. Finding five minutes together away from the cameras can bring up what you value about ordinary time with her."
+        ],
+        [
+          "Your mother in her old dress",
+          "Meeting someone at an age you know only from photographs can make time feel oddly flexible. Notice what you wanted to tell her before anyone asked you both to face the camera."
+        ],
+        [
+          "A sister trying to sit down",
+          "Moving a chair so a full skirt will fit is the sort of practical favor that rarely makes the album. Being the person she calls over may bring back a very particular sibling closeness."
+        ],
+        [
+          "A woman in a red wedding gown",
+          "The wearer may have chosen the color for a reason you couldn't guess by looking. Hearing her mention a family photograph can give a striking visual detail a much more personal history."
+        ],
+        [
+          "A bride on public transportation",
+          "Holding her bouquet while she looks for a transit card makes the encounter unexpectedly ordinary. That moment of cooperation may be easier to recall than anything about her destination."
+        ],
+        [
+          "A woman dancing in her dress",
+          "Watching her pick up the skirt and change the music lets you see what she enjoys beyond posing for pictures. Your favorite moment might come after the rest of the room stops watching."
+        ],
+        [
+          "A woman waiting alone",
+          "An empty chair beside her doesn't tell you whether she wants company. The gesture she makes when she sees you can help distinguish a welcome pause from a conversation she hoped to have."
+        ],
+        [
+          "A wedding dress in the rain",
+          "If she laughed and stepped into a puddle, she may have been less worried about the fabric than you were. Offering an umbrella can bring that difference in perspective gently into view."
+        ],
+        [
+          "Seeing the dress through a window",
+          "Reflections can place your face over the woman's for a moment without either of you moving. Waiting for the light to change might capture your wish to see who was really inside."
+        ],
+        [
+          "Helping with a long row of buttons",
+          "Standing close enough to hear the woman breathe gives you a quiet part in a public occasion. The topic she chose while you fastened the dress could be what you missed most on waking."
+        ],
+        [
+          "Photographing a woman in bridal clothes",
+          "You may have put the camera down when she began to speak. Choosing to listen can feel especially satisfying if other people kept asking her to turn toward a different lens."
+        ],
+        [
+          "Several women dressed for weddings",
+          "Trying to pick out a friend among similar veils makes you look for something individual. You might recognize her instantly from the way she leans across to hear somebody better."
+        ],
+        [
+          "A woman in a gown at your kitchen table",
+          "Passing her the jam can restore the familiar rhythm of breakfast in seconds. The odd combination might bring up how little effort it takes to feel at home with a particular guest."
+        ],
+        [
+          "A woman carrying her wedding shoes",
+          "You might think she was hurrying away until you see her run toward somebody she knows. The moment your guess changes can be more memorable than the shoes or the gown."
+        ]
+      ],
+      "faq": [
+        [
+          "What does it mean when you dream about a woman in a wedding dress?",
+          "It may reflect your place in somebody else's experience. Look at whether you were invited to join her, happened to cross her path or watched from a distance. Each position gives you a different opportunity to know the woman wearing the dress."
+        ],
+        [
+          "Is seeing a woman in a wedding dress good or bad?",
+          "It can leave quite different feelings. An old friend stopping the photographer to give you a hug might feel wonderful. A crowd blocking your view before you could say hello could leave you disappointed by exactly the same occasion."
+        ],
+        [
+          "Why was nobody else dressed for a wedding?",
+          "The mismatch may have made you look more closely at an ordinary place. Someone balancing a formal skirt on a laundromat chair is memorable without a ceremony. Recall how the two of you handled the everyday task that brought you there."
+        ],
+        [
+          "Does seeing my friend in a wedding dress mean she'll marry soon?",
+          "It doesn't establish anything about her plans. You may have pictured her in an outfit you once discussed or seen an old picture shortly before bed. Her expression when she saw you can offer a more personal starting point than her relationship status."
+        ],
+        [
+          "Why do I keep dreaming about the same woman in bridal clothes?",
+          "The dress may make one person easy to recognize across several settings. Compare how you approached her each time. Being able to talk to her in the latest scene can feel different from repeatedly catching a glimpse as a door closes."
+        ],
+        [
+          "What if the woman looked happier after taking the dress off?",
+          "She may have seemed relieved to move freely or get out of the spotlight. Think about what you did together afterward. Sharing leftovers in comfortable clothes can be the part of a big occasion that two friends remember best."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "boy-child",
+    "cat": "people",
+    "tier": "A",
+    "published": "2026-12-16",
+    "related": [
+      "baby-boy",
+      "child",
+      "son",
+      "toys",
+      "childhood-friend"
+    ],
+    "tr": {
+      "name": "Erkek çocuk",
+      "title": "Rüyada erkek çocuk görmek",
+      "match": [
+        "erkek çocuk",
+        "rüyada küçük erkek çocuğu görmek",
+        "rüyada küçük erkek çocuk görmek",
+        "erkek çocuğu",
+        "küçük oğlan",
+        "oğlan çocuğu"
+      ],
+      "short": "Rüyada erkek çocuk görmek, çocukken başladığın bir oyunu, küçük birinin sana duyduğu güveni ya da onun anlattığı bir şeyi ciddiyetle dinlemenin sende bıraktığı hissi canlandırabilir.",
+      "meaning": [
+        "Rüyada erkek çocuk görmek halk arasındaki yorumlarda haneye katılan neşe ve hareketle ilişkilendirilebilir. Bunu kendi rüyana uyarlarken çocuğun gerçekte ne yaptığına bak. Bütün öğleden sonrayı bir uçurtmanın kuyruğunu çözmeye ayırmışsa görüntüdeki asıl özellik onun sessiz dikkati olabilir. Kapıya koşup herkesi dışarı çağırıyorsa aklında kalan, başladığı bir işe başkalarını da katma hevesi olabilir.",
+        "Küçük oğlan sana kırılmış bir oyuncağını getirdiğinde bir an önce onarman gerektiğini düşünebilirsin. Oysa belki senden yalnızca kopan parçayı tutmanı istiyordur. Rüyada bunu öğrendiğin anda duyduğun rahatlama iki taraf için de anlamlıdır. Bütün işi üzerine almadan ona yardımcı olabilirsin, o da kendi başına yapmaya çalıştığı şeyi yarıda bırakmak zorunda kalmaz.",
+        "Bir erkek çocuk okul kapısında durup içeriyi gösteriyorsa henüz adım atmak istemediği bir eşikte yanında bekliyor olabilirsin. Aynı çocuğu sokağın sonunda sana yol tarif ederken görmekse onu bulunduğu yeri senden iyi bilen biri yapar. Nerede durduğunuzu hatırlamak, hanginizin güvence aradığını ve hanginizin diğerine rahatça eşlik edebildiğini ayırt etmene yardımcı olur.",
+        "Kendi çocuğun varsa yaşından değil söylediği sözden, hatta sana kızarken kullandığı küçük bir yüz ifadesinden onu tanıyabilirsin. Çocuk sahibi değilsen bakkalın önünde oynayan eski bir mahalle arkadaşını veya okula giderken hep aynı durakta karşılaştığın birini hatırlaman da mümkündür. Çocuğu rüyanda oğlun olarak bilmenle gerçek hayatta bir aile kurmak isteyip istememen birbirinden ayrı konulardır.",
+        "Aynı oğlan birkaç kez karşına çıkıyorsa her gece sana bıraktığı nesneyi düşün. İlkinde bir taş getirip sonraki sefer onu senden geri istiyorsa aranızda iki karşılaşmaya yayılan küçük bir anlaşma kurulmuştur. Taşı sakladığını görmek sende memnuniyet yaratabilir. Nereye koyduğunu bulamamaksa bir başkası için önemli olan küçücük bir eşyaya zamanında yeterince dikkat vermediğin duygusunu taşıyabilir.",
+        "Uyandığında çocuğun yaşını tahmin etmekten önce kullanabildiği kelimeleri ve tek başına neleri yaptığını hatırla. Sonra senin yanında nasıl hareket ettiğini düşün. Belki de rüyada sana koşmasının nedeni korkmuş olması değil, yalnızca ilk defa kendi kendine başardığı bir şeyi sana göstermek istemesidir. Onu yanına getiren son birkaç saniyeyi hatırlamak bu ayrımı daha görünür kılabilir.",
+        "Çocukken bir arkadaşından ödünç aldığın misketi yıllar sonra bile rengiyle hatırlayabilirsin. Rüyanda bir oğlanın cebinden çıkardığı eşya da böyle bir anının kapısını aralayabilir. Ona uzandığında oyuna katılma isteğin canlanıyorsa bu karşılaşmayı yetişkin olarak yardım ettiğin bir çocuktan çok, aynı kaldırımda yan yana oturabildiğin eski bir arkadaşlık üzerinden okumak sana daha yakın gelebilir."
+      ],
+      "variants": [
+        [
+          "Rüyada küçük erkek çocukla konuşmak",
+          "Çocuk söze ortasından başlayınca ne anlattığını hemen anlamaman mümkün. Onu susturmadan başa dönmesini istemen ve sonunda ikinizin de aynı kayıp topu tarif ettiğinizi fark etmen, dikkatle dinleyince aranızda kurulan bağı düşündürebilir."
+        ],
+        [
+          "Rüyada erkek çocuğun güldüğünü görmek",
+          "Sana neden güldüğünü anlatırken kendi sözünü bitiremeyecek kadar neşelenmesi, şakadan çok o kahkahanın sana da bulaşmasını hatırlatabilir. Ne olduğunu anlamadan gülmeye başlaman, bir çocuğun sevincine katılmak için bazen ne kadar az açıklama gerektiğini gösterebilir."
+        ],
+        [
+          "Rüyada ağlayan erkek çocuk görmek",
+          "Gözleri dolu çocuğa herkes başka bir neden yakıştırırken onun elinde kopmuş bir düğme tuttuğunu fark edebilirsin. Kendi derdini anlatmasını beklediğinde seni oyun kıyafetine götürmesi, küçük görünen bir kaybın onun günü içindeki yerini anlamana yardımcı olabilir."
+        ],
+        [
+          "Rüyada erkek çocuğunu kucağına almak",
+          "Sana kollarını uzatan çocuğu kaldırınca işaret ettiği şeyin yüksek bir raf olduğunu görebilirsin. Orayı gördükten sonra hemen inmek istemesi, istediği yardımın sınırını kendisinin çizebildiği kısa ve açık bir karşılaşmaya benzeyebilir."
+        ],
+        [
+          "Rüyada erkek çocukla top oynamak",
+          "Topu karşılıklı atarken sayı tutmayı unutmanız, kimin kazandığından çok oyunda kalmaktan hoşlandığını düşündürebilir. Top bir bahçeye kaçınca birlikte kapıyı çalmanız, eğlencenin ortasında çıkan küçük aksiliği de paylaşmanın hoşluğunu taşıyabilir."
+        ],
+        [
+          "Rüyada erkek çocuğunun elinden tutmak",
+          "Kalabalık bir peronda elini tutarken onun treni senden önce tanıması aranızdaki yardımı karşılıklı hale getirir. Güvenli bir yere varınca hâlâ elini bırakmaması, yanında yürümende yolunu bulmaktan başka bir sıcaklık da bulmuş olabileceğini düşündürebilir."
+        ],
+        [
+          "Rüyada erkek çocuğunun kaybolduğunu görmek",
+          "Son gördüğün yerde çocuğun çantasını bulup kendisini görememek dikkatin bir anda tek noktaya toplanmasına yol açabilir. Biraz sonra kitapların arkasından sesini duyman, rüyanın gerilimini ağır bir açıklama olmadan basit bir karşılaşmayla çözebilir."
+        ],
+        [
+          "Rüyada tanımadığın erkek çocuğunu görmek",
+          "Kaldırımda ayakkabı bağını bağlamaya çalışan çocuğun senden saat sorması, onun senden beklediği şeyin sandığından farklı olduğunu gösterebilir. Kendi işini bitirip teşekkür ederek uzaklaşması, kısa bir konuşmanın tanışmadan da samimi olabilmesini hatırlatabilir."
+        ],
+        [
+          "Rüyada erkek çocuğunun uyuması",
+          "Az önce oyun anlatırken koltuğun bir köşesinde uyuyakalması odadaki bütün seslerin sana daha yüksek gelmesine neden olabilir. Kapıyı yavaşça çekip yaptığın işe dönmen, birinin dinlenmesine sessizce yer açmanın sende bıraktığı huzuru taşıyabilir."
+        ],
+        [
+          "Rüyada erkek çocuğuna oyuncak vermek",
+          "Yeni oyuncağı bir kenara koyup kutusundan kendine bir ev yapması seni şaşırtabilir. Hediyeni beğenip beğenmediğini düşünürken seni de eve çağırması, armağanının senin planladığından başka bir biçimde amacına ulaştığını hissettirebilir."
+        ],
+        [
+          "Rüyada erkek çocuğunu okuldan almak",
+          "Çıkış kapısında beklerken çocuğu çantasından tanıyıp kalabalıkta el sallayabilirsin. Gününü sorar sormaz bütün bir dersi atlayıp teneffüste bulduğu taşı anlatması, senin için sıradan görünen bir dakikanın onun için ne kadar önemli olduğunu düşündürebilir."
+        ],
+        [
+          "Rüyada erkek çocuğunun şarkı söylemesi",
+          "Şarkının bilmediği yerlerinde kendi sözlerini uyduran bir çocuğu dinlemek, ezberi doğru yapma telaşı olmadan bir şeyi denemenin keyfini hatırlatabilir. Ona eşlik ettiğinde aynı yerde ikinizin de başka söz söylemesi sahnenin en eğlenceli kısmı olabilir."
+        ],
+        [
+          "Rüyada erkek çocuğunun seni oyuna çağırması",
+          "Karton bilet uzatıp seni hayalî bir otobüse bindiren çocuk bir anda ortamın kurallarını belirler. Nereye gittiğinizi bilmeden sıradaki sandalyeye oturmak, her ayrıntıyı yönetmek zorunda kalmadığın bir beraberliği özlediğini düşündürebilir."
+        ],
+        [
+          "Rüyada erkek çocuğunun bir sırrını anlatması",
+          "Kulağına eğilerek herkesin çoktan bildiği küçük bir bilgiyi fısıldaması bile sana özel bir yakınlık hissettirebilir. Burada sende iz bırakan şey söylediği haberden çok, onu anlatacağı kişi olarak özellikle seni seçmiş olması olabilir."
+        ],
+        [
+          "Rüyada iki erkek çocuğunun tartışması",
+          "Aynı misketin kime ait olduğunu söylemeni isteyen çocuklar seni istemeden hakem yapabilir. Ceplerini boşaltıp renkleri birlikte saydıklarında buldukları çözüm, her anlaşmazlığı onların yerine senin bitirmen gerekmediği halde yanında kalabilmenin rahatlığını hatırlatabilir."
+        ],
+        [
+          "Rüyada erkek çocuğuyla eski evine gitmek",
+          "Kapının önünde çocukken boyunu ölçtüğün çizgileri ona göstermek kendi geçmişini bir başkasının gözünden görmene izin verebilir. Çocuğun senin anlattığın izden çok duvardaki kediyi merak etmesi, aynı yerde iki farklı anının birden başlayabildiğini düşündürebilir."
+        ],
+        [
+          "Rüyada erkek çocuğunun resim yapması",
+          "Çizdiği haritanın evin içini gösterdiğini sonradan anlaman, mekânı onun boyundan görmeye çalışmanla ilgili olabilir. Masanın altını kocaman bir oda gibi çizmesi, zamanında senin de saklanacak yerler bulduğun bir evin hatırasını canlandırabilir."
+        ],
+        [
+          "Rüyada erkek çocuğunun senin oğlun olduğunu görmek",
+          "Gerçekte tanımadığın bir çocuğu rüyanda evin hangi çekmecesinde kaşık olduğunu bilecek kadar yakın hissedebilirsin. Bu tanışıklığın sana nasıl geldiğini düşünmek, geleceğe dair bir çıkarım yapmadan sahnedeki aile duygusunu anlamana yardımcı olabilir."
+        ],
+        [
+          "Rüyada küçük erkek çocuğu görmek",
+          "Küçük bir erkek çocuğunu yalnızca görmek, onunla konuştuğun veya oyun oynadığın bir sahneden farklı olabilir. Çocuğun tanıdık olup olmadığını, nerede bulunduğunu ve yanında başka kimlerin olduğunu hatırla. Bu ayrıntılar çocukluk anılarıyla ya da bakım sorumluluklarıyla ilgili kişisel çağrışımlar bırakabilir."
+        ]
+      ],
+      "faq": [
+        [
+          "Rüyada erkek çocuk görmek ne anlama gelir?",
+          "Çocuğun ne yaptığına göre bir oyuna katılma isteğini, birine destek olmanın gündelik halini veya yıllar öncesinden tanıdığın bir arkadaşlığı hatırlatabilir. Sana dönüp yardım istemesiyle yaptığı işi yalnızca seyretmeni istemesi aynı değildir. O anda sana verdiği role bakabilirsin."
+        ],
+        [
+          "Rüyada erkek çocuk görmek iyi mi kötü mü?",
+          "Rüyanın sende bıraktığı duygu, çocuğun yaşından ya da cinsiyetinden daha açıklayıcıdır. Sokakta şarkı söyleyerek yürüdüğünü görmek seni neşelendirebilir. Arkasından seslendiğinde seni duymadan köşeyi dönmesi ise sende yarım kalmış bir karşılaşma hissi bırakabilir. İki durumda da çocuğunla ilgili bir gelecek hesabı çıkarmak gerekmez."
+        ],
+        [
+          "Rüyamda erkek çocuğum olduğunu gördüm, bu ne demek?",
+          "Rüya seni o anda bir çocuğun hayatından sorumlu kişi konumuna yerleştirmiş olabilir. Beraber kahvaltı hazırlayıp ona fincanların yerini göstermen, aile içindeki yakınlığı çok sıradan bir hareketle görünür kılar. Bu sahne çocuk sahibi olacağın ya da olman gerektiği yönünde bir bilgi vermez."
+        ],
+        [
+          "Neden aynı erkek çocuğunu tekrar tekrar görüyorum?",
+          "Aynı oyuncak veya aynı hitap biçimi, birkaç gece görünen çocuğu sana hep aynı kişi gibi hissettirebilir. Her seferinde yapmaya çalıştığı işe bak. Her gece biraz daha uzayan bir kâğıt zincir yapıyorsa karşılaşmalar arasında sürmesini sevdiğin şey beraber başlattığınız o küçük uğraş olabilir."
+        ],
+        [
+          "Rüyada erkek çocuğunun bana seslenmesi ne anlama gelir?",
+          "Sana nasıl seslendiğine bağlı olarak tanınmanın sıcaklığını ya da beklenmedik bir sorumluluğu düşündürebilir. Çocuk seni gerçek adınla çağırmışsa onu nereden tanıdığını merak edebilirsin. Yalnızca düşürdüğün atkıyı vermek için seslendiyse, tanımadığın birinden gelen küçük bir dikkati fark etmiş olabilirsin."
+        ],
+        [
+          "Rüyadaki erkek çocuğu kendi çocukluğumu mu anlatıyor?",
+          "Sana ait bir ayrıntı taşıyorsa bu yorum yakın gelebilir. Çocuk eski bir beslenme çantasını senin yaptığın gibi koluna dolayarak tutuyorsa belirli bir gününü hatırlamış olabilirsin. Hareketlerinin hepsi sana yabancıysa onu kendi geçmişine benzetmeye çalışmadan rüyada karşılaştığın bir kişi olarak da düşünebilirsin."
+        ]
+      ]
+    },
+    "en": {
+      "name": "Boy child",
+      "title": "Dreaming of a little boy",
+      "match": [
+        "little boy",
+        "young boy",
+        "little boys",
+        "boy child"
+      ],
+      "short": "Dreaming of a little boy can bring up a childhood friendship, the trust involved in a small request or the surprise of being taught something by a child.",
+      "meaning": [
+        "In a folk reading, a child arriving at a house can suggest fresh activity around the table. A dream about a little boy gives that activity a particular shape. He might empty a pocketful of marbles on the floor and ask you to find the chipped one. The memory can belong to that invitation more than to the noise.",
+        "If you're dreaming of a little boy, think about whether you knew what he wanted. A child holding up a broken toy might be asking you to fix it, or asking you to watch while he works out how. The change in his expression when you finally understand can explain why the scene stayed with you.",
+        "A little boy dream meaning may depend on which person knows the way. Waiting with him outside a new classroom puts you in a position to offer reassurance. Following him through a neighborhood you last visited years ago lets him show you something. The partnership can change at the very next corner.",
+        "If you're a parent, an unfamiliar child might still use a phrase unmistakably borrowed from your son. Without that daily experience, you might recognize a neighborhood playmate's careful way of arranging things on the curb. An ordinary movement sometimes has a longer life in memory than a face.",
+        "When the boy shows up more than once, notice whether he behaves as if your last meeting actually happened. He might want to see the marble he left with you. Being able to find it in your pocket can feel like keeping a little promise that didn't seem especially important when you made it.",
+        "Picture where you each sat when he began telling his story. Perhaps you had to step off the swing or shift your groceries before you could listen properly. Remember the detail that made it worth taking the time. A child can deliver a very modest piece of news with the intensity of an eyewitness report."
+      ],
+      "variants": [
+        [
+          "A boy asking for help with a toy",
+          "You might reach for the pieces before he finishes explaining what broke. Discovering that he only needs you to hold one end can bring back the pleasure of helping without taking over."
+        ],
+        [
+          "Playing marbles with a boy",
+          "The rules may be unfamiliar even if you recognize every color of glass. Waiting for the child to explain whose turn comes next gives you a different role from settling a children's dispute."
+        ],
+        [
+          "A boy laughing on the doorstep",
+          "He may be laughing too hard to tell you what happened. Finding yourself laughing before hearing the punch line can capture the ease you once had with a particular childhood friend."
+        ],
+        [
+          "A boy crying over a small loss",
+          "A button in his palm might seem unimportant until he shows you the costume it belonged to. The moment you understand the connection can explain why his expression mattered so much."
+        ],
+        [
+          "A boy waiting after school",
+          "Children stream past while you watch for the bright patch on one backpack. Recognizing him by his walk before the patch comes into view may bring up the depth of ordinary familiarity."
+        ],
+        [
+          "A child showing you a shortcut",
+          "A gap in a fence can open onto a street you never knew was there. His pride in showing an adult the route may be the part that makes the encounter feel warm."
+        ],
+        [
+          "Losing sight of a little boy",
+          "A busy shelf of books can hide a small person very well. Hearing him whisper that he found the book he wanted gives the scene an entirely different ending from the one you had imagined."
+        ],
+        [
+          "A boy inventing a song",
+          "A forgotten lyric may become a new line on the spot. Joining in without knowing the words can recall the particular freedom of making something up with a willing partner."
+        ],
+        [
+          "A boy falling asleep mid-story",
+          "The sentence trailing away can be more vivid than any view of his face. Putting aside the game so he can finish it tomorrow may feel like giving tomorrow a pleasant appointment."
+        ],
+        [
+          "A boy giving you a stone",
+          "He may remember exactly where he found it and expect you to treat it accordingly. Choosing a pocket for his gift can stand for taking another person's small discovery seriously."
+        ],
+        [
+          "A boy on the other side of a gate",
+          "The latch may be within your reach but beyond his. Waiting for him to ask before opening it can make the space between you feel respectful as well as physically real."
+        ],
+        [
+          "Two boys arguing about a game",
+          "Both may turn to you for a ruling before you've heard the rules. Listening as they discover they were playing different versions can take the pressure off being the official judge."
+        ],
+        [
+          "A little boy calling you Dad or Mom",
+          "An unfamiliar voice using a family name can create an instant sense of responsibility. The feeling may be clearest in what you did next, such as saving him a seat at your table."
+        ],
+        [
+          "A boy returning a lost scarf",
+          "A call from behind can sound urgent until you see what he's carrying. Being the adult who receives help here may be the most surprising and affectionate part of the encounter."
+        ],
+        [
+          "Drawing a map with a child",
+          "His map may give an entire page to the staircase and almost no space to the kitchen. The proportions can tell you which part of the house matters to him in the story."
+        ],
+        [
+          "Seeing a little boy in a dream",
+          "Simply seeing a little boy can feel different from playing or speaking with him. His surroundings, whether you recognized him, and who else was present can recall memories of childhood or experiences of caring for someone. The image does not establish anything about a real child."
+        ]
+      ],
+      "faq": [
+        [
+          "What does it mean when you dream about a little boy?",
+          "It may bring back the experience of being drawn into a child's activity. A boy keeping score with chalk has already decided what matters within his game. Recall whether you joined on his terms, suggested new rules or simply enjoyed watching him play."
+        ],
+        [
+          "Is dreaming about a little boy good or bad?",
+          "Your reaction to the encounter gives you a better starting point than a fixed verdict. A child running up to show you his first loose tooth can be funny and touching. A call across a road that he didn't hear might leave you uneasy."
+        ],
+        [
+          "Why do I keep dreaming about the same little boy?",
+          "He may be linked with a familiar game, a story you heard or a person you once knew. Look for an object he brings back. A little collection that grows larger every time can give the meetings a sense of continuity."
+        ],
+        [
+          "Does dreaming I have a son mean I'll have a baby boy?",
+          "The dream can't establish that. It can put you in a parental role for the length of an ordinary scene, such as packing a lunch. Think about whether the part that surprised you was knowing the child's favorite food without having to ask."
+        ],
+        [
+          "Why didn't I recognize the boy who called my name?",
+          "You may have recognized the setting or his tone without recognizing a specific face. A nickname you haven't heard since grade school can make an unknown child feel close. Remember who else used it and which place it belonged to."
+        ],
+        [
+          "Could the little boy be me as a child?",
+          "That's one possible reading if his movements or belongings were yours. A remembered lunchbox may be enough to make the connection. If his choices surprised you throughout the dream, you can also take an interest in him as someone separate in the scene."
+        ]
+      ]
+    }
+  }
+]

@@ -1,0 +1,719 @@
+[
+  {
+    "id": "cooking-meat",
+    "cat": "food",
+    "tier": "A",
+    "published": "2026-12-16",
+    "related": [
+      "meat",
+      "raw-meat",
+      "kitchen",
+      "kitchen-appliances"
+    ],
+    "tr": {
+      "name": "Et pişirmek",
+      "title": "Rüyada et pişirmek",
+      "match": [
+        "et pişirmek",
+        "et pişirdim",
+        "et pişiriyordum",
+        "et kavurmak",
+        "et kızartmak",
+        "et yemeği pişirmek"
+      ],
+      "short": "Rüyada et pişirmek, sofraya yetiştirmeye çalıştığın bir hazırlığı, emeğini kiminle paylaşmak istediğini ve ne zaman hazır olduğuna nasıl karar verdiğini düşündürebilir.",
+      "meaning": [
+        "Rüyada et pişirmek halk arasında sofra kurmak ve misafir ağırlamakla ilişkilendirilebilir. Çiğ bir malzemeyi bir araya gelecek insanlar için hazırlamak bu yorumun temelindeki görüntüdür. Yemeği kimse gelmeden saatler önce ocağa koyduysan bekleyişin de tadını çıkarıyor olabilirsin. Konuklar kapıdayken tavayı henüz bulamadıysan aynı hazırlık, başkalarına verdiğin sözü zamanında yerine getirme kaygısıyla birleşebilir.",
+        "Eti tavaya bıraktığında çıkan ilk ses rüyada aklında kalan tek ayrıntı olabilir. Bu ses sana evde sevdiğin biriyle yemek yaptığın bir akşamı hatırlatıyorsa ocak başında beklemek huzurlu gelebilir. Ama ateşin birden fazla yükseldiğini fark edip masadakilerin konuşmasına yetişemiyorsan mesele yemek kadar o hazırlık sürerken neleri kaçırdığınla da ilgili olabilir.",
+        "Bir tencerede ağır ağır pişen etle mangal başında tek tek çevirmen gereken parçalar senden farklı ilgi ister. İlkinde kapağı kapatıp bir süre başka bir işe dönebilirsin. İkincisinde gözünü ayırdığında bir tarafın fazlaca kızardığını görmen mümkündür. Rüyada kendine hangi yöntemin kolay geldiği, başında durarak çalışmakla bir işe kendi zamanını bırakmak arasındaki tercihini hatırlatabilir.",
+        "Kalabalığa sık sık yemek hazırlıyorsan kişi sayısını hesaplarken aklından geçenler sana tanıdık gelebilir. Yalnız yaşarken bir kişilik et pişirdiğini görmek ise tabağı nasıl istediğine yalnızca kendin karar vermenin keyfini taşıyabilir. Yemek yapmayı yeni öğreniyorsan aynı görüntü daha somut bir meseleye dayanabilir. Birinin el hareketini hatırlamaya çalışırken kendi usulünü bulmaya başlamış olabilirsin.",
+        "Tekrarlanan rüyanda et hep aynı tencerede pişiyorsa sofraya ulaşıp ulaşmadığını düşün. Yemeği ateşten aldığın anda sahne bitiyorsa hazırlığın sonucunu bir türlü göremiyor olabilirsin. Her seferinde masaya vardığında bir sandalye boş kalıyorsa öne çıkan şey pişirme süresinden çok o yemeği kiminle paylaşmayı umduğundur. Bazen beklediğin kişi mutfağa uğrayıp ilk lokmayı yanında yer ve rüyanın havası değişir.",
+        "Uyandığında ocağın başında kiminle durduğunu ve ateşi kısmaya kimin karar verdiğini hatırla. Etin hazır olup olmadığını anlamak için kendi gözlemini mi kullandığını yoksa birinden onay mı beklediğini düşün. Herkes sofraya geçerken mutfakta kalmayı sen istediysen bu birkaç sessiz dakika hazırlığın en sevdiğin kısmı olabilir. Kalmanı herkes kendiliğinden beklediyse durum farklı hissedilebilir.",
+        "Bir evin kokusu bazen yıllar önceki bir öğle yemeğini bir anda geri getirir. Rüyandaki etin nasıl piştiğini hatırlamasan da kapağı kaldıran eli, hemen ardından açılan pencereyi ve sana uzatılan ilk lokmayı gözünün önüne getirebilirsin. Kendi mutfağında aynı kokuyu yakalamaya çalışmak, bir tarifi tekrarlamanın yanında o masada konuştuğun birine duyduğun özlemi de taşıyabilir."
+      ],
+      "variants": [
+        [
+          "Rüyada mangalda et pişirmek",
+          "Izgaranın başında herkesin etini ayrı ayrı takip etmeye çalışman, aynı sofraya oturacak insanların ne kadar farklı tercihleri olduğunu düşündürebilir. Birinin senin yerine maşayı alıp sana da oturacak vakit bırakması beklemediğin kadar iyi hissettirmiş olabilir."
+        ],
+        [
+          "Rüyada tencerede et pişirmek",
+          "Tencerenin kapağını kaldırdığında yükselen buhar yüzünden yemeği hemen görememen sabırsızlık yaratabilir. Biraz bekleyince ne durumda olduğunu seçebilmen, ilerleyişini her dakika denetlemek istediğin bir işe arada zaman tanımanın sende nasıl bir karşılığı olduğunu gösterebilir."
+        ],
+        [
+          "Rüyada fırında et pişirmek",
+          "Fırın kapağının önünde eğilip içeri bakmak, henüz el süremediğin bir sonuca göz ucuyla yaklaşmak gibidir. Bir yandan masayı kurup bir yandan camın ardından eti izlemen, bekleme süresini kendine göre düzenlemenin rahatlığını hatırlatabilir."
+        ],
+        [
+          "Rüyada tavada et kavurmak",
+          "Tahta kaşıkla durmadan çevirdiğin küçük parçaların rengi aynı anda değişmeyebilir. Birkaçını erkenden tabağa alıp kalanına vakit vermen, aynı anda başladığın işlerin hepsinden aynı anda sonuç beklemediğinde duyduğun rahatlığı anlatabilir."
+        ],
+        [
+          "Rüyada et pişirip yemek",
+          "İlk lokmayı ayakta ve telaşla almakla kendine de sofrada bir yer ayırıp oturmak farklı deneyimlerdir. Rüyada çatalını eline aldığında herkes yemeğini çoktan bitirdiyse hazırladığın şeye başkaları kadar katılmayı özlemiş olabilirsin."
+        ],
+        [
+          "Rüyada misafire et pişirmek",
+          "Kapı zili çaldığında etin hâlâ tencerede olması, gelenleri karşılamakla yemeğin başında kalmak arasında bırakabilir. Konuklardan birinin üstünü bile çıkarmadan mutfağa girip seninle sohbet etmesi, misafir ağırlamanın en rahat halini hatırlatabilir."
+        ],
+        [
+          "Rüyada et pişirirken yakmak",
+          "Tavanın dibinden gelen kokuyu başkalarından önce fark etmen, küçük bir aksiliği kimse görmeden çözme telaşını canlandırabilir. Masadakilerin sofrayı başka yiyeceklerle tamamlamasıysa bir yemeğin bütün sorumluluğunun tek kişinin üzerinde kalmadığını hissettirebilir."
+        ],
+        [
+          "Rüyada etin bir türlü pişmemesi",
+          "Saat ilerlerken her kontrolünde aynı sert parçayla karşılaşman, süresini senin belirleyemediğin bir işi düşündürebilir. Sofradakilere bekleyeceklerini söylediğinde kimsenin acele etmemesi, üzerindeki baskının hangi kısmını kendinin kurduğunu fark etmene yardımcı olabilir."
+        ],
+        [
+          "Rüyada et yemeğine sebze eklemek",
+          "Tencerede az et kaldığını görünce elindeki sebzelerle yemeği çoğaltman, malzeme yetmediğinde çözüm bulmanın keyfini taşıyabilir. Başta aklında olmayan bir tadı herkesin sevmesi, değiştirmek zorunda kaldığın bir planı sonradan benimsemeni hatırlatabilir."
+        ],
+        [
+          "Rüyada annenle birlikte et pişirmek",
+          "Annen ölçü söylemeden yalnızca kaşığı ne zaman bırakacağını gösteriyorsa tarifi söze dökmekte zorlanabilirsin. Aynı hareketi yan yana birkaç kez tekrarlamanız, yazılı bir nottan öğrenemediğin bir şeyi birlikte vakit geçirerek edinmenin yakınlığını taşıyabilir."
+        ],
+        [
+          "Rüyada dışarıda ateşte et pişirmek",
+          "Rüzgârın yönü değiştikçe dumanın kime gittiğine bakman gerekebilir. Birinin odunları tutup diğerinin tabağı yaklaştırdığı kısa işbirliği, açık havada yemeği hazırlamayı son lokmadan daha belirgin ve neşeli bir anı haline getirebilir."
+        ],
+        [
+          "Rüyada kalabalık için kazanla et pişirmek",
+          "Kaşığı kaldırmak için iki elini kullanıyorsan yemeğin büyüklüğü üstlendiğin işe fiziksel bir ölçü verir. Yardım istediğinde birkaç kişinin birden yanına gelmesi, herkesi doyurmanın sorumluluğunu paylaşabildiğinde ne kadar hafiflediğini düşündürebilir."
+        ],
+        [
+          "Rüyada tek kişilik et pişirmek",
+          "Tavada bir parça et için sofrayı özenle kurman kendi zevkine ayırdığın zamanı hatırlatabilir. Kimsenin beklemediği bir akşamda yemeğin başından ayrılmayıp tam sevdiğin yerde ateşi kapatmak sana ayrıca keyif vermiş olabilir."
+        ],
+        [
+          "Rüyada başkasının mutfağında et pişirmek",
+          "Maşayı hangi çekmecede bulacağını bilememek bildiğin bir yemeği birden yavaşlatabilir. Ev sahibinin eşyaların yerini gösterip sonra işi sana bırakması, yabancı bir yerde kendine alan açmak için ihtiyaç duyduğun küçük desteği canlandırabilir."
+        ],
+        [
+          "Rüyada et pişirirken ocağın sönmesi",
+          "Yemek yarım kalınca ilk yaptığın şeyin dolabı açıp başka bir şey aramak olması, beklenmedik kesintiye hızla uyum sağlamanı düşündürebilir. Sönen gözün başında beklemeyi seçtiysen yarım bıraktığın yemeği bitirmek senin için özellikle önemli olabilir."
+        ],
+        [
+          "Rüyada pişirdiğin eti birine tattırmak",
+          "Kaşığı uzattığın kişinin yüzündeki ilk ifadeyi okumaya çalışman, verdiğin emeğin nasıl karşılandığını merak ettiğini gösterebilir. O da kendi tabağından sana bir lokma uzatırsa tadına bakma işi tek taraflı bir değerlendirmeden paylaşılan bir sohbete dönüşebilir."
+        ],
+        [
+          "Rüyada düdüklü tencerede et pişirmek",
+          "Kapağın arkasında neler olduğunu göremeden sesi dinlemek, alıştığın ipuçlarından farklı bir yol izlemeni gerektirebilir. Sofrayı kurmayı bitirene kadar başında beklemek zorunda kalmaman iyi geldiyse bu pişirme biçimi sana zaman kazanma hissini hatırlatabilir."
+        ],
+        [
+          "Rüyada kuşbaşı et pişirmek",
+          "Parçaları eşit sanıp tavaya koyduktan sonra küçücük kalanları seçmeye başlayabilirsin. Her tabağa sevilen bir parçadan ayırman, sofraya oturacak kişilerin hoşlandığı şeyleri daha mutfaktayken ne kadar ayrıntılı hatırladığını fark ettirebilir."
+        ]
+      ],
+      "faq": [
+        [
+          "Rüyada et pişirmek ne anlama gelir?",
+          "Hazırladığın bir şeyi zamanında ve istediğin şekilde paylaşma isteğini düşündürebilir. Etin kendisi kadar pişerken kimin yanında olduğu önemlidir. Bir arkadaşınla tarifi deneyip sonucu beraber beklemekle bütün bir sofranın önünde yemeği tek başına yetiştirmek aynı duyguyu bırakmayabilir."
+        ],
+        [
+          "Rüyada et pişirmek iyi mi kötü mü?",
+          "Yemek pişirmek seni rahatlatıyorsa rüyadaki koku ve ses de o duyguyu taşıyabilir. Ateşin derecesini bir türlü ayarlayamadıysan sahnenin daha gergin geçmesi anlaşılır. Yemeğin güzel görünmesi ya da fazla kızarması, uyandığında başına geleceklerle ilgili bir ölçü vermez."
+        ],
+        [
+          "Rüyamda et pişirdim ama yemedim, bu ne demek?",
+          "Hazırlığa verdiğin emek tüketmekten daha fazla dikkatini çekmiş olabilir. Yemeği birinin kapısına bırakmak için pişirdiysen tadına bakmadan götürmek yaptığın işi tamamlar. Kendi sofranda herkese tabak uzatırken sana sıra kalmadıysa paylaşımın içinde kendine ayıracak yer arıyor olabilirsin."
+        ],
+        [
+          "Sürekli aynı et yemeğini pişirdiğimi görmek ne demek?",
+          "Belirli bir tarif aynı sofrayı veya kişiyi tekrar tekrar hatırlatıyor olabilir. Her defasında tarifi yazan defteri arıyorsan tarifin yalnızca o defterde yazan küçük bir ayrıntısını kaybetmekten çekiniyor olabilirsin. Defteri açmadan pişirebildiğin gece ise o kişiden öğrendiğin bir şeyi kendinin de taşıdığına sevinmiş olabilirsin."
+        ],
+        [
+          "Rüyada başkasının et pişirdiğini izlemek ne anlama gelir?",
+          "Bu kez yemeğin hızına karar veren sen değilsin. İzlerken sabırsızlanmak sofraya yetişecek bir işin olmasına bağlı olabilir. Kuşbaşı parçaları nasıl çevirdiğini merakla takip ediyorsan birinin el becerisini sessizce öğrenmekten keyif aldığın bir anı yeniden yaşıyor olabilirsin."
+        ],
+        [
+          "Et yemeyen birinin rüyasında et pişirmesi farklı mı?",
+          "Günlük tercihinden farklı bir yemek hazırlaman, rüyada eski bir mutfak anısına ya da başkası için üstlendiğin bir göreve yer verebilir. Çocukken gördüğün bir tencerenin kokusunu hatırlamak için bugün aynı yemeği sevmen gerekmez. Rüyada kimin tarifini izlediğin sana daha kişisel bir ipucu verebilir."
+        ]
+      ],
+      "note": "Etin nasıl göründüğünden çok kokusunu hatırlıyorsan kokunun ilk nerede duyulduğunu düşün. Daha eve girmeden merdivenlerde yemeği tanımak, sofrayı bekleyen kişinin gözünden de bir anı taşıyabilir."
+    },
+    "en": {
+      "name": "Cooking meat",
+      "title": "Dreaming of cooking meat",
+      "match": [
+        "cooking meat",
+        "cooked meat",
+        "grilling meat",
+        "roasting meat",
+        "frying meat"
+      ],
+      "short": "Dreaming of cooking meat can reflect the work of getting a meal ready, deciding when it's done and making time to sit down yourself.",
+      "meaning": [
+        "In a folk reading, a meal prepared for visitors can stand for hospitality. A dream about cooking meat catches that meal before anyone has taken a bite. There's still a pan to watch and a decision to make about timing. The feeling may have more to do with being the cook than with being the host.",
+        "If you're dreaming of cooking meat, try recalling the kitchen sound before the finished dish. A steady sizzle might put you right back beside a friend who kept you company while you cooked. Smoke drifting into the other room can bring back the less pleasant feeling of drawing attention before you're ready.",
+        "A cooking meat dream meaning may depend on the equipment. A slow roast leaves time to go outside with your guests. Small pieces on skewers can keep you turning back to the grill just as a conversation gets interesting. Look at which rhythm you had and which you wished for.",
+        "If you work on a restaurant line, a full row of orders may be a fairly literal piece of your day. Cooking for one after a busy service could feel remarkably private. At a shared house, the big difference might be who remembered to buy the ingredients and who stayed to wash the pan.",
+        "A recurring kitchen scene can change after the meat leaves the heat. You may finally bring it to the table only to see that somebody's chair is empty. The next time you dream it, notice whether you save a portion. The missing guest might be the person you had the dish in mind for all along.",
+        "Reconstruct the moment you decided to serve it. Think about whether you trusted what you saw, waited for a timer or asked a particular person for a taste. Their presence may call up a history of learning this dish that you hadn't thought about in years."
+      ],
+      "variants": [
+        [
+          "Grilling meat outdoors",
+          "Standing by a grill gives you a different view of a gathering from sitting at the table. The friend who brings you a plate before taking their own may be the person you remember best."
+        ],
+        [
+          "A roast behind the oven door",
+          "Looking through the glass lets you check progress without interrupting it. Clearing a space for the hot pan while everybody talks can recall the practical thinking that goes unseen at dinner."
+        ],
+        [
+          "Browning pieces in a skillet",
+          "Some pieces catch color sooner than others even when you started them together. Moving each one when it's ready can feel satisfying if you've been under pressure to finish everything at once."
+        ],
+        [
+          "Making a stew in a deep pot",
+          "Lifting the lid gives you a momentary glimpse of a meal that still needs time. Putting it back and joining the conversation may capture the pleasure of leaving the stove for a while."
+        ],
+        [
+          "Burning meat during a conversation",
+          "The smell interrupts whatever you were saying and suddenly everybody knows something went wrong. A guest quietly opening a window can bring up how welcome a little practical kindness feels."
+        ],
+        [
+          "Cooking for an unexpected guest",
+          "Discovering one more person at the door makes you look at the portions again. Slicing what you have to stretch it may recall an occasion when making room mattered more than following the original menu."
+        ],
+        [
+          "Taking the first bite at the stove",
+          "A forkful eaten standing up can be either a cook's privilege or the only chance you get to eat. Notice whether somebody had already set a place for you in the other room."
+        ],
+        [
+          "Sharing a grill with a friend",
+          "Trading the tongs gives you both a turn to step back. If conversation finally flowed once neither person had to supervise the entire meal, the arrangement itself may explain the good feeling."
+        ],
+        [
+          "An unfamiliar kitchen",
+          "Not knowing where a host keeps the heavy pan can slow down a recipe you know well. Having someone clear a drawer for your tools can make the space feel welcoming surprisingly fast."
+        ],
+        [
+          "Preparing meat that never seems done",
+          "Repeatedly looking at the clock can make the waiting guests loom large. Hearing them start a game at the table might ease your frustration by taking the imagined deadline away."
+        ],
+        [
+          "Cooking a family recipe from memory",
+          "The best guide may be a sound or smell missing from the written instructions. Catching it just as you remember can feel like recognizing the hand of the person who first taught you."
+        ],
+        [
+          "Meat cooking over a campfire",
+          "Wind can change where everyone stands without a single person giving directions. Passing plates around the smoke may be the funny piece of teamwork you remember after the meal itself is forgotten."
+        ],
+        [
+          "A pan just big enough for one portion",
+          "Choosing a good plate for a meal nobody else will see may mark time you wanted for yourself. You can decide exactly when to eat without asking whether anyone is ready."
+        ],
+        [
+          "Someone else reaching for the tongs",
+          "A hand entering your workspace could be welcome relief or an unwelcome interruption. Recall whether you offered the tool before the person reached for it and what you were trying to finish."
+        ],
+        [
+          "Wrapping up a portion to take away",
+          "Choosing the best piece for someone who couldn't attend makes that absent guest part of the meal. Writing their name on the lid might be the gesture that gave the work its point."
+        ]
+      ],
+      "faq": [
+        [
+          "What does it mean when you dream about cooking meat?",
+          "It may reflect the time and attention you put into making something others will share. Who gets to decide when dinner is ready can be especially revealing. A patient table lets you cook very differently from one where everyone keeps checking the time."
+        ],
+        [
+          "Is dreaming about cooking meat good or bad?",
+          "The feeling depends on the kitchen you remember. A noisy room full of people chopping and chatting might be a happy memory. Being left alone with five pans while the party goes on outside could leave you feeling overlooked."
+        ],
+        [
+          "Why do I keep dreaming about the same roast?",
+          "One particular dish can belong to a person or occasion in your memory. Notice the detail that stays constant, such as a dented roasting pan. It may recall the kitchen where you first ate the meal more clearly than the taste itself."
+        ],
+        [
+          "Why was I cooking meat if I don't eat it?",
+          "An old family scene or a request from a guest can put you at the stove without changing what you like to eat. Consider whether you were interested in the dish or more concerned with being there for the person expecting it."
+        ],
+        [
+          "What if nobody ate what I made?",
+          "You might have woken up while everyone was still waiting for the last guest. Think about whether the untouched plates made you feel rejected or simply eager to start. Those two reactions give an identical table very different meanings."
+        ],
+        [
+          "Does burning dinner in a dream mean I'll mess something up?",
+          "A burned pan can't tell you how an upcoming task will turn out. It can put a shape to the embarrassment of getting distracted in company. What happened after someone smelled the smoke may be the more personal part of the scene."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "cooking-potatoes",
+    "cat": "food",
+    "tier": "A",
+    "published": "2026-12-16",
+    "related": [
+      "potato",
+      "kitchen",
+      "onion",
+      "salt",
+      "soup"
+    ],
+    "tr": {
+      "name": "Patates pişirmek",
+      "title": "Rüyada patates pişirmek",
+      "match": [
+        "patates pişirmek",
+        "patates haşlamak",
+        "patates kızartmak",
+        "patates pişirdim",
+        "fırında patates",
+        "patates yemeği yapmak"
+      ],
+      "short": "Rüyada patates pişirmek, evdeki basit malzemelerle doyurucu bir sofra hazırlamaktan aldığın keyfi veya gündelik bir işe kendi yöntemini katma isteğini düşündürebilir.",
+      "meaning": [
+        "Rüyada patates pişirmek halk mutfağındaki tutumluluk ve elindekini değerlendirme alışkanlığı üzerinden okunabilir. Aynı birkaç patatesle bir gün çorba, başka bir gün fırın yemeği çıkarabilirsin. Rüyada dolabı açıp yalnızca patates görünce rahatlaman, malzemen az olsa bile ne yapacağını bildiğin bir ana benzeyebilir. Önünde bir sürü seçenek varken yine onu seçmen ise belli bir ev yemeğine duyduğun özlemi anlatabilir.",
+        "Bir patatesin kabuğunu uzun bir şerit halinde soymayı başardığında hissettiğin küçük memnuniyeti hatırla. Kimsenin fark etmediği bu ayrıntı yemeğin sana ait keyifli kısmı olabilir. Ellerini çabuk tutman istenirken kabukların kopmasıysa aynı işi bir anda yorucu hale getirebilir. Sofraya gelecek yemek pek değişmese bile mutfakta geçirdiğin zamanın sana nasıl geldiği bu hız farkına bağlı kalabilir.",
+        "Közde bütün bir patatesi beklerken içine bakamazsın ama tavada çevirdiğin dilimlerin kenarlarını tek tek görürsün. Birinde sonucu anlamanın yolu beklemek, ötekinde yaptığın işe gözünle eşlik etmektir. Rüyanda hangisini seçtiğin kadar kararını değiştirip değiştirmediğin de önemli olabilir. Bütün halde pişireceğin patatesleri misafirin erken geleceğini duyunca küçük küplere bölmen, yeni koşula kendine göre uyum sağlamanı düşündürebilir.",
+        "İlk kez tek başına yaşadığın bir evde öğrendiğin yemek patatesliyse onu pişirdiğini görmek o küçücük mutfağa dönmek gibi gelebilir. Çocukken sofraya yetişmek için kardeşinle patates soyduysan aklına ilk gelen şey işin kendisi kadar yan yana oturduğunuz tabureler olabilir. Bugün aynı yemeği bambaşka bir mutfakta yapman, tarifle birlikte hangi alışkanlıkları yanında getirdiğini hatırlatabilir.",
+        "Tekrarlanan rüyanda patates hep bir türlü yumuşamıyorsa onu kimin beklediğini düşün. Sofrayı kurmuş tek başına oturuyorsan istediğin saatte yemek yiyememen canını sıkabilir. Başka biri her dakika mutfağa başını uzatıyorsa üzerinde hissettiğin baskının bir kısmı onun bekleyişinden geliyor olabilir. Sonraki gece erken davranıp tencereyi daha önce ocağa koyman, aynı durumu yeniden düzenlediğin küçük bir deneme sayılabilir.",
+        "Sabah patatesi hangi aletle yokladığını, tabağa aldığında ilk parçayı kime ayırdığını hatırla. Kendin en çok kızarmış dilimi sevdiğin halde onu başkasına verdiysen o kişinin de aynı parçayı beklediğini nereden bildiğini düşün. Bir sofradaki yakınlık bazen birbiriniz hakkında tuttuğunuz böyle küçük bilgilerle anlaşılır. Patatesin tadından önce kimin hangi köşeyi sevdiğini hatırlaman bu yüzden anlamlı gelebilir.",
+        "Bazı evlerde patates salatasının nasıl yapılacağı üzerine uzun ve neşeli tartışmalar çıkar. Rüyanda birinin daha haşlanan patatesleri sudan almadan yeşillikleri getirmesi, kendi evinin usulüyle seninkini yan yana koyabilir. İki tariften birini seçmek zorunda kalmadan tabağı ortadan ayırıp ikisini de denemen, aynı sofraya farklı alışkanlıklarla oturmanın sana iyi gelen biçimini anlatabilir."
+      ],
+      "variants": [
+        [
+          "Rüyada patates haşlamak",
+          "Tencereye koyduğun patateslerin kimi küçük kimi büyükse hepsini aynı anda sudan almak istemeyebilirsin. Hazır olanı ayırıp kalanını bekletmek, birlikte başladığın işlerin her birine kendi süresini tanıyabildiğin bir anı hatırlatabilir."
+        ],
+        [
+          "Rüyada fırında patates pişirmek",
+          "Tepsinin köşesindeki dilimlerin ortadakilerden önce kızarması, aile sofrasında herkesin farklı bir parçayı beklemesine benzeyebilir. En kıtır köşeyi kimse istemeden belli bir tabağa ayırman, o kişiyi küçük zevklerinden tanımanın verdiği sıcaklığı taşıyabilir."
+        ],
+        [
+          "Rüyada patates kızartmak",
+          "İlk çıkan dilimler tabağa konur konmaz mutfağa uğrayanların elinde kayboluyorsa hazırlıkla yemek arasındaki sınır ortadan kalkabilir. Sen de aralarına katılıp ayakta bir dilim yediysen rüyada kurulan asıl sofra o küçük ocağın başı olabilir."
+        ],
+        [
+          "Rüyada közde patates pişirmek",
+          "Külü aralayıp kabuğu kararmış patatesi bulduğunda içinin nasıl olduğunu hâlâ bilmiyor olabilirsin. İlk açtığında yükselen buhar ve yanındakinin hemen tabağını uzatması, uzun bir bekleyişin iki kişi arasında paylaşılan kısa bir sevince dönüşmesini düşündürebilir."
+        ],
+        [
+          "Rüyada kabuklu patates pişirmek",
+          "Soymak için vakit ayırmadan patatesleri yıkayıp doğrudan tencereye koyman pratik bir çözümden hoşlandığını gösterebilir. Sofrada herkes kendi patatesini soyunca hazırlığın tek kişiden çıkıp masanın çevresine dağılması keyifli gelmiş olabilir."
+        ],
+        [
+          "Rüyada patates püresi yapmak",
+          "Ezicinin altında kalan son iri parçayı fark ettiğinde devam edip etmemeye karar verirsin. Birinin tam da o parçalı dokuyu sevdiğini söylemesi, kusur diye düzeltmeye çalıştığın bir ayrıntının sofradaki başka biri için yemeği tanıdık kıldığını anlatabilir."
+        ],
+        [
+          "Rüyada sulu patates yemeği pişirmek",
+          "Tencereye bir kepçe daha su ekleyerek sonradan gelen kişiye de tabak çıkarabilmen, elindekiyle yer açmanın somut bir biçimidir. Sofraya yeni bir kaşık bırakırken yemeğin görünüşünden çok herkesin oturmasına sevinmiş olabilirsin."
+        ],
+        [
+          "Rüyada soğanla patates pişirmek",
+          "Sana tarif veren kişinin miktar söylemeyip soğanın kokusunu beklemesi, başkasının alışkanlığını ölçüye dökmeye çalıştığını düşündürebilir. Kokuyu tanıyıp patatesleri doğru anda kendin eklemen, bir işi artık kendi dikkatine dayanarak sürdürebilmenin memnuniyetini taşıyabilir."
+        ],
+        [
+          "Rüyada küçük patatesleri bütün pişirmek",
+          "Doğrama tahtasına gerek kalmadan bütün küçük patatesleri tek tencereye toplamak hazırlığı beklediğinden kolay kılabilir. Tabağa dizerken her birine ayrı ayrı yer ayırman, az uğraşla yaptığın bir yemeği yine de özenle sunmaktan keyif aldığını gösterebilir."
+        ],
+        [
+          "Rüyada büyük bir patates pişirmek",
+          "Tek patates fırının ortasında tek başına dururken sofraya kaç dilim çıkacağını hesaplayabilirsin. Kestiğinde içinin beklediğinden bol gelmesi, az sandığın bir malzemenin paylaşmaya yetecek kadar yer açmasının sende bıraktığı ferahlığı hatırlatabilir."
+        ],
+        [
+          "Rüyada patates pişirip yemek",
+          "Kabuğu açtıktan sonra ilk lokmayı yavaşça üfleyerek almak sana çocukken acele ettiğin bir öğünü hatırlatabilir. Masada kimse seni bekletmiyor ya da hızlandırmıyorsa bu kez yemeğin tadını kendi vaktinde çıkarabilmek rüyanın en hoş tarafı olabilir."
+        ],
+        [
+          "Rüyada patatesleri yakmak",
+          "Fırını açtığında yalnızca ince kesilmiş dilimlerin karardığını görmen, bütün tepsiyi kaybettiğin ilk düşünceni değiştirebilir. Sağlam kalanları ayrı tabağa aldığında aksilik sona erer ama birinin mutfağa girip yanında kalması daha uzun süre aklında kalabilir."
+        ],
+        [
+          "Rüyada pişirdiğin patatesin sert kalması",
+          "Çatalın yarıda kalması yemeğin hazır sandığın anda daha zamana ihtiyacı olduğunu gösterir. Sofradakilere aceleyle servis etmek yerine kapağı tekrar kapatabilmek, bitmiş sayman beklenen bir işe kendi ölçüne göre biraz daha süre verme isteğini düşündürebilir."
+        ],
+        [
+          "Rüyada misafire patates pişirmek",
+          "Gösterişli bir tarif düşünürken konuğun senden özellikle patates istemesi baskıyı bir anda azaltabilir. İkinizin eskiden aynı mutfakta yediği bir tabağı hazırlamak, o buluşmada önem verilen şeyin tarifin zorluğundan çok paylaşılan anı olduğunu hissettirebilir."
+        ],
+        [
+          "Rüyada annene patates pişirmek",
+          "Bir zamanlar onun sana hazırladığı patatesi aynı tabağa koyarak önüne bırakman, ev içindeki rollerin sessizce değiştiği bir anı canlandırabilir. Tadına bakarken senden tarif istemesi, öğrendiğin yemeğe zaman içinde kendi zevkini de katmış olduğunu hatırlatabilir."
+        ],
+        [
+          "Rüyada kalabalığa patates pişirmek",
+          "Bir leğen dolusu patatesi görünce ne kadar süreceğini hesaplamak yorucu gelebilir. Sohbet ederek soymaya başlayan birkaç kişi etrafına oturduğunda aynı yığının çabucak küçülmesi, mutfak işinin bölündüğünde birlikte geçirilen zamana dönüşmesini anlatabilir."
+        ],
+        [
+          "Rüyada patatesleri farklı şekillerde kesip pişirmek",
+          "Aynı patatesten çıkan kalın ve ince dilimleri ayrı tabaklara koyduğunda herkes sevdiğini seçebilir. Birine özel bir şekil ayırmakla hepsini karışık bırakmak arasındaki karar, sofradaki tercihleri önceden düşünmenin sana verdiği zevki gösterebilir."
+        ],
+        [
+          "Rüyada kabuğu soyulmuş patatesleri pişirmek",
+          "Masaya geldiğinde patatesler çoktan soyulmuşsa senden önce mutfağa giren birinin hazırlığını devralmış olabilirsin. Bıçağı bırakıp doğrudan ocağa geçebilmek, tek başına yaptığını sandığın bir işte daha baştan başkasının payı olduğunu hissettirebilir."
+        ]
+      ],
+      "faq": [
+        [
+          "Rüyada patates pişirmek ne anlama gelir?",
+          "Elinin altındaki malzemeyi nasıl değerlendirdiğini ve bir sofrayı neyin doyurucu kıldığını düşündürebilir. Patatesi her zamanki gibi pişirmek sende güven duygusu uyandırabilir. Bildiğin tarifi değiştirip ilk kez başka biçimde denemekse sıradan bir akşamda kendine küçük bir seçim alanı açmanla ilgili olabilir."
+        ],
+        [
+          "Rüyada patates pişirmek iyi mi kötü mü?",
+          "Pişirme deneyiminin sende nasıl kaldığına göre değişir. Bir tepsiyi hevesle paylaşmakla tencerenin altını kapatmayı unutmuş olmanın telaşı aynı duygu değildir. Her iki sahnede de yenebilir bir yemek çıkması mümkündür ama senin için önemli olan o sırada mutfakta ne yaşandığıdır."
+        ],
+        [
+          "Rüyamda pişmiş patates gördüm ama kimin yaptığını bilmiyordum, bu ne demek?",
+          "Hazır bir yemeği bulmak, hazırlık yapma fırsatın olmadığı halde karşılanmanın rahatlığını hissettirebilir. Tabağın biçiminden kimin bıraktığını tahmin etmeye çalışıyorsan o kişiyi günlük alışkanlıklarından tanıyor olabilirsin. Patatesi nasıl pişirdiğinden ziyade senin için oraya bırakılmış olması aklında kalmış olabilir."
+        ],
+        [
+          "Aynı patates yemeğini sık sık pişirdiğimi görmek ne demek?",
+          "Tekrarlanan tarif belirli bir hayat döneminin olağan öğününü geri getirebilir. Öğrenciyken aynı tencerede yaptığın akşam yemeğini hatırlıyorsan o yemeği kimlerle yediğini de düşün. Bugün aynı patatesi daha geniş bir sofraya taşıman, anının sende farklı bir yere oturduğunu hissettirebilir."
+        ],
+        [
+          "Rüyada başkasının patates pişirmesini beklemek neye işaret eder?",
+          "Yemeğin ne zaman hazır olacağına başka birinin karar vermesi, normalde mutfağı yöneten kişiysen alışılmadık bir dinlenme anı olabilir. Tepsinin başına dönüp duruyorsan işi bırakmana rağmen hâlâ süreci izlemek istiyor olabilirsin. Masaya oturup sohbeti sürdürebilmen de başka bir duyguyu anlatır."
+        ],
+        [
+          "Rüyada patates pişirirken birden çocukluğumu hatırlamam normal mi?",
+          "Tanıdık bir koku ya da mutfak hareketi çocukluk anısına eşlik edebilir. Patatesin üstüne çatalla bastırırken çıkan sesi hatırladığında gözünün önüne eski bir masa gelmiş olabilir. O masada kime yer açıldığını düşünmek, yemekle birlikte hatırladığın yakınlığı kendi hayatına bağlamana yardım edebilir."
+        ]
+      ]
+    },
+    "en": {
+      "name": "Cooking potatoes",
+      "title": "Dreaming of cooking potatoes",
+      "match": [
+        "cooking potatoes",
+        "baking potatoes",
+        "boiling potatoes",
+        "frying potatoes",
+        "roasting potatoes"
+      ],
+      "short": "Dreaming of cooking potatoes can recall the comfort of a dish you know by hand or the satisfaction of making a meal from what's left.",
+      "meaning": [
+        "In a folk reading, food made from a modest store of ingredients can suggest resourcefulness. A dream about cooking potatoes makes that idea quite literal. One large potato can be a whole meal for one person or become part of a soup for several. The choice of dish tells you something about whom you expected at your table.",
+        "If you're dreaming of cooking potatoes, remember the job you actually enjoyed. Peeling a whole potato in one ribbon might have been more satisfying than anything you ate. Having someone stand over you asking when you'd finish can turn that same small pleasure into a race you never wanted to enter.",
+        "A cooking potatoes dream meaning might start with what you could see. Sliced potatoes color gradually in the pan, while one wrapped for baking keeps its center hidden. The fork sliding in easily can be the first moment you feel certain there's going to be dinner after all.",
+        "For someone cooking in a first apartment, a familiar recipe may be the one thing that makes an unfamiliar kitchen feel usable. If you shared peeling duty as a child, two chairs side by side might be enough to bring the whole scene back. The potatoes provide a job that lets people sit and talk without arranging a special occasion.",
+        "When the dish keeps coming back in sleep, follow it one step past the stove. Perhaps you always drain the potatoes but never get to sit down. Noticing who passes you a plate the first night you finally do might tell you what feels unfinished about all that preparation.",
+        "Think of the piece you saved until last. You might have put aside the crispiest corner for a brother without even checking he'd be there. That little habit can keep somebody's place at a table long after you've stopped consciously making a seating plan."
+      ],
+      "variants": [
+        [
+          "Boiling potatoes in their skins",
+          "Leaving the peeling until everyone is seated turns part of the preparation into a shared task. Passing a warm potato from hand to hand may bring back a table where nobody minded waiting."
+        ],
+        [
+          "Roasting wedges on a sheet pan",
+          "The ones at the edge might brown faster than the rest. Setting those aside for somebody who loves them can bring up how precisely you remember a person's tastes."
+        ],
+        [
+          "Making fries in small batches",
+          "The first batch may disappear before the next one is ready. Joining the people eating from the plate by the stove can turn a delayed dinner into a gathering of its own."
+        ],
+        [
+          "Baking one potato for yourself",
+          "Setting a place while it cooks gives an ordinary supper a little ceremony. What stayed with you might be the pleasure of timing the whole meal to suit one appetite."
+        ],
+        [
+          "Cooking potatoes in campfire ashes",
+          "Finding a blackened parcel beneath the ashes gives very little away about the center. Splitting it open with somebody who waited beside you can make the reveal part of the meal."
+        ],
+        [
+          "Making mashed potatoes",
+          "A last stubborn lump may remind you of a disagreement about what counts as finished. Discovering that a guest likes a rougher texture can make it easier to put down the masher."
+        ],
+        [
+          "Potatoes for a crowd",
+          "A giant bowl of unpeeled potatoes can make the afternoon look long. The moment two friends pull up chairs and start helping may be where the dream changes from work to company."
+        ],
+        [
+          "A potato that stays hard",
+          "A fork stopping halfway gives you a clear reason to wait despite the table being set. Being able to say dinner needs another minute can feel reassuring in a room full of expectant people."
+        ],
+        [
+          "Burning the thin slices",
+          "Thin pieces can darken while thicker ones still look pale. Finding plenty of good pieces underneath can recall how quickly a first impression of the entire meal changed once you looked closely."
+        ],
+        [
+          "Cooking potatoes with onions",
+          "A smell can tell you when to add the potatoes even if you don't remember the written recipe. Recognizing that cue may feel like hearing the voice of the person who taught you."
+        ],
+        [
+          "Reheating yesterday's potatoes",
+          "Cutting cold leftovers into a hot pan gives an old dish a different texture. Enjoying the second meal more than the first can bring back the small pleasure of making an accidental discovery."
+        ],
+        [
+          "Trying two family recipes",
+          "Half the bowl might get mustard while the other half gets herbs. Letting both versions reach the table may capture the fun of bringing different households together without calling either recipe the winner."
+        ],
+        [
+          "Someone else peeling for you",
+          "Finding the potatoes all ready for the pot can remove the task you had been putting off. The peelings still in the sink may be the only trace of a person who helped before leaving."
+        ],
+        [
+          "Cooking tiny whole potatoes",
+          "Seeing them roll into the pan can make preparation feel unexpectedly easy. Choosing a favorite serving dish afterward might reflect enjoying a small extra touch precisely because the main job took so little time."
+        ],
+        [
+          "Sharing the last baked potato",
+          "Splitting it unevenly can be entirely fair if one person wants the crisp skin and the other wants the soft middle. Watching both reach for different halves can make the moment feel effortless."
+        ]
+      ],
+      "faq": [
+        [
+          "What does it mean when you dream about cooking potatoes?",
+          "It can reflect confidence in making something satisfying from what you already have. Finding a nearly empty cupboard and knowing exactly what to cook is quite different from standing over the same ingredients wishing somebody else would decide on dinner."
+        ],
+        [
+          "Is dreaming about cooking potatoes good or bad?",
+          "The feeling can change with the circumstances. A whole afternoon to make a favorite dish may feel generous. A guest knocking early while the potatoes are still hard creates a very different scene, even with exactly the same recipe."
+        ],
+        [
+          "Why did the potatoes remind me of my childhood kitchen?",
+          "The preparation may belong to a familiar routine shared with someone you miss. A particular colander can be enough to place you at an old sink. Try recalling the conversation that usually went on in the room while the water drained."
+        ],
+        [
+          "Why do I keep dreaming about potatoes that won't cook?",
+          "The scene may hold you at the point where you've done your part and have to wait. Note whether anybody else is actually impatient. A person contentedly setting out napkins might change how much hurry you feel the next time around."
+        ],
+        [
+          "What if someone cooked potatoes and left them for me?",
+          "It may recall being expected home and finding a meal already set aside. The cook needn't appear for the gesture to feel personal. A little butter wrapped separately because that's how you like it can identify a familiar kind of care."
+        ],
+        [
+          "Why was I feeding people something so simple?",
+          "You might associate a particular potato dish with ease between people who know one another well. Serving it without dressing it up can feel generous if it gives you more time to sit with a guest and talk while the food is hot."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "cooking-raw-meat",
+    "cat": "food",
+    "tier": "A",
+    "published": "2026-12-16",
+    "related": [
+      "raw-meat",
+      "cooking-meat",
+      "meat",
+      "kitchen"
+    ],
+    "tr": {
+      "name": "Çiğ et pişirmek",
+      "title": "Rüyada çiğ et pişirmek",
+      "short": "Rüyada çiğ et pişirmek, henüz hazır olmayan bir işi kendi emeğinle tamamlamaya çalışmanı ve sonuç almak için gereken zamanı düşünmeni sağlayabilir.",
+      "meaning": [
+        "Rüyada çiğ et pişirmek, halk arasında elindeki ham malzemeyi işe yarar bir sonuca dönüştürmekle ilişkilendirilir. Burada sofraya gelen yemekten önce, hazırlığın başladığı an önem taşır. Eti eline aldığında nasıl bir yemek çıkacağını bilmiyor, ancak bir karar verip işe koyuluyor olabilirsin. Bu yüzden sahne, tamamlanmamış bir planın başında hissettiğin sorumluluğu çağrıştırabilir. Malzemeyi hazırlarken rahat olman ile ona dokunmaya çekinmen, bu sorumluluğu ne ölçüde isteyerek aldığın hakkında farklı düşünceler uyandırabilir.",
+        "Henüz pişmemiş eti görmek sende iştah yerine rahatsızlık uyandırıyorsa, gündelik hayatında uğraşmak istemediğin ama önünde duran bir mesele aklına gelebilir. Örneğin bir iş arkadaşından yarım kalmış bir dosya devralmış veya evde bekleyen bir onarımı üstlenmiş olabilirsin. Rüyada o malzemeyi pişirmeyi sürdürmen, işi başlangıçta sevmediğin halde tamamlamak istemene benzer. Öte yandan hazırlık sırasında heyecan duyduysan, kendi becerini denemek ve sonunda yaptığın işten memnun olmak senin için daha önemli olabilir.",
+        "Çiğ etin hangi durumda olduğu yorumu değiştirir. Donmuş bir parçayı çözülmeden ocağa koyduysan, daha ilk aşama bitmeden sonraki aşamaya geçmiş olma hissi öne çıkar. Küçük parçalara ayırıp yavaşça pişirdiysen, karmaşık görünen bir konuyu bölümlere ayırmak sana kolaylık sağlıyor olabilir. Çiğ kısmın ortada kalması ise dışarıdan bitmiş görünen bir işin içinde hâlâ eksik olan bir şeyi fark etmeye benzer. Böyle bir ayrıntı varsa rüyanın sonunda eksikliği kimin gördüğünü de hatırlamaya çalış.",
+        "Hazırlığın kimin için yapıldığı, çiğ etin durumundan bağımsız bir ayrıntıdır. Kendin için yemek pişiriyorsan hangi kararı yalnız başına vermek istediğin üzerinde düşünebilirsin. Bir arkadaşın yardım ediyorsa iş bölümünün nasıl yürüdüğünü hatırla. Malzemeyi sen hazırladığın halde herkes sonucu başka birine bağlıyorsa, emeğinin görünürlüğü hakkında bir kırgınlık yaşamış olabilirsin. Bir öğrenci için bu sahne bir teslim tarihini, çalışan biri içinse tamamlanmamış bir görevi çağrıştırabilir. Bunlar kişilerin yaşam koşullarına göre değişen olasılıklardır.",
+        "Aynı hazırlığın tekrarlandığı rüyalarda sonuç aşamasına ulaşıp ulaşmadığına bakmak faydalı olabilir. Her seferinde eti ocağa koyup daha pişmeden uyanıyorsan, gündüzleri sürekli yarım bıraktığın bir uğraş dikkatini çekebilir. Bir gün piştiğini, diğer gün çiğ kaldığını görüyorsan, bu değişikliğin yanında hislerinin nasıl değiştiğini de kaydet. Tekrar eden görüntü, mutlaka çözülememiş ciddi bir sorun yaşadığını göstermez. Yakın zamanda mutfakta geçirdiğin uzun bir günün veya yemek hazırlığı hakkında düşündüğün bir ayrıntının belleğinde yer etmesi de mümkündür.",
+        "Bazen hazırlık sırasında çıkan sesler ve kokular görüntünün kendisinden daha belirgindir. Tavanın cızırtısı, yemeğin ilerlediğini anlayabildiğin bir geri bildirim gibidir. Ateşi açtığın halde hiçbir ses çıkmıyorsa, yaptığın çabanın sonucunu henüz göremediğin bir durumu hatırlayabilirsin. Pişerken yayılan kokunun hoşuna gitmesi, henüz sonuca varmadan da yaptığına güvenmekle ilişkilendirilebilir. Koku seni rahatsız etmişse, sonucun iyi görünmesi için kendini zorladığın bir çalışma hakkında düşünmek isteyebilirsin. Bu duyusal ayrıntılar rüyayı kişiselleştirir.",
+        "Uyandığında önce etin başlangıçtaki halini, sonra senin yaptığına en belirgin tepkiyi anımsa. Eti pişirmeyi kendi isteğinle seçip seçmediğini düşün. Başka biri seni acele ettirdiyse bu kişinin varlığının sende bıraktığı hissi not et. Son olarak yemeği tamamlayınca onu paylaşmak mı, kenara bırakmak mı istediğini hatırla. Bu üç ayrıntı hazır olmayan bir işi bitirme, zamanı kendi hızına göre ayarlama ve yaptığın işin sonucuyla ne yapmak istediğin gibi ayrı konuları birbirinden ayırmana yardımcı olabilir.",
+        "Türk ev mutfağında etin hazırlığı kimi zaman alışverişten sofraya kadar birden fazla kişinin katkısıyla ilerler. Birinin malzemeyi getirmesi, bir başkasının doğraması ve diğerinin pişirmesi gibi sahneler bu deneyimden gelebilir. Bir evde hangi işi kimin yapacağına ilişkin alışkanlıklar başka bir evde farklıdır ve kimsenin cinsiyeti bu görevleri belirlemek zorunda değildir. Rüyadaki hazırlığı yorumlarken de işin kime ait olması gerektiği üzerinden değil, senin o sırada ne yapmayı seçtiğin ve bundan nasıl etkilendiğin üzerinden düşünmek daha anlamlıdır."
+      ],
+      "variants": [
+        [
+          "Rüyada çiğ eti tavada pişirmek",
+          "Tavanın yüzeyinde etin hızla renk değiştirmesi, kısa sürede fark edebildiğin bir gelişmeyi çağrıştırabilir. Parçaların bazıları çiğ kalıyorsa, hızlı ilerlemenin her bölümde aynı sonucu vermediğini gördüğün bir gündelik işi düşünmek isteyebilirsin."
+        ],
+        [
+          "Rüyada çiğ eti fırına vermek",
+          "Fırının kapağını kapatıp beklemek, bir hazırlığı tamamladıktan sonra artık sürekli müdahale edemediğin bir aşamayı hatırlatabilir. Kapağı durmadan açıyorsan, zaman geçmesine izin vermekte zorlandığın bir işi kendi deneyiminle karşılaştırabilirsin."
+        ],
+        [
+          "Rüyada çiğ eti haşlamak",
+          "Suyun yavaşça kaynamasını beklerken etin ne durumda olduğunu görememek, ilerleyişi dışarıdan izlenemeyen bir çalışmayı anımsatabilir. Pişirme suyunun rengini kontrol ediyorsan, sonucu henüz görmeden küçük değişiklikleri takip ediyor olabilirsin."
+        ],
+        [
+          "Rüyada donmuş çiğ et pişirmek",
+          "Dışı ısınıp içi hâlâ donmuş kalan et, birbirini takip etmesi gereken iki aşamanın karışmasını düşündürebilir. Başlamadan önce gerekli hazırlığa yeterince vakit ayırmadığın bir görev aklına geliyorsa, o görevin koşullarını hatırlayabilirsin."
+        ],
+        [
+          "Rüyada çiğ eti doğrayıp pişirmek",
+          "Büyük parçayı önce keserek küçük porsiyonlara ayırman, başlangıçta gözünde büyüyen bir çalışmayı daha yönetilebilir hale getirme isteğine benzeyebilir. Her parçanın eşit olmasına uğraşıyorsan, iş bölümünde adalet veya düzen senin için önemli olabilir."
+        ],
+        [
+          "Rüyada çiğ eti baharatlayıp pişirmek",
+          "Baharat seçmek, hazır bir tarifin içinde bile kendi tercihlerine yer açtığını düşündürebilir. Başkasının istediği tadı yakalamaya çalışıyorsan, onun beklentileri ile kendi beğenin arasındaki farkı hatırlamak rüyanın senin için anlamını belirginleştirebilir."
+        ],
+        [
+          "Rüyada çiğ etin içinin pişmemesi",
+          "Dışı tamamlanmış gibi görünen bir parçanın kesildiğinde çiğ çıkması, bitirdiğini sandığın bir işte fark ettiğin eksiklikleri çağrıştırabilir. Birinin bunu görmesinden çekiniyorsan, eksik yapmaktan çok değerlendirilmeye ilişkin kaygın ön planda olabilir."
+        ],
+        [
+          "Rüyada çiğ etin pişerken küçülmesi",
+          "Başlangıçta büyük görünen bir parçanın küçülmesi, beklediğin sonuç ile elde ettiğin miktarın farklı olmasına benzetilebilir. Yine de sofraya yettiğini görüyorsan, ilk beklentinin gereksiz yere yüksek olduğunu fark etmiş olabilirsin."
+        ],
+        [
+          "Rüyada çiğ et pişirirken kötü koku almak",
+          "Malzemenin kokusundan rahatsız olman, başlamadan önce gözden kaçırdığın bir ayrıntıyı çalışma sırasında fark etmeye benzer. Pişirmeyi durdurduysan, istemediğin bir sonucu sürdürmek zorunda hissetmediğin bir anı düşünmek sana anlamlı gelebilir."
+        ],
+        [
+          "Rüyada çiğ eti mangalda pişirmek",
+          "Açık havada közün hazırlanması ve etin sırayla yerleştirilmesi, ortak bir etkinlikte farklı işleri koordine etmekle ilişkilendirilebilir. Çevrendekilerin sana katılması ile yalnızca yemeği beklemesi arasında hissettiğin fark, rüyanın sosyal tarafını gösterebilir."
+        ],
+        [
+          "Rüyada birinin verdiği çiğ eti pişirmek",
+          "Başkasından aldığın malzemeyi kendi yöntemlerinle hazırlamak, sana bırakılmış bir işi nasıl sahiplendiğini düşündürebilir. Parçayı seçme hakkın yoksa, kendi kararlarının hangi aşamada başladığı ve hangi aşamada başkasına bağlı olduğuna dikkat edebilirsin."
+        ],
+        [
+          "Rüyada çiğ et pişirirken ocağın sönmesi",
+          "Hazırlığın ortasında ısının kesilmesi, kontrolün dışında gelişen bir kesintiyi çağrıştırabilir. Yeniden ateşi yakmak için yardım araman ile yemeği olduğu gibi bırakman, gündelik sorunlara verdiğin farklı tepkileri hatırlatabilecek iki ayrı sahnedir."
+        ],
+        [
+          "Rüyada çok miktarda çiğ et pişirmek",
+          "Birden fazla tencereyi aynı anda kontrol etmen, görevlerin sayısı arttığında dikkatini nasıl bölüştürdüğünü düşündürebilir. Her şeyin aynı saatte hazır olması gerekiyorsa, bir etkinliğin bütün hazırlığını üstlendiğin zamanlardaki baskı rüyaya yansımış olabilir."
+        ],
+        [
+          "Rüyada çiğ eti pişirip tadına bakmak",
+          "İlk lokmayla beklediğin sonucu karşılaştırman, yaptığın işi başkalarının değerlendirmesine sunmadan önce kendin kontrol etmek istemene benzeyebilir. Tadını beğenmediğinde yaptığın küçük değişiklikler, bir yanlışlığı düzeltmeye ne kadar istekli olduğunu düşündürebilir."
+        ],
+        [
+          "Rüyada çiğ eti pişmeden ocaktan almak",
+          "İşin ortasında pişirmeyi bırakmak, başlangıçta kabul ettiğin bir uğraşı sonradan yeniden değerlendirmeyi çağrıştırabilir. Acele ettiğin için mi yoksa artık o yemeği istemediğin için mi durduğun, sahnenin sende bıraktığı duyguyu değiştirebilir."
+        ]
+      ],
+      "faq": [
+        [
+          "Rüyada çiğ et pişirmek ne anlama gelir?",
+          "Çoğunlukla tamamlanmamış bir hazırlığın nasıl ilerlediği üzerine düşündüren bir sahne olarak okunabilir. Başlangıçtaki çiğ malzemenin sonunda nasıl değiştiğini hatırla. Yakın zamanda becerilerini kullanarak sonuçlandırmak istediğin bir iş varsa bu rüya o işin yarattığı beklentiyle bağlantılı olabilir."
+        ],
+        [
+          "Rüyada çiğ et pişirmek iyi mi kötü mü?",
+          "Tek başına iyi veya kötü olarak sınıflandırılabilecek bir rüya değildir. Yemeğin hazırlanması sırasında kendini rahat hissetmek, yaptığın işten memnuniyet duymana benzerken sürekli yetiştirememek, acele baskısını hatırlatabilir. Bu iki duygu da gelecekte yaşayacağın bir olay hakkında kesin bilgi vermez."
+        ],
+        [
+          "Rüyada çiğ et pişirmek ile et yemek arasında fark var mı?",
+          "Evet, iki sahnede dikkatin yöneldiği aşama farklıdır. İlkinde malzemeyi hazırlamak, ne kadar zaman ayıracağını seçmek ve sonucu beklemek önemlidir. İkincisinde ise hazır bir yemeği tatma deneyimi öne çıkar. Rüyanda hangisinin daha uzun sürdüğünü düşünmek yorumunu ayrıntılandırabilir."
+        ],
+        [
+          "Rüyamda çiğ et pişirdim, ne yapmalıyım?",
+          "Özel bir şey yapman gerekmez. İstersen hazırlığın sonunda neler olduğunu ve sana eşlik eden kişileri kısa bir notla kaydedebilirsin. Gün içinde bitiremediğin bir işin aklına gelmesi halinde, rüyayı bir talimat olarak değil o işle ilgili duygularını fark etmek için kullanabilirsin."
+        ],
+        [
+          "Neden tekrar tekrar rüyada çiğ et pişiriyorum?",
+          "Tekrar eden bu görüntü, aynı hazırlık aşamasını gündüzleri sık yaşamanla ilgili olabilir. Örneğin evde düzenli olarak yemek yapıyor veya her hafta aynı türden bir görevi tamamlıyor olabilirsin. Rüyanın her seferinde aynı yerde bitip bitmediğini not etmek değişen ayrıntıları görmeni sağlar."
+        ],
+        [
+          "Rüyada çiğ et pişirmek bir şeyin habercisi mi?",
+          "Hayır, bu görüntü yaklaşan bir kazanç, kayıp veya başka bir olayın kanıtı değildir. Pişirme sırasında bir şeyin beklediğinden farklı gerçekleşmesi bile geleceğe ilişkin bilgi taşımaz. Rüyanın anlamını arıyorsan, gerçek hayattaki hazırlıklarının sana neler hissettirdiğine odaklanmak daha yerinde olur."
+        ]
+      ],
+      "match": [
+        "çiğ et pişirmek",
+        "çiğ et pişirdim",
+        "çiğ eti pişirmek",
+        "çiğ et haşlamak",
+        "donmuş et pişirmek"
+      ]
+    },
+    "en": {
+      "name": "Cooking raw meat",
+      "title": "Dreaming of cooking raw meat",
+      "short": "Dreaming of cooking raw meat may reflect how you handle an unfinished task, particularly when effort and timing matter more than the outcome itself.",
+      "meaning": [
+        "A dream about cooking raw meat puts the starting material at the center of the scene. In everyday symbolic readings, turning an uncooked ingredient into a meal can represent making something usable out of an incomplete situation. Think of opening a package of ingredients before knowing whether dinner will turn out well. Your attention may be on the initial responsibility you have accepted rather than the satisfaction of having something ready to serve.",
+        "The emotional atmosphere matters when dreaming of cooking raw meat. You might feel perfectly comfortable preparing it, or you might dislike touching it and wish someone else would take over. The first experience could fit a task that requires familiar skills, while the second might bring to mind a responsibility you would rather avoid. Consider whether anyone asked you to do the preparation or whether you decided to start it yourself.",
+        "One useful approach to cooking raw meat dream meaning is to notice the contrast between the beginning and the end. A frozen piece that never thaws presents a different problem from several small pieces that cook evenly. The former may bring to mind a project whose prerequisites aren't ready. The latter could reflect the satisfaction of reducing a complicated task into parts that are easier to finish.",
+        "Who gets to decide when the food is ready can be just as important as who cooks it. Perhaps someone keeps telling you to hurry even though you're the person standing at the stove. A dream like that can resemble the frustration of being held to a deadline that you didn't choose. In a shared household, it might also recall a disagreement about how responsibilities are assigned, rather than a problem with the food itself.",
+        "When this scene comes back on several nights, compare its endings. In one version you might sit down to eat, while in another you wake up before the raw center changes. Those details may help distinguish ordinary repetition from an ongoing concern about finishing something. Repeated dreams are not automatically evidence of distress. Regularly handling the same ingredients in your waking life may be enough to explain why they appear again.",
+        "The sensory details can give you a more personal point of reference. A sizzling sound may be satisfying because it lets you tell that something is changing. A silent pan may leave you unsure whether the heat is working. Think of any task you have recently started without immediate feedback, and compare the feeling rather than assuming the food itself has a fixed symbolic significance.",
+        "Food preparation also has a social context. In many Turkish households, as elsewhere, several people contribute to a meal, with one person shopping and another doing the cooking. Those arrangements vary widely from home to home. If you dreamed about handling an ingredient someone handed you, consider whether taking over their work felt collaborative or whether you wished you had a greater say in the preparation."
+      ],
+      "variants": [
+        [
+          "Frying raw meat in a pan",
+          "Watching the outside change color within seconds might recall a task that offers quick feedback. If some pieces are still uncooked while others are ready, you may be thinking about uneven progress across different parts of a project."
+        ],
+        [
+          "Putting raw meat in the oven",
+          "Once the door closes, you have fewer opportunities to see what's happening to the food. Repeatedly checking through the glass may resemble the difficulty of letting an ongoing process run without constantly measuring its results."
+        ],
+        [
+          "Boiling uncooked meat",
+          "A pot of water hides much of the ingredient from view as it cooks. That may feel familiar if you have recently made a decision and must now wait for developments you cannot observe directly."
+        ],
+        [
+          "Cooking meat while it is still frozen",
+          "The mismatch between a warming exterior and a cold center might recall starting a second stage before the first one was complete. Notice whether the rush came from your own impatience or someone else's instructions."
+        ],
+        [
+          "Cutting raw meat before cooking",
+          "Dividing a large piece into manageable portions might resemble making a practical plan for a demanding task. If you are dividing it among several people, the dream might also recall a recent discussion about sharing work fairly."
+        ],
+        [
+          "Seasoning raw meat",
+          "Choosing the ingredients for a marinade gives you a say in how the meal will turn out. Following somebody else's instructions exactly may feel different from being allowed to experiment with a flavor of your own."
+        ],
+        [
+          "Finding an uncooked center",
+          "Discovering an unexpected raw section after slicing the meat might recall checking work you thought was finished. Your response to the discovery, whether calmly fixing it or worrying about what others will think, adds context."
+        ],
+        [
+          "Watching the meat shrink as it cooks",
+          "Seeing a smaller result than expected may bring to mind a recent change in your expectations. If there is still enough food for everyone, the scene could also reflect relief that a smaller outcome is sufficient."
+        ],
+        [
+          "Noticing an unpleasant smell",
+          "An unexpected smell can change your entire attitude toward the preparation. If you stop cooking, that decision might resemble reconsidering something you had already agreed to do after noticing a problem you hadn't anticipated."
+        ],
+        [
+          "Grilling raw meat outdoors",
+          "Preparing food on a grill can turn cooking into a shared activity. Notice whether others help you look after the food or simply watch, especially if you have recently organized an event with several people attending."
+        ],
+        [
+          "Cooking meat given to you by someone",
+          "Working with an ingredient that somebody else selected may recall a responsibility you inherited. How much freedom you have to change the recipe can resemble the amount of discretion you have been given over that responsibility."
+        ],
+        [
+          "Losing heat halfway through cooking",
+          "A suddenly cold stove might bring to mind an interruption outside your control. Your attempts to resume the preparation may resemble how you respond when equipment, schedules, or somebody else's availability changes an existing plan."
+        ],
+        [
+          "Preparing a large quantity of raw meat",
+          "Managing multiple uncooked portions may reflect the concentration required when several tasks need attention at the same time. Remember whether you had enough room and assistance to prepare everything or were trying to work alone."
+        ],
+        [
+          "Tasting the meat after cooking",
+          "The first taste may bring to mind evaluating something you have made before sharing it with other people. If you decide it needs further work, the scene may recall a revision you are comfortable making yourself."
+        ],
+        [
+          "Taking the meat off the stove too early",
+          "An interrupted preparation can bring to mind a decision to stop work before reaching an expected result. The important distinction may be whether you felt forced to quit or realized you no longer wanted the outcome."
+        ]
+      ],
+      "faq": [
+        [
+          "What does it mean when you dream about cooking raw meat?",
+          "It may reflect your feelings about preparing something that is not yet complete. The raw ingredient highlights the work that still needs to happen. Your own experiences of planning, waiting, and handling responsibilities are better clues than a fixed symbolic definition."
+        ],
+        [
+          "Is dreaming about cooking raw meat good or bad?",
+          "Neither interpretation follows automatically from the image. Cooking comfortably may feel satisfying, whereas finding the food unfinished may feel frustrating. Look at those experiences alongside recent events in your life without treating the dream as a forecast of either success or failure."
+        ],
+        [
+          "Is cooking raw meat different from dreaming of eating meat?",
+          "Yes. Cooking focuses on the preparation and decisions that come before a meal is ready. Eating focuses more on the experience of receiving or tasting the finished dish. If both events occurred, consider which part of the dream seemed most significant to you."
+        ],
+        [
+          "Why do I keep dreaming about cooking raw meat?",
+          "The scene may return because food preparation is familiar or because a particular aspect of finishing tasks has been on your mind. You could note whether your dream always ends before the meal is ready or whether the outcome changes between nights."
+        ],
+        [
+          "Does dreaming about cooking raw meat mean something will happen?",
+          "No. Neither the ingredient nor the cooking process provides reliable information about future events. If the scene makes you think of a project you are working on, you can reflect on that project without assuming the dream predicts what will happen next."
+        ],
+        [
+          "What if I felt uncomfortable handling the raw meat?",
+          "That feeling may matter more to your interpretation than the type of meat you were cooking. You might recall a recent unpleasant chore that required your attention. It may also reflect a familiar sensory dislike with no broader connection to other concerns."
+        ]
+      ],
+      "match": [
+        "cooking raw meat",
+        "cook raw meat",
+        "uncooked meat",
+        "frying raw meat",
+        "grilling raw meat"
+      ]
+    }
+  }
+]

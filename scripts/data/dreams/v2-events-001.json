@@ -1,0 +1,1428 @@
+[
+  {
+    "id": "giving-out-money",
+    "cat": "events",
+    "tier": "A",
+    "published": "2026-12-16",
+    "related": [
+      "money",
+      "coins",
+      "paper-money",
+      "wallet"
+    ],
+    "tr": {
+      "name": "Para dağıtmak",
+      "title": "Rüyada para dağıtmak",
+      "match": [
+        "para dağıtmak",
+        "para dağıttım",
+        "para dağıtıyorum",
+        "para paylaştırmak",
+        "para dağıtıyordum"
+      ],
+      "short": "Rüyada para dağıtmak, elindeki imkânı kimlerle paylaşmak istediğini ve bu paylaşımın ölçüsünü kendin belirlediğinde ya da başkasına bıraktığında nasıl hissettiğini düşündürebilir.",
+      "meaning": [
+        "Rüyada para dağıtmak halk arasındaki yorumlarda eli açıklıkla ilişkilendirilir. Buradaki ayrıntı, paranın tek bir kişiye verilmesinden çok birkaç kişi arasında nasıl bölündüğüdür. Herkesin avucuna birer bozukluk bıraktıysan önem verdiğin şey kimsenin unutulmaması olabilir. İhtiyacı olduğunu bildiğin birine diğerlerinden fazla ayırdıysan aynı miktarı vermekle herkesi ayrı ayrı gözetmek arasındaki farkı tartıyor olabilirsin.",
+        "Cebinden çıkardığın banknotları isteyerek uzatırken duyduğun rahatlığı düşün. O para üzerinde karar verebildiğini hissetmek, bir arkadaşına tam ihtiyacı olan anda destek olmanın sevincini canlandırabilir. Karşında hiç eksilmeyen bir sıra varsa elini her cebine atışında farklı bir duygu belirebilir. Başlangıçta isteyerek paylaştığın bir şeyin giderek senden beklenen bir göreve dönüşmesi seni yormuş olabilir.",
+        "Parayı masanın ortasına bırakmakla tek tek insanların eline saymak farklı yakınlıklar kurar. Ortaya bıraktığında kimin ne kadar aldığını görmeden kalkıp gidebilirsin. Elden verirken herkesle kısa da olsa göz göze gelirsin. Özellikle biri elini açmadıysa o küçük duraksama, yardım teklifinin karşı tarafta nasıl karşılanacağını bilemediğin bir anı geri getirebilir.",
+        "Bir evin masraflarını başkalarıyla paylaşıyorsan böldüğün paranın çok gündelik bir karşılığı olabilir. Ay sonunda hesap kapatırken kimin fazla ödediğini akılda tutmak da emek ister. Bir etkinlik için bütçe yönetiyorsan rüyadaki para senin cebinden çıkıyor gibi görünse bile birkaç kişinin sana bıraktığı sorumluluğu temsil edebilir. Burada önemli ayrım, kaynağın sahibiyle bölüşümü üstlenen kişinin aynı olup olmadığıdır.",
+        "Dağıttığın miktar her gece değişiyor ama sıra bir türlü bitmiyorsa tekrarın merkezinde sayıdan çok bekleyen gözler bulunabilir. Sıranın sonunda tanıdığın biri varsa ona ulaşana kadar cebinde ne kalacağını hesaplayabilirsin. İlk kişiye arkasında kaç kişinin daha beklediğini bilmeden verdiğin miktarla en son kişiye ayırdığın miktar arasındaki fark, sonradan gördüğün ihtiyaçları düşündürebilir.",
+        "Sabah aklına gelen ilk yüzü ve parayı sayarken durduğun yeri hatırla. Kimin payını ayırdığını, kendin için bir miktar bırakıp bırakmadığını düşün. Dağıtım bittiğinde cebin boş olsa da için rahatsa paylaşmaya zaten karar vermiş olabilirsin. Elinde para kaldığı halde sırada birinin unutulduğunu düşünüyorsan seni meşgul eden konu ne kadar verdiğinden çok kime ulaşamadığındır.",
+        "Çocukken bir büyüğün elinden harçlık aldıysan zihninde o anın kendine özgü bir düzeni olabilir. Bazen herkesin gözü önünde dağıtılır, bazen kimse görmeden bir cebin içine bırakılır. Rüyanda parayı dağıtan kişi olarak o anıyı öteki taraftan yaşaman mümkün. Verirken hangi sözü söylemeye çalıştığın, geçmişte kendine nasıl seslenildiğini de hatırlatabilir."
+      ],
+      "variants": [
+        [
+          "Rüyada çocuklara para dağıtmak",
+          "Çocukların avuçlarını sırayla açması, en arkada bekleyeni de görme isteğini belirginleştirebilir. Son çocuğa bozukluk kalmayınca kendi cüzdanını karıştırman, verdiğin sözün küçük bir ayrıntısını bile tamamlamak için gösterdiğin özeni hatırlatabilir."
+        ],
+        [
+          "Rüyada para dağıtırken bozukluk saymak",
+          "Avucunda aynı değerde paralar ararken dağıtım yavaşlıyorsa herkesin payını eşitlemek sana beklediğinden çok iş çıkarmış olabilir. Paraları önceden küçük yığınlara ayırınca rahatlaman, adil bulduğun bir düzen kurabilmenin verdiği memnuniyeti düşündürebilir."
+        ],
+        [
+          "Rüyada kâğıt para dağıtmak",
+          "İnce bir deste birkaç el değiştirince hızla küçülebilir. İlk verdiğin banknotun değerini sonradan fark ettiysen cömertlikten pişman olmak kadar, daha başta elinde ne kadar bulunduğunu bilmemen de o tedirginliğe yol açmış olabilir."
+        ],
+        [
+          "Rüyada tanımadığın insanlara para dağıtmak",
+          "Yüzlerini bilmediğin kişilerin önünde durup para verirken kimin neye ihtiyacı olduğunu soracak vaktin olmayabilir. İçlerinden biriyle konuşmaya başladığında sırayı unutman, sayıya dönüşen bir kalabalıkta tek bir kişinin hikâyesine yer açma isteğini düşündürebilir."
+        ],
+        [
+          "Rüyada arkadaşlara para dağıtmak",
+          "Bir gezi sonunda herkese artan parayı geri vermek, arkadaşlıkta hesap işini genellikle kimin üstlendiğini hatırlatabilir. Birinin kendi payını almadan masadan kalkması seni huzursuz ettiyse ona borçlu kalmamak için verdiğin önem öne çıkabilir."
+        ],
+        [
+          "Rüyada aileye para dağıtmak",
+          "Bir masada oturan yakınlarının önüne farklı tutarlar koymak kolay olmayabilir. Kimsenin ses çıkarmamasına rağmen sen açıklama yapma ihtiyacı duyduysan aile içinde verdiğin kararların nasıl anlaşılacağını önceden düşünüyor olabilirsin."
+        ],
+        [
+          "Rüyada sokakta para dağıtmak",
+          "Kaldırımda kısa bir yardım anının etrafında birden kalabalık oluşması dikkati üzerine çekebilir. Dağıtmaya daha sakin bir köşede devam etmek istemen, elindeki imkânı paylaşırken başkalarının bakışına maruz kalmama isteğinle ilgili olabilir."
+        ],
+        [
+          "Rüyada zarf içinde para dağıtmak",
+          "Zarfları kapatmadan üzerlerine tek tek ad yazman, herkesin kendi payını başkasına göstermeden almasını sağlayabilir. Son anda bir ismi yanlış yazdığını görmen ise karşı tarafı incitmeden bu karışıklığı düzeltmeye çalıştığın bir anı aklına getirebilir."
+        ],
+        [
+          "Rüyada son paranı dağıtmak",
+          "Avucundan son parça da çıktıktan sonra eve nasıl döneceğini hatırlamak, başkalarına ayırdığın pay içinde kendi ihtiyacını unuttuğun bir günü çağrıştırabilir. Dönüş biletini önceden cebine koymuşsan aynı boş avuç sende hafiflik bırakabilir."
+        ],
+        [
+          "Rüyada kendi paran yerine başkasının parasını dağıtmak",
+          "Sana verilen kesenin içinden ödeme yaparken her verdiğini kayda geçirmek istemen, emanet taşımanın ağırlığını hissettirebilir. Kimsenin makbuz istememesi işi kolaylaştırsa da sen kendi hesabını kapatabilmek için saymaya devam etmiş olabilirsin."
+        ],
+        [
+          "Rüyada parayı havaya saçarak dağıtmak",
+          "Banknotlar havalandığında kimin eline ne geçeceğini artık belirleyemezsin. Bu görüntü seni güldürdüyse dağıtma işini bir oyuna dönüştürmüş olabilirsin, yerde birinin eli boş kaldıysa gösterişli bir paylaşımın herkese ulaşmamasına üzülmüş olabilirsin."
+        ],
+        [
+          "Rüyada para dağıtırken sıranın bozulması",
+          "Öndeki kişi dönüp ikinci kez elini uzattığında arkadakilerin payını korumak için araya girmen gerekebilir. Verdiğin paradan çok kimin daha önce aldığını hatırlamaya çalışman, düzeni sürdürmenin de başlı başına bir iş olduğunu düşündürebilir."
+        ],
+        [
+          "Rüyada sessizce para dağıtmak",
+          "Parayı verirken kimsenin adını söylememek ya da yüzüne uzun uzun bakmamak, karşı tarafın rahatını gözetmekle ilgili olabilir. Bir teşekkür beklemeden uzaklaşabilmek sana iyi geldiyse bu kısa karşılaşmanın kendi içinde tamamlandığını hissetmiş olabilirsin."
+        ],
+        [
+          "Rüyada maaş günü para dağıtmak",
+          "Çalışanların adını okuyup zarflarını vermek, yaptıkları işin karşılığını zamanında almalarına verdiğin önemi canlandırabilir. Bir zarfı bulamayınca dağıtımı durdurman, hesabı eksik kalan kişinin kalabalıkta görünmez olmasını istemeyişine benzeyebilir."
+        ],
+        [
+          "Rüyada para dağıtıp geri toplamak",
+          "Payları verdikten sonra hesapta bir hata bulman, sevindirdiğin kişilerden yeniden bir şey istemenin zorluğunu öne çıkarabilir. Hatayı seninle birlikte hesaplayan biri varsa para toplamaktan çok mahcup olduğun anda yanında durulması aklında kalabilir."
+        ],
+        [
+          "Rüyada yabancı para dağıtmak",
+          "Üzerindeki rakamı okuduğun halde banknotun neye yettiğini bilmemen karar vermeni zorlaştırabilir. Parayı alan kişinin sana değerini açıklaması, paylaşırken tek başına tahmin yürütmek yerine karşıdakinin bilgisinden yararlandığın bir anı hatırlatabilir."
+        ],
+        [
+          "Rüyada bir sofrada para dağıtmak",
+          "Yemekten sonra masada kalan parayı bölerken kimin ne ödediği unutulduysa sohbetin havası değişebilir. Hesabı hatırlayan birinin küçük bir not çıkarması, uzun süreceğini düşündüğün bir anlaşmazlığın basit bir kayıtla çözülebilmesinin rahatlığını taşıyabilir."
+        ],
+        [
+          "Rüyada ödül olarak para dağıtmak",
+          "Kazananlara paylarını verirken son sıradaki kişinin de alkışlanmasını beklemen, emeğin nasıl görünür kılındığına verdiğin önemi düşündürebilir. Rüyada cebinden çıkan para geri gelse bile sahneden inerken sana gülümseyen o yüz aklında kalabilir."
+        ]
+      ],
+      "faq": [
+        [
+          "Rüyada para dağıtmak ne anlama gelir?",
+          "Paylaşma kararının sende nasıl bir duygu bıraktığıyla ilgili olabilir. Paranın miktarını önceden belirlemiş olmanla yanına gelen herkes için yeniden karar vermen aynı yükü taşımaz. Dağıtım sırasında en uzun kimin önünde durduğunu hatırlarsan nerede tereddüt ettiğini daha kolay anlayabilirsin."
+        ],
+        [
+          "Rüyada para dağıtmak iyi mi kötü mü?",
+          "Bunu belirleyen, dağıtımın senin için ne ifade ettiğidir. Ortak bir birikimi sonunda sahiplerine vermek rahatlatıcı olabilir. İstemediğin halde senden herkese para vermen bekleniyorsa aynı hareket sende kırgınlık bırakabilir. Verdiğin miktarın büyüklüğü tek başına o duyguyu açıklamaz."
+        ],
+        [
+          "Rüyamda para dağıttım, ne yapmalıyım?",
+          "Para hakkında hemen bir karar vermen gerekmez. İstersen verdiğin kişinin yüzünü ve ondan duymayı beklediğin sözü hatırla. Bir teşekkür beklerken asıl duymak istediğin şeyin yükü artık tek başına taşımayacağın olduğunu fark edebilirsin. Bu ayrım, rüyanın sende kalan kısmını daha iyi anlatabilir."
+        ],
+        [
+          "Aynı kişilere tekrar tekrar para dağıtmak ne demek?",
+          "Aynı topluluk içinde üstlendiğin düzenli bir sorumluluk aklına geliyor olabilir. Arkadaş buluşmalarında hesabı bölmek ya da evde ortak masrafları takip etmek gibi işler rüyada da aynı kişileri bir araya getirebilir. Her seferinde dağıtıma kimin yardım ettiği değişiyorsa o fark üzerinde durabilirsin."
+        ],
+        [
+          "Rüyada dağıttığım parayı birinin almaması ne anlama gelir?",
+          "Uzatılan elin karşılıksız kalması yardım teklifinin nasıl karşılandığıyla ilgili tereddüdünü düşündürebilir. Karşındaki kişi gülümseyerek geri çevirdiyse kendi payını başkasına bırakmak istiyor gibi görünmüş olabilir. Yüzünü çevirip uzaklaştıysa ona ulaşmak için başka bir yol arama isteğin aklında kalmış olabilir."
+        ],
+        [
+          "Para dağıtmak yakında elime para geçeceğini gösterir mi?",
+          "Bu sahneden gelecekteki kazancını çıkaramazsın. Rüya sana daha çok, elinde kullanabileceğin bir kaynak olduğunu düşündüğünde ilk olarak kimi hesaba kattığını anlatabilir. Gerçekte hiç beklemediğin bir para rüyada cebindeyse merak uyandıran ayrıntı, onu harcama ya da saklama yerine bölüştürmeyi seçmiş olmandır."
+        ]
+      ],
+      "note": "Parayı dağıttıktan sonra verilen yazılı bir listeyle karşılaştıysan hesabı kafandan yürütmek zorunda kaldığın anı da hatırla. Listenin geç gelmesi o telaşın bir parçası olabilir."
+    },
+    "en": {
+      "name": "Giving out money",
+      "title": "Dreaming of giving out money",
+      "match": [
+        "giving out money",
+        "handing out money",
+        "distributing money",
+        "handing out cash"
+      ],
+      "short": "A dream about giving out money can reflect how you choose people's shares and how it feels when others count on your decisions.",
+      "meaning": [
+        "In a folk reading, an open hand can suggest hospitality. But a dream about giving out money adds a question of distribution to that image. You may have plenty for the first person in line and still be counting the faces farther back. That moment of looking up can turn a simple gift into a responsibility.",
+        "If you're dreaming of giving out money, recall whether anyone asked you to do it. Passing around a refund after a group trip can feel like finishing a job well. Finding a crowd outside your door with their hands already out may feel uncomfortable, even when you like everyone in the crowd.",
+        "One way to find a giving out money dream meaning that fits is to notice the denominations. Five identical bills make it easy to give five people equal shares. One large bill for a group leaves someone in charge of getting change. A surprising amount of the feeling may belong to that extra errand.",
+        "If you manage tips at work, you may recognize the close attention people pay to a little pile of cash. If you have childhood memories of relatives pressing coins into your hand, the same scene might have a much more playful air. Consider which role felt familiar and which one you were trying out.",
+        "Repeated payouts can take on a rhythm. Perhaps the cash keeps reappearing, but you never get as far as the friend at the back. Compare the point where each dream ends. A recurring interruption can tell you something about whom you wish you had more time to notice.",
+        "Try tracing a single bill from your wallet into somebody else's pocket. Recall whether you named an amount, waited for thanks or turned straight to the next person. The part that felt unfinished may have happened after the cash had already changed hands."
+      ],
+      "variants": [
+        [
+          "Giving children pocket money",
+          "The smallest child may be more interested in the shiny coin than in how much it buys. Remembering that face can bring back a kind of pleasure that doesn't depend on getting the amounts exactly equal."
+        ],
+        [
+          "Dividing a stack of bills",
+          "Counting bills into even piles makes fairness visible at a glance. If one bill stuck to another, the time you spent correcting it may reflect how much you wanted everyone to trust the split."
+        ],
+        [
+          "Handing out coins from a jar",
+          "A jar saved over many months takes time to empty. Listening to the last few coins roll around the glass might bring back how much work went into accumulating what you're now sharing."
+        ],
+        [
+          "Giving money to strangers",
+          "You have little information about the people coming forward. Feeling relieved when one person tells you what they need may reflect a wish to take some of the guesswork out of giving."
+        ],
+        [
+          "Returning money to friends",
+          "Paying people back after a shared outing can make an enjoyable occasion feel complete. Having one friend leave before you can settle up may explain why you still felt responsible for their share."
+        ],
+        [
+          "Putting cash in envelopes",
+          "Writing a name on each envelope gives the exchange some privacy. Checking the names twice may recall your concern about embarrassing a person whose share differed from that of the others."
+        ],
+        [
+          "Tossing bills into a crowd",
+          "As soon as you let go you lose control of where the money lands. The person standing quietly outside the scramble might be the one you most wanted to reach."
+        ],
+        [
+          "Someone joining the line twice",
+          "Recognizing a face puts you in the awkward position of deciding whether to speak. Looking first at the people still waiting can reveal whose interests you were trying to protect."
+        ],
+        [
+          "Giving away your last bill",
+          "An empty pocket feels different when your ride home is already paid for. The moment you remembered bus fare might capture the difficulty of keeping your own needs in the count."
+        ],
+        [
+          "Distributing a tip jar",
+          "People who worked out of sight may have gone home before the split. Setting a share aside for someone on the early shift can reflect how readily you notice work you didn't personally witness."
+        ],
+        [
+          "Passing out another person's cash",
+          "A borrowed cash box can make even a friendly exchange feel official. Keeping the slips in order may be about wanting to explain your decisions when the owner comes back."
+        ],
+        [
+          "A recipient refusing their share",
+          "A hand closing over yours without taking the money can be unexpectedly tender. It can also leave you uncertain what kind of help the other person would actually welcome."
+        ],
+        [
+          "Running out of small change",
+          "Having plenty of money and no way to give the right amount creates a particular frustration. Calling a halt to find change could recall choosing accuracy despite some very audible impatience."
+        ],
+        [
+          "Sharing prize money",
+          "Suggesting an extra share for someone who filled in at the last minute can change the mood at the table. The discussion may matter more to you than the amount you personally took home."
+        ],
+        [
+          "Finding cash left over",
+          "A little money remaining after a payout can prompt a second look down the list. Remember whose name you checked first and whether anyone else stayed behind to help you count."
+        ]
+      ],
+      "faq": [
+        [
+          "What does it mean when you dream about giving out money?",
+          "It can reflect your part in a decision about sharing. Deciding the amounts yourself gives you a different role from passing out sealed envelopes prepared by someone else. Notice whether the people receiving them understood how much say you actually had."
+        ],
+        [
+          "Is dreaming about giving out money good or bad?",
+          "Giving can feel satisfying, awkward or both in the same scene. Paying everyone their share at the end of a long shift might leave you pleased. Discovering that somebody quietly went without could leave you wishing you had handled the split differently."
+        ],
+        [
+          "Why do I keep dreaming about giving people cash?",
+          "An arrangement you regularly manage may still occupy your attention after the money is put away. Notice whether anyone offers to take over the count. Wanting a turn on the receiving side might be about relief from responsibility as much as the cash."
+        ],
+        [
+          "Does handing out cash mean I'll become wealthy?",
+          "The scene can't predict what you'll earn. It can let you try out what you would do with money at your disposal. Buying time for a friend and giving everyone a token amount tell different stories about what you value."
+        ],
+        [
+          "Why was I hiding the money in people's pockets?",
+          "You might have wanted the recipients to find it after you left. That can spare both parties the need to say the right thing on the spot. Recall whether secrecy felt like a kindness or whether you were anxious about being seen."
+        ],
+        [
+          "What if nobody thanked me for the money?",
+          "The silence may bring up how little recognition comes with handling a group task. If you barely noticed it, making sure each person received a share might have been satisfying on its own. Your reaction matters more here than any rule of etiquette."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "getting-a-haircut",
+    "cat": "events",
+    "tier": "A",
+    "published": "2026-12-16",
+    "related": [
+      "cutting-hair",
+      "hairdresser",
+      "short-hair",
+      "mirror",
+      "scissors"
+    ],
+    "tr": {
+      "name": "Saç kestirmek",
+      "title": "Rüyada saç kestirmek",
+      "match": [
+        "saç kestirmek",
+        "saçımı kestirdim",
+        "saç kestirdim",
+        "saçlarımı kestirdim",
+        "saçımı kestiriyordum"
+      ],
+      "short": "Rüyada saç kestirmek, görünüşünde seçtiğin bir değişikliği başkasına tarif ederken ne kadar dinlendiğini ve aynadaki sonucu kendine ne kadar yakın bulduğunu düşündürebilir.",
+      "meaning": [
+        "Rüyada saç kestirmek halk arasında yenilenme isteğiyle ilişkilendirilir. Kesilen saçın bir süre eski halinde kalamayacak olması bu yoruma somut bir dayanak verir. Yine de koltuğa hangi niyetle oturduğun önemlidir. Yalnızca kırık uçları aldırmaya gittiysen sevdiğin görünümü korumaya çalışıyor olabilirsin. Yıllarca aynı yerden ayırdığın saçına ilk defa bambaşka bir biçim seçtiysen merak duygusu daha önde olabilir.",
+        "Birinin arkanda makasla durması ve senin ne yaptığını ancak aynadan izleyebilmen kendine özgü bir güven gerektirir. Görüntünü tarif edecek doğru kelimeyi ararken kuaförün elini durdurup seni dinlemesi iyi gelebilir. Tam tersine, ilk tutam yere düşünceye kadar sesini çıkaramadıysan aynada beğenmediğin kesimden önce o birkaç saniyelik suskunluğun üzerinde durmak isteyebilirsin.",
+        "Küt bir kesimde en görünür ayrıntı iki tarafın aynı hizaya gelip gelmediğidir. Katlı bir modeldeyse hareket ettikçe hangi tutamın nereye düştüğünü ancak sandalyeden kalkınca anlarsın. İlk sahnede bir kararın tam tarif ettiğin gibi uygulanmasına dikkat kesilmiş olabilirsin. İkincisinde ise istediğini söylediğin bir şeyin günlük hayattaki karşılığını henüz denemeye başlıyorsundur.",
+        "Kuaförde çalışıyorsan koltuğun öbür tarafında oturmak alıştığın denetimi bir süreliğine başkasına vermek demektir. Saçını yıllardır aynı kişiye kestiriyorsan rüyadaki yabancı kuaföre eski alışkanlıklarını baştan anlatmak yorucu gelebilir. Evde yakınlarından biriyle birbirinizin saçını düzeltiyorsanız aynı işlem gündelik bir yakınlığın parçası olabilir. Ellerindeki makas bu üç durumda benzer görünür ama aranızdaki anlaşma değişir.",
+        "Tekrar eden rüyada kesim her seferinde biraz daha kısa oluyorsa bir önceki gece nerede durulmasını istediğini hatırla. Belki belli bir boya itiraz etmiyor, her defasında yeniden sorulmasını istiyorsun. Rüya hep ense aynası tutulmadan sona eriyorsa seni meşgul eden konu henüz göremediğin sonuç da olabilir. Kesimin bitmesiyle senin onu bitmiş kabul etmen aynı ana rastlamayabilir.",
+        "Uyandığında yere düşen ilk tutamın boyunu parmaklarınla göstermeyi dene. Sonra aynı ölçüyü işlem başlamadan önce kuaföre gösterip göstermediğini düşün. Aklında net duran bir ölçüyü hiç söylememiş olmanla söylemene rağmen dikkate alınmaması arasında fark vardır. Aynanın karşısında ilk kimin bakışını aradığın da yeni haline kimin gözünden baktığını anlamana yardımcı olabilir.",
+        "Bir saç kesiminin hatırası çoğu zaman o zamanki hayatından küçük bir ayrıntıyla birlikte kalır. İlk maaşınla kendine ayırdığın bir öğleden sonrayı ya da yeni bir şehre taşındığında girdiğin ilk kuaförü hatırlayabilirsin. Rüyandaki önlüğün rengi veya lavabonun tam karşısındaki pencere sana belirli bir dükkânı çağrıştırıyorsa aynadaki modeli yorumlamadan önce o gün oraya kiminle gittiğini düşün."
+      ],
+      "variants": [
+        [
+          "Rüyada kuaförde saç kestirmek",
+          "Önlüğü bağlayan kişinin başlamadan önce senden tarif beklemesi, görünüşün hakkında konuşmak için sana ayrılmış kısa bir alan yaratabilir. Koltuğa oturunca aklındaki modeli unutman, istediğin şey netken bile bunu bir yabancıya anlatmanın güçlüğünü hatırlatabilir."
+        ],
+        [
+          "Rüyada saçını çok kısa kestirmek",
+          "Makasın ardından ensene ilk kez serin hava değmesi, seçiminin nasıl hissettirdiğini aynaya bakmadan anlamanı sağlayabilir. Elini alışkanlıkla artık orada olmayan bir tutama götürmen, istediğin bir yeniliğe bile bedeninin kendi hızında alıştığını düşündürebilir."
+        ],
+        [
+          "Rüyada saçını küt kestirmek",
+          "Aynada çene hizasında belirgin bir çizgi görmek, önceden tarif ettiğin şeklin karşılığını hemen seçebilmene izin verir. İki tarafı tekrar tekrar ölçmek istemen, verdiğin kararın kendisinden çok uygulamadaki küçük farklarla ilgilendiğin anlamına gelebilir."
+        ],
+        [
+          "Rüyada saçının yalnız uçlarını kestirmek",
+          "Parmaklarını birbirine yaklaştırıp ne kadar az alınacağını göstermek, sevdiğin biçimi koruyarak bakım yaptırma isteğini anlatabilir. Kesimden sonra çevrendekiler farkı görmese de senin tararken uçların rahat açıldığını hissetmen sana yetmiş olabilir."
+        ],
+        [
+          "Rüyada saç kestirip beğenmemek",
+          "Aynaya bakınca ağzından nezaketen bir teşekkür çıkması ama içeride başka bir sözün kalması tanıdık bir sıkışıklık yaratabilir. Rüyada sonradan dönüp neyin içine sinmediğini anlatabilmen, ilk anda söyleyemediğin şeyi kendi zamanında ifade etme isteğini düşündürebilir."
+        ],
+        [
+          "Rüyada saç kestirip beğenmek",
+          "Kuaför el aynasını tutmadan gülümsemeye başladıysan yeni biçimde kendine ait bir şeyi hemen tanımış olabilirsin. Dükkândan çıkarken vitrinin önünde durup yeniden bakman, başkasının yorumunu beklemeden duyduğun memnuniyetin küçük bir uzantısı olabilir."
+        ],
+        [
+          "Rüyada tanıdık birine saç kestirmek",
+          "Yakın bir arkadaşının evde makası eline alması, profesyonel bir randevudan farklı bir anlaşma gerektirir. Yanlış kestiği küçük bir tutama birlikte gülebildiysen sonuçtan çok aranızda hata yapmaya yetecek kadar rahatlık olması sende iz bırakmış olabilir."
+        ],
+        [
+          "Rüyada istemeden saç kestirmek",
+          "Koltuğa oturduğunda ne yapılacağının sana sorulmaması rüyanın en rahatsız edici yanı olabilir. Kalkmak istediğinde önlüğü kendi ellerinle açtığını hatırlıyorsan sesinin duyulmasını beklemekten çıkıp seçimini açıkça ortaya koyduğun an da görüntünün parçasıdır."
+        ],
+        [
+          "Rüyada aynasız bir yerde saç kestirmek",
+          "Kesimi göremeyince yalnızca dökülen tutamların boyuna ve makasın sesine dayanırsın. Kuaförün ara ara durup elinle bakmana izin vermesi, bilgiye hemen ulaşamadığın bir durumda başkasının güvenini nasıl kazandığına dair somut bir ayrıntı sunabilir."
+        ],
+        [
+          "Rüyada saçının bir yanını kestirmek",
+          "İki tarafı farklı bir model seçtiysen aynada başını sağa sola çevirmek yeni görünüşünü keşfetmenin keyifli bir parçası olabilir. Kesim yarıda kaldığı için böyle görünüyorsa aynı hareket tamamlanmasını beklediğin bir işteki huzursuzluğu taşıyabilir."
+        ],
+        [
+          "Rüyada uzun saçı omuz hizasında kestirmek",
+          "Örgünü çözmek için eskiden harcadığın süreyi hatırlarken yeni boyu iki elinle yoklaman, alışkanlıklarının da değişeceğini fark ettiğin an olabilir. Kestiğin uzunluğu saklamak için bir kurdele istemen, değişimi seçerken eski görünüşüne de değer verdiğini düşündürebilir."
+        ],
+        [
+          "Rüyada saçına kahkül kestirmek",
+          "Gözlerinin üzerindeki yeni tutam konuşurken sürekli yüzüne düşüyorsa beğendiğin bir fikrin kullanımını ilk kez sınamış olabilirsin. Onu yana tarayıp kendine uyan yeri bulman, seçtiğin modele son biçimi yine senin vermenden aldığın keyfi hatırlatabilir."
+        ],
+        [
+          "Rüyada kızının saçını kestirdiğini görmek",
+          "Çocuğunun kuaföre istediği boyu kendi eliyle göstermesi, onun adına konuşmana gerek kalmadan bir tercih yaptığını görmene izin verebilir. Senin kendiliğinden fikrini söylemek yerine yanındaki sandalyede beklemen, rüyadaki yakınlığınızın sessiz ama belirgin bir parçası olabilir."
+        ],
+        [
+          "Rüyada saç kestirirken uyuyakalmak",
+          "Makası duymayacak kadar rahatlamak, saçını emanet ettiğin kişiye duyduğun güvenle ilgili olabilir. Gözünü açtığında kesimin çoktan bitmiş olmasına içerlediysen işlemin sonucundan bağımsız olarak o değişime adım adım eşlik etmek istemiş olabilirsin."
+        ],
+        [
+          "Rüyada eski kuaförüne saç kestirmek",
+          "Yıllar önce gittiğin dükkânda kuaförün hâlâ eski modelini hatırlaması tanınmanın sıcaklığını taşıyabilir. Bu kez farklı bir kesim isteyip yıllar önce kim olduğunla bugün ne sevdiğin arasındaki farkı anlatman da buluşmanın asıl önemli yanı olabilir."
+        ],
+        [
+          "Rüyada saç kestirmeyi yarıda bırakmak",
+          "Önlük üzerindeyken birden elini kaldırıp ara istemen, düşündüğünden daha fazla saça veda ettiğini fark ettiğin anı anlatabilir. Kuaförün makası bırakıp aynayı yaklaştırması ise kararını tekrar gözden geçirmek için sana zaman tanınmasının rahatlığını hatırlatabilir."
+        ],
+        [
+          "Rüyada saç kestirdikten sonra kesilen tutamı almak",
+          "Yere düşmeden yakaladığın bir örgüyü çantana koyman, yeni görünüşünü seçerken önceki halinden küçük bir parça saklamak istemene benzeyebilir. O tutamı kendin için mi ayırdığını yoksa birine göstermek mi istediğini hatırlaman sahneye kişisel bir karşılık verir."
+        ]
+      ],
+      "faq": [
+        [
+          "Rüyada saç kestirmek ne anlama gelir?",
+          "Kendi görünüşün hakkında verdiğin bir kararın başka biri tarafından nasıl uygulandığını düşünmene yardım edebilir. Aklında kalan ayrıntı makastan önce yaptığınız konuşmaysa modelden çok sözünün ne kadar anlaşılır olduğunu önemsiyor olabilirsin. Sonucu ilk gördüğün an heyecanlandıysan merak ettiğin bir değişimi denemek öne çıkar."
+        ],
+        [
+          "Rüyada saç kestirmek iyi mi kötü mü?",
+          "Kesimin nasıl seçildiğine ve aynaya baktığında ne hissettiğine göre değişir. Gönüllü seçtiğin çok kısa bir model seni neşelendirebilir. Başkasının güzel bulduğu ama hiç istemediğin küçük bir düzeltme ise canını sıkabilir. Uzunluk tek başına iki deneyimin sende bıraktığı farkı açıklamaz."
+        ],
+        [
+          "Rüyamda saçımı kestirdim ve ağladım, bu ne demek?",
+          "Ağlamak eski görünüşüne duyduğun özlemle ya da kuaförün seni dinlemediğini düşünmenle ilgili olabilir. Gözyaşların aynayı görmeden geldiyse kesimin nasıl durduğundan önce karar üzerinde söz hakkın olup olmadığına bakabilirsin. İstediğin bir kesimden sonra da bir dönemin kapanmasına üzülmüş olabilirsin."
+        ],
+        [
+          "Rüyada hep aynı boyda saç kestirmek ne demek?",
+          "Belirli bir uzunluk sende tanıdık bir dönemi canlandırıyor olabilir. Omuzlarına ilk kez değen kısa saçla çekilmiş bir fotoğrafı hatırlıyorsan rüyadaki boyu seçmenin arkasında o güne duyduğun yakınlık bulunabilir. Her gece kuaföre aynı ölçüyü yeniden anlatmaksa anlaşılma çabanı öne çıkarabilir."
+        ],
+        [
+          "Başkasının saç kestirdiğini görmekle kendim kestirmek arasında ne fark var?",
+          "Birinde değişikliği yaşayan kişisin, ötekinde onun seçimine tanıklık ediyorsun. Yan koltukta otururken bir arkadaşının senden fikrini istemesi seni karara ortak edebilir. O aynaya memnuniyetle bakarken sen eski modelini özlediğini fark ediyorsan rüyadaki fark senin alışma sürenle ilgili olabilir."
+        ],
+        [
+          "Rüyada saç kestirmek gerçek hayatta saçımı değiştirmem gerektiğini mi gösterir?",
+          "Görünüşünü değiştirmek için rüyadan bir talimat çıkarman gerekmez. Uyanınca özellikle bir modeli merak ediyorsan rüya o merakı denemiş olmanın hissini taşımış olabilir. Günlük hayatta saçını olduğu gibi seviyorsan da rüyada bambaşka bir kesimi taşımanın nasıl geldiğini hatırlamak kendi başına yeterli olabilir."
+        ]
+      ]
+    },
+    "en": {
+      "name": "Getting a haircut",
+      "title": "Dreaming of getting a haircut",
+      "match": [
+        "getting a haircut",
+        "got a haircut",
+        "having my hair cut",
+        "getting my hair cut"
+      ],
+      "short": "Dreaming of getting a haircut can reflect how it feels to describe a change you want and trust someone else to carry it out.",
+      "meaning": [
+        "In a folk reading, cutting away length can stand for making a fresh start. A dream about getting a haircut adds another person to that scene. You can decide exactly where you want the ends to fall, yet you have to put that decision into words another person can turn into a cut.",
+        "If you're dreaming of getting a haircut, notice when your mood shifts in the chair. Perhaps you felt fine until the stylist turned you away from the mirror. Or you might have enjoyed those minutes without an audience, when the only thing anyone needed from you was a slight tilt of the head.",
+        "A haircut dream meaning can depend on small differences of scale. Losing an inch of very short hair might alter your whole outline. Taking the same inch off a long braid might barely show. Your reaction belongs to the head of hair you brought to the appointment.",
+        "For somebody who normally cuts other people's hair, sitting under the cape reverses a practiced role. If you've just moved, describing a familiar style to a new barber can bring up how much your previous one knew without asking. A home haircut with a sibling may call up a much older kind of trust.",
+        "When the appointment repeats in sleep, note which side of the mirror you're looking into at the end. You might always wake before seeing the back. Wanting that final look can be about needing a chance to approve the work as much as being anxious about how the style turned out.",
+        "Recall how you showed the length you wanted. You may have held your fingers apart, pointed to a picture or assumed the stylist remembered. Think about the first thing you wanted to say after the cape came off. The difference between your request and your response can be surprisingly precise."
+      ],
+      "variants": [
+        [
+          "Asking for a trim",
+          "Holding two fingers a small distance apart sets a clear limit. Watching to see whether the first cut respects it may recall an occasion when a small request mattered a great deal."
+        ],
+        [
+          "Getting a short bob",
+          "A blunt line makes it easy to compare the sides in a mirror. Tilting your head and being asked to sit straight again may be the funny, familiar moment that brought the scene to life."
+        ],
+        [
+          "Cutting long hair short at a salon",
+          "The sudden absence of weight at the back of your neck can register before you see a thing. You might enjoy the lightness and still reach for a hair tie out of habit."
+        ],
+        [
+          "Getting bangs",
+          "A piece of hair falling between your eyes draws your attention all day. Sweeping it aside after choosing the cut yourself may capture the difference between liking a picture and living with the style."
+        ],
+        [
+          "A stylist cutting too much",
+          "The hardest moment may come when the stylist asks whether you're pleased. Hearing yourself say yes before you've decided can bring up the social pressure of being asked for an immediate reaction."
+        ],
+        [
+          "Loving the finished cut",
+          "Seeing a shape you tried hard to describe finally appear around your face can feel like being understood. Look for whether you smiled before anybody else in the salon offered an opinion."
+        ],
+        [
+          "Having a friend cut your hair",
+          "Kitchen scissors and a towel around your shoulders make for a very different appointment. Laughing together over an uneven lock can bring back the safety of making small mistakes with a particular friend."
+        ],
+        [
+          "Getting a cut without a mirror",
+          "You may pay attention to every snip because sound is the only progress report. Being handed a mirror halfway through can capture the relief of finally having information you can use."
+        ],
+        [
+          "A haircut you didn't ask for",
+          "Reaching up to stop a hand before the next cut gives the scene a point of decision. Remember whether the person holding the scissors listened the first time you spoke."
+        ],
+        [
+          "Falling asleep in the chair",
+          "Waking to find the work finished can feel wonderfully restful with a stylist you know. It could also feel like missing a change you had wanted to watch as it happened."
+        ],
+        [
+          "Taking a braid home",
+          "Placing the braid in an envelope lets the old style come home with the new one. You may have wanted to keep something tangible from a period you were ready to leave."
+        ],
+        [
+          "Walking out halfway through",
+          "Leaving with one side finished can feel awkward but still be your preferred choice. The moment you took off the cape may stand out more clearly than the uneven reflection."
+        ],
+        [
+          "Watching your daughter get a haircut",
+          "A child giving her own instructions lets you see what she likes without guessing. Waiting in the next chair may bring up the pleasure of being present while she handles the conversation herself."
+        ],
+        [
+          "Visiting your childhood barber",
+          "Being offered your usual cut years after you moved away can be affectionate and disorienting. Telling the barber what you wear now may capture both the comfort and the limits of being remembered."
+        ],
+        [
+          "A crooked cut in the hand mirror",
+          "The second mirror reveals an angle you couldn't check on your own. The stylist noticing the problem alongside you can make a disappointing result feel easier to discuss and put right."
+        ]
+      ],
+      "faq": [
+        [
+          "What does it mean when you dream about getting a haircut?",
+          "It may reflect a change you chose but couldn't carry out single-handedly. The conversation before the scissors touched your hair can be especially telling. Giving exact instructions feels different from asking someone whose judgment you enjoy to surprise you."
+        ],
+        [
+          "Is dreaming about a haircut good or bad?",
+          "It depends on your experience in the chair. A daring cut might feel entirely comfortable if you asked for it. Even a familiar style can feel wrong if the barber started before giving you time to take off your glasses and settle in."
+        ],
+        [
+          "Why do I keep dreaming about getting my hair cut too short?",
+          "The familiar mistake may bring up how hard it feels to draw a line once work has begun. Note whether you speak earlier each time. The length might stay the same while your part in the conversation changes considerably."
+        ],
+        [
+          "Why did I cry over a haircut I wanted?",
+          "You can like the result and still miss something associated with your previous appearance. A braid you had in every school photograph might carry a particular memory. Notice whether the tears came when you saw your reflection or when you saw it on the floor."
+        ],
+        [
+          "What if everyone liked the haircut except me?",
+          "You may be trying out the experience of having your own taste in a room full of opinions. Remember the first time you saw the cut alone. That private moment can give you a better sense of what bothered you."
+        ],
+        [
+          "Does a haircut dream mean I should change my style?",
+          "The dream leaves that decision with you. Perhaps you simply enjoyed seeing an unfamiliar shape around your face for a few minutes. The most appealing part might even have been an uninterrupted hour in a comfortable chair with someone you like."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "handing-out-water",
+    "cat": "events",
+    "tier": "A",
+    "published": "2026-12-16",
+    "related": [
+      "clean-water",
+      "being-thirsty",
+      "drinking-water",
+      "spring-water"
+    ],
+    "tr": {
+      "name": "Su dağıtmak",
+      "title": "Rüyada su dağıtmak",
+      "match": [
+        "su dağıtmak",
+        "su dağıttım",
+        "su dağıtıyordum",
+        "su vermek",
+        "su ikram etmek"
+      ],
+      "short": "Rüyada su dağıtmak, birinin ihtiyacını zamanında fark etmeyi, elindeki suyu herkese yetecek biçimde paylaştırmayı ya da yardım ederken kendi susuzluğunu ne zaman hatırladığını düşündürebilir.",
+      "meaning": [
+        "Rüyada su dağıtmak halk arasındaki yorumlarda misafirperverlik ve dayanışmayla ilişkilendirilebilir. Yol yorgunu birine soğuk bir bardak uzatmak için uzun bir açıklama gerekmez. Rüyada da bu yalınlık öne çıkabilir. Karşındaki kişi konuşmasını yarıda kesip bardağı iki eliyle alıyorsa sunduğun şeyin tam vaktinde yerine ulaştığını hissetmiş olabilirsin. Sürahiyi masaya bıraktığın halde kimsenin suya uzanmaması ise sana bambaşka bir duygu verebilir.",
+        "Suyu dağıtırken en iyi hatırladığın ayrıntı ağırlık olabilir. Bir koliyi tek başına taşımak, suyu insanlara uzattığın kısa andan önce görünmeyen başka bir iş yaptığını hatırlatır. Tam en zor basamakta birinin gelip kolinin öbür ucunu tutması beklediğinden çok rahatlatıcı gelmiş olabilir. Yardım eden kişi olsan da hazırlanırken başka birinin desteğini istemek için kendine yer ayırmışsındır.",
+        "Bir masadaki boş bardakları doldurmakla yoldan geçenlere kapalı şişeler vermek farklı karşılaşmalar kurar. Masada kimin ne kadar içtiğini görür, bardağı yarım dolu olanı yeniden doldurmadan önce durabilirsin. Yolda ise suyu alan kişi sen onu tanımaya fırsat bulmadan uzaklaşır. İki durumda da su dağıtırsın ama birinde ilgi zaman içinde sürer, diğerinde tek bir hareket içinde tamamlanır.",
+        "Bir spor etkinliğinde gönüllü olduysan rüyadaki masanın yüksekliği ya da uzanan eller bile tanıdık gelebilir. Evde kalabalık sofralar kuruyorsan son bardağı kimin nereye bıraktığını herkesten iyi hatırlıyor olabilirsin. Yeni bir işyerinde su ikram etmeyi üstlendiysen de rüya sana insanlarla bir araya gelmek için küçük bir ortak neden bulmanın nasıl geldiğini düşündürebilir.",
+        "Rüya tekrar ediyorsa suyun bitip bitmemesinden önce sıranın hep nerede oluştuğuna dikkat et. İlkinde insanlar önünde beklerken sonrakinde sen masaları tek tek dolaşıyorsan aynı ihtiyaca iki farklı yoldan ulaşmaya çalışıyorsun. Her iki sahnede de yanına gitmekte zorlandığın biri varsa aklında kalan mesele herkese yetmekten çok, o kişiye ulaşmak için aranızdaki mesafeyi kapatmak olabilir.",
+        "Uyanınca ilk doldurduğun bardakla en sona bıraktığın bardağı gözünün önüne getir. Hangisinin sana ait olduğunu biliyor muydun, bunu düşün. Suyu alanların adlarını hatırlamayıp yalnızca boş bardakların sırasını anımsıyorsan seni meşgul eden konu dağıtımın düzeni olabilir. Yalnızca bir kişinin suyu sana geri uzatışı aklında kaldıysa gördüğün ilginin karşılıklı olması daha güçlü bir iz bırakmış olabilir.",
+        "Evde kapıdan girene su uzatmak bazen öylesine alışıldık bir harekettir ki kimsenin susadığını söylemesine gerek kalmaz. Rüyanda yıllar önceki bir sürahiyi görünce önce onu tutan kişinin elini hatırlayabilirsin. Bu kez sürahi senin elindeyse vaktiyle sana gösterilen küçük bir ilgiyi aynı hareketle bir başkasına aktarmanın duygusu öne çıkabilir. Bunu anlamak için ikramın yapıldığı evi hatırlaman yeterli olabilir."
+      ],
+      "variants": [
+        [
+          "Rüyada bardakla su dağıtmak",
+          "Bardakların ağızlarını tepsiye sığdırmak için dikkatle yerleştirmen yardımın hazırlık kısmını belirginleştirebilir. Birisi sana yol açtığında tepsiyi daha rahat taşıman, ikramı alanların da işini kolaylaştırabileceğini fark ettiğin küçük bir anı hatırlatabilir."
+        ],
+        [
+          "Rüyada şişeyle su dağıtmak",
+          "Kapalı şişeler verdiğinde insanlar isterlerse daha sonra içmek için yanlarına alabilirler. Rüyada birinin şişesini çantasına koyup yoluna devam etmesi, sunduğun bir desteğin karşılığını hemen görmesen bile ona ne zaman ihtiyaç duyacağını kendisinin seçebilmesini anlatabilir."
+        ],
+        [
+          "Rüyada soğuk su dağıtmak",
+          "Sıcakta şişelerin üzerinde biriken damlaları ellerinde hissetmen, ne verdiğini neredeyse dokunarak anlamanı sağlar. Suyu alan kişinin önce bardağı yanağına değdirmesi, ihtiyacın senin düşündüğünden biraz farklı biçimde karşılandığını görmenin sevincini taşıyabilir."
+        ],
+        [
+          "Rüyada ılık su dağıtmak",
+          "Serinletmek için uzattığın suyun beklerken ısındığını fark etmek sende mahcubiyet yaratabilir. Karşındaki kişinin yine de onu memnuniyetle alması, senin kusur gibi gördüğün bir ayrıntının onun açısından aynı ağırlığı taşımadığını hatırlatabilir."
+        ],
+        [
+          "Rüyada çocuklara su dağıtmak",
+          "Bardakları çocukların erişeceği yere koyduktan sonra birkaçının kendi başına almak istediğini görebilirsin. Sürahiyi sen tutarken bardağını çocuğun uzatması, bütün işi üstlenmeden bir ihtiyacı birlikte karşılamanın küçük ama belirgin bir örneği olabilir."
+        ],
+        [
+          "Rüyada misafirlere su dağıtmak",
+          "Herkes aynı anda konuşurken bir kişinin boş bardağına sessizce bakması dikkatini çekebilir. Sormasına gerek kalmadan yanına gitmen, yakınlarını küçük hareketlerinden tanımanın sana verdiği sıcaklığı ve sofrada onları gözetirken harcadığın dikkati düşündürebilir."
+        ],
+        [
+          "Rüyada sokakta su dağıtmak",
+          "Yoldan geçenlerin bazısı durup sohbet ederken bazısı şişeyi alıp hemen yürüyebilir. İkisine de aynı rahatlıkla su uzatman, kısa yardımlarda ilişkinin ne kadar süreceğini belirlemeden insanlarla temas kurmanın hafifliğini hissettirebilir."
+        ],
+        [
+          "Rüyada koşuculara su dağıtmak",
+          "Hareket halindeki bir el bardağını almak için yavaşlamayabilir ve suyun bir kısmı yere dökülebilir. Yine de koşucunun hızını kesmeden bir yudum alabilmesi, kusursuz sunumdan çok doğru anda orada bulunmanın sana neden iyi geldiğini açıklayabilir."
+        ],
+        [
+          "Rüyada çalışırken su dağıtmak",
+          "Malzeme taşıyanların elleri dolu olduğu için bardakları bırakacak düz bir yer araman gerekebilir. Rüyada küçük bir sehpayı gölgeye çekmen, destek vermenin bazen yalnızca suyu sunmakla bitmediğini, uygun anı ve yeri fark etmeyi de içerdiğini düşündürebilir."
+        ],
+        [
+          "Rüyada sıradakilere su dağıtmak",
+          "Uzun sırada bardaksız kalan son kişiyi görmen dağıtım düzenini yeniden düşünmene yol açabilir. Baştan daha küçük bardaklar kullanmayı dilemen, sonradan gördüğün bir ihtiyacı daha önce bilseydin payları nasıl ayarlayacağını zihninde denemene benzeyebilir."
+        ],
+        [
+          "Rüyada su dağıtırken sürahinin boşalması",
+          "Sürahiyi kaldırdığında beklediğinden hafif gelmesi, farkına varmadan ne kadar çok kişiye yetiştiğini bir anda somutlaştırabilir. Önündeki kişinin kendi şişesinden sürahiye su eklemesi ise kaynak tükendiğinde çözümün mutlaka senden gelmesi gerekmediğini hissettirebilir."
+        ],
+        [
+          "Rüyada su dağıtırken kendinin susaması",
+          "Herkese bir bardak verdikten sonra boğazının kuruduğunu fark etmek, hazırlığın içinde kendi payını atladığın bir anı hatırlatabilir. Birinin adını seslenip sana da bir bardak ayırması, hizmet eden kişi olarak görünmenin ötesinde fark edilmek gibi gelebilir."
+        ],
+        [
+          "Rüyada evden eve su dağıtmak",
+          "Her kapının önünde biraz farklı beklemek, aynı şeyin herkese aynı yolla ulaşmadığını gösterebilir. Merdiven çıkmakta zorlanan birine şişeyi mutfak masasına kadar götürmen, desteğin nerede tamamlandığına karşıdakinin koşullarını görerek karar vermene benzeyebilir."
+        ],
+        [
+          "Rüyada hayvanlara su dağıtmak",
+          "Bir kabı yere bırakınca hayvanların hemen yaklaşmadığını görüp birkaç adım geri çekilebilirsin. Onlar içmeye başladığında uzakta sessizce beklemek, yardımının karşılığını kendine doğru bir yakınlaşma beklemeden görebilmenin huzurunu taşıyabilir."
+        ],
+        [
+          "Rüyada su dağıtıp bardakları toplamak",
+          "İnsanlar ayrılırken masalarda kalan boş bardakları sayman, ikramdan sonra süren işi görünür kılabilir. Son konuğun dönüp sana bir tepsi uzatması, akşamın en sonundaki bu küçük paylaşım yüzünden diğer bütün ikramlardan daha belirgin kalabilir."
+        ],
+        [
+          "Rüyada su dağıtırken birinin su almaması",
+          "Elini uzattığın kişi kendi matarasını göstererek gülümsüyorsa teklifinin reddi aranızda bir mesafe anlamına gelmeyebilir. Suyu sıradaki kişiye rahatça verebilmen, yardım etmek istediğinde onun kabul edilip edilmemesine de yer bırakabilmeni düşündürebilir."
+        ],
+        [
+          "Rüyada çeşmeden doldurup su dağıtmak",
+          "Her bardağı doldurmak için çeşmeye tekrar dönmen, kaynağın yakın olduğu halde taşıma işinin zaman aldığını hissettirebilir. Bardakları sana doğru uzatan bir sıra kurulduğunda artık daha az yürümen, ortak düzen kurmanın getirdiği rahatlığı aklına getirebilir."
+        ],
+        [
+          "Rüyada yola çıkanlara su dağıtmak",
+          "Otobüse binenlere son anda şişe uzatmak, kısacık bir vedaya somut bir şey sığdırma isteğini hatırlatabilir. Camdan sana el sallayan kişinin suyu koltuğunun yanına yerleştirmesi, ayrıldıktan sonra da ona küçük bir eşlik sağlayabildiğini düşündürebilir."
+        ]
+      ],
+      "faq": [
+        [
+          "Rüyada su dağıtmak ne anlama gelir?",
+          "Çevrendeki bir ihtiyacı görüp ona karşılık verebildiğin anlarla ilgili olabilir. Kimin bardağını uzattığını ve o kişiye yetişmenin sende ne bıraktığını hatırla. Su çokken bardak azsa rüyanın merkezinde cömertlikten çok elindekini başkalarına ulaştıracak bir yol bulma çaban durabilir."
+        ],
+        [
+          "Rüyada su dağıtmak iyi mi kötü mü?",
+          "Su uzatmak gönüllü seçtiğin bir hareketse karşılaşma sende memnuniyet bırakabilir. Bitmeyen bir sırada herkes kabı sana geri uzatırken hiç oturamadıysan yorgunluk daha belirgin olabilir. Suyun berraklığı kadar o an yardım etmeye ne kadar gücün kaldığı da yorumda yer bulur."
+        ],
+        [
+          "Rüyamda hiç tanımadığım insanlara su verdim, bu ne demek?",
+          "Tanışmak için uzun bir konuşmaya gerek duymadan başkalarıyla kısa bir temas kurmuş olabilirsin. Bir yabancının bardağı aldıktan sonra yalnızca başıyla teşekkür etmesi sana yettiyse bu karşılaşmada önemli olan şey ilişkinin sürmesi değil, ihtiyacın vaktinde görülmesi olabilir."
+        ],
+        [
+          "Neden aynı yerde tekrar tekrar su dağıtıyorum?",
+          "O yer zihninde belirli bir sorumlulukla eşleşmiş olabilir. Okul bahçesindeki bir musluk, eskiden hep senin doldurduğun bir takım matarasını hatırlatabilir. Aynı yerde yeniden bulunurken görevi bu kez bir başkasıyla paylaşman, sahnenin tanıdık kısmına yeni bir duygu ekleyebilir."
+        ],
+        [
+          "Rüyada su dağıtırken bardağın çatlaması ne anlama gelir?",
+          "Suyu vermeye hazırken elindeki aracın kullanılamaz hale gelmesi seni hazırlıksız yakalamış olabilir. Rüyada hemen başka bir bardak bulan kişi sen değilsen, desteğin ters yönden de gelebilmesi üzerinde durabilirsin. Bazen elden ele geçen şey yalnızca su değil, işi sürdürme sorumluluğudur."
+        ],
+        [
+          "Rüyada bana da su dağıtıldığını görmek ne demek?",
+          "Suyu dağıtan taraftan alan tarafa geçmek, ihtiyacının bir başkası tarafından fark edilmesiyle ilgili olabilir. Ortalıkta herkes birbirine bardak uzatıyorsa bu kez tek kişiden beklenen bir yardım yoktur. Senin de aynı halkaya rahatça katılabilmen rüyada aklında kalan sıcaklık olabilir."
+        ]
+      ]
+    },
+    "en": {
+      "name": "Handing out water",
+      "title": "Dreaming of handing out water",
+      "match": [
+        "handing out water",
+        "giving out water",
+        "distributing water",
+        "passing out water"
+      ],
+      "short": "Dreaming of handing out water can reflect the pleasure of meeting an immediate need or the effort it takes to notice who is still waiting.",
+      "meaning": [
+        "In a folk reading, a drink offered to a traveler stands for hospitality. A dream about handing out water extends that gesture to a line of people. You might meet each one for barely a second, yet remember the person who stopped to steady the tray when the last glass started to slide.",
+        "If you're dreaming of handing out water, think about whether you got to pause between cups. A steady stream of runners can make the timing almost playful. A crowded room asking for refills all at once can feel exhausting. Both scenes give you the same job but a very different amount of breathing room.",
+        "A handing out water dream meaning can lie in the container. A sealed bottle lets somebody save the drink until later. An uncovered paper cup asks them to take it now, and perhaps to find a place to sit. One lets you part immediately while the other can start a conversation.",
+        "If you've worked a volunteer table, the memory may be in your hands before you recognize the setting. You know how a full cup bends at the rim. If you usually host family meals, it may be the weight of the pitcher near the end of dinner that makes the scene feel familiar.",
+        "When the line keeps returning in sleep, see whether it forms in the same place. A table in the sun can be uncomfortable for both volunteers and guests. The night somebody helps move it under a tree may be the first time you notice how long you had been standing there.",
+        "Picture your own glass somewhere on the table. Perhaps another person filled it without asking while you were busy finding cups. Remembering that small exchange can reveal how welcome it felt to be included in the care you were giving, particularly if you'd forgotten to bring anything for yourself."
+      ],
+      "variants": [
+        [
+          "Passing cups to runners",
+          "An outstretched hand may appear and disappear before you see a face. Getting the handoff right once can give you a satisfying sense of cooperation with a person you'll probably never meet again."
+        ],
+        [
+          "Offering sealed bottles",
+          "The recipient can tuck a bottle away for later. Watching it disappear into a backpack may reflect being comfortable giving somebody a resource without deciding when they ought to use it."
+        ],
+        [
+          "Pouring ice water on a hot day",
+          "The chill in your fingers can make the need for the drink immediately imaginable. A guest first holding the cold cup against a wrist might surprise you with another use for the same offering."
+        ],
+        [
+          "Refilling glasses at a family meal",
+          "Knowing who likes just a little water can be the result of years around the same table. The first guest to reach over and refill yours may be the one who stands out."
+        ],
+        [
+          "Giving children a drink",
+          "Setting cups on a low bench puts the water within reach. Seeing a child proudly carry a cup back to their seat can give the exchange a meaning beyond being thirsty."
+        ],
+        [
+          "Carrying a case upstairs",
+          "The work begins well before anyone gets a drink. Somebody taking the other end of the case on the last flight may recall how good it feels when the preparation gets noticed too."
+        ],
+        [
+          "Running out of clean cups",
+          "A full jug and nothing to pour it into make for a very specific frustration. A person who goes to wash glasses instead of joining the line may feel like the ideal partner."
+        ],
+        [
+          "Pouring the last of the pitcher",
+          "You might be gauging the angle of the stream against the number of people left. Finding out the person at the back brought their own drink can produce an unexpectedly physical sense of relief."
+        ],
+        [
+          "Handing out water while thirsty",
+          "Being surrounded by water doesn't guarantee you've had time for a sip. A cup set aside with your name on it can feel particularly thoughtful after a long stretch of keeping other people's glasses full."
+        ],
+        [
+          "Passing water down a row",
+          "You may never see the person who finally takes a drink. Following each handoff with your eyes might bring back how it felt to trust other people to complete something you started."
+        ],
+        [
+          "Water for guests leaving a party",
+          "A bottle on the way out gives you a final moment together after coats are on. Somebody stopping on the step to say a proper goodbye may be what makes that gesture memorable."
+        ],
+        [
+          "Giving water to animals",
+          "Putting the bowl down and stepping away lets an animal approach in its own time. Watching from a little distance can capture the pleasure of providing something without needing to be the focus."
+        ],
+        [
+          "A person declining the water",
+          "A wave toward a full bottle of their own can settle a question without a word. Think about whether you felt dismissed or simply turned to the next person waiting."
+        ],
+        [
+          "Collecting the empty glasses",
+          "The last part of the task happens after most guests have left. A friend carrying a second tray to the sink may bring up how much companionship matters once the visible part is over."
+        ],
+        [
+          "Filling cups at a public fountain",
+          "Someone holding the tap while you steady the glasses turns two awkward jobs into a shared rhythm. That improvised arrangement can be the part you remember more clearly than the destination of the water."
+        ]
+      ],
+      "faq": [
+        [
+          "What does it mean when you dream about handing out water?",
+          "It can reflect the experience of having something simple to offer at the right moment. Consider who did the asking. Spotting an empty cup across a room feels different from standing behind a counter where people expect you to keep pouring."
+        ],
+        [
+          "Is handing out water in a dream good or bad?",
+          "It can be satisfying when the setup makes it easy to serve everyone. Being sent into a crowded room with one small pitcher might feel more stressful. Your response may tell you how workable the arrangement felt from your side of the table."
+        ],
+        [
+          "Why do I keep dreaming about giving strangers water?",
+          "A brief exchange can be meaningful without leading to a lasting relationship. Look for whether you recognize a face in the line on later nights. Seeing one familiar person may change the whole scene from a general job to a personal encounter."
+        ],
+        [
+          "What if nobody took the water I offered?",
+          "The offer may have felt out of step with what people wanted just then. Perhaps the event was ending and everyone already had a drink. Remember whether you felt embarrassed or relieved to set down a tray you had been carrying for ages."
+        ],
+        [
+          "What if the water spilled before I could give it to anyone?",
+          "You might have felt frustrated that your effort never reached the person it was meant for. Notice who helped refill the cup. A guest coming back to the tap with you makes a different ending from having to start all over alone."
+        ],
+        [
+          "What does it mean if someone offered me water afterward?",
+          "It may bring up the pleasure of someone anticipating your needs. The gesture can feel especially personal if it came from the last person you served. Notice whether you finally sat down together or took the drink back to your busy station."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "spilling-water",
+    "cat": "events",
+    "tier": "A",
+    "published": "2026-12-16",
+    "related": [
+      "clean-water",
+      "bucket",
+      "handing-out-water",
+      "muddy-water"
+    ],
+    "tr": {
+      "name": "Su dökmek",
+      "title": "Rüyada su dökmek",
+      "match": [
+        "su dökmek",
+        "su döktüm",
+        "su döküldü",
+        "suyu dökmek",
+        "su döküyordum"
+      ],
+      "short": "Rüyada su dökmek, küçük bir kazanın ardından neyi korumaya çalıştığını veya suyu bilerek döktüğünde kime, neye ve hangi ana özen gösterdiğini düşündürebilir.",
+      "meaning": [
+        "Rüyada su dökmek Türk halk kültüründe özellikle yola çıkan birinin arkasından dökülen suyu hatırlatır. Uğurlayan kişiye kalan son hareket budur, yolcu çoğu zaman suyun yere düştüğünü bile görmez. Rüyanda bardak elinden yanlışlıkla kaydıysa aynı görüntünün sende başka bir karşılığı olabilir. İsteyerek döktüğün suyla toparlamak için hemen bir bez aradığın suyu birbirinden ayırmak yorumun başlangıcını değiştirir.",
+        "Su yayılırken aklına ilk gelen şey leke kalıp kalmayacağıysa gün içinde gösterdiğin özene benzer bir dikkat yaşıyor olabilirsin. Masadaki biri hemen peçete uzatınca utancın hafiflediyse küçük bir aksiliğin nasıl karşılandığı senin için aksiliğin kendisinden daha önemli olabilir. Hiç kimse fark etmeden suyu sildiğinde rahatlaman da bir işi sessizce düzeltebildiğin için duyduğun memnuniyeti taşıyabilir.",
+        "Boş bir balkona su döktüğünde izini rahatça takip eder, akıp gideceği yeri görebilirsin. Masadaki açık mektubun üzerine döktüğündeyse tek bir damlanın hangi kelimeyi sildiğine bakarsın. Miktar aynı olsa bile suyun değdiği yüzey davranışını değiştirir. Rüyanı anlatırken bardaktan önce yerdeki çizime ya da masadaki eski fotoğrafa bakman, neyi korumak istediğini daha iyi gösterebilir.",
+        "Çocukluğunda yola çıkan misafirlerin ardından su döküldüğünü gördüysen rüyada avlu kapısına kadar yürümek belli bir yazın son gününü geri getirebilir. Bu âdete yabancıysan birinin arabası uzaklaşırken yere su boşaltman sana açıklamasız bir hareket gibi gelebilir. Yanında kimin durduğunu hatırlamak, yaptığın şeyi aileden öğrenilmiş bir vedaya mı yoksa yepyeni bir oyuna mı yakın bulduğunu anlamanı kolaylaştırabilir.",
+        "Tekrarlanan su dökme rüyasında ıslanan yer her gece değişebilir. Önce kendi defterini, sonra bir arkadaşının defterini ıslatmış olman sorumluluk duygusunu başka bir yere taşır. İlkinde yazıyı yeniden yazabileceğini bilirsin, ikincisinde ise onun için hangi sayfanın önemli olduğunu sorman gerekir. Hatırladığın asıl an bazen suyun dökülmesi değil, olanı ilk hangi kelimelerle açıkladığındır.",
+        "Uyandığında suyun senden uzağa mı aktığını yoksa ayakkabının ucunda mı toplandığını düşün. Elinde tuttuğun kabı isteyerek mi eğdiğini yoksa biri geçerken koluna mı dokunduğunu hatırla. Olayı böyle tarif ettiğinde kendine yüklediğin payın değiştiğini fark edebilirsin. Çarpıştığınız kişiyle ikiniz de yere eğilip gülmeye başladıysanız sahne, beceriksizlik duygusundan çok birlikte atlatılan küçük bir aksiliği taşıyor olabilir.",
+        "Bir bardak suyun yerde bıraktığı iz bazen temizliği yeni bitirilmiş bir odada hemen göze çarpar. Aynı su güneş altındaki kuru taşta kısa süre içinde kaybolur. Rüyanda dönüp tekrar baktığında yerde bir şey bulamaman, büyük sandığın bir olayın izinin ne kadar kısa kaldığına şaşırmanla ilgili olabilir. Ama suyun nereye gittiğini aramaya devam ettiysen kapanmamış bir ayrıntı hâlâ ilgini çekiyor olabilir."
+      ],
+      "variants": [
+        [
+          "Rüyada yere su dökmek",
+          "Bardağın devrildiğini fark ettiğinde ayaklarını nereye basacağını düşünmen, küçük bir olayın hareket alanını nasıl değiştirdiğini gösterebilir. Islak yeri belirlemek için bir havlu serdiğinde başkalarını da o kaygan noktadan haberdar etmenin rahatlığını duymuş olabilirsin."
+        ],
+        [
+          "Rüyada birinin arkasından su dökmek",
+          "Araba köşeyi döndükten sonra elinde boş tasla bir süre kapıda kalman, uğurlamadan sonra sana kalan sessizliği canlandırabilir. Yolcunun sana son kez el salladığını görüp görmemen, vedayı kendi içinde ne kadar tamamlanmış hissettiğini etkileyebilir."
+        ],
+        [
+          "Rüyada masaya su dökmek",
+          "Masanın hafif eğimli olduğunu ancak su defterlere doğru akmaya başladığında fark edebilirsin. Defterleri kaldırmak için iki kişinin aynı anda elini uzatması, aksiliği fark eden tek kişi olmadığını görmenin çabuk gelen rahatlığını taşıyabilir."
+        ],
+        [
+          "Rüyada üstüne su dökmek",
+          "Gömleğinin önündeki ıslaklık seni toplantıya dönmekten alıkoyuyorsa küçük bir kazanın herkesçe görüleceğini düşünüyor olabilirsin. Kumaş kuruduğunda kimsenin bir şey sormaması, başkalarının dikkatini ne kadar süre üzerinde sandığını yeniden düşünmene yol açabilir."
+        ],
+        [
+          "Rüyada birinin üstüne su dökmek",
+          "Yanından geçerken arkadaşının koluna su sıçratman, ilk anda ne diyeceğini bilemediğin bir karşılaşma yaratabilir. Arkadaşın peçete arayan elini durdurup kaldığınız yerden konuşmaya devam ediyorsa bu aksiliğe ikinizin verdiği önemin farklı olduğunu hissedebilirsin."
+        ],
+        [
+          "Rüyada halıya su dökmek",
+          "Suyun desenlerin arasında ne kadar yayıldığını görmek zor olduğu için yüzeye elinle bakma ihtiyacı duyabilirsin. Bir kenarı kaldırdığında altının kuru kaldığını fark etmek, gözle seçemediğin bir şeyin boyutunu öğrenmenin rahatlığını verebilir."
+        ],
+        [
+          "Rüyada yatağa su dökmek",
+          "Tam uyumaya hazırlanmışken çarşafın ortasının ıslanması, dinlenmeye ayırdığın vaktin yeniden işe dönüşmesi gibi gelebilir. Kuru bir örtü getiren birinin yardımıyla odanın çabucak toparlanması, böyle küçük kesintilerde desteğin sana ne kadar iyi geldiğini düşündürebilir."
+        ],
+        [
+          "Rüyada telefonun üzerine su dökmek",
+          "Ekran ıslanır ıslanmaz yarım kalmış bir mesajı hatırlaman, cihazın kendisinden çok sürmekte olan konuşmayı önemsediğini gösterebilir. Rüyada karşındaki kişinin zaten yanında oturduğunu fark edersen söylemek istediğini doğrudan anlatabilmenin rahatlığı öne çıkabilir."
+        ],
+        [
+          "Rüyada kitaba su dökmek",
+          "Damlaların sevdiğin sayfanın kenarına ulaşması, okuduğun satırları kaybetme endişesi yaratabilir. Mürekkep yerinde kalırken yalnızca sayfanın hafifçe kıvrılması, çok önemsediğin bir eşyanın küçük bir aksilikten sonra hâlâ seninle kalmasının sevincini taşıyabilir."
+        ],
+        [
+          "Rüyada kovayla su dökmek",
+          "Ağır bir kovayı kaldırıp eğdiğinde son su birden hızlanabilir ve beklediğinden geniş bir yere yayılabilir. Sonunda kovanın hafiflemesini kolunda hissetmen, uzun süre taşıdığın bir işi nihayet elinden bırakmanın bedendeki karşılığını hatırlatabilir."
+        ],
+        [
+          "Rüyada çiçeğin dibine su dökmek",
+          "Saksının kenarından taşmasın diye kabı yavaşça eğmen, verdiğin şeyin miktarını karşıdakinin alabileceği kadar ayarlama isteğini düşündürebilir. Toprağın suyu çekişini beklerken başka bir işe dönmemen, o birkaç dakikayı özellikle bitkiye ayırmandan kaynaklanabilir."
+        ],
+        [
+          "Rüyada balkondan su dökmek",
+          "Suyu boşaltmadan önce aşağıda biri geçiyor mu diye bakman, kendi alanında yaptığın bir işin başka birini de etkileyebileceğini fark ettiğin anı anlatabilir. Suyu başka bir yere götürmeye karar vermen, bu küçük duraksamanın rüyadaki sonucu olabilir."
+        ],
+        [
+          "Rüyada lavaboya su dökmek",
+          "Beklemiş bir bardağı boşaltırken son damlanın da gitmesini izlemek yarım kalan bir hazırlığı toparlamaya benzeyebilir. Ardından tezgâhı silip fincanı yerine koyduysan sende kalan his bir şey kaybetmekten çok işi bitirip mutfaktan çıkabilmek olabilir."
+        ],
+        [
+          "Rüyada temiz suyu yanlışlıkla dökmek",
+          "İçmek için ayırdığın suyu daha ilk yudumu almadan kaybetmek ufak ama belirgin bir düş kırıklığı yaratabilir. Yanında dolu bir sürahi görüp hemen yeniden doldurabilmen, telafisi kolay bir kazanın telaşını yaşadığın bir günü hatırlatabilir."
+        ],
+        [
+          "Rüyada bulanık su dökmek",
+          "Kabın dibini ancak suyu boşalttıktan sonra görebilmen, neyi temizlemen gerektiğinin işi bitirince anlaşılmasını düşündürebilir. Altından kaybettiğin bir düğme çıkması gibi bir ayrıntı, atmak üzere olduğun bir şeyin içinde hâlâ aradığın bir parçanın kalmasını anlatabilir."
+        ],
+        [
+          "Rüyada su döküp silmek",
+          "Bezle suyu alırken masanın başka bir köşesinde kurumuş bir halka daha bulabilirsin. Yeni kazanın eski bir izi de temizlemeye vesile olması, aksilik diye başlayan bir işin sonunda gözünde nasıl başka bir yer edindiğini gösterebilir."
+        ],
+        [
+          "Rüyada kapı önüne su dökmek",
+          "Sıcak taşların renk değiştirdiğini görmek sana bir yaz akşamını ve evin önüne sandalye çıkaranları hatırlatabilir. Kapıyı kapatmadan orada kalıp serinliği dinlemen, rüyadaki hareketin bir uğurlamadan çok mahalledeki bir alışkanlığı taşıdığını düşündürebilir."
+        ],
+        [
+          "Rüyada yolda yürürken su dökmek",
+          "Ağzına kadar dolu kabı taşırken her adımda biraz su kaybetmek, gideceğin yere varmakla taşıdığın şeyi korumak arasında kalmana benzeyebilir. Yavaşlayıp bir kısmını başka kaba bölmen, aceleyi azaltınca işin nasıl kolaylaştığını fark ettiğin an olabilir."
+        ]
+      ],
+      "faq": [
+        [
+          "Rüyada su dökmek ne anlama gelir?",
+          "Önce bilerek mi döktüğüne yoksa kabın mı devrildiğine bakabilirsin. Bilerek dökmek bir bitkiyi sulamak veya birini uğurlamak gibi seçtiğin bir harekete bağlanabilir. Yanlışlıkla döktüğünde ise hemen ardından yaptığın şey, o anda neyi korumak istediğini daha iyi anlatabilir."
+        ],
+        [
+          "Rüyada su dökmek iyi mi kötü mü?",
+          "Dökülen suya tek bir olumlu ya da olumsuz anlam vermek güçtür. Boş kaba kavuşmak için beklemiş suyu döktüysen ferahlık hissedebilirsin. Çok uğraştığın bir çizimin ıslanması ise seni üzebilir. Aynı miktarda suyun nereye değdiği bu duyguyu bütünüyle değiştirebilir."
+        ],
+        [
+          "Rüyamda giden birinin ardından su döktüm, bu ne demek?",
+          "Evinde gördüğün bir uğurlama biçimini yeniden yaşamış olabilirsin. Aradan zaman geçmesini istemediğin bir vedada eline su almak, söyleyecek söz bulamadığın son anda sana yapacak bir şey verir. Bu hareket, yolculuğun nasıl geçeceğine dair bir bilgi taşımaz."
+        ],
+        [
+          "Neden hep aynı bardağı deviriyorum?",
+          "Bardak belirli bir masayla, kişiyle veya telaşlı bir sabahla birlikte hatırında kalmış olabilir. Her seferinde masanın kenarında duruyorsa rüyadaki kazayı başlamadan görmenin sabırsızlığı öne çıkabilir. Bir gece onu içeriye doğru çekebilmen aynı görüntünün sende bıraktığı gerilimi azaltabilir."
+        ],
+        [
+          "Rüyada başkasının su döktüğünü görmek neye işaret eder?",
+          "O sırada nasıl bir rol aldığınla ilgili olabilir. Yanına gidip havlu getirmen aksiliği birlikte atlatma isteğini anlatabilir. Yardıma gerek olmadığını söylediğinde geri çekilebilmen de önemlidir. Rüyadaki kişi, kendi döktüğü suyu kendi toplamak isteyen tanıdığın birini hatırlatmış olabilir."
+        ],
+        [
+          "Döktüğüm su hiç iz bırakmadıysa bu ne demek?",
+          "Beklediğinden çabuk kuruyan su, küçük bir olayın ardından kaygının nasıl dağıldığını düşündürebilir. Başta telaşla herkesi uyardığın yere döndüğünde zemini kuru bulman ferahlatıcı gelebilir. Hâlâ izin nerede olduğunu arıyorsan seni meşgul eden konu kazadan çok kimsenin olayı görmemiş olması olabilir."
+        ]
+      ]
+    },
+    "en": {
+      "name": "Spilling water",
+      "title": "Dreaming of spilling water",
+      "match": [
+        "spilling water",
+        "spilled water",
+        "spilt water",
+        "knocking over water",
+        "pouring water out"
+      ],
+      "short": "A dream about spilling water may bring up the embarrassment of a small accident, the relief of fixing it or the particular thing you rushed to save.",
+      "meaning": [
+        "In Turkish folk custom, somebody may pour water behind a departing traveler as a warm goodbye. A dream about spilling water by accident has a different starting point. Remember whether you deliberately tipped the bowl or felt the glass slip. One movement can belong to a farewell while the other sends you running for a towel.",
+        "If you're dreaming of spilling water, consider how quickly the people nearby reacted. A hand lifting a laptop out of the way can make a small emergency feel manageable. A whole table falling silent might be uncomfortable even if the spill only reached a bare patch of wood.",
+        "A spilling water dream meaning may depend on the surface. Dark stone shows the spreading edges immediately. A patterned rug can hide them until you feel the damp with your palm. Seeing exactly what needs attention feels different from trying to guess how far the water has gone.",
+        "If you wait tables, the sound of ice scattering can bring back the choreography of a crowded shift. If your family pours water after visitors, an empty bowl in a doorway might belong to a summer goodbye. An almost identical motion of the wrist can have very different memories attached to it.",
+        "Repeated spills may change hands. One night it might be your notebook under the glass and another night your friend's. You can decide for yourself what to do with a wrinkled page. If it belongs to somebody else, you may need to ask which notes they wanted to preserve.",
+        "Try tracing the path of the first drop you noticed. Think about why you followed it instead of watching all the rest. Sometimes a whole glass goes over and the only part you remember is a single drop reaching a handwritten name at the edge of a photograph."
+      ],
+      "variants": [
+        [
+          "Knocking over a glass at dinner",
+          "Looking up from your plate, you might find somebody already holding out a cloth. Their easy response can tell you more about the evening than the brief splash itself."
+        ],
+        [
+          "Water spilling on a notebook",
+          "The corner of a single page may be all that gets wet. Remember which line you tried to save before the ink ran and whether you still knew the words by heart."
+        ],
+        [
+          "Pouring water after a departing guest",
+          "Standing at the gate with an empty bowl leaves you with something to do after the guest has turned away. The feeling may be especially familiar if someone once did this for you."
+        ],
+        [
+          "Spilling water on your clothes",
+          "A dark patch on a light shirt can make a private mishap feel unexpectedly public. Finding that nobody noticed by the time you returned might explain your sense of relief."
+        ],
+        [
+          "Getting water on somebody else's sleeve",
+          "You may be reaching for napkins while the other person is still finishing a story. That difference in urgency can bring up how much longer you spend worrying about a mishap than they do."
+        ],
+        [
+          "A wet patch on the bed",
+          "Finding damp sheets just as you were ready to turn in means starting one more job. A clean cover appearing from the doorway can make another person's help especially welcome."
+        ],
+        [
+          "Water reaching a phone",
+          "You might remember an unfinished conversation before you think about the cost of the device. Discovering that the person you wanted to reach is sitting nearby gives the scene an unexpected solution."
+        ],
+        [
+          "A spill on a library book",
+          "The book belonging to someone else adds a question of responsibility. Marking the damaged page so you can explain what happened may feel more urgent than getting your own things dry."
+        ],
+        [
+          "Tipping out a bucket",
+          "A heavy bucket can empty faster than you intended once the last water shifts toward the rim. The change in weight in your hands may be the detail that follows you into the morning."
+        ],
+        [
+          "Water running across a balcony",
+          "Checking the space below before you pour gives an ordinary household job a social dimension. A neighbor looking up and waving can turn what you thought was a solitary job into a meeting."
+        ],
+        [
+          "Spilling drinking water on a walk",
+          "You may feel the loss more keenly when the next fountain is far away. Somebody offering to share a bottle can change how you remember the rest of that walk."
+        ],
+        [
+          "Pouring old water down the sink",
+          "An empty glass can be a satisfying result when you've been clearing a crowded counter. Putting it away afterward may recall the exact moment you felt free to leave the kitchen."
+        ],
+        [
+          "A pet stepping through the puddle",
+          "A row of small wet tracks can carry the accident farther than the water would have spread on its own. Finding the prints funny may loosen the first rush of irritation."
+        ],
+        [
+          "Looking for a towel",
+          "Opening three empty drawers can make a minor spill feel needlessly urgent. The person who knows where the cloths have been moved may change the mood simply by pointing to a shelf."
+        ],
+        [
+          "Water drying before you return",
+          "You may come back prepared to deal with a large mess and find a faint ring. Standing there with an armful of towels can give the dream an unexpectedly comic ending."
+        ]
+      ],
+      "faq": [
+        [
+          "What does it mean when you dream about spilling water?",
+          "It can bring up how you handle an unplanned interruption. Start with what was in the water's path. Rushing to lift a child's drawing gives you a different role from stepping aside to let a puddle run toward a floor drain."
+        ],
+        [
+          "Is spilling water in a dream good or bad?",
+          "It can leave quite different feelings depending on where the water went. A splash on hot patio stones might be pleasant. A spill near borrowed equipment could make you anxious even if everything was still working when you woke."
+        ],
+        [
+          "Why do I keep dreaming about knocking over the same glass?",
+          "The glass may belong to a very particular table or conversation in your memory. Notice when your hand reaches for it each time. If someone asks a difficult question at that exact moment, you may remember the interruption more clearly than the answer."
+        ],
+        [
+          "What if I poured the water out on purpose?",
+          "The action may have had a practical or personal purpose you understood in the dream. Watering a pot, cooling a doorstep and saying goodbye with a bowl of water are quite different gestures. Remember where you aimed the stream and who was there to see it."
+        ],
+        [
+          "Why did I feel so embarrassed about a small spill?",
+          "A quiet room can make a tiny disruption feel enormous. Think about what happened when conversation began again. If nobody mentioned the glass, the feeling may belong to the instant everyone turned around, long before you knew there was nothing to clean up."
+        ],
+        [
+          "Does spilling water in a dream mean I'll lose something?",
+          "The spill can't predict a loss. It may show you what your hand reached for first when you thought something could get wet. That choice can reveal an attachment, even if the object was perfectly dry by the end of the scene."
+        ]
+      ]
+    }
+  },
+  {
+    "id": "going-to-prison",
+    "cat": "events",
+    "tier": "A",
+    "published": "2026-12-16",
+    "related": [
+      "prison",
+      "courthouse",
+      "wall",
+      "being-trapped"
+    ],
+    "tr": {
+      "name": "Cezaevine girmek",
+      "title": "Rüyada cezaevine girmek",
+      "short": "Rüyada cezaevine girmek, hareket alanının daraldığını hissettiğin durumları, kendi kararlarını verebilme isteğini ve başkalarının koyduğu kurallarla ilişkini düşünmene neden olabilir.",
+      "meaning": [
+        "Rüyada cezaevine girmek, halk arasında kişinin hareket alanının daralması ve bir süre alıştığı düzenden uzaklaşmasıyla ilişkilendirilir. Burada önemli olan, kapalı bir mekânı uzaktan görmekten farklı olarak o mekânın içine adım atmandır. Kapıdan geçerken artık geriye dönemeyeceğini düşünmen, gündelik hayatında koşulların bir anda değiştiği bir durumu hatırlatabilir. Bunun için gerçek hayatta cezaeviyle ilgili bir deneyimin olması gerekmez. İstemeden kabul ettiğin bir görev veya bir süre kendi planlarından vazgeçmek zorunda kalman da benzer bir duygu bırakmış olabilir. Rüyada hapse girmek, cezaevi sahnesinde hareket alanının daralması ve bir kararın sonuçlarını bekleme hissiyle ilişkilendirilebilir.",
+        "İçeri girerken ne hissettiğin, sahnenin nasıl okunabileceğini belirginleştirir. Korku, başına gelenleri anlayamamanla ilgili olabilirken öfke, haksız bulduğun bir karara verdiğin tepkiyi hatırlatabilir. Bazı rüyalarda kapının kapanması beklenmedik biçimde rahatlatıcı da olabilir. Dışarıda sürekli yetişmen gereken işlerin olduğu bir dönemde, kimsenin senden yeni bir şey isteyemeyeceği bir mekân düşüncesi kısa bir mola isteğini çağrıştırabilir. Bu durum gerçek yaşamda özgürlüğünden vazgeçmek istediğin anlamına gelmez. Rüyadaki hissi kendi koşullarından bağımsız değerlendirmemek gerekir.",
+        "Cezaevine kimin kararıyla girdiğin de önemli bir ayrıntıdır. Ne olduğunu bilmeden bir görevli tarafından içeri götürülmen ile kapıdan kendi isteğinle geçmen farklı deneyimlerdir. İlk sahne, açıklaması sana yapılmamış bir karardan etkilenmekle ilgili olabilir. İkinci sahnede ise kendin için seçtiğin ama bazı başka seçenekleri kapatan bir düzeni düşünebilirsin. Örneğin yoğun bir eğitim programına başlayıp boş zamanını azaltmış olabilirsin. Kapının arkasında seni bekleyen kişinin tanıdık olup olmaması da yeni koşullarda kendini yalnız mı, desteklenmiş mi hissettiğini anlamana yardım edebilir.",
+        "İş hayatında kararlarının sürekli onaya bağlanması, okulda birbirine yakın teslim tarihleri veya bir evde herkesin aynı düzeni paylaşmak zorunda kalması kişisel sınırları görünür hale getirebilir. Rüyadaki cezaevi bu deneyimlerden birini çağrıştırabilir. Ancak bir öğrenciyle bir çalışanın rüyasını farklı kurallara göre okumak gerekmez. Önemli olan hangi seçimlerinin kısıtlandığını düşündüğündür. Aile üyelerinin rüyada bulunması da onların sana baskı uyguladığını kanıtlamaz. Onlarla ilgili duyguların kadar, yakın zamanda birlikte izlediğiniz bir filmden kalan görüntüler de sahneye karışmış olabilir.",
+        "Aynı rüya bir süre boyunca tekrarlanıyorsa, her seferinde kapının hangi tarafında uyandığını not edebilirsin. İçeri girer girmez uyanmak ile içeride birkaç gün geçirdiğini görmek, farklı aşamalarda yoğunlaşan iki deneyimdir. İlkinde başlangıca ilişkin belirsizlik, ikincisinde ise değişen düzene alışma meselesi öne çıkabilir. Rüyanın tekrarlanması yaklaşan bir ceza veya mahkeme kararı hakkında bilgi vermez. Yaşadığın olaylarla belirgin bir bağ kuramıyorsan, her görüntü için mutlaka ayrı bir açıklama bulman da gerekmez.",
+        "Cezaevinin gündelik hayattan farklı bir zaman düzeni vardır ve rüyalarda bu fark abartılı biçimde hissedilebilir. İçeri girdiğin andan sonra saatlerin durduğunu ya da belirli bir tarihin hiç gelmediğini düşünebilirsin. Böyle bir sahne, sonunu göremediğin bir bekleyişi çağrıştırabilir. Buna karşılık ne zaman çıkacağını bildiğin bir rüyada, geçici bir kısıtlamayı kabullenmek daha kolay gelebilir. Gerçekte beklediğin bir haber, tamamlanmasını umduğun bir süreç veya bitiş tarihi kesin olmayan bir görev varsa, rüyadaki zaman algısını onunla karşılaştırabilirsin.",
+        "Uyandığında önce içeri girişin nedenini bilip bilmediğini hatırla. Ardından yanında bulunan kişinin sana nasıl davrandığını ve dışarıyla bağlantının devam edip etmediğini düşün. Son olarak cezaevine girdikten sonra neyi yapamadığının seni en çok etkilediğini belirlemeye çalış. Bunlar soyut bir özgürlük düşüncesini daha somut hale getirebilir. Örneğin bir arkadaşına ulaşamamak, işe gidememekten farklı bir kayıp hissi yaratabilir. Rüyadaki ayrıntılar arasında seçim yaparken en uzun süren görüntüden ziyade uyandığında aklında kalan duyguya öncelik verebilirsin.",
+        "Gündelik Türkçede hapse girmek ve hapishaneye düşmek ifadeleri bazen istemediğimiz bir düzeni abartılı biçimde anlatmak için de kullanılır. Bir insanın kendisini dört duvar arasında hissettiğini söylemesi, mutlaka fiziksel bir kapatılmayı kastettiği anlamına gelmez. Rüyalar da alışıldık ifadelerle yakın zamanda görülen görüntüleri bir araya getirebilir. Haberlerde veya kurgu eserlerde gördüğün bir cezaevi sahnesi, o gün yaşadığın ilgisiz bir sıkıntının görsel biçimi haline gelebilir. Bu benzerliği fark etmek, rüyayı gerçekleşecek bir olaydan ziyade kişisel deneyimlerle ilişkilendirmeyi kolaylaştırır."
+      ],
+      "variants": [
+        [
+          "Rüyada suçsuz yere cezaevine girmek",
+          "Nedenini anlayamadığın bir karar sonucunda içeri alınmak, kendini açıklama fırsatı bulamadığın bir anlaşmazlığı hatırlatabilir. Rüyada itirazının dinlenmemesi, gündelik hayatında birinin seni değerlendirmeden önce söylediklerini duymasını istemenle ilgili olabilir."
+        ],
+        [
+          "Rüyada kendi isteğinle cezaevine girmek",
+          "Kapıdan kimse seni zorlamadan geçiyorsan, kendi seçtiğin bir düzenin beraberinde getirdiği sınırlamalar aklına gelebilir. O anda rahat hissetmek, dışarıdaki yoğun beklentilerden kısa süreliğine uzaklaşma isteğini de düşündürebilir."
+        ],
+        [
+          "Rüyada yanlışlıkla cezaevine girmek",
+          "Bir isim veya kayıt karışıklığı nedeniyle içeri alınman, başkasının yaptığı bir hatanın sonuçlarıyla uğraşmak zorunda kaldığın bir duruma benzeyebilir. Yanlışlığın düzeltilmesini beklerken ne hissettiğin, sahnenin senin için ağırlığını belirler."
+        ],
+        [
+          "Rüyada cezaevine girerken ağlamak",
+          "Gözyaşların arkanda bırakmak zorunda kaldığın insanlara veya alışkanlıklara ilişkin olabilir. Ağlamanın ardından rahatladıysan, yakın zamanda ifade etmekte zorlandığın bir kaygıyı rüyada daha açık biçimde yaşamış olabileceğini düşünebilirsin."
+        ],
+        [
+          "Rüyada cezaevine gireceğini öğrenmek",
+          "Henüz içeri girmeden verilen haberi duymak, gerçekleşmemiş bir değişiklik için zihninde hazırlık yapmayı çağrıştırabilir. Haber kesin bir tarihle geldiyse, belirsizlikten çok yaklaşan bir sorumluluk için kalan zamanı nasıl kullanacağın öne çıkabilir."
+        ],
+        [
+          "Rüyada arkadaşınla cezaevine girmek",
+          "Bir arkadaşınla aynı kapıdan geçmen, ikinizi de etkileyen bir durum karşısında yalnız olmadığını hissetmene benzer. Arkadaşının sakinliği sana güven veriyorsa, gündelik hayatta da zor koşullarda onun desteğini önemsiyor olabilirsin."
+        ],
+        [
+          "Rüyada ailenle cezaevine girmek",
+          "Birden fazla aile üyesinin aynı yere götürülmesi, tek başına çözemediğini düşündüğün ortak bir meseleyi çağrıştırabilir. Kimin kiminle ilgilendiğini hatırlamak, sorumluluğun aile içinde nasıl paylaşıldığına ilişkin kendi deneyimini anlamana yardımcı olabilir."
+        ],
+        [
+          "Rüyada cezaevine girip hemen çıkmak",
+          "Kapandı sandığın kapının kısa süre içinde yeniden açılması, geçici olduğunu fark ettiğin bir kısıtlamayı hatırlatabilir. Dışarı çıktığında şaşırman, başlangıçta olduğundan uzun süreceğini düşündüğün bir durumun beklenmedik biçimde sona ermesine benzer."
+        ],
+        [
+          "Rüyada cezaevine girip çıkamamak",
+          "Çıkış için verilen süreyi öğrenememek, sonu belirsiz bir bekleyişten duyduğun rahatsızlıkla bağlantılı olabilir. Özellikle başkalarının ne zaman çıkacağını bildiği halde senin bilmemeni, yakın zamanda yeterli bilgi alamadığın bir süreçle karşılaştırabilirsin."
+        ],
+        [
+          "Rüyada yabancı bir ülkede cezaevine girmek",
+          "İçeride konuşulan dili anlamıyorsan, kurallarını henüz öğrenmediğin bir ortama girmenin yarattığı belirsizlik öne çıkabilir. Yeni bir şehirde yaşamak veya alışık olmadığın bir kurumda işlem yapmak benzer hisler bırakmış olabilir."
+        ],
+        [
+          "Rüyada açık cezaevine girmek",
+          "Dışarı çıkabileceğin bazı alanlar olduğu halde belirli sınırlar içinde kalman, tamamen bağımsız olmadığın ama karar verebildiğin bir durumu düşündürebilir. Rüyada hangi seçeneğin sana bırakıldığı, kısıtlamanın kendisi kadar belirleyici olabilir."
+        ],
+        [
+          "Rüyada karanlık bir cezaevine girmek",
+          "Kapının arkasını göremeden adım atmak, koşullarını bilmediğin bir değişikliğe hazırlanmayı çağrıştırabilir. İçeride ışık aramak, karşılaştığın bir belirsizlikte öncelikle çevreni tanımaya ve ihtiyaç duyduğun bilgileri edinmeye çalışmana benzer."
+        ],
+        [
+          "Rüyada cezaevine girerken eşyalarını bırakmak",
+          "Telefonunu veya kişisel eşyalarını teslim etmek, alıştığın günlük araçlardan uzak kalma hissini öne çıkarabilir. Özellikle telefonunu bırakmak seni etkilediyse, istediğin anda başka insanlarla iletişim kurabilmenin senin için önemini düşünebilirsin."
+        ],
+        [
+          "Rüyada cezaevine girip birini tanımak",
+          "İçeride tanıdık bir yüzle karşılaşman, alışmadığın koşullarda bile sana güven veren bir ilişkinin varlığını çağrıştırabilir. Bu kişinin seni görmezden gelmesi ise beklediğin desteği bulamadığın bir anı hatırlatıyor olabilir."
+        ],
+        [
+          "Rüyada cezaevine girerken itiraz etmek",
+          "Kararın nedenini sormaya çalışman, kendin hakkında alınan kararlarda söz sahibi olmak istemenle ilişkilendirilebilir. Rüyadaki görevlilerin seni dinlemesi ile konuşmana izin vermemesi, aynı itirazın sende bırakacağı duyguyu bütünüyle değiştirebilir."
+        ]
+      ],
+      "faq": [
+        [
+          "Rüyada cezaevine girmek ne anlama gelir?",
+          "Kendi seçimlerinin sınırlandığını düşündüğün bir durumu hatırlatabilir. İçeri girmenin nedeni, yanında kimlerin bulunduğu ve orada ne kadar kalacağını bilip bilmediğin yorumu etkiler. Cezaevi görüntüsünün gerçek bir tutuklanmayı haber verdiğini düşünmek için herhangi bir dayanak yoktur."
+        ],
+        [
+          "Rüyada cezaevine girmek iyi mi kötü mü?",
+          "Rüyanın kendisi ne iyi ne de kötü bir gelecek göstergesidir. Bazı kişiler sahnede korku hissederken bazıları gündelik sorumluluklarından bir süre uzaklaşmanın rahatlığını yaşayabilir. Hangi duygunun baskın olduğu, kendi yaşamındaki koşullarla bağlantı kurmana daha çok yardımcı olur."
+        ],
+        [
+          "Rüyada hapse girdiğini görmek gerçekten hapse gireceğin anlamına gelir mi?",
+          "Hayır, böyle bir çıkarım yapılamaz. Rüyalar gerçek bir soruşturma veya mahkeme kararı hakkında güvenilir bilgi sağlamaz. Bir konuyla ilgili hukuki endişen varsa gerçek belgeler ve bilgiler üzerinden değerlendirme yapmak gerekir; gördüğün rüya bunların yerini tutmaz."
+        ],
+        [
+          "Rüyamda cezaevine girdim, ne yapmalıyım?",
+          "Özel bir işlem yapman gerekmez. Uyandığında aklında kalan sahneyi, içeri alınma nedenini ve o anda hissettiğin duyguyu not edebilirsin. Son günlerde hangi konuda daha fazla söz sahibi olmak istediğini düşünmek, varsa gündelik deneyimlerinle bağlantıyı fark etmeni sağlayabilir."
+        ],
+        [
+          "Rüyada sürekli cezaevine girmek ne demek?",
+          "Aynı görüntü sık karşılaştığın bir kısıtlama hissiyle veya hatırladığın bir kurgu sahnesiyle ilişkili olabilir. Tekrarlayan rüyaların her birinde ayrıntıların aynı kalıp kalmadığına bakabilirsin. Sık görmen, gerçek yaşamında bir ceza alacağının veya kötü bir olay yaşayacağının kanıtı değildir."
+        ],
+        [
+          "Rüyada cezaevine girmek ile cezaevi görmek arasında ne fark vardır?",
+          "Cezaevini görmek, mekânı dışarıdan gözlemlediğin bir sahne olabilir. İçeri girmek ise senin konumunun değişmesini ve o mekândaki kurallarla karşılaşmanı içerir. Rüyanın en belirgin anı kapıdan geçmekse, değişen koşulların sana nasıl hissettirdiğine odaklanmak anlamlı olabilir. İki sahnenin aynı rüyada bulunması da mümkündür."
+        ]
+      ],
+      "match": [
+        "cezaevine girmek",
+        "rüyada hapse girmek",
+        "rüyada hapse düşmek",
+        "hapse girmek",
+        "hapishaneye girmek",
+        "cezaevine girdim",
+        "hapse girdim",
+        "hapse girecektim"
+      ]
+    },
+    "en": {
+      "name": "Going to prison",
+      "title": "Dreaming of going to prison",
+      "short": "A dream about going to prison may reflect a feeling of losing control over your choices or adjusting to restrictions you did not expect.",
+      "meaning": [
+        "A dream about going to prison differs from a dream in which you simply see a prison building. In this scene you cross a boundary and become subject to a different set of rules. Familiar symbolic readings often associate confinement with limited freedom. You might recognize that feeling from a recent commitment that left you with fewer choices, even if you have never personally experienced anything resembling imprisonment.",
+        "Your emotional response is especially relevant when dreaming of going to prison. Fear might reflect uncertainty about what comes next, while anger could recall a decision you felt was unfair. Some dreamers may even experience unexpected relief at being separated from demanding responsibilities. That experience need not reflect any wish to lose their freedom. It may recall the appealing prospect of having a short period in which nobody expects anything new of them.",
+        "For a more personal approach to going to prison dream meaning, notice how you arrived at the entrance. Perhaps someone escorted you there without explaining the reason, or you walked through a door of your own accord. These circumstances may recall different kinds of restrictions. One is imposed without your participation, while the other can resemble the limitations that accompany an arrangement you chose, such as a demanding course of study.",
+        "The people who accompany you can change the scene substantially. Being separated from a close friend might leave you worried about maintaining contact. Meeting someone familiar after your arrival might be comforting because the place no longer feels completely unfamiliar. These responses can be more informative than assigning a fixed symbolic significance to a specific person. A friend appearing in a prison dream does not establish anything about that friend's behavior or intentions.",
+        "If the dream recurs, consider how long you spend inside before waking. One version might end immediately after you enter, while another depicts an entire routine behind the walls. The first might recall uncertainty about starting a new arrangement, while the second resembles getting used to it. Familiar images from television or conversations can also recur in dreams without representing an unresolved personal problem.",
+        "Time may behave strangely once you enter the building. A clock could stop, or you might discover that nobody can tell you when you are allowed to leave. That detail may reflect the discomfort of waiting without a clear end date. A dream in which you know exactly when you will return home can have a very different tone, even though the setting remains unchanged.",
+        "After waking, try remembering what you had to leave outside. Perhaps it was a phone, a familiar room, a pet, or the possibility of meeting a friend. This can make the broad idea of freedom more concrete. Losing access to communication may carry a different emotional weight from losing access to a place you enjoy. Use these details to reflect on actual circumstances rather than trying to extract a prediction from the dream."
+      ],
+      "variants": [
+        [
+          "Going to prison for something you didn't do",
+          "Being detained for an action you don't recognize might recall the frustration of being held responsible for somebody else's mistake. Notice whether the most upsetting part was the decision itself or the inability to explain your side."
+        ],
+        [
+          "Entering prison voluntarily",
+          "Walking inside without being directed by anyone might recall a commitment you have chosen that comes with restrictions. If the entrance felt peaceful, you may also be remembering the appeal of stepping away from conflicting obligations."
+        ],
+        [
+          "Going to prison because of a mix-up",
+          "A mistake involving your name or identity might resemble a situation where someone misunderstood what you had done. Waiting for the record to be corrected could reflect the discomfort of relying on other people to resolve that misunderstanding."
+        ],
+        [
+          "Crying while entering prison",
+          "The tears might be connected to the prospect of leaving familiar people or activities behind. If the crying felt relieving rather than frightening, it may recall an opportunity to express a feeling you had difficulty discussing while awake."
+        ],
+        [
+          "Finding out you're going to prison",
+          "Receiving the news before actually entering the building puts the emphasis on anticipation. If there was a specific date, the dream might resemble counting down to a significant change rather than dealing with its consequences already."
+        ],
+        [
+          "Going to prison with a friend",
+          "Sharing the experience with a friend could reflect the value of companionship in an unfamiliar situation. Notice whether the two of you help each other, especially if you have recently been dealing with a shared responsibility."
+        ],
+        [
+          "Going to prison with your family",
+          "Entering together might bring to mind a decision whose effects are shared by several members of your household. Which person takes charge of practical arrangements may recall the way responsibilities are distributed in your own family."
+        ],
+        [
+          "Entering prison and leaving immediately",
+          "A door that opens again almost as soon as it closes may recall discovering that a restriction is temporary. The relief you feel might resemble a situation in which an obligation ended sooner than you had expected."
+        ],
+        [
+          "Going to prison and being unable to leave",
+          "Not knowing when you can go home may resemble the frustration of waiting for a decision without a deadline. The uncertainty itself, rather than the specific building, may be the strongest connection to your waking experiences."
+        ],
+        [
+          "Going to prison in another country",
+          "Unfamiliar procedures or a language you cannot understand can make the entry particularly confusing. The scene may recall trying to complete an unfamiliar process without knowing which instructions apply or who can answer your questions."
+        ],
+        [
+          "Entering an open prison",
+          "Being able to move around some areas but not others may bring to mind a situation in which you have partial independence. Consider what you were still free to choose rather than treating every restriction as identical."
+        ],
+        [
+          "Entering a dark prison",
+          "Walking into a place whose interior you cannot see may resemble starting something without knowing what the conditions will be. Looking for a light switch could recall your instinct to gather information before making another decision."
+        ],
+        [
+          "Leaving your belongings at the prison entrance",
+          "Handing over a familiar object can make the loss of access feel immediate. A phone might matter because it connects you with others, while a bag of personal belongings may represent the routines you rely on each day."
+        ],
+        [
+          "Recognizing someone after entering prison",
+          "A familiar face may make an unfamiliar environment feel less isolating. Alternatively, finding that the person does not acknowledge you may recall an occasion when support you had expected from somebody was not available."
+        ],
+        [
+          "Objecting to the decision at the entrance",
+          "Trying to ask why you must go inside could recall wanting a say in a decision about your life. Whether anyone listens can make the difference between feeling included in the process and feeling dismissed."
+        ]
+      ],
+      "faq": [
+        [
+          "What does it mean when you dream about going to prison?",
+          "It may reflect a situation where you feel your choices are limited or where unfamiliar rules have changed your routine. The circumstances of your arrival and your reaction to them are useful details. There is no single explanation that applies to everyone."
+        ],
+        [
+          "Is dreaming about going to prison good or bad?",
+          "It is neither a favorable nor an unfavorable prediction. Some people experience the scene as frightening, while others may feel a surprising sense of quiet. Consider how the experience relates to your own current responsibilities rather than labeling the setting itself."
+        ],
+        [
+          "Does dreaming about going to prison mean I will be arrested?",
+          "No. A dream does not provide reliable evidence of an arrest, criminal investigation, or future court decision. If you have an actual concern about a legal matter, assess the information you have while awake rather than relying on an imagined event."
+        ],
+        [
+          "Why do I keep dreaming about going to prison?",
+          "Repetition might be associated with an ongoing feeling of restriction, anticipation of a change, or a familiar image you recently encountered. Try comparing what happens in each version. The fact that it repeats does not establish that a specific event will occur."
+        ],
+        [
+          "What does it mean if I was innocent in my prison dream?",
+          "It may bring to mind an experience of being misunderstood or held responsible for a decision you did not make. The feeling of not being heard can be important. It does not show that anybody is currently making accusations against you."
+        ],
+        [
+          "Is dreaming of entering prison different from seeing a prison?",
+          "Yes, the focus of the scene changes. Seeing a building can be a relatively distant experience, whereas entering it places you inside a different environment with its own rules. Recall whether your attention was on the building or on the change in your circumstances."
+        ]
+      ],
+      "match": [
+        "going to prison",
+        "going to jail",
+        "went to prison",
+        "sent to jail",
+        "entering prison",
+        "being sent to prison"
+      ]
+    }
+  },
+  {
+    "id": "riding-a-motorbike",
+    "cat": "events",
+    "tier": "A",
+    "published": "2026-12-16",
+    "related": [
+      "motorcycle",
+      "bicycle",
+      "highway",
+      "car"
+    ],
+    "tr": {
+      "name": "Motor sürmek",
+      "title": "Rüyada motor sürmek",
+      "short": "Rüyada motor sürmek, kendi hızını belirleme isteğini, ilerlerken kurduğun dengeyi ve aldığın kararların sonuçlarını ne ölçüde kontrol edebildiğini düşündürebilir.",
+      "meaning": [
+        "Rüyada motor sürmek, halk arasında kişinin kendi kararlarıyla hareket etmesi, bir yerden başka bir yere bağımsız biçimde ulaşması ve dengesini korumasıyla ilişkilendirilir. Motosikleti seyretmekten farklı olarak sürüş sırasında elin gidondadır ve yolun nasıl ilerleyeceğine ilişkin seçimler yaparsın. Gideceğin yer belli olmasa da hangi yöne döneceğine karar vermen gerekir. Bu yüzden rüyada sürücü olmak, gündelik hayatında bir kararın sonucunu doğrudan üstlendiğin bir durumu düşündürebilir. Başka birinin seni beklemeden kendi zamanına göre yola çıkabilmen de bu sahnenin önemli bir parçası olabilir.",
+        "Sürüş sırasında rahat veya gergin olman, görüntünün sende bıraktığı anlamı değiştirebilir. Rüzgârı hissederken özgürce ilerliyorsan, son zamanlarda kendi programını yapabildiğin bir dönemi hatırlıyor olabilirsin. Motoru devirmekten endişe duyuyorsan, yeni öğrendiğin bir beceride henüz kendine güvenemediğin anlar aklına gelebilir. Hızın artması seni sevindirebilir ya da kontrolü kaybetme korkusu uyandırabilir. Aynı görüntüye eşlik eden bu farklı duygular nedeniyle rüyada araç sürmeyi tek bir kişilik özelliğiyle açıklamak doğru olmaz. Uyanınca bedeninde kalan gerginliği veya rahatlamayı hatırlamak daha yararlı olabilir.",
+        "Yolun koşulları, motosikletin kendisinden ayrı bir ayrıntıdır. Düz bir asfalt yolda kendi hızınla ilerlemek, önünde açıkça tanımlanmış bir iş olduğunda hissettiğin güveni çağrıştırabilir. Dar ve eğimli bir sokakta sık sık durman gerekiyorsa, küçük değişikliklere sürekli uyum sağlamak zorunda kaldığın bir dönemi düşünmek isteyebilirsin. Yolun sonunda bilmediğin bir yerle karşılaşman ile her gün geçtiğin mahalleye ulaşman da farklı deneyimlerdir. İlkinde keşfetme isteği, diğerinde ise tanıdık bir düzen içinde bağımsız hareket edebilmenin verdiği rahatlık öne çıkabilir.",
+        "Rüyada arkanda bir yolcu oturuyorsa, sürüşün sonuçları yalnızca seni etkilemez. Hızını seçerken onun ne hissettiğini düşünmen, gündelik hayatta kararlarından etkilenen insanlara karşı duyduğun sorumluluğu hatırlatabilir. Yolcunun sürekli nereye dönmen gerektiğini söylemesi, destek istemekle karar hakkını başkasına bırakmak arasındaki farkı görünür kılabilir. Bir arkadaşınla aynı hedefe farklı araçlarla gitmen ise bağımsızlığı korurken ortak hareket etme deneyimine benzeyebilir. Bu ilişkilerde kimin sürücü olacağına kişinin cinsiyeti, yaşı veya medeni durumu üzerinden anlam yüklemek gerekmez.",
+        "Motoru hiç kullanmamış olsan bile rüyanda rahatlıkla sürebilirsin. Yeni bir iş ortamına girdiğinde veya tek başına gerçekleştirmek istediğin bir plan yaptığında, henüz denemediğin bir beceriyle ilgili hayaller kurman olağandır. Rüyada motosiklete binip kendi kendine ilerlemeyi öğrenmek, böyle bir beklentiyi canlandırabilir. Gerçekte düzenli olarak motor kullanan biri içinse sürüş sırasında gördüğü günlük ayrıntıların tekrar belirmesi yeterli bir açıklama olabilir. Her iki durumda da gördüğün sahneyi gerçek hayattaki sürüş yeteneğinin veya güvenliğinin kanıtı saymamak önemlidir.",
+        "Tekrar eden motor sürme rüyalarında hep aynı noktaya gelip gelmediğini hatırlamaya çalış. Bir kavşağa her ulaştığında uyanıyorsan, önünde birden fazla seçenek olduğunu hissettiğin bir dönem aklına gelebilir. Bir seferinde sağa, diğerinde sola döndüğünü görmek ise farklı ihtimalleri zihninde canlandırmana benzer. Bazen aynı sesin veya aynı sokağın rüyaya dönmesi için özel bir kişisel mesele de gerekmez. Her sabah gördüğün trafik görüntüleri bu sahnenin malzemesini oluşturmuş olabilir. Rüyanın değişen ve sabit kalan ayrıntılarını not etmek, senin için neyin anlamlı olduğunu ayırt etmene yardımcı olur.",
+        "Motosikletin hareketi durduğunda ne yaptığın da önemlidir. Aracı kendin park ettiysen bir işi ne zaman bitireceğine karar verebilme duygusu öne çıkabilir. Motorun beklemediğin bir yerde durması, kendi kararından bağımsız bir gecikmeye verdiğin tepkiyi anımsatabilir. İkinci durumda yardım istemen veya sakin biçimde beklemen, bir güçlüğü aşmak için her adımı tek başına üstlenmen gerekmediğini düşündürebilir. Rüyadaki duraklama, ilerlemek kadar kişisel deneyiminin parçasıdır. Başlangıç ve varış noktası arasında yaşadığın bu kesintileri de hatırlayabilirsin.",
+        "Uyandığında ilk olarak aracı kimin kullandığını ve hızını kendin belirleyip belirleyemediğini düşün. Ardından yolun koşullarının sana tanıdık gelip gelmediğini hatırla. Son olarak sürüşün sonunda kendin için seçtiğin bir yere ulaşıp ulaşmadığını not et. Bunları gündelik hayatındaki kararlarla karşılaştırdığında, bağımsız hareket etme isteğin ile değişen koşullara uyum sağlama deneyimini birbirinden ayırabilirsin. Rüyadaki hız ve denge gibi ayrıntıları doğrudan gerçek hayatta alman gereken kararlara dönüştürmene gerek yoktur. Bunlar düşüncelerini gözden geçirmek için kullanabileceğin kişisel çağrışımlardır."
+      ],
+      "variants": [
+        [
+          "Rüyada hızlı motor sürmek",
+          "Çevrendeki görüntülerin hızla geride kalması, bir işi beklediğinden çabuk tamamlamak istemene benzeyebilir. Hızı sen seçmediysen veya kendini durduramadıysan, gelişmelerin kararlarından daha hızlı ilerlediğini hissettiğin bir dönem aklına gelebilir."
+        ],
+        [
+          "Rüyada yavaş motor sürmek",
+          "Yolun ayrıntılarını izleyebilecek kadar yavaş ilerlemek, kendi temponda çalışmaktan duyduğun memnuniyeti çağrıştırabilir. Arkandaki araçların seni acele ettirmesi ise başka insanların zaman beklentilerine uymak zorunda kaldığında yaşadığın gerilimi hatırlatabilir."
+        ],
+        [
+          "Rüyada ilk defa motor sürmek",
+          "Gidonu nasıl tutacağını öğrenirken her adımın ayrı bir dikkat gerektirmesi, yeni bir beceri kazanma deneyimine benzeyebilir. Başlangıçtaki şaşkınlığın zamanla yerini rahatlığa bırakması, kendine güven duymaya başladığın bir uğraşı çağrıştırabilir."
+        ],
+        [
+          "Rüyada ehliyetsiz motor sürmek",
+          "Bir belgeye sahip olmadığını düşünürken aracı kullanmak, bir işi üstlenmeden önce yeterince hazırlanıp hazırlanmadığınla ilgili kaygıları hatırlatabilir. Çevrendekilerin bunu bilmesi veya bilmemesi, değerlendirilmeye ilişkin duygularını daha belirgin hale getirebilir."
+        ],
+        [
+          "Rüyada gece motor sürmek",
+          "Çevrenin yalnızca küçük bir bölümünü görebilmek, sonraki aşamalarını henüz bilmediğin bir planla ilgilenmeni çağrıştırabilir. Önündeki yolu yeterince seçebildiğini hissediyorsan, bütün ayrıntıları öğrenmeden de karar verebildiğin bir durum aklına gelebilir."
+        ],
+        [
+          "Rüyada yağmurda motor sürmek",
+          "Yağmur damlaları ve ıslak yol, başladığın bir iş sırasında değişen koşullarla karşılaşmayı düşündürebilir. Sürüşten keyif almayı sürdürmen ile hemen durmak istemen, beklenmedik değişikliklere karşı hissettiğin farklı tepkileri anımsatabilir."
+        ],
+        [
+          "Rüyada yokuş yukarı motor sürmek",
+          "Motorun eğimli yolda güçlükle ilerlemesi, normalde kolay görünen bir işi daha fazla emek harcayarak tamamlamaya benzetilebilir. Tepeye yaklaştığını görmek, mesafenin azalmasını fark ettikçe hissettiğin memnuniyeti de rüyaya taşımış olabilir."
+        ],
+        [
+          "Rüyada yokuş aşağı motor sürmek",
+          "Aracın eğim nedeniyle hız kazanması, sen fazla çaba göstermeden ilerleyen bir durumu hatırlatabilir. Hızını ayarlayabilmekten emin olup olmadığın, gelişmelerin sana kolaylık mı sağladığını yoksa seni tedirgin mi ettiğini düşündürebilir."
+        ],
+        [
+          "Rüyada arkanda yolcuyla motor sürmek",
+          "Arkandaki kişinin hareketlerine uyum sağlamaya çalışman, kendi kararlarından başka birinin de etkilendiği bir durumu çağrıştırabilir. Onun yanında kendini güvende hissetmen ise ortak bir işte destek görmekle ilgili olabilir."
+        ],
+        [
+          "Rüyada kalabalık trafikte motor sürmek",
+          "Çok sayıda aracın arasında kendi yönünü belirlemeye çalışmak, başkalarının planlarıyla kesişen bir programı hatırlatabilir. Sürekli durup yeniden hareket etmen, ilerleme hızının yalnızca senin kararlarına bağlı olmadığı bir deneyime benzeyebilir."
+        ],
+        [
+          "Rüyada motor sürerken düşmek",
+          "Dengeni kaybettiğin anın sende bıraktığı his, bir konuda yaptığın yanlışlığı nasıl karşıladığını düşündürebilir. Yeniden araca binmek istemen ile bir süre orada oturman, toparlanmak için ihtiyaç duyduğun zamanın farklı olabileceğini hatırlatabilir."
+        ],
+        [
+          "Rüyada motor sürerken benzinin bitmesi",
+          "Ulaşmak istediğin yere varmadan aracın durması, bir işe ayırdığın zamanın veya kaynakların beklediğinden önce tükendiği bir durumu çağrıştırabilir. Rüyada yardım bulman, çevrendeki destek imkânlarını hatırladığın bir deneyimle de bağlantılı olabilir."
+        ],
+        [
+          "Rüyada kırmızı motor sürmek",
+          "Aracın renginin çevrendekiler tarafından fark edildiğini görmek, görünür olmanın sana ne hissettirdiğine ilişkin olabilir. Kırmızıyı kendin seçtiysen veya beğendiysen, rüyadaki aracın kişisel zevkini yansıtan bir eşya gibi görünmesi de mümkündür."
+        ],
+        [
+          "Rüyada bozuk yolda motor sürmek",
+          "Yüzeydeki düzensizlikler nedeniyle hızını sürekli değiştirmek, aynı hedefe ilerlerken yöntemlerini yeniden ayarladığın bir çalışmayı anımsatabilir. Yol düzeldiğinde rahatlaman, belirsiz koşulların ardından daha öngörülebilir bir düzen aradığını düşündürebilir."
+        ],
+        [
+          "Rüyada motor sürüp park etmek",
+          "Aracı kendi seçtiğin bir yerde durdurmak, sürdürdüğün bir etkinliğin ne zaman biteceğini belirleyebilme isteğinle ilgili olabilir. Park ettikten sonra anahtarı cebine koyman, ileride yeniden başlayabileceğini bilmenin verdiği rahatlığı da çağrıştırabilir."
+        ]
+      ],
+      "faq": [
+        [
+          "Rüyada motor sürmek ne anlama gelir?",
+          "Kendi hızını belirleme ve hareket ederken kararlarını uygulayabilme deneyimini çağrıştırabilir. Aracın kime ait olduğu, yolun nasıl göründüğü ve sürüş sırasında hissettiğin güven yorumu değiştirir. Görüntüyü gündelik hayatındaki somut seçimlerle karşılaştırmak, her motora aynı anlamı yüklemekten daha yararlı olabilir."
+        ],
+        [
+          "Rüyada motor sürmek iyi mi kötü mü?",
+          "Motor sürmek kendi başına olumlu veya olumsuz bir sonuç göstermez. Keyifli bir sürüş sana bağımsızlık hissini hatırlatabilir, tedirgin bir sürüş ise koşulları tam olarak kontrol edemediğin bir durumu düşündürebilir. Bunlar gelecekte başına gelecek olayların haberi değildir."
+        ],
+        [
+          "Rüyada motor sürmek ile motora binmek aynı mı?",
+          "Aracı kendin sürüyorsan hız ve yön kararları senin elindedir. Yolcu olarak bindiğinde ise bu seçimlerin bir bölümünü başka biri yapar. Bu yüzden iki sahnede sorumluluk ve güven duyguları farklı biçimlerde öne çıkabilir. Rüyanda hangi konumda olduğunu hatırlamaya çalış."
+        ],
+        [
+          "Gerçekte motor kullanmayı bilmeyen birinin rüyada motor sürmesi ne demek?",
+          "Hiç denemediğin bir etkinliği yapabildiğini görmek, yeni bir beceri edinme merakını düşündürebilir. Yakın zamanda izlediğin bir sürüş videosu da görüntünün kaynağı olabilir. Rüyada başarılı olman, gerçek hayatta bu aracı kullanabileceğin veya eğitim gerekmeyeceği anlamına kesinlikle gelmez."
+        ],
+        [
+          "Rüyamda sürekli motor sürüyorum, bunun anlamı nedir?",
+          "Tekrar eden sahne, kendi programını belirlemek istemenle veya her gün gördüğün araçlarla ilgili olabilir. Her seferinde farklı bir yerde durup durmadığını not etmek faydalıdır. Aynı rüyayı birkaç kez görmen, mutlaka çözülmemiş bir problemin bulunduğunu veya gelecekte bir olay yaşanacağını göstermez."
+        ],
+        [
+          "Rüyada motor sürmek gerçek bir kazanın habercisi mi?",
+          "Hayır, rüyada motor kullanmak ya da düşmek bir trafik kazasının gerçekleşeceğine dair bilgi vermez. Sürüş sırasında hissettiğin korku, gündelik hayatında riskli bulduğun bir durumun çağrışımı olabilir. Gerçek ulaşım kararlarını rüyadan değil mevcut koşullardan ve güvenilir bilgilerden hareketle değerlendirmek gerekir."
+        ]
+      ],
+      "match": [
+        "motor sürmek",
+        "motosiklet sürmek",
+        "motor sürdüm",
+        "motora binmek",
+        "motosiklet kullanmak",
+        "motor kullanmak"
+      ]
+    },
+    "en": {
+      "name": "Riding a motorbike",
+      "title": "Dreaming of riding a motorbike",
+      "short": "A dream about riding a motorbike can reflect your feelings about independence, responsibility for your own pace, and staying balanced when circumstances change.",
+      "meaning": [
+        "A dream about riding a motorbike makes the act of moving under your own direction especially noticeable. Unlike sitting in the back of a car, you can feel each change of direction and speed. Common symbolic readings connect this experience with independence, but the dream can also reflect the attention that independence requires. You may recognize both sides of that feeling if you have recently taken charge of a responsibility that used to belong to someone else.",
+        "When dreaming of riding a motorbike, the sensation of movement can matter more than the destination. Feeling the wind and hearing a steady engine might recall the enjoyment of having an afternoon to yourself. Struggling to maintain your balance could bring to mind a new role that requires your concentration. The same vehicle may appear in pleasant and uncomfortable dreams because your experience of using it is different each time.",
+        "One approach to riding a motorbike dream meaning is to examine who sets the pace. A deserted road leaves you free to make decisions without much interference. Riding alongside a group can introduce the expectation of keeping up with other people. If somebody keeps signaling for you to go faster, the dream might resemble a workplace or social situation where you would prefer to make progress at a different speed.",
+        "You may find yourself taking a route you have never seen before. A familiar turn that unexpectedly leads somewhere new could recall the experience of discovering another option during an ordinary routine. Being lost on a motorbike need not carry the same significance as being unable to operate it. The former concerns where you want to go, while the latter is about your confidence in the means of getting there.",
+        "For people who ride motorcycles regularly, ordinary memories of commuting or maintaining a vehicle may account for the scene. People who have never ridden may recognize details from movies, games, or conversations. Neither group needs to interpret every dream as a statement about their personality. A useful interpretation begins with the distinctive part of the dream and considers whether it resembles something that happened recently.",
+        "If the dream keeps returning, consider whether you're always riding alone, whether you reach your intended destination, and whether you enjoy the experience. The details may vary even if the basic image remains the same. A repeated scene does not predict an accident or show that something is wrong with you. It may offer a convenient opportunity to notice how your feelings about an ongoing situation have changed."
+      ],
+      "variants": [
+        [
+          "Riding a motorcycle on an empty highway",
+          "Having the whole road available may recall the relief of making progress without having to negotiate with other people. An empty road can also feel lonely if you had been expecting company during the ride."
+        ],
+        [
+          "Learning to ride a motorcycle",
+          "Paying attention to every unfamiliar movement could resemble your first days learning a practical skill. Gradually feeling comfortable on the bike may recall a recent experience in which something intimidating became easier with practice."
+        ],
+        [
+          "Riding without knowing where to go",
+          "You may have plenty of control over the motorcycle but no destination in mind. That combination can resemble having the freedom to choose among several options while still being unsure which one interests you most."
+        ],
+        [
+          "Being unable to control the speed",
+          "Feeling the bike move faster than you intended could recall circumstances that are changing before you have time to make decisions. Consider whether the uncomfortable part was the speed itself or the sense that it wasn't your choice."
+        ],
+        [
+          "Riding with a passenger",
+          "Knowing that another person is depending on you can change the feeling of controlling the vehicle. The scene may recall being responsible for a shared arrangement while also wanting to retain your own preferences."
+        ],
+        [
+          "Riding a motorbike with friends",
+          "A group ride may bring to mind the pleasure of pursuing an interest independently while staying connected with others. Falling behind the group could instead recall the pressure of maintaining a pace that feels comfortable for everyone else."
+        ],
+        [
+          "Riding through heavy traffic",
+          "Repeatedly stopping and starting can resemble work that depends on several other people finishing their parts. The motorcycle may feel frustrating in this setting because your freedom to move is limited by the conditions around you."
+        ],
+        [
+          "Riding uphill",
+          "A steep incline can make an otherwise ordinary trip feel demanding. Reaching the top may recall completing a difficult stage of something you have worked on, particularly if progress had been difficult to see earlier."
+        ],
+        [
+          "Riding in the rain",
+          "A change in the weather can transform a familiar ride into an unfamiliar experience. It might recall adapting your expectations when something you planned under one set of conditions has to happen under different ones."
+        ],
+        [
+          "Riding a motorbike at night",
+          "A road illuminated only in sections may resemble a decision whose immediate consequences you understand but whose longer-term effects are unclear. Notice whether the darkness felt peaceful or whether it made you uneasy about continuing."
+        ],
+        [
+          "Falling off a motorcycle",
+          "Losing your balance might recall an unexpected mistake during an activity you normally handle confidently. If you feel embarrassed, that response may be more closely connected to being observed than to the physical experience of falling."
+        ],
+        [
+          "Running out of gas while riding",
+          "Stopping before reaching a destination may resemble finding that a task requires more time or resources than you had planned. The scene may also recall the relief of receiving help when you cannot continue alone."
+        ],
+        [
+          "Riding someone else's motorcycle",
+          "Borrowing a vehicle could resemble taking on a role that somebody else normally occupies. Feeling careful about returning the bike in good condition may recall a responsibility you accepted because another person trusted you with it."
+        ],
+        [
+          "Riding a brand-new motorcycle",
+          "Trying out a different vehicle may reflect the excitement of having new options available to you. If the bike seems unfamiliar despite looking appealing, you might recall needing time to adjust to a welcome change."
+        ],
+        [
+          "Parking your motorcycle after a ride",
+          "Choosing where to stop can be a satisfying conclusion to the experience. If you have been working under pressure, being able to finish an activity at a time of your own choosing may be especially meaningful."
+        ]
+      ],
+      "faq": [
+        [
+          "What does it mean when you dream about riding a motorbike?",
+          "The scene may reflect how you feel about directing your own activities and accepting the responsibilities that accompany independence. Notice your speed, your destination, and whether you felt comfortable on the bike. There is no single meaning attached to every motorcycle dream."
+        ],
+        [
+          "Is dreaming about riding a motorcycle good or bad?",
+          "It is not a forecast of either good or bad events. An enjoyable ride could recall the satisfaction of working independently, while an uncomfortable one might reflect worries about keeping up with changing conditions. Your experience in the dream provides the relevant context."
+        ],
+        [
+          "Why do I keep dreaming about riding a motorbike?",
+          "A recurring image may be familiar from your commute, entertainment, or a situation that involves making your own decisions. Compare how the scene changes between nights. Repeated dreams do not establish that you are about to experience a particular event."
+        ],
+        [
+          "Does dreaming about a motorcycle accident mean I will have one?",
+          "No. An imagined accident is not reliable information about future traffic events. It may be unsettling because losing balance or control is an unpleasant sensation. Real decisions about transportation should depend on actual conditions and appropriate safety information, not a dream."
+        ],
+        [
+          "What if I've never ridden a motorcycle in real life?",
+          "You can dream about activities you have never performed. The experience may draw on images you have seen or your curiosity about trying something unfamiliar. Being skilled at riding in a dream does not establish that you have the corresponding real-world ability."
+        ],
+        [
+          "Is riding a motorbike different from being a motorcycle passenger?",
+          "Yes. As the rider you have responsibility for the vehicle's direction, while as a passenger you depend on somebody else's decisions about movement. If the difference stands out in your dream, it might help you reflect on how you feel about sharing control."
+        ]
+      ],
+      "match": [
+        "riding a motorbike",
+        "riding a motorcycle",
+        "rode a motorbike",
+        "motorcycle ride",
+        "driving a motorcycle",
+        "motorbike riding"
+      ]
+    }
+  }
+]
