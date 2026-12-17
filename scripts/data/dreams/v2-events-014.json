@@ -1,0 +1,821 @@
+[
+  {
+    "id": "whitewashing-house",
+    "cat": "events",
+    "tier": "C",
+    "published": "2026-12-17",
+    "related": [
+      "painting-the-house",
+      "housework",
+      "moving-house",
+      "buying-a-house"
+    ],
+    "tr": {
+      "name": "Ev badana yapmak",
+      "title": "Rüyada ev badana yapmak",
+      "short": "Rüyada ev badana yapmak, duvarlardaki izlerin tek kat beyazla örtülmesini, bir yeri toparlama ve temiz bir sayfa isteğini çağrıştırabilen sade bir ev sahnesidir.",
+      "note": null,
+      "meaning": [
+        "Rüyada ev badana yapmak, birçok kişide bahar temizliği, bayram öncesi hazırlık ya da taşınma sonrası toparlanma gibi tanıdık ev anılarını çağırır. Fırçanın duvara sürülmesi, kireç kokusu ve yere serilen eski gazeteler rüyada rahatlık da verebilir, yorgunluk da. Hissin hangisi olduğuna bakmak, sahneyi anlamanın ilk adımı olabilir.",
+        "Duvarın kendisi de önemlidir. Lekeleri, çatlakları ve eski izleri örten beyaz bir kat, bazı kişiler için rahatlatıcıdır. Bazıları için ise sorunun altında durduğunu hissettirir. Fırçayı sen mi tutuyordun, başkası mı boyuyordu, boya yetiyor muydu, duvar pürüzsüz müydü, kabarıyor muydu. Bu ayrıntılar, yenileme isteğinle yarım kalan bir işi bitirme baskısını ayırmana yardım edebilir.",
+        "Rüya sahnesi tek başına bir hüküm taşımaz. Son günlerde evinde ya da ilişkilerinde düzeltmek istediğin bir şey olup olmadığını düşünmen yeterli olabilir. Aynı rüya tekrar ediyorsa, hangi odanın boyandığına, fırçanın mı yoksa merdivenin mi elinde olduğuna ve boyarken kendini nasıl hissettiğine dair kısa notlar almak faydalı olur. Kireç kokusu, duvarın kuruma hızı ve zeminde kalan damlalar da hatırladığın en küçük ayrıntılar arasında not edilmeye değer."
+      ],
+      "variants": [
+        [
+          "Rüyada beyaz badana yapmak",
+          "Beyaz renk bu rüyada genellikle sadelik ve boş bir zemin fikriyle ilişkilendirilir. Duvarın eski rengini tamamen kapatıyorsan, bir şeyi geride bırakma isteğini düşünebilirsin. Beyaz ince kalıyor ve alttaki renk sızıyorsa, tam kapanmayan bir konu aklında olabilir."
+        ],
+        [
+          "Rüyada ölmüş birinin beyaz badana yaptığını görmek",
+          "Böyle bir sahne çoğu zaman o kişiyle ilgili anıların, onun ev düzenindeki alışkanlıklarının ve bıraktığı izlerin yeniden gündeme gelmesiyle ilişkilendirilebilir. Duygu huzurluysa özlemle, tedirginse çözülmemiş bir konuyla bağlantı kurabilirsin. Bu bir haber değil, sadece bir hatıra sahnesi olabilir."
+        ],
+        [
+          "Rüyada evi beyaz badana yapmak",
+          "Evin tamamını boyamak, bir kısmını boyamaktan farklı bir ölçek hissi verir. Her odaya ulaşmak, kapsamlı bir düzenleme isteğini düşündürebilir. Yalnızca tek odayı boyuyorsan, dikkatin o odanın çağrıştırdığı konuda toplanıyor olabilir."
+        ],
+        [
+          "Rüyada badana yapıldığını görmek",
+          "Boyayı sen yapmıyor, yalnızca izliyorsan, bir değişimin senin dışında ilerlediği hissi öne çıkabilir. Bu durumda rahat mısın yoksa söz hakkı istiyor musun diye düşünmek, sahnenin sana ne söylediğini görmeni kolaylaştırır."
+        ],
+        [
+          "Rüyada badana yapmak için duvarı hazırlamak",
+          "Zımparalamak, delikleri alçıyla kapatmak ve zemini nemli bezle silmek, asıl boyadan önceki sabır isteyen aşamadır. Rüyada bu kısım ağırlıklıysa, sonuçtan çok hazırlık sürecinin seni meşgul ettiği düşünülebilir. Toz kokusunun, pürüzlü duvarın ve üzerine serilen gazete kâğıtlarının ne kadar belirgin kaldığına bakmak da işe yarar."
+        ],
+        [
+          "Rüyada badana yapılırken boyanın dökülmesi",
+          "Fırçadan damlayan ya da yere dökülen boya, kontrol etmek istediğin bir işin biraz dağılması gibi yorumlanabilir. Sinir mi oldun yoksa gülüp temizledin mi diye bakmak, ayrıntının sana ne hissettirdiğini ayırt etmeni sağlar."
+        ]
+      ],
+      "faq": [
+        [
+          "Rüyada ev badana yapmak ne anlama gelir?",
+          "Rüyada ev badana yapmak kesin tek bir anlam taşımaz. Çoğunlukla temizleme, düzenleme ya da bir şeyi örtme isteğiyle ilişkilendirilebilir. Yorumun en sağlam kısmı senin duygundur. Boyarken huzurlu muydun, aceleci miydin, yoksa isteksiz mi, bunlar sahnenin sana özel anlamına daha çok ışık tutar."
+        ],
+        [
+          "Rüyada beyaz badana yapmak iyi mi kötü mü?",
+          "Beyaz badana yapmak kendi içinde ne iyi ne kötü sayılır. Rahatlatıcı bir sahneyse düzen ve sadelik duygusuna işaret edebilir. Yorucu ya da kaygılı geçtiyse üzerinde durduğun bir işin yükünü hatırlatabilir. Değerlendirmede hissettiğin duygu ve rüyadaki ayrıntılar belirleyici olur."
+        ],
+        [
+          "Rüyada boyanan evin eski hali farklıysa ne düşünmeliyim?",
+          "Eski halini tanımadığın bir ev görmek, değişimin ne kadar hızlı ya da yabancı geldiğini düşündürebilir. Duvarların rengi, odalardaki eşyalar ve gerçek evinle benzerlikleri not et. Bu notlar, rüyanın hangi yaşam alanına dokunduğunu anlamana yardımcı olabilir."
+        ],
+        [
+          "Rüyada badana yaparken yorulmak bir şey ifade eder mi?",
+          "Yorgunluk hissi, gerçek hayatta üstlendiğin düzenleme ya da toparlama işlerinin ağırlığıyla bağlantılı olabilir. Kolunun ağırlaşması, fırçayı tutmakta zorlanman ya da merdivende dengeni kaybedecekmiş gibi hissetmen, o sahnenin sana ne kadar yük bindirdiğini gösteren somut ipuçlarıdır. Sahnede yorulup bıraktıysan, yarım kalan bir konuya ara verme isteğini düşünebilirsin. Bu yalnızca bir olasılıktır, kesin bir sonuç değildir."
+        ]
+      ],
+      "match": [
+        "rüyada ev badana yapmak",
+        "rüyada beyaz badana yapmak",
+        "rüyada evi badana yapmak",
+        "rüyada badana yapıldığını görmek",
+        "rüyada duvar boyamak",
+        "rüyada kireç badana"
+      ]
+    },
+    "en": {
+      "name": "Whitewashing house",
+      "title": "Dreaming of whitewashing a house",
+      "short": "Dreaming of whitewashing a house often brings up fresh walls, cleaned-up marks, and the wish to start a room over with a simple coat.",
+      "note": null,
+      "meaning": [
+        "A dream about whitewashing a house can recall spring cleaning, preparing a home for guests, or the tidy feeling after a long repair. The brush strokes and the smell of lime or paint may feel calming or tiring. What you felt while painting is usually the best starting point.",
+        "Dreaming of white walls going over old stains asks a few concrete questions. Did the coat cover everything, or did the old color show through in patches? Were you painting alone, or watching someone else do it? Notice the smell of the lime, the speckles on your hands, and whether the wall looked wet or already dry. Those details can separate a wish for order from pressure to finish something.",
+        "The dream meaning stays open and personal. It does not predict anything. You might simply ask whether a room, routine, or relationship in your life feels worn and in need of attention. If the dream repeats, jot down which room it was."
+      ],
+      "variants": [
+        [
+          "Painting the walls pure white",
+          "White often reads as blank and simple. If it fully covers the old color, you may be thinking about leaving something behind. If the old shade bleeds through, an unfinished topic may still be on your mind."
+        ],
+        [
+          "Seeing a house whitewashed by someone else",
+          "Watching without painting can point to change happening around you. Notice whether you felt relaxed or wanted a say. That reaction usually matters more than the painting itself."
+        ],
+        [
+          "Whitewashing one room or the whole house",
+          "Painting everything suggests a wide sense of tidying. A single room may mean your attention is tied to what that room stands for, such as rest, work, or family."
+        ],
+        [
+          "Prepping the wall before painting",
+          "Sanding, filling cracks, and wiping surfaces is slow work before the brush. If this part dominates the dream, the effort of getting ready may weigh more than the result."
+        ],
+        [
+          "Spilling paint while whitewashing",
+          "Drips and splashes can echo a task that got a little messier than planned. How you reacted, with irritation or a shrug, shows how you handle small mishaps."
+        ]
+      ],
+      "faq": [
+        [
+          "What does dreaming of whitewashing a house mean?",
+          "It has no single fixed meaning. Many people link it to cleaning up, covering marks, or refreshing a space. The most reliable clue is your feeling in the dream. Calm, hurried, and reluctant painting can each point toward different parts of your waking life."
+        ],
+        [
+          "Is a dream about painting walls white good or bad?",
+          "It is neither good nor bad on its own. A peaceful scene may match a wish for order and simplicity. A tense or tiring one may mirror a heavy to-do list. Your mood and the specific details decide the likely tone."
+        ],
+        [
+          "Why do I keep dreaming about repainting my home?",
+          "Recurring home-repair scenes can follow real changes like moving, renovating, or rearranging routines. Track which room appears and how you feel each time. Patterns in those notes can show which part of daily life is asking for attention."
+        ]
+      ],
+      "match": [
+        "dreaming of whitewashing a house",
+        "whitewashing house dream",
+        "dream about painting walls white",
+        "dream about repainting a house",
+        "dream of white walls"
+      ]
+    }
+  },
+  {
+    "id": "witnessing-suicide",
+    "cat": "events",
+    "tier": "B",
+    "published": "2026-12-17",
+    "related": [
+      "someone-dying",
+      "saving-someone",
+      "someone-who-hurt-you",
+      "someone-who-died"
+    ],
+    "tr": {
+      "name": "İntihar şahidi olmak",
+      "title": "Rüyada intihar eden birini görmek",
+      "short": "Rüyada intihar eden birini görmek, uyanınca ağır bir şok bırakır; çoğu zaman çaresizlik, suçluluk ya da birine yetişememe duygusuyla birlikte hatırlanır.",
+      "note": "Bu rüya sarsıcı geliyorsa ve gerçek hayatta kendine zarar verme düşüncesi taşıyorsan ya da birinden endişe ediyorsan, güvendiğin biriyle ya da bir yardım hattıyla hemen konuş.",
+      "meaning": [
+        "Rüyada intihar eden birini görmek, rüyanın en ağır sahnelerinden biridir ve uyandıktan sonra bile yoğun bir sarsıntı bırakır. Gündelik dilde böyle bir görüntü çoğu zaman gerçek bir olayın değil, hissedilen yükün sahnelenmesi gibi anlaşılır. Rüyadaki kişinin kim olduğu, orada neden bulunduğun ve ne yapabildiğin ilk bakılacak ayrıntılardır.",
+        "Rüyada yaşadığın duygu çoğu zaman olayın kendisinden daha belirleyicidir. Donup kalmak, bağırmak, geç kalmak ya da hiçbir şey yapamamak farklı hallere işaret edebilir. Bazen bu, bir yakınının zor zamanından haberdar olup ona nasıl yaklaşacağını bilememenle, bazen kendi tükenmişliğinle bağlantılı olabilir. Kesin bir açıklama yok, yalnızca olası okumalar var.",
+        "Rüyadaki kişi tanıdıksa, o kişiyle aranızdaki son konuşmayı ya da ondan duyduğun kaygıyı hatırlamak işe yarayabilir. Tanımadığın biriyse sahne, genel bir çaresizlik hissini ya da haberlerde, ekranlarda gördüğün ağır görüntülerin zihinde kalan izini yansıtıyor olabilir. Rüyada kendini suçlu hissetmen, gerçekte bir kusurun olduğu anlamına gelmez.",
+        "Bu tür rüyalar sıklıkla stresli dönemlerde, kayıp sonrasında ya da yakın birinin sıkıntı yaşadığı zamanlarda görülür. Rüya sana bir şey kehanet etmez; yalnızca zihnin yükünü ağır bir dille anlatıyor olabilir. Sahnenin nerede geçtiği, kimin yanında olduğun ve uyanınca neyi en çok merak ettiğin, rüyayı kendi hayatına yerleştirmenin iyi başlangıç noktalarıdır.",
+        "Rüya tekrar ediyorsa ya da gün içinde seni yormaya devam ediyorsa, onu bir yere yazmak ve güvendiğin biriyle konuşmak yükü hafifletebilir. Rüyanın ağırlığını tek başına taşımak zorunda değilsin. Kendin ya da bir yakının hakkında gerçek bir endişe duyuyorsan, bunu rüyaya bırakmadan doğrudan ilgili kişiyle ya da bir uzmanla paylaşmak en sağlıklı yoldur."
+      ],
+      "variants": [
+        [
+          "Rüyada tanıdığın birinin intihar ettiğini görmek",
+          "Tanıdık yüz, rüyayı doğrudan o kişiyle ilişkine bağlar. Aranızdaki son konuşma, ondan duyduğun kaygı ya da ona yardım edememe hissi öne çıkabilir. Bu, gerçek bir durumun habercisi değil, yalnızca zihnin o ilişkiye dair taşıdığı yükü göstermesi olabilir."
+        ],
+        [
+          "Rüyada tanımadığın birinin intiharını görmek",
+          "Yabancı bir kişi, daha genel bir çaresizlik ya da son dönemde izlediğin ağır görüntülerin etkisini taşıyabilir. Kimliksizlik, duygunun belirli bir ilişkiden çok ortamdaki gerginlikle ilgili olabileceğini düşündürür. Rüyada hissettiğin şeye odaklanmak daha anlamlıdır."
+        ],
+        [
+          "Rüyada yakın bir arkadaşının intihar ettiğini görmek",
+          "Arkadaşlık bağı, destek olma isteğini ve yetişememe korkusunu öne çıkarabilir. Son zamanlarda ondan haber almadıysan ya da endişelendiysen, rüya bu duyguyu büyütmüş olabilir. Rüyadan bağımsız olarak onunla konuşmak kaygıyı yatıştırır."
+        ],
+        [
+          "Rüyada ailenden birinin intihar ettiğini görmek",
+          "Aile üyesi, sorumluluk ve koruma duygusunu güçlendirebilir. Evdeki gerginlik, konuşulmayan konular ya da onun için duyduğun endişe sahneye dönüşmüş olabilir. Rüyadaki ağırlık, uyanık hayatta ihtiyaç duyduğun bir konuşmaya işaret edebilir."
+        ],
+        [
+          "Rüyada birini intihardan vazgeçirmeye çalışmak",
+          "Müdahale etmeye çalışman, birine ulaşma isteğini ve çaresizlikle mücadeleni yansıtır. Sözlerin işe yaradı mı yaramadı mı sorusu, gerçek hayattaki yardım etme kaygınla bağlantılı olabilir. Başarı ya da başarısızlık rüyada ölçüt değildir."
+        ],
+        [
+          "Rüyada intiharı engelleyememek",
+          "Geç kalmak ya da hareket edememek, güçsüzlük hissini öne çıkarır. Bu his çoğu zaman rüya dışında da bir konuda kontrolün sende olmadığı algısından gelebilir. Rüyadaki başarısızlık, gerçekte sorumlu olduğun anlamına gelmez."
+        ],
+        [
+          "Rüyada intihara tanık olup suçluluk duymak",
+          "Suçluluk, rüyada sık görülen ve mantıkla açıklanmayan bir duygudur. Bir şeyi söylemediğin ya da yapmadığın için hissettiğin yükü büyütmüş olabilir. Rüyadaki suçluluk, gerçek bir kusur kanıtı değil, yalnızca vicdanın yoğun çalıştığı bir an olabilir."
+        ],
+        [
+          "Rüyada birinin intihar ettiğini duymak",
+          "Görmek yerine duymak, olaya mesafeli ama yine de etkilenen bir konumu anlatır. Haberin kimden geldiği ve tepkin, rüyayı yorumlamada ipucu verir. Dolaylı öğrenme, gerçek hayatta bilgi eksikliğinden doğan kaygıyla da bağlantılı olabilir."
+        ],
+        [
+          "Rüyada intihar eden birinin hayatta kalması",
+          "Kişinin hayatta kalması, rüyada gelen rahatlama hissini ve ikinci bir şans arzusunu gösterebilir. Bu tür bir son, çaresizliğin ardından gelen umudu ya da bir ilişkide onarım ihtimalini düşündürebilir. Duyguya dikkat etmek, olaydan daha çok anlam taşır."
+        ],
+        [
+          "Rüyada kendini intihar ederken görmek",
+          "Bu sahne korkutucu olabilir ama çoğu zaman gerçek bir niyeti değil, bunalmışlığı, bitmesini istediğin bir durumu ya da yorgunluğu ifade eder. Eğer gerçek hayatta kendine zarar verme düşüncesi taşıyorsan, bunu bir yakınınla ya da profesyonel biriyle hemen paylaş."
+        ],
+        [
+          "Rüyada intihar sahnesini defalarca görmek",
+          "Tekrar eden rüya, zihnin bir duyguyu işlemeye çalıştığını düşündürür. Aynı sahnenin değişmemesi, çözülmemiş bir endişenin ya da bastırılmış bir yasın sürdüğüne işaret edebilir. Rüyayı yazmak ve konuşmak, tekrarın gücünü azaltabilir."
+        ]
+      ],
+      "faq": [
+        [
+          "Rüyada intihar eden birini görmek ne anlama gelir?",
+          "Rüyada intihar eden birini görmek, çoğu zaman gerçek bir olayın değil, çaresizlik, kaygı ya da suçluluk gibi duyguların sahnelenmesi olarak yorumlanabilir. Rüyadaki kişi, senin yaşadığın duygu ve sahnedeki konumun anlamı belirler. Kesin bir yorum yoktur, yalnızca olası okumalar vardır."
+        ],
+        [
+          "Rüyada intihar eden birini görmek iyi mi kötü mü?",
+          "Bu rüya iyi ya da kötü olarak etiketlenmez; yalnızca zor bir duygunun görüntüye dönüşmesi olabilir. Yoğun bir sarsıntı bırakması normaldir. Rüya, geleceğe dair bir hüküm vermez. Önemli olan, uyanınca hissettiğin şeyi fark edip gerektiğinde destek almandır."
+        ],
+        [
+          "Rüyada tanıdığım biri intihar ettiyse ona zarar gelecek mi?",
+          "Hayır, rüya gerçek bir olayı önceden bildirmez. Rüya, o kişiyle ilgili kaygı ya da çözülmemiş bir duyguyu yansıtıyor olabilir. Yine de onun için endişe ediyorsan, rüyadan bağımsız olarak onunla iletişime geçmek ve nasıl olduğunu sormak doğru bir adımdır."
+        ],
+        [
+          "Bu rüyayı sık görmek bir şeyin habercisi mi?",
+          "Tekrar eden rüya, bir şeyin habercisi değil, zihnin bir duyguyu işlemeye devam ettiğinin işareti olabilir. Stres, yas ya da yoğun endişe dönemlerinde sık görülür. Rüya seni yoruyorsa, bir uzmanla konuşmak ya da güvendiğin birine anlatmak yükü azaltabilir."
+        ],
+        [
+          "Rüyada intiharı görünce uyanınca ne yapmalıyım?",
+          "Önce derin nefes alıp rüyanın bir rüya olduğunu kendine hatırlat. Ardından hissettiklerini yazabilir ya da güvendiğin biriyle paylaşabilirsin. Gerçek hayatta kendin ya da bir yakının için endişen varsa, bir yardım hattını aramak ya da bir uzmana danışmak en doğru adımdır."
+        ]
+      ],
+      "match": [
+        "rüyada intihar eden birini görmek",
+        "rüyada birinin intiharını görmek",
+        "rüyada intihar görmek",
+        "rüyada intihar eden tanıdık",
+        "rüyada intihara tanık olmak",
+        "rüyada birinin intihar ettiğini görmek",
+        "rüyada intihar sahnesi görmek"
+      ]
+    },
+    "en": {
+      "name": "Witnessing suicide",
+      "title": "Dreaming of someone committing suicide",
+      "short": "Dreaming of someone committing suicide is a heavy, shaking experience, often linked in memory with helplessness, guilt, or the feeling of not reaching someone in time.",
+      "note": "If this dream feels unsettling and you carry thoughts of harming yourself, or you worry about someone else, please talk to someone you trust or contact a crisis line right away.",
+      "meaning": [
+        "A dream about someone committing suicide can leave a deep jolt that lingers well into the morning. In everyday thinking, such a scene often reads less as a real event and more as a staging of a heavy emotional load. Who the person is, why you were there, and what you could do are the first details worth noticing.",
+        "The feeling inside the dream often matters more than the event itself. Freezing in place, shouting without any sound coming out, arriving a few seconds too late, or being unable to move your hands can each point to a different emotional state. Notice who the person was, since a stranger, a coworker, or a close relative may connect to different worries. It might reflect concern about a friend, or your own exhaustion after a long stretch of pressure. Details like the room, the lighting, and who else stood nearby can shape the dream meaning, though there is no fixed answer, only possible readings.",
+        "If the person is familiar, recall your last conversation or any concern you had about them. If a stranger appears, the scene may reflect a general sense of helplessness, or the lingering imprint of distressing images seen elsewhere. Feeling guilty inside the dream does not mean you did anything wrong in waking life.",
+        "This kind of dream often appears during stressful stretches, after a loss, or when someone close is struggling. Dreaming of such a scene does not predict anything; it may simply give a weighty voice to stress. If it repeats or lingers, writing it down and talking with someone you trust can lighten the load."
+      ],
+      "variants": [
+        [
+          "Dreaming of a familiar person committing suicide",
+          "A familiar face ties the dream directly to your bond with that person. Your last conversation, a worry you carried, or a sense of not helping enough may come forward. It likely reflects the weight of that relationship rather than any real outcome."
+        ],
+        [
+          "Dreaming of a stranger committing suicide",
+          "An unknown person may carry a broader sense of helplessness or the effect of heavy images you encountered recently. The lack of identity suggests the feeling may be about general tension rather than one relationship. What you felt inside the dream is the best guide."
+        ],
+        [
+          "Dreaming of a close friend committing suicide",
+          "A friendship bond can highlight the wish to support someone and the fear of arriving too late. If you have not heard from them or have worried about them, the dream may magnify that concern. Reaching out in waking life often eases it."
+        ],
+        [
+          "Dreaming of a family member committing suicide",
+          "A relative can intensify feelings of responsibility and protectiveness. Tension at home, topics left unspoken, or concern for them may turn into a scene. The weight in the dream might point toward a conversation you need in waking life."
+        ],
+        [
+          "Dreaming of trying to talk someone out of it",
+          "Trying to intervene reflects a wish to reach someone and a struggle against helplessness. Wondering whether your words worked may connect to your real wish to help. Success or failure inside the dream is not a measure of anything."
+        ],
+        [
+          "Dreaming of being unable to stop it",
+          "Arriving late or being unable to move often highlights a sense of powerlessness. That feeling may come from an area of life where control feels out of reach. Failing in the dream does not mean you hold responsibility in reality."
+        ],
+        [
+          "Dreaming of witnessing it and feeling guilty",
+          "Guilt is a common dream feeling that does not always follow logic. It may magnify something you left unsaid or undone. The guilt in the dream is not proof of fault, only a moment when conscience was working hard."
+        ],
+        [
+          "Dreaming of hearing that someone committed suicide",
+          "Hearing rather than seeing puts you at a distance, yet still affected. Who delivers the news and how you react offers clues. Learning secondhand may also connect to anxiety about missing information in waking life."
+        ],
+        [
+          "Dreaming of the person surviving",
+          "Survival may reflect relief and a wish for a second chance. That kind of ending can suggest hope after helplessness, or the possibility of repair in a relationship. Paying attention to the feeling carries more meaning than the event."
+        ],
+        [
+          "Dreaming of seeing yourself commit suicide",
+          "This scene can be frightening, but it often signals overwhelm, a situation you want to end, or deep fatigue rather than any real intent. If you carry thoughts of harming yourself in waking life, please talk with someone close or a professional right away."
+        ]
+      ],
+      "faq": [
+        [
+          "What does dreaming of someone committing suicide mean?",
+          "Dreaming of someone committing suicide is often read as a staging of helplessness, worry, or guilt rather than a real event. The identity of the person, your feelings, and your role in the scene shape its meaning. There is no fixed interpretation, only possible readings."
+        ],
+        [
+          "Is dreaming of suicide a bad sign?",
+          "It is not a sign of anything good or bad; it is more likely a hard feeling turned into an image. A strong jolt afterward is normal. The dream does not pass judgment on the future. What matters is noticing how you feel and seeking support if needed."
+        ],
+        [
+          "Does it mean something will happen to the person I saw?",
+          "No, a dream does not announce a real event. It may reflect worry or an unresolved feeling about that person. If you are concerned about them, reaching out and asking how they are doing is a sensible step, independent of the dream."
+        ],
+        [
+          "Why do I keep having this dream?",
+          "A recurring dream may show your mind still processing a feeling, often during stress, grief, or intense worry. It does not foretell anything. If it wears you down, talking with a professional or someone you trust can lessen its weight."
+        ],
+        [
+          "What should I do after waking from this dream?",
+          "First, take a slow breath and remind yourself it was a dream. You can then write down what you felt or share it with someone you trust. If you worry about yourself or someone close, contacting a crisis line or a professional is the best step."
+        ]
+      ],
+      "match": [
+        "dreaming of someone committing suicide",
+        "dream about suicide",
+        "dream about someone killing themselves",
+        "witnessing suicide in a dream",
+        "dream about a friend committing suicide",
+        "dream of seeing suicide",
+        "dream meaning suicide"
+      ]
+    }
+  },
+  {
+    "id": "woman-giving-birth",
+    "cat": "events",
+    "tier": "B",
+    "published": "2026-12-17",
+    "related": [
+      "giving-birth",
+      "pregnant-woman",
+      "animal-giving-birth",
+      "cat-giving-birth"
+    ],
+    "tr": {
+      "name": "Doğum yapan kadın",
+      "title": "Rüyada doğum yapan kadın görmek",
+      "short": "Rüyada doğum yapan kadın görmek, çoğu zaman yoğun bir an ile başkasının yaşadığı büyük bir değişimi izleyen tarafta durmanın karışık hissini anlatır.",
+      "note": null,
+      "meaning": [
+        "Rüyada doğum yapan kadın görmek, gündelik dilde çoğunlukla yeni bir şeyin ortaya çıkması fikriyle ilişkilendirilir. Ama burada asıl fark, olayı yaşayan kişinin sen olmaman, sadece yakınında durup izlemendir. Bu yüzden sahne, kendi deneyiminden çok başkasının sürecine tanık olmakla ilgili duygulara işaret edebilir.",
+        "Rüyada hissettiğin şey sahnenin rengini belirler. Heyecan, merak, korku, çaresizlik ya da yalnızca şaşkınlık hissetmiş olabilirsin. Kadının yüzündeki ifade de önemlidir. Sakin görünen biri ile acı çeken biri çok farklı çağrışımlar bırakır. Odada kimlerin bulunduğu, ışığın nasıl olduğu ve ne kadar süre izlediğin de anlamı şekillendiren ayrıntılardır.",
+        "Kadının kim olduğu bambaşka bir yön açar. Tanıdığın biri ise ona dair duyduğun kaygı, yakınlık ya da merak gündeme gelmiş olabilir. Yabancı biriyse sahne daha çok genel bir izleme duygusuna dayanır. Bazen de gündüz çevrende duyduğun bir haber, izlediğin bir sahne ya da konuşulan bir konu rüyaya karışmış olabilir.",
+        "Yardım etmeye çalıştığın bir rüya ile uzaktan baktığın bir rüya aynı şeyi söylemez. Yardım etmek, başkasının sürecinde sorumluluk hissettiğini düşündürebilir. Donup kalmak ise ne yapacağını bilemediğin bir durumu hatırlatabilir. Bunlar kesin yorumlar değildir, yalnızca kendi hayatındaki benzer hislere bakmak için bir başlangıç noktasıdır.",
+        "Rüyayı gerçek bir durumun işareti gibi okumak yerine, uyandığında bıraktığı duyguya odaklanmak daha sağlıklıdır. Bu sahne seni rahatlattıysa hafif bir merak, huzursuz ettiyse gündelik hayatta üstlendiğin bir yük sebep olmuş olabilir. Tekrar eden rüyalarda hangi ayrıntının değişmediğini not etmek işe yarar."
+      ],
+      "variants": [
+        [
+          "Rüyada tanıdığın bir kadının doğum yaptığını görmek",
+          "Tanıdığın biri doğum yapıyorsa rüya, o kişiyle ilişkine dair duyduğun merak ya da endişeyi öne çıkarabilir. Aranızdaki yakınlık, son konuşmalarınız ve ona karşı hissettiğin duygu yorumu belirler."
+        ],
+        [
+          "Rüyada yabancı bir kadının doğum yaptığını görmek",
+          "Yüzünü tanımadığın bir kadın, belirli bir kişiden çok genel bir izleyici konumunu hatırlatabilir. Başkalarının yaşadığı büyük anlara uzaktan tanık olmanın verdiği hissi düşündürebilir. Kadının kıyafeti, yüz ifadesi ve sahnenin kaç kişiyle paylaşıldığı, kendini ne kadar dışarıda ya da içeride hissettiğine dair ipucu verebilir."
+        ],
+        [
+          "Rüyada annenin doğum yaptığını görmek",
+          "Anne figürü sahnede güçlü bir bağ taşır. Bu rüya, ailedeki rollere, aranızdaki mesafeye ya da çocukluğa dair anılara bakmanı sağlayabilir. Yorum, sahnede hissettiğin duyguya göre değişir."
+        ],
+        [
+          "Rüyada arkadaşının doğum yaptığını görmek",
+          "Arkadaşının doğum yaptığını görmek, onun hayatında olan bir değişimi izlerken hissettiklerini yansıtabilir. Sevinç, kıskançlık, uzaklaşma ya da sadece destek olma isteği öne çıkıyor olabilir. Rüyada yanında durup durmadığın, onun yüzündeki ifade ve odadaki sesler, aranızdaki yakınlığa dair düşündürücü ayrıntılardır."
+        ],
+        [
+          "Rüyada doğum yapan kadına yardım etmek",
+          "Yardım ettiğin bir sahne, sorumluluk almaya hazır olduğunu ya da başkasının yükünü taşımak istediğini düşündürebilir. Telaşlı mıydın, sakin mi olduğun da anlamı değiştirir. Elindeki havlu, tuttuğun el ya da verdiğin talimat gibi küçük ayrıntılar, bu rolü ne kadar sahiplendiğini anlamana yardımcı olabilir."
+        ],
+        [
+          "Rüyada doğum yapan kadını uzaktan izlemek",
+          "Uzaktan bakmak, olayın içinde olmadığın hissini taşır. Gündüz hayatında bir durumun dışında kaldığını ya da seçici bir mesafe koyduğunu hatırlatabilir. Bu, kişiye göre rahatlatıcı ya da rahatsız edici olabilir."
+        ],
+        [
+          "Rüyada hastanede doğum yapan kadın görmek",
+          "Hastane ortamı düzen, kural ve beklemeyle ilgili çağrışımlar getirebilir. Etrafındaki kalabalık ve ışık, sahnenin ne kadar kontrollü ya da kaotik hissettirdiğini gösterir. Koridorun uzunluğu, kapıların kapalı olması ya da beyaz önlüklülerin telaşı gibi ayrıntılar, kendini ne kadar güvende ya da yönlendirilmiş hissettiğini düşündürebilir."
+        ],
+        [
+          "Rüyada evde doğum yapan kadın görmek",
+          "Ev, tanıdık ve özel bir alan olduğu için sahne daha samimi olabilir. Odanın nasıl göründüğü ve kimlerin orada olduğu, yakınlık ya da karmaşa duygusunu ortaya çıkarır."
+        ],
+        [
+          "Rüyada doğum yapan kadının acı çektiğini görmek",
+          "Acı çeken bir kadın görmek, empati ya da çaresizlik hissini güçlendirebilir. Rüyada ne kadar etkilendiğin, gündüz hayatında başkalarının zorluğuna ne kadar duyarlı olduğunu düşündürebilir. Kadının sesi, nefesi ve yüzündeki gerginlik gibi ayrıntıların sende bıraktığı iz, sahnenin hangi duyguya dokunduğunu anlamanda yol gösterebilir."
+        ],
+        [
+          "Rüyada doğum yapan kadının gülümsediğini görmek",
+          "Gülümseyen bir kadın sahneyi hafifletir. Rahatlık, güven ya da olumlu bir bekleyiş duygusu öne çıkabilir. Yine de bu sadece rüyadaki hissin bir yansımasıdır ve kesin bir anlam taşımaz."
+        ],
+        [
+          "Rüyada doğum yapan kadının bebeğini görmek",
+          "Bebeği görmek, sahnenin sonuna odaklanmanı sağlar. Bebeğin nasıl göründüğü, kadının tepkisi ve senin ne hissettiğin, rüyanın seni neye yönlendirdiğini anlamak için ipucu olabilir. Bebeğin ağlayıp ağlamadığı, battaniyesinin rengi ya da kadının ona nasıl baktığı gibi küçük ayrıntılar da hatırlamaya değer."
+        ]
+      ],
+      "faq": [
+        [
+          "Rüyada doğum yapan kadın görmek ne anlama gelir?",
+          "Kesin bir anlamı yoktur, ama genellikle başkasının yaşadığı yoğun bir anı izlerken hissettiklerini yansıttığı düşünülür. Kadının kim olduğu, ortam ve senin tepkin yorumu belirler. Odanın ışığı, kadının yüz ifadesi ve çevredeki insanlar da ek ipucu verebilir. En iyi ölçü, uyandığında içinde kalan duygudur."
+        ],
+        [
+          "Rüyada doğum yapan kadın görmek iyi mi kötü mü?",
+          "Rüya tek başına iyi ya da kötü sayılmaz. Sahnenin sana verdiği histen yola çıkmak daha doğrudur. Huzurlu hissettiysen bu olumlu bir çağrışım taşıyabilir, huzursuz olduysan gündelik bir endişe yansımış olabilir. Her iki durumda da bu bir yargı değildir."
+        ],
+        [
+          "Tanıdığım biri doğum yaparsa bu onunla ilgili mi?",
+          "Rüyadaki kişi çoğunlukla senin zihninde o kişiye dair oluşan imgeyi temsil eder. Gerçek durumuyla doğrudan ilgili olduğunu düşünmek gerekmez. Ona karşı hissettiğin yakınlık, merak ya da endişe sahnenin kaynağı olabilir. Rüyada onu nasıl gördüğün, yani güçlü mü yorgun mu göründüğü, senin ona bakışını anlatır."
+        ],
+        [
+          "Rüyada yardım etmek ile izlemek arasında fark var mı?",
+          "Evet, çağrışımlar farklıdır. Yardım etmek sorumluluk ya da katılım isteğini düşündürebilir. İzlemek ise mesafe, merak ya da kararsızlık hissini yansıtabilir. Yardım ederken ellerinin ne yaptığına, izlerken ise nerede durduğuna dikkat etmek faydalıdır. Bunlar kesin yorumlar değil, kendi duygularına bakmak için olasılıklardır."
+        ],
+        [
+          "Bu rüyayı tekrar tekrar görüyorsam ne yapmalıyım?",
+          "Hangi ayrıntıların her seferinde aynı kaldığını not etmek yardımcı olabilir. Kadının kimliği, ortam ve senin tepkin gibi öğeleri karşılaştır. Uyanır uyanmaz yazdığın kısa notlar, zamanla bir örüntü göstermeye başlayabilir. Rüya seni çok rahatsız ediyorsa, güvendiğin biriyle konuşmak da faydalı olabilir."
+        ]
+      ],
+      "match": [
+        "rüyada doğum yapan kadın görmek",
+        "rüyada doğum yapan birini görmek",
+        "rüyada başkasının doğum yaptığını görmek",
+        "rüyada tanıdık kadının doğum yapması",
+        "rüyada yabancı kadının doğum yapması",
+        "rüyada doğum yapan kadına yardım etmek"
+      ]
+    },
+    "en": {
+      "name": "Woman giving birth",
+      "title": "Dreaming of a woman giving birth",
+      "short": "Dreaming of a woman giving birth often reflects watching someone else go through an intense moment, with feelings that depend on who she is and how you reacted.",
+      "note": null,
+      "meaning": [
+        "A dream about a woman giving birth often brings up everyday ideas of something arriving or changing. What sets this scene apart from your own labor dream is your position. You are present but not the one going through it, so the dream may center on witnessing someone else's big moment and what that stirs in you.",
+        "Your feelings inside the dream shape the meaning more than the event itself. When dreaming of a woman giving birth, you might have felt excitement, worry, helplessness, or just quiet curiosity. The woman's expression matters too, since a calm face and a pained one suggest very different readings. Who was in the room and how the light looked can add useful detail. Even small things like a held hand, a sound, or the color of a blanket can point toward what the scene touched in you.",
+        "Identity changes the angle of the dream. If the woman is someone you know, the scene may reflect how you feel about her or her situation. If she is a stranger, the dream may be more about the general role of bystander. Sometimes a conversation, a film, or a piece of news from the day slips in.",
+        "Whether you helped or simply watched also colors the dream meaning. Stepping in can suggest a wish to take responsibility, while freezing may echo a moment when you did not know what to do. Treat these as possibilities rather than answers, and let the feeling you woke with guide how much weight to give them."
+      ],
+      "variants": [
+        [
+          "Dreaming of a woman you know giving birth",
+          "If the woman is someone familiar, the dream may highlight what you feel about her life right now. Closeness, curiosity, or concern could surface, and your recent contact with her may shape how the scene reads."
+        ],
+        [
+          "Dreaming of a stranger giving birth",
+          "A stranger can stand for no one in particular, which pushes attention to your role as an observer. The dream may touch on how it feels to witness big moments in other people's lives from a distance."
+        ],
+        [
+          "Dreaming of your mother giving birth",
+          "A parent in this scene carries strong associations with family roles and early memories. The dream may invite you to look at distance, closeness, or old stories, depending on how you felt while watching."
+        ],
+        [
+          "Dreaming of a friend giving birth",
+          "Seeing a friend in this role can reflect how you feel about changes in her life. Joy, envy, or a sense of drifting apart may be present, or simply a wish to support her."
+        ],
+        [
+          "Dreaming of helping a woman give birth",
+          "Helping suggests you may feel ready to take part or carry someone else's load. Whether you were calm or frantic adds detail about how comfortable you are with responsibility."
+        ],
+        [
+          "Dreaming of watching a woman give birth from far away",
+          "Watching from a distance often carries a feeling of being outside the action. It might echo a real situation where you hold back, by choice or not, and the feeling can be relieving or uneasy."
+        ],
+        [
+          "Dreaming of a woman giving birth in a hospital",
+          "A hospital setting brings in ideas of order, rules, and waiting. The number of people around and the quality of the light can show whether the scene felt controlled or chaotic."
+        ],
+        [
+          "Dreaming of a woman giving birth at home",
+          "Home is familiar and private, so the scene may feel more intimate. How the room looked and who stood nearby can point toward feelings of closeness or crowding."
+        ],
+        [
+          "Dreaming of a woman in pain while giving birth",
+          "Seeing someone in pain can strengthen empathy or helplessness. How strongly it affected you may reflect how sensitive you are to other people's struggles in waking life."
+        ],
+        [
+          "Dreaming of a woman smiling while giving birth",
+          "A smiling woman softens the whole scene and may carry feelings of ease or trust. It is a reflection of mood in the dream rather than a fixed message about anything real."
+        ]
+      ],
+      "faq": [
+        [
+          "What does dreaming of a woman giving birth mean?",
+          "There is no single fixed meaning, but it is often read as reflecting how you feel while watching someone else's intense moment. Who the woman is, where it happens, and how you reacted shape the reading. The feeling you woke up with is the best guide."
+        ],
+        [
+          "Is dreaming of a woman giving birth good or bad?",
+          "The dream is not good or bad on its own. Pay attention to how the scene felt. A calm mood may carry a positive association, while unease may reflect a passing worry. Neither feeling is a judgment, and both are common in dreams."
+        ],
+        [
+          "Does it mean something about the woman I saw?",
+          "Usually the woman represents your own mental picture of her rather than her real situation. Feelings you hold toward her, such as closeness, curiosity, or concern, may have shaped the scene. It is better not to treat it as news about her."
+        ],
+        [
+          "Is helping different from just watching?",
+          "Yes, the associations differ. Helping may suggest a wish to take part or carry responsibility, while watching can reflect distance, curiosity, or indecision. These are possibilities for reflection, not firm readings, so weigh them against your own recent experiences."
+        ],
+        [
+          "What if I keep having this dream?",
+          "Try noting which details stay the same each time, such as the woman's identity, the setting, or your own reaction. Comparing them may show a pattern in what is on your mind. If the dream bothers you often, talking it over with someone you trust can help."
+        ]
+      ],
+      "match": [
+        "dreaming of a woman giving birth",
+        "dream about a woman giving birth",
+        "dream of someone giving birth",
+        "dream of watching someone give birth",
+        "dream about a stranger giving birth"
+      ]
+    }
+  },
+  {
+    "id": "working",
+    "cat": "events",
+    "tier": "B",
+    "published": "2026-12-17",
+    "related": [
+      "office",
+      "getting-a-job",
+      "taking-an-exam",
+      "missing-a-flight",
+      "moving-house"
+    ],
+    "tr": {
+      "name": "Çalışmak",
+      "title": "Rüyada çalıştığını görmek",
+      "short": "Rüyada çalıştığını görmek, günlük sorumlulukların uykuya taşınmış hâlidir; masadaki iş, yorgunluk, kontrol hissi ve zamanla yarışma gibi ayrıntılar yoruma yön verir.",
+      "note": null,
+      "meaning": [
+        "Rüyada çalıştığını görmek, çoğu kişinin gündüz yaşadığı sorumluluk duygusunun uykuda da devam etmesi olarak okunabilir. Çalışmak sıradan bir eylemdir ama rüyada tadı değişir. Bazen verimli bir akış, bazen bitmeyen bir yük gibi hissettirir. Önemli olan, işin kendisinden çok o sırada sende bıraktığı duygudur.",
+        "Rüyada gülümseyerek ve rahat çalışıyorsan, gündüz ihmal ettiğin bir düzen ihtiyacına ya da yaptığın işten aldığın doyuma işaret ediyor olabilir. Eğer teslim saati yaklaşıyorsa, araçlar bozuluyorsa ya da yaptığın işi kimse görmüyorsa, bu daha çok baskı, takdir edilmeme ya da yetişememe kaygısıyla ilişkilendirilebilir.",
+        "Çalıştığın yer de belirleyicidir. Tanıdığın bir iş yerinde çalışmak, mevcut rutininin yankısı olabilir; masanın yerini, ışığın düşüşünü, kahve kokusunu fark ettiysen bunlar gündelik düzenle bağını gösteriyor olabilir. Hiç görmediğin bir yerde çalışmak ise merak, belirsizlik ya da başka bir hayat denemesi fikriyle bağlantılı düşünülebilir. Mekanın genişliğine, kapıların açık ya da kapalı oluşuna, içeride yabancı yüzler bulunmasına dikkat et. Yanındaki insanlar yardımcı mı, engelleyici mi, onlara da bak. Kimin sana görev verdiğini, kimin sessizce izlediğini de hatırlamaya çalış.",
+        "Bu rüya tekrar ediyorsa, gün içinde dinlenme alanının daralmış olabileceğini düşünmek makul bir yoldur. Sürekli iş hayal eden zihin, işi bırakamayan zihin olabilir. Ama bu bir teşhis değildir. Gün içindeki mola, bitirdiğin iş ve ertelediğin görev listesi üzerine kısa bir not almak çoğu zaman yeterince ışık tutar.",
+        "Kültürel olarak çalışmak, bazı çevrelerde değer ve sorumlulukla anılan bir kavramdır. Bu yüzden rüyada çalışmak, kendinden beklentilerin ya da çevrenden gelen beklentilerin sesi olarak da düşünülebilir. Rüyadaki işi bir zorunluluk mu yoksa bir tercih mi gibi hissettiğini sormak, yorumu kişisel hâle getirir."
+      ],
+      "variants": [
+        [
+          "Rüyada ofiste çalışmak",
+          "Rüyada ofiste çalışmak, çoğunlukla gündelik iş düzeninin kopyası gibi gelir. Masanın düzeni, ışık, gürültü ve çevredeki kişiler önemlidir. Dağınık bir ofis karışık öncelikleri, sessiz ve ferah bir ofis ise kontrol duygusunu düşündürebilir."
+        ],
+        [
+          "Rüyada fabrikada çalışmak",
+          "Rüyada fabrikada çalışmak, tekrar eden ve ritmi dışarıdan belirlenen bir işle ilişkilendirilebilir. Makinelerin hızı sende baskı mı yoksa uyum mu bıraktı, ona bak. Aynı hareketi tekrar etmek, rutinin ağırlığına dair bir benzetme olabilir."
+        ],
+        [
+          "Rüyada çalışıp yoruldum görmek",
+          "Rüyada çalışıp yorulmak, gün içindeki fiziksel ya da zihinsel yükün uykuya taşınması olarak okunabilir. Uyanınca da yorgun hissediyorsan dinlenme düzenini gözden geçirmek mantıklı olur. Yorgunluk rüyada fark edilen bir sinyal olabilir."
+        ],
+        [
+          "Rüyada ücretsiz çalışmak",
+          "Rüyada ücretsiz çalışmak, emeğinin yeterince karşılık bulmadığı hissini çağrıştırabilir. Bu his işle ilgili olabileceği gibi evdeki ya da ilişkilerdeki sorumluluk dağılımıyla da bağlantılı olabilir. Karşılığın ne olduğunu kendi cümlelerinle tanımlamak faydalıdır."
+        ],
+        [
+          "Rüyada patronla çalışmak",
+          "Rüyada patronla birlikte çalışmak, otorite karşısındaki duruşunu gösteren bir sahne olabilir. Gergin mi, rahat mı olduğun fark yaratır. Rahatsan iletişim güvenini, gergin isen onay arayışını ya da hata yapma korkusunu düşündürebilir."
+        ],
+        [
+          "Rüyada eski işinde çalışmak",
+          "Rüyada eski işinde çalışmak, orada edindiğin alışkanlıkların ve ilişkilerin hâlâ zihinde yer tuttuğunu gösterebilir. Özlem, rahatlama ya da çözülmemiş bir konu hissi taşıyabilir. Eski iş çoğu zaman kendini nerede tanımladığın sorusuna dolaylı bir yankıdır."
+        ],
+        [
+          "Rüyada işe geç kalmak",
+          "Rüyada çalışmaya giderken geç kalmak, zaman baskısı ve yetişememe kaygısıyla ilişkilendirilebilir. Yolun uzaması, kapının açılmaması ya da kıyafetini bulamaman gibi ayrıntılar engellenme duygusunu gösterebilir. Gerçek hayatta aceleyle yaşadığın bir dönem olabilir."
+        ],
+        [
+          "Rüyada evden çalışmak",
+          "Rüyada evden çalışmak, iş ve özel yaşam sınırının bulanıklaştığını düşündürebilir. Evin hangi odasında olduğun, yanında kimin bulunduğu önemlidir. Dinlenme alanının iş alanıyla karıştığı hissi, bu rüyaya renk katabilir."
+        ],
+        [
+          "Rüyada çalışırken hata yapmak",
+          "Rüyada çalışırken hata yapmak, mükemmeliyet beklentisi ya da eleştirilme korkusuyla bağlantılı okunabilir. Hatanın büyüklüğü ve sonrası önemlidir. Düzeltebiliyorsan esneklik, kimse fark etmiyorsa kaygının gereksiz yoğunlaştığı fikri akla gelebilir."
+        ],
+        [
+          "Rüyada hiç bitmeyen iş yapmak",
+          "Rüyada hiç bitmeyen bir işle uğraşmak, yığılan görevlerin hissini yansıtabilir. İş azaldıkça artması ya da aynı dosyayı tekrar açman, gündüz ertelenen işleri düşündürebilir. Bu rüya bazen önceliklendirme ihtiyacının sembolik bir biçimi olabilir."
+        ],
+        [
+          "Rüyada başkaları için çalışmak",
+          "Rüyada başkaları için çalışmak, karşılık beklemeden verdiğin emek ya da başkalarının ihtiyaçlarını öne alma alışkanlığıyla ilişkilendirilebilir. Bunu isteyerek mi yaptığın, yoksa mecbur muydun onu düşün. Sınırların ne kadar net olduğu da ipucu verebilir."
+        ]
+      ],
+      "faq": [
+        [
+          "Rüyada çalıştığını görmek ne anlama gelir?",
+          "Rüyada çalışmak çoğunlukla günlük sorumluluklarla, emek ve yorgunlukla ilgili duyguların uykuya taşınması olarak okunabilir. Kesin bir anlamı yoktur. İşin türü, ortamı ve sende bıraktığı his yorumu belirler. Rahat bir çalışma ile baskı altındaki çalışma farklı şeyleri düşündürebilir."
+        ],
+        [
+          "Rüyada çalışmak iyi mi kötü mü?",
+          "Rüyada çalışmak kendi başına iyi ya da kötü sayılmaz. Verimli ve rahat hissediyorsan olumlu bir işlev duygusunu, sıkışmış ve bunalmış hissediyorsan yükün fazlalığını düşündürebilir. Rüya bir hüküm değil, gündüz deneyiminin bir yansıması olarak ele alınabilir."
+        ],
+        [
+          "Rüyada hep çalışıyor olmam normal mi?",
+          "Sık iş görmek bazı dönemlerde yaygın olabilir, özellikle yoğun bir iş temposu varsa. Bu bir uyarı değil, zihnin gündüzden kalan konuları işlediğini gösteren bir örüntü olabilir. Dinlenme düzenini ve iş sınırlarını gözden geçirmek, rüyanın tekrarını azaltabilir."
+        ],
+        [
+          "Çalışmadığım hâlde rüyada çalışıyorsam ne olur?",
+          "Çalışmayan biri için rüyada çalışmak, yapılacaklar listesindeki konular, bir hedef ya da başka bir kimlik denemesi anlamında okunabilir. Ev işleri, okul ya da gönüllü emek de çalışma biçimleridir. Hangi işi yaptığın ve nasıl hissettirdiği belirleyicidir."
+        ],
+        [
+          "Rüyadaki iş türü anlamı değiştirir mi?",
+          "Evet, iş türü rüyadaki çağrışımı etkiler. Masa başı bir iş düşünsel yükü, fiziksel bir iş bedensel yorgunluğu, ekip işi ise ilişki dinamiklerini öne çıkarabilir. Yine de en belirleyici ayrıntı, işin sana verdiği duygu ve çevrendeki insanlarla ilişkindir."
+        ]
+      ],
+      "match": [
+        "rüyada çalıştığını görmek",
+        "rüyada çalışmak",
+        "rüyada işte çalışmak",
+        "rüyada ofiste çalışmak",
+        "rüyada fabrikada çalışmak",
+        "rüyada ücretsiz çalışmak",
+        "rüyada evden çalışmak",
+        "rüyada eski işinde çalışmak"
+      ]
+    },
+    "en": {
+      "name": "Working",
+      "title": "Dreaming of working",
+      "short": "Dreaming of working often reflects how you carry daily responsibilities, with the setting, pace, tools, coworkers, and your own mood shaping the possible readings.",
+      "note": null,
+      "meaning": [
+        "A dream about working is often tied to how you handle responsibility during waking hours. Work is ordinary, yet in a dream it can feel strangely heavy or oddly smooth. The task itself matters less than the mood it carries, such as pressure, pride, boredom, or the sense of racing a clock.",
+        "In dreaming of working at a place you already know, the scene may echo your current routine. A workplace you have never seen can suggest curiosity or uncertainty about another way of living. Whether coworkers help or block you also adds detail, and a quiet desk reads differently than a crowded, noisy one.",
+        "If the dream repeats, it may hint that rest has been squeezed out of your day, though that is only one possibility. Keeping a short note on what you finished, what you postponed, and when you last took a real break can clarify the pattern better than any fixed symbol list.",
+        "Culturally, work carries ideas of duty and worth, so dream meaning here can mirror expectations you place on yourself or feel from others. Ask whether the dream job felt chosen or forced, and whether the effort was seen. Those small details make the dream personal rather than generic."
+      ],
+      "variants": [
+        [
+          "Working in an office",
+          "Working in an office in a dream often copies the shape of daily routine. Notice the desk, the lighting, and who sits nearby. A cluttered setup may echo mixed priorities, while a calm, orderly one can suggest a feeling of control."
+        ],
+        [
+          "Working in a factory",
+          "A factory setting may point to repetitive tasks and a pace set by someone else. Consider whether the machines felt steady or relentless. Repeating one motion can be a picture of routine weighing on you or settling into a rhythm."
+        ],
+        [
+          "Feeling exhausted while working",
+          "Exhaustion in a work dream may mirror physical or mental load carried into sleep. If you also wake tired, reviewing rest habits is sensible. The fatigue can function as a plain signal rather than a symbol of anything larger."
+        ],
+        [
+          "Working without pay",
+          "Unpaid work in a dream can echo a feeling that effort goes unrewarded. This might relate to a job, but also to home duties or relationships. It helps to define in your own words what return you were hoping for."
+        ],
+        [
+          "Working with your boss",
+          "Working beside a boss can reflect how you relate to authority. Feeling at ease may suggest trust in communication, while tension can hint at approval seeking or fear of mistakes. Your comfort level in the scene matters most."
+        ],
+        [
+          "Working at an old job",
+          "Returning to an old job in a dream may show that habits and relationships from that time still occupy your mind. It can carry nostalgia, relief, or an unresolved thread. Often it relates to where you place your identity."
+        ],
+        [
+          "Being late for work",
+          "Running late in a work dream often links to time pressure or a fear of falling behind. Details like a locked door, a missing shoe, or a long road may express feeling blocked. You might be living in a rushed stretch."
+        ],
+        [
+          "Working from home",
+          "Working from home can reflect blurred lines between rest and duty. Which room you are in and who is nearby add context. The feeling that the workspace has swallowed the living space may color the entire dream."
+        ],
+        [
+          "Making a mistake at work",
+          "A mistake at work can relate to perfectionism or worry about criticism. Notice how big the error felt and what followed. If you could fix it easily, flexibility may be the theme, and if no one noticed, the worry may be inflated."
+        ],
+        [
+          "Doing endless work",
+          "Endless work, such as files that multiply, may mirror a pile of unfinished tasks. Reopening the same document hints at postponed items. Sometimes the dream is a symbolic nudge toward sorting priorities instead of carrying everything at once."
+        ]
+      ],
+      "faq": [
+        [
+          "What does dreaming of working mean?",
+          "Dreaming of working usually relates to responsibility, effort, and fatigue carried over from daily life. There is no fixed meaning. The kind of work, the setting, and the feelings you had shape the reading. Calm productivity and pressured rushing can suggest quite different things."
+        ],
+        [
+          "Is dreaming about working good or bad?",
+          "Dreaming about working is neither good nor bad by itself. A smooth, satisfying scene can suggest comfort with your routine, while a stressful one may reflect overload. Treat the dream as a reflection of daytime experience rather than a verdict about anything."
+        ],
+        [
+          "Why do I keep dreaming about work?",
+          "Frequent work dreams are common during busy periods. The mind may keep processing tasks, deadlines, or worries after you stop. Reviewing your rest, boundaries, and unfinished items can help, but a recurring pattern is not a diagnosis, only a prompt to check in."
+        ],
+        [
+          "What if I do not have a job but dream of working?",
+          "Dreaming of working without a job can relate to goals, household tasks, studies, or an imagined version of yourself. Many kinds of effort count as work. Pay attention to what you were doing and how it felt rather than assuming a literal link."
+        ],
+        [
+          "Does the type of job change the meaning?",
+          "Yes, the type of job shifts the associations. Desk work may highlight mental load, physical labor can point to bodily tiredness, and team tasks may emphasize relationships. Still, the feeling the job gave you and the people around you usually matter most."
+        ]
+      ],
+      "match": [
+        "dreaming of working",
+        "dream about working",
+        "dream of working at an office",
+        "dream about working in a factory",
+        "dream about working for free",
+        "dream about being late for work",
+        "dream about working from home",
+        "dream about working at old job"
+      ]
+    }
+  },
+  {
+    "id": "writing",
+    "cat": "events",
+    "tier": "C",
+    "published": "2026-12-17",
+    "related": [
+      "unreadable-text",
+      "searching-for-something",
+      "packing",
+      "moving-house"
+    ],
+    "tr": {
+      "name": "Yazı yazmak",
+      "title": "Rüyada yazı yazmak",
+      "short": "Rüyada yazı yazmak, söylemek istediğin bir şeyin kâğıda, ekrana ya da başka bir yüzeye dökülme çabasıyla ilgili olabilir; dikkat edilecek nokta elin ve cümlelerin akışıdır.",
+      "note": null,
+      "meaning": [
+        "Rüyada yazı yazmak, gündelik hayatta notlar, mesajlar ve imzalarla sürekli iç içe olduğumuz için çoğu zaman düşünceyi düzene sokma isteğiyle ilişkilendirilir. Bu bir kehanet değil, kendi aklını toparlama alışkanlığının rüyaya taşınmış hâli olabilir. Yazarken rahat mı, aceleci mi olduğun belirleyici ipucudur. Kalemi sıkıca mı tuttuğun, sayfanın boş bir kâğıt mı yoksa dolu bir defter mi olduğu, ekrana mı elle mi yazdığın da sahneye anlam katar. Rüyada yazdığın şeyin ilk satırını hatırlıyorsan, güne dair bekleyen bir konuyla bağını düşünmek mümkün.",
+        "Duygu tonuna bakmak işe yarar. Kalem akıyorsa ve satırlar düzgünse, ifade etmekten çekinmediğin bir konu olabilir. Harfler dağılıyor, kelimeler yarım kalıyor ya da bir şeyi bir türlü bitiremiyorsan, anlatmak istediğinle anlatabildiğin arasında bir mesafe hissediyor olabilirsin. Mürekkebin yayılması, kâğıdın ıslak ya da buruşuk olması gibi ayrıntılar da bu hissi yansıtıyor olabilir. Kimin için yazdığın da önemlidir.",
+        "Yazının neye yazıldığı ve ne olacağı da anlam katar. Mektup daha kişisel bir hitap çağrıştırırken, form doldurmak ya da sınav kâğıdı resmî beklentileri düşündürebilir. Tekrar eden bir rüyaysa, bu günlerde yazıya dökmediğin bir düşünce ya da cevaplamadığın bir mesaj olup olmadığına nazikçe bakabilirsin."
+      ],
+      "variants": [
+        [
+          "Rüyada mektup yazmak",
+          "Mektup yazmak, belirli birine yöneltilmiş bir cümleyi çağrıştırır. Alıcıyı tanıyor ve içeriği hatırlıyorsan, o kişiyle ilgili tamamlanmamış bir söz olabilir. Mektubu gönderip göndermediğin de sahnenin tonunu belirler."
+        ],
+        [
+          "Rüyada kitap yazmak",
+          "Kitap yazmak, uzun soluklu bir fikri ya da kendini anlatma isteğini gösterebilir. Sayfalar sorunsuz doluyorsa içinde taşıdığın bir hikâye olabilir. Bölümler birbirine karışıyorsa, düşüncelerini sıraya koymakta zorlanıyor olabilirsin."
+        ],
+        [
+          "Rüyada tahtaya yazı yazmak",
+          "Tahtaya yazmak, başkalarının önünde görünür olma duygusunu getirir. Herkes izlerken yazıyorsan değerlendirilme kaygısı öne çıkabilir. Yazı net ve büyükse, söylediğine güvenen bir yanın görünüyor olabilir."
+        ],
+        [
+          "Rüyada telefonla mesaj yazmak",
+          "Mesaj yazıp silmek ya da yanlış tuşlara basmak, günlük iletişimdeki tereddütle ilgili olabilir. Gönderemediğin bir mesaj varsa rüya bunu yansıtıyor olabilir. Alıcının kim olduğu anlamı belirgin biçimde değiştirir."
+        ],
+        [
+          "Rüyada duvara yazı yazmak",
+          "Duvara yazmak, sınırları aşma ya da iz bırakma isteğini düşündürebilir. Rahatça ve isteyerek yazıyorsan kendini ifade etme isteği olabilir. Kimse görmesin diye yazıyorsan, ortaya çıkmakla gizlenmek arasında bir gerilim olabilir."
+        ],
+        [
+          "Rüyada yazdıkların silinmesi",
+          "Yazdıklarının kaybolması ya da silinmesi, emek verdiğin bir şeyin görülmeyeceği endişesini yansıtabilir. Yeniden yazmaya başlıyorsan çözüm arayan bir tarafın olabilir. Çaresiz hissediyorsan yorgunluk ve bıkkınlık öne çıkmış olabilir."
+        ]
+      ],
+      "faq": [
+        [
+          "Rüyada yazı yazmak ne anlama gelir?",
+          "Rüyada yazı yazmak, düşünceyi ya da duyguyu dışarı aktarma çabasıyla ilişkilendirilebilir. Kesin bir anlamı yoktur. Ne yazdığın, kime yazdığın ve yazarken nasıl hissettiğin yorumu şekillendirir. Akıcı yazıyorsan rahat bir ifade, tıkanıyorsan söylemekte zorlandığın bir şey akla gelebilir."
+        ],
+        [
+          "Rüyada yazı yazmak iyi mi kötü mü?",
+          "Bu rüya tek başına iyi ya da kötü sayılmaz. Yazarken huzurlu ve rahatsan olumlu bir ifade isteğinden söz edilebilir. Elin tutmuyor, kelimeler kayboluyorsa, rüya daha çok ifade etmekteki zorluğa işaret edebilir. Önemli olan sahnedeki duygudur."
+        ],
+        [
+          "Rüyada yazdıklarımı okuyamıyorsam ne olur?",
+          "Yazdığını okuyamamak, anlatmak istediğinle netleşmiş düşüncen arasındaki boşluğu çağrıştırabilir. Harflerin birbirine karışması, satırların kayması ya da kelimenin tam okunacağı anda silinmesi gibi ayrıntılar, yazma sırasında odak kaybı ya da yorgunlukla da bağlantılı olabilir. Uyanınca hangi kısmın bulanık kaldığını not etmek işe yarar. Benzer bir tema için okunamayan yazılar sayfasına bakabilirsin."
+        ],
+        [
+          "Rüyada sürekli yazı yazıyorsam bunun nedeni nedir?",
+          "Tekrar eden yazı rüyaları, gündüz yazmak ya da not almak gereken bir yoğunlukla ilişkili olabilir. Bitirilmemiş bir iş, cevaplanmamış bir mesaj ya da paylaşılmamış bir düşünce akla gelebilir. Yine de bu bir tanı değil, olası bir okumadır."
+        ]
+      ],
+      "match": [
+        "rüyada yazı yazmak",
+        "rüyada yazmak",
+        "rüyada mektup yazmak",
+        "rüyada kitap yazmak",
+        "rüyada defter yazmak",
+        "rüyada kalemle yazmak"
+      ]
+    },
+    "en": {
+      "name": "Writing",
+      "title": "Dreaming of writing",
+      "short": "Dreaming of writing can reflect the urge to put thoughts into words, with the pen's flow and the page's condition showing how easily you express yourself.",
+      "note": null,
+      "meaning": [
+        "A dream about writing often draws on how much of daily life runs through notes, texts and signatures. It may point to a wish to organize your thoughts rather than predict anything. The pace of your hand and the mood of the scene are usually the most useful clues.",
+        "If the words flow smoothly and the lines stay neat, you may feel at ease saying something that matters. If letters blur, ink smears, sentences trail off or you cannot finish, there could be a gap between what you mean and what you manage to say. Notice the pen or keyboard in your hand, the page in front of you and whether the handwriting looks like your own, since each detail adds texture to dreaming of writing. Who the writing is for also shapes it.",
+        "The surface and purpose add detail. A letter feels more personal, while a form or exam paper suggests formal expectations. If the dream keeps returning, consider whether an unsent message, an unfinished draft or a thought you have not put down is waiting for attention. This dream meaning stays tentative, a possible reading rather than a verdict."
+      ],
+      "variants": [
+        [
+          "Writing a letter",
+          "Writing a letter points toward addressing one particular person. If you know the recipient, it may relate to something left unsaid with them. Whether you send the letter or leave it unfinished shifts the tone of the scene."
+        ],
+        [
+          "Writing a book",
+          "Writing a book may suggest a long-running idea or a wish to tell your own story. Pages filling easily could mean a story you carry is ready. Chapters tangling together might show trouble putting thoughts in order."
+        ],
+        [
+          "Writing on a chalkboard",
+          "Writing on a board brings visibility and being watched into play. If a room is looking on, concern about being judged may stand out. Large, clear letters might reflect confidence in what you are saying."
+        ],
+        [
+          "Typing a message",
+          "Typing, deleting and retyping a text can echo everyday hesitation about what to say. An unsent message in the dream may mirror one waiting in real life. The recipient changes the meaning a great deal."
+        ],
+        [
+          "Writing on a wall",
+          "Writing on a wall may suggest leaving a mark or pushing against limits. If you do it freely, it could reflect a wish to be seen. If you hide while doing it, there may be tension between speaking out and staying private."
+        ]
+      ],
+      "faq": [
+        [
+          "What does dreaming of writing mean?",
+          "Dreaming of writing is commonly linked with turning a thought or feeling into something visible. There is no fixed meaning. What you write, who it is for and how it feels while writing shape the reading. Smooth writing may suggest ease, while stalling may suggest difficulty expressing something."
+        ],
+        [
+          "Is dreaming of writing good or bad?",
+          "A dream like this is not good or bad on its own. Calm, steady writing may point to comfort with self-expression. A shaking hand or vanishing words may point more to frustration. The feeling inside the scene matters more than the act itself."
+        ],
+        [
+          "Why do I keep dreaming about writing something unreadable?",
+          "Unreadable writing can reflect a gap between what you want to say and how clear it feels. Tiredness or scattered attention can play a part too. For a related theme, see the page on unreadable text, which looks at that specific image more closely."
+        ]
+      ],
+      "match": [
+        "dreaming of writing",
+        "dream about writing",
+        "writing a letter in a dream",
+        "writing a book dream",
+        "typing a message dream"
+      ]
+    }
+  }
+]

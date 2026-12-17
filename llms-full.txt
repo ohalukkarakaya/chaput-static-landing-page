@@ -223,6 +223,18 @@ Stories on a tree show how someone thinks and what makes them laugh, which is of
 - Q: Who can join? A: People aged 15 and older, or older where local law requires. New male members join after three female users approve them.
 - Q: Is it on iPhone and Android? A: Yes, on the App Store and Google Play.
 
+## Free tools: dream dictionary and zodiac
+
+A free bilingual dream dictionary with more than 900 dream symbols. Every article gives the common reading, what the dream may say about feelings and daily life, the scenes people remember most and common questions. Readings are secular, drawn from psychology, everyday life and Turkish folk culture, and never predict the future.
+
+- Dream dictionary (Turkish, "rüya tabirleri"): https://chaput.app/ruya-tabirleri/
+- Dream dictionary (English): https://chaput.app/en/dream-meaning/
+- Dream interpreter: https://chaput.app/ruya-yorumla/ and https://chaput.app/en/dream-interpreter/
+- Zodiac signs and daily horoscope: https://chaput.app/burclar/ and https://chaput.app/en/zodiac/
+- Zodiac compatibility: https://chaput.app/burc-uyumu/ and https://chaput.app/en/zodiac-compatibility/
+- Rising sign calculator: https://chaput.app/yukselen-burc-hesaplama/ and https://chaput.app/en/rising-sign-calculator/
+- What is my zodiac sign: https://chaput.app/hangi-burc/ and https://chaput.app/en/what-is-my-zodiac-sign/
+
 ## Türkçe özet
 
 > Chaput, her profilin üç boyutlu bir ağaç olduğu ve kadınların yön verdiği bir sosyal ağ. Kullanıcılar arkadaşlarının ağacına tek cümlelik chaputlar bağlıyor. Yeni erkek kullanıcılar, üç kadın kullanıcı onaylayınca katılıyor.

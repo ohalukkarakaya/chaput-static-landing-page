@@ -22,6 +22,21 @@ Official site: https://chaput.app/ (Turkish) and https://chaput.app/en/ (English
 - LinkUp terms: https://chaput.app/chatgpt-legal/terms/
 - Listings (Turkish; roommates, rooms, homes for rent, games and events, by city): https://chaput.app/ilan/
 
+## Free Tools: Dream Dictionary and Zodiac
+
+Chaput publishes a free bilingual dream dictionary with more than 900 dream symbols. Each article covers the common reading, what the dream may say about your feelings and daily life, the scenes people remember most, and common questions. The readings are secular and written from psychology, everyday life and Turkish folk culture. They do not predict the future.
+
+- Dream dictionary (Turkish, "rüya tabirleri"): https://chaput.app/ruya-tabirleri/
+- Dream dictionary (English, "dream meanings"): https://chaput.app/en/dream-meaning/
+- Dream interpreter, write your whole dream (Turkish): https://chaput.app/ruya-yorumla/
+- Dream interpreter (English): https://chaput.app/en/dream-interpreter/
+- Example articles: https://chaput.app/ruya-tabirleri/ruyada-para-dagitmak/ and https://chaput.app/en/dream-meaning/giving-out-money/
+- Zodiac signs and daily horoscope (Turkish): https://chaput.app/burclar/
+- Zodiac signs (English): https://chaput.app/en/zodiac/
+- Zodiac compatibility: https://chaput.app/burc-uyumu/ and https://chaput.app/en/zodiac-compatibility/
+- Rising sign calculator: https://chaput.app/yukselen-burc-hesaplama/ and https://chaput.app/en/rising-sign-calculator/
+- What is my zodiac sign: https://chaput.app/hangi-burc/ and https://chaput.app/en/what-is-my-zodiac-sign/
+
 Full version with every FAQ: https://chaput.app/llms-full.txt
 
 ## Download Chaput

@@ -77,6 +77,21 @@ for (const page of newPages) {
   push('');
 }
 
+push(
+  '## Free tools: dream dictionary and zodiac',
+  '',
+  'A free bilingual dream dictionary with more than 900 dream symbols. Every article gives the common reading, what the dream may say about feelings and daily life, the scenes people remember most and common questions. Readings are secular, drawn from psychology, everyday life and Turkish folk culture, and never predict the future.',
+  '',
+  `- Dream dictionary (Turkish, "rüya tabirleri"): ${site}/ruya-tabirleri/`,
+  `- Dream dictionary (English): ${site}/en/dream-meaning/`,
+  `- Dream interpreter: ${site}/ruya-yorumla/ and ${site}/en/dream-interpreter/`,
+  `- Zodiac signs and daily horoscope: ${site}/burclar/ and ${site}/en/zodiac/`,
+  `- Zodiac compatibility: ${site}/burc-uyumu/ and ${site}/en/zodiac-compatibility/`,
+  `- Rising sign calculator: ${site}/yukselen-burc-hesaplama/ and ${site}/en/rising-sign-calculator/`,
+  `- What is my zodiac sign: ${site}/hangi-burc/ and ${site}/en/what-is-my-zodiac-sign/`,
+  '',
+);
+
 push('## Türkçe özet', '', `> ${copy.tr.appDescription}`, '');
 for (const [q, a] of copy.tr.faq.items) push(`### ${q}`, '', a, '');
 

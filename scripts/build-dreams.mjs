@@ -289,6 +289,7 @@ ${(conversationDreams.has(e.id) ? [appCard, dreamForm] : [dreamForm, appCard]).j
         '@type': 'Article', headline: E.title, description: E.short, inLanguage: lang,
         datePublished: e.published || updated, dateModified: modified, mainEntityOfPage: site + url(e, lang),
         author: organization, publisher: organization, about: E.name,
+        image: { '@type': 'ImageObject', url: `${site}/assets/tools/og-dream-${lang}.png`, width: 1200, height: 630 },
       },
       ...(faq?.length ? [faqSchema(faq)] : []),
     ],
@@ -311,6 +312,18 @@ const topics = new Map(Object.entries({
   'being-pregnant': ['pregnant-woman', 'pregnant-friend', 'giving-birth'],
   'ex-partner': ['text-from-an-ex', 'ex-partner-meeting', 'ex-spouse'],
 }));
+// Each v2 article hangs under its parent (related[0]): the parent's "what do you remember?"
+// list links down to it, so new pages get a crawl path from the established ones.
+// Preserve existing legacy article HTML and its exact topic-link order. New entries remain reachable through hubs, categories, letters, search and related links.
+const initialLegacyTopicLinks = ["boy-child", "girl-child", "drinking-blood", "water-general", "handing-out-water", "spilling-water", "getting-a-haircut", "fire", "horse-carriage", "cooking-meat", "giving-out-money", "riding-a-motorbike", "budgies", "cooking-potatoes", "going-to-prison", "cooking-raw-meat", "delivery-courier", "woman-in-wedding-dress"];
+for (const id of initialLegacyTopicLinks) {
+  const e = byId.get(id);
+  if (!e) continue;
+  const parent = e.related[0];
+  if (!parent || v2Entries.has(byId.get(parent))) continue;
+  const list = topics.get(parent) || [];
+  if (!list.includes(e.id)) topics.set(parent, [...list, e.id]);
+}
 for (const id of POPULAR) if (!byId.has(id)) throw Error('Unknown featured dream: ' + id);
 const topicParents = new Map();
 for (const [main, children] of topics) {
