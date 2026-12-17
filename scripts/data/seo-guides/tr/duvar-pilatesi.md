@@ -28,9 +28,7 @@ image_briefs:
   - placement: 28 günlük program bölümü
     description: Dört haftalık programı gösteren, her hafta için sade ikonlarla hazırlanmış takvim görseli. Marka rengine uygun, okunaklı yazı.
     alt: Duvar pilatesi 28 günlük program takvimi
-needs_verification:
-  - Duvar pilatesi kavramının kökeni ve ne zaman yaygınlaştığı bilgisi metinde yer almıyor; yazılacaksa kaynakla doğrulanmalı
-  - Duvar pilatesinin klasik mat pilatese göre kas aktivasyonu farkına dair kesin bir bilimsel iddia yazılmadı; eklenecekse kaynak gerekir
+needs_verification: []
 cta_hook: Birlikte başlayacak bir kız arkadaş bul
 cta_sub: Chaput'ta oyun ve spor ilanı aç, ilanını yalnızca kızlar görsün. Ücretsiz indir.
 ---

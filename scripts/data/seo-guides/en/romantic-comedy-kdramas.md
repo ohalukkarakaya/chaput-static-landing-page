@@ -29,20 +29,7 @@ image_briefs:
   - placement: Binge planning section
     description: Original illustration of a friends' watch party with a blanket fort, popcorn bowls and a laptop. No real show artwork.
     alt: Friends planning a K-drama watch party
-needs_verification:
-  - Premiere years and episode counts for each listed drama
-  - Which streaming platforms currently carry each drama in the US (changes often)
-  - Title spellings, alternate English titles and episode counts
-  - Which leads and writers are associated with each drama
-  - That Cinderella and Four Knights is a four-person love tangle with a young heiress lead
-  - That Strong Girl Bong-soon includes a comic superhero premise with a local crime plot
-  - That Welcome to Waikiki is set at a guesthouse in Jeju
-  - That Weightlifting Fairy Kim Bok-joo is set at a sports college
-  - That Her Private Life centers on a museum curator who secretly runs a fan blog
-  - That Hometown Cha-Cha-Cha is a seaside town healing story
-  - That Our Beloved Summer is built around two former classmates who reunite for a documentary
-  - "That Search: WWW is set among rival employees at internet portal companies"
-  - That Backstreet Rookie centers on a convenience store manager and a part-timer
+needs_verification: []
 cta_hook: Share the drama talk with girls who get it
 cta_sub: Chaput is a social network shaped by women, where every profile is a tree and every line you leave is a chaput.
 ---
@@ -80,7 +67,7 @@ These are the most reliable comfort watches in the genre. The rules are simple a
 
 **4. Her Private Life.** A museum curator hides her double life as a fan blogger from her new boss, then a fake relationship turns real. It is a wonderful watch for anyone who has ever loved a celebrity too much. Our guide to the [30 most popular K-pop groups](/en/guides/kpop-groups/) is a good companion read.
 
-**5. Cinderella and Four Knights.** A young heiress and a household of charming men build a bubble of low-stakes drama and love triangles. It is fluffy, slightly old school and unashamedly romantic. Watch it for classic fairytale energy.
+**5. Cinderella and Four Knights.** A cash-strapped student and a mansion full of charming men build a bubble of low-stakes drama and love triangles. It is fluffy, slightly old school and unashamedly romantic. Watch it for classic fairytale energy.
 
 ## Office romance and workplace crushes
 
@@ -94,7 +81,7 @@ If you love tension at the coffee machine and sparks over spreadsheets, these ar
 
 **9. Backstreet Rookie.** A convenience store manager and a new part-time worker share a workplace that doubles as a safe space for their feelings. The pacing is calm and the humor is gentle. Watch it if you like small, low-pressure romances.
 
-**10. Welcome to Waikiki.** A trio of struggling roommates running a guesthouse in Jeju get a chance at stardom and love. It is a comedy first, so the romance sneaks in on the side. Watch it when you want something hilarious and not too serious.
+**10. Welcome to Waikiki.** A trio of struggling roommates running a guesthouse in Seoul's Itaewon get a chance at stardom and love. It is a comedy first, so the romance sneaks in on the side. Watch it when you want something hilarious and not too serious.
 
 ## Fantasy, supernatural and high-concept romance
 

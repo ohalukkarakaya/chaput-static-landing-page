@@ -26,9 +26,7 @@ image_briefs:
   - placement: Hediye fikirleri bölümü
     description: Kraft kâğıda sarılmış küçük bir hediye, yanında kuru çiçek ve el yazısı not kartı.
     alt: Kraft kâğıda sarılmış hediye ve el yazısı not
-needs_verification:
-  - Önerilen sürprizlerin yaklaşık bütçe aralıkları (ör. hediye ya da pasta fiyatları) yayın tarihinde güncel fiyatlarla kontrol edilmeli
-  - Metinde adı geçen, bölgeden bölgeye değişen hizmetlerin (kurye ile çiçek ya da pasta gönderme gibi) bulunabilirliği yayın tarihinde kontrol edilmeli
+needs_verification: []
 cta_hook: Doğum günü planını birlikte yapacak kızlar burada
 cta_sub: Sürprizi tek başına kurma. Chaput'ta etkinlik ilanı aç, ilanı yalnızca kadın üyeler görsün.
 ---

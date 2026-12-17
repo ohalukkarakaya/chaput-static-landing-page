@@ -32,12 +32,7 @@ image_briefs:
   - placement: Sahiplenme bölümünde
     description: Barınaktan sahiplenilmiş küçük ırk bir köpekle evde kanepede oturan genç bir kadın. Sıcak, gerçekçi, reklam estetiğinden uzak bir kare. Özgün çekim.
     alt: Kanepede küçük bir köpeği kucağında tutan genç kadın
-needs_verification:
-  - Pomeranian'ın ortalama boy ve kilo aralığı için veteriner ya da kennel kulübü kaynağı
-  - Ortalama yaşam süresi aralığı için kaynak
-  - "Pomeranian fiyat aralığı: yazıda rakam verilmedi, rakam eklenecekse kaynak ve tarih gerekir"
-  - Boo kesiminin tüy dönüşüm süresi ve kesim ücretleri için güncel kaynak
-  - Türkiye'de ırk standardı kuruluşlarına (FCI, AKC, Kennel Club) göre Pomeranian renk listesi
+needs_verification: []
 cta_hook: Patili dostunla yürüyüş planı yapacak kız arıyorsun
 cta_sub: Chaput'ta bir oyun ve spor ilanı aç, ilanını yalnızca kadınların görmesini seçebilirsin.
 ---

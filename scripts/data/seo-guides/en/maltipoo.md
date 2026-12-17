@@ -28,11 +28,7 @@ image_briefs:
   - placement: In the adoption section
     description: A person walking a small Maltipoo on a leash along a city sidewalk in the morning. Original photo, faces not shown.
     alt: Small Maltipoo on a leash during a morning walk
-needs_verification:
-  - Typical adult weight ranges for Maltipoos by parent poodle size (general ranges are given as approximate, not breed standards)
-  - Typical lifespan range stated as roughly 12 to 15 years
-  - Whether a given adoption group or rescue near the reader has Maltipoos available
-  - Individual health testing recommended for parent dogs (confirm with a veterinarian)
+needs_verification: []
 cta_hook: Walking the dog is better with a friend
 cta_sub: Open a games and sports listing on Chaput and choose who gets to see it, including girls only.
 ---

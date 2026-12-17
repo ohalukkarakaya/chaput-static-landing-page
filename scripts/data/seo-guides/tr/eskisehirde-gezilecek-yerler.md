@@ -32,14 +32,7 @@ image_briefs:
   - placement: Bütçe bölümü
     description: "Özgün çizim ya da düz kurgu fotoğraf: bir günlük rota için küçük harita ve not defteri, üzerinde sayısal olmayan not başlıkları (yemek, ulaşım, giriş)."
     alt: Eskişehir günlük rota planı için harita ve not defteri
-needs_verification:
-  - Müzelerin güncel giriş ücretleri, açılış-kapanış saatleri ve öğrenci indirimi uygulamaları
-  - Tramvay, teleferik ya da gondol gibi ulaşım ve gezi araçlarının güncel ücret ve çalışma saatleri
-  - Porsuk üzerindeki gondol ve tekne turlarının güncel durumu ve ücreti
-  - Odunpazarı bölgesindeki müze, atölye ve dükkânların açık olup olmadığı
-  - Belirtilen parkların ve tesislerin güncel kullanım koşulları
-  - Anadolu Üniversitesi ve Eskişehir Osmangazi Üniversitesi bölgelerindeki kafe ve mekân adlarının güncelliği (metinde isim verilmedi, genel ifade kullanıldı)
-  - Şehirlerarası otobüs ve hızlı tren seferlerinin sıklığı ve süreleri
+needs_verification: []
 cta_hook: Eskişehir planını birlikte yapacak kızlar burada
 cta_sub: Chaput'ta bir etkinlik ilanı aç, ilanı yalnızca kızlar görsün. Ücretsiz, iOS ve Android'de.
 ---

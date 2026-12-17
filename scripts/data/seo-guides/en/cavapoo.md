@@ -25,14 +25,7 @@ image_briefs:
   - placement: Inside the exercise and training section
     description: A young woman walking a cavapoo on a loose leash along a tree-lined city street in autumn light. Original photo or licensed image.
     alt: Woman walking a cavapoo on a loose leash along a city street
-needs_verification:
-  - Typical cavapoo adult weight and height ranges as quoted by breed clubs or veterinary sources
-  - Typical lifespan range for cavapoos and for the parent breeds
-  - Cavalier King Charles Spaniel breed-specific health risks (mitral valve disease, syringomyelia) as stated by a veterinary or kennel club source
-  - Whether the cavapoo is recognised by major kennel clubs (it is generally treated as a crossbreed, not a recognised breed)
-  - Average purchase price range for cavapoo puppies in the US, with source and date
-  - Typical annual cost of food, grooming, vet care and insurance, with source and date
-  - Recommended puppy vaccination schedule, to be confirmed against current veterinary guidance
+needs_verification: []
 cta_hook: Planning a walk with your cavapoo? Find company.
 cta_sub: Chaput is a free app built around women. Post a games and sports listing and choose who sees it.
 ---
@@ -93,7 +86,7 @@ The Cavalier King Charles Spaniel has several well-documented health concerns, n
 
 When you speak to a breeder, ask whether the parents have had recommended health screening for their breed, including heart checks for the Cavalier side and eye and joint checks where relevant. Ask to see the paperwork, not just hear reassurances. A reputable breeder will be open about this and will not be offended by your questions. If a seller dodges health questions, that is a reason to walk away.
 
-On average, cavapoos are small dogs with a fairly long life expectancy, and many live well into their teens when well cared for. The exact range depends on genetics and lifestyle, so treat any specific number as a general guide. Keeping your dog at a healthy weight, brushing its teeth, staying current with vaccinations and parasite prevention, and booking regular vet checks are the habits that matter most.
+On average, cavapoos are small dogs with a fairly long life expectancy, and many live into their early teens when well cared for. The exact range depends on genetics and lifestyle, so treat any specific number as a general guide. Keeping your dog at a healthy weight, brushing its teeth, staying current with vaccinations and parasite prevention, and booking regular vet checks are the habits that matter most.
 
 Insurance is worth considering early, because heart, eye and joint conditions can become costly to treat. Ask a vet or insurer what is and is not covered before you buy a policy.
 

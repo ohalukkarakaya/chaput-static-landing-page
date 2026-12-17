@@ -29,11 +29,6 @@ image_briefs:
     description: Original photo or illustration of hands holding an open paperback with a handwritten annotation on a sticky note, shot from above.
     alt: Hands holding an open paperback with a sticky note annotation
 needs_verification:
-  - Confirm every title and author pairing in the 40-book list against a publisher or library catalog before publishing
-  - Confirm the series order and which titles are standalone versus part of a series
-  - Confirm the age-appropriateness labels (some titles contain mature themes or explicit content) against current publisher or retailer content notes
-  - Confirm the lead-in claim that these titles are frequently recommended on BookTok, using current BookTok and retailer listings rather than a fixed ranking
-  - Confirm that the Chaput listings link /en/listings/events/ is live and returns a page
   - The Kiss Quotient (#18) features an escort character and explicit content; confirm it is acceptable to keep in an adult-labeled slot, or swap it for a milder romcom if the editorial line prefers teen-safe picks
 cta_hook: Share the line that stayed with you
 cta_sub: Every profile on Chaput is a 3D tree. Tie a one-sentence chaput onto someone's tree and see if they answer.
@@ -128,7 +123,7 @@ If a book left you with one line you cannot stop thinking about, you do not need
 
 Romantasy, short for romance plus fantasy, is one of the biggest corners of BookTok. Most of these are written for adults, so check ratings.
 
-**26. A Court of Thorns and Roses by Sarah J. Maas.** The book that kicked off the romantasy wave. A mortal girl is taken to a faerie realm. Later books in the series include explicit content, so it is for older readers.
+**26. A Court of Thorns and Roses by Sarah J. Maas.** One of the books that drove the romantasy wave. A mortal girl is taken to a faerie realm. Later books in the series include explicit content, so it is for older readers.
 
 **27. Fourth Wing by Rebecca Yarros.** Students at a war college bond with dragons or die trying. Fast and dramatic, with adult content and violence. The first of a series.
 
@@ -184,7 +179,7 @@ A few habits make BookTok recommendations work better for you.
 
 You will see "spice level" talked about constantly on BookTok. It refers to how explicit the romance scenes are. A "closed door" book fades to black, while an "open door" book shows scenes on the page. Many of the most hyped romantasy and adult romance titles are open door, and they are written for adults.
 
-If you are a teen, or simply prefer not to read explicit content, look at the YA picks in the first section and the cozy picks in the fourth. Retailer pages and library catalogs often list the recommended age range. A quick search for the title plus "content warning" will tell you the rest.
+If you are a teen, or simply prefer not to read explicit content, look at the YA picks in the first section and the cozy picks in the fifth. Retailer pages and library catalogs often list the recommended age range. A quick search for the title plus "content warning" will tell you the rest.
 
 There is no shame in either preference. A book can be wildly popular and still not be right for you.
 

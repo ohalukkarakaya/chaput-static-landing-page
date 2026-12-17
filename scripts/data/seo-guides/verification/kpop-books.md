@@ -1,0 +1,82 @@
+# Fact-check: K-pop, K-drama, Wattpad and book guides (2026-12-17)
+
+## K-pop
+- tr/kpop-gruplari.md | NewJeans 5 members, ADOR dispute | FIXED (5 to "kuruluşta 5, kadro değişiyor"; Danielle contract ended Dec 2025) | https://www.koreatimes.co.kr/entertainment/k-pop/20251229/newjeans-full-group-return-derailed-as-ador-ends-danielles-contract
+- tr/kpop-gruplari.md | ENHYPEN 7 members | FIXED (7 to 6, Heeseung left Mar 2026) | https://www.koreatimes.co.kr/entertainment/k-pop/20260618/enhypen-returns-as-6-member-group-after-major-lineup-change
+- tr/kpop-gruplari.md | ZEROBASEONE 9 members, limited contract | FIXED (9 to 5, continued as five after contract end early 2026) | https://www.koreatimes.co.kr/entertainment/k-pop/20260212/zerobaseone-to-continue-as-five-member-act
+- tr/kpop-gruplari.md | RIIZE 6, TREASURE 10, NMIXX 6, BABYMONSTER 2024/7, KISS OF LIFE S2/4, BOYNEXTDOOR/TWS song titles, SNSD 8, SHINee 4, EXO/SJ/NCT DREAM | OK | https://en.wikipedia.org/wiki/List_of_K-pop_artists
+- tr/kpop-gruplari.md | (G)I-DLE renamed i-dle | OK | https://en.wikipedia.org/wiki/I-dle
+- tr/kpop-baslangic-rehberi.md | Song list, fandom names (ARMY, BLINK, ATINY, STAY, ONCE, MOA) | OK | https://en.wikipedia.org/wiki/Dynamite_(BTS_song)
+- tr/kpop-baslangic-rehberi.md | BTS post-military status, TR community | OK (body makes no specific claim) | n/a
+- tr/bts-uyeleri.md | Debut 13 June 2013, agency "HYBE" | FIXED (to Big Hit Entertainment then, now Big Hit Music under HYBE; removed leaked editor note) | https://en.wikipedia.org/wiki/BTS
+- tr/bts-uyeleri.md | Age order "Jin, Suga, RM, J-Hope" | FIXED (J-Hope Feb 1994 is older than RM Sep 1994) | https://en.wikipedia.org/wiki/BTS
+- tr/bts-uyeleri.md | Birth years | OK | https://en.wikipedia.org/wiki/BTS
+- tr/bts-uyeleri.md | Military + 2026 tour | FIXED (vague note to: service done June 2025, ARIRANG March 2026, tour from April 2026 Goyang) | https://stereogum.com/2485504/bts-announce-new-album-arirang-and-world-tour/news
+- tr/bts-uyeleri.md | Solo work (Agust D 2016, Jimin FACE 2023) | FIXED (replaced "check official source" notes with the facts) | https://en.wikipedia.org/wiki/Agust_D_(mixtape)
+- tr/bts-uyeleri.md | ARMY Bomb, ARMY name, member interests, training | OK (no dates stated; removed editor note) | n/a
+- tr/blackpink.md | Jisoo "ana vokal" | FIXED (to vokal ve görsel; she is lead vocalist) | https://en.wikipedia.org/wiki/Jisoo
+- tr/blackpink.md | Lisa's name "Lalisa Manoban" | FIXED (correct spelling Manobal, Manoban kept as search spelling; born Pranpriya, not stated) | https://en.wikipedia.org/wiki/Lisa_(rapper)
+- tr/blackpink.md | Debut, Coachella, YG contract, birthplaces, solo dates | OK (body states none of these specifically) | n/a
+- en/kpop-groups.md | NewJeans five-member | FIXED (debuted with five, Danielle out late 2025) | https://www.koreatimes.co.kr/entertainment/k-pop/20251229/newjeans-full-group-return-derailed-as-ador-ends-danielles-contract
+- en/kpop-groups.md | ENHYPEN seven | FIXED (six since 2026) | https://www.koreatimes.co.kr/entertainment/k-pop/20260618/enhypen-returns-as-6-member-group-after-major-lineup-change
+- en/kpop-groups.md | ZEROBASEONE nine-member | FIXED (five since early 2026) | https://www.koreatimes.co.kr/entertainment/k-pop/20260212/zerobaseone-to-continue-as-five-member-act
+- en/kpop-groups.md | 4th generation "from 2019", Stray Kids example | FIXED (2019 to 2018) | https://en.wikipedia.org/wiki/Stray_Kids
+- en/kpop-groups.md | (G)I-DLE name | FIXED (added "now styled i-dle") | https://en.wikipedia.org/wiki/I-dle
+- en/kpop-groups.md | Other debut years, companies, songs, Chaput note | OK | https://en.wikipedia.org/wiki/List_of_K-pop_artists
+- en/kpop-girl-groups.md | aespa avatar concept | SOFTENED ("is known for" to "debuted with") | https://en.wikipedia.org/wiki/Aespa
+- en/kpop-girl-groups.md | NewJeans name/agency | FIXED (lineup changed, Danielle out late 2025) | https://www.koreatimes.co.kr/entertainment/k-pop/20251229/newjeans-full-group-return-derailed-as-ador-ends-danielles-contract
+- en/kpop-girl-groups.md | Member counts, songs, companies, still active | OK | https://en.wikipedia.org/wiki/List_of_K-pop_artists
+- en/bts-members.md | Age order inside 1994 pair ("RM slightly ahead of J-Hope") | FIXED (J-Hope Feb older than RM Sep; table updated) | https://en.wikipedia.org/wiki/BTS
+- en/bts-members.md | Military status | FIXED (completed June 2025, ARIRANG March 2026, tour from April 2026) | https://stereogum.com/2485504/bts-announce-new-album-arirang-and-world-tour/news
+- en/bts-members.md | Birth years, debut 2013, roles, Korean age law 2023 | OK | https://en.wikipedia.org/wiki/BTS
+
+## K-drama
+- tr/kore-dizi-onerileri.md | Crash Landing on You 2019 | FIXED (2019-2020) | https://en.wikipedia.org/wiki/Crash_Landing_on_You
+- tr/kore-dizi-onerileri.md | Weak Hero Class 1 platform | FIXED ("kontrol et" to Netflix, global since 25 Mar 2025) | https://www.whats-on-netflix.com/news/k-dramas/weak-hero-class-season-1-to-be-released-on-netflix-worldwide-in-march-2025
+- tr/kore-dizi-onerileri.md | Alchemy of Souls "2 bölüm (part), 30 bölüm" | FIXED (2022-2023, 2 kısım, 20+10) | https://en.wikipedia.org/wiki/Alchemy_of_Souls
+- tr/kore-dizi-onerileri.md | Squid Game seasons | FIXED (2021-2025, 9+7+6) | https://en.wikipedia.org/wiki/Squid_Game
+- tr/kore-dizi-onerileri.md | Hospital Playlist 2020 | FIXED (2020-2021) | https://en.wikipedia.org/wiki/Hospital_Playlist
+- tr/kore-dizi-onerileri.md | The Glory "2 bölüm hâlinde" | FIXED (iki kısım hâlinde) | https://en.wikipedia.org/wiki/The_Glory_(TV_series)
+- tr/kore-dizi-onerileri.md | Moving on Disney+ Türkiye | OK | https://www.justwatch.com/tr/tv-sovu/mubing
+- tr/kore-dizi-onerileri.md | Sweet Home / D.P. (only S1 stated), other years and episode counts, dubbing wording | OK | https://en.wikipedia.org/wiki/Sweet_Home_(South_Korean_TV_series)
+- tr/kore-dizi-onerileri.md | TR platform for Goblin, Secretary Kim, True Beauty, Mr. Queen, Red Sleeve, Moon Lovers, Signal, Mouse, Bong-soon, Reply 1988 | LEFT OPEN (body already says "kontrol et"; item kept) | n/a
+- tr/romantik-kore-dizileri.md | CLOY (2019) | FIXED (2019-2020) | https://en.wikipedia.org/wiki/Crash_Landing_on_You
+- tr/romantik-kore-dizileri.md | Our Beloved Summer "belgesel çekmiş" | FIXED (belgesele konu olmuş) | https://en.wikipedia.org/wiki/Our_Beloved_Summer
+- tr/romantik-kore-dizileri.md | Lead actors and years for all 25 | OK | https://en.wikipedia.org/wiki/List_of_South_Korean_dramas
+- tr/romantik-kore-dizileri.md | /ilan/etkinlik/ live | OK (HTTP 200) | https://chaput.app/ilan/etkinlik/
+- tr/romantik-kore-dizileri.md | "Add 2025-2026 dramas" | LEFT OPEN (editorial, not a fact) | n/a
+- en/best-kdramas-on-netflix.md | Attorney Woo offered as "shorter" option | FIXED (it is 16 eps like CLOY; reworded to case-of-the-week format) | https://en.wikipedia.org/wiki/Extraordinary_Attorney_Woo
+- en/best-kdramas-on-netflix.md | Episode counts, awards, original/licensed status, subtitle rules | OK (no specific claims in body) | n/a
+- en/best-kdramas-on-netflix.md | US availability per title | LEFT OPEN (body hedges, item kept) | n/a
+- en/romantic-comedy-kdramas.md | Cinderella and Four Knights "young heiress" | FIXED (cash-strapped student) | https://en.wikipedia.org/wiki/Cinderella_and_Four_Knights
+- en/romantic-comedy-kdramas.md | Welcome to Waikiki in Jeju | FIXED (guesthouse in Itaewon, Seoul) | https://en.wikipedia.org/wiki/Welcome_to_Waikiki
+- en/romantic-comedy-kdramas.md | Bong-soon, Bok-joo, Her Private Life, Hometown, Our Beloved Summer, Search: WWW, Backstreet Rookie premises | OK | https://en.wikipedia.org/wiki/Search:_WWW
+
+## Wattpad, platforms, books
+- tr/wattpad-kitap-onerileri.md | Wattpad access from Türkiye | FIXED (vague note to: blocked by Ankara 10. Sulh Ceza Hâkimliği decision of 12 July 2024, no announced lifting) | https://bianet.org/haber/wattpad-e-erisim-engeli-297594
+- tr/wattpad-kitap-onerileri.md | 30 story titles + author handles | FIXED (all 30 used placeholder handles "@yazar_adi_N" and invented titles; removed handles, reframed as example concepts) | n/a
+- tr/wattpad-kitap-onerileri.md | Ratings, login, library features | OK (body hedged) | n/a
+- tr/wattpad-alternatifleri.md | Wattpad access from Türkiye | FIXED (intro + FAQ, same court decision) | https://medyascope.tv/2024/07/16/wattpade-erisim-engellendi/
+- tr/wattpad-alternatifleri.md | Radish availability | FIXED (Radish shut down 31 Dec 2025) | https://publishingperspectives.com/2025/07/radish-announces-the-difficult-decision-to-close/
+- tr/wattpad-alternatifleri.md | Tapas features | FIXED (added: service ends March 2027) | https://www.animenewsnetwork.com/news/2026-10-01/tapas-to-end-service-in-march-2027-leaving-readers-without-access-to-purchased-content/.242384
+- tr/wattpad-alternatifleri.md | AO3, Royal Road, Inkitt, Webnovel, Goodreads, TR support, age rules | OK | https://www.transformativeworks.org/faq/
+- en/wattpad-alternatives.md | Wattpad in Turkey | FIXED (FAQ now states the 12 July 2024 block) | https://bianet.org/haber/turkey-becomes-first-country-to-ban-wattpad-297607
+- en/wattpad-alternatives.md | Radish coin model + availability | FIXED (closed end of 2025; removed from recommendations) | https://publishingperspectives.com/2025/07/radish-announces-the-difficult-decision-to-close/
+- en/wattpad-alternatives.md | Tapas Ink currency | FIXED (added closing March 2027) | https://www.animenewsnetwork.com/news/2026-10-01/tapas-to-end-service-in-march-2027-leaving-readers-without-access-to-purchased-content/.242384
+- en/wattpad-alternatives.md | AO3/OTW nonprofit, Royal Road, Inkitt+Galatea, Webnovel, Scribble Hub, Goodreads, Paid Stories/Originals | OK (Paid Stories/Originals not named in body) | https://www.transformativeworks.org/faq/
+- tr/fanfic-nedir.md | Wattpad as publishing venue | FIXED (added that access from Türkiye is blocked since July 2024) | https://bianet.org/haber/wattpad-e-erisim-engeli-297594
+- tr/fanfic-nedir.md | AO3 nonprofit, legal status | OK (body hedged) | n/a
+- tr/kitap-onerileri.md | "Bir Çocuk Kalbi Gibi Temiz (Elif Şafak)" | FIXED (no such book; to Baba ve Piç) | https://en.wikipedia.org/wiki/The_Bastard_of_Istanbul
+- tr/kitap-onerileri.md | "Mavi Gözlü Dev (Sait Faik)" | FIXED (that is a Nazım Hikmet poem; to Semaver, Sait Faik Abasıyanık) | https://tr.wikipedia.org/wiki/Semaver_(kitap)
+- tr/kitap-onerileri.md | "Yıldızlar Yüzümüzden Bakıyor (John Green)" | FIXED (TR title is Aynı Yıldızın Altında; also in FAQ) | https://tr.wikipedia.org/wiki/Aynı_Yıldızın_Altında
+- tr/kitap-onerileri.md | "Yeşil Çatılı Ev'de Anne" | FIXED (Yeşil Evli Anne) | https://tr.wikipedia.org/wiki/Yeşil_Evli_Anne
+- tr/kitap-onerileri.md | #34 duplicate of #50 (Sofie'nin Dünyası) | FIXED (to Altın Pusula, Philip Pullman) | https://en.wikipedia.org/wiki/Northern_Lights_(Pullman_novel)
+- tr/kitap-onerileri.md | Leaked "X yerine:" drafts in #12, 24, 44, 47, 48, 49 | FIXED (removed, real titles kept) | n/a
+- tr/kitap-onerileri.md | Other author pairings, print status, age fit | OK | n/a
+- tr/hikaye-nasil-yazilir.md | No items; body scan | OK | n/a
+- en/booktok-books.md | 40 title/author pairings, series order | OK | https://www.goodreads.com
+- en/booktok-books.md | "cozy picks in the fourth" section | FIXED (fifth) | n/a
+- en/booktok-books.md | ACOTAR "kicked off the romantasy wave" | SOFTENED (one of the books that drove it) | n/a
+- en/booktok-books.md | /en/listings/events/ live | OK (HTTP 200) | https://chaput.app/en/listings/events/
+- en/booktok-books.md | Kiss Quotient editorial choice | LEFT OPEN (editorial decision) | n/a
+- en/how-to-write-a-story.md | No items; body scan | OK | n/a

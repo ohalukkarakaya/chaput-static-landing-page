@@ -29,10 +29,7 @@ image_briefs:
   - placement: In the places-to-meet section
     description: Two women laughing while carrying a board-game box into a small community space. Original or licensed photo.
     alt: Two women arriving at a community game night
-needs_verification:
-  - Link to official crisis resources (for example the 988 Suicide & Crisis Lifeline and findahelpline.com) must be checked before publishing; no phone numbers are written in the text.
-  - Whether the /ilan/antalya/ page is live and has listings; this article does not link it and uses only /en/listings/events/.
-  - Whether the common experience of loneliness described here should be backed by a cited survey; no statistics were used.
+needs_verification: []
 cta_hook: Find girls who want to do things together
 cta_sub: Post an event listing that only women can see, or browse what others have planned.
 ---

@@ -27,10 +27,7 @@ image_briefs:
   - placement: Yazmaya başlama bölümü
     description: Boş bir sayfa, kalem ve bölüm planı maddelerinin göründüğü üstten çekilmiş masa düzeni, özgün fotoğraf ya da illüstrasyon.
     alt: Fanfic bölüm planı yapılmış masa düzeni
-needs_verification:
-  - Wattpad'in fanfiction etiketi ve içerik kuralları için güncel kullanım şartları
-  - Archive of Our Own'ın kâr amacı gütmeyen yapısı ve gönüllü işletilmesi bilgisinin güncelliği
-  - Fanfiction'ın hukuki durumunun Türkiye'de telif mevzuatı açısından değerlendirmesi
+needs_verification: []
 cta_hook: Bir cümleyle iz bırakmayı sevenlere
 cta_sub: Chaput'ta her profil bir ağaç, her söz bir chaput. Ücretsiz indir, ağacına ilk sözünü bırak.
 ---
@@ -120,7 +117,7 @@ Hayran olduğun bir gruptan ya da diziden yola çıkıyorsan, önce evreni iyice
 
 Fanfic yazarken en çok yapılan hata, hikâyeyi yarıda bırakmak. Küçük hedefler koy: haftada bir bölüm ya da günde yüz kelime. Düzenli ilerlemek, parlak bir fikirden daha çok işe yarar.
 
-Yazdıklarını paylaşmak istediğinde de bir iki yol var. Bazıları hikâyelerini Wattpad gibi platformlarda yayımlıyor, bazıları kendi bloglarında ya da hayran topluluklarında. Başka seçeneklere bakmak istersen [hikâye okuyup yazabileceğin uygulamalar](/rehber/wattpad-alternatifleri/) yazımız bir fikir verebilir.
+Yazdıklarını paylaşmak istediğinde de bir iki yol var. Bazıları hikâyelerini Wattpad gibi platformlarda yayımlıyor (Wattpad'e Türkiye'den erişim Temmuz 2024'ten beri mahkeme kararıyla engelli), bazıları kendi bloglarında ya da hayran topluluklarında. Başka seçeneklere bakmak istersen [hikâye okuyup yazabileceğin uygulamalar](/rehber/wattpad-alternatifleri/) yazımız bir fikir verebilir.
 
 Bir hikâyenin tamamını yazmadan önce, tek cümleyle bir duyguyu anlatmayı denemek iyi bir ısınma olur. Chaput'ta her profil üç boyutlu, kişiye özel bir ağaç ve birine bir şey söylemek için tek cümle yazıp onun ağacına bir chaput bağlıyorsun. Karşı taraf cevap verirse o chaput ikinizin hikâyesine dönüşüyor. Kısa yazıyı seven biri için güzel bir pratik alanı.
 
@@ -168,7 +165,7 @@ Orijinal hikâyede karakterleri, dünyayı ve olay örgüsünü sen yaratırsın
 
 ### Fanfic nerede yayımlanır?
 
-Hayran kurgusu yayımlanabilen birçok platform var. Wattpad bunlardan biri, bunun dışında hayran kurgusuna ayrılmış topluluk siteleri ve bloglar da kullanılıyor. Yayımlamadan önce platformun güncel kullanım şartlarını ve içerik kurallarını kontrol et.
+Hayran kurgusu yayımlanabilen birçok platform var. Wattpad bunlardan biri ama Türkiye'den erişimi Temmuz 2024'ten beri engelli. Bunun dışında hayran kurgusuna ayrılmış topluluk siteleri ve bloglar da kullanılıyor. Yayımlamadan önce platformun güncel kullanım şartlarını ve içerik kurallarını kontrol et.
 
 ### İlk fanfic'ime nasıl başlamalıyım?
 

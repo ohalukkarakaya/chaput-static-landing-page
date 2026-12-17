@@ -32,11 +32,7 @@ image_briefs:
   - placement: Kendine uygun mesleği seçme bölümü
     description: "Üç sütunlu sade bir şema: ilgi, yetenek, piyasa. Üçünün kesiştiği yer vurgulanmış, el çizimi hissi veren bir tasarım."
     alt: İlgi, yetenek ve piyasa ihtiyacının kesiştiği noktayı gösteren şema
-needs_verification:
-  - Dünya Ekonomik Forumu Geleceğin İşleri raporundaki genel eğilimler (yalnızca genel yön olarak anıldı, rakam verilmedi; yayından önce güncel rapor kontrol edilmeli)
-  - Yapay zeka mühendisliği ve yapay zeka ile ilgili lisans bölümlerinin Türkiye'deki üniversitelerde güncel varlığı ve adları
-  - Kendi içinde adı geçen bölümlerin (siber güvenlik, biyomedikal mühendisliği, yenilenebilir enerji vb.) üniversitelerdeki güncel program adları ve tercih koşulları
-  - İŞKUR ve Çalışma ve Sosyal Güvenlik Bakanlığı meslek listelerindeki ilgili mesleklerin güncel adlandırması
+needs_verification: []
 cta_hook: Aynı yolda yürüyen kızlar ağaçlarını burada büyütüyor
 cta_sub: Kariyer sorularını bir cümleyle ağaca bırak, aynı bölümü okuyan kızlar görsün. Ücretsiz, iOS ve Android'de.
 ---

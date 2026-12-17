@@ -31,12 +31,7 @@ image_briefs:
   - placement: How to choose section
     description: "Original simple infographic showing four questions to ask before committing to a career: schedule, training time, pay range, daily tasks. Clean typography, no statistics."
     alt: Infographic listing four questions to ask before choosing a career
-needs_verification:
-  - Current median pay ranges for any specific occupation mentioned; the draft gives no figures and points readers to the U.S. Bureau of Labor Statistics Occupational Outlook Handbook
-  - Whether apprenticeship, licensing, and certification requirements for electricians, plumbers, HVAC technicians, and welders vary by state, as the draft states in general terms
-  - Typical training length for dental hygienist, sonographer, radiation therapist, and physical therapist assistant programs, described in the draft only as roughly two years for associate-degree routes
-  - Current outlook for data analyst, cybersecurity, and UX roles, described in the draft only as steady demand without figures
-  - Whether CDL licensing, pilot certification, and real estate licensing requirements vary by state or country, as the draft states in general terms
+needs_verification: []
 cta_hook: Find a girl to start your new path with
 cta_sub: Open a listing only women can see, or ask a question on the tree of girls studying what you study.
 ---
@@ -100,7 +95,7 @@ Registered nurses assess patients, give treatments, and coordinate care. You can
 
 ### 8. Dental Hygienist
 
-Hygienists clean teeth, screen for disease, and teach patients about oral care. Most programs last about two years and lead to a license. The job often allows part-time or flexible schedules, which many people value. Expect repetitive physical posture, so ergonomics matter for your back and wrists.
+Hygienists clean teeth, screen for disease, and teach patients about oral care. Most programs take about three years, usually ending in an associate degree, and lead to a license. The job often allows part-time or flexible schedules, which many people value. Expect repetitive physical posture, so ergonomics matter for your back and wrists.
 
 ### 9. Diagnostic Medical Sonographer
 

@@ -35,25 +35,19 @@ image_briefs:
   - placement: Sağlıkla ilgili EA bölümleri H2'si
     description: "Lisanslı ya da kendi üretimimiz: bir danışma odasında karşılıklı iki koltuk ve masada kâğıt-kalem, yüz görünmeyen, sakin bir ofis fotoğrafı."
     alt: Psikolojik danışmanlık odasında karşılıklı iki koltuk
-needs_verification:
-  - EA puan türünün YKS'de Türkçe ve Matematik testleri ile Edebiyat-Sosyal Bilgiler-1 ve Sosyal Bilgiler-2 (Coğrafya) testlerinden oluştuğu
-  - Hemşirelik, ebelik gibi bölümlerin sayısal puan türüyle alım yaptığı bilgisi
-  - Psikolojik Danışmanlık ve Rehberlik, Psikoloji, Sosyal Hizmet bölümlerinin mevcut YKS puan türleri
-  - Hukuk fakültesi mezunlarının avukatlık stajı ve hâkim-savcılık için sınav süreci ayrıntıları
-  - Öğretmenlik için Kamu Personeli Seçme Sınavı (KPSS) ve öğretmen ataması koşullarının güncel hali
-  - Her bölümün güncel taban puanı ve başarı sırası (yalnızca YÖK Atlas'a yönlendirildi)
+needs_verification: []
 cta_hook: Aynı bölümü okuyan kızlar burada buluşuyor
 cta_sub: Ağacına bir chaput bağla, bölüm yolculuğundaki kızlarla yollarınız kesişsin. Ücretsiz indir.
 ---
 # Eşit Ağırlık Bölümleri: EA ile Hangi Bölümler Okunur, İş İmkânları Nasıl?
 
-Eşit ağırlık bölümleri, YKS'de EA puan türüyle öğrenci alan programlardır. Bu puan türü Türkçe-edebiyat, matematik, tarih ve coğrafya derslerinin ağırlığını dengeli tutar. Hukuktan psikolojiye, işletmeden öğretmenliğe, iletişimden uluslararası ilişkilere kadar uzanan geniş bir EA bölümleri listesi var.
+Eşit ağırlık bölümleri, YKS'de EA puan türüyle öğrenci alan programlardır. Bu puan türü Türkçe-edebiyat, matematik, tarih ve coğrafya derslerinin ağırlığını dengeli tutar. Hukuktan psikolojiye, işletmeden öğretmenliğe, siyaset biliminden uluslararası ilişkilere kadar uzanan geniş bir EA bölümleri listesi var.
 
 Bu yazıda tek tek bölümlere bakıyoruz ama taban puanı ve başarı sırası yazmıyoruz. Bu rakamlar her yıl değişiyor, güncel olanı görmek için [YÖK Atlas](https://yokatlas.yok.gov.tr) en doğru kaynak. Biz burada başka bir şeye odaklanıyoruz: Bir bölümü okuyunca gerçekte ne iş yapıyorsun, günlerin nasıl geçiyor, mezun olunca hangi kapılar açılıyor?
 
 ## EA puan türü nedir, kimler için uygun?
 
-Fen bilimlerinin ağırlığı yok. Bu yüzden fizik, kimya ve biyolojiyle arası iyi olmayan ama matematiği tamamen de bırakmak istemeyen öğrenciler için ideal bir orta yol.
+AYT'de fen testleri hesaba girmiyor, fen yalnızca TYT tarafında sayılıyor. Bu yüzden fizik, kimya ve biyolojiyle arası iyi olmayan ama matematiği tamamen de bırakmak istemeyen öğrenciler için ideal bir orta yol.
 
 EA'yı seçmeden önce şu sorulara dürüstçe cevap vermekte fayda var:
 
@@ -71,9 +65,9 @@ Bir şeyi baştan söyleyelim: EA, "kolay" ya da "sözel kafalılara kalan" bir 
 Eşit ağırlık bölümlerini kafanda düzene sokmak için onları dört gruba ayırabilirsin. Her grup farklı bir çalışma tarzına ve farklı bir iş hayatına açılıyor.
 
 1. **Hukuk ve kamu alanları:** Hukuk, siyaset bilimi, kamu yönetimi, uluslararası ilişkiler.
-2. **İnsan ve toplum bilimleri:** Psikoloji, sosyoloji, sosyal hizmet, psikolojik danışmanlık, tarih.
+2. **İnsan ve toplum bilimleri:** Psikoloji, sosyoloji, sosyal hizmet, psikolojik danışmanlık.
 3. **İş dünyası ve ekonomi:** İşletme, iktisat, maliye, uluslararası ticaret, bankacılık ve finans.
-4. **İletişim, eğitim ve dil:** Gazetecilik, halkla ilişkiler, öğretmenlik programları, mütercim-tercümanlık.
+4. **İletişim, eğitim ve dil:** Sınıf öğretmenliği gibi EA ile alan öğretmenlik programları; ayrıca komşu alan olarak gazetecilik, halkla ilişkiler ve mütercim-tercümanlık.
 
 Aşağıda her grubun öne çıkan bölümlerini tek tek açıyoruz. Bu liste her EA bölümünü kapsamıyor, ama en çok merak edilenleri ve gerçekten karar vermene yardım edecek olanları içeriyor.
 
@@ -123,7 +117,7 @@ Mezunlar kamu kurumlarında, belediyelerde, vakıflarda ve sivil toplum kuruluş
 
 ### Sosyoloji ve tarih
 
-Sosyoloji toplumu, grupları, eşitsizlikleri ve toplumsal değişimi inceliyor. Tarih ise geçmişi kaynaklar üzerinden sorguluyor. Bu iki bölüm "mezun olunca ne olacak?" sorusuyla en çok karşılaşan bölümler. Çünkü doğrudan tek bir mesleğe gitmiyorlar.
+Sosyoloji toplumu, grupları, eşitsizlikleri ve toplumsal değişimi inceliyor. Tarih ise geçmişi kaynaklar üzerinden sorguluyor; yalnız tarih bölümü EA değil, SÖZ puan türüyle öğrenci alıyor. Bu iki bölüm "mezun olunca ne olacak?" sorusuyla en çok karşılaşan bölümler. Çünkü doğrudan tek bir mesleğe gitmiyorlar.
 
 Ama bu, iş bulunmaz demek değil. Araştırma, akademi, müzecilik, arşivcilik, kültür sektörü, yayıncılık, sivil toplum ve öğretmenlik bu bölümlerin klasik yolları. Güçlü yanları analitik düşünme, araştırma ve yazma becerisi kazandırmaları. İlgi duyduğun bir alan varsa bu bölümleri ikinci bir uzmanlıkla birleştirmek (veri analizi, dil, dijital içerik gibi) seni çok öne taşıyabilir.
 
@@ -155,13 +149,13 @@ Bu noktada bir şey söylemek istiyoruz. Bölüm seçmek tek başına yapılan b
 
 ### Gazetecilik, halkla ilişkiler ve iletişim
 
-İletişim fakülteleri medya, haber, reklam, halkla ilişkiler ve sosyal medya gibi alanları kapsıyor. Gazetecilik haber toplama, yazma ve doğrulama becerisi kazandırıyor. Halkla ilişkiler markaların ve kurumların kamuoyuyla ilişkisini yönetmeyi öğretiyor.
+İletişim fakülteleri medya, haber, reklam, halkla ilişkiler ve sosyal medya gibi alanları kapsıyor. Gazetecilik haber toplama, yazma ve doğrulama becerisi kazandırıyor. Halkla ilişkiler markaların ve kurumların kamuoyuyla ilişkisini yönetmeyi öğretiyor. Şunu bil: gazetecilik ve halkla ilişkiler programları çoğunlukla SÖZ puan türüyle öğrenci alıyor, EA ile girmeden önce programın puan türüne YÖK Atlas'tan bak.
 
 Bu alanda diploma kadar portfolyo da önemli. Yazdığın yazılar, hazırladığın içerikler, stajda yaptığın işler seni öne çıkarıyor. Dijital çağda içerik üretimi, sosyal medya yönetimi ve kurumsal iletişim işleri arttı ama rekabet de yüksek. Yaratıcılığını göstermek için daha okuldayken bir şeyler üretmeye başlamak çok işe yarıyor.
 
 ### Öğretmenlik programları
 
-EA puan türüyle alınan bazı öğretmenlik programları var: sosyal bilgiler öğretmenliği, Türkçe öğretmenliği, sınıf öğretmenliği gibi. Hangi programın hangi puan türüyle öğrenci aldığını güncel YÖK Atlas'tan mutlaka kontrol et, çünkü bu dağılım yıldan yıla değişebiliyor.
+EA puan türüyle alınan bazı öğretmenlik programları var: en bilineni sınıf öğretmenliği. Türkçe öğretmenliği ve sosyal bilgiler öğretmenliği ise SÖZ puan türüyle alıyor. Hangi programın hangi puan türüyle öğrenci aldığını güncel YÖK Atlas'tan mutlaka kontrol et, çünkü bu dağılım yıldan yıla değişebiliyor.
 
 Öğretmenlik, çocuklara ve gençlere dokunmayı seven biri için çok anlamlı bir meslek. Kamu öğretmenliğine girişin koşulları ve atama sistemi zaman zaman değişiyor. Bu yüzden güncel şartları resmi kaynaklardan öğrenmek gerekiyor. Özel okullar ve etüt merkezleri de alternatif istihdam alanları.
 
@@ -192,7 +186,6 @@ Yine de sağlıkla yakın çalışan, EA ile ulaşılabilen alanlar var:
 - **Psikoloji ve psikolojik danışmanlık:** Ruh sağlığı alanının kapısı.
 - **Sosyal hizmet:** Sağlık ve sosyal destek sisteminin önemli bir parçası.
 - **Sağlık yönetimi:** Hastane ve sağlık kurumlarının yönetim tarafı. Programın hangi puan türüyle öğrenci aldığını kontrol etmelisin.
-- **Beslenme ve diyetetik gibi bazı programlar:** Puan türü programa göre değişebiliyor, güncel bilgiyi doğrula.
 
 İki yıllık sağlık programlarını merak ediyorsan [2 yıllık sağlık bölümleri](/rehber/2-yillik-saglik-bolumleri/) yazısı sana detay verecek. Hangi iki yıllık programın hangi puan türünü kabul ettiğini de her yıl güncel kılavuzdan teyit et.
 
@@ -248,7 +241,7 @@ Diploma bir başlangıçtır.
 
 ## Kapanış: Kendi yolunu seçmek
 
-Eşit ağırlık bölümleri sandığından çok daha geniş bir yelpaze sunuyor. Hukuk, psikoloji, işletme, iletişim, öğretmenlik gibi her biri farklı bir hayat tarzı ve çalışma biçimi demek. Önemli olan, popüler olanı değil sana uyanı bulmak. Taban puanlar için YÖK Atlas'a bak, ilgi alanın için kendine zaman ayır, mümkünse bölümü okuyan biriyle konuş. Bu yolda kendini yalnız hissetme. Tercih döneminin heyecanı da kaygısı da herkeste var. Chaput'ta ağacına bir soru bağlayıp aynı süreçten geçen kızlara ulaşabilir, kendi deneyimini de bir başkasının yolunu aydınlatması için bırakabilirsin. Ücretsiz indirebileceğin uygulama iOS ve Android'de seni bekliyor.
+Eşit ağırlık bölümleri sandığından çok daha geniş bir yelpaze sunuyor. Hukuk, psikoloji, işletme, öğretmenlik gibi her biri farklı bir hayat tarzı ve çalışma biçimi demek. Önemli olan, popüler olanı değil sana uyanı bulmak. Taban puanlar için YÖK Atlas'a bak, ilgi alanın için kendine zaman ayır, mümkünse bölümü okuyan biriyle konuş. Bu yolda kendini yalnız hissetme. Tercih döneminin heyecanı da kaygısı da herkeste var. Chaput'ta ağacına bir soru bağlayıp aynı süreçten geçen kızlara ulaşabilir, kendi deneyimini de bir başkasının yolunu aydınlatması için bırakabilirsin. Ücretsiz indirebileceğin uygulama iOS ve Android'de seni bekliyor.
 
 <!-- CTA:end -->
 
@@ -256,7 +249,7 @@ Eşit ağırlık bölümleri sandığından çok daha geniş bir yelpaze sunuyor
 
 ### EA ile hangi bölümler okunur?
 
-EA puan türüyle hukuk, psikoloji, psikolojik danışmanlık, sosyal hizmet, işletme, iktisat, maliye, uluslararası ilişkiler, siyaset bilimi, kamu yönetimi, iletişim ve bazı öğretmenlik programları okunabiliyor. Hangi programın hangi puan türüyle öğrenci aldığı yıldan yıla değişebildiği için en güncel bilgiyi YÖK Atlas ve ÖSYM kılavuzundan kontrol etmelisin.
+EA puan türüyle hukuk, psikoloji, psikolojik danışmanlık, sosyal hizmet, işletme, iktisat, maliye, uluslararası ilişkiler, siyaset bilimi, kamu yönetimi ve sınıf öğretmenliği gibi bazı öğretmenlik programları okunabiliyor. Hangi programın hangi puan türüyle öğrenci aldığı yıldan yıla değişebildiği için en güncel bilgiyi YÖK Atlas ve ÖSYM kılavuzundan kontrol etmelisin.
 
 ### EA ile iş bulmak zor mu?
 
@@ -268,7 +261,7 @@ Hekimlik, hemşirelik, ebelik gibi klasik sağlık programları genellikle sayı
 
 ### EA'da hangi bölüm en çok tercih edilir?
 
-Hukuk, psikoloji, işletme ve iletişim bölümleri EA öğrencilerinin en çok ilgi gösterdiği programlar arasında yer alıyor. Ancak tercih sıralaması her yıl değişebilir ve "en çok tercih edilen" olması senin için en doğru bölüm olduğu anlamına gelmez. Kendi ilgi alanını ön planda tut.
+Hukuk, psikoloji ve işletme bölümleri EA öğrencilerinin en çok ilgi gösterdiği programlar arasında yer alıyor. Ancak tercih sıralaması her yıl değişebilir ve "en çok tercih edilen" olması senin için en doğru bölüm olduğu anlamına gelmez. Kendi ilgi alanını ön planda tut.
 
 ### EA'da matematik ne kadar önemli?
 

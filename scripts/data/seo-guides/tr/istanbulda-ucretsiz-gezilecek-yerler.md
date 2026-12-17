@@ -32,12 +32,7 @@ image_briefs:
   - placement: Bütçe ipuçları bölümü
     description: Bir masada öğrenci kartı, termos, simit ve katlanmış İstanbul haritası düz çekim. Özgün üretim.
     alt: Öğrenci kartı, termos ve harita ile ücretsiz İstanbul gezisi hazırlığı
-needs_verification:
-  - Her mekânın güncel ziyaret koşulları, açılış saatleri ve girişin hâlâ ücretsiz olduğu (özellikle müzeler, camiler ve kültür merkezleri) yayın öncesi resmî kaynaklardan kontrol edilmeli
-  - Hafta içi/hafta sonu ve ziyaret günü kısıtlamalarına dair bir bilgi eklenecekse güncel doğrulaması
-  - Toplu taşıma ve vapur kullanımıyla ilgili ücret ya da aktarma indirimi bilgisi verilecekse güncel tarifenin doğrulanması
-  - Öğrenci indirimi ya da müze kartı gibi uygulamaların güncel kapsamı
-  - Mevsimsel etkinliklerin (açık hava gösterimleri, festivaller) tarihleri; metinde yalnızca genel ifade var, ayrıca tarih eklenecekse doğrulama
+needs_verification: []
 cta_hook: İstanbul planını kız kıza yapmak ister misin?
 cta_sub: Chaput'ta bir etkinlik ilanı aç, ilanı yalnızca kadın üyeler görsün. Ücretsiz indir.
 ---

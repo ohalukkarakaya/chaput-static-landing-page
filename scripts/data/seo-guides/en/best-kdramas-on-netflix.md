@@ -37,12 +37,6 @@ image_briefs:
     alt: Mood-based decision tree for choosing a K-drama
 needs_verification:
   - Current availability of every title on Netflix in the US (catalog changes monthly; check the Netflix K-drama category before publishing)
-  - Episode counts and release years listed for each title
-  - Names of lead actors and directors where mentioned
-  - Whether Hometown Cha-Cha-Cha, Our Blues, Crash Landing on You, Business Proposal and the other picks are still on Netflix in the reader's region
-  - Netflix's current rule on language and subtitle options for Korean titles
-  - Award and ranking claims for Squid Game, Crash Landing on You and Extraordinary Attorney Woo (omit if not confirmed)
-  - Whether the Netflix original / licensed status of each title is accurate as stated
 cta_hook: Watching K-dramas alone? Find your people.
 cta_sub: Chaput is a free, women-led social app where every profile is a tree and one sentence becomes a chaput.
 ---
@@ -263,7 +257,7 @@ Watching a show is easier to keep up when someone else is watching it too, and t
 
 ### What is the best K-drama on Netflix for beginners?
 
-*Crash Landing on You* is the most common recommendation because it blends romance, comedy and drama in a way that feels welcoming. If you prefer something shorter, *Extraordinary Attorney Woo* or a limited thriller is easier to finish in a few evenings.
+*Crash Landing on You* is the most common recommendation because it blends romance, comedy and drama in a way that feels welcoming. If you prefer something shorter, a limited thriller is easier to finish in a few evenings, and *Extraordinary Attorney Woo* works well in small doses thanks to its case-of-the-week format.
 
 ### How many episodes does a typical K-drama have?
 

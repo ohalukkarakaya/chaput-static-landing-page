@@ -2,8 +2,8 @@
 id: E25
 lang: en
 slug: /en/guides/wattpad-alternatives/
-h1: "Wattpad Alternatives: 8 Apps to Read and Share Stories"
-seo_title: "Wattpad Alternatives: 8 Apps to Read and Share Stories"
+h1: "Wattpad Alternatives: Apps to Read and Share Stories"
+seo_title: "Wattpad Alternatives: Apps to Read and Share Stories"
 meta_description: Explore Wattpad alternatives for reading and writing stories, compare their features and discover how to choose a legal platform that fits your interests.
 primary_keywords:
   - wattpad alternatives
@@ -27,22 +27,11 @@ image_briefs:
   - placement: Near the section on writing and feedback
     description: Close-up of hands typing a draft on a laptop with a handwritten outline on sticky notes beside it. Neutral stock-style image.
     alt: Person typing a story draft on a laptop with outline notes beside it
-needs_verification:
-  - "Whether Wattpad is currently accessible in Turkey: access has reportedly been restricted by an official decision since 2024, but the current status was not confirmed and is deliberately not stated as fact"
-  - "Archive of Our Own: nonprofit status and its run by the Organization for Transformative Works"
-  - "Royal Road: web serial and LitRPG focus, and that it is free to read"
-  - "Radish: coin or subscription-based paid chapters model and current availability"
-  - "Inkitt: community-driven publishing model and its Galatea sister app"
-  - "Webnovel: coin-based chapter unlocking and its translated web novel catalog"
-  - "Tapas: webcomic and web novel focus and the Ink currency"
-  - "Scribble Hub: free web novel hosting, community ratings and reading lists"
-  - "Goodreads: owned by Amazon, reading challenge and shelf features"
-  - Whether each platform currently offers a mobile app on iOS and Android, and any content or age rules
-  - Whether the Wattpad Paid Stories program and the Wattpad Originals program are still running in their current form
+needs_verification: []
 cta_hook: Leave a mark with just one sentence
 cta_sub: Every profile on Chaput is a 3D tree, and every line you tie to it becomes a chaput. Free on iOS and Android.
 ---
-# Wattpad Alternatives: 8 Apps to Read and Share Stories
+# Wattpad Alternatives: Apps to Read and Share Stories
 
 If you are looking for Wattpad alternatives, there are plenty of places to read and share stories online, and each is built for a slightly different reader or writer. Some are best for fan fiction, some for serialized fantasy, some for fast romance, and some simply help you keep track of what you have read. Below are eight options and a quick way to choose between them.
 
@@ -76,11 +65,11 @@ Royal Road is a free home for serialized fiction, with a strong focus on fantasy
 
 If your favorite Wattpad reads were long, plot-heavy adventures, this is worth a look. Writers get direct feedback chapter by chapter. Quality varies, like anywhere with open publishing, so lean on ratings and follower counts when you start.
 
-## 3. Radish: best for short, bingeable serial chapters
+## 3. Radish: closed, but worth knowing about
 
-Radish is built around serialized stories written for quick reading on a phone. Chapters are short and the pacing is fast, leaning toward romance, drama and mystery. Many titles use a pay-per-chapter or coin model after a free stretch.
+Radish was built around serialized stories written for quick reading on a phone, with short chapters and a coin model after a free stretch. Its owner, Kakao Entertainment, shut the app down at the end of 2025, so it is no longer an option. If you liked that format, Inkitt and Webnovel are the closest picks on this list.
 
-It fits readers who read in small bursts on the commute or before bed, and writers curious about earning from serial fiction. Check the current pricing and how the author earning model works before investing real effort, because these programs change. Read the terms and keep copies of your work.
+The wider lesson for writers: paid serial apps can close, so keep copies of your work and read the terms before investing real effort.
 
 ## 4. Inkitt: best for readers who like community-curated picks
 
@@ -96,7 +85,7 @@ It is best for readers who love long cultivation, fantasy and romance series. Tr
 
 ## 6. Tapas: best for webcomics plus novels
 
-Tapas started as a webcomic home and also hosts web novels, so it fits if you like stories with pictures. It has an in-app currency for unlocking some content.
+Tapas started as a webcomic home and also hosts web novels, so it fits if you like stories with pictures. It has an in-app currency for unlocking some content. Note that Tapas has announced it will end its service in March 2027, so think twice before buying anything new there.
 
 Readers who enjoy romance, fantasy and slice-of-life in comic form will find plenty to browse, and writers who draw can experiment here. If you only care about prose, it may feel like more than you need.
 
@@ -116,7 +105,7 @@ Goodreads is not a place to publish stories, so it is a different kind of altern
 
 It is the right pick if your real goal is organizing your reading life. Pair it with a reading-and-writing platform above and you get both. For published fiction, our list of [BookTok books](/en/guides/booktok-books/) is a good companion.
 
-The pattern is simple. For fan fiction, start with Archive of Our Own. For long fantasy serials, try Royal Road or Scribble Hub. For fast romance and drama, Radish and Inkitt fit. For translated novels and webcomics, look at Webnovel and Tapas. For tracking, use Goodreads.
+The pattern is simple. For fan fiction, start with Archive of Our Own. For long fantasy serials, try Royal Road or Scribble Hub. For fast romance and drama, Inkitt fits. For translated novels, look at Webnovel, and for webcomics, Tapas until it closes in March 2027. For tracking, use Goodreads.
 
 ## What to check before you move your stories
 
@@ -162,7 +151,7 @@ If a single line is enough to leave an impression, you already know why short, h
 
 ### What is the best alternative to Wattpad?
 
-It depends on what you want. Archive of Our Own is strongest for fan fiction, Royal Road and Scribble Hub suit long fantasy serials, Radish and Inkitt fit quick romance, and Webnovel and Tapas cover translated novels and webcomics.
+It depends on what you want. Archive of Our Own is strongest for fan fiction, Royal Road and Scribble Hub suit long fantasy serials, Inkitt fits quick romance, and Webnovel covers translated novels.
 
 ### Is there a free app like Wattpad?
 
@@ -170,7 +159,7 @@ Yes. Archive of Our Own, Royal Road and Scribble Hub are free to read, and many 
 
 ### Where can I write and share my stories online?
 
-Archive of Our Own works well for fan works, while Royal Road, Scribble Hub, Inkitt and Radish are options for original fiction. Choose the community that loves your genre, keep backups and read the terms before uploading.
+Archive of Our Own works well for fan works, while Royal Road, Scribble Hub and Inkitt are options for original fiction. Choose the community that loves your genre, keep backups and read the terms before uploading.
 
 ### Can I read stories without making an account?
 
@@ -178,7 +167,7 @@ Some sites let you browse freely and only ask for an account when you want to fo
 
 ### Is Wattpad available in every country?
 
-Availability of online services can differ by country and change over time. Check the official app store listing or the platform's own help pages for the latest information where you live.
+No. In Türkiye, for example, access to Wattpad was blocked by a court decision dated 12 July 2024, and no lifting of the block had been announced when this guide was updated. Availability can also change over time, so check the official app store listing or the platform's own help pages for the latest information where you live.
 
 ### Which Wattpad alternative is best for new writers?
 

@@ -30,15 +30,7 @@ image_briefs:
   - placement: Near the closing section
     description: Original illustration of three friends sharing earbuds and comparing playlists on their phones, stylized, no real people.
     alt: Three friends sharing earbuds and comparing K-pop playlists
-needs_verification:
-  - Debut dates and years for every group listed
-  - Current active lineup and member count of each group, including any changes since 2024
-  - Mention of aespa's virtual concept and ae avatars
-  - NewJeans' name and agency situation, check the latest status before publishing
-  - Each group's company and any recent company or contract changes
-  - Song titles named as starter tracks and their release years
-  - LE SSERAFIM, ITZY, Red Velvet, Girls' Generation and TWICE member counts
-  - Whether each named group is still active in 2026
+needs_verification: []
 cta_hook: Bias talk is better with other girls
 cta_sub: On Chaput every profile is a tree. Drop a line on a tree, or post an event for girls to join.
 ---
@@ -72,7 +64,7 @@ Good starting songs: "DDU-DU DDU-DU", "Kill This Love" and "How You Like That". 
 
 ### aespa
 
-aespa is the group to try if you like your pop with a futuristic twist. The group is known for a sci-fi concept in which the real members are paired with digital counterparts, and their music matches that world with hard-hitting electronic production and dramatic, shifting song structures. Their sound is more adventurous than most mainstream pop, but the hooks are still strong enough to stick.
+aespa is the group to try if you like your pop with a futuristic twist. The group debuted with a sci-fi concept in which the real members are paired with digital counterparts, and their music matches that world with hard-hitting electronic production and dramatic, shifting song structures. Their sound is more adventurous than most mainstream pop, but the hooks are still strong enough to stick.
 
 Good starting songs: "Next Level" and "Supernova". Listen once for the chorus and a second time for the production details, because the layers underneath the melody are half the fun.
 
@@ -142,7 +134,7 @@ Good starting songs: "Hip" and "Starry Night". Listen with headphones and pay at
 
 ### NewJeans
 
-NewJeans introduced a softer, more laid-back sound to mainstream K-pop, with light, groove-based tracks that feel closer to relaxed pop than high-intensity performance music. The minimal production and easygoing mood made it a standout for listeners who find louder K-pop overwhelming. Because the group's name and company situation has been a topic of public discussion, check the most recent news before you dive into their catalog.
+NewJeans introduced a softer, more laid-back sound to mainstream K-pop, with light, groove-based tracks that feel closer to relaxed pop than high-intensity performance music. The minimal production and easygoing mood made it a standout for listeners who find louder K-pop overwhelming. After a long contract dispute with ADOR, the five-member lineup has changed, with ADOR ending Danielle's contract in late 2025, so check the most recent news for the group's current status.
 
 Good starting songs: "Attention" and "Hype Boy".
 

@@ -28,16 +28,13 @@ image_briefs:
   - placement: Oturarak hareketler bölümünde
     description: Sandalyede dik oturan bir kadın, bacağını yerden kaldırarak karın kaslarını çalıştırıyor. Özgün üretim.
     alt: Sandalyede oturarak bacak kaldırma hareketi yapan kadın
-needs_verification:
-  - Hareketlerin dakika ve tekrar önerileri genel fitness uygulamalarına dayanıyor; bir egzersiz uzmanı tarafından gözden geçirilmeli
-  - Haftada 150 dakika orta tempolu hareket önerisinin güncel Dünya Sağlık Örgütü kaynağı ve yayın tarihi
-  - Ayrışmış karın kasları (diastasis recti) hakkındaki genel bilgi için sağlık kaynağı
+needs_verification: []
 cta_hook: Spor arkadaşını Chaput'ta bul
 cta_sub: Oyun ve spor ilanı aç, birlikte başlayacak bir kız bul. İlanı yalnızca kızlar görsün.
 ---
 # Göbek ve Basen İçin Egzersizler: Gerçekte Ne İşe Yarar?
 
-Göbek eritme egzersizleri vücudundaki yağı yalnızca karın bölgesinden eritmez. Bilimin bugün bildiği şu: vücut yağı nereden vereceğini kendisi seçer, hareketle belirli bir bölgeyi hedefleyemezsin. Ama bu, karın ve basen hareketlerinin işe yaramadığı anlamına gelmiyor. Bu hareketler kasları güçlendirir, duruşunu toparlar, belini korur ve kıyafetin üzerindeki görünümü değiştirir. Yani sorunun cevabı "hayır, işe yaramaz" değil. "Düşündüğün şekilde işe yaramaz, ama başka güzel şeyler yapar."
+Göbek eritme egzersizleri vücudundaki yağı yalnızca karın bölgesinden eritmez. Bilimin bugün bildiği şu: vücut yağı nereden vereceğini kendisi seçer, hareketle belirli bir bölgeyi hedefleyemezsin. Ama bu, karın ve basen hareketlerinin işe yaramadığı anlamına gelmiyor. Bu hareketler kasları güçlendirir, duruşunu toparlar, belini desteklemeye yardımcı olur ve kıyafetin üzerindeki görünümü değiştirir. Yani sorunun cevabı "hayır, işe yaramaz" değil. "Düşündüğün şekilde işe yaramaz, ama başka güzel şeyler yapar."
 
 Bu yazıda önce bölgesel yağ yakımı meselesini yargısız anlatıyorum. Sonra evde yapabileceğin karın, alt karın ve basen hareketlerini, oturarak yapılan seçenekleri ve basit bir haftalık planı bulacaksın.
 
@@ -55,13 +52,13 @@ Karın ve basen hareketlerinin somut faydaları var, ve hiçbiri yağ erimesine 
 
 **Kas gücü ve duruş.** Karın kasların gövdeni taşır. Güçlü bir orta bölge, uzun süre otururken ya da ayakta dururken sırtının yorulmasını azaltır. Masa başı çalışıyorsan bu fark ilk haftalarda bile hissedilir.
 
-**Bel ve sırt koruması.** Karın, kalça ve sırt kasları birlikte çalışır. Bu kaslar dengeli olduğunda bel ağrısı riski düşer. Özellikle derin karın kasını çalıştıran hareketler belin etrafında doğal bir destek oluşturur.
+**Bel ve sırt koruması.** Karın, kalça ve sırt kasları birlikte çalışır. Bu kasların dengeli olması bel ağrısı riskini azaltmaya yardımcı olabilir. Özellikle derin karın kasını çalıştıran hareketler belin etrafında doğal bir destek oluşturur.
 
 **Görünümde değişim.** Kaslar sıkılaştıkça, aynı kilodaki bir beden daha toparlak ve dik görünebilir. Bu, yağın gitmesinden farklı bir şey ama gerçek bir değişim.
 
 **Genel enerji ve ruh hali.** Düzenli hareket uyku kalitesini ve gün içi enerjini olumlu etkileyebilir. Kilo hedefin olmasa bile bu yeterli bir sebep.
 
-Yağ oranının düşmesi ise ayrı bir konu. Bu, uzun vadede genel beslenme, uyku, günlük hareket miktarı ve genetik gibi birçok şeyin toplamı. Tek bir bölgeye yönelik hareket bunun kısayolu değil. Genel hareketin ölçüsü olarak sıkça verilen öneri, haftada toplam yüz elli dakika civarı orta tempolu hareket. Kendi durumun için bir doktora ya da diyetisyene danışmak en sağlıklısı.
+Yağ oranının düşmesi ise ayrı bir konu. Bu, uzun vadede genel beslenme, uyku, günlük hareket miktarı ve genetik gibi birçok şeyin toplamı. Tek bir bölgeye yönelik hareket bunun kısayolu değil. Genel hareketin ölçüsü olarak sıkça verilen öneri, yetişkinler için haftada en az yüz elli dakika orta tempolu hareket. Kendi durumun için bir doktora ya da diyetisyene danışmak en sağlıklısı.
 
 ## Evde yapabileceğin 10 karın ve basen hareketi
 
@@ -153,7 +150,7 @@ Bu hareketlerin tamamını yapman gerekmiyor. Kendine uyan üç ya da dört tane
 
 ### Göbek eritme egzersizleri gerçekten işe yarar mı?
 
-Karın kaslarını güçlendirir, duruşu iyileştirir ve belini korur. Ama yağı yalnızca karından eritmez, çünkü vücut yağı bölgesel olarak seçemez. Yağ oranı genel beslenme, uyku ve günlük hareketle ilişkilidir.
+Karın kaslarını güçlendirir, duruşu iyileştirir ve belini desteklemeye yardımcı olur. Ama yağı yalnızca karından eritmez, çünkü vücut yağı bölgesel olarak seçemez. Yağ oranı genel beslenme, uyku ve günlük hareketle ilişkilidir.
 
 ### Basen eritme hareketleri ile basen küçülür mü?
 

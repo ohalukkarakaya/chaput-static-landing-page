@@ -39,13 +39,7 @@ image_briefs:
   - placement: Karar verme bölümü
     description: Bir kadının önünde yollara ayrılan bir patikayı gösteren basit, sıcak tonlu illüstrasyon. Her patikanın ucunda küçük bir meslek ikonu.
     alt: Meslek seçimini yol ayrımı olarak gösteren illüstrasyon
-needs_verification:
-  - Maaş aralıkları bu yazıda bilerek verilmedi. Yazıya rakam eklenecekse TÜİK, Çalışma ve Sosyal Güvenlik Bakanlığı ya da ilgili meslek odası verisi, yayın tarihiyle birlikte doğrulanmalı.
-  - Pilotaj için gerekli eğitim yolunun (üniversite bölümü ya da özel okul) ve sağlık şartlarının güncel hali SHGM kaynağından kontrol edilmeli.
-  - Psikolog unvanı ve uzmanlık yolunun güncel mevzuatı ilgili meslek kuruluşundan doğrulanmalı.
-  - Öğretmenlik için atama ve KPSS koşullarının güncel hali MEB kaynağından doğrulanmalı.
-  - Avukatlık stajı ve baro sürecinin güncel süreleri Türkiye Barolar Birliği kaynağından doğrulanmalı.
-  - Mimarlık, mühendislik ve diş hekimliği gibi bölümlerin güncel kontenjan ve süre bilgisi ÖSYM ve YÖK Atlas'tan doğrulanmalı.
+needs_verification: []
 cta_hook: Aynı yolda yürüyen kızlar burada buluşuyor
 cta_sub: Chaput'ta her profil bir ağaç. Bölümünü ya da mesleğini seven kızların ağacına bir söz bırak.
 ---

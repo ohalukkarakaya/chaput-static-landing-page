@@ -29,12 +29,7 @@ image_briefs:
   - placement: In the section on roles, vocal line and rap line
     description: Simple original diagram with two overlapping circles labeled vocal line and rap line, with member names placed in each circle and the overlap for members who cross over. No photos.
     alt: Diagram showing which BTS members are in the vocal line and which are in the rap line
-needs_verification:
-  - Exact birth dates and birth years of all seven members (listed here by birth year only; confirm against the official BTS or HYBE profile pages before publishing).
-  - Current status of each member's military service and expected return dates; the article uses general wording only and should be checked against official HYBE announcements.
-  - Exact debut date of BTS (June 2013 is stated; confirm day and company at the time).
-  - Which members are officially classed in the vocal line and rap line, and each member's listed role (leader, main vocalist, main dancer and so on), against the official profile.
-  - "Korean ages versus international ages: confirm the age figures you want to show as of the publish date, since ages change every year."
+needs_verification: []
 cta_hook: Fans of the same group share one tree here
 cta_sub: On Chaput every profile is a 3D tree. Leave a chaput on a fellow fan's tree. Free on iOS and Android.
 ---
@@ -53,12 +48,12 @@ Here are the seven members in order from oldest to youngest by birth year. Stage
 | Jin | Kim Seok-jin | 1992 | Oldest (hyung line starts here) |
 | Suga | Min Yoon-gi | 1993 | Second oldest |
 | J-Hope | Jung Ho-seok | 1994 | Third oldest |
-| RM | Kim Nam-joon | 1994 | Third oldest, tied by year |
+| RM | Kim Nam-joon | 1994 | Fourth, same year as J-Hope |
 | Jimin | Park Ji-min | 1995 | Fifth |
 | V | Kim Tae-hyung | 1995 | Fifth, tied by year |
 | Jung Kook | Jeon Jung-kook | 1997 | Youngest (maknae) |
 
-Two pairs share a birth year, which is why searches for "bts ages in order" can look confusing. J-Hope and RM were born in the same year, and so were Jimin and V. Within a shared year, the birth date decides who is older, and fan communities usually list RM slightly ahead of J-Hope by month, and Jimin slightly ahead of V. If you want the exact order inside a pair, check the official profiles, since a birth year alone cannot settle it.
+Two pairs share a birth year, which is why searches for "bts ages in order" can look confusing. J-Hope and RM were born in the same year, and so were Jimin and V. Within a shared year, the birth date decides who is older, J-Hope (born in February) is older than RM (born in September), and Jimin (October) is older than V (December).
 
 ## How old are the BTS members in 2026?
 
@@ -114,9 +109,9 @@ If you prefer to learn the group by what each person does most visibly, this is 
 
 ## Military service and what it means for the group
 
-BTS members have been completing South Korea's mandatory military service in staggered turns, so the group's schedule has shifted over the past few years. Because exact dates, release statuses and return timelines change and are best taken from official announcements, check the group's official channels for the most current status rather than relying on a number in an article.
+BTS members completed South Korea's mandatory military service in staggered turns, with the last members discharged in June 2025, so the group's schedule shifted for several years. The full seven returned in March 2026 with the album "ARIRANG" and a world tour that began in April 2026. For tour dates and new announcements, check the group's official channels.
 
-What is useful to know as a fan is the broader pattern. During service periods, members have released solo projects and group content that was prepared in advance, and the group has talked about reuniting as a full seven once everyone has finished. That is why you will often see content about solo careers sitting alongside group news, and why the "members" question is not only a matter of names, but also a matter of what each person has been working on.
+What is useful to know as a fan is the broader pattern. During service periods, members have released solo projects and group content that was prepared in advance, and the group reunited as a full seven once everyone had finished. That is why you will often see content about solo careers sitting alongside group news, and why the "members" question is not only a matter of names, but also a matter of what each person has been working on.
 
 ## Where to start if you are new to BTS
 

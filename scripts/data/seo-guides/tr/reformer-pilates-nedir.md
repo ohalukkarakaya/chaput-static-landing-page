@@ -38,11 +38,7 @@ image_briefs:
   - placement: Mat pilates ve reformer karşılaştırma bölümü
     description: "İki karelik yan yana kolaj: solda zeminde yoga matı üzerinde pilates yapan bir kadın, sağda reformer üzerinde aynı hareketin yapıldığı kare. Tek tip, sakin renk paleti."
     alt: Mat pilates ile reformer pilates yan yana karşılaştırma görseli
-needs_verification:
-  - Güncel pilates fiyatları stüdyodan stüdyoya ve şehirden şehire değiştiği için metinde rakam verilmedi; fiyat bilgisi yazılacaksa kaynak ve tarih eklenmeli
-  - Cadillac ve tower aletlerinin yapısal tarifi stüdyo ekipmanı üreticisine göre küçük farklar gösterebilir; son metin bir pilates eğitmeni tarafından kontrol edilmeli
-  - Hamilelikte reformer pilates yapılıp yapılamayacağına dair genel ifade, yayın öncesi bir uzman ya da resmi sağlık kaynağıyla doğrulanmalı
-  - Reformerin tarihçesi (Joseph Pilates tarafından geliştirildiği) yayın öncesi güvenilir bir kaynakla teyit edilmeli
+needs_verification: []
 cta_hook: Pilatese başlamak için bir arkadaş bul
 cta_sub: Chaput'ta oyun ve spor ilanı aç, ilanını yalnızca kızlar görsün. Birlikte başlayacak biriyle motivasyon kolay.
 ---

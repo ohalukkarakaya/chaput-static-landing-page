@@ -31,8 +31,6 @@ image_briefs:
     description: Original simple weekly calendar graphic showing three pilates days, two walk days and two rest days
     alt: Weekly beginner pilates plan with three workout days
 needs_verification:
-  - Any claim that pilates improves a specific health outcome should be checked against a reputable health source before publishing
-  - Mention that the Hundred is traditionally done with 100 breaths (five in, five out for ten rounds); confirm wording against a pilates teaching source
   - Confirm that Chaput listings category pages in /en/listings/ are live at publish time
 cta_hook: Start pilates with a friend, not alone
 cta_sub: Open a games and sports listing on Chaput and find a girl to begin with you. Free on iOS and Android.

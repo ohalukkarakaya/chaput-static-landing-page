@@ -34,10 +34,7 @@ image_briefs:
   - placement: Inside the 'On a budget' section
     description: "Simple infographic-style card showing a 'budget ladder': free, under 10 dollars, under 25 dollars, with three example activities per rung. Own design, no stock art."
     alt: Budget ladder graphic with free, cheap and mid-range plans with friends
-needs_verification:
-  - Whether a given local museum, library or park offers free entry or free days in the reader's city (readers should check the venue's own site)
-  - Current prices for bowling, mini golf, escape rooms and movie tickets, which vary by city and date
-  - Availability of outdoor ice rinks, farmers markets and seasonal events in the reader's area
+needs_verification: []
 cta_hook: Plans are better with a girl crew behind them
 cta_sub: Post an event listing and choose who sees it, or browse plans near you. Free on iOS and Android.
 ---

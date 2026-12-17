@@ -56,9 +56,7 @@ image_briefs:
   - placement: Bakım ve dayanıklılık bölümü
     description: Kütikül yağı sürülen ve eğelenen badem tırnak bakım anı
     alt: Badem tırnak bakımı ve kütikül yağı uygulaması
-needs_verification:
-  - Salon fiyatları ve protez tırnak ücretleri yazılmadı, gerekirse tarihli kaynakla eklenmeli
-  - Jel ya da kalıcı ojenin kaç hafta dayandığı bilgisi genel ifadeyle bırakıldı, sayısal süre verilmedi
+needs_verification: []
 cta_hook: Tırnak tasarımını gösterecek kızlar burada
 cta_sub: Yeni tasarımını paylaş ya da salona birlikte gideceğin kızı bul. Ücretsiz indir.
 ---

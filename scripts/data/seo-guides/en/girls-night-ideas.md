@@ -27,8 +27,7 @@ image_briefs:
   - placement: In the budget section
     description: Original illustration or photo of a simple potluck table with mismatched plates and homemade dishes, each guest's dish labeled with a handwritten card.
     alt: Potluck table with homemade dishes for a budget-friendly girls night
-needs_verification:
-  - Class prices, trial offers and ticket costs mentioned generally (fitness, pottery, cinema) vary by city; confirm before publishing any specific figures.
+needs_verification: []
 cta_hook: Plan your next girls night with girls
 cta_sub: Open an event listing in Chaput and choose who sees it, or browse plans from girls near you.
 ---

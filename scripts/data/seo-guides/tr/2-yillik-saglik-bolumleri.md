@@ -32,13 +32,7 @@ image_briefs:
   - placement: Bölüm seçimi kısmı
     description: "Özgün karar akışı şeması: ellerle çalışmayı sever misin, kana ve hastaya yakınlık sorun mu, laboratuvar mı hastane sahası mı gibi sorularla bölüm gruplarına yönlenen basit akış."
     alt: Sağlık ön lisans bölümü seçimi için karar akışı şeması
-needs_verification:
-  - Ön lisans taban puanı ve başarı sırası bu yazıda bilerek verilmedi; güncel YÖK Atlas verisiyle kontrol edilmeli.
-  - Bölümlerin güncel adları ve hangilerinin ön lisans programı olarak açık olduğu üniversiteye göre değişir; YÖK Atlas ile doğrulanmalı.
-  - Dikey Geçiş Sınavı (DGS) ile lisansa geçiş koşulları ve hangi ön lisans programlarının hangi lisans bölümlerine geçebildiği ÖSYM kılavuzundan kontrol edilmeli.
-  - Staj ve uygulama sürelerinin programa göre değiştiği bilgisi üniversite müfredatından doğrulanmalı.
-  - Mezunların kamu kadrosuna atanma koşulları ve kamu personel alımlarında ön lisans mezunları için ayrılan kadro durumu güncel ilanlardan kontrol edilmeli.
-  - Fizyoterapi alanında ön lisans düzeyinde program bulunup bulunmadığı ve adı (örn. fizyoterapi ön lisans programı olup olmadığı) üniversite bazında YÖK Atlas'tan doğrulanmalı; lisans fizyoterapi ile ön lisans tamamlayıcı programlar karıştırılmamalı.
+needs_verification: []
 cta_hook: Aynı bölümü okuyan kızlarla yolunu birleştir
 cta_sub: Chaput'ta bölümüne dair tek cümlelik sorunu ağacına bağla, yolu geçmiş kızlar görsün.
 ---
@@ -94,7 +88,7 @@ Röntgen, tomografi, MR gibi görüntüleme cihazlarını kullanan bölüm. Mezu
 
 ### Fizyoterapi
 
-Fizyoterapi için açıkça bir not düşmem lazım. Fizyoterapi ve rehabilitasyon ağırlıklı olarak lisans düzeyinde okutulan, ayrıca lisans mezunlarının meslek sahibi olarak çalıştığı bir alan. İki yıllık düzeyde fizyoterapiyle ilişkili bir program olup olmadığı ve adının ne olduğu üniversiteye göre değişebiliyor. "Fizyoterapi 2 yıllık" diye arama yapıyorsan, karşına çıkan programın ön lisans mı lisans mı olduğuna, mezuniyette hangi unvanı verdiğine mutlaka YÖK Atlas'tan bakmalısın. Lisans fizyoterapist unvanı ile ön lisans düzeyindeki yardımcı programlar aynı şey değil. Bu fark hem çalışma alanını hem yetkileri belirliyor.
+Fizyoterapi için açıkça bir not düşmem lazım. Fizyoterapi ve rehabilitasyon ağırlıklı olarak lisans düzeyinde okutulan, ayrıca lisans mezunlarının meslek sahibi olarak çalıştığı bir alan. Bunun yanında birçok meslek yüksekokulunda "Fizyoterapi" adlı iki yıllık bir ön lisans programı da var ve TYT puanıyla öğrenci alıyor. "Fizyoterapi 2 yıllık" diye arama yapıyorsan, karşına çıkan programın ön lisans mı lisans mı olduğuna, mezuniyette hangi unvanı verdiğine mutlaka YÖK Atlas'tan bakmalısın. Lisans fizyoterapist unvanı ile ön lisans düzeyindeki yardımcı programlar aynı şey değil. Bu fark hem çalışma alanını hem yetkileri belirliyor.
 
 ### Yaşlı Bakımı, Çocuk Gelişimi ve benzeri bakım odaklı programlar
 
@@ -238,7 +232,7 @@ Sağlık sektörü sürekli ara eleman ihtiyacı olan bir alan, bu yüzden iş a
 
 ### Fizyoterapi 2 yıllık okunur mu?
 
-Fizyoterapi ve rehabilitasyon ağırlıklı olarak lisans düzeyinde okutulan bir alan. İki yıllık düzeyde fizyoterapiyle ilişkili bir program olup olmadığı ve adı üniversiteye göre değişebiliyor. Karşına çıkan programın ön lisans mı lisans mı olduğunu ve hangi unvanı verdiğini YÖK Atlas'tan mutlaka doğrulamalısın. Lisans fizyoterapist ile ön lisans düzeyindeki yardımcı programlar aynı yetkilere sahip değil.
+Fizyoterapi ve rehabilitasyon ağırlıklı olarak lisans düzeyinde okutulan bir alan. Ama birçok meslek yüksekokulunda "Fizyoterapi" adlı, TYT puanıyla öğrenci alan iki yıllık bir ön lisans programı da var. Karşına çıkan programın ön lisans mı lisans mı olduğunu ve hangi unvanı verdiğini YÖK Atlas'tan mutlaka doğrulamalısın. Lisans fizyoterapist ile ön lisans düzeyindeki yardımcı programlar aynı yetkilere sahip değil.
 
 ### İki yıllık sağlık bölümünden sonra lisansa geçilebilir mi?
 

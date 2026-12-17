@@ -44,10 +44,7 @@ image_briefs:
   - placement: Ekipman bölümü
     description: Yoga matı, küçük pilates topu ve direnç bandının ahşap zeminde düzenli durduğu üstten çekim.
     alt: Evde pilates için mat, top ve direnç bandı
-needs_verification:
-  - Pilates yönteminin Joseph Pilates tarafından geliştirildiği ve eserlerinin 'Contrology' adıyla anıldığı bilgisi
-  - Pilates matı kalınlığı için verilen genel 6 ila 10 mm aralığı
-  - Hamilelik, bel fıtığı ve ameliyat sonrası dönemde önce hekime danışma notunun tıbbi çerçevesi
+needs_verification: []
 cta_hook: Pilatese birlikte başlayacak bir kız bul
 cta_sub: Chaput'ta oyun ve spor ilanı aç, ilanı yalnızca kadınların göreceği şekilde ayarla.
 ---

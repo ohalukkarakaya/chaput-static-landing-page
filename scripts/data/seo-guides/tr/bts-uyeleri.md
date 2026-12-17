@@ -30,15 +30,7 @@ image_briefs:
   - placement: Üye kartları bölümünün başı
     description: "Yedi küçük ikonlu bir infografik: her ikon bir rolü temsil eder (ana vokal, rap, dans, vokal). İsim ve doğum yılı metin olarak eklenir."
     alt: BTS üyelerinin rollerini gösteren yedi ikonlu infografik
-needs_verification:
-  - Her üyenin doğum yılı (RM 1994, Jin 1992, Suga 1993, J-Hope 1994, Jimin 1995, V 1995, Jungkook 1997) resmi kaynaktan doğrulanmalı
-  - Üyelerin askerlik hizmetini tamamlayıp gruba dönüş tarihleri
-  - 2026 dünya turunun tarihleri, şehirleri ve bilet bilgileri resmi duyurudan doğrulanmalı
-  - Solo albüm ve proje adları ve çıkış yılları
-  - Debut tarihi 13 Haziran 2013 ve ajans adı (HYBE)
-  - ARMY adının ilk kullanım yılı ve ARMY Bomb'un resmi adı ve ilk çıkış yılı
-  - Jungkook'un ve diğer üyelerin eğitim ve çıkış öncesi hazırlık süreleri hakkında genel anlatım resmi kaynaktan teyit edilmeli
-  - Üyelerin ilgi alanları (RM'in sanat ve kitap ilgisi, V'nin fotoğraf ve oyunculuk ilgisi, Jungkook'un çizim yeteneği) resmi röportajlardan doğrulanmalı
+needs_verification: []
 cta_hook: Bias'ını konuşacak bir ARMY bulmak ister misin?
 cta_sub: Chaput'ta her profil bir ağaç. Sevdiğin grubu tek cümleyle ağacına bağla, aynı gruptan hoşlanan kızlar görsün.
 ---
@@ -50,13 +42,13 @@ Bu yazıyı hem yeni başlayanlar hem de kimin hangi rolde olduğunu karıştır
 
 ## BTS nedir, kısaca grup tanıtımı
 
-BTS, Kore'de "Bangtan Sonyeondan" adıyla çıkış yapan bir hip-hop çıkışlı erkek grubu. Yıllar içinde sound'ları pop, R&B ve elektronik tarafına doğru genişledi. İngilizce açılımı olarak da "Beyond The Scene" ifadesi kullanılıyor. Grup 2013 yılında HYBE çatısı altında debut etti. Bu tarih ve ajans bilgisini yayın öncesi resmi kaynaktan teyit etmek gerekiyor, ben burada genel çerçeveyi veriyorum.
+BTS, Kore'de "Bangtan Sonyeondan" adıyla çıkış yapan bir hip-hop çıkışlı erkek grubu. Yıllar içinde sound'ları pop, R&B ve elektronik tarafına doğru genişledi. İngilizce açılımı olarak da "Beyond The Scene" ifadesi kullanılıyor. Grup 13 Haziran 2013'te o zamanki adıyla Big Hit Entertainment bünyesinde debut etti. Şirket bugün HYBE çatısı altında Big Hit Music adıyla devam ediyor.
 
 Grubun en dikkat çeken yanı, üyelerin sadece şarkıcı olmaması. Birçoğu şarkı yazımına, prodüksiyona ve koreografiye doğrudan katılıyor. Bu yüzden hayranlar grubu "kendi hikâyesini kendisi yazan" bir grup olarak anlatmayı seviyor. Yedi üyenin hepsinin ayrı bir karakteri olması da hayran kitlesinin neden bu kadar çeşitli olduğunu açıklıyor. Kimi bir üyenin sesine, kimi dansına, kimi de sahne dışındaki esprili halline bağlanıyor.
 
 ## BTS üyeleri ve gruptaki rolleri
 
-Aşağıda yedi üyeyi sahne adlarıyla ve doğum yıllarıyla sıralıyorum. Doğum yılları için resmi kaynak kontrolü gerektiğini unutma. Grup içindeki yaş sıralaması en büyükten en küçüğe doğru Jin, Suga, RM, J-Hope, Jimin, V ve Jungkook şeklinde. Gruptaki en küçük üye "maknae" diye anılıyor, bu da Jungkook'un lakabı.
+Aşağıda yedi üyeyi sahne adlarıyla ve doğum yıllarıyla sıralıyorum. Grup içindeki yaş sıralaması en büyükten en küçüğe doğru Jin, Suga, J-Hope, RM, Jimin, V ve Jungkook şeklinde. Gruptaki en küçük üye "maknae" diye anılıyor, bu da Jungkook'un lakabı.
 
 Kartları okurken bir şeye dikkat et: sahne adı ile gerçek ad ayrı şeyler ve hayranlar çoğu zaman sahne adını kullanıyor. Ayrıca "hat" dediğimiz rol grupları (rap, vokal, dans) birbirine geçebiliyor. Bir üye bir şarkıda rap yaparken diğerinde melodik bir bölüm söyleyebiliyor. Bu yüzden her kartta "ana rol" ifadesini genel bir çerçeve olarak oku.
 
@@ -68,7 +60,7 @@ Jin, grubun en büyük üyesi ve "worldwide handsome" lakabıyla tanınıyor. Gr
 
 ### Suga (1993)
 
-Suga, Türkçe aramalarda "bts şuga" diye çok aratılan üye. Gruptaki rolü rap ve prodüksiyon. Besteciliğiyle ve yazdığı sözlerle ön plana çıkıyor. Hip-hop kökenli çıkışı, grubun erken dönem sound'unu şekillendiren isimlerden biri. Solo projelerinde Agust D takma adını kullanıyor. Albüm adlarını ve yıllarını yayın öncesi doğrulamak gerekiyor.
+Suga, Türkçe aramalarda "bts şuga" diye çok aratılan üye. Gruptaki rolü rap ve prodüksiyon. Besteciliğiyle ve yazdığı sözlerle ön plana çıkıyor. Hip-hop kökenli çıkışı, grubun erken dönem sound'unu şekillendiren isimlerden biri. Solo projelerinde Agust D takma adını kullanıyor. Bu adla çıkan ilk mixtape'i 2016'da yayımlandı.
 
 Suga'nın sözlerinde kişisel kaygılar, yorgunluk ve hırs gibi temalar sık geçiyor. Hayranlar bu yüzden onun şarkılarını çoğu zaman "dürüst" diye tarif ediyor. Rap'e ilk kez giriş yapacaksan onun solo işleriyle grubun rap hattındaki parçaları karşılaştırmak, tarzını anlamak için iyi bir başlangıç olabilir.
 
@@ -86,7 +78,7 @@ Bir performansı izlerken J-Hope'u fark etmenin kolay bir yolu var: koreografini
 
 ### Jimin (1995)
 
-"bts jimin" aramasının bu kadar yüksek olmasının sebebi, Jimin'in dünya çapında güçlü bir hayran kitlesine sahip olması. Gruptaki rolü ana dansçı ve vokal. Modern dans eğitimi aldı ve sahnede bu zarafeti rahatça görebilirsin. Yumuşak ve tiz sesiyle özellikle şarkıların duygusal anlarında öne çıkıyor. Solo albümünü ve çıkış yılını resmi kaynaktan teyit et.
+"bts jimin" aramasının bu kadar yüksek olmasının sebebi, Jimin'in dünya çapında güçlü bir hayran kitlesine sahip olması. Gruptaki rolü ana dansçı ve vokal. Modern dans eğitimi aldı ve sahnede bu zarafeti rahatça görebilirsin. Yumuşak ve tiz sesiyle özellikle şarkıların duygusal anlarında öne çıkıyor. İlk solo albümü "FACE" 2023'te çıktı.
 
 Hayranlar Jimin'i çoğu zaman sahnedeki akıcı hareketleri ve yüz ifadeleriyle anlatıyor. Aynı şarkıyı farklı sahnelerde izleyip küçük farkları yakalamak, ARMY'ler arasında sevilen bir alışkanlık.
 
@@ -120,7 +112,7 @@ Bu ayrım kesin bir duvar değil. Üyeler konsepte göre rol değiştirebiliyor,
 
 ## BTS 2026: dünya turu ve güncel gelişmeler
 
-BTS 2026 dünya turu hakkında bilgi arıyorsan güncel resmî duyurulara bakman önemli. Hayranların merakı, grubun tam kadro olarak sahnelere dönmesine ve yeni bir turun duyurulmasına odaklanıyor. Burada dikkatli olmam gerekiyor, çünkü tur bilgileri sık değişiyor ve ben şehirleri, tarihleri ya da bilet detaylarını burada kesin olarak yazmayacağım.
+BTS 2026 dünya turu hakkında bilgi arıyorsan güncel resmî duyurulara bakman önemli. Hayranların merakı, grubun tam kadro olarak sahnelere dönmesine ve yeni bir turun duyurulmasına odaklanıyor. Yedi üyenin askerlik hizmeti Haziran 2025'te tamamlandı. Grup Mart 2026'da "ARIRANG" albümüyle döndü ve Nisan 2026'da Goyang'da başlayan dünya turuna çıktı. Tur bilgileri sık değiştiği için şehirleri, tarihleri ya da bilet detaylarını burada tek tek yazmıyorum.
 
 Şunu söyleyebilirim: bir BTS turu duyurulduğunda bilgi her zaman ajansın resmi kanallarından ve grubun resmi sosyal medya hesaplarından gelir. Tarih, şehir ve bilet satışı için tek güvenilir kaynak onlar. Resmi olmayan haber sitelerinde ya da sosyal medya paylaşımlarında dolaşan tarih listelerine, özellikle bilet satış linklerine güvenme. Sahte bilet dolandırıcılığı bu tür büyük turlarda çok yaygın.
 
@@ -131,7 +123,7 @@ Tur takibi için pratik birkaç öneri:
 - Üyelik ya da ön satış koşullarını önceden oku, çünkü büyük turlarda genellikle hayran kulübü üyeliği avantaj sağlıyor.
 - Fiyatları ve tarihleri sadece duyuru çıktıktan sonra teyit et.
 
-Güncel durumu, üyelerin askerlik hizmeti sonrası gruba dönüşü ve tur takvimiyle birlikte resmi kaynaktan kontrol etmek en doğrusu.
+Eklenen yeni tarihleri ve tur takvimini resmi kaynaktan kontrol etmek en doğrusu.
 
 ## ARMY kültürü: hayran kitlesi nasıl bir şey
 
@@ -156,7 +148,7 @@ Işık çubuğunun işe yaradığı birkaç nokta:
 - **Senkronizasyon:** Modern versiyonlar konser sırasında bir merkezden kontrol edilebiliyor. Bu özelliğin sürümden sürüme değiştiğini ve teknik ayrıntıları resmi ürün sayfasından kontrol etmen gerektiğini belirtmeliyim.
 - **Koleksiyon değeri:** Birçok hayran farklı sürümleri biriktiriyor. Ancak sahte ürünler piyasada çok yaygın, bu yüzden yalnızca resmi satış noktalarından almak gerekiyor.
 
-Resmi ürün adını ve çıkış yıllarını yayın öncesi doğrulamak gerektiğini hatırlatayım. Sahte ışık çubukları hem kalite açısından hem de bağlantı özelliği açısından hayal kırıklığı yaratabiliyor.
+Sahte ışık çubukları hem kalite açısından hem de bağlantı özelliği açısından hayal kırıklığı yaratabiliyor.
 
 ## BTS'e nereden başlanır
 

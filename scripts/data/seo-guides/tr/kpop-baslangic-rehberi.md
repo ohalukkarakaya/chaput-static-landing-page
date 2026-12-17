@@ -27,11 +27,7 @@ image_briefs:
   - placement: İlk dinlenecek şarkılar bölümü
     description: "Özgün çizim: kulaklık takmış bir genç kadının telefonunda çalma listesi hazırlarken çizimi. Albüm kapağı ya da idol görseli yok."
     alt: Telefonunda K-pop çalma listesi hazırlayan kulaklıklı genç kadın çizimi
-needs_verification:
-  - Şarkı listesindeki parçaların çıkış yılları ve hangi grup ya da solistin olduğu yayından önce resmi kaynaktan kontrol edilmeli
-  - Fandom adlarının güncel yazımı (ARMY, BLINK, ATINY, STAY, ONCE, MOA) yayından önce kontrol edilmeli
-  - BTS'in askerlik sonrası grup faaliyetlerine dair güncel durum yayından önce kontrol edilmeli
-  - Türkiye'deki K-pop topluluklarının (hayran sayfaları, buluşmalar) güncel durumu yayından önce kontrol edilmeli
+needs_verification: []
 cta_hook: Bias'ını konuşacak kızları burada bul
 cta_sub: Chaput'ta herkesin ağacı var. Aynı grubu seven kızların ağacına bir chaput bırak. Ücretsiz indir.
 ---

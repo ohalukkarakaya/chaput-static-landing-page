@@ -2,7 +2,7 @@
 id: T16
 lang: tr
 slug: /rehber/wattpad-alternatifleri/
-h1: "Wattpad Alternatifleri: Hikâye Okuyup Yazabileceğin 8 Uygulama"
+h1: "Wattpad Alternatifleri: Hikâye Okuyup Yazabileceğin Uygulamalar"
 seo_title: "Wattpad Alternatifleri: Hikâye Okuma ve Yazma Uygulamaları"
 meta_description: Wattpad benzeri uygulamalar arıyorsan yasal okuma ve yazma platformlarının özelliklerini, farklılıklarını ve sana uygun seçeneği nasıl bulacağını öğren.
 primary_keywords:
@@ -25,26 +25,15 @@ image_briefs:
   - placement: Yazmaya başlarken bölümü
     description: "Özgün fotoğraf ya da çizim: masada açık defter, kalem ve yanında telefon, kenarda bir fincan çay."
     alt: Defter ve telefonla hikâye yazmaya hazırlanan masa
-needs_verification:
-  - Wattpad'e Türkiye'den erişimin güncel durumu ve olası resmi karar
-  - Wattpad'in bugünkü özellikleri, ücretli paketleri ve yazar programları
-  - Archive of Our Own'ın güncel özellikleri, etiket sistemi ve kayıt koşulları
-  - Royal Road'un güncel özellikleri ve türleri
-  - Inkitt'in güncel okuma ve yayınlama modeli
-  - Webnovel'in bölüm ücretlendirme modeli ve güncel özellikleri
-  - Radish'in güncel özellikleri ve Türkiye'de kullanılabilirliği
-  - Tapas'ın güncel içerik türleri ve özellikleri
-  - Goodreads'in güncel özellikleri ve kitap takip işlevleri
-  - Her platformun Türkçe içerik ve arayüz desteğinin güncel durumu
-  - Her platformun yaş sınırı ve içerik politikasının güncel hali
+needs_verification: []
 cta_hook: Tek cümleyle iz bırakmayı sevenlerin ağacı
 cta_sub: Her profil üç boyutlu bir ağaç, her söz bir chaput. Ücretsiz indir, kendi cümleni bağla.
 ---
-# Wattpad Alternatifleri: Hikâye Okuyup Yazabileceğin 8 Uygulama
+# Wattpad Alternatifleri: Hikâye Okuyup Yazabileceğin Uygulamalar
 
 Wattpad alternatifi arıyorsan tek bir doğru cevap yok, çünkü herkes bu platformdan farklı bir şey bekliyor. Kimi sadece hikâye oku diye telefonunu açıyor, kimi kendi yazdığı bölümleri okurla buluşturmak istiyor, kimi de sevdiği bir dünyanın devamını fanfic olarak yazmak peşinde. Bu rehberde online hikaye okuyup yazabileceğin 8 platformu, her birinin ne işe yaradığını ve kime uyduğunu sade bir dille anlatıyorum.
 
-Başlamadan bir not: Wattpad yıllardır hikâye dünyasının en bilinen adlarından biri ve bu yazı onu kötülemek için değil, seçeneklerini genişletmek için var. Ayrıca Wattpad'in Türkiye'den erişim durumu zaman zaman değişebiliyor. Güncel durumu platformun kendi duyurularından ve resmî açıklamalardan takip etmek en sağlıklısı. Burada anlatılan her platformun özelliklerini de yayın tarihinden sonra değişmiş olabileceğini düşünerek, indirmeden ya da üye olmadan önce kendi sayfasından kontrol etmeni öneririm.
+Başlamadan bir not: Wattpad yıllardır hikâye dünyasının en bilinen adlarından biri ve bu yazı onu kötülemek için değil, seçeneklerini genişletmek için var. Ayrıca Wattpad'e Türkiye'den erişim, 12 Temmuz 2024 tarihli bir mahkeme kararıyla engellendi ve bu yazının güncellendiği tarihte engelin kaldırıldığına dair resmi bir duyuru yoktu. Burada anlatılan her platformun özelliklerini de yayın tarihinden sonra değişmiş olabileceğini düşünerek, indirmeden ya da üye olmadan önce kendi sayfasından kontrol etmeni öneririm.
 
 Liste bir sıralama değil. Her platform farklı bir ihtiyaca cevap veriyor, o yüzden seninle en çok örtüşeni bulmana yardım etmek istiyorum. Sıralama boyunca "en iyisi" diye bir kategori kurmuyorum. Bir platform bir arkadaşında çok iyi çalışırken sende hiç tutmayabilir. Bunun nedeni genellikle platformun kalitesi değil, okuma alışkanlığın, boş zamanın ve hangi türlerden hoşlandığın. Bu yüzden her başlıkta ne işe yaradığını ve kime hitap ettiğini ayrı ayrı yazdım.
 
@@ -88,13 +77,13 @@ Kime uygun: Uzun web romanlarına ve çeviri serilere meraklı okurlara. K-drama
 
 ### 5. Radish
 
-Radish, mobil odaklı bir okuma uygulaması olarak, kısa bölümler hâlinde seri hikâyeleri telefonda rahatça okumak isteyenlere hitap ediyor. Bölümlerin kısa olması, otobüste ya da ders arasında okumayı kolaylaştırıyor. Türkiye'de kullanılabilirliği ve güncel özellikleri değişebildiği için indirmeden önce mağaza sayfasını kontrol et.
+Radish, kısa bölümler hâlinde seri hikâyeleri telefonda okumak için kullanılan mobil odaklı bir uygulamaydı. Ancak hizmetini 2025'in sonunda kapattı, yani artık yeni bir seçenek değil. Hâlâ aranan bir isim olduğu için listede bıraktık, eski Radish okurları için benzer seçenekler aşağıda.
 
-Kime uygun: Kısa aralıklarla, telefonda okumayı tercih edenlere.
+Kime uygun: Kısa aralıklarla telefonda okumayı seviyorsan Inkitt ya da Webnovel'in mobil uygulamalarına bak.
 
 ### 6. Tapas
 
-Tapas, çizgi roman ve illüstrasyonlu hikâyelerle öne çıkan, aynı zamanda yazılı romanlara da yer veren bir platform. Görsel anlatımı seviyorsan, sadece metinle yetinmek istemiyorsan burası ilginç gelebilir.
+Tapas, çizgi roman ve illüstrasyonlu hikâyelerle öne çıkan, aynı zamanda yazılı romanlara da yer veren bir platform. Görsel anlatımı seviyorsan burası ilginç gelebilir, ama platform Mart 2027'de hizmetini sonlandıracağını duyurdu. Satın aldığın içeriğe sonradan erişemeyebileceğin için yeni harcama yapmadan önce bunu hesaba kat.
 
 Kime uygun: Webtoon ve çizgi roman okumayı seven, görsel hikâye anlatımıyla ilgilenen hem okurlara hem yaratıcılara.
 
@@ -114,13 +103,13 @@ Kime uygun: Kendi sesini ve yayın takvimini kendisi belirlemek isteyen, sabırl
 
 Hepsini tek tek denemek zorunda değilsin. Kısa bir yol haritası:
 
-**Sadece okumak istiyorsan:** Webnovel, Radish ya da Inkitt ile başla. Okuma deneyimi rahat ve uzun hikâyeler bol. Ne okuyacağını bilmiyorsan Goodreads'ten ilham alabilirsin.
+**Sadece okumak istiyorsan:** Webnovel ya da Inkitt ile başla. Okuma deneyimi rahat ve uzun hikâyeler bol. Ne okuyacağını bilmiyorsan Goodreads'ten ilham alabilirsin.
 
 **Fanfic seviyorsan:** AO3 bu alanda en çok adı geçen yer. Etiket sistemi sayesinde aradığını bulmak kolay.
 
 **Uzun fantastik seri yazıyorsan:** Royal Road bu türde yazarlarla okurları buluşturuyor.
 
-**Görsel anlatımı seviyorsan:** Tapas'a bak.
+**Görsel anlatımı seviyorsan:** Tapas'a bak, ama Mart 2027'de kapanacağını unutma.
 
 **Kendi kontrolünü istiyorsan:** Kendi bloguna ya da yazı platformuna yönel.
 
@@ -176,11 +165,11 @@ Bu rehberdeki platformları denerken kendine uyan okuma ve yazma düzenini bulma
 
 ### Wattpad'e alternatif olarak hangi uygulamalar var?
 
-Archive of Our Own, Royal Road, Inkitt, Webnovel, Radish, Tapas ve Goodreads sık anılan seçenekler. Her biri farklı bir ihtiyaca cevap veriyor: fanfic, uzun seri, mobil okuma, görsel hikâye ya da kitap takibi. Hangisinin sana uyduğu ne okuyup ne yazmak istediğine bağlı.
+Archive of Our Own, Royal Road, Inkitt, Webnovel, Tapas ve Goodreads sık anılan seçenekler (Tapas Mart 2027'de kapanacak). Her biri farklı bir ihtiyaca cevap veriyor: fanfic, uzun seri, mobil okuma, görsel hikâye ya da kitap takibi. Hangisinin sana uyduğu ne okuyup ne yazmak istediğine bağlı.
 
 ### Wattpad'e Türkiye'den erişim mümkün mü?
 
-Erişim durumu zaman zaman değişebiliyor ve bu konuda net bir bilgi vermek doğru olmaz. Güncel durumu Wattpad'in resmî duyurularından ve haber kaynaklarından takip etmeni öneririm.
+Wattpad'e Türkiye'den erişim, Ankara 10. Sulh Ceza Hâkimliği'nin 12 Temmuz 2024 tarihli kararıyla engellendi. Bu yazının güncellendiği tarihte engelin kaldırıldığına dair resmi bir duyuru yoktu. Güncel durumu resmî açıklamalardan ve haber kaynaklarından takip etmeni öneririm.
 
 ### Ücretsiz hikâye okuyabileceğim yerler hangileri?
 

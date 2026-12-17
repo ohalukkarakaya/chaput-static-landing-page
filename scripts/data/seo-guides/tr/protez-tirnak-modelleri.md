@@ -64,9 +64,7 @@ image_briefs:
   - placement: Çıkarma ve kontrol bölümü
     description: Kaldırmış kenarı olan protez tırnağın yakın çekimi, doldurma ihtiyacını gösteren detay.
     alt: Kenarı kalkmış protez tırnak doldurma ihtiyacı örneği
-needs_verification:
-  - Protez tırnak fiyatları için tarihli ve kaynaklı güncel salon fiyat aralığı eklenmedi; yayından önce kaynak bulunursa tarihiyle eklenebilir.
-  - Protez tırnağın ortalama kaç hafta dayandığı salona, ürüne ve tırnak yapısına göre değiştiği için kesin süre yazılmadı; salon deneyimi için genel ifade kullanıldı.
+needs_verification: []
 cta_hook: Yeni tırnak tasarımını kızlara göster
 cta_sub: Chaput'ta her profil bir ağaç. Tek cümleyle bir chaput bağla, salona birlikte gideceğin kızı bul.
 ---

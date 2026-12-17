@@ -8,7 +8,7 @@ meta_description: "Kpop grupları rehberi: 30 popüler kız ve erkek grubun çı
 primary_keywords: ["kpop grupları", "kpop grubu"]
 internal_links: [{slug: "/rehber/kpop-baslangic-rehberi/", anchor: "K-pop'a nereden başlanır rehberimiz"}, {slug: "/rehber/bts-uyeleri/", anchor: "BTS üyelerini tek tek anlattığımız yazı"}, {slug: "/rehber/blackpink/", anchor: "BLACKPINK üyeleri ve grup hakkında her şey"}, {slug: "/rehber/kore-dizi-onerileri/", anchor: "en iyi Kore dizileri listemiz"}]
 image_briefs: [{placement: "H1 altı, kapak", description: "Kendi üretimimiz illüstrasyon: renkli lightstick'ler tutan, yüzleri görünmeyen bir grup genç kadın silueti, konser ışıkları arka planda. Gerçek idol, logo ya da albüm kapağı yok.", alt: "Konserde lightstick tutan kpop hayranı kızlar illüstrasyonu"}, {placement: "Kpop nesilleri bölümü", description: "Özgün infografik: 2. nesilden 5. nesle uzanan zaman çizelgesi, her nesil için yalnızca yıl aralığı ve bu yazıdaki örnek grup adları düz metin olarak. Grup logosu kullanılmaz.", alt: "Kpop nesilleri zaman çizelgesi infografiği"}, {placement: "Yeni başlayanlar bölümü", description: "Özgün illüstrasyon: kulaklıklı bir kız telefonunda çalma listesi oluşturuyor, ekranda isimsiz şarkı kartları. Gerçek uygulama arayüzü ya da marka yok.", alt: "Kpop çalma listesi hazırlayan kız illüstrasyonu"}]
-needs_verification: ["Tüm grupların 2026 itibarıyla güncel üye sayısı (ayrılık, askerlik, sözleşme değişiklikleri)", "EXO, Super Junior ve NCT DREAM'in aktif üye sayısı ve kadro durumu", "ENHYPEN güncel kadrosu", "RIIZE güncel üye sayısı (6)", "TREASURE güncel üye sayısı (10)", "NMIXX güncel üye sayısı (6)", "NewJeans'in ADOR ile sözleşme ve faaliyet durumu", "(G)I-DLE'ın grup adını i-dle olarak güncellemesi ve tarihi", "ZEROBASEONE'ın sınırlı sözleşme süresi ve 2026'daki faaliyet durumu", "BABYMONSTER resmi çıkış yılı (2024) ve üye sayısı (7)", "KISS OF LIFE şirket adı ve üye sayısı", "BOYNEXTDOOR ve TWS şarkı adlarının yazımı", "Girls' Generation ve SHINee'nin aktif kadro bilgisi"]
+needs_verification: []
 cta_hook: "Kpop seven kızlar bias'larını ağaçlarına burada bağlıyor"
 cta_sub: "Profilin üç boyutlu bir ağaç. Aynı grubu seven bir kızın ağacına tek cümlelik bir chaput bağla. Ücretsiz."
 ---
@@ -149,9 +149,9 @@ Grubun adı "korkusuzum" anlamına gelen bir ifadenin harflerinden oluşuyor. Ko
 
 #### NewJeans
 
-**Çıkış:** 2022 · **Şirket:** ADOR (HYBE) · **Üye:** 5 · **Başlangıç şarkıları:** "Hype Boy", "Ditto"
+**Çıkış:** 2022 · **Şirket:** ADOR (HYBE) · **Üye:** Kuruluşta 5, kadro değişiyor · **Başlangıç şarkıları:** "Hype Boy", "Ditto"
 
-NewJeans, 2000'lerin başını hatırlatan rahat, nostaljik ve sakin sound'uyla kpop'ta yeni bir dalga başlattı. "Ditto" kış akşamları için birebir. Grup son dönemde şirketiyle yaşanan anlaşmazlık nedeniyle gündemde. Güncel faaliyet durumunu resmi kaynaklardan takip etmeni öneririz.
+NewJeans, 2000'lerin başını hatırlatan rahat, nostaljik ve sakin sound'uyla kpop'ta yeni bir dalga başlattı. "Ditto" kış akşamları için birebir. Grup, şirketiyle yaşanan sözleşme anlaşmazlığının ardından kadro değişikliği yaşadı. ADOR, Aralık 2025'te Danielle'in sözleşmesini feshetti. Güncel faaliyet durumunu resmi kaynaklardan takip etmeni öneririz.
 
 #### NMIXX
 
@@ -203,9 +203,9 @@ BTS'in şirket arkadaşı olan TXT, gençlik, büyüme ve kimlik arayışını m
 
 #### ENHYPEN
 
-**Çıkış:** 2020 · **Şirket:** Belift Lab (HYBE) · **Üye:** 7 · **Başlangıç şarkıları:** "Drunk-Dazed", "Bite Me"
+**Çıkış:** 2020 · **Şirket:** Belift Lab (HYBE) · **Üye:** 6 (kuruluşta 7) · **Başlangıç şarkıları:** "Drunk-Dazed", "Bite Me"
 
-ENHYPEN, "I-LAND" adlı yarışma programıyla kuruldu. Karanlık, vampir esintili konseptleri ve keskin dans çizgileriyle tanınıyor. "Bite Me" grubun en çok dinlenen şarkılarından.
+ENHYPEN, "I-LAND" adlı yarışma programıyla kuruldu. Heeseung Mart 2026'da solo kariyer için gruptan ayrıldı, grup altı kişiyle devam ediyor. Karanlık, vampir esintili konseptleri ve keskin dans çizgileriyle tanınıyor. "Bite Me" grubun en çok dinlenen şarkılarından.
 
 #### TREASURE
 
@@ -215,9 +215,9 @@ YG'nin kalabalık erkek grubu. Şarkıları genç ve parlak bir enerji taşıyor
 
 #### ZEROBASEONE
 
-**Çıkış:** 2023 · **Şirket:** WakeOne · **Üye:** 9 · **Başlangıç şarkıları:** "In Bloom", "Feel the POP"
+**Çıkış:** 2023 · **Şirket:** WakeOne · **Üye:** 5 (kuruluşta 9) · **Başlangıç şarkıları:** "In Bloom", "Feel the POP"
 
-ZEROBASEONE, "Boys Planet" yarışmasıyla kurulan ve belirli bir süre için faaliyet göstermek üzere planlanan bir proje grubu. Çıkış albümüyle büyük satış rakamlarına ulaştılar. "In Bloom" ferah ve umut dolu bir giriş şarkısı.
+ZEROBASEONE, "Boys Planet" yarışmasıyla belirli bir süre için kurulan bir proje grubu olarak başladı. Sözleşme süresi 2026 başında dolunca grup beş üyeyle devam etme kararı aldı. Çıkış albümüyle büyük satış rakamlarına ulaştılar. "In Bloom" ferah ve umut dolu bir giriş şarkısı.
 
 #### RIIZE
 

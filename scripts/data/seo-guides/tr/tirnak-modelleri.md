@@ -73,15 +73,13 @@ image_briefs:
     description: Masa üzerinde baz kat, oje, üst kat, ince fırça ve nokta kalemi düzeni, ürün markası görünmeden
     alt: Evde tırnak tasarımı için baz kat, oje, ince fırça ve nokta kalemi
 needs_verification:
-  - Aura tırnak, krom ve kedi gözü modellerinin 2026'da öne çıkan trendler olduğu yorumu genel gözleme dayanıyor, bir trend raporuyla desteklenmedi
-  - Jel ve kalıcı oje dayanım süreleri yalnızca genel ifade olarak verildi, kesin gün sayısı yazılmadı
   - /ilan/etkinlik/ sayfasının yayın anında canlı olduğu kontrol edilmeli
 cta_hook: Yeni tırnak tasarımını kız arkadaşlarının ağacına as
 cta_sub: Chaput'ta profilin kendi ağacın. Tek cümlelik bir chaput bırak ya da salon için ilan aç. Ücretsiz.
 ---
 # Tırnak Modelleri 2026: Sade ve Şık 60 Tasarım
 
-En güzel tırnak modelleri genellikle en karmaşık olanlar değildir. Tırnak şekline uyan, rengi teninle barışan ve senin tarzını yansıtan tasarım her zaman kazanır. 2026'da tırnak modelleri iki uca ayrılıyor: bir yanda neredeyse çıplak görünen sade ve şık tasarımlar, öbür yanda krom, kedi gözü ve aura gibi ışıkla oynayan efektler.
+En güzel tırnak modelleri genellikle en karmaşık olanlar değildir. Tırnak şekline uyan, rengi teninle barışan ve senin tarzını yansıtan tasarım her zaman kazanır. Son dönemde tırnak modellerinde iki uç öne çıkıyor: bir yanda neredeyse çıplak görünen sade ve şık tasarımlar, öbür yanda krom, kedi gözü ve aura gibi ışıkla oynayan efektler.
 
 Bu rehberde 60 tasarımı üç başlıkta topladık: tırnak şekline göre, stile göre ve renge göre. Her modelin yanına evde yapılabilir mi, yoksa salona mı gitmen gerektiğini de yazdık. Böylece Pinterest tırnak modelleri arasında kaybolmadan neyi gerçekten uygulayabileceğini görürsün.
 
@@ -131,7 +129,7 @@ Sade tırnak, desen yerine bakımı ve temiz bir yüzeyi öne çıkarır. **16. 
 
 ### French tırnak: 3 model (19–21)
 
-French, tırnak ucunun farklı renkle boyandığı klasik tasarımdır. 2026'da daha ince ve oyunbaz versiyonlar öne çıkıyor. **19. Mikro french:** saç teli kalınlığında beyaz uç, ince fırçayla evde denenebilir. **20. Çift çizgili french:** uçta iki ince paralel çizgi, sabır ister. **21. V french:** uç düz değil V şeklinde çizilir, badem ve balerine çok yakışır. Bant kullanırsan evde de temiz çıkar.
+French, tırnak ucunun farklı renkle boyandığı klasik tasarımdır. Son dönemde daha ince ve oyunbaz versiyonlar sık görülüyor. **19. Mikro french:** saç teli kalınlığında beyaz uç, ince fırçayla evde denenebilir. **20. Çift çizgili french:** uçta iki ince paralel çizgi, sabır ister. **21. V french:** uç düz değil V şeklinde çizilir, badem ve balerine çok yakışır. Bant kullanırsan evde de temiz çıkar.
 
 ### Ombre tırnak: 3 model (22–24)
 

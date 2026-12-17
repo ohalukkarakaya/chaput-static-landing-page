@@ -30,11 +30,7 @@ image_briefs:
     description: "Özgün illüstrasyon: üç arkadaş kız bir oturma odasında yere serilmiş minderlerde dizi maratonu yapıyor, sehpada atıştırmalıklar. Ekranda tanınabilir içerik yok."
     alt: Oturma odasında birlikte Kore dizisi maratonu yapan üç arkadaş kız
 needs_verification:
-  - Listedeki dizilerin Türkiye'de hangi yasal platformlarda (Netflix, Disney+, Prime Video vb.) yayında olduğu yayın tarihinde kontrol edilmeli; metinde platform adı bilinçli olarak verilmedi.
-  - Dizilerin yayın yılları ve başrol oyuncu isimleri yayından önce resmi kaynaklardan son kez teyit edilmeli.
   - "'En yeni romantik Kore dizileri' bölümü 2024 yapımlarıyla sınırlı; 2025 ve 2026'da çıkan romantik diziler doğrulanarak eklenmeli."
-  - /ilan/etkinlik/ sayfasının canlı ve 404 dönmediği yayından önce kontrol edilmeli.
-  - Listedeki 25 dizinin bölüm sayıları ve 'çoğu tek sezonluk' genellemesi yayından önce kontrol edilmeli; Reply 1988 gibi bazı dizilerin bölüm sayısı 20'yi aşabilir.
 cta_hook: Kore dizisi seven kızlar ağaçlarını burada süslüyor
 cta_sub: Favori dizini tek cümleyle bir kızın ağacına chaput olarak bağla ya da dizi maratonu için etkinlik ilanı aç.
 ---
@@ -134,7 +130,7 @@ Bu bölümdeki Kore aşk dizileri daha dramatik. Bazıları fantastik, bazılar�
 
 Duygusal dizilerde bölüm sayısı ve tempo çok önemli. Finale yaklaştıkça duygular yoğunlaşıyor ve çoğu zaman en etkileyici sahneler son bölümlere saklanıyor. İzlemeye başlamadan önce yanına bir paket mendil koymak abartı sayılmaz. Ayrıca bu türde müzik büyük rol oynuyor. Birçok dizinin film müziği ayrıca dinleniyor ve sahnelerle birlikte hatırlanıyor. Bir diziyi bitirdiğin gün müziklerini dinlemek, hikâyeyi bir süre daha yaşatmanın en kolay yolu.
 
-### 17. Crash Landing on You (2019)
+### 17. Crash Landing on You (2019–2020)
 
 Güney Koreli zengin bir iş kadını yamaç paraşütü kazası sonucu Kuzey Kore'ye düşüyor ve onu saklayan bir subayla tanışıyor. Hyun Bin ve Son Ye-jin'in başrolde olduğu dizi, son yılların en çok konuşulan romantik Kore dizilerinden biri. Komedi, dram ve aşkı dengeli kullanıyor. Yan karakterler de en az ana çift kadar sevildi.
 
@@ -152,7 +148,7 @@ Psikiyatri koğuşunda bakıcı olarak çalışan bir genç ile duygularını if
 
 ### 21. Our Beloved Summer (2021–2022)
 
-Lisede birlikte bir belgesel çekmiş iki eski sevgili, yıllar sonra aynı belgeselin devamı için yeniden kameranın karşısına geçiyor. Choi Woo-shik ve Kim Da-mi'nin başrolde olduğu dizi, sakin temposu ve gerçekçi duygularıyla öne çıkıyor. Eski bir ilişkiyi yeniden düşünmek nasıl bir şey, bunu çok sade anlatıyor.
+Lisede birlikte bir belgesele konu olmuş iki eski sevgili, yıllar sonra aynı belgeselin devamı için yeniden kameranın karşısına geçiyor. Choi Woo-shik ve Kim Da-mi'nin başrolde olduğu dizi, sakin temposu ve gerçekçi duygularıyla öne çıkıyor. Eski bir ilişkiyi yeniden düşünmek nasıl bir şey, bunu çok sade anlatıyor.
 
 ### 22. When the Camellia Blooms (2019)
 

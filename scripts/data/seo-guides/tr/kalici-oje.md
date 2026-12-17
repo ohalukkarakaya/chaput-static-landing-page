@@ -57,11 +57,7 @@ image_briefs:
   - placement: Kapanış öncesi
     description: Farklı kalıcı oje renklerinden oluşan renk kartelası, düz zemin üzerinde.
     alt: Kalıcı oje renk kartelası
-needs_verification:
-  - Kalıcı ojenin ortalama dayanma süresine dair genel aralık (2-3 hafta) uzman ya da üretici kaynağıyla doğrulanmalı
-  - Bu yılın kalıcı oje renk eğilimleri için güncel bir moda kaynağı doğrulaması gerekiyor
-  - Ayak kalıcı ojesinin dayanma süresi için genel aralık doğrulanmalı
-  - Kalıcı oje çıkarmada asetonun bekleme süresi için genel aralık doğrulanmalı
+needs_verification: []
 cta_hook: Yeni tırnaklarını gösterecek kızlar burada
 cta_sub: Chaput'ta her profil bir ağaç. Tasarımını tek cümleyle ağacına bağla, salona birlikte gidecek kız ara.
 ---
@@ -73,7 +69,7 @@ Bu rehberde kalıcı ojenin ne olduğunu, nasıl uygulandığını, hangi kalıc
 
 ## Kalıcı oje nedir, normal ojeden farkı ne?
 
-Normal oje havayla temas edince kurur. Kalıcı ojede ise ürünün içindeki ışığa duyarlı bileşenler lamba ışığıyla tepkimeye girer ve oje tırnağın üstünde sertleşir. Bu yüzden her kat sürüldükten sonra elin birkaç dakika lambaya girmesi gerekir. Sonuçta kuruma süresi beklemezsin, çıkarken de parmakların hiçbir şeye bulaşmaz.
+Normal oje havayla temas edince kurur. Kalıcı ojede ise ürünün içindeki ışığa duyarlı bileşenler lamba ışığıyla tepkimeye girer ve oje tırnağın üstünde sertleşir. Bu yüzden her kat sürüldükten sonra elin kısa bir süre lambaya girmesi gerekir. Sonuçta kuruma süresi beklemezsin, çıkarken de parmakların hiçbir şeye bulaşmaz.
 
 Kalıcı ojenin farkı üç noktada kendini gösterir. Birincisi dayanıklılık: günlük bulaşık, el yıkama, klavye gibi sıradan işlerde normal oje birkaç günde çatlar ya da soyulurken, kalıcı oje çok daha uzun süre ilk günkü görüntüsüne yakın kalır. İkincisi parlaklık: üst kat sayesinde yüzey camsı bir parlaklık kazanır ve bunu yıpranana kadar korur. Üçüncüsü ise uygulama düzeni: kalıcı oje tırnak üzerinde ince bir katman olarak durur, tırnağı uzatmaz. Bu nedenle protez tırnak ya da jel tırnak gibi uzatma işlemleriyle karıştırılmamalı. Uzatma seçenekleri için protez tırnak modelleri yazısına, jel tırnağın farkı için de jel tırnak rehberine bakabilirsin. Kalıcı ojeyi tek başına değil, genel tırnak fikirleri içinde düşünmek istersen tırnak modelleri rehberimize göz atmanı da öneririm. Orada şekil, uzunluk ve desen fikirlerini bir arada bulursun.
 
@@ -178,7 +174,7 @@ Kalıcı oje çıkarma işlemi, ojenin kendisi kadar önemli. Çünkü tırnağa
 1. **Üst katı hafifçe törpüle.** Parlak üst kat aseton geçirmez. Yüzeyi hafifçe matlaştırmak, asetonun ojeye ulaşmasını sağlar. Burada yalnızca üst katı hedefle, tırnağın kendisini değil.
 2. **Asetona batırılmış pamuk hazırla.** Her tırnak için bir parça pamuğu asetonla ıslat.
 3. **Tırnağa yerleştir ve folyoyla sar.** Pamuğu tırnağın üstüne koy ve parmağın ucunu alüminyum folyoyla sararak sabitle. Folyo, asetonun buharlaşmasını engelleyip etkisini artırır.
-4. **Bekle.** Asetonun ojeyi yumuşatması için bir süre beklemek gerekir. Genel olarak on ile on beş dakika civarı yeterli olur, ama ojenin kalınlığına göre değişebilir.
+4. **Bekle.** Asetonun ojeyi yumuşatması için bir süre beklemek gerekir. Genelde on ile on beş dakika civarı gerekir, kalın katlarda bu süre uzayabilir.
 5. **Yavaşça kaydır.** Folyoyu çıkarıp yumuşayan ojeyi bir portakal çubuğu ya da yumuşak bir itici ile nazikçe it. Kolay çıkmıyorsa zorlama, bir süre daha beklet.
 6. **Tırnağı şekillendir ve nemlendir.** Çıkarma bittikten sonra tırnağı hafifçe düzelt, ardından tırnak yağı ve el kremi sür.
 

@@ -34,9 +34,7 @@ image_briefs:
   - placement: Film gecesi bölümü
     description: Karartılmış odada projeksiyon ya da ekran ışığı, battaniyelere sarınmış arkadaş silüetleri, yanlarında mısır kâsesi. Özgün çekim.
     alt: Battaniyelere sarınmış arkadaşlarla evde film gecesi
-needs_verification:
-  - Önerilen film ve dizilerin yayın platformlarında şu an izlenebilir olup olmadığı
-  - Önerilen filmlerin yaş sınıflandırmaları
+needs_verification: []
 cta_hook: Pijama partisine birlikte yapacak kız bul
 cta_sub: Chaput'ta etkinlik ilanı aç, ilanı yalnızca kız üyeler görsün. İndirmesi ücretsiz.
 ---

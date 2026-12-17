@@ -1,0 +1,34 @@
+# Fact-check: cities + friendship articles (2026-12-17)
+
+- tr/antalyada-yapilacaklar.md | Antalya Müzesi ziyarete açık, ücret/saat/müzekart | FIXED (müze tanıtımı -> eski bina Temmuz 2025'te kapandı, yeni bina yapılıyor, resmî kanaldan kontrol et) | https://www.turkgun.com/kultur-sanat/antalya-arkeoloji-muzesi-icin-yeni-karar-ziyaretcileri-kapida-sasirtti/307655
+- tr/antalyada-yapilacaklar.md | Tünektepe teleferiği bilet/saat | FIXED ("teleferik varsa" -> 2024 kazasından sonra kapatıldı, çalışıp çalışmadığını kontrol et) | https://www.turkiyegazetesi.com.tr/gundem/teleferik-faciasinda-yeni-gelisme-tesis-girislere-kapatildi-1034716
+- tr/antalyada-yapilacaklar.md | Kaleiçi, Hadrian Kapısı, Hıdırlık, Yivli Minare saat/ücret | OK (metin saat/ücret vermiyor, yerler mevcut) | https://muze.gov.tr
+- tr/antalyada-yapilacaklar.md | Düden Yukarı/Aşağı ücret ve açık olma | OK (ücret yok, kapanış haberi yok) | https://www.ntv.com.tr/yasam/galeri-yaklasik-1-milyon-kisiyi-agirladi-dort-mevsimde-ayri-guzellikte-1704159
+- tr/antalyada-yapilacaklar.md | Konyaaltı/Lara ücretsiz alan, havalimanı ulaşımı, müzekart kapsamı | OK (metin genel ifade, rakam yok) | -
+- tr/istanbulda-kisin-gezilecek-yerler.md | Ayasofya "bin beş yüz yılı aşkın" | FIXED (537'de yapıldı, ~1490 yıl -> "yaklaşık bin beş yüz yıllık") | https://muze.gov.tr
+- tr/istanbulda-kisin-gezilecek-yerler.md | Topkapı, Yerebatan, Arkeoloji Müzeleri, Galata Kulesi gün/ücret | OK (metin ücret/gün vermiyor; Arkeoloji Müzeleri açık) | https://www.alomaliye.com/2026/05/06/istanbuldaki-muzelerin-ziyaret-saatleri-guncellendi/
+- tr/istanbulda-kisin-gezilecek-yerler.md | İstanbul Modern, Pera, Sakıp Sabancı, Rahmi M. Koç | OK (hepsi faal, metinde saat/ücretsiz gün yok) | -
+- tr/istanbulda-kisin-gezilecek-yerler.md | Kız Kulesi ziyarete açık mı | OK (2023'te yeniden açıldı; metin "kontrol et" diyor) | https://www.cnnturk.com/turkiye/kiz-kulesi-mayisin-ilk-haftasi-ziyarete-aciliyor
+- tr/istanbulda-kisin-gezilecek-yerler.md | Haydarpaşa restorasyonu, dışarıdan görülebilirlik | OK (restorasyon sürüyor, cepheler açıldı) | https://www.cnnturk.com/turkiye/haydarpasa-gari-yeni-yuzune-kavustu-3432014
+- tr/istanbulda-kisin-gezilecek-yerler.md | Süreyya Operası programı, Miniatürk, Müzekart, vapur tarifesi | OK (metinde tarih/tarife yok; Miniatürk metinde geçmiyor) | -
+- tr/istanbulda-ucretsiz-gezilecek-yerler.md | Ücretsizlik, gün kısıtları, öğrenci/müzekart, etkinlik tarihleri | OK (yalnızca açık alan, sokak ve park; ücret/tarih yok) | -
+- tr/kisin-izmirde-gezilecek-yerler.md | İzmir Arkeoloji Müzesi kış günleri | OK (kapanış haberi yok, metin saat vermiyor) | https://izmir.ktb.gov.tr/EN-240789/izmir-archeology-museum.html
+- tr/kisin-izmirde-gezilecek-yerler.md | Tarihi Asansör açık mı | OK (faal, Aralık 2026 haberinde kapanış yok; metin "açık mı bak" diyor) | https://www.yeniasir.com.tr/izmir/2026/12/14/tarihi-asansorun-cevresine-koruma-kalkani
+- tr/kisin-izmirde-gezilecek-yerler.md | Kızlarağası Hanı (metinde geçen mekân) | OK (restore edilmiş, açık) | https://departly.pages.dev/to/turkey/kemeralti-bazaar-and-kizlaragasi-han/
+- tr/kisin-izmirde-gezilecek-yerler.md | Agora, Efes saatleri, vapur seferleri, AASSM programı, ulaşım, Alaçatı işletmeleri | OK (metin saat/sefer vermiyor, kontrol önerisi var) | -
+- tr/eskisehirde-gezilecek-yerler.md | Müze/tramvay/gondol/park/kafe/sefer bilgileri | OK (metin isim, ücret, saat vermiyor) | -
+- tr/ankarada-yapilacaklar.md | Tüm maddeler (mekân, müze, ulaşım, etkinlik, doğa) | OK (metin hiç mekân adı, ücret ya da saat vermiyor) | -
+- tr/pijama-partisi-fikirleri.md | Film/dizi platform ve yaş sınırı | OK (metinde film adı yok) | -
+- tr/arkadasa-dogum-gunu-surprizi.md | Bütçe aralıkları, kurye hizmetleri | OK (metinde rakam yok) | -
+- tr/16-kisilik-tipi.md | Briggs ve Briggs Myers, Jung, 1940'lar | OK | https://www.myersbriggs.org/my-mbti-personality-type/take-the-mbti-instrument/
+- tr/16-kisilik-tipi.md | Resmi MBTI yalnızca sertifikalı uygulayıcılarla | FIXED (-> yayıncının kendi çevrimiçi sürümü ya da sertifikalı uygulayıcılar, ücretli) | https://www.mbtionline.com/en-US/For-you
+- tr/16-kisilik-tipi.md | Test-tekrar sonuç değişimi; Büyük Beş daha yaygın | OK (genel ifade, yerleşik literatür) | -
+- tr/16-kisilik-tipi.md | Analist/diplomat/bekçi/kaşif grupları | OK (16personalities Analysts/Diplomats/Sentinels/Explorers) | https://www.16personalities.com/personality-types
+- en/free-things-to-do-in-nyc.md | Ferry "for the cost of a regular transit ride" | FIXED (-> Staten Island Ferry is free, other routes charge a fare) | https://www.nyc.gov/html/dot/html/ferrybus/staten-island-ferry.shtml
+- en/free-things-to-do-in-nyc.md | NYPL main branch free to walk through | OK | https://www.nypl.org
+- en/free-things-to-do-in-nyc.md | Museum free hours, Governors Island, markets, rinks, parades, tours, gardens | OK (text gives no days, hours or dates; tells reader to check) | -
+- en/things-to-do-with-friends.md | Free days, prices, seasonal availability | OK (no figures in text) | -
+- en/girls-night-ideas.md | Class/ticket prices | OK (no figures in text) | -
+- en/i-have-no-friends.md | 988 Suicide & Crisis Lifeline via 988lifeline.org, findahelpline.com | OK (official sites; no numbers written) | https://988lifeline.org
+- en/i-have-no-friends.md | /ilan/antalya/ link, loneliness survey | OK (not linked; no statistics used) | -
+- tr/nasil-arkadas-edinilir.md, tr/arkadaslarla-yapilacak-seyler.md, tr/vision-board-nasil-yapilir.md, en/sleepover-ideas.md, en/how-to-make-friends-as-an-adult.md | no needs_verification items; no helpline numbers found | OK | -

@@ -60,9 +60,7 @@ image_briefs:
   - placement: Bakım bölümü
     description: Kütikül yağı sürülen kısa tırnaklı el, yanında eğe ve yağ şişesi.
     alt: Kısa tırnak bakımı için kütikül yağı uygulaması
-needs_verification:
-  - Kısa tırnaklarda jel manikürün ortalama kalış süresi için kaynak gösterilmedi, genel ifade kullanıldı.
-  - Salonlarda kısa tırnak uygulama fiyatı yazılmadı.
+needs_verification: []
 cta_hook: Yeni tırnağını gösterecek kızlar burada
 cta_sub: Chaput'ta her profil bir ağaç. Tasarımını tek cümleyle ağacına as, salon planı için ilan aç.
 ---

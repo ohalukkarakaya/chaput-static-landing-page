@@ -1,0 +1,80 @@
+# Fact-check: nails, fitness, dogs (2026-12-17)
+
+## Nails
+- tr/tirnak-modelleri.md | aura, krom, kedi gözü "2026 trendi" | SOFTENED ("2026'da ... ayrılıyor" / "2026'da ... öne çıkıyor" to "son dönemde ..."), no trend report found
+- tr/tirnak-modelleri.md | jel ve kalıcı oje dayanım süresi | OK, body gives no day count
+- tr/tirnak-modelleri.md | /ilan/etkinlik/ canlı mı | LEFT OPEN (site check, not a fact)
+- tr/protez-tirnak-modelleri.md | salon fiyatı | OK, no price in body
+- tr/protez-tirnak-modelleri.md | protezin kaç hafta dayandığı | OK, general wording only
+- tr/kisa-tirnak-modelleri.md | kısa tırnakta jel kalış süresi | OK, general wording only
+- tr/kisa-tirnak-modelleri.md | salon fiyatı | OK, no price in body
+- tr/kalici-oje.md | kalıcı oje 2-3 hafta dayanır | OK | https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/gel-manicures
+- tr/kalici-oje.md | bu yılın renk eğilimleri | OK, body already says trends vary, no list claimed
+- tr/kalici-oje.md | ayak kalıcı ojesi süresi | OK, body only says toenails grow slower, no range
+- tr/kalici-oje.md | asetonla bekleme 10-15 dk | FIXED ("on ile on beş dakika yeterli olur" to "genelde on ile on beş dakika gerekir, kalın katlarda uzayabilir"); sources give 10-20 min | https://www.aad.org/public/everyday-care/nail-care-secrets/basics/pedicures/removing-gel-polish
+- tr/kalici-oje.md | (extra) her katta "birkaç dakika" lamba | FIXED to "kısa bir süre" (LED cure is usually under a minute)
+- tr/badem-tirnak-modelleri.md | salon fiyatı / jel kaç hafta | OK, not stated
+- tr/jel-tirnak.md | jel kalma süresi / fiyat / hamilelikte UV lamba | OK, no number or price; pregnancy line only says ask a doctor
+- tr/oje-renkleri.md | ten tonu önerileri | OK, written as style advice
+- tr/oje-renkleri.md | görsellerde renklerin yansıması | LEFT OPEN (image check)
+- tr/yilbasi-tirnak-modelleri.md, en/january-nails.md, en/short-square-nails.md, en/cute-short-nails.md, en/almond-nail-designs.md | body scan | OK, no prices, no product-safety claims
+
+## Fitness
+- tr/duvar-pilatesi.md | duvar pilatesinin kökeni / kas aktivasyonu farkı | OK, neither is claimed in body
+- tr/evde-pilates-hareketleri.md | Joseph Pilates yöntemi "Contrology" adlandırdı | OK | https://www.pilatesmethodalliance.org/pilates-history
+- tr/evde-pilates-hareketleri.md | mat kalınlığı 6-10 mm | OK, body gives no mm figure
+- tr/evde-pilates-hareketleri.md | hamilelik/fıtık/ameliyat önce hekime danış | OK
+- tr/reformer-pilates-nedir.md | fiyat | OK, no price
+- tr/reformer-pilates-nedir.md | cadillac/tower tarifi | OK, general and hedged
+- tr/reformer-pilates-nedir.md | hamilelikte reformer | OK, says doctor approval plus trained instructor
+- tr/reformer-pilates-nedir.md | reformeri Joseph Pilates geliştirdi | OK, body already hedged ("bilinir") | https://www.pilatesmethodalliance.org/pilates-history
+- tr/karin-egzersizleri.md | tekrar/dakika önerileri | OK, standard beginner volumes
+- tr/karin-egzersizleri.md | DSÖ haftada 150 dk | FIXED ("haftada toplam yüz elli dakika civarı" to "yetişkinler için haftada en az yüz elli dakika") | https://www.who.int/news-room/fact-sheets/detail/physical-activity
+- tr/karin-egzersizleri.md | diastasis recti | OK, general and points to doctor/physio | https://www.leedsth.nhs.uk/?p=753
+- tr/karin-egzersizleri.md | (extra) "bel ağrısı riski düşer", "belini korur" (x2) | SOFTENED to "azaltmaya yardımcı olabilir" / "desteklemeye yardımcı olur"
+- tr/pilates-topu-hareketleri.md | top boyu ve boy eşleştirmesi | OK, body tells reader to use the maker's size chart
+- tr/pilates-topu-hareketleri.md | yük kapasitesi / anti-burst | OK, no number in body
+- en/wall-pilates-for-beginners.md | no stats, studies or calorie figures | OK
+- en/wall-pilates-for-beginners.md | listings page live | LEFT OPEN (site check)
+- en/pilates-at-home.md | health-outcome claims | OK, limited to core strength/posture, no spot reduction
+- en/pilates-at-home.md | Hundred = 100 beats, 5 in / 5 out | OK | https://www.onepeloton.com/en-GB/blog/pilates-hundred
+- en/pilates-at-home.md | listings pages live | LEFT OPEN (site check)
+- tr/yoga-hareketleri.md, en/yoga-for-beginners.md | body scan | OK, no weight-loss or regional fat claims
+
+## Dogs
+- tr/pomeranian.md | boy/kilo, ömür, fiyat, Boo kesim süresi/ücreti, renk listesi | OK, body gives no numbers or prices and points to kennel club standards
+- tr/toy-poodle.md | boy/kilo, ömür, sağlık listesi, fiyat, kırpma sıklığı | OK, all general; "ömür ikinci on yıla uzanır" matches AKC 10-18
+- tr/maltipoo.md | resmi ırk değil | OK, not recognised by AKC/FCI
+- tr/maltipoo.md | boy/kilo, ömür (10+ yıl, 15'e yaklaşan), sağlık listesi | OK | https://www.embracepetinsurance.com/dog-breeds/Maltipoo
+- tr/kucuk-kopek-irklari.md | Toy Poodle "25 cm altı, 2-4 kg" | FIXED to "25-28 cm'yi geçmez, 2-3 kg civarı" (AKC 10 in, 4-6 lb; FCI toy up to 28 cm)
+- tr/kucuk-kopek-irklari.md | Havanese 4-6 kg | FIXED to 3-6 kg (AKC 7-13 lb)
+- tr/kucuk-kopek-irklari.md | Pomeranian 2-3 kg | FIXED to 1,5-3 kg (AKC 3-7 lb); "haftada üç kez tarama" SOFTENED to "birkaç kez"
+- tr/kucuk-kopek-irklari.md | Italian Greyhound 3-5 kg | FIXED to 3-6 kg (AKC 7-14 lb)
+- tr/kucuk-kopek-irklari.md | Papillon 3-5 kg | FIXED to 2-4,5 kg (AKC 5-10 lb)
+- tr/kucuk-kopek-irklari.md | Mini Dachshund 4-6 kg | FIXED to "5 kilo ve altı" (AKC 11 lb and under)
+- tr/kucuk-kopek-irklari.md | other breed weights (Maltese, Shih Tzu, Bichon, Yorkie, Pekingese, Cavalier, Chihuahua, Frenchie, Boston, Pug, JRT, Mini Schnauzer) | OK vs AKC/FCI standards | https://www.akc.org/dog-breeds/
+- tr/kucuk-kopek-irklari.md | "bir köpek ortalama 10-16 yıl", "çoğunda 12-16 yıl" | SOFTENED to "küçük ırk bir köpek çoğu zaman on yıldan uzun yaşar" / "on iki yılı aşan ömürler sık anılır"
+- tr/kucuk-kopek-irklari.md | diş taşı (Yorkie/Maltese), Pom tüy dökülmesi, Cavalier kalp kapak hastalığı, kısa burun solunum | OK, body general; MVD and brachycephalic risk well documented | https://vcahospitals.com/know-your-pet/mitral-valve-disease-in-dogs
+- tr/chihuahua.md | boy/kilo, ömür | OK, no numbers in body
+- tr/chihuahua.md | Chihuahua eyaletiyle adlandırılma | OK, hedged
+- tr/chihuahua.md | patella/kalp/diş, fiyat, zor doğum | OK, general wording, no price
+- tr/maltese-terrier.md | 20-25 cm, 3-4 kg, 12-15 yıl | OK (FCI 3-4 kg, 20-25 cm; AKC life 12-15)
+- tr/maltese-terrier.md | dişi/erkek farkı, sağlık listesi, Malta kökeni, fiyat, barınak örneği | OK, body makes no sex-difference claim, no price, no shelter named
+- tr/shih-tzu.md | 20-28 cm, 4-7 kg | OK (AKC: 8-11 in allowed, 9-16 lb)
+- tr/shih-tzu.md | ömür 10+ / 12+ yıl | OK (PetMD 10-18) | https://www.petmd.com/dog/breeds/shih-tzu
+- tr/shih-tzu.md | Tibet kökeni, Çin sarayı | OK, hedged ("söylenen")
+- tr/shih-tzu.md | brakisefal solunum/göz, aşı takvimi, mikroçip mevzuatı | OK, general; no legal claim made
+- tr/yorkshire-terrier.md | ömür 13-16 yıl | FIXED to 11-15 yıl (x2) | https://www.chewy.com/education/dog-breeds/Yorkshire-Terrier
+- tr/yorkshire-terrier.md | 20-23 cm, 3 kg altı | FIXED to 18-20 cm and "yaklaşık 3,2 kiloyu geçmez" (x2) (AKC 7-8 in, up to 7 lb)
+- tr/yorkshire-terrier.md | 19. yy Yorkshire kökeni | OK | https://www.akc.org/dog-breeds/yorkshire-terrier/
+- tr/yorkshire-terrier.md | portosistemik şant, patella, trakea, diş taşı | OK, all documented breed risks
+- tr/yorkshire-terrier.md | aşı/mikroçip mevzuatı | OK, body makes no legal claim
+- en/maltipoo.md | 5-20 lb, 8-14 in | OK | https://www.embracepetinsurance.com/dog-breeds/Maltipoo
+- en/maltipoo.md | lifespan 12-15 years | OK, typical cited range (sources 10-16)
+- en/maltipoo.md | local rescue availability / parent health testing | OK, not a factual claim
+- en/cavapoo.md | weight/height, purchase price, annual cost, vaccine schedule | OK, no figures in body
+- en/cavapoo.md | lifespan "well into their teens" | SOFTENED to "into their early teens"
+- en/cavapoo.md | Cavalier MVD and syringomyelia | OK | https://vcahospitals.com/know-your-pet/mitral-valve-disease-in-dogs
+- en/cavapoo.md | not a recognised breed | OK
+- en/small-dog-breeds.md | breed weights/heights | OK, body gives no per-breed numbers
+- en/small-dog-breeds.md | lifespans, AKC recognition, health conditions, building rules, small dogs live longer | OK, all general and hedged

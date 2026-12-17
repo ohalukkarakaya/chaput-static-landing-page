@@ -35,13 +35,7 @@ image_briefs:
   - placement: Sahiplenme bölümü
     description: Barınaktan sahiplenilmiş bir köpekle evde kanepede oturan bir genç kadın, özgün fotoğraf.
     alt: Sahiplendiği köpekle kanepede oturan genç kadın
-needs_verification:
-  - Ortalama ömür aralığının (yaklaşık 10-16 yıl) güncel veteriner ya da kennel kulübü kaynağıyla doğrulanması
-  - Boy ve kilo aralığının (yaklaşık 20-28 cm, 4-7 kg) kennel kulübü standardıyla doğrulanması
-  - Irkın kökeninin Tibet kaynaklı olduğu ve Çin saray köpeği olarak yetiştirildiği bilgisinin doğrulanması
-  - Brakisefalik ırklarda solunum ve göz sorunlarının sık görüldüğü bilgisinin veteriner kaynağıyla doğrulanması
-  - Hamile köpeklerde ve yavrularda aşı takvimi ve parazit uygulamalarının veteriner onayıyla güncel hâlinin doğrulanması
-  - Evcil hayvan sahiplenme ve satış mevzuatının (mikroçip, kayıt) güncel hâlinin doğrulanması
+needs_verification: []
 cta_hook: Köpeği seven kızlar ağaçlarını burada büyütüyor
 cta_sub: Chaput'ta her profil üç boyutlu bir ağaç. Patili dostunu seven kızlarla yürüyüş planı yapabilirsin.
 ---

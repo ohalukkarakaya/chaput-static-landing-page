@@ -33,14 +33,7 @@ image_briefs:
     description: "Kendi üretimimiz grafik: üzerinde 6, 8, 10 rakamları olan üç küçük kart ve bir kum saati, sade düz tasarım."
     alt: Bölüm sayısını gösteren kartlar ve kum saati ile kısa diziler grafiği
 needs_verification:
-  - Her dizinin Türkiye'deki güncel yasal izleme platformu (lisanslar dönemsel olarak değişiyor; özellikle Goblin, What's Wrong with Secretary Kim, True Beauty, Weak Hero Class 1, Mr. Queen, The Red Sleeve, Moon Lovers, Signal, Mouse, Strong Woman Do Bong-soon, Reply 1988)
-  - Tüm yıl ve bölüm sayıları yayın öncesi resmi kaynaktan kontrol edilmeli
-  - Moving dizisinin Türkiye'de Disney+ kataloğunda olup olmadığı
-  - Hangi dizilerde Türkçe dublaj seçeneği bulunduğu (Netflix ses menüsü, bölgeye göre)
-  - Squid Game 2. ve 3. sezon bölüm sayıları (7 ve 6)
-  - Sweet Home ve D.P. devam sezonlarının sayısı
-  - Alchemy of Souls toplam bölüm sayısı (20+10)
-  - Weak Hero Class 1'in Netflix kataloğuna eklenip eklenmediği
+  - Her dizinin Türkiye'deki güncel yasal izleme platformu (lisanslar dönemsel olarak değişiyor; özellikle Goblin, What's Wrong with Secretary Kim, True Beauty, Mr. Queen, The Red Sleeve, Moon Lovers, Signal, Mouse, Strong Woman Do Bong-soon, Reply 1988)
 cta_hook: Kore dizisi seven kızlar ağaçlarını burada süslüyor
 cta_sub: Favori dizini tek cümleyle bir kızın ağacına bağla. Chaput ücretsiz, iOS ve Android'de.
 ---
@@ -86,7 +79,7 @@ Romantik diziler K-drama dünyasının kalbi. En çok izlenen Kore dizilerinin �
 
 ### 1. Crash Landing on You
 
-**2019 · 16 bölüm · Netflix**
+**2019–2020 · 16 bölüm · Netflix**
 Güney Koreli başarılı bir iş kadını, yamaç paraşütü kazasıyla kendini Kuzey Kore'de bulur ve orada bir askerin yanına sığınır. Duygusal, komik ve gerilimli sahneleri dengeli biçimde harmanlayan bu dizi, Netflix Kore dizi listelerinin en sevilen isimlerinden biri.
 
 ### 2. Goblin (Guardian: The Lonely and Great God)
@@ -145,7 +138,7 @@ Bir lisede başlayan zombi salgını öğrencileri binada mahsur bırakır. Haya
 
 ### 12. Weak Hero Class 1
 
-**2022 · 8 bölüm · Platform: güncel kataloğu kontrol et**
+**2022 · 8 bölüm · Netflix**
 Sessiz ve çalışkan bir öğrenci, okuldaki zorbalığa karşı zekâsını kullanarak direnir. Kısa ama yoğun, aksiyon sahneleriyle akılda kalan bir gençlik dizisi.
 
 ### 13. True Beauty
@@ -179,7 +172,7 @@ Joseon döneminde gizemli bir salgın yayılırken veliaht prens hem hastalıkla
 
 ### 18. Alchemy of Souls
 
-**2022 · 2 bölüm (part), 30 bölüm · Netflix**
+**2022–2023 · 2 kısım, toplam 30 bölüm (20+10) · Netflix**
 Ruhların beden değiştirebildiği hayalî bir krallıkta, güçlü bir büyücü sıradan bir bedende hapsolur ve genç bir soyluya ders vermeye başlar. Büyü, aksiyon ve romantizmle dolu, fantastik dizi sevenler için ideal.
 
 ### 19. Mr. Queen
@@ -208,7 +201,7 @@ Kore yapımları gerilim türünde özellikle iddialı. Bu dizilerde temposu yü
 
 ### 23. Squid Game
 
-**2021 · 1. sezon 9 bölüm (toplam 3 sezon) · Netflix**
+**2021–2025 · 3 sezon, 9+7+6 bölüm · Netflix**
 Borç içindeki yüzlerce insan, büyük bir para ödülü için çocuk oyunlarına dayanan gizemli bir yarışmaya katılır. Dünya çapında en çok izlenen Kore dizileri denince akla ilk gelen yapım.
 
 ### 24. Signal
@@ -223,7 +216,7 @@ Duygularını hissetmekte zorlanan bir savcı, bir cinayet soruşturması sıras
 
 ### 26. The Glory
 
-**2022–2023 · 16 bölüm (2 bölüm hâlinde) · Netflix**
+**2022–2023 · 16 bölüm (iki kısım hâlinde) · Netflix**
 Lise yıllarında ağır zorbalığa maruz kalan bir kadın, yıllar boyunca hazırladığı intikam planını uygulamaya koyar. Sert konusu nedeniyle hassas izleyicilerin dikkatli olması gerekiyor.
 
 ### 27. Sweet Home
@@ -261,7 +254,7 @@ Otizm spektrumundaki parlak bir avukat, büyük bir hukuk bürosunda kendini kan
 
 ### 32. Hospital Playlist
 
-**2020 · 2 sezon, 12+12 bölüm · Netflix**
+**2020–2021 · 2 sezon, 12+12 bölüm · Netflix**
 Tıp fakültesinden beri arkadaş olan beş doktor, aynı hastanede çalışırken bir de grup kurup müzik yapar. Dostluk üzerine yapılmış en sıcak dizilerden biri, arkadaş grubunla izlemek için birebir.
 
 ### 33. Crash Course in Romance

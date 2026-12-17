@@ -37,14 +37,7 @@ image_briefs:
   - placement: Doğa ve şelale bölümü
     description: Yeşillik içinde bir yürüyüş patikası ve uzakta akan bir şelale. Spor ayakkabılı iki kişinin ayakları ve sırt çantaları.
     alt: Şelale çevresindeki yürüyüş patikasında doğa gezisi
-needs_verification:
-  - Kaleiçi, Hadrian Kapısı, Hıdırlık Kulesi ve Yivli Minare'nin güncel ziyaret saatleri ve giriş ücretleri
-  - Düden Şelalesi'nin Yukarı ve Aşağı bölümlerinin güncel giriş ücretleri ve açık olma durumu
-  - Konyaaltı ve Lara plajlarındaki ücretsiz kamusal alan ile ücretli işletme alanlarının durumu
-  - Tünektepe teleferiğinin güncel bilet fiyatı ve çalışma saatleri
-  - Antalya Müzesi'nin güncel giriş ücreti, açılış saatleri ve müze kart geçerliliği
-  - Antalya Havalimanı'ndan şehir merkezine toplu taşıma hattı ve güncel tarifeler
-  - Antalya Müzekart ile hangi müzelerin gezildiği
+needs_verification: []
 cta_hook: Antalya planını yapacak kız arkadaşını bul
 cta_sub: Chaput'ta etkinlik ilanı aç, ilanı yalnızca kızlar görsün. Ücretsiz indir, iOS ve Android'de.
 ---
@@ -88,7 +81,7 @@ Limanın çevresi, günün sonunda kahve ya da tatlı alıp oturmak için güzel
 
 ### Antalya Müzesi
 
-Müzeye merak sarıp bir iki saatini ayırmak istersen şehrin tarihini anlamak için iyi bir yer. Kapalı alan olduğu için sıcak öğle saatleri için de uygun. Giriş ücretini ve açık olduğu günleri önceden kontrol et. Müzekart gibi kartlarla indirim ya da ücretsiz giriş imkânı olabilir, güncel durumunu doğrulayıp planına dahil et.
+Antalya Müzesi'nin eski binası 2025 yazında ziyarete kapatıldı ve yerine yeni bir müze binası yapılıyor. Yeni binanın açılış tarihini gitmeden önce Kültür ve Turizm Bakanlığı'nın resmî kanallarından kontrol et. O zamana kadar sıcak öğle saatleri için Kaleiçi'nin gölgeli bir kafesi ya da kalacağın yerde kısa bir mola daha gerçekçi bir plan.
 
 ## Falezler, parklar ve ücretsiz Antalya gezilecek yerler
 
@@ -108,7 +101,7 @@ Yürüyüş temposunu en yavaş yürüyen kişiye göre ayarlamak grubu bir arad
 
 ### Tünektepe ve manzara noktaları
 
-Şehre yukarıdan bakmak istersen Tünektepe gibi yüksek manzara noktaları bir seçenek. Teleferik varsa onu da planlayabilirsin ama bilet fiyatı ve çalışma saatleri değişebileceği için güncel bilgiyi kontrol et. Gün batımı saati için erkenden çıkmak iyi olur.
+Şehre yukarıdan bakmak istersen Tünektepe gibi yüksek manzara noktaları bir seçenek. Tünektepe teleferiği 2024'teki kazadan sonra kapatıldı, bu yüzden çalışıp çalışmadığını gitmeden mutlaka resmî kaynaktan kontrol et. Gün batımı saati için erkenden çıkmak iyi olur.
 
 ### Mahalle pazarları ve sokak lezzetleri
 

@@ -30,14 +30,7 @@ image_briefs:
   - placement: Outdoor and walks section
     description: Original illustration of a winter skyline walk with two friends silhouetted against a pink and orange sunset over the water. Own production or licensed stock only.
     alt: Two friends silhouetted at sunset with a city skyline in winter
-needs_verification:
-  - Whether each museum, library and gallery named still offers free or pay-what-you-wish entry, and on which days and hours
-  - Current status of Governors Island and ferry service in winter, and whether it is open to the public that day
-  - Whether free ferry rides, skyline ferry routes and walkways named are running in winter
-  - Whether holiday markets, tree lightings and rink schedules named are running in the current season, and their dates
-  - Current New Year's and Lunar New Year parade and event dates
-  - Whether free walking tours and tip-based tour companies are operating in winter
-  - Whether specific botanical garden or conservatory entry is free or ticketed on a given day
+needs_verification: []
 cta_hook: Planning a free NYC day? Find the friends to go with
 cta_sub: Post an event in your area and choose who sees it. Chaput is a free social network built around women's circles.
 ---
@@ -92,7 +85,7 @@ Cold weather makes outdoor plans feel harder, but a short, well-chosen walk is o
 
 **Central Park and other big parks.** After a snowfall, the big parks are quietly spectacular. Wander, find a hill, or walk the loop and talk. Prospect Park in Brooklyn offers the same, often with more room to breathe.
 
-**Ferry rides.** Some ferry routes give you skyline views for the cost of a regular transit ride, and winter service can vary. Confirm the schedule and fares before you go, and dress for the deck.
+**Ferry rides.** The Staten Island Ferry is free and gives you harbor and skyline views on the way across. Other ferry routes charge a fare, and winter service can vary, so confirm the schedule before you go and dress for the deck.
 
 **Neighborhood wandering.** Pick a neighborhood you rarely visit and explore it without a destination. Find the strangest storefront, photograph old signs, stop for a pastry. This is how you find places that never make top ten lists.
 

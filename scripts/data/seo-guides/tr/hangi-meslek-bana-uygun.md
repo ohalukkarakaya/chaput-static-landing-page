@@ -33,10 +33,7 @@ image_briefs:
   - placement: Sonuç gruplarının altında
     description: Üç genç kadının bir kafede dizüstü bilgisayar ve defterlerle çalıştığı, birinin ekranı diğerlerine gösterdiği samimi bir sahne. Doğal ışık, yüzler belirgin değil. Özgün üretim fotoğraf.
     alt: Kafede birlikte çalışıp meslek seçeneklerini konuşan üç genç kadın
-needs_verification:
-  - Bölüm ve meslek isimlerinin güncel olup olmadığı yayın öncesi kontrol edilmeli
-  - Testte geçen meslek gruplarının her biri için örnek bölümlerin güncel üniversite programlarında bulunduğu doğrulanmalı
-  - İç bağlantılarda verilen T20, T21, T23, T24, T25 sayfalarının yayında olduğu kontrol edilmeli
+needs_verification: []
 cta_hook: Aynı yolda yürüyen kızlar ağaçlarını burada büyütüyor
 cta_sub: Chaput'ta her profil üç boyutlu bir ağaç. Meslek sorunu tek cümleyle bırak, cevap verenlerle hikâyen başlasın.
 ---

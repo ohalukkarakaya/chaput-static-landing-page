@@ -27,9 +27,7 @@ image_briefs:
   - placement: Inside the testing section
     description: "Original checklist graphic of a four-week career experiment: talk to two people, one small project, one shadow day, one review."
     alt: Four-week checklist for testing a career idea
-needs_verification:
-  - The quiz is an original self-reflection tool and is not a validated psychometric assessment; confirm that wording stays consistent with that framing.
-  - The statement that quiz-style interest inventories have long been used in career counseling is general background; no specific study is cited.
+needs_verification: []
 cta_hook: Testing a new path? Do it with other girls
 cta_sub: Ask a career question on a profile tree, or post a listing that only female members can see.
 ---

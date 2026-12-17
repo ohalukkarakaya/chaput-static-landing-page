@@ -58,7 +58,6 @@ image_briefs:
     description: Dört mevsimi temsil eden dört farklı oje rengiyle hazırlanmış kolaj; mevsime uygun sade aksesuarlar.
     alt: Mevsimlere göre dört farklı oje rengi kolajı
 needs_verification:
-  - Altı ton testi ve ten tonu önerileri kişiden kişiye değişen genel stil rehberliğidir; olgu değil, öneri olarak yazıldı.
   - Her ten grubunda sayılan renk adlarının görsellerde gerçekten yansıdığından emin olunmalı.
 cta_hook: Yeni ojeni göster, birlikte salona gidecek kız bul
 cta_sub: Chaput'ta herkesin kendi ağacı var. Tırnak ilhamını paylaş, aynı zevkteki kızlarla bir etkinlik ilanı aç.

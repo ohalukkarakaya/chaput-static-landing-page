@@ -35,11 +35,7 @@ image_briefs:
   - placement: Okuma alışkanlığı bölümü
     description: "Bir okuma köşesi illüstrasyonu: yastıklar, battaniye, küçük lamba ve kitap yığını. Özgün çizim ya da lisanslı vektör."
     alt: Yastık ve battaniyeyle hazırlanmış rahat bir okuma köşesi
-needs_verification:
-  - Listedeki her kitabın yazar adı ve ilk yayım yılı yayınlanmadan önce kütüphane ya da yayınevi kaydından kontrol edilmeli
-  - Türkçe çevirisi olan kitapların Türkçe basımının güncel olarak mevcut olup olmadığı kontrol edilmeli
-  - Listedeki kitapların yaş uygunluğu (özellikle 14-15 yaş için) yayınevi önerisi ve içerik açısından gözden geçirilmeli
-  - Sabahattin Ali, Halide Nusret Zorlutuna gibi yazarların eserlerinin güncel basım durumu kontrol edilmeli
+needs_verification: []
 cta_hook: Okuduğun cümleyi ağacına chaput olarak as
 cta_sub: Chaput'ta her profil bir ağaç, her söz bir chaput. Ücretsiz indir, iOS ve Android'de.
 ---
@@ -76,7 +72,7 @@ Bu bölüm, hangi türü seversen sev bir kez uğramanı önerdiğim kitapları 
 9. **Tutunamayanlar (Oğuz Atay):** Biraz sabır ister, uzun ve kıvrak. Ama kendini yabancı hisseden birçok okuyucunun "beni anlatıyor" dediği bir roman.
 10. **Sessiz Ev (Orhan Pamuk):** Bir evde toplanan üç torunun, aynı geçmişe farklı gözlerle bakışı. Çok sesli bir anlatı.
 11. **Yabancı (Albert Camus):** Absürt felsefesinin en bilinen romanlarından. Kısa ama sindirmesi uzun sürebilir.
-12. **Bin Dokuz Yüz Seksen Dört yerine daha hafif bir şey istersen: Fahrenheit 451 (Ray Bradbury):** Kitapların yakıldığı bir dünyada geçen kısa bir distopya. Okuma sevgisi üzerine yazılmış bir kitap için ilginç bir ironi.
+12. **Fahrenheit 451 (Ray Bradbury):** Kitapların yakıldığı bir dünyada geçen kısa bir distopya. Okuma sevgisi üzerine yazılmış bir kitap için ilginç bir ironi.
 
 Bu listede hızlıca bitirmek istediğin kitap kısa olanlar: Küçük Prens, Hayvan Çiftliği, Yabancı ve Kürk Mantolu Madonna. Daha zorlayıcı ama değen kitaplar: Suç ve Ceza, Tutunamayanlar.
 
@@ -85,7 +81,7 @@ Bu listede hızlıca bitirmek istediğin kitap kısa olanlar: Küçük Prens, Ha
 Roman önerileri arayanlar için bu bölümde sürükleyici, karakter odaklı kitaplar topladım. Bunların çoğu bir oturuşta bırakılmayacak kadar akıcı.
 
 13. **Kitap Hırsızı (Markus Zusak):** Ölümün gözünden anlatılan, savaş yıllarında kitaplara tutunan bir kızın hikâyesi. Hem hüzünlü hem umut verici.
-14. **Bir Çocuk Kalbi Gibi Temiz (Elif Şafak):** Okuru sakin ve kişisel bir anlatıya çeken, aile ve bellek üzerine bir roman. Okuma ritmi yavaş ama sıcak.
+14. **Baba ve Piç (Elif Şafak):** İstanbul ile Amerika arasında gidip gelen, aile sırları ve bellek üzerine bir roman. Okuma ritmi yavaş ama sıcak.
 15. **Kırmızı Pazartesi (Gabriel García Márquez):** Daha baştan sonunu bildiğimiz bir olayın nasıl yaşandığını anlatan, kısa ve etkileyici bir roman.
 16. **Beyaz Diş (Jack London):** Yarı kurt yarı köpek bir hayvanın gözünden vahşilik ve sevgi. Hayvan severlere iyi gelir.
 17. **Anne Frank'ın Günlüğü (Anne Frank):** Gerçek bir genç kızın saklanma yıllarındaki günlüğü. Roman değil ama roman gibi okunuyor ve çok etkileyici.
@@ -95,7 +91,7 @@ Roman önerileri arayanlar için bu bölümde sürükleyici, karakter odaklı ki
 21. **Aşk (Elif Şafak):** İki farklı zamanda geçen, sevgi ve arayış üzerine bir anlatı. Geçişli yapısı sürükleyici.
 22. **Sineklerin Tanrısı (William Golding):** Issız bir adada mahsur kalan çocukların düzeni nasıl kaybettiğini anlatan sert bir roman.
 23. **Fareler ve İnsanlar (John Steinbeck):** İki arkadaşın dostluğu ve hayalleri üzerine, kısa ama ağır bir kitap.
-24. **Oğlum Sen Neden Böylesin yerine: Martı (Richard Bach):** Özgürlük ve kendini aşma üzerine ince bir anlatı. Birkaç saatte okunur.
+24. **Martı (Richard Bach):** Özgürlük ve kendini aşma üzerine ince bir anlatı. Birkaç saatte okunur.
 
 Roman seçerken şunu aklında tut: Bir kitap herkesin favorisi olabilir ama senin ruh haline uymayabilir. Başkasının "hayatımı değiştirdi" dediği bir kitap sana ilk sayfalarda soğuk gelebilir, bu normal.
 
@@ -112,7 +108,7 @@ Fantastik kitap önerileri arayanların bir kısmı uzun serileri sever, bir kı
 31. **Gölge ve Kemik (Leigh Bardugo):** Gizemli güçleri olan bir genç kızın macerası. Akıcı ve merak uyandırıcı.
 32. **Sonsuz Hikâye (Michael Ende):** Bir kitabın içine girip hikâyenin parçası olan bir çocuk. Kitap sevenler için ayrıca özel bir tat.
 33. **Ejderha Binicisi (Cornelia Funke):** Ejderhaları arayan bir grup çocuğun yolculuğu. Sıcak, macera dolu ve gençlere uygun.
-34. **Kadim Kitap (Jostein Gaarder yerine tek bir seçenek): Sofie'nin Dünyası (Jostein Gaarder):** Fantastik değil ama felsefeyi bir gizem kurgusuyla anlatıyor. Biraz farklı bir şey arayanlar için.
+34. **Altın Pusula (Philip Pullman):** Paralel dünyalarda geçen Karanlık Malzemeler serisinin ilk kitabı. Cesur bir kız kahraman ve büyük sorular arayanlar için.
 35. **Alacakaranlık (Stephenie Meyer):** Vampir ve insan arasındaki aşkı anlatan, gençler arasında çok popüler olmuş bir seri.
 36. **Açlık Oyunları (Suzanne Collins):** Distopik bir dünyada hayatta kalma mücadelesi. Hızlı tempolu, sürükleyici.
 
@@ -125,12 +121,12 @@ Romantik kitap önerileri arayanlar genellikle ya duygusal derinlik ya da hafif 
 37. **Gurur ve Önyargı (Jane Austen):** Mizah dolu, zeki diyaloglarla ilerleyen klasik bir aşk romanı. Elizabeth Bennet unutulmaz bir kahraman.
 38. **Jane Eyre (Charlotte Brontë):** Bağımsız bir genç kadının hem aşkı hem de kendi değerini bulma yolculuğu.
 39. **Uğultulu Tepeler (Emily Brontë):** Tutkulu ve karanlık bir aşk hikâyesi. Hepsi sevilen karakterler değil, ama atmosfer güçlü.
-40. **Yıldızlara Bakmak yerine bir seçenek: Yıldızlar Yüzümüzden Bakıyor (John Green):** Genç iki hastanın aşkını anlatan, hem acı hem tatlı bir roman. Duygusal anlara hazırlıklı ol.
+40. **Aynı Yıldızın Altında (John Green):** Genç iki hastanın aşkını anlatan, hem acı hem tatlı bir roman. Duygusal anlara hazırlıklı ol.
 41. **Aşk-ı Memnu (Halit Ziya Uşaklıgil):** Türk edebiyatının önemli aşk romanlarından biri. Dili eski ama hikâye hâlâ etkileyici.
-42. **Onur ve Gurur yerine Anne of Green Gables: Yeşil Çatılı Ev'de Anne (L.M. Montgomery):** Romantizmden çok büyüme hikâyesi ama tatlı bir aşk çizgisi de var. Sıcak bir kitap.
+42. **Yeşil Evli Anne (L.M. Montgomery):** Romantizmden çok büyüme hikâyesi ama tatlı bir aşk çizgisi de var. Sıcak bir kitap.
 43. **Bir Gün (David Nicholls):** Yirmi yıl boyunca her yıl aynı gün iki kişiye bakan bir roman. Farklı yapısıyla dikkat çekiyor.
-44. **Hayat Sana Bir Şey Borçlu Değil yerine: Başka Renkler Başka Mekânlar yerine: Kar (Orhan Pamuk):** Siyaset ve aşkın iç içe geçtiği, ağır dilli bir roman. Her okuyucuya hitap etmeyebilir.
-45. **Aşk Üzerine Söylenmemiş Şeyler yerine: Mavi Gözlü Dev (Sait Faik)**: Sait Faik'in öyküleri aşkı sessiz ve gündelik yönleriyle anlatıyor. Öykü seven okuyucular için.
+44. **Kar (Orhan Pamuk):** Siyaset ve aşkın iç içe geçtiği, ağır dilli bir roman. Her okuyucuya hitap etmeyebilir.
+45. **Semaver (Sait Faik Abasıyanık)**: Sait Faik'in öyküleri sevgiyi sessiz ve gündelik yönleriyle anlatıyor. Öykü seven okuyucular için.
 
 Romantik kitaplarda dikkat etmen gereken bir şey var: Bazı klasik aşk romanları günümüz gözünden eleştirilecek ilişki kalıpları içerir. Bunları okurken eleştirel bir gözle bakmak, kitabı sevmeni engellemez, aksine zenginleştirir.
 
@@ -139,9 +135,9 @@ Romantik kitaplarda dikkat etmen gereken bir şey var: Bazı klasik aşk romanla
 Psikoloji kitap önerileri aradığında iki yol var: Kurgu olmayan, bilgi veren kitaplar ya da psikolojiyi hikâyeyle anlatan romanlar. Her ikisinden de seçtim.
 
 46. **İnsanın Anlam Arayışı (Viktor Frankl):** Toplama kampı deneyiminden yola çıkarak hayatın anlamını sorgulayan kısa ve çarpıcı bir kitap.
-47. **Beden Kaydı Tutar yerine bir seçenek: Duygusal Zekâ (Daniel Goleman):** Duyguları fark etmek ve yönetmek üzerine, geniş kitle için yazılmış bir eser.
-48. **Düşünce Tuzağı yerine: Hızlı ve Yavaş Düşünme (Daniel Kahneman):** İnsan zihninin karar verirken nasıl çalıştığını anlatıyor. Biraz yoğun ama ilgi çekici.
-49. **Yarının Çocukları yerine: Akış (Mihaly Csikszentmihalyi):** Bir işe tamamen kapıldığında yaşadığımız hâl üzerine bir kitap. Okuma ve çalışma alışkanlığını düşünenlere ilginç gelebilir.
+47. **Duygusal Zekâ (Daniel Goleman):** Duyguları fark etmek ve yönetmek üzerine, geniş kitle için yazılmış bir eser.
+48. **Hızlı ve Yavaş Düşünme (Daniel Kahneman):** İnsan zihninin karar verirken nasıl çalıştığını anlatıyor. Biraz yoğun ama ilgi çekici.
+49. **Akış (Mihaly Csikszentmihalyi):** Bir işe tamamen kapıldığında yaşadığımız hâl üzerine bir kitap. Okuma ve çalışma alışkanlığını düşünenlere ilginç gelebilir.
 50. **Sofie'nin Dünyası (Jostein Gaarder):** Felsefeye merak salan her genç için ideal bir giriş. Roman formatında, bu yüzden okuması rahat.
 
 Psikoloji kitaplarını okurken bir uyarı: Kitapta anlatılanlar seni tanımlamaz. Bir kitabı okuyup kendine tanı koymak ya da başkalarını etiketlemek doğru değil. Gerçek bir sıkıntı yaşıyorsan bir uzmana danışmak her zaman en doğrusu.
@@ -285,7 +281,7 @@ Bu yaşta Harry Potter, Percy Jackson, Küçük Prens, Anne Frank'ın Günlüğ�
 
 ### Romantik kitap önerilerinde hangi kitaplar öne çıkıyor?
 
-Gurur ve Önyargı, Jane Eyre ve Yıldızlar Bizim Yüzümüzden gibi kitaplar romantik okumalarda sık geçiyor. Türk edebiyatından Kürk Mantolu Madonna ve Aşk-ı Memnu da sevilen örnekler. Hafif ve eğlenceli bir şey arıyorsan Bir Gün gibi modern romanlara göz atabilirsin.
+Gurur ve Önyargı, Jane Eyre ve Aynı Yıldızın Altında gibi kitaplar romantik okumalarda sık geçiyor. Türk edebiyatından Kürk Mantolu Madonna ve Aşk-ı Memnu da sevilen örnekler. Hafif ve eğlenceli bir şey arıyorsan Bir Gün gibi modern romanlara göz atabilirsin.
 
 ### Fantastik kitaplara nereden başlamalı?
 

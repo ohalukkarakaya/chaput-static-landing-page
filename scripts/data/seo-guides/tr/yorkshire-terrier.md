@@ -33,18 +33,13 @@ image_briefs:
   - placement: Sahiplenme bölümü
     description: Barınakta yeni sahibiyle buluşan küçük ırk bir köpek. Sıcak, samimi ve abartısız bir an. Lisanslı ya da özgün çekim.
     alt: Barınaktan sahiplenilen küçük ırk bir köpek ve sahibi
-needs_verification:
-  - Yorkshire terrierin ortalama ömrü için 13-16 yıl aralığı veteriner kaynaklarıyla doğrulanmalı
-  - Yetişkin kilosu için 3 kg altı ve boy için 20-23 cm genel aralığı ırk standartlarıyla doğrulanmalı
-  - Irkın 19. yüzyılda İngiltere'nin Yorkshire bölgesinde ortaya çıktığı bilgisi doğrulanmalı
-  - Portosistemik şant, patella çıkığı, trakea kollapsı ve diş taşı gibi sağlık sorunlarının ırkta sık görüldüğü bilgisi veteriner kaynaklarıyla doğrulanmalı
-  - Aşı ve mikroçip yükümlülüklerinin güncel mevzuattaki hali kontrol edilmeli
+needs_verification: []
 cta_hook: Patili dostunla planlarını paylaşacak kızlar burada
 cta_sub: Chaput'ta her profil kişiye özel üç boyutlu bir ağaç. Tek cümleyle ağaçlara chaput bağla.
 ---
 # Yorkshire Terrier: Küçük Ama Cesur Bir Dost
 
-Yorkshire terrier, yetişkin hâlinde bile çoğunlukla üç kilonun altında kalan, ince ve uzun tüylü, son derece enerjik bir küçük köpek ırkıdır. Cesur, meraklı, sahibine bağlı ve kendinden emin bir yapısı vardır. Apartman hayatına uyum sağlar, ama bakımı, eğitimi ve sağlık kontrolleri için düzenli zaman ister. 
+Yorkshire terrier, yetişkin hâlinde bile ırk standardına göre yaklaşık 3,2 kiloyu geçmeyen, ince ve uzun tüylü, son derece enerjik bir küçük köpek ırkıdır. Cesur, meraklı, sahibine bağlı ve kendinden emin bir yapısı vardır. Apartman hayatına uyum sağlar, ama bakımı, eğitimi ve sağlık kontrolleri için düzenli zaman ister. 
 
 ## Yorkshire Terrier Nedir ve Nereden Gelir?
 
@@ -56,9 +51,9 @@ Irkın en dikkat çeken özelliği ise tüyleridir. Yavrular siyah ve kahverengi
 
 ## Boy, Kilo ve Ömür
 
-Yorkshire terrier en küçük ırklardan biridir. Yetişkin bir köpeğin boyu genellikle yirmi ile yirmi üç santimetre arasında seyreder. Kilosu ise çoğunlukla üç kilonun altında kalır. Burada ince bir ayrıntı var: "mini" ya da "teacup" gibi adlarla satılan çok daha küçük köpekler ırkın resmî bir çeşidi değildir. Bu tür satış dili, genellikle aşırı küçük ve sağlıksız yavruların pazarlanmasına hizmet eder. Çok küçük kalmış bir köpek, kemik yapısı ve organları yüzünden daha fazla sağlık riski taşıyabilir.
+Yorkshire terrier en küçük ırklardan biridir. Yetişkin bir köpeğin boyu genellikle on sekiz ile yirmi santimetre civarında seyreder. Kilosu ise ırk standardına göre yaklaşık 3,2 kiloyu geçmez. Burada ince bir ayrıntı var: "mini" ya da "teacup" gibi adlarla satılan çok daha küçük köpekler ırkın resmî bir çeşidi değildir. Bu tür satış dili, genellikle aşırı küçük ve sağlıksız yavruların pazarlanmasına hizmet eder. Çok küçük kalmış bir köpek, kemik yapısı ve organları yüzünden daha fazla sağlık riski taşıyabilir.
 
-Ömür konusunda ise yorkshire terrier uzun yaşayan ırklar arasındadır. Bakımı düzenli yapıldığında ortalama on üç ile on altı yıl arasında yaşayabilir. Bu da sahiplenmenin on beş yıla yakın bir söz demek olduğunu gösterir. Üniversiteyi bitirip iş değiştirdiğin, belki şehir değiştirdiğin yıllar boyunca yanında olacak bir canlıdan söz ediyoruz.
+Ömür konusunda ise yorkshire terrier uzun yaşayan ırklar arasındadır. Bakımı düzenli yapıldığında ortalama on bir ile on beş yıl arasında yaşayabilir. Bu da sahiplenmenin on beş yıla yakın bir söz demek olduğunu gösterir. Üniversiteyi bitirip iş değiştirdiğin, belki şehir değiştirdiğin yıllar boyunca yanında olacak bir canlıdan söz ediyoruz.
 
 ## Karakter ve Davranış
 
@@ -179,7 +174,7 @@ Günlük rutin kurmak da köpeğin huzuru için faydalıdır. Aynı saatlerde ye
 
 ### Yorkshire terrier kaç yıl yaşar?
 
-Düzenli bakım ve veteriner kontrolüyle yorkshire terrier ortalama on üç ile on altı yıl yaşayabilir. Küçük ırklar genellikle büyük ırklardan daha uzun yaşar. Ömür; genetik yapı, beslenme, diş sağlığı ve kilo kontrolüyle yakından ilişkilidir.
+Düzenli bakım ve veteriner kontrolüyle yorkshire terrier ortalama on bir ile on beş yıl yaşayabilir. Küçük ırklar genellikle büyük ırklardan daha uzun yaşar. Ömür; genetik yapı, beslenme, diş sağlığı ve kilo kontrolüyle yakından ilişkilidir.
 
 ### Yorkshire terrier tüy döker mi?
 

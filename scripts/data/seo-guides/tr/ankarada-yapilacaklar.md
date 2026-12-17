@@ -42,13 +42,7 @@ image_briefs:
   - placement: Kışlık kapalı mekânlar bölümü
     description: Bir müze ya da sergi salonunda duvardaki eseri inceleyen iki kadının silüeti, yumuşak iç mekân ışığı. Gerçek bir müzenin tanınabilir eseri kullanılmaz.
     alt: Kış günü kapalı bir sergi mekânında gezen iki arkadaş
-needs_verification:
-  - Mekân adlarının hiçbiri verilmedi; okur gitmeden önce güncel açılış saati, fiyat ve rezervasyon durumunu mekânın kendi kanalından doğrulamalı
-  - Müzelerin ve sergi alanlarının güncel giriş ücreti, açık gün ve saatleri ile müzekart geçerliliği kontrol edilmeli
-  - Toplu taşıma, AnkaraKart ve metro/Ankaray hat bilgisi güncel tarifelerle doğrulanmalı
-  - Belirli etkinliklerin (konser, tiyatro, festival) tarihleri yayın öncesi resmi duyurudan doğrulanmalı
-  - Doğa yürüyüşü alanlarının güncel erişim koşulları ve mevsimsel kısıtlamaları kontrol edilmeli
-  - Kış sezonunda açık hava alanlarının hava ve yol durumu yayın öncesi gözden geçirilmeli
+needs_verification: []
 cta_hook: Ankara'da planı birlikte yapacak kızları bul
 cta_sub: Chaput'ta bir etkinlik ilanı aç, ilanını yalnızca kadın üyeler görsün. Planını kızlarla paylaş.
 ---

@@ -34,13 +34,7 @@ image_briefs:
   - placement: Sahiplenme bölümü
     description: "Lisanslı fotoğraf: barınaktan yeni sahiplenilmiş küçük ırk bir köpeğin sahibiyle birlikte kucaklaşması. Yüzler görünmek zorunda değil."
     alt: Sahiplenilen küçük bir köpeğin sahibinin kucağında durması
-needs_verification:
-  - Maltese terrierin ortalama ömür aralığının (12-15 yıl) ve boy-kilo değerlerinin (yaklaşık 20-25 cm, 3-4 kg) güncel ırk standardı ve veteriner kaynaklarıyla doğrulanması
-  - Dişi ve erkek bireylerde ağırlık farkı olup olmadığının kontrolü
-  - Irkın yatkın olduğu sağlık sorunları listesinin (diz kapağı çıkığı, dişeti hastalıkları, gözyaşı lekesi, hipoglisemi, kalp rahatsızlıkları) veteriner kaynağıyla teyidi
-  - Güncel Maltese terrier fiyat aralığı yazılmadı; yazılacaksa kaynak ve tarih eklenmeli
-  - Maltese terrierin Malta kökenli olduğu ve tarihsel arka plan bilgisinin kaynakla teyidi
-  - Türkiyede sahiplenme için bir barınak ya da ırk derneği örneği yazılmadı; verilecekse güncel kaynakla doğrulanmalı
+needs_verification: []
 cta_hook: Patili dostunu sevenlerle yürüyüşe çık
 cta_sub: Chaput'ta bir oyun ve spor ilanı aç, ilanı kimin göreceğini sen seç.
 ---

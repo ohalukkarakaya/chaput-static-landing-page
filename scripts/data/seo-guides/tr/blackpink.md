@@ -27,15 +27,7 @@ image_briefs:
   - placement: Hayran kültürü bölümü
     description: Pembe kalp biçimli bir ışık çubuğu tutan bir elin sade çizimi, arka planda kalabalık konser silueti.
     alt: Konserde pembe kalp biçimli ışık çubuğu tutan el çizimi
-needs_verification:
-  - Grubun çıkış tarihi ve ilk single adı (Ağustos 2016, Whistle ve Boombayah) yayın öncesi resmî kaynaktan doğrulanmalı
-  - Üyelerin doğum yılları ve doğum yerleri yayın öncesi doğrulanmalı
-  - Solo albüm ve single çıkış yılları yayın öncesi doğrulanmalı
-  - Coachella 2019 performansının ilk K-pop kız grubu olma iddiası yayın öncesi doğrulanmalı
-  - Grubun YG Entertainment ile sözleşme durumu güncel haberlerle kontrol edilmeli
-  - Lisa'nın doğum adının Pranpriya Manobal olduğu bilgisi doğrulanmalı
-  - Rosé'nin Yeni Zelanda ve Avustralya geçmişi ile Jennie'nin Yeni Zelanda eğitimi doğrulanmalı
-  - Hype Boy ve benzeri üye solo şarkılarının adları ile üyelerle ilişkisi doğrulanmalı
+needs_verification: []
 cta_hook: Bias'ını konuşacak kızlar burada
 cta_sub: Aynı grubu seven kızların ağacına bir chaput bırak. Ücretsiz indir, iOS ve Android'de.
 ---
@@ -59,7 +51,7 @@ Grubun dört üyesi var ve her birinin kendine ait bir rolü, tarzı ve hayran k
 
 ### Jisoo kimdir?
 
-Jisoo, grubun en büyük üyesi olarak biliniyor ve genellikle ana vokal ile görsel olarak anılıyor. Sakin, yumuşak ve esprili kişiliğiyle hayranlar arasında sevilen bir isim. Sahnede zarif duruşu öne çıkarken, program ve röportajlarda gösterdiği komik tarafıyla herkesi şaşırtıyor. Sadece müzik değil, oyunculuk tarafında da adından söz ettiriyor. Kore dizilerinde rol aldığı için dizi izleyenler onu müzik dışında da tanıyor olabilir.
+Jisoo, grubun en büyük üyesi olarak biliniyor ve genellikle vokal ve görsel rolüyle anılıyor. Sakin, yumuşak ve esprili kişiliğiyle hayranlar arasında sevilen bir isim. Sahnede zarif duruşu öne çıkarken, program ve röportajlarda gösterdiği komik tarafıyla herkesi şaşırtıyor. Sadece müzik değil, oyunculuk tarafında da adından söz ettiriyor. Kore dizilerinde rol aldığı için dizi izleyenler onu müzik dışında da tanıyor olabilir.
 
 Hayranlar Jisoo'yu genellikle grubun "abla" figürü olarak görür. Diğer üyelerle arasındaki sıcak arkadaşlık da çok konuşulur.
 
@@ -75,9 +67,9 @@ Rosé, grubun ana vokali olarak biliniyor. Berrak, duygusal ve yüksek tonlara �
 
 Rosé'nin yetiştiği ülkelerin farklılığı da hayranlar arasında merak konusu. Birden fazla kültürle büyümüş olması, İngilizce ve Korece arasında rahat geçiş yapmasını sağlıyor.
 
-### Lisa kimdir? (Lalisa Manoban)
+### Lisa kimdir? (Lalisa Manobal)
 
-Lisa'nın tam adı Lalisa Manoban ve grubun Tayland'dan gelen üyesi. Ana dansçı ve rapçi olarak biliniyor, sahnedeki enerjisi ve koreografi hâkimiyetiyle çok konuşuluyor. "Lalisa Manoban" araması yapan çoğu kişi, onun gerçek adını ve hikâyesini öğrenmek istiyor. Dans videoları sosyal medyada milyonlarca kişiye ulaşıyor.
+Lisa'nın tam adı Lalisa Manobal (sık aranan yazımıyla Manoban) ve grubun Tayland'dan gelen üyesi. Ana dansçı ve rapçi olarak biliniyor, sahnedeki enerjisi ve koreografi hâkimiyetiyle çok konuşuluyor. "Lalisa Manoban" araması yapan çoğu kişi, onun gerçek adını ve hikâyesini öğrenmek istiyor. Dans videoları sosyal medyada milyonlarca kişiye ulaşıyor.
 
 Lisa, hem Tayland'da hem dünya genelinde çok sevilen bir isim. Rap tarzı hızlı ve net, dans hareketleri keskin. Bir BLACKPINK konserinde sahnenin en hareketli bölümlerinin çoğunda onu görürsün.
 
@@ -167,7 +159,7 @@ Rosé ve Jisoo vokal tarafında öne çıkıyor, Jennie ana rapçi ve vokal olar
 
 ### Lalisa Manoban kimdir?
 
-Lalisa Manoban, BLACKPINK üyesi Lisa'nın tam adı. Tayland'dan gelen Lisa, grubun ana dansçısı ve rapçilerinden biri. Sahne enerjisi ve dans yeteneğiyle dünya çapında tanınıyor.
+Lalisa Manoban, BLACKPINK üyesi Lisa'nın tam adının sık görülen yazımı. Doğru yazım Lalisa Manobal. Tayland'dan gelen Lisa, grubun ana dansçısı ve rapçilerinden biri. Sahne enerjisi ve dans yeteneğiyle dünya çapında tanınıyor.
 
 ### BLACKPINK hayranlarına ne denir?
 

@@ -45,13 +45,7 @@ image_briefs:
   - placement: Sahiplenme bölümü
     description: "Lisanslı ya da kendi çekimimiz görsel: barınaktaki küçük bir köpekle gönüllünün karşılaşması, gülümseyen bir kadın ve temkinli bir köpek."
     alt: Barınakta küçük bir köpekle tanışan kadın
-needs_verification:
-  - Her ırk için verilen boy, kilo ve ömür aralıklarının FCI, AKC ya da TKF ırk standartlarıyla yayından önce kontrol edilmesi
-  - Yorkshire Terrier ve Maltese için kısmi diş dökülmesi ve diş taşı eğilimi bilgisinin bir veteriner kaynağıyla teyidi
-  - Pomeranian için tüy dökülmesi (alopesi X) bilgisinin veteriner kaynağıyla teyidi
-  - Cavalier King Charles Spaniel için mitral kapak hastalığı eğiliminin veteriner kaynağıyla teyidi
-  - Brachycephalic (kısa burunlu) ırklar için solunum sorunu bilgisinin veteriner kaynağıyla teyidi
-  - Türkiye'de kısa burunlu ve toy ırk köpeklerin genel sağlık raporlarına ilişkin bilgilerin güncel veteriner görüşüyle doğrulanması
+needs_verification: []
 cta_hook: Patili dostunu sevenlerle birlikte yürüyüşe çık
 cta_sub: Chaput'ta oyun ve spor ilanı aç, ilanını kimin göreceğini sen seç. Ücretsiz.
 ---
@@ -89,7 +83,7 @@ Evde tüy sorunu istemeyenler için aşağıdaki ırklar "az döken" kategorisin
 
 ### 1. Toy Poodle
 
-Boy yaklaşık 25 cm altında kalır, kilosu genelde 2 ile 4 kilo arasındadır. Ömrü küçük ırklar içinde uzun sayılır. Zekâsıyla öne çıkar, eğitimi kolaydır ve hile öğrenmeye bayılır. Kıvırcık tüyü neredeyse dökülmez ama düzenli kesim ve tarama gerektirir. Gözler ve kulak içi temizliği önem taşır. Apartmana çok uygundur, ama zihinsel uyarana ihtiyaç duyar, sıkılırsa havlamaya başlayabilir. Ayrıntılar için [Toy Poodle](/rehber/toy-poodle/) rehberine göz atabilirsin.
+Boyu kennel kulübüne göre yaklaşık 25 ile 28 cm'yi geçmez, kilosu genelde 2 ile 3 kilo civarındadır. Ömrü küçük ırklar içinde uzun sayılır. Zekâsıyla öne çıkar, eğitimi kolaydır ve hile öğrenmeye bayılır. Kıvırcık tüyü neredeyse dökülmez ama düzenli kesim ve tarama gerektirir. Gözler ve kulak içi temizliği önem taşır. Apartmana çok uygundur, ama zihinsel uyarana ihtiyaç duyar, sıkılırsa havlamaya başlayabilir. Ayrıntılar için [Toy Poodle](/rehber/toy-poodle/) rehberine göz atabilirsin.
 
 ### 2. Maltese Terrier
 
@@ -105,7 +99,7 @@ Pamuk gibi beyaz, yuvarlak bir köpek. Kilo yaklaşık 5 ile 8 kilo arasındadı
 
 ### 5. Havanese
 
-Küba kökenli, ipeksi tüylü, neşeli bir ırk. Kilosu genelde 4 ile 6 kilo arasındadır. İnsan odaklıdır, eğitimi kolaydır. Tüyü uzun ve yumuşaktır, haftalık birkaç kez taranmalıdır. Çocuklu evlerde iyi uyum sağlar. Ülkemizde Maltese veya Shih Tzu kadar yaygın değildir, ama sahiplenenlerden iyi geri bildirimler duyulur.
+Küba kökenli, ipeksi tüylü, neşeli bir ırk. Kilosu genelde 3 ile 6 kilo arasındadır. İnsan odaklıdır, eğitimi kolaydır. Tüyü uzun ve yumuşaktır, haftalık birkaç kez taranmalıdır. Çocuklu evlerde iyi uyum sağlar. Ülkemizde Maltese veya Shih Tzu kadar yaygın değildir, ama sahiplenenlerden iyi geri bildirimler duyulur.
 
 ### 6. Maltipoo
 
@@ -117,7 +111,7 @@ Tüylü köpek cinsleri arasında bazıları gerçekten bakım gerektirir, bazı
 
 ### 7. Pomeranian (Boo)
 
-Kilosu genelde 2 ile 3 kilo arasında olan, aslan yelesi gibi tüyleriyle tanınan minik bir köpek. Enerjik, meraklı ve gürültücüdür. Çift katlı tüyü mevsim geçişlerinde yoğun döker. Haftada üç kez tarama gerekir. Sakin görünse de güçlü bir karaktere sahiptir, erken sosyalleştirme ve eğitim şarttır. Yüksek sesle havlama eğilimi apartmanda dikkate alınmalı. Pomeranian'lara özgü sağlık notlarını [Pomeranian Boo rehberinde](/rehber/pomeranian/) bulabilirsin.
+Kilosu genelde 1,5 ile 3 kilo arasında olan, aslan yelesi gibi tüyleriyle tanınan minik bir köpek. Enerjik, meraklı ve gürültücüdür. Çift katlı tüyü mevsim geçişlerinde yoğun döker. Haftada birkaç kez tarama gerekir. Sakin görünse de güçlü bir karaktere sahiptir, erken sosyalleştirme ve eğitim şarttır. Yüksek sesle havlama eğilimi apartmanda dikkate alınmalı. Pomeranian'lara özgü sağlık notlarını [Pomeranian Boo rehberinde](/rehber/pomeranian/) bulabilirsin.
 
 ### 8. Yorkshire Terrier
 
@@ -157,7 +151,7 @@ Kırışık yüzlü, esprili, insan odaklı bir ırk. Kilosu genelde 6 ile 8 kil
 
 ### 16. Italyan Tazısı (Italian Greyhound)
 
-Ufak bir tazı. Kilosu genelde 3 ile 5 kilo arasında. İnce kemikleri nedeniyle yüksekten atlaması bacak kırığına yol açabilir. Soğuğa çok hassastır, kışın mutlaka kıyafet gerek. Hızlı koşmayı sever, ama kapalı alanda sakin davranır. Tüyü kısa ve bakımı kolaydır.
+Ufak bir tazı. Kilosu genelde 3 ile 6 kilo arasında. İnce kemikleri nedeniyle yüksekten atlaması bacak kırığına yol açabilir. Soğuğa çok hassastır, kışın mutlaka kıyafet gerek. Hızlı koşmayı sever, ama kapalı alanda sakin davranır. Tüyü kısa ve bakımı kolaydır.
 
 Küçük köpek sahipleri çoğu zaman benzer şeyleri yaşar: sabah yürüyüşü, parkta karşılaşma, komşuyla köpek konuşması. Patili dostunu sevenlerle bir araya gelmek istersen, Chaput'ta bir [oyun ve spor ilanı](/ilan/oyun-spor/) açabilirsin. İlanı kimin göreceğini sen seçersin, aynı sokakta yürüyüş yapacak bir kız arkadaş bulabilirsin. Uygulamada herkesin profili üç boyutlu, kişiye özel bir ağaç. Yürüyüş saatini ya da parkı tek cümleyle ağacına bağlayabilirsin. Yeni katılan erkek kullanıcılar ancak üç kadın kullanıcı onaylarsa içeri girer, yani kontrol kadınlarda. Köpeğin için sabah yürüyüşü planı yapmak bu yüzden kolaylaşır.
 
@@ -171,11 +165,11 @@ Ufak görünür, ama çok enerjiktir. Kilosu genelde 5 ile 8 kilo arasında. Her
 
 ### 18. Papillon
 
-Kelebek kulaklarıyla tanınan zarif bir toy ırk. Kilosu genelde 3 ile 5 kilo arasında. Zeki, eğitimi kolay ve canlıdır. Köpek ırkları içinde zeka sıralamalarında genelde üst sıralarda anılır. Tüyü orta uzunlukta, bakımı kolaydır. Apartman hayatına çok uygun, ama zihinsel uyarana ihtiyaç duyar.
+Kelebek kulaklarıyla tanınan zarif bir toy ırk. Kilosu genelde 2 ile 4,5 kilo arasında. Zeki, eğitimi kolay ve canlıdır. Köpek ırkları içinde zeka sıralamalarında genelde üst sıralarda anılır. Tüyü orta uzunlukta, bakımı kolaydır. Apartman hayatına çok uygun, ama zihinsel uyarana ihtiyaç duyar.
 
 ### 19. Dachshund (Sosis Köpeği)
 
-Uzun gövdeli, kısa bacaklı sevimli bir ırk. Mini versiyonu küçük ırklar arasında sayılır, kilosu genelde 4 ile 6 kilo arasında. Sırt sağlığı bu ırkta kritik bir noktadır. Merdiven inip çıkma ve yüksekten atlama mümkün olduğunca kısıtlanmalı. İnatçı, avcı içgüdülü ve cesurdur. Kısa, orta ve uzun tüylü çeşitleri vardır.
+Uzun gövdeli, kısa bacaklı sevimli bir ırk. Mini versiyonu küçük ırklar arasında sayılır, kilosu genelde 5 kilo ve altındadır. Sırt sağlığı bu ırkta kritik bir noktadır. Merdiven inip çıkma ve yüksekten atlama mümkün olduğunca kısıtlanmalı. İnatçı, avcı içgüdülü ve cesurdur. Kısa, orta ve uzun tüylü çeşitleri vardır.
 
 ### 20. Miniature Schnauzer
 
@@ -238,7 +232,7 @@ Bu yüzden önce şunları öneririm:
 
 **Şüpheli ilanlardan kaçın.** Çok ucuz fiyatlı, yaş belirsiz ya da anne-babası gösterilmeyen yavrular tehlike işaretidir. Aşısız ve parazit yüklü yavrular hem sana hem diğer hayvanlara risk taşır.
 
-**Karar vermeden önce zaman ayır.** Bir köpek ortalama 10 ile 16 yıl yaşar, bu da yıllarca süren bir sorumluluktur. Veteriner masrafları, mama, bakım ve zaman maliyetini önceden düşün. Fiyatlar ırka, şehre ve zamana göre çok değiştiği için, rakam peşinde olmak yerine bir ırkın yıllık bakım maliyetini veteriner ve yetiştiricilerden güncel olarak sor.
+**Karar vermeden önce zaman ayır.** Küçük ırk bir köpek çoğu zaman on yıldan uzun yaşar, bu da yıllarca süren bir sorumluluktur. Veteriner masrafları, mama, bakım ve zaman maliyetini önceden düşün. Fiyatlar ırka, şehre ve zamana göre çok değiştiği için, rakam peşinde olmak yerine bir ırkın yıllık bakım maliyetini veteriner ve yetiştiricilerden güncel olarak sor.
 
 ## Küçük köpek sahiplenmeden önce kendine sor
 
@@ -305,7 +299,7 @@ Tüy dökmeyen olarak anılan ırklar (Toy Poodle, Maltese, Bichon Frise gibi) a
 
 ### Küçük köpek ırkları ortalama kaç yıl yaşar?
 
-Küçük ırklar genellikle büyük ırklardan daha uzun yaşar. Çoğunda 12 ile 16 yıl arası ömür beklenir. Bu bir ortalama, bireysel köpeğin ömrü genetik, beslenme, bakım ve veteriner takibine göre değişir. Sahiplenme kararı alırken bu uzun süreli bağı hesaba katmak önemli.
+Küçük ırklar genellikle büyük ırklardan daha uzun yaşar. Birçoğu için on iki yılı aşan ömürler sık anılır. Bu bir ortalama, bireysel köpeğin ömrü genetik, beslenme, bakım ve veteriner takibine göre değişir. Sahiplenme kararı alırken bu uzun süreli bağı hesaba katmak önemli.
 
 ### Küçük köpek yalnız bırakılabilir mi?
 

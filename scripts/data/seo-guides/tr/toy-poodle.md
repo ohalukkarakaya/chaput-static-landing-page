@@ -36,12 +36,7 @@ image_briefs:
   - placement: Sahiplenme bölümü
     description: Barınaktan sahiplenilmiş küçük bir köpeğin yeni evinde mutlu şekilde kucaklanması. Gerçek sahiplenme anını yansıtan sıcak bir kare.
     alt: Yeni evinde sahiplenilmiş küçük köpek
-needs_verification:
-  - Toy poodle için FCI/AKC gibi kuruluşların güncel boy ölçüsü (cm) ve kilo aralığı
-  - Toy poodle'ın ortalama yaşam süresi aralığı
-  - Toy poodle'larda sık görülen sağlık sorunlarının güncel veteriner kaynaklı listesi
-  - Türkiye'de toy poodle fiyatının güncel aralığı, kaynak ve tarih bilgisiyle
-  - Tüy kırpma sıklığı için groomer önerisi (hafta sayısı)
+needs_verification: []
 cta_hook: Köpek sevenler Chaput'ta ağaçlarını süslüyor
 cta_sub: Patili dostunla yürüyüş ya da oyun planı yapacak kızlar bul. Chaput ücretsiz, iOS ve Android'de.
 ---

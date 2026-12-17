@@ -36,13 +36,7 @@ image_briefs:
   - placement: In the adoption section
     description: Own or licensed photo of a small mixed-breed dog being walked on a leash on a city sidewalk.
     alt: Small mixed-breed rescue dog walking on a leash along a city sidewalk
-needs_verification:
-  - Exact weight ranges and heights for each of the 25 breeds should be checked against a kennel club breed standard (AKC, The Kennel Club or FCI) before publishing
-  - Typical lifespan ranges for individual breeds
-  - Which breeds are officially recognised by the AKC and which are crossbreeds or designer breeds
-  - Specific health conditions named for each breed, such as luxating patella, tracheal collapse, brachycephalic airway syndrome and dental disease, should be confirmed with a veterinary source
-  - General statement that some building rules restrict dogs by weight, to be framed as typical and not as a fixed rule
-  - The idea that small breeds often live longer than large breeds, to be confirmed with a cited veterinary source if kept
+needs_verification: []
 cta_hook: Have a small dog? Find a walking buddy
 cta_sub: Post a games and sports listing and choose who sees it. Free on iOS and Android.
 ---

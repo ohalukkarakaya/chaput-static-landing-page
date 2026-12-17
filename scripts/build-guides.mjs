@@ -13,7 +13,7 @@ import { root, site, esc, slugify, write, page, crumbs, figure, stores, organiza
 const PUBLISHED = '2026-12-17';
 const srcDir = join(root, 'scripts', 'data', 'seo-guides');
 const BASE = { tr: '/rehber/', en: '/en/guides/' };
-const CSS = ['/assets/tools/guides.css?v=1'];
+const CSS = ['/assets/tools/guides.css?v=2'];
 
 const UI = {
   tr: {
@@ -127,7 +127,8 @@ const inline = (s) => esc(s)
   .replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
   .replace(/(^|[\s(])\*([^*\s][^*]*?)\*(?=[\s.,;:!?)]|$)/g, '$1<em>$2</em>');
 
-function markdown(body, lang, cta) {
+function markdown(body, lang, cta, figures = []) {
+  let h2s = 0; // figures go before the 1st, 3rd and 5th H2 (never before the FAQ)
   const lines = body.split('\n');
   const out = [];
   const toc = [];
@@ -148,6 +149,8 @@ function markdown(body, lang, cta) {
       if (faq && faq.q) faqItems.push([faq.q, faq.a.join(' ')]);
       if (level === 2) {
         faq = UI[lang].faqNames.test(text) ? { q: null, a: [] } : null;
+        if (!faq && [0, 2, 4].includes(h2s) && figures.length) out.push(figures.shift());
+        h2s++;
         const id = slugify(text, lang);
         toc.push([id, text]);
         out.push(`<h2 id="${id}">${inline(text)}</h2>`);
@@ -233,6 +236,16 @@ for (const lang of ['tr', 'en']) {
   }
 }
 const bySlug = new Map(articles.map((a) => [a.slug, a]));
+
+// Licensed photos (Openverse: Wikimedia Commons / Flickr, CC0, CC BY, CC BY-SA), credited under each image.
+const IMAGES = JSON.parse(await readFile(join(srcDir, 'images.json'), 'utf8'));
+for (const slug of Object.keys(IMAGES)) if (!bySlug.has(slug)) throw Error('images.json has an unknown article: ' + slug);
+function figureHtml(img, lang, first) {
+  const by = lang === 'tr' ? 'Fotoğraf' : 'Photo';
+  const who = img.creator ? (img.source ? `<a href="${esc(img.source)}" rel="nofollow noopener" target="_blank">${esc(img.creator)}</a>` : esc(img.creator)) : (img.source ? `<a href="${esc(img.source)}" rel="nofollow noopener" target="_blank">${lang === 'tr' ? 'kaynak' : 'source'}</a>` : '');
+  const lic = img.license_url ? `<a href="${esc(img.license_url)}" rel="license nofollow noopener" target="_blank">${esc(img.license)}</a>` : esc(img.license);
+  return `<figure class="gfig"><img src="${img.src}" width="${img.w}" height="${img.h}" alt="${esc(img.alt)}" loading="${first ? 'eager' : 'lazy'}" decoding="async"><figcaption>${by}: ${who}${who ? ' · ' : ''}${lic}</figcaption></figure>`;
+}
 if (bySlug.size !== articles.length) throw Error('Duplicate article slug');
 
 // ---------- check link targets ----------
@@ -294,7 +307,9 @@ for (const a of articles) {
     if (href && href !== a.slug) links.push({ slug: href, anchor: l.anchor });
     else warnings++;
   }
-  const md = markdown(a.body, a.lang, (kind) => ctaBox(a, kind));
+  const imgs = IMAGES[a.slug] || [];
+  const md = markdown(a.body, a.lang, (kind) => ctaBox(a, kind), imgs.map((img, i) => figureHtml(img, a.lang, i === 0)));
+  const hero = imgs[0] ? site + imgs[0].src : null;
   const { html: bodyHtml, left } = placeLinks(md.html, links);
   const cluster = clusterOf(a);
   const siblings = articles.filter((x) => x.lang === a.lang && x !== a && clusterOf(x) === cluster);
@@ -320,13 +335,13 @@ ${related.length ? `<nav class="dsec grelated" aria-label="${esc(t.related)}"><h
       '@type': 'Article', headline: a.h1, description: a.meta_description, inLanguage: a.lang,
       datePublished: PUBLISHED, dateModified: PUBLISHED, mainEntityOfPage: site + a.slug,
       author: organization, publisher: organization, keywords: (a.primary_keywords || []).join(', '),
-      image: { '@type': 'ImageObject', url: ogImage(a.lang), width: 1200, height: 630 },
+      image: hero ? { '@type': 'ImageObject', url: hero, width: imgs[0].w, height: imgs[0].h } : { '@type': 'ImageObject', url: ogImage(a.lang), width: 1200, height: 630 },
     },
   ];
   if (md.faq.length) schema.push({ '@type': 'FAQPage', mainEntity: md.faq.map(([q, ans]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: ans } })) });
   if (!/id="chaput-cta"/.test(bodyHtml)) { console.warn(`  ${a.id}: no CTA:inline marker`); warnings++; }
   const title = a.seo_title.length <= 52 ? `${a.seo_title} | Chaput` : a.seo_title;
-  await write(a.slug, page({ ...shell(a.lang), lang: a.lang, path: a.slug, alt: { [a.lang]: a.slug }, title, ogTitle: a.h1, description: a.meta_description, schema, body, ogImage: ogImage(a.lang) }));
+  await write(a.slug, page({ ...shell(a.lang), lang: a.lang, path: a.slug, alt: { [a.lang]: a.slug }, title, ogTitle: a.h1, description: a.meta_description, schema, body, ogImage: hero || ogImage(a.lang) }));
 }
 
 // ---------- hubs ----------

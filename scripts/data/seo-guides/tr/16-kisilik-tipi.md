@@ -31,12 +31,7 @@ image_briefs:
   - placement: Testi nasıl kullanmalı bölümü
     description: Defter, kalem ve bir fincan çayın yer aldığı, kendini tanıma notları yazan eli gösteren sıcak tonlu özgün bir kadraj.
     alt: Defterine kendini tanıma notları yazan bir kadının eli
-needs_verification:
-  - MBTI'nin Katharine Briggs ve Isabel Briggs Myers tarafından, Carl Jung'un psikolojik tipler kuramından yola çıkılarak geliştirildiği ve gelişiminin 1940'lara dayandığı bilgisi
-  - MBTI'nin resmi sürümünün ücretli ve sertifikalı uygulayıcılar aracılığıyla yapıldığı, internetteki ücretsiz testlerin ise resmi test olmadığı bilgisi
-  - Aynı kişinin testi tekrar çözdüğünde sonucun bir bölümünün değişebildiğine dair araştırma bulgularının genel doğruluğu
-  - Beş Faktör (Büyük Beş) modelinin akademik psikolojide daha yaygın kabul gördüğü bilgisi
-  - Her tipin gruplandırmasındaki (analist, diplomat, bekçi, kaşif) adların 16personalities gibi sitelerde kullanılan sınıflama olduğu bilgisi
+needs_verification: []
 cta_hook: Tipini ağacına as, benzer tipleri bul
 cta_sub: Chaput'ta her profil kişiye özel bir ağaç. Tipini ve hedeflerini bir chaput ile paylaş.
 ---
@@ -122,7 +117,7 @@ Bu bölüm, çoğu test sitesinin atladığı kısım. MBTI popüler ve eğlence
 
 **Akademik psikolojide başka modeller öne çıkıyor.** Bilimsel çalışmalarda daha yaygın kabul gören yaklaşımlardan biri Beş Faktör (Büyük Beş) modeli. O da kişiliği kategorilere değil, sürekli ölçeklere böler.
 
-**İnternetteki testler resmi test değil.** Resmi MBTI sertifikalı uygulayıcılarla yapılan ücretli bir süreç. Ücretsiz çevrimiçi testlerin çoğu MBTI'dan ilham alan benzer yapılardır. Bu yüzden iki farklı sitede iki farklı sonuç alman şaşırtıcı olmaz.
+**İnternetteki testler resmi test değil.** Resmi MBTI ücretli bir değerlendirme; yayıncısının kendi çevrimiçi sürümüyle ya da sertifikalı uygulayıcılar aracılığıyla yapılıyor. Ücretsiz çevrimiçi testlerin çoğu MBTI'dan ilham alan benzer yapılardır. Bu yüzden iki farklı sitede iki farklı sonuç alman şaşırtıcı olmaz.
 
 **Seni sınırlamasına izin verme.** "Ben INFP'im, bu yüzden liderlik yapamam" ya da "ben ESTJ'yim, bu yüzden yaratıcı değilim" gibi cümleler testin amacını aşıyor. Hiçbir harf kombinasyonu neyi yapabileceğini belirlemez.
 
@@ -168,7 +163,7 @@ Kendini tanımak tek bir testle bitmez, ama bir yerden başlamak da fena değil.
 
 ### 16 kişilik testi ücretsiz mi?
 
-İnternette ücretsiz çözebileceğin birçok MBTI benzeri test var. Ancak resmi MBTI, sertifikalı uygulayıcılar aracılığıyla yapılan ücretli bir değerlendirmedir. Ücretsiz testler eğlence ve kendini keşfetme amaçlı bir giriş olarak düşünülmeli, kesin bir sonuç olarak değil.
+İnternette ücretsiz çözebileceğin birçok MBTI benzeri test var. Ancak resmi MBTI ücretli bir değerlendirmedir; yayıncısının kendi çevrimiçi platformundan ya da sertifikalı uygulayıcılar aracılığıyla yapılır. Ücretsiz testler eğlence ve kendini keşfetme amaçlı bir giriş olarak düşünülmeli, kesin bir sonuç olarak değil.
 
 ### MBTI testi doğru sonuç veriyor mu?
 

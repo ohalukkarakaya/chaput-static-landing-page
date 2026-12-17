@@ -36,13 +36,7 @@ image_briefs:
   - placement: Near the end, before the FAQ
     description: Original illustration of a desk with a phone playing a playlist, headphones, a notebook of favorite group names, and a small paper lightstick drawn without brand marks.
     alt: A fan's desk with headphones, phone and a notebook of favorite K-pop groups
-needs_verification:
-  - Debut years and company names for each of the 30 groups were written from memory and should be checked against official agency pages or Wikipedia before publishing.
-  - Member counts listed for each group, especially groups with recent lineup changes or departures.
-  - Current active status of groups mentioned as being on hiatus, in military service rotation, or with ongoing contract news.
-  - Statements about which generation each group belongs to, since fan sources sometimes disagree.
-  - Any song title suggested as a starting track should be confirmed to exist and match the described sound.
-  - The statement that Chaput's K-pop related use is limited to what the app currently supports, to be confirmed with the product team.
+needs_verification: []
 cta_hook: K-pop girls are hanging their bias on a tree
 cta_sub: Leave one sentence on a tree for someone who loves your group. Free on iOS and Android.
 ---
@@ -73,14 +67,14 @@ Fans often sort groups by "generation." The exact cut-off years are debated, so 
 
 - **Second generation:** groups who debuted in the late 2000s, such as Girls' Generation, SHINee and BIGBANG.
 - **Third generation:** groups from about the mid 2010s, such as BTS, TWICE, EXO and SEVENTEEN.
-- **Fourth generation:** groups from about 2019 onward, such as Stray Kids, ITZY, ENHYPEN and aespa.
+- **Fourth generation:** groups from about 2018 onward, such as Stray Kids, ITZY, ENHYPEN and aespa.
 - **Fifth generation:** the newest wave, with some fans placing groups like NewJeans, IVE and ZEROBASEONE around this line.
 
 Generations matter because they give you context. Older groups often have long discographies to dig through, while newer groups are easier to follow in real time.
 
 ## The 30 most popular K-pop groups
 
-The groups below are sorted by style so you can jump to what fits your taste. Debut details and lineups should be checked against official sources, and each entry includes a first song idea based on a well-known track.
+The groups below are sorted by style so you can jump to what fits your taste. Lineups change over time, so check official channels for the latest, and each entry includes a first song idea based on a well-known track.
 
 ### Global giants
 
@@ -100,7 +94,7 @@ The groups below are sorted by style so you can jump to what fits your taste. De
 
 If this section catches your eye, our guide to the [best K-pop girl groups](/en/guides/kpop-girl-groups/) goes deeper with more picks and context.
 
-**7. NewJeans.** A five-member group under ADOR, debuted in 2022 with a fresh, light sound inspired by 90s and early 2000s pop. "Ditto" is a calm, nostalgic starting song. Check the latest status of the group before assuming a current lineup or activities.
+**7. NewJeans.** A group under ADOR that debuted in 2022 with five members with a fresh, light sound inspired by 90s and early 2000s pop. "Ditto" is a calm, nostalgic starting song. After a long contract dispute, ADOR ended Danielle's contract in late 2025, so check the latest status before assuming a current lineup or activities.
 
 **8. aespa.** Four members under SM, debuted in 2020, built around a sci-fi concept with digital avatars. The sound is bold and electronic. Try "Next Level."
 
@@ -110,7 +104,7 @@ If this section catches your eye, our guide to the [best K-pop girl groups](/en/
 
 **11. LE SSERAFIM.** Five members under Source Music (HYBE), debuted in 2022, with a mix of attitude and polished choreography. "Antifragile" is a good starting point.
 
-**12. (G)I-DLE.** Five members under Cube Entertainment, debuted in 2018, with members who take part in writing and producing. Try "TOMBOY."
+**12. (G)I-DLE.** Five members under Cube Entertainment, debuted in 2018 and now styled i-dle, with members who take part in writing and producing. Try "TOMBOY."
 
 **13. Red Velvet.** Five members under SM, debuted in 2014, known for switching between a bright "red" side and a moodier "velvet" side. "Psycho" shows the second side, "Red Flavor" the first.
 
@@ -120,7 +114,7 @@ If this section catches your eye, our guide to the [best K-pop girl groups](/en/
 
 **15. ATEEZ.** Eight members under KQ Entertainment, debuted in 2018, loved for dramatic concepts and strong live performances. Try "Say My Name."
 
-**16. ENHYPEN.** Seven members under Belift Lab (HYBE), debuted in 2020, with a story-driven concept. "Given-Taken" is a typical first track.
+**16. ENHYPEN.** Six members under Belift Lab (HYBE), debuted in 2020 as seven before Heeseung left in 2026, with a story-driven concept. "Given-Taken" is a typical first track.
 
 **17. TOMORROW X TOGETHER (TXT).** Five members under HYBE, debuted in 2019, with a mix of pop, rock and emotional storytelling. "Sugar Rush Ride" is a bright place to begin.
 
@@ -132,7 +126,7 @@ If this section catches your eye, our guide to the [best K-pop girl groups](/en/
 
 **21. Super Junior.** Debuted in 2005 under SM, one of the longest-running boy groups with a big, loyal fandom. "Sorry, Sorry" is the song most people know.
 
-**22. ZEROBASEONE.** A nine-member group formed through a survival show, debuted in 2023. A fresh, upbeat sound. Check a current source for activities and contract information before relying on details.
+**22. ZEROBASEONE.** Formed through a survival show and debuted in 2023 with nine members. A fresh, upbeat sound. When the original project contract ended in early 2026, the group continued with five members.
 
 ### Groups with a band sound or unique style
 
