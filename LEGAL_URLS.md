@@ -1,41 +1,17 @@
 # Legal URLs
 
-## Index
-- `/legal/`
-- `/legal/tr/`
-- `/legal/en/`
+Source of truth: `legal-src/plan.mjs` (document list, groups, briefs, dates) and `legal-src/content/{tr,en}/<slug>.json` (text).
 
-## Turkish
-- `/legal/tr/terms/` - Kullanıcı Sözleşmesi
-- `/legal/tr/privacy/` - Gizlilik Politikası
-- `/legal/tr/kvkk/` - KVKK Aydınlatma Metni
-- `/legal/tr/consent/` - Açık Rıza Metni
-- `/legal/tr/community/` - Topluluk Kuralları
-- `/legal/tr/moderation/` - İçerik Moderasyon ve Şikâyet Politikası
-- `/legal/tr/subscriptions/` - Abonelik ve Satın Alma Şartları
-- `/legal/tr/refunds/` - İade ve İptal Politikası
-- `/legal/tr/ugc/` - Kullanıcı İçeriği Politikası
-- `/legal/tr/deletion/` - Hesap Silme ve Veri Silme Politikası
-- `/legal/tr/children/` - Çocuk Güvenliği Standartları ve Çocukların Gizliliği Bildirimi
-- `/legal/tr/store-privacy/` - App Store / Google Play Kısa Privacy Disclosure Metinleri
+- Rewrite text with Claude: `cd legal-src/generator && npm install && env -u ANTHROPIC_BASE_URL node generate.mjs [--only=slug,slug] [--lang=tr|en] [--force]`
+  (key from `ANTHROPIC_API_KEY` or `~/chaput-dream-generator/.api-key`; spend logged in `legal-src/content/usage.json`, cap `--max-usd=30`)
+- Build pages + sitemap entries: `node scripts/build-legal-pages.mjs`
+- Inputs Claude gets: `legal-src/brief.md` (rules, tone), `legal-src/facts.md` (product as it is in code), the brief in `plan.mjs`, and the old May 2026 text from `legal-src/documents.mjs`.
 
-## English
-- `/legal/en/terms/` - Terms of Service
-- `/legal/en/privacy/` - Privacy Policy
-- `/legal/en/kvkk/` - KVKK Privacy Notice
-- `/legal/en/consent/` - Explicit Consent Text
-- `/legal/en/community/` - Community Guidelines
-- `/legal/en/moderation/` - Content Moderation and Reporting Policy
-- `/legal/en/subscriptions/` - Subscription and Purchase Terms
-- `/legal/en/refunds/` - Refund and Cancellation Policy
-- `/legal/en/ugc/` - User Generated Content Policy
-- `/legal/en/deletion/` - Account and Data Deletion Policy
-- `/legal/en/children/` - Child Safety Standards and Children’s Privacy Notice
-- `/legal/en/store-privacy/` - App Store / Google Play Short Privacy Disclosures
+## Pages (`/legal/tr/<slug>/`, `/legal/en/<slug>/`)
+terms, privacy, kvkk, consent, admission, community, listings, moderation, children, subscriptions, refunds, deletion, cookies, store-privacy
 
-## Aliases
-- `/privacy/` -> `/legal/tr/privacy/`
+The app links: terms, privacy, kvkk, consent, community (`lib/core/legal/legal_documents.dart`). Keep those slugs.
 
-## Not Published Separately
-- Cookie Policy: not generated because no separate cookie usage was detected in the inspected landing page code.
-- AI Disclosure: not generated because no AI feature or AI processing flow was detected in the inspected code.
+## Moved
+- `/legal/{tr,en}/ugc/` → `/legal/{tr,en}/moderation/` (merged; old page is a meta-refresh redirect)
+- `/privacy/` → `/legal/tr/privacy/`

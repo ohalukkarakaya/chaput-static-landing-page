@@ -1,0 +1,380 @@
+{
+  "title": "Web Sitesi Çerez ve Yerel Depolama Bildirimi",
+  "description": "chaput.app web sitesinde hangi çerez ve yerel depolama kayıtlarının kullanıldığını, neden kullanıldığını ve nasıl silebileceğinizi açıklar.",
+  "summary": "Bu bildirim, chaput.app web sitesini ziyaret ettiğinizde tarayıcınızda hangi kayıtların tutulduğunu ve hangi bilgilerin bize ulaştığını açıklar. Web sitesinin bütün ziyaretçileri için geçerlidir. Chaput mobil uygulamasındaki veri işlemeler Gizlilik Politikası'nda anlatılır.",
+  "highlights": [
+    "Web sitemiz üçüncü taraf reklam veya izleme çerezi kullanmaz.",
+    "Kendi ziyaret istatistiğimiz için tarayıcınızın yerel depolamasına rastgele bir ziyaretçi kimliği yazarız.",
+    "Bu kimlik adınızı, e-postanızı veya Chaput hesabınızı içermez.",
+    "Cloudflare, siteyi güvenli ve hızlı tutmak için zorunlu çerezler kullanabilir.",
+    "Tarayıcınızdan site verilerini silerek veya engelleyerek ölçümü durdurabilirsiniz.",
+    "Uygulama içindeki veri işlemeler için Gizlilik Politikası geçerlidir."
+  ],
+  "sections": [
+    {
+      "id": "kapsam",
+      "heading": "1. Kapsam ve veri sorumlusu",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Bu bildirim, [chaput.app](https://chaput.app) adresindeki web sitesi için geçerlidir. Web sitesinde rüya tabirleri, burçlar, rehber yazıları ve herkese açık ilan sayfaları bulunur.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Veri sorumlusu, yani kişisel verilerin neden ve nasıl işleneceğine karar veren taraf, aşağıdaki şirkettir:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "**Unvan:** GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ",
+            "**Adres:** Pınarbaşı Mah. Hürriyet Cad. Akdeniz Üniversitesi Uluğbey Ar-Ge 2 No: 3A İç Kapı No: B103 Konyaaltı / Antalya",
+            "**MERSİS No:** 0406072354000001",
+            "**Vergi No:** 4060723540",
+            "**E-posta:** [hello@goktigin.com](mailto:hello@goktigin.com)"
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Bu belgede \"Chaput\" veya \"biz\" ifadesi bu şirketi anlatır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "tanimlar",
+      "heading": "2. Çerez ve yerel depolama nedir?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**Çerez**, bir web sitesinin tarayıcınıza kaydettiği küçük bir metin dosyasıdır. Tarayıcı bu dosyayı sonraki isteklerde siteye geri gönderebilir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "**Yerel depolama (localStorage)**, tarayıcınızın bir web sitesi için ayırdığı küçük bir saklama alanıdır. Buradaki bilgi kendiliğinden siteye gönderilmez. Site, bu bilgiyi kendi kodu ile okuyup gönderir. Siz silene kadar tarayıcınızda kalır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "**Birinci taraf** kayıt, ziyaret ettiğiniz sitenin kendisine aittir. **Üçüncü taraf** kayıt ise başka bir şirkete (örneğin bir reklam ağına) aittir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "kullanmadiklarimiz",
+      "heading": "3. Kullanmadığımız kayıtlar",
+      "blocks": [
+        {
+          "type": "note",
+          "text": "chaput.app web sitesi **üçüncü taraf reklam veya izleme çerezi kullanmaz.** Sitede reklam ağlarına, sosyal medya piksellerine veya başka sitelerde sizi takip eden araçlara yer verilmez.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "tutulan-kayitlar",
+      "heading": "4. Tarayıcınızda tutulan kayıtlar",
+      "blocks": [
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Kayıt",
+            "Türü",
+            "Kime ait",
+            "Amacı",
+            "Ne kadar kalır"
+          ],
+          "rows": [
+            [
+              "Ziyaretçi kimliği",
+              "Yerel depolama (localStorage)",
+              "Chaput (birinci taraf)",
+              "Sayfa görüntüleme ve mağaza butonu tıklama istatistiği",
+              "Siz tarayıcıdan silene kadar"
+            ],
+            [
+              "Güvenlik ve performans çerezleri",
+              "Çerez",
+              "Cloudflare",
+              "Siteyi saldırılara ve otomatik trafiğe karşı korumak, sayfaları hızlı sunmak",
+              "Cloudflare'in belirlediği, genellikle kısa süreler"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Ziyaretçi kimliği, tarayıcınız tarafından ilk ziyaretinizde rastgele üretilen bir karakter dizisidir. Adınızı, e-posta adresinizi veya Chaput hesabınızı içermez. Bu tür veriye **takma adlı veri** denir: tek başına sizi göstermez, ama aynı tarayıcıdan gelen ziyaretleri birbirine bağlamaya yarar. Biz bu kimliği yine de kişisel veri gibi koruruz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "gonderilen-bilgiler",
+      "heading": "5. api.chaput.app adresine gönderilen bilgiler",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Bir sayfayı açtığınızda veya App Store ya da Google Play butonuna tıkladığınızda site, kendi sunucumuz olan api.chaput.app adresine şu bilgileri gönderir:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Bilgi",
+            "Açıklama"
+          ],
+          "rows": [
+            [
+              "Ziyaretçi kimliği",
+              "Yerel depolamadaki rastgele kimlik"
+            ],
+            [
+              "Olay türü",
+              "Sayfa görüntüleme veya mağaza butonu tıklaması"
+            ],
+            [
+              "Sayfa yolu",
+              "Ziyaret ettiğiniz sayfanın adresi (örneğin bir rehber yazısı veya ilan sayfası)"
+            ],
+            [
+              "Kaynak ve UTM bilgisi",
+              "Siteye hangi kampanya veya bağlantı üzerinden geldiğiniz. UTM, bağlantının sonuna eklenen ve kaynağı gösteren etikettir."
+            ],
+            [
+              "Yönlendiren alan adı",
+              "Sizi siteye gönderen sitenin alan adı (örneğin bir arama motoru)"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Her internet isteğinde olduğu gibi, IP adresiniz ve tarayıcı bilgileriniz (user agent) de teknik olarak sunucuya ulaşır. Bu bilgiler güvenliğin sağlanması ve hizmetin işletilmesi için kayıt altına alınabilir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "barindirma",
+      "heading": "6. Barındırma ve güvenlik sağlayıcıları",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "**GitHub Pages:** Web sitesinin sayfaları GitHub Pages üzerinde barındırılır. GitHub, hizmeti sunmak ve güvenliği sağlamak için ziyaretlere ait teknik kayıtlar (ör. IP adresi) tutabilir.",
+            "**Cloudflare:** Herkese açık ilan sayfaları ve bağlantı önizlemeleri Cloudflare altyapısı üzerinden sunulur. Cloudflare, siteyi saldırılara ve kötüye kullanıma karşı korumak ve performansı artırmak için zorunlu çerezler ve teknik kayıtlar kullanabilir."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Bu sağlayıcılar kendi kayıtlarını kendi gizlilik politikalarına göre işler. Bu kayıtlar sitenin çalışması için gereklidir. Engellemeniz durumunda sitenin bazı bölümlerine erişiminiz zorlaşabilir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "hukuki-sebep",
+      "heading": "7. Amaç ve hukuki sebep",
+      "blocks": [
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "İşleme",
+            "Amaç",
+            "Hukuki sebep (KVKK m.5)"
+          ],
+          "rows": [
+            [
+              "Ziyaretçi kimliği ve ölçüm bilgileri",
+              "Hangi içeriklerin okunduğunu, ziyaretçilerin hangi kaynaktan geldiğini ve tanıtım çalışmalarının sonucunu ölçmek; siteyi geliştirmek",
+              "m.5/2-f meşru menfaat"
+            ],
+            [
+              "IP adresi ve tarayıcı bilgileri",
+              "Siteyi çalıştırmak, güvenliği sağlamak, kötüye kullanımı önlemek",
+              "m.5/2-f meşru menfaat; mevzuattan doğan kayıt yükümlülükleri bulunan hâllerde m.5/2-ç hukuki yükümlülük"
+            ],
+            [
+              "Cloudflare güvenlik ve performans çerezleri",
+              "Siteyi saldırılara karşı korumak ve hızlı sunmak",
+              "m.5/2-f meşru menfaat"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Meşru menfaat**, temel hak ve özgürlüklerinize zarar vermemek şartıyla, işletmenin haklı bir ihtiyacı için veri işlenmesidir. Bu dengeyi korumak için ölçümü az veriyle yaparız:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Ziyaretçi kimliği rastgeledir; ad, e-posta veya telefon gibi bilgi içermez.",
+            "Üçüncü taraf reklam veya izleme çerezi kullanılmaz.",
+            "Ölçüm bilgileri başka sitelerdeki davranışlarınızı izlemek için kullanılmaz ve reklam ağlarına satılmaz.",
+            "Ölçümü istediğiniz zaman tarayıcınızdan durdurabilirsiniz (bkz. 10. bölüm)."
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "aktarim",
+      "heading": "8. Alıcılar ve yurt dışına aktarım",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Ölçüm bilgileri kendi sunucumuzda (api.chaput.app) işlenir. GitHub ve Cloudflare, barındırma ve güvenlik hizmeti verdikleri için ziyaretinize ait teknik bilgilere erişebilir. Bu sağlayıcılar yurt dışında işlem yapar.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Yurt dışına aktarımlarda KVKK m.9'da öngörülen uygun güvenceler (Kişisel Verileri Koruma Kurulu'nun ilan ettiği standart sözleşme ve bunun Kurum'a bildirilmesi) esas alınır. Bunun mümkün olmadığı istisnai durumlarda m.9/6'daki arızi aktarım hâllerine dayanılabilir. Ayrıntılar [KVKK Aydınlatma Metni](doc:kvkk)'nde yer alır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "saklama",
+      "heading": "9. Saklama süresi",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Ziyaretçi kimliği, siz silene kadar tarayıcınızda kalır. Sunucumuza ulaşan ölçüm ve teknik kayıtlar, istatistik ve güvenlik amacı için gerekli süre ile mevzuatın öngördüğü süreler boyunca saklanır. Bu süreler sona erdiğinde kayıtlar silinir, yok edilir veya anonim hâle getirilir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "silme-engelleme",
+      "heading": "10. Kayıtları silme ve engelleme",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Ölçümü durdurmak için aşağıdakilerden birini yapabilirsiniz. Menü adları tarayıcıya ve sürüme göre değişebilir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "**Site verilerini silin:** Tarayıcınızın ayarlarında \"Çerezler ve site verileri\" veya benzeri bölümden chaput.app için kayıtlı verileri silin. Bu işlem ziyaretçi kimliğini de siler.",
+            "**iPhone veya iPad'de Safari:** Ayarlar > Safari > İleri Düzey > Web Sitesi Verileri bölümünden chaput.app kaydını silebilirsiniz.",
+            "**Engelleyin:** Tarayıcınızın ayarlarından chaput.app için site verisi kaydedilmesini engelleyebilirsiniz.",
+            "**Gizli pencere kullanın:** Gizli veya özel gezinme penceresinde kaydedilen veriler, pencere kapanınca silinir."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Ziyaretçi kimliğini silerseniz bir sonraki ziyaretinizde yeni ve öncekiyle bağlantısız bir kimlik oluşur. Yerel depolamayı engellerseniz kimlik kalıcı olarak tutulmaz. Site her iki durumda da çalışmaya devam eder. Cloudflare'in zorunlu çerezlerini engellerseniz bazı sayfalara erişiminiz zorlaşabilir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "haklariniz",
+      "heading": "11. Haklarınız ve iletişim",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "KVKK m.11 kapsamında verilerinizin işlenip işlenmediğini öğrenme, düzeltilmesini veya silinmesini isteme ve meşru menfaate dayanan işlemeye itiraz etme haklarına sahipsiniz. Haklarınızın tamamı ve başvuru yolları [KVKK Aydınlatma Metni](doc:kvkk)'nde anlatılır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Başvurularınızı [hello@goktigin.com](mailto:hello@goktigin.com) adresine, Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ'e uygun şekilde iletebilirsiniz. Başvurunuz en geç 30 gün içinde cevaplanır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "note",
+          "text": "Ziyaretçi kimliği adınızı veya e-postanızı içermediği için, bir başvuruda size ait ölçüm kayıtlarını bulabilmemiz için tarayıcınızdaki kimliği bize iletmeniz gerekebilir. Kimliği tarayıcıdan sildiyseniz eski kayıtları sizinle eşleştirmemiz mümkün olmayabilir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "uygulama",
+      "heading": "12. Chaput uygulaması",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Bu bildirim yalnızca web sitesini kapsar. Chaput mobil uygulamasında kullanılan analitik, bildirim ve reklam ölçümü araçları (ör. Firebase, Meta, TikTok) ve bunların hukuki sebepleri [Gizlilik Politikası](doc:privacy)'nda anlatılır. Mağazalardaki gizlilik beyanlarının özeti için [Uygulama Mağazası Gizlilik Özetleri](doc:store-privacy) sayfasına bakabilirsiniz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "degisiklikler",
+      "heading": "13. Değişiklikler",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Bu bildirimi zaman zaman güncelleyebiliriz. Güncel hâli her zaman bu sayfada yayımlanır. Web sitesinde kullanılan kayıtların türünde esaslı bir değişiklik olursa bu değişikliği uygulamaya başlamadan önce bu sayfada duyururuz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    }
+  ]
+}

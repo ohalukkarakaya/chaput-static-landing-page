@@ -1,0 +1,449 @@
+{
+  "title": "Katılım ve Hesap Onayı",
+  "description": "Chaput'ta kadın ve erkek hesapların katılım adımları, erkek hesapların 3 kadın kullanıcının onayıyla açılması, süreler ve kişisel veriler.",
+  "summary": "Bu belge, Chaput'a katılırken hangi adımlardan geçtiğinizi ve erkek hesapların kadın kullanıcıların onayıyla nasıl açıldığını anlatır. Yeni kayıt olan herkes, onay bekleyen erkek kullanıcılar ve başvuruları değerlendiren kadın kullanıcılar için hazırlanmıştır.",
+  "highlights": [
+    "Kadın hesaplar, profil fotoğrafı ve en az bir galeri fotoğrafı yüklendikten sonra onay beklemeden açılır.",
+    "Erkek hesaplar 3 kadın kullanıcı onaylayana kadar beklemede kalır ve bu sürede uygulamada görünmez.",
+    "Erkek hesap 2 ay içinde onaylanmazsa e-postayla bilgi verilir, hesap ve fotoğraflar kalıcı olarak silinir; yeniden başvurulabilir.",
+    "Chaput kimlik veya yüz doğrulaması yapmaz; onay, adayın güvenilir olduğuna dair bir güvence sayılmaz.",
+    "Gerçeğe aykırı cinsiyet beyanı veya başkasının fotoğrafını kullanmak hesabın kapatılma nedenidir.",
+    "Başvuruları değerlendiren kadın kullanıcılar aday fotoğraflarını kaydedemez ve paylaşamaz."
+  ],
+  "sections": [
+    {
+      "id": "kapsam",
+      "heading": "1. Bu belgenin kapsamı",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Bu belge, GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ (\"Chaput\", \"biz\") tarafından sunulan Chaput uygulamasına katılım adımlarını ve erkek hesapların onay sürecini anlatır. Bu belge [Kullanıcı Sözleşmesi](doc:terms)'nin bir parçasıdır. Katılım ve hesap onayı konusunda bu belgedeki ayrıntılı kurallar uygulanır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Chaput'u kullanmak için 15 yaşını doldurmuş olmanız gerekir. Uygulama 15 yaşından küçüklerin kayıt olmasına izin vermez. 15–17 yaş arasındaki kullanıcılar reşit değildir ve hizmeti velilerinin bilgisi dahilinde kullandıkları kabul edilir. Reşit olmayanların güvenliğine ilişkin kurallar [Çocuk Güvenliği Standartları](doc:children) belgesindedir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "neden",
+      "heading": "2. Bu katılım modeli neden var?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Chaput, kadınların yön verdiği bir sosyal ağdır. Amacımız, kadın kullanıcıların kendilerini güvende hissettiği bir topluluk kurmaktır. Bu nedenle erkek hesaplar, topluluğa katılmadan önce kadın kullanıcıların onayından geçer.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Bu modelin meşru amacı topluluk güvenliğidir. Sahte hesap, taciz ve istenmeyen iletişim riskini azaltmayı hedefler. Süreç bu amaçla sınırlıdır: onay yalnızca hesabın uygulama içinde görünür olup olmayacağını ve etkileşim kurup kuramayacağını belirler. Değerlendirmede adayın profil fotoğrafı, galeri fotoğrafları ve temel profil bilgileri kullanılır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "ortak-adimlar",
+      "heading": "3. Herkes için geçerli kayıt adımları",
+      "blocks": [
+        {
+          "type": "ol",
+          "text": "",
+          "items": [
+            "Adınızı, kullanıcı adınızı, doğum tarihinizi ve cinsiyetinizi (kadın veya erkek) bildirirsiniz.",
+            "E-posta adresinize gönderilen 6 haneli doğrulama kodunu yazarsınız. Chaput şifre kullanmaz. Kod 10 dakika geçerlidir.",
+            "Kullanıcı Sözleşmesi, Gizlilik Politikası, KVKK Aydınlatma Metni, Açık Rıza Metni ve Topluluk Kuralları'nı onaylarsınız.",
+            "Bir profil fotoğrafı yüklersiniz.",
+            "Profil galerinize en az 1, en fazla 4 fotoğraf yüklersiniz."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Fotoğraflar yalnızca cihazınızın galerisinden seçilir. Chaput kamera, konum veya rehber erişimi istemez. Kayıt ve hesap güvenliğiyle ilgili ayrıntılar [Kullanıcı Sözleşmesi](doc:terms)'ndedir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "kadin-hesaplar",
+      "heading": "4. Kadın hesaplar",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Profil fotoğrafı ve en az bir galeri fotoğrafı yüklendiğinde hesap hemen açılır. Onay beklenmez.",
+            "Kadın kullanıcılar başka profillerde chaput başlatırken günlük bir sınıra tabi değildir.",
+            "Kadın kullanıcılar onay bekleyen erkek başvurularını değerlendirebilir. Değerlendirme yapmak zorunlu değildir."
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "erkek-hesaplar",
+      "heading": "5. Erkek hesaplar ve onay süreci",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Erkek olarak kayıt olan yeni hesaplar, topluluğa açılmadan önce aşağıdaki aşamalardan geçer.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Aşama",
+            "Ne olur?"
+          ],
+          "rows": [
+            [
+              "Fotoğraf",
+              "Profil fotoğrafınızı yüklersiniz."
+            ],
+            [
+              "Galeri",
+              "Galerinize en az 1, en fazla 4 fotoğraf yüklersiniz."
+            ],
+            [
+              "Onay bekliyor",
+              "Başvurunuz kadın kullanıcıların değerlendirmesine açılır. Bu sürede uygulamada görünmezsiniz."
+            ],
+            [
+              "Onaylandı",
+              "3 kadın kullanıcı onay verdiğinde hesabınız açılır ve Chaput'u diğer kullanıcılar gibi kullanabilirsiniz."
+            ],
+            [
+              "Süresi doldu",
+              "2 ay içinde onaylanmazsanız hesabınız ve fotoğraflarınız kalıcı olarak silinir (bkz. 7. bölüm)."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Hesabın açılması için **3 kadın kullanıcının onayı** gerekir. Bir kullanıcının onay vermemesi başvurunuzu tek başına reddetmez. Başvuru ya 3 onaya ulaşır ya da süresi dolar. Yöneticinin rolü 8. bölümde anlatılmıştır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Bu onay sistemi yürürlüğe girmeden önce açılmış hesaplar, yeniden onay sürecine alınmadan kullanılmaya devam edebilir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "onay-beklerken",
+      "heading": "6. Onay beklerken",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Başvurunuz onay beklerken hesabınız diğer kullanıcılara kapalıdır. Bu sürede:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Aramalarda ve önerilen kullanıcılar arasında görünmezsiniz.",
+            "Profiliniz, chaput'larınız ve ilanlarınız diğer kullanıcılara gösterilmez.",
+            "Chaput bırakamaz, cevap yazamaz, ilanlara başvuramaz ve diğer kullanıcılarla etkileşim kuramazsınız.",
+            "Başka kullanıcılara sizinle ilgili bildirim gitmez."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "**\"Beni onayla\" davet bağlantısı:** Tanıdığınız bir kadına, uygulamadaki size özel davet bağlantısını (https://chaput.app/approve/ ile başlar) gönderebilirsiniz. Bağlantıyı açan kadın kullanıcı, Chaput hesabıyla başvurunuzu görebilir ve değerlendirebilir. Verdiği onay, gereken 3 onaydan biri sayılır. Bağlantıyı yalnızca tanıdığınız kişilerle paylaşın. Bağlantıyı yabancılara toplu olarak göndermek veya kimseyi onay vermeye zorlamak yasaktır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "sure-dolmasi",
+      "heading": "7. 2 ay içinde onaylanmazsa",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Hesabınız 2 ay içinde 3 onaya ulaşmazsa başvurunuzun süresi dolar.",
+            "Kayıtlı e-posta adresinize, başvurunuzun sona erdiğini bildiren bir e-posta gönderilir.",
+            "Hesabınız ve yüklediğiniz tüm fotoğraflar kalıcı olarak silinir. Silinen hesap geri getirilemez.",
+            "İsterseniz daha sonra yeniden kayıt olup yeni bir başvuru başlatabilirsiniz."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Silme sonrası hangi kayıtların ne kadar süre tutulabileceği [Hesap Silme ve Veri Silme](doc:deletion) belgesinde anlatılmıştır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "yonetici",
+      "heading": "8. Yöneticinin rolü",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Chaput yöneticileri gerektiğinde bir başvuruyu doğrudan onaylayabilir.",
+            "Başvuruda gerçeğe aykırı bilgi, başkasına ait fotoğraf veya kurallara aykırı içerik tespit edilirse yöneticiler başvuruyu reddedebilir ve hesabı kapatabilir.",
+            "Kurallara aykırılık nedeniyle kapatılan hesapların e-posta adresi ve kullanıcı adı, yeniden kayıt olunmasını önlemek için yasak sürdüğü sürece engel listesinde tutulabilir."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Yönetici kararlarının nasıl verildiği ve bunlara nasıl itiraz edebileceğiniz [İçerik Moderasyonu ve Şikâyet](doc:moderation) belgesindedir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "degerlendiren-sorumluluk",
+      "heading": "9. Başvuruları değerlendiren kadın kullanıcıların sorumlulukları",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Bir başvuruyu değerlendirdiğinizde topluluğun güvenliği için karar vermiş olursunuz. Bu nedenle aşağıdaki kurallara uymanız gerekir:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Oyunuzu dürüstçe verin. Kararınızı topluluk güvenliğine göre verin. Etnik köken, din, engellilik veya benzeri kişisel özelliklere dayalı önyargıyla karar vermeyin.",
+            "Aday fotoğraflarını ekran görüntüsü alarak veya başka bir yolla **kaydetmeyin, paylaşmayın ve uygulama dışına çıkarmayın**.",
+            "Adayların fotoğrafları hakkında uygulama içinde veya dışında alay eden, aşağılayan yorumlar yapmayın.",
+            "Onay vermek için para, hediye veya başka bir karşılık istemeyin ve kabul etmeyin.",
+            "Bir başvuruda sahte fotoğraf, başkasının fotoğrafı veya gerçeğe aykırı cinsiyet beyanı fark ederseniz uygulama içinden raporlayın."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "note",
+          "text": "Onay vermeniz, adayın güvenilir biri olduğuna dair bir güvence anlamına gelmez. Chaput kimlik doğrulaması yapmaz. Onaylı hesaplarla iletişimde de kendi güvenliğinize dikkat edin. Rahatsız edici bir durumda kişiyi engelleyin ve raporlayın.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Bu kurallara uyulmazsa [Topluluk Kuralları](doc:community) ve [İçerik Moderasyonu ve Şikâyet](doc:moderation) belgelerindeki önlemler uygulanabilir. Aday fotoğraflarının izinsiz paylaşılması, kişisel verilerin hukuka aykırı olarak yayılması sayılabilir ve hukuki ya da cezai sorumluluk doğurabilir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "beyan",
+      "heading": "10. Cinsiyet ve fotoğraf beyanı",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Chaput, kayıtta bildirdiğiniz cinsiyete ve yüklediğiniz fotoğraflara dayanarak çalışır. Bu bilgilerin doğru olması topluluğun güvenliği için gereklidir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Kayıtta gerçeğe aykırı cinsiyet beyan etmek hesabın kapatılma nedenidir.",
+            "Başkasına ait fotoğraf kullanmak, başka birini taklit etmek veya kimliğinizi gizlemek için yanıltıcı fotoğraf yüklemek hesabın kapatılma nedenidir.",
+            "Profil ve galeri fotoğraflarınız sizi göstermeli ve [Topluluk Kuralları](doc:community)'na uygun olmalıdır."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "note",
+          "text": "Chaput kimlik belgesi kontrolü, yüz tanıma veya selfie doğrulaması yapmaz. Cinsiyet ve yaş bilgisi kullanıcının kendi beyanına dayanır. Bu nedenle onay süreci sahte hesap riskini azaltır ama tamamen ortadan kaldıramaz. Şüphelendiğiniz hesapları uygulama içinden raporlayın.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "onay-sonrasi",
+      "heading": "11. Onaylandıktan sonra erkek kullanıcılardan beklentiler",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Onaylanan erkek kullanıcılar, [Topluluk Kuralları](doc:community)'nın tamamına ek olarak aşağıdaki beklentilere uymalıdır:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "**Rıza:** Karşınızdaki kişi açıkça istemedikçe kişisel ya da cinsel içerikli konuşmaya geçmeyin. Cinsel içerikli fotoğraf veya ifade göndermeyin.",
+            "**Israr etmeme:** Bir chaput 24 saat içinde cevaplanmazsa arşive düşer. Cevap gelmemesini bir cevap olarak kabul edin. Aynı kişiye tekrar tekrar chaput bırakmayın. Başka hesaplar veya ilan başvurusu yazışmaları üzerinden ulaşmaya çalışmayın.",
+            "**İlk chaput'ta sınırlara saygı:** İlk chaput'ta görünüş hakkında yorum yapmaktan, iltifatta ısrar etmekten, telefon numarası veya başka platform hesabı istemekten kaçının.",
+            "**Engel ve kısıtlamaya saygı:** Bir kullanıcı sizi engellediyse veya kısıtladıysa onunla başka yollardan iletişim kurmaya çalışmayın.",
+            "**Reşit olmayanlar:** 15–17 yaş arasındaki kullanıcılarla cinsel içerikli veya istismar amaçlı her türlü iletişim kesinlikle yasaktır. Bu tür durumlarda hesap kalıcı olarak kapatılabilir ve durum yetkili makamlara bildirilebilir. Ayrıntılar [Çocuk Güvenliği Standartları](doc:children) belgesindedir."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Erkek kullanıcılar için günlük ücretsiz chaput başlatma sınırı vardır. Bu sınır ve ücretli seçenekler [Abonelik ve Satın Alma Şartları](doc:subscriptions) belgesinde anlatılmıştır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "ilan-hedef-kitle",
+      "heading": "12. İlanlarda \"yalnızca kadınlar / yalnızca erkekler\" seçeneği",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "İlan verirken hedef kitle olarak \"yalnızca kadınlar\", \"yalnızca erkekler\" veya \"herkes\" seçilebilir. Uygulamada \"yalnızca kadınlar\" ilanını yalnızca kadın kullanıcılar, \"yalnızca erkekler\" ilanını yalnızca erkek kullanıcılar görebilir ve bu ilanlara başvurabilir. Bu tür ilanları da yalnızca o cinsiyetteki kullanıcılar oluşturabilir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "İlanlar chaput.app web sitesinde de herkese açık olarak yayımlanır. Web sayfasında ilan sahibinin kimliği gösterilmez ve iletişim bilgileri gizlenir. Hedef kitle web sayfasında yalnızca bir etiket olarak görünür. Ayrıntılar için [İlan Kuralları](doc:listings) belgesine bakın.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "kisisel-veriler",
+      "heading": "13. Onay sürecinde kişisel veriler",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Aşağıdaki tablo, katılım ve onay sürecinde hangi verinin kimler tarafından görüldüğünü ve ne kadar süre tutulduğunu özetler. Tabloda geçen \"KVKK\", 6698 sayılı Kişisel Verilerin Korunması Kanunu'dur.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Veri",
+            "Kim görür?",
+            "Amaç ve hukuki sebep",
+            "Süre"
+          ],
+          "rows": [
+            [
+              "Cinsiyet beyanı",
+              "Chaput yetkilileri. Diğer kullanıcılar bunu dolaylı olarak, onay süreci ve ilan hedef kitlesi üzerinden öğrenebilir.",
+              "Katılım akışını ve ilan hedef kitlesini belirlemek. KVKK m.5/2-c: sözleşmenin kurulması ve ifası.",
+              "Hesap açık kaldığı sürece."
+            ],
+            [
+              "Onay bekleyen erkek adayın profil ve galeri fotoğrafları, temel profil bilgileri",
+              "Başvuruyu değerlendiren kadın kullanıcılar ve Chaput yetkilileri. Adayla arasında engelleme bulunan kullanıcılar başvuruyu görmez.",
+              "Başvurunun değerlendirilmesi ve topluluk güvenliği. KVKK m.5/2-c ve m.5/2-f: meşru menfaat.",
+              "Onaylanırsa hesap açık kaldığı sürece. 2 ay içinde onaylanmazsa hesapla birlikte kalıcı olarak silinir."
+            ],
+            [
+              "Değerlendirme oyları",
+              "Chaput yetkilileri.",
+              "Onay sayısını hesaplamak ve kötüye kullanımı tespit etmek. KVKK m.5/2-c ve m.5/2-f.",
+              "Hesap açık kaldığı sürece. Sonrası için [Hesap Silme ve Veri Silme](doc:deletion)."
+            ],
+            [
+              "E-posta adresi ve bilgilendirme e-postaları",
+              "Chaput ve e-posta gönderim hizmet sağlayıcısı.",
+              "Doğrulama kodu ve başvurunun sona erdiğine dair bilgilendirme. KVKK m.5/2-c.",
+              "Hesap açık kaldığı sürece. Sonrası için [Hesap Silme ve Veri Silme](doc:deletion)."
+            ],
+            [
+              "Davet bağlantısı (hesabınıza özel tanımlayıcı içerir)",
+              "Bağlantıyı paylaştığınız kişiler.",
+              "Tanıdığınız birinin başvurunuzu değerlendirebilmesi. KVKK m.5/2-c.",
+              "Hesabınız silindiğinde bağlantı işlevini yitirir."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Chaput, onay sürecinde yüz tanıma veya biyometrik analiz yapmaz. Fotoğraflar yalnızca kullanıcıların görsel değerlendirmesi için gösterilir. Verilerin yurt dışına aktarımı, saklama süreleri ve haklarınız hakkında ayrıntılı bilgi [Gizlilik Politikası](doc:privacy) ve [KVKK Aydınlatma Metni](doc:kvkk) belgelerindedir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "itiraz-iletisim",
+      "heading": "14. İtiraz ve iletişim",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Başvurunuzun reddedilmesine, hesabınızın kapatılmasına veya onay süreciyle ilgili başka bir karara itiraz etmek için [hello@goktigin.com](mailto:hello@goktigin.com) adresine e-posta gönderebilirsiniz. Uygulama içinde ayrı bir itiraz akışı yoktur. İtirazlar 14 gün içinde değerlendirilir.",
+            "Bir kullanıcıyı veya içeriği uygulama içindeki raporlama seçeneğiyle bildirebilirsiniz.",
+            "Reşit olmayanlarla ilgili güvenlik endişelerini [child-safety@goktigin.com](mailto:child-safety@goktigin.com) adresine iletebilirsiniz.",
+            "Kişisel verilerinizle ilgili KVKK başvuruları için [KVKK Aydınlatma Metni](doc:kvkk) belgesindeki başvuru yollarını kullanabilirsiniz. Başvurular en geç 30 gün içinde cevaplanır."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ, Pınarbaşı Mah. Hürriyet Cad. Akdeniz Üniversitesi Uluğbey Ar-Ge 2 No: 3A İç Kapı No: B103 Konyaaltı / Antalya. MERSİS No: 0406072354000001. Vergi No: 4060723540. Web sitesi: [https://chaput.app](https://chaput.app).",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    }
+  ]
+}

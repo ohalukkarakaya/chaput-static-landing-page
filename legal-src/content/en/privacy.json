@@ -1,0 +1,845 @@
+{
+  "title": "Privacy Policy",
+  "description": "What personal data Chaput collects, why it uses it, who it shares it with, how long it keeps it, and how you can use your rights.",
+  "summary": "This policy explains how your personal data is processed when you use the Chaput mobile app and the chaput.app website. It covers what data is collected and not collected, who can see what, which service providers receive data, how long data is kept, and your rights. It is written for all users. Users in Türkiye should also read the KVKK Information Notice.",
+  "highlights": [
+    "We do not collect camera, GPS location, contacts, phone number or face verification data.",
+    "To approve male accounts, their profile and gallery photos are shown to the female users who review them.",
+    "Listing web pages do not show the owner's name, and contact details are masked.",
+    "On iOS, if you do not allow tracking, your advertising ID (IDFA) is not shared. On Android, you can reset or delete your advertising ID.",
+    "Payments are taken by Apple and Google; your card details never reach us.",
+    "You can send requests about your rights to hello@goktigin.com; we reply within 30 days at the latest."
+  ],
+  "sections": [
+    {
+      "id": "kapsam",
+      "heading": "1. This policy and the data controller",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "This Privacy Policy explains how your personal data is processed when you use the Chaput mobile app and the [chaput.app](https://chaput.app) website. **Personal data** is any information that identifies you, on its own or together with other information. **Processing** means any action on that data, such as collecting, storing, using, sharing and deleting it.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "The **data controller** is the party that decides why and how your data is processed. The data controller for Chaput is:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Company name: GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ",
+            "Address: Pınarbaşı Mah. Hürriyet Cad. Akdeniz Üniversitesi Uluğbey Ar-Ge 2 No: 3A İç Kapı No: B103 Konyaaltı / Antalya",
+            "MERSIS No: 0406072354000001",
+            "Tax No: 4060723540",
+            "E-mail: [hello@goktigin.com](mailto:hello@goktigin.com)",
+            "Child safety: [child-safety@goktigin.com](mailto:child-safety@goktigin.com)",
+            "Website: [https://chaput.app](https://chaput.app)"
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "For users in Türkiye, the notice required under Law No. 6698 on the Protection of Personal Data (KVKK) is given separately in the [KVKK Information Notice](doc:kvkk). The two documents are read together. On matters specific to KVKK, the Information Notice prevails. For users in the European Union or the European Economic Area (EU/EEA), this policy also contains the information matching the concepts in the General Data Protection Regulation (GDPR).",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Services such as the Apple App Store, Google Play and ChatGPT (when you connect it with your own account) apply their own privacy policies. The terms of use for the service are in the [User Agreement](doc:terms). The app is available in 11 languages. Legal documents are published in Turkish and English; in app languages other than Turkish, the English version is shown.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "veriler",
+      "heading": "2. Data we collect",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The table below shows the categories of data processed when you use Chaput. You provide some of this data yourself. Some is created automatically as you use the app. Some comes from our service providers.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Data category",
+            "What it includes",
+            "Where it comes from"
+          ],
+          "rows": [
+            [
+              "Account information",
+              "E-mail address, first and last name, username, gender (female or male, as you declare it), date of birth. If you signed up with an invite code, the identity of the user who invited you.",
+              "From you at sign-up"
+            ],
+            [
+              "Login and session",
+              "The 6-digit verification code (OTP) sent to your e-mail, session tokens (digital keys showing you are logged in), records of login and sign-up attempts.",
+              "Automatically when you log in"
+            ],
+            [
+              "Profile",
+              "Profile photo, up to 4 gallery photos, bio (up to 150 characters), social media links (such as Instagram, X, TikTok), the city or country you pick from a list, your profile tree and tree customisations, and whether your profile is public or private.",
+              "From you"
+            ],
+            [
+              "Social connections",
+              "Accounts you follow and accounts that follow you, follow requests, accounts you have blocked or restricted, users suggested to you.",
+              "From your use"
+            ],
+            [
+              "Content and interactions",
+              "Chaputs you start and reply to, replies, whispers, likes, GIFs, listing cards shared inside chaputs, view and read information, chaput share links.",
+              "From you and your use"
+            ],
+            [
+              "Listings",
+              "Title, description, category, city, optional price and area details, up to 4 photos, target audience (women, men or everyone), end date and listing status. Listing applications, listing application messages and listings you have saved.",
+              "From you"
+            ],
+            [
+              "Mini games and tasks",
+              "Your Rock-Paper-Scissors games and results; Code Hunt (a weekly code-finding game) codes, attacks, streaks and rewards; status of onboarding tasks.",
+              "From your use"
+            ],
+            [
+              "Account approval",
+              "For male accounts: the approval stage, reviewers' votes and the invite link. For female accounts: the votes you cast as a reviewer.",
+              "From your use"
+            ],
+            [
+              "Device information",
+              "Device ID created by the app, push token (a code that lets notifications reach your device), platform and language, IDFV (the device ID Apple gives to apps from the same developer), IDFA (iOS advertising ID) if you allowed it, Android advertising ID, IP address, browser or device identification string (user agent), device model, operating system and app version.",
+              "Automatically from your device"
+            ],
+            [
+              "Usage and measurement",
+              "In-app events (such as install, open, sign-up, login, purchase), the campaign or source through which you installed the app (Apple Search Ads and Google Play install referrer information).",
+              "From your device and measurement providers"
+            ],
+            [
+              "Purchases",
+              "Subscription plan (FREE, PLUS, PRO), credit balances, product and transaction IDs, renewal, cancellation and refund status, credits gifted to you. Your card and payment details do not reach us.",
+              "From Apple, Google and RevenueCat"
+            ],
+            [
+              "Notifications and e-mails",
+              "In-app notification records and read status. Verification code and account approval e-mails sent to you.",
+              "From your use"
+            ],
+            [
+              "Support and feedback",
+              "E-mail correspondence; in-app feedback text, any screenshot you attach, e-mail address, device model, operating system and app version; the deletion reason you write when deleting your account.",
+              "From you"
+            ],
+            [
+              "Moderation",
+              "Reports you send and reports made about you (reason and a description of up to 500 characters), review outcome, sanctions applied, block-list records of banned accounts.",
+              "From you, other users and our team"
+            ],
+            [
+              "ChatGPT LinkUp",
+              "Connection permission and authorisation records, listing actions you take through ChatGPT. Processed only if you set up this connection.",
+              "From you"
+            ],
+            [
+              "Website measurement",
+              "A random visitor ID written to your browser's local storage, the page path visited, source and UTM information, referring domain, store button clicks.",
+              "When you visit the website"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "toplanmayanlar",
+      "heading": "3. Data we do not collect",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Chaput does not collect the following data and does not ask for device permissions for them:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "**Camera and microphone:** The app does not access your camera or microphone. You choose photos yourself, only from your own gallery.",
+            "**Location (GPS):** Your device location is not collected. You pick your city from a ready-made list.",
+            "**Contacts:** Your phone contacts are not accessed.",
+            "**Phone number:** Sign-up and login are done by e-mail only.",
+            "**Face and ID verification:** No verification is done by selfie, face recognition or identity document."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "On iOS, the permission to save to your gallery is used only when you want to save the approval image created after account approval to your own gallery. Date of birth and gender are based on what you declare; no identity check is done. You must give this information accurately.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "amaclar",
+      "heading": "4. Purposes and legal grounds",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Personal data may only be processed on a **legal ground** listed in the law. The articles in the table below are the grounds in Article 5(2) of KVKK: (c) entering into and performing a contract, (ç) legal obligation, (d) data the person has made public themselves, (e) establishing, exercising or protecting a right, (f) legitimate interest.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Purpose",
+            "Data used",
+            "Legal ground"
+          ],
+          "rows": [
+            [
+              "Creating accounts, login and session management",
+              "Account, login and session, device ID",
+              "Performance of contract (Art. 5/2-c)"
+            ],
+            [
+              "Running profiles, trees, chaputs, listings and mini games; following, blocking and restricting",
+              "Profile, social connections, content, listing and game data",
+              "Art. 5/2-c; for content you share publicly, Art. 5/2-d"
+            ],
+            [
+              "Male account approval and audience-based access to listings",
+              "Gender, profile and gallery photos, approval votes",
+              "Art. 5/2-c; legitimate interest in keeping the community safe (Art. 5/2-f)"
+            ],
+            [
+              "Sending notifications and e-mails",
+              "E-mail, push token, notification records",
+              "Art. 5/2-c"
+            ],
+            [
+              "Verifying purchases, managing subscriptions and credits, restoring purchases",
+              "Purchase and account data",
+              "Art. 5/2-c; Art. 5/2-ç"
+            ],
+            [
+              "Security and preventing fraud and abuse (disposable e-mail block, attempt limits, block list)",
+              "Account, login, device, IP address, moderation data",
+              "Art. 5/2-f; Art. 5/2-ç"
+            ],
+            [
+              "Reviewing reports and enforcing the Community Guidelines",
+              "Content, moderation and account data",
+              "Art. 5/2-c; Art. 5/2-e; Art. 5/2-f"
+            ],
+            [
+              "Analytics and improving the service",
+              "Usage and measurement, device information",
+              "Legitimate interest (Art. 5/2-f); Art. 5/2-c for technical data needed to run the service"
+            ],
+            [
+              "Measuring promotional campaigns and ad spend, campaign attribution (finding out which campaign led to an install)",
+              "Usage and measurement, device information, hashed e-mail, advertising ID if permitted",
+              "Legitimate interest (Art. 5/2-f); Art. 5/2-c as a supporting ground"
+            ],
+            [
+              "Answering support requests and feedback",
+              "Support and feedback data",
+              "Art. 5/2-c; Art. 5/2-f"
+            ],
+            [
+              "Responding to legal requests, keeping records and handling disputes",
+              "Relevant records",
+              "Art. 5/2-ç; Art. 5/2-e"
+            ],
+            [
+              "Measuring website visits",
+              "Website measurement data",
+              "Art. 5/2-f"
+            ],
+            [
+              "Keeping limited records after account deletion",
+              "Deletion record, restore record, block list",
+              "Art. 5/2-e; Art. 5/2-f"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Details of report and sanction procedures are in the [Content Moderation and Reporting](doc:moderation) document.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "**Explicit consent:** The [Explicit Consent Text](doc:consent) is used as an additional, precautionary ground for cases where the legal grounds above cannot apply. You can withdraw your consent by writing to [hello@goktigin.com](mailto:hello@goktigin.com). Withdrawal does not affect processing done before that date. After withdrawal, processing based on consent stops. Processing based on other legal grounds continues as the law allows.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "You can object to processing based on legitimate interest ([Your rights](doc:privacy#haklar)). If you are in the EU or EEA, these grounds match the contract, legal obligation, legitimate interest and consent grounds in Article 6 of the GDPR.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "hesap-onayi",
+      "heading": "5. Approval process for male accounts",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Chaput is a social network shaped by women. For this reason, new accounts registered as male must be approved by female users before they join the community. The full process is described in the [Admission and Account Approval](doc:admission) document. Only the data processing side is summarised here.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ol",
+          "text": "",
+          "items": [
+            "The male user adds a profile photo and at least one gallery photo (the gallery can hold up to 4 photos).",
+            "These photos and the basic profile information needed for review are shown to female users authorised as reviewers. Users who have blocked the candidate, or been blocked by the candidate, do not see the candidate.",
+            "An account that receives approval from three female reviewers is approved. Reviewers' votes are recorded. The Chaput team can also approve an account.",
+            "The candidate can share a personal invite link with a female friend they know. A female user who opens the link can review the candidate."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Accounts waiting for approval are not visible to other users in search, suggestions, profiles, chaputs, notifications or listings. An application not approved within two calendar months expires. In that case you are informed by e-mail, and then the account and photos are permanently deleted.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Female users also add a profile photo and a gallery photo at sign-up, but they do not go through the approval process. Reviewers may use the photos they see only for review. Saving these photos or sharing them with others is forbidden under the [Community Guidelines](doc:community).",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "gorunurluk",
+      "heading": "6. What is visible and who sees it",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Chaput is a social network. Some of what you share is visible to other users, depending on the settings you choose.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "**Profile:** New accounts start as private profiles. With a private profile, you approve follow requests. You can make your profile public in settings; anyone can follow a public profile. Basic information such as your name, username and profile photo may appear in search and suggestions even if your profile is private.",
+            "**Chaputs and replies:** A chaput conversation can be seen by users who follow at least one of the two sides. A chaput with no reply is archived after 24 hours.",
+            "**Hidden chaput:** The sender's identity is visible only to the recipient. Other users do not see who the sender is.",
+            "**Whisper:** Only the two sides of the conversation see it. The content is hidden from other users.",
+            "**Read receipts:** The other side may be shown that you have read a conversation.",
+            "**Share links:** When a profile or chaput link (e.g. chaput.app/u/...) is shared, the link preview may show the name, username, profile photo or a short summary of the content. Anyone who receives the link can see this preview.",
+            "**Listing applications:** A listing application conversation is only between the applicant and the listing owner and does not appear in the tree. When the listing owner gives the first reply, the two sides automatically follow each other. Only you can see the listings you save.",
+            "**Listings in the app:** In the app, a listing with the audience “women” can be seen and applied to only by women, and one with the audience “men” only by men.",
+            "**Listing web pages:** Listings are published on public pages on chaput.app. These pages show the title, the description with contact details masked, city, price, preview-size photos, the audience label and the end date. Listings with a restricted audience are also visible on the web. The listing owner's name, username and profile are not shown on the web; only a “woman”, “approved man” or “member” badge is shown. Details in the description such as e-mail, phone number, IBAN, web address and @username are hidden with “•••”.",
+            "**Search engines:** Listing pages may appear in search engines and are reported to Bing and Yandex through IndexNow. Listings marked “found” are removed from lists, and their page stays up marked “not accepting applications”. Expired listing pages may keep appearing in search results. A deleted listing may stay in search engines' cache for a while; we cannot control this. Details are in the [Listing Rules](doc:listings) document.",
+            "**Blocking and restricting:** Blocking limits two accounts from seeing and interacting with each other in the app. The profile and content of accounts that break the Community Guidelines may be hidden from other users."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "note",
+          "text": "Private profiles, Hidden chaputs and whispers limit how visible content is to other users. Authorised Chaput team members can access this content for report reviews, security and legal obligations. We cannot technically stop other users from taking screenshots.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "ucuncu-taraflar",
+      "heading": "7. Service providers and other recipients",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "We do not sell your personal data for money. To run the service, we share data with the providers below, limited to the stated purpose. Some providers process data on our instructions. Others, such as app stores and ad platforms, also apply their own privacy policies.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Provider",
+            "Purpose",
+            "Data shared"
+          ],
+          "rows": [
+            [
+              "Google Firebase Analytics",
+              "Statistical measurement of app use and improving the service",
+              "In-app events, device and app information, Firebase app instance ID; advertising ID if the operating system allows it"
+            ],
+            [
+              "Google Firebase Cloud Messaging",
+              "Delivering notifications to your device",
+              "Push token, notification content"
+            ],
+            [
+              "Meta (Facebook SDK)",
+              "Ad measurement and campaign attribution",
+              "App events (such as install, open, purchase), device and app information, IP address. The SDK is configured not to collect the advertising ID."
+            ],
+            [
+              "TikTok Business SDK",
+              "Ad measurement and campaign attribution",
+              "App events, device and app information, IP address; advertising ID if the operating system allows it"
+            ],
+            [
+              "Snap (Conversions API, from our server)",
+              "Ad measurement and campaign attribution",
+              "Install, sign-up, login and purchase events; e-mail hashed with SHA-256; IDFV; IDFA if you gave ATT permission; IP address; user agent; device information"
+            ],
+            [
+              "Apple Search Ads",
+              "Measuring whether the app was installed from an Apple Search Ads campaign",
+              "Attribution token and campaign information provided by Apple"
+            ],
+            [
+              "Google Play Install Referrer",
+              "Identifying the install source on Android",
+              "Install referrer information"
+            ],
+            [
+              "RevenueCat",
+              "Purchase verification, subscription and credit management",
+              "User ID, product and transaction IDs, subscription status"
+            ],
+            [
+              "Apple App Store and Google Play",
+              "App distribution, payment, subscriptions and refunds",
+              "Transactions made with your store account (this data is processed directly by the store)"
+            ],
+            [
+              "Resend",
+              "Sending e-mails (verification codes, account approval notices)",
+              "E-mail address, e-mail content"
+            ],
+            [
+              "Cloudflare",
+              "Serving and protecting listing pages and share previews",
+              "IP address, browser information, requested page"
+            ],
+            [
+              "GitHub Pages",
+              "Hosting the promotional website",
+              "IP address, browser information"
+            ],
+            [
+              "IndexNow (Bing, Yandex)",
+              "Notifying search engines of new or updated listing pages",
+              "Only the listing page address"
+            ],
+            [
+              "OpenAI (ChatGPT LinkUp)",
+              "Only if you connect it: searching, creating and managing listings through ChatGPT",
+              "Listing information you request; contact details are masked"
+            ],
+            [
+              "Hosting and infrastructure providers",
+              "Keeping servers, the database and uploaded files",
+              "Data processed in the service"
+            ],
+            [
+              "Booking page provider",
+              "Booking the optional help call in the account deletion flow",
+              "Information you enter yourself on the booking page"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The separate terms for the ChatGPT LinkUp connection are published at [chaput.app/chatgpt-legal](https://chaput.app/chatgpt-legal/). A summary of the privacy labels in the stores is in the [App Store Privacy Summaries](doc:store-privacy) document.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "In addition, data may be shared with authorised public authorities, courts and law enforcement to the extent the law requires, and with legal advisers and auditors when needed. In cases such as a company merger or transfer, data may be transferred to the acquiring party in line with this policy.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "olcum-tercihleri",
+      "heading": "8. Advertising ID and your measurement choices",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "An **advertising ID** is a code the operating system assigns to your device and that is used for ad measurement. On iOS it is called IDFA; on Android it is called the advertising ID. You control the following measurement settings:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "**iOS:** After the intro screens, the app asks for your permission with the App Tracking Transparency (ATT) prompt. If you do not allow it, the IDFA is not accessed. You can change your choice at any time with the “Allow Apps to Request to Track” setting under Settings > Privacy & Security > Tracking.",
+            "**Android:** You can reset or delete your advertising ID under Settings > Privacy > Ads (on some devices, Settings > Google > Ads). If you delete it, apps cannot access your advertising ID.",
+            "**Notifications:** You can turn off notification permission in your device settings at any time.",
+            "**Objection:** You can object to analytics and measurement processing based on legitimate interest by writing to [hello@goktigin.com](mailto:hello@goktigin.com).",
+            "**Website:** The website does not use third-party advertising cookies. For its own measurement it uses a pseudonymous visitor ID. You can stop this measurement by clearing or blocking your browser's local storage. Details are in the [Website Cookie and Local Storage Notice](doc:cookies) document."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "note",
+          "text": "On iOS, if you do not allow tracking, the IDFA is not shared. Your e-mail address is not sent in readable form for measurement; it is converted into a hash code using SHA-256 before it is sent.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "yurt-disi",
+      "heading": "9. Transfers abroad",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Google (Firebase), Meta, TikTok, Snap, RevenueCat, Resend, Cloudflare, GitHub and Apple are providers that process data abroad. If you connect ChatGPT LinkUp, the related data is transferred to OpenAI. Our servers and hosting providers may also be located abroad.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Transfers abroad rely on the **appropriate safeguards** in Article 9 of KVKK. The main safeguard is the standard contract announced by the Personal Data Protection Board. The standard contract is notified to the Personal Data Protection Authority within the period set by law. In exceptional cases where an appropriate safeguard cannot be put in place, the occasional transfer grounds in KVKK Art. 9/6 (e.g. the transfer being necessary to perform a contract, or needed to establish, exercise or protect a right) and your explicit consent are used as additional grounds.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "For transfers from the EU or EEA to Türkiye or other countries, the appropriate safeguards required by applicable law are also relied on.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "saklama",
+      "heading": "10. Retention periods",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "We keep data for as long as needed for the purpose it was processed for and for the periods required by law. When the period ends, the data is deleted, destroyed or anonymised. Anonymising means making data impossible to link to any person ever again.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Data",
+            "Retention period"
+          ],
+          "rows": [
+            [
+              "Verification code (OTP)",
+              "Valid for 10 minutes; up to 5 attempts. An expired code cannot be used."
+            ],
+            [
+              "Session tokens",
+              "The access token is valid for 5 minutes, the refresh token for 30 days."
+            ],
+            [
+              "Account, profile, content, listing and game data",
+              "As long as your account is open. Content you delete one by one is deleted right away; the rest is deleted when the account is deleted."
+            ],
+            [
+              "Unanswered chaput",
+              "Archived after 24 hours; stays in the archive as long as the account is open."
+            ],
+            [
+              "Expired listings or listings marked “found”",
+              "As long as your account is open. When the account is deleted, listings and their photos are deleted."
+            ],
+            [
+              "Male account waiting for approval",
+              "If not approved, the account and photos are permanently deleted after 2 calendar months, with notice by e-mail."
+            ],
+            [
+              "Report records",
+              "Deleted when the reporting account or the reported account is deleted."
+            ],
+            [
+              "Deletion record (e-mail, name, username, gender, deletion reason, date details)",
+              "Up to 2 years, to defend against legal claims and to stop banned accounts from being reopened."
+            ],
+            [
+              "Purchase restore record (e-mail with plan and credit information)",
+              "Up to 1 year, so your subscription and credits can be restored if you sign up again with the same e-mail."
+            ],
+            [
+              "Block list of banned accounts (e-mail, username, name)",
+              "For as long as the ban lasts."
+            ],
+            [
+              "In-app feedback and screenshots",
+              "The link to the account is removed when the account is deleted; the record may be kept for as long as needed for review and improving the service."
+            ],
+            [
+              "Measurement event records",
+              "The link to the account is removed when the account is deleted. Data in providers' own systems is kept according to that provider's retention settings."
+            ],
+            [
+              "Payment and billing records",
+              "Kept by Apple, Google and the payment infrastructure, according to these companies' policies and the law."
+            ],
+            [
+              "Traffic and access logs (Law No. 5651 on Regulating Internet Publications) and commercial records",
+              "For the periods required by law."
+            ],
+            [
+              "Website visitor ID",
+              "In your browser, until you delete it."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Where a crime is suspected, the necessary information may be kept regardless of the periods above, to be passed on to the competent authorities.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "silme",
+      "heading": "11. Freezing and deleting your account",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**Freezing** hides your account temporarily and can be undone. **Deleting** is started from Settings. Before deletion, you are offered an optional, free, 10-minute help call. To delete, you are asked to write a reason between 12 and 500 characters long.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Deletion happens immediately and cannot be undone. Your profile, photos, chaputs and replies, listings and listing photos, follow connections, notifications and report records are deleted. After deletion, only the limited records in the [Retention periods](doc:privacy#saklama) table are kept. Deleting your account does not automatically cancel your store subscription; you must cancel it through Apple or Google ([Subscription and Purchase Terms](doc:subscriptions)). Details are in the [Account Deletion and Data Deletion](doc:deletion) document.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "guvenlik",
+      "heading": "12. Security",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "We take technical and organisational measures to protect your data. Some of them are:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Passwordless login: each time you log in, a code valid for 10 minutes with up to 5 attempts is sent to your e-mail.",
+            "Using short-lived session tokens and limiting sign-up and login attempts.",
+            "Blocking sign-ups with disposable (temporary) e-mail addresses.",
+            "Role-based access to the admin panel: only authorised team members can review reports and apply sanctions.",
+            "Using encrypted connections between the app and our servers.",
+            "Not storing card and payment details.",
+            "Masking contact details on public listing pages."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "No system is completely risk-free. Keep your e-mail account secure and do not share your verification code with anyone. If a data breach happens, the Board and affected people are notified as required by KVKK Art. 12 and related law.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "cocuklar",
+      "heading": "13. Children and teens",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "People under 15 cannot use Chaput, and the app does not allow sign-up under age 15. If we learn that an account belongs to someone under 15, the account is closed and its data is deleted.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Users aged 15 to 17 are minors. These users are treated as using the service with their parents' or guardians' knowledge. Parents and guardians can send requests about their children's data to [hello@goktigin.com](mailto:hello@goktigin.com). For child safety reports, you can use [child-safety@goktigin.com](mailto:child-safety@goktigin.com). Details are in the [Child Safety Standards](doc:children) document.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "haklar",
+      "heading": "14. Your rights",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Under Article 11 of KVKK, you have the right to:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Find out whether your personal data is processed.",
+            "Ask for information about it if it has been processed.",
+            "Find out the purpose of processing and whether the data is used in line with that purpose.",
+            "Know the third parties in Türkiye or abroad to whom the data is transferred.",
+            "Ask for incomplete or incorrectly processed data to be corrected.",
+            "Ask for the data to be deleted or destroyed under the conditions in KVKK Art. 7.",
+            "Ask for corrections, deletions and destructions to be notified to the third parties the data was transferred to.",
+            "Object to an outcome against you that results only from analysis of the processed data by automated systems.",
+            "Claim compensation if you suffer damage because of unlawful processing."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Account approval is given through female users' votes. Sanctions applied after reports are decided by our team's review. Some actions, such as deleting applications whose approval period has expired, blocking sign-ups with disposable e-mail addresses and attempt limits, are applied automatically according to rules set in advance. You can send an objection about any of these actions to [hello@goktigin.com](mailto:hello@goktigin.com); a team member will review it.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "If you are outside Türkiye, especially in the EU or EEA, you also have, to the extent of applicable law, the rights to access, correct and delete your data, restrict processing, receive your data in a portable format, object to processing, withdraw your consent, and complain to the data protection authority in your country.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "You can do some things directly in the app: edit your profile, delete your content, make your profile private, block or restrict an account, turn off notifications, and freeze or delete your account.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "basvuru",
+      "heading": "15. Requests and contact",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "To use your rights, you can use one of the following methods, in line with the Communiqué on the Procedures and Principles for Applications to the Data Controller:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "By sending an e-mail to [hello@goktigin.com](mailto:hello@goktigin.com) from the e-mail address registered to your Chaput account.",
+            "By sending a written application with your handwritten signature to our company address: Pınarbaşı Mah. Hürriyet Cad. Akdeniz Üniversitesi Uluğbey Ar-Ge 2 No: 3A İç Kapı No: B103 Konyaaltı / Antalya.",
+            "By using registered electronic mail (KEP), a secure electronic signature or a mobile signature."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Your request must include your first and last name, your signature for written requests, your Turkish ID number if you are a Turkish citizen (or your nationality and passport number if you are a foreign national), your address, your e-mail address or phone number if you have one, and the subject of your request. We may ask for more information to confirm that the request is yours.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "We will resolve your request free of charge within 30 days at the latest. If the action involves an additional cost, a fee from the tariff set by the Board may be charged. If your request is rejected, you find the answer insufficient, or no answer is given in time, you can complain to the Personal Data Protection Board within 30 days from the date you learn of the answer, and in any case within 60 days from the date of your request. Details are in the [KVKK Information Notice](doc:kvkk).",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "For other questions about this policy, you can write to [hello@goktigin.com](mailto:hello@goktigin.com).",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "degisiklikler",
+      "heading": "16. Changes",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "We may update this policy as the product or the law changes. We will announce material changes in the app or by e-mail at least 15 days before they take effect. If you do not accept the changes, you can delete your account at any time. The current version of the policy is always on this page; the effective date and last update date are shown at the top of the page.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    }
+  ]
+}

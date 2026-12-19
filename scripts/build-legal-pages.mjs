@@ -1,603 +1,388 @@
+// Builds /legal/, /legal/{tr,en}/ and /legal/{tr,en}/<slug>/ from legal-src/content/{tr,en}/<slug>.json.
+// The JSON is written by legal-src/generator/generate.mjs (Claude API). Document list, groups and dates: legal-src/plan.mjs.
+// Run from the repo root: node scripts/build-legal-pages.mjs
+
 import fs from "node:fs/promises";
 import path from "node:path";
-import { docs, site } from "../legal-src/documents.mjs";
+import { plan, groups, dates, company } from "../legal-src/plan.mjs";
 
 const root = process.cwd();
-const legalRoot = path.join(root, "legal");
-const ogImage = `${site.domain}/assets/images/large-logo.png`;
-const publishedAt = "2026-05-20";
+const domain = "https://chaput.app";
+const ogImage = `${domain}/assets/images/large-logo.png`;
+const CSS_VERSION = "2";
 
-function hrefFor(lang, slug) {
-  return `/legal/${lang}/${slug}/`;
-}
+const t = {
+  tr: {
+    locale: "tr_TR",
+    inLanguage: "tr-TR",
+    other: "en",
+    otherLabel: "English",
+    home: "Ana sayfa",
+    legal: "Yasal belgeler",
+    all: "Tüm belgeler",
+    eyebrow: "Chaput yasal belgeleri",
+    effective: "Yürürlük",
+    updated: "Son güncelleme",
+    short: "Kısaca",
+    toc: "İçindekiler",
+    sections: "bölüm",
+    related: "Diğer belgeler",
+    contactTitle: "Sorunuz mu var?",
+    contactText: "Bu belgeyle ilgili her soru ve talep için bize yazabilirsiniz:",
+    print: "Yazdır / PDF kaydet",
+    indexTitle: "Yasal belgeler",
+    indexLead:
+      "Chaput'u kullanırken geçerli olan sözleşmeler, gizlilik bildirimleri ve kurallar. Her belgenin başında sade bir özet var.",
+    footer: "Göktigin tarafından geliştirildi.",
+    skip: "İçeriğe geç",
+  },
+  en: {
+    locale: "en_US",
+    inLanguage: "en-US",
+    other: "tr",
+    otherLabel: "Türkçe",
+    home: "Home",
+    legal: "Legal",
+    all: "All documents",
+    eyebrow: "Chaput legal documents",
+    effective: "Effective",
+    updated: "Last updated",
+    short: "In short",
+    toc: "Contents",
+    sections: "sections",
+    related: "Other documents",
+    contactTitle: "Questions?",
+    contactText: "Write to us about anything in this document:",
+    print: "Print / save as PDF",
+    indexTitle: "Legal documents",
+    indexLead:
+      "The agreements, privacy notices and rules that apply when you use Chaput. Every document starts with a plain-language summary.",
+    footer: "Made by Göktigin.",
+    skip: "Skip to content",
+  },
+};
 
-function absoluteFor(lang, slug) {
-  return `${site.domain}${hrefFor(lang, slug)}`;
-}
+const companyLabelsEn = {
+  Unvan: "Company",
+  Adres: "Address",
+  "MERSİS No": "MERSIS No",
+  "Vergi No": "Tax No",
+  "E-posta": "E-mail",
+  "Çocuk güvenliği": "Child safety",
+  "Web sitesi": "Website",
+};
 
-function escapeHtml(value) {
-  return value
+const esc = (v) =>
+  String(v ?? "")
     .replaceAll("&", "&amp;")
     .replaceAll("<", "&lt;")
     .replaceAll(">", "&gt;")
     .replaceAll('"', "&quot;");
-}
 
-function normalizeWhitespace(value) {
-  return value.replace(/\s+/g, " ").trim();
-}
+const hrefFor = (lang, slug = "") => `/legal/${lang}/${slug ? `${slug}/` : ""}`;
 
-function trimMetaDescription(value, maxLength = 165) {
-  const normalized = normalizeWhitespace(value);
-  if (normalized.length <= maxLength) return normalized;
-  const truncated = normalized.slice(0, maxLength - 1);
-  const lastBoundary = truncated.lastIndexOf(" ");
-  const safeCutoff = lastBoundary > 110 ? lastBoundary : truncated.length;
-  return `${truncated.slice(0, safeCutoff).trim()}…`;
-}
-
-function footerLinks(lang) {
-  if (lang === "tr") {
-    return [
-      { href: "/legal/", label: "Legal" },
-      { href: "/legal/tr/", label: "Tüm Belgeler" },
-      { href: hrefFor("tr", "privacy"), label: "Gizlilik Politikası" },
-      { href: hrefFor("tr", "terms"), label: "Kullanıcı Sözleşmesi" },
-      { href: hrefFor("tr", "kvkk"), label: "KVKK" },
-    ];
+// **bold** and [text](https://… | mailto:… | doc:slug | doc:slug#id | #id); bare e-mails become links
+function inline(raw, lang) {
+  const value = String(raw ?? "");
+  const re = /\*\*([^*]+)\*\*|\[([^\]]+)\]\(([^)\s]+)\)|([a-z0-9._-]+@[a-z0-9-]+(?:\.[a-z0-9-]+)*\.[a-z]{2,})/gi;
+  let out = "";
+  let i = 0;
+  let m;
+  while ((m = re.exec(value))) {
+    out += esc(value.slice(i, m.index));
+    if (m[1] !== undefined) out += `<strong>${esc(m[1])}</strong>`;
+    else if (m[4] !== undefined) out += `<a href="mailto:${esc(m[4])}">${esc(m[4])}</a>`;
+    else {
+      const [label, dest] = [m[2], m[3]];
+      if (dest.startsWith("doc:")) {
+        const [slug, hash] = dest.slice(4).split("#");
+        out += plan.some((d) => d.slug === slug)
+          ? `<a href="${hrefFor(lang, slug)}${hash ? `#${esc(hash)}` : ""}">${esc(label)}</a>`
+          : esc(label);
+      } else if (/^https:\/\//.test(dest)) out += `<a href="${esc(dest)}" rel="noopener" target="_blank">${esc(label)}</a>`;
+      else if (/^(mailto:|#)/.test(dest)) out += `<a href="${esc(dest)}">${esc(label)}</a>`;
+      else out += esc(label);
+    }
+    i = re.lastIndex;
   }
-
-  return [
-    { href: "/legal/", label: "Legal" },
-    { href: "/legal/en/", label: "All Documents" },
-    { href: hrefFor("en", "privacy"), label: "Privacy Policy" },
-    { href: hrefFor("en", "terms"), label: "Terms" },
-    { href: hrefFor("en", "kvkk"), label: "KVKK Notice" },
-  ];
+  return out + esc(value.slice(i));
 }
 
-function faviconMarkup() {
-  return `
-  <link rel="shortcut icon" href="/favicon.ico">
-  <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-  <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-  <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-  <link rel="manifest" href="/site.webmanifest">`;
+function renderBlock(b, lang) {
+  switch (b.type) {
+    case "p":
+      return `<p>${inline(b.text, lang)}</p>`;
+    case "note":
+      return `<aside class="lg-note">${inline(b.text, lang)}</aside>`;
+    case "ul":
+    case "ol":
+      return `<${b.type}>${(b.items || []).map((x) => `<li>${inline(x, lang)}</li>`).join("")}</${b.type}>`;
+    case "table": {
+      const head = b.head || [];
+      const thead = head.length ? `<thead><tr>${head.map((h) => `<th scope="col">${esc(h)}</th>`).join("")}</tr></thead>` : "";
+      const rows = (b.rows || [])
+        .map((r) => `<tr>${r.map((c, ci) => `<td${head[ci] ? ` data-label="${esc(head[ci])}"` : ""}>${inline(c, lang)}</td>`).join("")}</tr>`)
+        .join("");
+      return `<div class="lg-table"><table>${thead}<tbody>${rows}</tbody></table></div>`;
+    }
+    default:
+      return "";
+  }
 }
 
-function buildSeoTitle(lang, title) {
-  if (title.startsWith(site.brand)) return title;
-  if (lang === "tr") return `${site.brand} ${title}`;
-  return `${site.brand} ${title}`;
+const chevron = `<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg>`;
+
+function head({ lang, title, description, canonical, alternates, type, jsonLd }) {
+  const L = t[lang];
+  return `<!doctype html>
+<html lang="${lang}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>${esc(title)}</title>
+<meta name="description" content="${esc(description)}">
+<meta name="robots" content="index, follow">
+<meta name="theme-color" content="#E6F0E6">
+<link rel="canonical" href="${canonical}">
+${alternates.map(([hl, href]) => `<link rel="alternate" hreflang="${hl}" href="${href}">`).join("\n")}
+<meta property="og:type" content="${type}">
+<meta property="og:locale" content="${L.locale}">
+<meta property="og:title" content="${esc(title)}">
+<meta property="og:description" content="${esc(description)}">
+<meta property="og:url" content="${canonical}">
+<meta property="og:site_name" content="Chaput">
+<meta property="og:image" content="${ogImage}">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="/favicon.ico">
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+<link rel="stylesheet" href="/assets/legal.css?v=${CSS_VERSION}">
+<script type="application/ld+json">${JSON.stringify(jsonLd)}</script>
+</head>`;
 }
 
-function buildSeoDescription(lang, title, description) {
-  const prefix = title.startsWith(site.brand) ? `${title}.` : `${site.brand} ${title}.`;
-  return trimMetaDescription(`${prefix} ${description}`);
+function topbar(lang, otherHref) {
+  const L = t[lang];
+  return `<a class="lg-skip" href="#main">${L.skip}</a>
+<header class="lg-top">
+  <div class="lg-top__in">
+    <a class="lg-brand" href="${lang === "tr" ? "/" : "/en/"}" aria-label="Chaput ${L.home}"><img src="/assets/images/appicon.png" alt="" width="30" height="30"><span>Chaput</span></a>
+    <nav class="lg-top__nav" aria-label="${L.legal}">
+      <a href="${hrefFor(lang)}">${L.all}</a>
+      <a href="${otherHref}" hreflang="${L.other}" lang="${L.other}">${L.otherLabel}</a>
+    </nav>
+  </div>
+</header>`;
 }
 
-function webPageJsonLd({
-  lang,
-  title,
-  description,
-  canonical,
-  type = "WebPage",
-  publishedAt: pagePublishedAt = publishedAt,
-  modifiedAt: pageModifiedAt = pagePublishedAt,
-}) {
-  return JSON.stringify({
-    "@context": "https://schema.org",
-    "@type": type,
-    name: title,
-    headline: title,
-    description,
-    url: canonical,
-    inLanguage: lang === "tr" ? "tr-TR" : "en-US",
-    datePublished: pagePublishedAt,
-    dateModified: pageModifiedAt,
-    publisher: {
-      "@type": "Organization",
-      name: site.brand,
-      url: site.domain,
-      logo: {
-        "@type": "ImageObject",
-        url: ogImage,
+function footer(lang) {
+  const L = t[lang];
+  const links = ["terms", "privacy", "kvkk", "community", "refunds"]
+    .map((s) => plan.find((d) => d.slug === s))
+    .filter(Boolean)
+    .map((d) => `<li><a href="${hrefFor(lang, d.slug)}">${esc(d[lang])}</a></li>`)
+    .join("");
+  return `<footer class="lg-foot">
+  <div class="lg-wrap">
+    <ul class="lg-foot__links">${links}</ul>
+    <p>© ${dates.year} Chaput · ${esc(company.Unvan)}. <a href="https://goktigin.com" rel="noopener">${L.footer}</a></p>
+  </div>
+</footer>`;
+}
+
+const SCRIPT = `<script>
+(function(){
+  var toc=document.querySelector('details.lg-toc');
+  var mq=window.matchMedia('(min-width:1024px)');
+  function sync(){if(toc)toc.open=mq.matches;}
+  sync();if(mq.addEventListener)mq.addEventListener('change',sync);
+  var links=[].slice.call(document.querySelectorAll('.lg-toc a[href^="#"]'));
+  links.forEach(function(a){a.addEventListener('click',function(){if(toc&&!mq.matches)toc.open=false;});});
+  var p=document.querySelector('[data-print]');if(p)p.addEventListener('click',function(){window.print();});
+  if(!('IntersectionObserver' in window))return;
+  var map={};links.forEach(function(a){map[a.getAttribute('href').slice(1)]=a;});
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){links.forEach(function(a){a.removeAttribute('aria-current');});var a=map[e.target.id];if(a)a.setAttribute('aria-current','true');}});},{rootMargin:'-15% 0px -75% 0px'});
+  document.querySelectorAll('.lg-article section[id]').forEach(function(s){io.observe(s);});
+})();
+</script>`;
+
+function docPage(lang, d, doc) {
+  const L = t[lang];
+  const canonical = `${domain}${hrefFor(lang, d.slug)}`;
+  const otherHref = hrefFor(L.other, d.slug);
+  const date = dates[lang];
+  const toc = doc.sections.map((s) => `<li><a href="#${esc(s.id)}">${esc(s.heading)}</a></li>`).join("");
+  const related = plan
+    .filter((x) => x.slug !== d.slug && (x.group === d.group || ["terms", "privacy"].includes(x.slug)))
+    .slice(0, 6)
+    .map((x) => `<li><a href="${hrefFor(lang, x.slug)}"><span>${esc(x[lang])}</span>${chevron}</a></li>`)
+    .join("");
+  return `${head({
+    lang,
+    title: `${doc.title} | Chaput`,
+    description: doc.description,
+    canonical,
+    type: "article",
+    alternates: [
+      [lang, canonical],
+      [L.other, `${domain}${otherHref}`],
+      ["x-default", `${domain}${hrefFor("tr", d.slug)}`],
+    ],
+    jsonLd: {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      name: doc.title,
+      description: doc.description,
+      url: canonical,
+      inLanguage: L.inLanguage,
+      datePublished: dates.iso,
+      dateModified: dates.iso,
+      publisher: { "@type": "Organization", name: company.Unvan, url: domain },
+      breadcrumb: {
+        "@type": "BreadcrumbList",
+        itemListElement: [
+          { "@type": "ListItem", position: 1, name: "Chaput", item: domain },
+          { "@type": "ListItem", position: 2, name: L.legal, item: `${domain}${hrefFor(lang)}` },
+          { "@type": "ListItem", position: 3, name: doc.title, item: canonical },
+        ],
       },
     },
-  });
-}
-
-function pageShell({
-  lang,
-  title,
-  description,
-  summary,
-  canonical,
-  alternate,
-  breadcrumbs,
-  content,
-  indexHref,
-  pageMeta = {},
-}) {
-  const dates = lang === "tr" ? site.trDates : site.enDates;
-  const effectiveDate = pageMeta.effectiveDate ?? dates.effective;
-  const updatedDate = pageMeta.updatedDate ?? dates.updated;
-  const labels =
-    lang === "tr"
-      ? {
-          home: "Ana Sayfa",
-          legal: "Legal",
-          docs: "Belge Dizini",
-          effective: "Yürürlük",
-          updated: "Güncelleme",
-          switch: "English",
-          footerCopy: `© 2026 ${site.brand}.`,
-        }
-      : {
-          home: "Home",
-          legal: "Legal",
-          docs: "Document Index",
-          effective: "Effective",
-          updated: "Updated",
-          switch: "Türkçe",
-          footerCopy: `© 2026 ${site.brand}.`,
-        };
-  const seoTitle = pageMeta.metaTitle ?? buildSeoTitle(lang, title);
-  const seoDescription =
-    pageMeta.metaDescription ?? buildSeoDescription(lang, title, description);
-  const pagePublishedAt = pageMeta.publishedAt ?? publishedAt;
-  const pageModifiedAt = pageMeta.modifiedAt ?? pagePublishedAt;
-  const locale = lang === "tr" ? "tr_TR" : "en_US";
-  const altLocale = lang === "tr" ? "en_US" : "tr_TR";
-
-  return `<!doctype html>
-<html lang="${lang}">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-  <title>${escapeHtml(seoTitle)}</title>
-  <meta name="description" content="${escapeHtml(seoDescription)}">
-  <meta name="author" content="${site.brand}">
-  <meta name="publisher" content="${site.brand}">
-  <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#efeeff">
-  <meta name="application-name" content="${site.brand}">
-  <link rel="canonical" href="${canonical}">
-  <link rel="alternate" hreflang="${lang}" href="${canonical}">
-  <link rel="alternate" hreflang="${alternate.lang}" href="${alternate.href}">
-  <link rel="alternate" hreflang="x-default" href="${site.domain}/legal/">
-  <meta property="og:type" content="article">
-  <meta property="og:locale" content="${locale}">
-  <meta property="og:locale:alternate" content="${altLocale}">
-  <meta property="og:title" content="${escapeHtml(seoTitle)}">
-  <meta property="og:description" content="${escapeHtml(seoDescription)}">
-  <meta property="og:url" content="${canonical}">
-  <meta property="og:site_name" content="${site.brand}">
-  <meta property="og:image" content="${ogImage}">
-  <meta property="og:image:alt" content="${site.brand} logo">
-  <meta property="article:published_time" content="${pagePublishedAt}">
-  <meta property="article:modified_time" content="${pageModifiedAt}">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="${escapeHtml(seoTitle)}">
-  <meta name="twitter:description" content="${escapeHtml(seoDescription)}">
-  <meta name="twitter:image" content="${ogImage}">
-  ${faviconMarkup()}
-  <script type="application/ld+json">${webPageJsonLd({
-    lang,
-    title,
-    description: seoDescription,
-    canonical,
-    type: "Article",
-    publishedAt: pagePublishedAt,
-    modifiedAt: pageModifiedAt,
-  })}</script>
-  <link rel="stylesheet" href="/assets/app.css">
-  <link rel="stylesheet" href="/assets/legal.css">
-</head>
-<body class="page--legal">
-  <main class="legal-shell">
-    <div class="container legal-container">
-      <nav class="legal-breadcrumbs" aria-label="Breadcrumb">
-        <a href="/">${labels.home}</a>
-        <span>/</span>
-        <a href="/legal/">${labels.legal}</a>
-        <span>/</span>
-        <a href="${indexHref}">${labels.docs}</a>
-        <span>/</span>
-        <span>${escapeHtml(breadcrumbs)}</span>
-      </nav>
-      <article class="legal-article">
-        <header class="legal-hero">
-          <div class="legal-hero__meta">
-            <span>${labels.effective}: ${effectiveDate}</span>
-            <span>${labels.updated}: ${updatedDate}</span>
-          </div>
-          <h1 class="legal-title">${escapeHtml(title)}</h1>
-          <p class="legal-summary">${escapeHtml(summary)}</p>
-          <div class="legal-switcher">
-            <a href="${alternate.href}" hreflang="${alternate.lang}">${labels.switch}</a>
-          </div>
-        </header>
-        <div class="legal-content">
-          ${content}
-        </div>
-      </article>
-    </div>
-  </main>
-  <footer class="footer legal-footer">
-    <div class="container">
-      <div class="footer__container">
-        <p class="footer__love">${labels.footerCopy}</p>
-        <ul class="footer__links">
-          ${footerLinks(lang)
-            .map(
-              (link) =>
-                `<li class="footer__link"><a href="${link.href}">${escapeHtml(link.label)}</a></li>`,
-            )
-            .join("")}
-        </ul>
-      </div>
-    </div>
-  </footer>
-</body>
-</html>
-`;
-}
-
-function listPage(lang) {
-  const isTr = lang === "tr";
-  const title = isTr ? "Chaput Hukuki Belgeler" : "Chaput Legal Documents";
-  const description = isTr
-    ? "Chaput kullanıcı sözleşmesi, gizlilik politikası, KVKK aydınlatma metni, moderasyon, abonelik ve hesap silme belgelerinin dizini."
-    : "Index of Chaput legal pages including Terms of Service, Privacy Policy, KVKK notice, moderation, subscriptions, and account deletion policies.";
-  const locale = isTr ? "tr_TR" : "en_US";
-  const altLocale = isTr ? "en_US" : "tr_TR";
-  const canonical = `${site.domain}/legal/${lang}/`;
-  const seoTitle = buildSeoTitle(lang, title);
-  const seoDescription = trimMetaDescription(description);
-  const cards = docs
-    .map((doc) => {
-      const entry = doc[lang];
-      return `<li class="legal-card">
-        <a class="legal-card__link" href="${hrefFor(lang, doc.slug)}">
-          <h2 class="legal-card__title">${escapeHtml(entry.title)}</h2>
-          <p class="legal-card__text">${escapeHtml(entry.description)}</p>
-        </a>
-      </li>`;
-    })
-    .join("");
-
-  const switchHref = isTr ? "/legal/en/" : "/legal/tr/";
-  const switchLabel = isTr ? "English" : "Türkçe";
-
-  return `<!doctype html>
-<html lang="${lang}">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-  <title>${escapeHtml(seoTitle)}</title>
-  <meta name="description" content="${escapeHtml(seoDescription)}">
-  <meta name="author" content="${site.brand}">
-  <meta name="publisher" content="${site.brand}">
-  <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#efeeff">
-  <meta name="application-name" content="${site.brand}">
-  <link rel="canonical" href="${canonical}">
-  <link rel="alternate" hreflang="${lang}" href="${canonical}">
-  <link rel="alternate" hreflang="${isTr ? "en" : "tr"}" href="${site.domain}${switchHref}">
-  <link rel="alternate" hreflang="x-default" href="${site.domain}/legal/">
-  <meta property="og:type" content="website">
-  <meta property="og:locale" content="${locale}">
-  <meta property="og:locale:alternate" content="${altLocale}">
-  <meta property="og:title" content="${escapeHtml(seoTitle)}">
-  <meta property="og:description" content="${escapeHtml(seoDescription)}">
-  <meta property="og:url" content="${canonical}">
-  <meta property="og:site_name" content="${site.brand}">
-  <meta property="og:image" content="${ogImage}">
-  <meta property="og:image:alt" content="${site.brand} logo">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="${escapeHtml(seoTitle)}">
-  <meta name="twitter:description" content="${escapeHtml(seoDescription)}">
-  <meta name="twitter:image" content="${ogImage}">
-  ${faviconMarkup()}
-  <script type="application/ld+json">${webPageJsonLd({
-    lang,
-    title: seoTitle,
-    description: seoDescription,
-    canonical,
-    type: "CollectionPage",
-  })}</script>
-  <link rel="stylesheet" href="/assets/app.css">
-  <link rel="stylesheet" href="/assets/legal.css">
-</head>
-<body class="page--legal">
-  <main class="legal-shell">
-    <div class="container legal-container">
-      <nav class="legal-breadcrumbs" aria-label="Breadcrumb">
-        <a href="/">${isTr ? "Ana Sayfa" : "Home"}</a>
-        <span>/</span>
-        <a href="/legal/">Legal</a>
-        <span>/</span>
-        <span>${title}</span>
-      </nav>
-      <section class="legal-article">
-        <header class="legal-hero">
-          <h1 class="legal-title">${title}</h1>
-          <p class="legal-summary">${escapeHtml(description)}</p>
-          <div class="legal-switcher">
-            <a href="${switchHref}" hreflang="${isTr ? "en" : "tr"}">${switchLabel}</a>
-          </div>
-        </header>
-        <ul class="legal-card-grid">
-          ${cards}
-        </ul>
-      </section>
-    </div>
-  </main>
-  <footer class="footer legal-footer">
-    <div class="container">
-      <div class="footer__container">
-        <p class="footer__love">© 2026 ${site.brand}.</p>
-        <ul class="footer__links">
-          ${footerLinks(lang)
-            .map(
-              (link) =>
-                `<li class="footer__link"><a href="${link.href}">${escapeHtml(link.label)}</a></li>`,
-            )
-            .join("")}
-        </ul>
-      </div>
-    </div>
-  </footer>
-</body>
-</html>
-`;
-}
-
-function hubPage() {
-  const title = "Chaput Legal Documents";
-  const description =
-    "Official Chaput legal pages in Turkish and English, including Privacy Policy, KVKK notice, Terms of Service, moderation, subscriptions, and deletion policies.";
-  const seoDescription = trimMetaDescription(description);
-  return `<!doctype html>
-<html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-  <title>${escapeHtml(title)}</title>
-  <meta name="description" content="${escapeHtml(seoDescription)}">
-  <meta name="author" content="${site.brand}">
-  <meta name="publisher" content="${site.brand}">
-  <meta name="robots" content="index, follow">
-  <meta name="theme-color" content="#efeeff">
-  <meta name="application-name" content="${site.brand}">
-  <link rel="canonical" href="${site.domain}/legal/">
-  <link rel="alternate" hreflang="tr" href="${site.domain}/legal/tr/">
-  <link rel="alternate" hreflang="en" href="${site.domain}/legal/en/">
-  <link rel="alternate" hreflang="x-default" href="${site.domain}/legal/">
-  <meta property="og:type" content="website">
-  <meta property="og:locale" content="en_US">
-  <meta property="og:locale:alternate" content="tr_TR">
-  <meta property="og:title" content="${escapeHtml(title)}">
-  <meta property="og:description" content="${escapeHtml(seoDescription)}">
-  <meta property="og:url" content="${site.domain}/legal/">
-  <meta property="og:site_name" content="${site.brand}">
-  <meta property="og:image" content="${ogImage}">
-  <meta property="og:image:alt" content="${site.brand} logo">
-  <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="${escapeHtml(title)}">
-  <meta name="twitter:description" content="${escapeHtml(seoDescription)}">
-  <meta name="twitter:image" content="${ogImage}">
-  ${faviconMarkup()}
-  <script type="application/ld+json">${webPageJsonLd({
-    lang: "en",
-    title,
-    description: seoDescription,
-    canonical: `${site.domain}/legal/`,
-    type: "CollectionPage",
-  })}</script>
-  <link rel="stylesheet" href="/assets/app.css">
-  <link rel="stylesheet" href="/assets/legal.css">
-</head>
-<body class="page--legal">
-  <main class="legal-shell">
-    <div class="container legal-container">
-      <section class="legal-article legal-article--hub">
-        <header class="legal-hero">
-          <h1 class="legal-title">Legal</h1>
-          <p class="legal-summary">Published legal pages for Chaput are available in Turkish and English.</p>
-        </header>
-        <div class="legal-lang-grid">
-          <a class="legal-lang-card" href="/legal/tr/">
-            <span class="legal-lang-card__eyebrow">TR</span>
-            <h2>Türkçe Belgeler</h2>
-            <p>Kullanıcı Sözleşmesi, Gizlilik Politikası, KVKK, satın alma, moderasyon ve diğer metinler.</p>
-          </a>
-          <a class="legal-lang-card" href="/legal/en/">
-            <span class="legal-lang-card__eyebrow">EN</span>
-            <h2>English Documents</h2>
-            <p>Terms of Service, Privacy Policy, KVKK Notice, purchase, moderation, and other legal pages.</p>
-          </a>
-        </div>
-      </section>
-    </div>
-  </main>
-  <footer class="footer legal-footer">
-    <div class="container">
-      <div class="footer__container">
-        <p class="footer__love">© 2026 ${site.brand}.</p>
-        <ul class="footer__links">
-          <li class="footer__link"><a href="/legal/tr/">TR</a></li>
-          <li class="footer__link"><a href="/legal/en/">EN</a></li>
-          <li class="footer__link"><a href="/privacy/">/privacy</a></li>
-        </ul>
-      </div>
-    </div>
-  </footer>
-</body>
-</html>
-`;
-}
-
-function redirectPage(target) {
-  return `<!doctype html>
-<html lang="tr">
-<head>
-  <meta charset="utf-8">
-  <meta http-equiv="refresh" content="0; url=${target}">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
-  <title>Gizlilik Politikası | ${site.brand}</title>
-  <meta name="description" content="Chaput Gizlilik Politikası sayfasına yönlendiriliyorsunuz.">
-  <meta name="robots" content="noindex, follow">
-  <meta name="theme-color" content="#efeeff">
-  <link rel="canonical" href="${site.domain}${target}">
-  ${faviconMarkup()}
-  <script>window.location.replace(${JSON.stringify(target)});</script>
-</head>
+  })}
 <body>
-  <p>Yönlendiriliyor: <a href="${target}">${target}</a></p>
+${topbar(lang, otherHref)}
+<main id="main" class="lg-wrap lg-doc">
+  <header class="lg-hero">
+    <p class="lg-eyebrow"><a href="${hrefFor(lang)}">${L.eyebrow}</a></p>
+    <h1>${esc(doc.title)}</h1>
+    <p class="lg-meta">${L.effective}: <time datetime="${dates.iso}">${date}</time> · ${L.updated}: <time datetime="${dates.iso}">${date}</time></p>
+    <p class="lg-lead">${inline(doc.summary, lang)}</p>
+  </header>
+  ${
+    doc.highlights?.length
+      ? `<section class="lg-short" aria-labelledby="lg-short-h"><h2 id="lg-short-h">${L.short}</h2><ul>${doc.highlights
+          .map((h) => `<li>${inline(h, lang)}</li>`)
+          .join("")}</ul></section>`
+      : ""
+  }
+  <div class="lg-layout">
+    <details class="lg-toc">
+      <summary><span>${L.toc}</span><small>${doc.sections.length} ${L.sections}</small></summary>
+      <ol>${toc}</ol>
+    </details>
+    <article class="lg-article">
+      ${doc.sections
+        .map((s) => `<section id="${esc(s.id)}"><h2>${esc(s.heading)}</h2>${s.blocks.map((b) => renderBlock(b, lang)).join("")}</section>`)
+        .join("\n      ")}
+      <div class="lg-contact">
+        <h2>${L.contactTitle}</h2>
+        <p>${L.contactText} <a href="mailto:${company["E-posta"]}">${company["E-posta"]}</a></p>
+        <button type="button" class="lg-print" data-print>${L.print}</button>
+      </div>
+    </article>
+  </div>
+  <nav class="lg-related" aria-label="${L.related}">
+    <h2>${L.related}</h2>
+    <ul class="lg-list lg-list--compact">${related}</ul>
+  </nav>
+</main>
+${footer(lang)}
+${SCRIPT}
 </body>
 </html>
 `;
 }
 
-async function writeFile(relPath, content) {
-  const fullPath = path.join(root, relPath);
-  await fs.mkdir(path.dirname(fullPath), { recursive: true });
-  await fs.writeFile(fullPath, content, "utf8");
+function indexPage(lang, docsByLang, { hub = false } = {}) {
+  const L = t[lang];
+  const canonical = hub ? `${domain}/legal/` : `${domain}${hrefFor(lang)}`;
+  const body = groups
+    .map((g) => {
+      const items = plan
+        .filter((d) => d.group === g.id)
+        .map((d) => {
+          const doc = docsByLang[d.slug];
+          return `<li><a href="${hrefFor(lang, d.slug)}"><span class="lg-list__txt"><span class="lg-list__t">${esc(doc?.title || d[lang])}</span>${
+            doc?.description ? `<span class="lg-list__d">${esc(doc.description)}</span>` : ""
+          }</span>${chevron}</a></li>`;
+        })
+        .join("");
+      return `<section class="lg-group"><h2>${esc(g[lang])}</h2><ul class="lg-list">${items}</ul></section>`;
+    })
+    .join("\n  ");
+  const companyRows = Object.entries(company)
+    .map(([k, v]) => `<div><dt>${esc(lang === "en" ? companyLabelsEn[k] || k : k)}</dt><dd>${inline(v, lang)}</dd></div>`)
+    .join("");
+  return `${head({
+    lang,
+    title: `${L.indexTitle} | Chaput`,
+    description: L.indexLead,
+    canonical,
+    type: "website",
+    alternates: [
+      ["tr", `${domain}/legal/tr/`],
+      ["en", `${domain}/legal/en/`],
+      ["x-default", `${domain}/legal/`],
+    ],
+    jsonLd: { "@context": "https://schema.org", "@type": "CollectionPage", name: `Chaput ${L.indexTitle}`, description: L.indexLead, url: canonical, inLanguage: L.inLanguage },
+  })}
+<body>
+${topbar(lang, hrefFor(L.other))}
+<main id="main" class="lg-wrap lg-index">
+  <header class="lg-hero">
+    <p class="lg-eyebrow">Chaput</p>
+    <h1>${L.indexTitle}</h1>
+    <p class="lg-lead">${L.indexLead}</p>
+    <p class="lg-meta">${L.updated}: <time datetime="${dates.iso}">${dates[lang]}</time></p>
+  </header>
+  ${body}
+  <section class="lg-company" aria-label="${lang === "tr" ? "Şirket bilgileri" : "Company details"}"><dl>${companyRows}</dl></section>
+</main>
+${footer(lang)}
+</body>
+</html>
+`;
 }
 
-async function buildDocs() {
-  for (const doc of docs) {
-    await writeFile(
-      path.join("legal", "tr", doc.slug, "index.html"),
-      pageShell({
-        lang: "tr",
-        title: doc.tr.title,
-        description: doc.tr.description,
-        summary: doc.tr.summary,
-        canonical: absoluteFor("tr", doc.slug),
-        alternate: { lang: "en", href: absoluteFor("en", doc.slug) },
-        breadcrumbs: doc.tr.title,
-        content: doc.tr.blocks.join("\n"),
-        indexHref: "/legal/tr/",
-        pageMeta: doc.tr.meta,
-      }),
-    );
-
-    await writeFile(
-      path.join("legal", "en", doc.slug, "index.html"),
-      pageShell({
-        lang: "en",
-        title: doc.en.title,
-        description: doc.en.description,
-        summary: doc.en.summary,
-        canonical: absoluteFor("en", doc.slug),
-        alternate: { lang: "tr", href: absoluteFor("tr", doc.slug) },
-        breadcrumbs: doc.en.title,
-        content: doc.en.blocks.join("\n"),
-        indexHref: "/legal/en/",
-        pageMeta: doc.en.meta,
-      }),
-    );
+async function readDoc(lang, slug) {
+  try {
+    return JSON.parse(await fs.readFile(path.join(root, "legal-src/content", lang, `${slug}.json`), "utf8"));
+  } catch {
+    return null;
   }
 }
 
-async function buildIndexes() {
-  await writeFile(path.join("legal", "index.html"), hubPage());
-  await writeFile(path.join("legal", "tr", "index.html"), listPage("tr"));
-  await writeFile(path.join("legal", "en", "index.html"), listPage("en"));
+async function write(rel, html) {
+  const file = path.join(root, rel, "index.html");
+  await fs.mkdir(path.dirname(file), { recursive: true });
+  await fs.writeFile(file, html);
 }
 
-async function buildAliasesAndNotes() {
-  const privacyTarget = hrefFor("tr", "privacy");
-  await writeFile(path.join("privacy", "index.html"), redirectPage(privacyTarget));
-
-  const urls = [
-    "# Legal URLs",
-    "",
-    "## Index",
-    "- `/legal/`",
-    "- `/legal/tr/`",
-    "- `/legal/en/`",
-    "",
-    "## Turkish",
-    ...docs.map((doc) => `- \`${hrefFor("tr", doc.slug)}\` - ${doc.tr.title}`),
-    "",
-    "## English",
-    ...docs.map((doc) => `- \`${hrefFor("en", doc.slug)}\` - ${doc.en.title}`),
-    "",
-    "## Aliases",
-    `- \`/privacy/\` -> \`${privacyTarget}\``,
-    "",
-    "## Not Published Separately",
-    "- Cookie Policy: not generated because no separate cookie usage was detected in the inspected landing page code.",
-    "- AI Disclosure: not generated because no AI feature or AI processing flow was detected in the inspected code.",
-    "",
-  ].join("\n");
-
-  await writeFile("LEGAL_URLS.md", urls);
-
-  const internalNote = [
-    "# Internal Legal Note",
-    "",
-    "These legal pages are working publication drafts generated from code inspection and official policy research.",
-    "",
-    "This is not legal advice. All documents should be reviewed by a qualified lawyer before publication, store submission, or operational use.",
-    "",
-    "Before publication:",
-    "- Re-check company registry data, MERSIS number, tax number, and address against the latest official records before publishing.",
-    "- Confirm whether the company or an individual should be identified as the data controller in the final legal wording for your actual operating model.",
-    "- Confirm whether any additional SDKs, analytics tools, or cross-border transfer arrangements exist in production but not in the inspected repositories.",
-    "- Confirm whether separate Cookie Policy or AI disclosure is required after any later product change.",
-    "",
-  ].join("\n");
-
-  await writeFile("LEGAL_INTERNAL_NOTE.md", internalNote);
+const missing = [];
+for (const lang of ["tr", "en"]) {
+  const docsByLang = {};
+  for (const d of plan) {
+    const doc = await readDoc(lang, d.slug);
+    if (!doc) {
+      missing.push(`${lang}/${d.slug}`);
+      continue;
+    }
+    docsByLang[d.slug] = doc;
+    await write(`legal/${lang}/${d.slug}`, docPage(lang, d, doc));
+  }
+  await write(`legal/${lang}`, indexPage(lang, docsByLang));
+  if (lang === "tr") await write("legal", indexPage("tr", docsByLang, { hub: true }));
 }
+// sitemap.xml: replace every /legal/ entry with the current document set
+const sitemapPath = path.join(root, "sitemap.xml");
+const sitemap = await fs.readFile(sitemapPath, "utf8");
+const entry = (loc, priority) =>
+  `<url>\n<loc>${domain}${loc}</loc>\n<lastmod>${dates.iso}</lastmod>\n<changefreq>monthly</changefreq>\n<priority>${priority}</priority>\n</url>`;
+const legalUrls = [
+  entry("/legal/", "0.5"),
+  ...["tr", "en"].map((l) => entry(hrefFor(l), "0.5")),
+  ...plan.flatMap((d) => ["tr", "en"].map((l) => entry(hrefFor(l, d.slug), "0.6"))),
+];
+const cleaned = sitemap.replace(/<url>\s*<loc>https:\/\/chaput\.app\/legal\/[\s\S]*?<\/url>\s*/g, "");
+await fs.writeFile(sitemapPath, cleaned.replace("</urlset>", `${legalUrls.join("\n")}\n</urlset>`));
 
-async function buildSitemap() {
-  const urls = [
-    { loc: `${site.domain}/`, priority: "1.0", changefreq: "weekly", lastmod: publishedAt },
-    { loc: `${site.domain}/legal/`, priority: "0.8", changefreq: "monthly", lastmod: publishedAt },
-    { loc: `${site.domain}/legal/tr/`, priority: "0.7", changefreq: "monthly", lastmod: publishedAt },
-    { loc: `${site.domain}/legal/en/`, priority: "0.7", changefreq: "monthly", lastmod: publishedAt },
-    ...docs.flatMap((doc) => [
-      {
-        loc: absoluteFor("tr", doc.slug),
-        priority: "0.6",
-        changefreq: "monthly",
-        lastmod: doc.tr.meta?.modifiedAt ?? publishedAt,
-      },
-      {
-        loc: absoluteFor("en", doc.slug),
-        priority: "0.6",
-        changefreq: "monthly",
-        lastmod: doc.en.meta?.modifiedAt ?? publishedAt,
-      },
-    ]),
-  ];
-
-  const sitemap = [
-    '<?xml version="1.0" encoding="UTF-8"?>',
-    '<urlset xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd" xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
-    ...urls.map(
-      ({ loc, priority, changefreq, lastmod }) => `<url>
-<loc>${loc}</loc>
-<lastmod>${lastmod}</lastmod>
-<changefreq>${changefreq}</changefreq>
-<priority>${priority}</priority>
-</url>`,
-    ),
-    "</urlset>",
-    "",
-  ].join("\n");
-
-  await writeFile("sitemap.xml", sitemap);
-}
-
-await fs.mkdir(legalRoot, { recursive: true });
-await buildDocs();
-await buildIndexes();
-await buildAliasesAndNotes();
-await buildSitemap();
+console.log(`legal pages built${missing.length ? `; no content yet for: ${missing.join(", ")}` : ""}`);

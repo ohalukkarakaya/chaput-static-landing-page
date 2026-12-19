@@ -1,0 +1,549 @@
+{
+  "title": "Refund and Cancellation Policy",
+  "description": "How to request a refund for Chaput subscriptions and credits, and how to cancel a subscription. Apple and Google Play steps and your legal rights.",
+  "summary": "This document explains step by step how to ask for your money back for subscriptions and credits bought in the Chaput app, and how to cancel your subscription. It is written for every user who buys through the Apple App Store or Google Play.",
+  "highlights": [
+    "Apple or Google takes payment for purchases in Chaput, so refund requests go to that store first.",
+    "Only Apple can refund Apple purchases. On Google Play, if more than 48 hours have passed, you can write to us.",
+    "Cancelling a subscription does not bring your money back. You keep using it until the end of the period you paid for.",
+    "Deleting your account does not cancel your subscription. You must cancel it in the store first.",
+    "If a refund is approved, the subscription and credits tied to that purchase are removed from your account.",
+    "Your statutory consumer rights, including the right of withdrawal and rights for defective services, remain reserved."
+  ],
+  "sections": [
+    {
+      "id": "kapsam",
+      "heading": "1. Scope",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "This policy covers paid purchases you make inside the Chaput app. Chaput is provided by **GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ** (\"Chaput\" or \"we\").",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "The app has two types of paid products:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "**Subscriptions:** Chaput Plus (monthly) and Chaput Pro (monthly or yearly). A subscription renews automatically at the end of each period until you cancel it.",
+            "**Credits:** credits for starting a chaput, a secret chaput, a special (Super) chaput, a whisper, and reopening an expired chaput. Credits are deducted from your account as you use them."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "All payments are taken through the **Apple App Store** or **Google Play**. Chaput does not take payments on its website or in any other way. Prices are shown on the store screen at the time of purchase. Product details and purchase terms are in the [Subscription and Purchase Terms](doc:subscriptions).",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "genel-yol",
+      "heading": "2. How you get your money back: the general route",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Because the store takes the payment, the store also makes the refund. The store sends the money back to the payment method you used. The table below shows who decides what.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Where you bought",
+            "Where you request a refund",
+            "Who decides"
+          ],
+          "rows": [
+            [
+              "Apple App Store (iPhone, iPad)",
+              "Apple's \"Report a Problem\" page",
+              "Apple only"
+            ],
+            [
+              "Google Play (Android), first 48 hours",
+              "Google Play order history",
+              "Google"
+            ],
+            [
+              "Google Play (Android), after 48 hours",
+              "By e-mail to us ([hello@goktigin.com](mailto:hello@goktigin.com))",
+              "Chaput, to the extent Google Play allows developers"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "If you are not sure which store you bought from, check the e-mail your receipt came in. Apple receipts come from Apple, and Google Play receipts come from Google.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "apple",
+      "heading": "3. If you bought from the Apple App Store",
+      "blocks": [
+        {
+          "type": "note",
+          "text": "Chaput cannot refund purchases made through Apple. Apple does not give developers this power. You must send your refund request directly to Apple. We can only provide information to support your request.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ol",
+          "text": "",
+          "items": [
+            "Go to [reportaproblem.apple.com](https://reportaproblem.apple.com).",
+            "Sign in with the Apple ID you used for the purchase.",
+            "From the \"What can we help you with?\" menu, choose **Request a refund**.",
+            "Choose your reason and describe it briefly.",
+            "Select the Chaput purchase from the list and submit the request."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Apple reviews the request under its own rules and tells you the result by e-mail. Apple sets the time limits and conditions, and they may change over time. If the steps on Apple's page look different from this text, follow Apple's current instructions.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "google-play",
+      "heading": "4. If you bought from Google Play",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**If less than 48 hours have passed since the purchase**, you can request a refund directly from Google Play:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ol",
+          "text": "",
+          "items": [
+            "In a browser, go to your [Google Play order history](https://play.google.com/store/account/orderhistory) and sign in with the Google account you used for the purchase.",
+            "Find the Chaput order.",
+            "Choose **Request a refund** or **Report a problem**.",
+            "Fill in the form and submit it."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "For Google's current steps and conditions, see the [Google Play refund help page](https://support.google.com/googleplay/answer/2479637).",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "**If more than 48 hours have passed**, Google sends the request to the app's developer. In that case, write to us at [hello@goktigin.com](mailto:hello@goktigin.com). As the developer, we can review your refund request for Google Play purchases. Google sends any approved refund to your payment method.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "destek",
+      "heading": "5. Asking us for help",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Whichever store you bought from, you can write to us at [hello@goktigin.com](mailto:hello@goktigin.com) if you have a problem. To help us review your request quickly, include:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "The e-mail address registered to your Chaput account and your username",
+            "The order number (\"Order ID\" on Apple receipts, the number starting with \"GPA.\" on Google Play)",
+            "The purchase date and the product you bought",
+            "A short description of the problem",
+            "A receipt or screenshot, if you have one"
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "We review your request and reply by e-mail within **14 days** at the latest. We may ask for more information to verify your identity and that the purchase is yours.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "desteklenen-durumlar",
+      "heading": "6. When we support a refund",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "We support a refund in the situations below. For Google Play purchases, we review the request. For Apple purchases, we recommend you request a refund from Apple, and if needed we provide information confirming the situation.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Situation",
+            "What to do first"
+          ],
+          "rows": [
+            [
+              "Because of a technical error, you did not receive the service you bought",
+              "Write to us so we can look into it. If we cannot fix it, we support a refund."
+            ],
+            [
+              "You bought the same product more than once by mistake",
+              "Request a refund from the store for the extra purchase and write to us."
+            ],
+            [
+              "You were charged but the subscription or credits did not appear in your account",
+              "First use the restore purchases option in the app. If the problem continues, write to us with the order number."
+            ],
+            [
+              "Your account was closed by a wrong decision",
+              "Write to us. If we find an error, we restore your entitlements or support a refund."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "If we can solve the problem by restoring your entitlements (for example, by adding missing credits to your account), we will suggest this first. You keep the right to continue asking for a refund.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "iade-beklenmeyen",
+      "heading": "7. When a refund is not expected",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "As a rule, no refund is given in the situations below. This rule does not override the stores' own review or your statutory rights ([section 14](doc:refunds#yasal-haklar)).",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "**Used credits:** credits already spent on actions such as starting a chaput or sending a whisper.",
+            "**Used subscription period:** if you cancel after a subscription period has started, there is no partial refund for the rest of that period. Your entitlements last until the end of the period.",
+            "**Accounts closed for rule violations:** remaining time and credits on accounts closed for breaking the [User Agreement](doc:terms) or the [Community Guidelines](doc:community).",
+            "**Change of mind:** you simply changed your mind even though the service was provided without problems."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "If you think your account was closed by mistake, you can appeal to [hello@goktigin.com](mailto:hello@goktigin.com). Appeals are reviewed within 14 days. Details are in [Content Moderation and Complaints](doc:moderation). If the closed account has an active subscription, remember to cancel it in the store so that it does not renew.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "iade-sonrasi",
+      "heading": "8. What happens to your account after a refund",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "When a store approves a refund, this information is sent to Chaput automatically through the payment system. Once it arrives, the entitlements tied to the refunded purchase are removed from your account:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "A refunded subscription ends and your account goes back to the free plan.",
+            "Credits added by a refunded credit pack are taken back."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "The same applies if the store reverses a purchase (for example, after a payment dispute).",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "iptal",
+      "heading": "9. Cancelling a subscription",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Subscriptions are managed by the store, so you also cancel them in the store. Deleting the app from your phone does not cancel your subscription.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "**iPhone or iPad:**",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ol",
+          "text": "",
+          "items": [
+            "Open the Settings app and tap your name at the top.",
+            "Go to **Subscriptions**.",
+            "Choose the Chaput subscription and tap **Cancel Subscription**."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "You can also reach the same screen at [apps.apple.com/account/subscriptions](https://apps.apple.com/account/subscriptions).",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "**Android:**",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ol",
+          "text": "",
+          "items": [
+            "Open the Google Play Store app and tap your profile icon.",
+            "Go to **Payments and subscriptions** > **Subscriptions**.",
+            "Choose the Chaput subscription and tap **Cancel subscription**."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "You can also reach the same screen at [play.google.com/store/account/subscriptions](https://play.google.com/store/account/subscriptions).",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "**Cancelling is not a refund.** When you cancel, the subscription does not renew for the next period. You keep your subscription entitlements until the end of the period you paid for. If you want the fee for that period back, you must request a refund separately. To avoid being charged for a renewal, we recommend cancelling at least 24 hours before the renewal date.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "hesap-silme",
+      "heading": "10. Account deletion and subscriptions",
+      "blocks": [
+        {
+          "type": "note",
+          "text": "Deleting your Chaput account does not cancel your subscription. The store will keep charging you. Cancel your subscription through Apple or Google Play before deleting your account.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "When an account is deleted, your remaining subscription and credit information is kept for up to 1 year so it can be restored if you sign up again with the same e-mail address. If the account was closed for a rule violation, this information is not kept. Details are in [Account Deletion and Data Deletion](doc:deletion).",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "onay-bekleyen",
+      "heading": "11. Male accounts awaiting approval",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Male users' accounts are opened with the approval of female users. The process is described in [Admission and Account Approval](doc:admission). Accounts awaiting approval are deleted if they are not approved within 2 months.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "You do not need to buy anything while waiting for approval.",
+            "No paid product speeds up the approval process or guarantees approval.",
+            "If you made a purchase during the approval process and your account was deleted without being approved, cancel your active subscription in the store. Then request a refund from the store using the steps in this document and write to us with your order number. We will review your case separately."
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "ucretsiz-ve-ilan",
+      "heading": "12. Free credits and payments in listings",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Sign-up gifts, gift credits that come with a subscription, task and game rewards, and credits or subscriptions gifted by Chaput are not paid for, so they cannot be refunded.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Prices written in listings are for information only. Chaput does not take payments, down payments or deposits through listings. Money exchanged between users is not covered by this policy, and Chaput cannot refund these payments. For safety tips, see the [Listing Rules](doc:listings).",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "resit-olmayan",
+      "heading": "13. Users under 18",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "You can use Chaput from the age of 15. If you are under 18, you must get your parent's or guardian's permission before making a purchase. If you are a parent or guardian and believe a child in your care made a purchase without your permission, you can request a refund using the store steps in this document and write to us at [hello@goktigin.com](mailto:hello@goktigin.com). Apple and Google also offer parental controls for family accounts, such as purchase approval.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "yasal-haklar",
+      "heading": "14. Your legal rights",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**Right of withdrawal:** The right of withdrawal is the right to cancel a contract made at a distance, such as over the internet, within the period set by law and without giving a reason. Article 15 of the Distance Contracts Regulation (Mesafeli Sözleşmeler Yönetmeliği) says this right cannot be used in some cases. These include services performed instantly in an electronic environment, digital content delivered instantly, and services that start with the consumer's approval before the withdrawal period ends.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "This exception does not apply automatically. For it to apply, you must have been informed about it before the purchase and must have agreed to the service starting immediately. Chaput credits and subscriptions are added to your account and made available as soon as you confirm the purchase. When these conditions are met, as a rule the right of withdrawal cannot be used for credits and subscriptions, to the extent the law allows. Where the conditions for the exception are not met, your statutory right of withdrawal remains reserved. The stores' own refund options apply separately from this.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "**Defective service:** If the service you bought is not provided at all, or is provided differently from what was promised or incompletely, your rights for defective services under Law No. 6502 on Consumer Protection (Tüketicinin Korunması Hakkında Kanun) remain reserved. These rights include having the service provided again, getting a price reduction or getting a refund.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "**Complaint routes:** If we cannot reach a solution together, you can apply to the Consumer Arbitration Committee (Tüketici Hakem Heyeti) within the monetary limits set each year by the Ministry of Trade, or to the Consumer Court (Tüketici Mahkemesi) for disputes above those limits. Applications to the consumer arbitration committee can also be made through e-Devlet.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Nothing in this policy limits rights that the law gives you and that cannot be removed by contract.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "iletisim",
+      "heading": "15. Contact",
+      "blocks": [
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Information",
+            "Details"
+          ],
+          "rows": [
+            [
+              "Company name",
+              "GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ"
+            ],
+            [
+              "Address",
+              "Pınarbaşı Mah. Hürriyet Cad. Akdeniz Üniversitesi Uluğbey Ar-Ge 2 No: 3A İç Kapı No: B103 Konyaaltı / Antalya"
+            ],
+            [
+              "MERSIS No",
+              "0406072354000001"
+            ],
+            [
+              "Tax No",
+              "4060723540"
+            ],
+            [
+              "E-mail",
+              "[hello@goktigin.com](mailto:hello@goktigin.com)"
+            ],
+            [
+              "Website",
+              "[chaput.app](https://chaput.app)"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "You can find how your personal data is processed in the [Privacy Policy](doc:privacy).",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    }
+  ]
+}

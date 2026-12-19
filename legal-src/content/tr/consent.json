@@ -1,0 +1,332 @@
+{
+  "title": "Açık Rıza Metni",
+  "description": "Chaput Açık Rıza Metni: reklam ölçümü, kampanya atfı ve yurt dışına veri aktarımı için açık rızanın kapsamı ve nasıl geri alınacağı.",
+  "summary": "Bu metin, GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ'nin Chaput kapsamında hangi veri işlemeleri için açık rızanıza başvurduğunu anlatır. Chaput kullanıcıları için hazırlanmıştır ve KVKK Aydınlatma Metni ile birlikte okunmalıdır.",
+  "highlights": [
+    "Açık rıza bu metinde yalnızca iki konu için kullanılır: reklam ölçümü ve kampanya atfı ile yurt dışına veri aktarımı.",
+    "Bu rıza, diğer hukuki sebeplerin uygulanamadığı durumlar için ek bir dayanaktır; hizmetin işletilmesi için gereken işlemeler sözleşme ve meşru menfaat gibi başka sebeplere dayanır.",
+    "E-posta adresiniz reklam ortaklarına yalnızca SHA-256 ile karma (özet) hâlinde gönderilir.",
+    "iOS'ta izleme (ATT) izni vermezseniz reklam kimliğiniz (IDFA) paylaşılmaz.",
+    "Rızanızı istediğiniz zaman hello@goktigin.com adresine e-posta göndererek geri alabilirsiniz.",
+    "Rızayı geri almak, o tarihe kadar yapılmış işlemeleri hukuka aykırı hâle getirmez."
+  ],
+  "sections": [
+    {
+      "id": "amac",
+      "heading": "1. Bu metnin amacı",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Bu metin, Chaput uygulamasını ve chaput.app web sitesini işleten **GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ** (\"Chaput\", \"biz\") tarafından hazırlanmıştır. Adresimiz: Pınarbaşı Mah. Hürriyet Cad. Akdeniz Üniversitesi Uluğbey Ar-Ge 2 No: 3A İç Kapı No: B103 Konyaaltı / Antalya. MERSİS No: 0406072354000001. Vergi No: 4060723540. E-posta: [hello@goktigin.com](mailto:hello@goktigin.com).",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "**Açık rıza**, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun (KVKK) 3. maddesine göre belirli bir konuya ilişkin, bilgilendirmeye dayanan ve özgür iradeyle açıklanan rızadır. Bu metin, rızanızın hangi konulara ilişkin olduğunu ayrı ayrı açıklar.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Chaput'un hizmeti sunmak için yaptığı veri işlemeleri; sözleşmenin kurulması ve ifası (KVKK m.5/2-c), hukuki yükümlülük (m.5/2-ç) ve meşru menfaat (m.5/2-f) gibi hukuki sebeplere dayanır. Hizmetin temel işleyişi için gereken işlemeler açık rızaya bağlı değildir. Bunların tamamı [KVKK Aydınlatma Metni](doc:kvkk) ve [Gizlilik Politikası](doc:privacy) içinde anlatılır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Bu metindeki açık rıza, aşağıda sayılan işlemeler için o hukuki sebeplerin uygulanamadığı durumlarda **ihtiyatî ek dayanak** olarak kullanılır. Yani asıl dayanağın yetersiz kaldığı bir durum olursa, işleme rızanıza dayanır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "reklam-olcumu",
+      "heading": "2. Rıza konusu 1: Reklam ölçümü ve kampanya atfı",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Chaput'u tanıtmak için reklam platformlarında kampanya yürütebiliriz. **Reklam ölçümü**, bu kampanyaların işe yarayıp yaramadığını anlamaktır. **Kampanya atfı**, uygulamanın hangi reklam veya kampanya sonucunda indirildiğini ya da satın alma yapıldığını belirlemektir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Bu işlemelerin birincil hukuki sebebi, hizmetin tanıtımını ve reklam harcamasını ölçme, hizmeti geliştirme ve dolandırıcılığı önleme konusundaki meşru menfaatimizdir (KVKK m.5/2-f). Açık rızanız, 1. bölümde açıklandığı gibi ek dayanaktır. Paylaşılan veriler aşağıdaki şirketlerle ve aşağıdaki kapsamla sınırlıdır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Alıcı",
+            "Amaç",
+            "Paylaşılabilecek veriler"
+          ],
+          "rows": [
+            [
+              "Meta Platforms (Facebook SDK)",
+              "Reklam ölçümü ve kampanya atfı",
+              "Uygulama olayları (kurulum, uygulama açılışı, satın alma gibi), cihaz ve işletim sistemi bilgileri, uygulama sürümü, IP adresi"
+            ],
+            [
+              "TikTok (TikTok Business SDK)",
+              "Reklam ölçümü ve kampanya atfı",
+              "Uygulama olayları, cihaz ve işletim sistemi bilgileri, uygulama sürümü, IP adresi, işletim sistemi izin verdiğinde reklam kimliği"
+            ],
+            [
+              "Snap Inc. (Snap Conversions API, sunucu üzerinden)",
+              "Reklam ölçümü ve kampanya atfı",
+              "Kurulum, kayıt, giriş ve satın alma olayları; SHA-256 ile karma hâline getirilmiş e-posta; IDFV; ATT izni verdiyseniz IDFA; IP adresi; user agent; cihaz ve uygulama bilgileri"
+            ],
+            [
+              "Apple (Apple Search Ads)",
+              "App Store arama reklamlarının atfı",
+              "Apple'ın cihazınızda oluşturduğu atıf belirteci ve buna karşılık gelen kampanya bilgisi"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Terimlerin kısa açıklaması:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "**Karma (hash):** E-posta adresinin SHA-256 yöntemiyle, geri çevrilmesi pratikte mümkün olmayan bir harf ve rakam dizisine dönüştürülmüş hâli. E-posta adresiniz reklam ortaklarına açık hâliyle gönderilmez.",
+            "**IDFA:** iOS cihazınızın reklam kimliği. Yalnızca iOS'taki izleme izni (ATT) ekranında izin verdiyseniz paylaşılır.",
+            "**IDFV:** Aynı geliştiricinin uygulamalarına özgü cihaz kimliği. Başka şirketlerin uygulamalarında aynı değeri taşımaz.",
+            "**Android reklam kimliği:** Android cihazınızın reklam kimliği. Cihaz ayarlarınızdan sıfırlayabilir veya silebilirsiniz.",
+            "**User agent:** Cihazınızın ve yazılımınızın türünü gösteren teknik bilgi."
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "yurt-disi",
+      "heading": "3. Rıza konusu 2: Yurt dışına veri aktarımı",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Chaput'un çalışması için kullandığımız bazı hizmet sağlayıcılar verileri yurt dışındaki sistemlerde işler. Yurt dışına aktarımda öncelikle KVKK m.9'da düzenlenen **uygun güvencelere** dayanırız. Uygun güvence, Kişisel Verileri Koruma Kurulu'nun ilan ettiği standart sözleşmenin imzalanması ve bu sözleşmenin Kişisel Verileri Koruma Kurumu'na bildirilmesi gibi yollarla sağlanır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Bunun mümkün olmadığı istisnai durumlarda KVKK m.9/6'daki arızi (tekrarlanmayan, ara sıra yapılan) aktarım hâllerine ve açık rızanıza dayanırız.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Sağlayıcı",
+            "Hizmet",
+            "Aktarılabilecek veriler"
+          ],
+          "rows": [
+            [
+              "Google (Firebase)",
+              "Uygulama analitiği ve anlık bildirim iletimi",
+              "Uygulama kullanım olayları, cihaz bilgileri, uygulama içi kimlik, bildirim belirteci"
+            ],
+            [
+              "Apple ve Google Play",
+              "Uygulama mağazası, satın alma ve atıf",
+              "Satın alma ve abonelik bilgileri, atıf belirteci"
+            ],
+            [
+              "RevenueCat",
+              "Satın alma doğrulama ve abonelik yönetimi",
+              "Uygulama içi kullanıcı kimliği, satın alınan ürün, abonelik durumu"
+            ],
+            [
+              "Meta, TikTok, Snap",
+              "Reklam ölçümü ve kampanya atfı",
+              "2. bölümdeki tabloda sayılan veriler"
+            ],
+            [
+              "Resend",
+              "E-posta gönderimi (doğrulama kodu ve hesap onayıyla ilgili e-postalar)",
+              "E-posta adresi, e-postanın içeriği"
+            ],
+            [
+              "Cloudflare ve GitHub",
+              "Web sitesi, herkese açık ilan sayfaları ve paylaşım önizlemelerinin barındırılması",
+              "IP adresi, istek ve sayfa bilgileri"
+            ],
+            [
+              "OpenAI (ChatGPT)",
+              "Yalnızca ChatGPT LinkUp bağlantısını kendiniz kurarsanız, ilanlarınızı ChatGPT üzerinden yönetmeniz",
+              "Talep ettiğiniz ilan verileri; iletişim bilgileri maskelenir"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "ChatGPT LinkUp bağlantısının kendi koşulları [chaput.app/chatgpt-legal](https://chaput.app/chatgpt-legal/) adresinde ayrıca yayımlanır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "**Olası riskler:** Verilerin aktarıldığı ülkelerde Türkiye'deki ile aynı düzeyde bir veri koruma mevzuatı bulunmayabilir. O ülkelerin yetkili makamları, kendi hukukları çerçevesinde bu verilere erişim talep edebilir. Bu riskleri azaltmak için sağlayıcılarla mevzuatın öngördüğü sözleşmesel ve teknik önlemleri uygularız.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "beyan",
+      "heading": "4. Rıza beyanları",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Bu metni onayladığınızda aşağıdaki iki ayrı beyanı vermiş olursunuz:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ol",
+          "text": "",
+          "items": [
+            "\"[KVKK Aydınlatma Metni](doc:kvkk) ile bu metni okudum. Chaput reklamlarının ölçülmesi ve kampanya atfı amacıyla, bu metnin 2. bölümünde sayılan verilerimin Meta, TikTok, Snap ve Apple ile paylaşılmasına, KVKK m.5'teki diğer hukuki sebeplerin uygulanamadığı ölçüde açık rıza veriyorum.\"",
+            "\"Bu metnin 3. bölümünde sayılan verilerimin, aynı bölümde belirtilen amaçlarla ve olası riskler hakkında bilgilendirilmiş olarak yurt dışındaki hizmet sağlayıcılara aktarılmasına, KVKK m.9'daki uygun güvencelerin sağlanamadığı durumlar için açık rıza veriyorum.\""
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "kapsam-disi",
+      "heading": "5. Bu metnin kapsamadığı konular",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "**Ticari elektronik ileti:** Bu metin, kampanya veya tanıtım içerikli e-posta, SMS ya da bildirim gönderilmesi için onay içermez. Böyle iletiler göndermek istersek 6563 sayılı Elektronik Ticaret Kanunu uyarınca sizden ayrıca onay isteriz.",
+            "**Hizmet bildirimleri:** Doğrulama kodu e-postaları, hesap onayıyla ilgili e-postalar, yeni chaput, cevap ve ilan başvurusu bildirimleri hizmetin parçasıdır ve sözleşmenin ifasına dayanır. Anlık bildirimleri cihazınızın ayarlarından kapatabilirsiniz.",
+            "**Web sitesi ölçümü:** chaput.app üzerindeki birinci taraf ölçüm meşru menfaate dayanır ve [Web Sitesi Çerez ve Yerel Depolama Bildirimi](doc:cookies) içinde anlatılır."
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "geri-alma",
+      "heading": "6. Rızanızı nasıl geri alırsınız",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Açık rızanızı istediğiniz zaman, gerekçe göstermeden geri alabilirsiniz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "**E-posta:** Chaput'ta kayıtlı e-posta adresinizden [hello@goktigin.com](mailto:hello@goktigin.com) adresine \"Açık rızamı geri alıyorum\" yazarak başvurabilirsiniz. Yalnızca bir konuya ilişkin rızanızı geri almak istiyorsanız bunu belirtin.",
+            "**iOS:** Ayarlar > Gizlilik ve Güvenlik > İzleme bölümünden Chaput için izni kapatabilir ya da \"Uygulamaların İzleme İsteğinde Bulunmasına İzin Ver\" ayarını kapatabilirsiniz. ATT izni vermezseniz IDFA paylaşılmaz.",
+            "**Android:** Cihaz ayarlarınızdaki reklam kimliği bölümünden (çoğu cihazda Ayarlar > Google > Reklamlar) reklam kimliğinizi sıfırlayabilir veya silebilirsiniz.",
+            "**Hesabı silme:** Hesabınızı uygulama içinden silebilirsiniz. Ayrıntılar [Hesap Silme ve Veri Silme](doc:deletion) belgesindedir."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "note",
+          "text": "Rızayı geri almak geçmişe etkili değildir. Geri alma tarihine kadar rızaya dayanarak yapılan işlemeler hukuka uygun kalır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Geri alma talebiniz bize ulaştıktan sonra, rızanıza dayanan işlemeler durdurulur. Meşru menfaat veya sözleşmenin ifası gibi başka hukuki sebeplere dayanan işlemeler mevzuat çerçevesinde sürebilir. Meşru menfaate dayanan işlemelere KVKK m.11 kapsamında ayrıca e-postayla itiraz edebilirsiniz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "resit-olmayanlar",
+      "heading": "7. 15–17 yaş arasındaki kullanıcılar",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Chaput'a 15 yaşından küçükler kayıt olamaz. 15–17 yaş arasındaki kullanıcılar reşit değildir ve hizmeti velilerinin bilgisi dahilinde kullandıkları kabul edilir. Veliler, çocukları adına rızanın geri alınmasını [hello@goktigin.com](mailto:hello@goktigin.com) adresinden talep edebilir. Çocuk güvenliğiyle ilgili konular için [Çocuk Güvenliği Standartları](doc:children) belgesine bakabilirsiniz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "iletisim",
+      "heading": "8. Haklarınız ve iletişim",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "KVKK m.11 kapsamındaki haklarınız (verilerinize erişim, düzeltme, silme, itiraz gibi) [KVKK Aydınlatma Metni](doc:kvkk) içinde açıklanmıştır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ'e göre başvurunuzu şu yollarla yapabilirsiniz:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Yazılı olarak, şirket adresimize (Pınarbaşı Mah. Hürriyet Cad. Akdeniz Üniversitesi Uluğbey Ar-Ge 2 No: 3A İç Kapı No: B103 Konyaaltı / Antalya),",
+            "Kayıtlı elektronik posta (KEP), güvenli elektronik imza veya mobil imza ile,",
+            "Chaput'a daha önce bildirdiğiniz ve sistemimizde kayıtlı e-posta adresinizden [hello@goktigin.com](mailto:hello@goktigin.com) adresine."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Başvurunuzu, talebin niteliğine göre en kısa sürede ve en geç **30 gün** içinde ücretsiz olarak sonuçlandırırız. İşlemin ayrıca bir maliyet gerektirmesi hâlinde Kurul'un belirlediği tarifedeki ücret alınabilir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    }
+  ]
+}

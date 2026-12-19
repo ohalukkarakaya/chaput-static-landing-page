@@ -1,0 +1,606 @@
+{
+  "title": "Subscription and Purchase Terms",
+  "description": "Purchase terms for Chaput Plus and Pro subscriptions, credits, auto-renewal, cancellation, restoring purchases, the right of withdrawal and complaints.",
+  "summary": "This document explains the terms for the Plus and Pro subscriptions and the credits you can buy in the Chaput app. It covers payment, auto-renewal, cancellation, restoring purchases, the right of withdrawal and how to make a complaint. It is for every user who makes a purchase or is thinking about making one.",
+  "highlights": [
+    "Payments are made through the Apple App Store or Google Play. We never see your card details.",
+    "Subscriptions renew automatically unless you cancel them in the store at least 24 hours before the current period ends.",
+    "Deleting the app or deleting your Chaput account does not cancel your subscription. You must cancel in the store.",
+    "Spent credits cannot be taken back, exchanged for cash or transferred to anyone else.",
+    "There is no right of withdrawal for digital products that are made available immediately, but your legal rights regarding defective services remain.",
+    "Refund requests go through the Apple or Google Play refund process."
+  ],
+  "sections": [
+    {
+      "id": "kapsam",
+      "heading": "1. Scope and parties",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "These terms cover the subscriptions and credits you can buy in the Chaput mobile app. The general rules for using Chaput are in the [User Agreement](doc:terms). For purchases, this document forms part of that agreement.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "The service is provided by the company below. When this document says Chaput or we, it means this company.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Detail",
+            "Value"
+          ],
+          "rows": [
+            [
+              "Company name",
+              "GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ"
+            ],
+            [
+              "Address",
+              "Pınarbaşı Mah. Hürriyet Cad. Akdeniz Üniversitesi Uluğbey Ar-Ge 2 No: 3A İç Kapı No: B103 Konyaaltı / Antalya"
+            ],
+            [
+              "MERSIS No",
+              "0406072354000001"
+            ],
+            [
+              "Tax No",
+              "4060723540"
+            ],
+            [
+              "E-mail",
+              "[hello@goktigin.com](mailto:hello@goktigin.com)"
+            ],
+            [
+              "Website",
+              "[chaput.app](https://chaput.app)"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Payment is collected by the Apple App Store or Google Play. These stores also apply their own terms of use to the purchase.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "urunler",
+      "heading": "2. Products you can buy",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Chaput offers two kinds of digital products. **Subscriptions** are plans that last for a set period and renew automatically. **Credits** are single-use rights that are spent once you use them. Creating an account and using the basic features is free.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "A chaput is a one-sentence message left on a profile's tree that starts a conversation. The subscription plans give you the following:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Feature",
+            "Free",
+            "Chaput Plus",
+            "Chaput Pro"
+          ],
+          "rows": [
+            [
+              "Billing options",
+              "None",
+              "Monthly",
+              "Monthly or yearly"
+            ],
+            [
+              "New chaputs you can start per day (male users)",
+              "1 per day",
+              "5 per day",
+              "Unlimited"
+            ],
+            [
+              "New chaputs you can start per day (female users)",
+              "Unlimited and free",
+              "Unlimited and free",
+              "Unlimited and free"
+            ],
+            [
+              "Gift credits given when the subscription starts",
+              "None",
+              "2 hidden, 1 special, 10 whisper",
+              "5 hidden, 4 special, 30 whisper"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "For female users, starting new chaputs is free and unlimited on every plan. So a subscription does not give them any extra starts. We recommend checking the benefits shown on the plan screen before you buy.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "A chaput conversation can be seen by users who follow at least one of the two profiles. Hidden chaputs and whispers limit this visibility. The credits you can buy are:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Credit",
+            "What it does",
+            "Pack sizes (quantity)"
+          ],
+          "rows": [
+            [
+              "Tie",
+              "Lets you start a new chaput after you have used up your free daily starts.",
+              "1, 5, 20"
+            ],
+            [
+              "Hidden chaput",
+              "Your identity on the chaput you start is visible only to the recipient. Other users who can see the conversation do not see who started it.",
+              "1, 5, 20"
+            ],
+            [
+              "Special chaput (Super)",
+              "Lets you start a chaput marked as special.",
+              "1, 5, 20"
+            ],
+            [
+              "Whisper",
+              "Lets you add a message to the conversation that only you and the other person can see. Other users who can see the conversation cannot see what this message says.",
+              "1, 10, 30"
+            ],
+            [
+              "Revive",
+              "Reopens a chaput that was archived because it got no reply within 24 hours.",
+              "1"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "When your free daily starts run out, you can also use rewards won in the Code Hunt game instead of a tie credit (see [Section 8](doc:subscriptions#hediyeler)). The current name and scope of each product are shown on the purchase screen and the store page.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "fiyat",
+      "heading": "3. Prices and pre-contract information",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "We do not list prices in this document. The current price, the total amount including taxes, the currency and the renewal period are shown on the purchase screen and the store page. Prices may differ depending on your country and the region of your store account.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "A distance contract is a contract made between a seller and a consumer without meeting face to face, using remote means such as the internet. The product information shown on screen before you confirm the purchase, this document and the [User Agreement](doc:terms) together make up your pre-contract information.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "The store sends the payment receipt to the e-mail address registered to your store account. You can see your purchase history in your store account.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "odeme",
+      "heading": "4. Payment system",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "On iOS, payments are made through the Apple App Store. On Android, they are made through Google Play Billing. We do not sell on our website or through any other channel.",
+            "We cannot see and do not store your card or payment details. Only the store handles this information.",
+            "We use a service provider called **RevenueCat** to manage subscription status and credit allocation. RevenueCat verifies the transaction information sent by the store and tells us which rights to add to your account.",
+            "For this purpose, information such as the product ID, transaction ID, purchase and expiry dates, and renewal, cancellation and refund status is processed. Details are in the [Privacy Policy](doc:privacy)."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "If something you paid for has not appeared in your account, first try the restore purchases option in the app (see [Section 9](doc:subscriptions#geri-yukleme)). If the problem continues, write to [hello@goktigin.com](mailto:hello@goktigin.com) and include your store receipt.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "yenileme-iptal",
+      "heading": "5. Auto-renewal and cancellation",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Subscriptions renew automatically every month or every year, depending on the period you chose.",
+            "If you do not cancel at least 24 hours before the current period ends, the fee for the next period is charged to your store account within the 24 hours before the period ends.",
+            "When you cancel, your subscription does not end straight away. You keep the benefits until the end of the period you paid for. You are not charged for the next period.",
+            "Cancelling in the middle of a period does not automatically give you a refund for the remaining days. For refunds, see the [Refund and Cancellation Policy](doc:refunds)."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "note",
+          "text": "**Deleting the app from your phone, freezing your account or deleting your Chaput account does not cancel your subscription.** Subscriptions are managed by the store. You must cancel through the App Store or Google Play.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "**Cancelling on iPhone or iPad:**",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ol",
+          "text": "",
+          "items": [
+            "Open the Settings app.",
+            "Tap your name at the top.",
+            "Tap Subscriptions.",
+            "Select Chaput from the list.",
+            "Tap Cancel Subscription and confirm."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "You can also reach the same page at [apps.apple.com/account/subscriptions](https://apps.apple.com/account/subscriptions).",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "**Cancelling on Android:**",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ol",
+          "text": "",
+          "items": [
+            "Open the Google Play Store app.",
+            "Tap your profile icon in the top right.",
+            "Go to Payments & subscriptions, then Subscriptions.",
+            "Select Chaput from the list.",
+            "Tap Cancel subscription and follow the steps."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "You can also reach the same page at [play.google.com/store/account/subscriptions](https://play.google.com/store/account/subscriptions).",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Plan changes (for example, moving from Plus to Pro or from monthly to yearly) are also made through the store. When the change takes effect and how any price difference is calculated are set by the store's rules and shown on the change screen.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "deneme-fiyat",
+      "heading": "6. Free trials, promotions and price changes",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "If a free trial or discounted introductory period is offered for a subscription, its length, the fee charged when it ends and the renewal period are shown on the purchase screen.",
+            "If you do not cancel at least 24 hours before the trial ends, the subscription continues as a paid subscription and the first fee is charged.",
+            "If you cancel during the trial, whether your trial access ends immediately or at the end of the trial is decided by the store's rules.",
+            "Trial and promotional offers depend on conditions set by the store. For example, accounts that have already used a trial may not get another one.",
+            "We may change prices for new purchases. If the price of your current subscription goes up, the store will tell you before it renews. If the store's rules require it, you will be asked for your consent. If you do not consent, the subscription ends at the end of the period without renewing.",
+            "We will not change the core benefits of a subscription to your disadvantage during a period you have paid for. If a change is needed, we will notify you at least 15 days in advance and apply it from the next period. If you do not accept it, you can cancel the subscription before it renews."
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "krediler",
+      "heading": "7. Using credits",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Credits are added to your account once the purchase is confirmed.",
+            "A credit is spent when you use the related feature. For example, one hidden credit is deducted when you send a hidden chaput. Whether a credit was spent is determined by our server records.",
+            "Spent credits cannot be taken back. A spent credit is not refunded even if the chaput you started gets no reply or the other person blocks you.",
+            "Credits cannot be exchanged for cash, sold or transferred to another account.",
+            "Credits you buy can be used for as long as your account stays open, unless a different period is stated on the purchase screen.",
+            "If a credit was deducted but the feature did not work because of a technical error, write to us. We will check the records. If the error is confirmed, we will add the credit back to your account.",
+            "Getting credits by exploiting bugs or system weaknesses is prohibited. Credits obtained this way will be removed, and we may take action under the [User Agreement](doc:terms)."
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "hediyeler",
+      "heading": "8. Gift credits and game rewards",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "You can also get credits without buying them:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "When you sign up, some credits are added to your account as a welcome gift.",
+            "You may receive task credits for people who sign up using your invite link.",
+            "You can earn rewards by completing starter tasks and by playing mini games such as Code Hunt. Game rewards may expire; the expiry time is shown in the game.",
+            "When a subscription starts, the gift credits listed in [Section 2](doc:subscriptions#urunler) are added.",
+            "Our team may add credits or a subscription to your account as part of a promotion, as compensation or in response to a support request."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Because nothing was paid for gift credits and subscriptions given free of charge, they cannot be refunded. They cannot be exchanged for cash or transferred. If the store refunds a subscription, the gift credits given with that subscription may also be removed.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "geri-yukleme",
+      "heading": "9. Restoring purchases",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "If you have changed phones or reinstalled the app, you can use the restore purchases option in the app to link your active subscription to your Chaput account again.",
+            "To restore, you must be signed in on your device with the store account (Apple ID or Google account) you used to make the purchase.",
+            "Spent credits do not come back when you restore."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "**If you delete your account and sign up again with the same e-mail:** When an account is deleted, the subscription plan you bought and your remaining credit balance are kept together with your e-mail address for up to 1 year. If you sign up again with the same e-mail address within that time, your remaining credits and any plan that is still valid are added to your new account. This record is not kept for accounts permanently closed for breaking the rules.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "For the other effects of deleting your account, see the [Account Deletion and Data Deletion](doc:deletion) document.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "kapatma",
+      "heading": "10. Freezing, deleting and closing accounts",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "**Freezing:** When you freeze your account, your profile is hidden. Your subscription and credits stay in your account. The subscription keeps renewing in the store.",
+            "**Deleting:** When you delete your account, your remaining credits and subscription benefits can no longer be used along with the deleted account. For the option to get them back, see [Section 9](doc:subscriptions#geri-yukleme). If you do not also cancel your subscription in the store, you will keep being charged.",
+            "**Closure for breaking the rules:** If the [Community Guidelines](doc:community) or the [User Agreement](doc:terms) are seriously or repeatedly broken, the account may be permanently closed. In that case, remaining credits and subscription benefits cannot be used. You must also cancel your subscription in the store yourself."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "If you believe a closure decision was wrong, you can appeal by writing to [hello@goktigin.com](mailto:hello@goktigin.com). Appeals are reviewed within 14 days. Details are in the [Content Moderation and Complaints](doc:moderation) document. If the decision turns out to be unfair, we will take the necessary steps to make up for your losses. Your statutory rights are preserved in every case.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "cayma",
+      "heading": "11. Right of withdrawal",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The right of withdrawal is a consumer's right to cancel a distance contract within 14 days without giving a reason. Article 15(1)(ğ) of the Distance Contracts Regulation (Mesafeli Sözleşmeler Yönetmeliği) does not grant this right for **services performed instantly in electronic form** and **intangible goods delivered instantly to the consumer**.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Chaput subscriptions and credits are added to your account and made available the moment the purchase is confirmed. For this reason, there is no right of withdrawal for these products.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "note",
+          "text": "When you confirm the purchase on the store screen, you agree that the service starts immediately. This document informs you that, for this reason, you do not have a right of withdrawal.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "This exception does not take away your rights regarding defective services. If a feature you bought does not work for a reason on our side, or does not have the qualities promised, you can ask for the service to be performed again, for a price reduction or to cancel the contract, under the defective service provisions of Law No. 6502 on Consumer Protection. Your other statutory rights are also preserved.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "iade",
+      "heading": "12. Refunds",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Because the store collects the payment, the store also issues refunds. Chaput cannot directly refund an amount paid to the store. You can send your request through these pages:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Apple App Store: [reportaproblem.apple.com](https://reportaproblem.apple.com)",
+            "Google Play: [Google Play refund page](https://support.google.com/googleplay/answer/2479637)"
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "When the store approves a refund, the rights linked to the refunded product are removed from your account. If your legal rights, such as those for defective services, are not met through the store, you can contact us. Details are in the [Refund and Cancellation Policy](doc:refunds).",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "resit-olmayan",
+      "heading": "13. Users under 18",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "You can use Chaput from the age of 15. Users under 18 are minors and are considered to use Chaput with their parents' knowledge. You must get permission from your parent or legal guardian before making a purchase.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Parents can control their children's purchases using the purchase approval features in Apple's Family Sharing and Google Play's family group settings. For a purchase made without permission, you can use the store's refund process or write to [hello@goktigin.com](mailto:hello@goktigin.com).",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "veriler",
+      "heading": "14. Personal data",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The data processed during purchases, the service providers this data is shared with and the use of purchase events for ad measurement are explained in the [Privacy Policy](doc:privacy) and the [KVKK Privacy Notice](doc:kvkk) under Law No. 6698 on the Protection of Personal Data (KVKK). For the data summaries published in the stores, see the [App Store Privacy Summaries](doc:store-privacy) document.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "degisiklik",
+      "heading": "15. Changes to these terms and end of the service",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "We may change these terms. We will notify you of material changes, meaning changes that significantly affect your rights or payment terms, in the app or by e-mail at least 15 days before they take effect.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Staying silent about a material change that is to your disadvantage does not mean you accept it. If you do not accept a change, you can cancel your subscription through the store and close your account. Changes apply to purchases and renewals made after they take effect. They do not apply retroactively to a period you have already paid for. General rules on changes are also in the [User Agreement](doc:terms).",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "If we stop offering Chaput, we will announce it a reasonable time in advance and stop new purchases and renewals. Any amount paid for a period you will not be able to use will be refunded to the extent required by law.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "basvuru",
+      "heading": "16. Contact and complaints",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "For questions about purchases, you can write to [hello@goktigin.com](mailto:hello@goktigin.com). Including the order number from your store receipt and your Chaput username in your message will speed up the review.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "**Consumer Arbitration Committee (Tüketici Hakem Heyeti):** For disputes within the monetary limits set each year by the Ministry of Trade, you can apply to the consumer arbitration committee where you live or where you made the transaction. You can also apply through the Consumer Information System (TÜBİS) on e-Devlet.",
+            "**Consumer Court (Tüketici Mahkemesi):** For disputes above the arbitration committee limit, the consumer court has jurisdiction. Where the law requires it, you must apply to a mediator before filing a lawsuit."
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    }
+  ]
+}

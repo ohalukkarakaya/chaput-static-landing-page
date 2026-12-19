@@ -1,0 +1,602 @@
+{
+  "title": "İlan Kuralları",
+  "description": "Chaput ilan kuralları: ev arkadaşı, kiralık ev, oyun/spor ve etkinlik ilanları, web görünürlüğü, başvurular, yasaklar ve güvenlik.",
+  "summary": "Bu belge, Chaput'taki ev arkadaşı, kiralık ev, oyun ve spor arkadaşı ve etkinlik ilanlarının nasıl verileceğini anlatır. Kimlerin görebileceğini, neyin yasak olduğunu ve nasıl güvende kalacağınızı açıklar. İlan veren veya bir ilana başvuran tüm kullanıcılar için hazırlanmıştır.",
+  "highlights": [
+    "İlanlar gerçek kişiler içindir; emlakçılar ve işletmeler ilan veremez.",
+    "Chaput para tahsil etmez, ilan verenleri ve evleri doğrulamaz; kira, kapora ve buluşmalar taraflar arasındadır.",
+    "Aktif ilanlar chaput.app üzerinde herkese açık yayınlanır ve arama motorlarında görünebilir; adınız gösterilmez, iletişim bilgileri maskelenir.",
+    "Kadınlara veya erkeklere özel ilanlara uygulamada yalnızca o gruptaki kullanıcılar başvurabilir, ancak ilanın web sayfası herkese açıktır.",
+    "Evi görmeden para göndermeyin ve kapora isteyen ilanları raporlayın."
+  ],
+  "sections": [
+    {
+      "id": "kapsam",
+      "heading": "1. Kapsam",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Bu İlan Kuralları, Chaput uygulamasındaki ilanlar özelliğini ve ilanların chaput.app üzerindeki herkese açık sayfalarını kapsar. Chaput, GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ tarafından sunulur. Bu belgede şirket “Chaput” veya “biz” olarak anılır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Bu kurallar [Kullanıcı Sözleşmesi](doc:terms) ve [Topluluk Kuralları](doc:community) ile birlikte uygulanır. İlan veren veya bir ilana başvuran herkes bu kurallara uymayı kabul eder. İlanlarla ilgili kişisel verilerin nasıl işlendiği [Gizlilik Politikası](doc:privacy) ve [KVKK Aydınlatma Metni](doc:kvkk) belgelerinde anlatılır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "chaput-rolu",
+      "heading": "2. Chaput'un rolü",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Chaput, ilanların yayınlandığı ve kişilerin birbirine ulaşabildiği bir alan sağlar. Hukuki açıdan Chaput, ilanlar bakımından 5651 sayılı Kanun anlamında bir **yer sağlayıcıdır**. Yer sağlayıcı, kullanıcıların oluşturduğu içeriği barındıran hizmet sağlayıcıdır ve bu içeriği önceden kontrol etmekle yükümlü değildir. Hukuka aykırı bir ilandan haberdar olduğumuzda onu kaldırırız.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Chaput, kira sözleşmesinin, ev arkadaşlığı anlaşmasının veya bir etkinliğe katılımın tarafı değildir.",
+            "Kira, depozito, kapora, aidat, masraf paylaşımı ve buluşmalar tamamen ilan sahibi ile başvuran arasındadır.",
+            "Chaput ilanlar için para tahsil etmez, ödemeye aracılık etmez ve kimsenin parasını emanet olarak tutmaz. İlandaki fiyat yalnızca bilgi amaçlı bir alandır.",
+            "Chaput ilan verenlerin kimliğini, evin gerçekten var olup olmadığını, evin kime ait olduğunu veya kiralama yetkisini doğrulamaz."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "note",
+          "text": "**Chaput sizden hiçbir ilan için kapora, depozito veya ödeme istemez.** Chaput adına para isteyen bir mesaj alırsanız ödeme yapmayın ve [bize bildirin](doc:listings#iletisim).",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Kullanıcılar arasındaki anlaşmazlıklardan ve kullanıcıların birbirine verdiği zararlardan Chaput, mevzuatın izin verdiği ölçüde sorumlu tutulamaz. Chaput'un kendi kusurundan doğan ve kanunen sınırlanamayan sorumluluğu saklıdır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "kategoriler",
+      "heading": "3. İlan kategorileri",
+      "blocks": [
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Kategori",
+            "Kimler için",
+            "Örnek"
+          ],
+          "rows": [
+            [
+              "Ev arkadaşı: evi olan",
+              "Evinde boş oda olan ve ev arkadaşı arayan kişiler",
+              "“Evimde bir oda boş, ev arkadaşı arıyorum.”"
+            ],
+            [
+              "Ev arkadaşı: ev arayan",
+              "Kalacak yer ve ev arkadaşı arayan kişiler",
+              "“Eylülden itibaren oda arıyorum.”"
+            ],
+            [
+              "Kiralık ev",
+              "Kendi oturduğu veya kiralama yetkisi olduğu bir evi kiraya vermek isteyen kişiler",
+              "“Oturduğum daireyi kiraya veriyorum.”"
+            ],
+            [
+              "Oyun ve spor arkadaşı",
+              "Birlikte oyun oynayacak veya spor yapacak kişi arayanlar",
+              "“Hafta sonu tenis için eş arıyorum.”"
+            ],
+            [
+              "Etkinlik",
+              "Bir etkinliğe birlikte gidecek kişi arayanlar",
+              "“Cumartesi yürüyüşüne katılmak isteyen var mı?”"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "İlanınızı içeriğine uyan kategoride açın. Ürün satışı, iş ilanı, reklam veya hizmet tanıtımı gibi bu kategorilerin dışındaki konular için ilan verilemez. Oyun, spor ve etkinlik ilanlarında saha kirası veya yol gibi ortak masrafları paylaşmak serbesttir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "hedef-kitle",
+      "heading": "4. Hedef kitle",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "İlan verirken hedef kitleyi seçersiniz: **Kadınlar**, **Erkekler** veya **Herkes**. Hedef kitle, kayıt sırasında beyan ettiğiniz cinsiyete göre uygulanır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Hedef kitle",
+            "Uygulamada kim oluşturabilir",
+            "Uygulamada kim görür ve başvurur",
+            "Web sayfası"
+          ],
+          "rows": [
+            [
+              "Kadınlar",
+              "Kadın kullanıcılar",
+              "Yalnızca kadın kullanıcılar",
+              "Herkese açık"
+            ],
+            [
+              "Erkekler",
+              "Erkek kullanıcılar",
+              "Yalnızca erkek kullanıcılar",
+              "Herkese açık"
+            ],
+            [
+              "Herkes",
+              "Tüm kullanıcılar",
+              "Tüm kullanıcılar",
+              "Herkese açık"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Kadınlara veya erkeklere özel ilanlar bu özelliğin bir parçasıdır ve izinlidir. Hedef kitle kısıtlaması uygulama içindeki görüntülemeyi, ilan oluşturmayı ve başvuruyu sınırlar. İlanın web sayfasını ise herkes görebilir. Web sayfasını gören biri, ilana yalnızca uygulamadan ve ilgili hedef kitlenin içindeyse başvurabilir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Erkek kullanıcıların hesapları kadın kullanıcıların onayıyla açılır. Onay sürecindeki hesaplar ilanlarda görünmez. Ayrıntılar [Katılım ve Hesap Onayı](doc:admission) belgesindedir. Hesap onayı ve cinsiyet beyanı bir kimlik doğrulaması sayılmaz. Kısıtlı bir ilanda da karşınızdaki kişinin kim olduğunu kendiniz kontrol etmelisiniz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Engellediğiniz bir kişiyle uygulamada birbirinizin ilanlarını görmezsiniz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "limitler",
+      "heading": "5. Limitler ve biçim kuralları",
+      "blocks": [
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Kural",
+            "Sınır"
+          ],
+          "rows": [
+            [
+              "Başlık",
+              "6 ile 90 karakter arası"
+            ],
+            [
+              "Açıklama",
+              "20 ile 1.500 karakter arası"
+            ],
+            [
+              "Fotoğraf",
+              "İlan başına en fazla 4"
+            ],
+            [
+              "Aktif ilan",
+              "Aynı anda en fazla 5"
+            ],
+            [
+              "Yeni ilan",
+              "Günde en fazla 8"
+            ],
+            [
+              "Başvuru",
+              "Günde en fazla 15; her ilana yalnızca bir kez"
+            ],
+            [
+              "Bitiş tarihi",
+              "En fazla 90 gün sonrası"
+            ],
+            [
+              "Şehir",
+              "Uygulamadaki şehir listesinden seçilir"
+            ],
+            [
+              "Fiyat",
+              "İsteğe bağlı; yalnızca bilgi amaçlı"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Limitleri aşmak için birden fazla hesap açmak, aynı ilanı tekrar tekrar yayınlamak veya ilanlara toplu ve ilgisiz başvuru göndermek yasaktır. Limitler hizmetin güvenliği için zaman içinde değişebilir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "kimler",
+      "heading": "6. Kimler ilan verebilir",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "İlanlar gerçek kişiler arasındadır. Kendi adınıza ve kendi ihtiyacınız için ilan verebilirsiniz.",
+            "Emlak komisyoncuları, emlak ofisleri, yurt ve pansiyon işletmeleri ve diğer işletmeler ilan veremez. Komisyon, hizmet bedeli veya danışmanlık ücreti isteyen ilanlar yasaktır.",
+            "Kiralık ev ilanını yalnızca kendi oturduğunuz ev veya kiralama yetkiniz olan ev için verebilirsiniz. Kiralama yetkisi, evin sahibi olmanız ya da sahibinden izin almış olmanız demektir.",
+            "Kiracıysanız evinizi veya bir odasını başkasına kiralamadan önce kira sözleşmenizi kontrol edin. 6098 sayılı Türk Borçlar Kanunu'na göre konutlarda alt kira için kiraya verenin yazılı izni gerekir.",
+            "Chaput'u kullanmak için en az 15 yaşında olmalısınız. Ayrıntılar [Kullanıcı Sözleşmesi](doc:terms) belgesindedir."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "**18 yaşından küçükseniz:** Kira sözleşmesi veya depozito gibi hukuki ve parasal işlemleri velinizin onayı olmadan geçerli şekilde yapamazsınız. Ev arkadaşı veya kiralık ev ilanı vermeden ya da bu ilanlara başvurmadan önce velinizle konuşun ve onayını alın. Bir etkinlik veya spor buluşmasına giderken bir yetişkine haber verin. Reşit olmayanların korunmasına dair kurallar [Çocuk Güvenliği Standartları](doc:children) belgesindedir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "yasakli-ilanlar",
+      "heading": "7. Yasaklı ilanlar",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Aşağıdaki ilanlar yasaktır ve fark edildiğinde kaldırılır:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "**Sahte ilan:** var olmayan, size ait olmayan veya kiralama yetkiniz olmayan bir ev; başka bir ilandan ya da internetten alınmış fotoğraflar.",
+            "**Ön ödeme isteyen ilan:** evi görmeden veya sözleşme yapmadan kapora, depozito, “rezervasyon” ya da “anahtar” bedeli isteyen ilanlar.",
+            "**Yanıltıcı ilan:** gerçek olmayan fiyat, gizlenen ek masraflar veya ev ya da etkinlik hakkında yanlış bilgi.",
+            "**Kişisel veri içeren ilan:** telefon numarası, e-posta, IBAN, açık adres, kimlik bilgisi, sosyal medya kullanıcı adı veya başka birine ait bilgi ve fotoğraf.",
+            "**Cinsel içerikli ilan:** refakat (eskort) ilanları ve kira ya da masraf karşılığında cinsel veya romantik ilişki beklentisi içeren ilanlar. İlanlar flört veya romantik tanışma amacıyla kullanılamaz.",
+            "**Yasa dışı ürün veya hizmet:** uyuşturucu, silah, sahte belge, yasa dışı bahis veya kumar gibi.",
+            "**Ayrımcı dil:** aşağıdaki paragrafta açıklanan türden dışlayıcı veya aşağılayıcı ifadeler.",
+            "**Ticari ilan:** reklam, ürün satışı, iş ilanı ve kategori dışı ilanlar.",
+            "**Reşit olmayanları riske atan ilan:** 18 yaşından küçükleri alkol, kumar veya yaşına uygun olmayan etkinliklere çağıran ilanlar ve reşit olmayanlarla uygunsuz temas amacı taşıyan her ilan.",
+            "**Taklit:** başkası adına veya başka birini taklit ederek açılan ilan."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Irk, etnik köken, renk, dil, din, inanç, mezhep, siyasi görüş, memleket, engellilik veya sağlık durumu nedeniyle insanları dışlayan ya da aşağılayan ifadeler yasaktır. Örneğin “Şu kökenden olanlar başvurmasın” gibi cümleler kabul edilmez. Ev arkadaşı ilanında hedef kitleyi kadınlar veya erkekler olarak seçmek bu yasağın kapsamında değildir. Sigara, evcil hayvan, çalışma saatleri veya ev düzeni gibi yaşam alışkanlıklarına dair tercihlerinizi yazabilirsiniz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "fotograflar",
+      "heading": "8. Fotoğraflar ve kişisel bilgiler",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Fotoğraflar ilanın konusuna ait olmalı ve gerçek durumu göstermelidir.",
+            "Fotoğraflarda başka kişilerin yüzü, belgeler, kapı numarası veya araç plakası görünmemelidir.",
+            "Açık adres yazmayın. Şehir ve genel semt bilgisi yeterlidir. Adresi, güvendiğiniz kişiyle ilan yazışmasında paylaşın.",
+            "Uygulamada ilan açıklaması, hedef kitledeki tüm kullanıcılara olduğu gibi görünür. İletişim bilgilerinin otomatik maskelenmesi yalnızca web sayfasında ve ChatGPT bağlantısında uygulanır. Bu yüzden iletişim bilgilerinizi açıklamaya yazmayın."
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "web-sayfalari",
+      "heading": "9. Herkese açık web sayfaları",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Aktif ilanlar, chaput.app/ilan adresinde ve diğer dillerdeki karşılıklarında (örneğin chaput.app/en/listings) herkese açık bir sayfada yayınlanır. Bu sayfalar Google, Bing veya Yandex gibi arama motorlarında görünebilir. Yeni sayfaları arama motorlarına bildirmek için site haritası ve IndexNow kullanırız. IndexNow, bir sitedeki yeni veya değişen sayfaları arama motorlarına haber veren bir sistemdir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Bilgi",
+            "Web sayfasındaki durumu"
+          ],
+          "rows": [
+            [
+              "Başlık",
+              "Görünür"
+            ],
+            [
+              "Açıklama",
+              "Görünür; e-posta, telefon, IBAN, bağlantı ve kullanıcı adı “•••” ile maskelenir"
+            ],
+            [
+              "Şehir ve fiyat",
+              "Görünür"
+            ],
+            [
+              "Fotoğraflar",
+              "Küçültülmüş önizleme olarak görünür; tam boyutlu hali gösterilmez"
+            ],
+            [
+              "Hedef kitle ve bitiş tarihi",
+              "Görünür"
+            ],
+            [
+              "İlan sahibinin adı, kullanıcı adı ve profili",
+              "Gösterilmez"
+            ],
+            [
+              "İlan sahibi rozeti",
+              "Yalnızca “kadın”, “onaylı erkek” veya “üye” rozeti görünür"
+            ],
+            [
+              "Başvurular ve ilan yazışmaları",
+              "Gösterilmez"
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "**Kadınlara veya erkeklere özel ilanlar da web'de herkese açıktır.** Herkesin görmesini istemediğiniz bir bilgiyi ilanınıza yazmayın.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Maskeleme otomatik çalışır ve her yazım biçimini yakalayamayabilir. İletişim bilgilerinizi farklı biçimlerde yazarak maskelemeyi aşmaya çalışmak bu kurallara aykırıdır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Bulundu olarak işaretlenen ilanlar web'deki listelerde gösterilmez. Sayfa doğrudan bağlantıyla açılırsa ilan “başvuru almıyor” olarak görünür. Süresi dolan ilanların sayfası açık kalabilir ve arama motorlarında görünmeye devam edebilir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Arama motorları bir sayfanın kopyasını kendi sistemlerinde bir süre tutabilir. Bu kopyalar Chaput'un kontrolünde değildir. Bir ilan sayfasıyla ilgili talebiniz varsa [hello@goktigin.com](mailto:hello@goktigin.com) adresine yazabilirsiniz. İlanınızı uygulamada chaput mesajlarında kart olarak da paylaşabilirsiniz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "basvuru",
+      "heading": "10. Başvuru ve ilan yazışması",
+      "blocks": [
+        {
+          "type": "ol",
+          "text": "",
+          "items": [
+            "Bir ilana başvurduğunuzda siz ile ilan sahibi arasında ayrı bir **ilan yazışması** açılır. Bu yazışma bir chaput sayılmaz ve profil ağacında görünmez.",
+            "Başvurunuz ilan sahibinin gelen kutusuna düşer. İlan sahibi cevap verene kadar başvuran kişi yeni mesaj yazamaz.",
+            "Her ilana yalnızca bir kez başvurabilirsiniz.",
+            "İlan sahibi ilk cevabı verdiğinde iki hesap birbirini otomatik olarak takip etmeye başlar. İsterseniz takibi bırakabilir, kişiyi kısıtlayabilir veya engelleyebilirsiniz.",
+            "İlan bulundu olarak işaretlendiğinde, süresi dolduğunda veya kaldırıldığında yazışma her iki taraf için kilitlenir ve gizlenir."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Kilitlenen yazışmaların kayıtları, şikâyetlerin incelenebilmesi için saklanır. Saklama süreleri ve hesap silindiğinde ne olduğu [Gizlilik Politikası](doc:privacy) ve [Hesap Silme ve Veri Silme](doc:deletion) belgelerinde anlatılır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "İlan yazışmalarında da [Topluluk Kuralları](doc:community) geçerlidir. Taciz, baskı, ilanla ilgisiz ısrarlı mesajlar ve karşı tarafı uygulama dışına çekip para istemek yasaktır. Kaydettiğiniz ilanlar yalnızca size görünür.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "ilan-durumu",
+      "heading": "11. İlanın durumu",
+      "blocks": [
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Durum",
+            "Anlamı"
+          ],
+          "rows": [
+            [
+              "Taslak",
+              "Henüz yayınlanmamıştır; yalnızca siz görürsünüz."
+            ],
+            [
+              "Aktif",
+              "Yayındadır; hedef kitle görür ve başvurabilir. Web sayfası herkese açıktır."
+            ],
+            [
+              "Bulundu",
+              "Aradığınızı buldunuz; yeni başvuru alınmaz ve yazışmalar kilitlenir."
+            ],
+            [
+              "Süresi doldu",
+              "Bitiş tarihi geçmiştir; yeni başvuru alınmaz ve yazışmalar kilitlenir."
+            ],
+            [
+              "Kaldırıldı",
+              "İlanı siz ya da Chaput yöneticisi kaldırmıştır; yazışmalar kilitlenir."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "İlanınızdaki bilgileri güncel tutun. Aradığınızı bulduğunuzda ilanı bulundu olarak işaretleyin. Hesabınızı sildiğinizde ilanlarınız ve ilan fotoğraflarınız da silinir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "guvenlik",
+      "heading": "12. Güvenlik önerileri",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Evi görmeden ve yazılı bir anlaşma yapmadan para göndermeyin.",
+            "Kapora isteyen, acele ettiren veya “başka biri de istiyor” diyerek baskı kuran kişilere dikkat edin.",
+            "Fiyat benzer evlere göre çok düşükse dikkatli olun.",
+            "İlk buluşmayı gündüz, kalabalık ve herkese açık bir yerde yapın.",
+            "Buluşmaya gitmeden önce bir yakınınıza nereye ve kiminle gittiğinizi söyleyin.",
+            "Evi görmeye mümkünse biriyle birlikte gidin.",
+            "Karşı tarafın kimliğini ve tapu ya da kira sözleşmesini görün. Kiracıysa ev sahibinin yazılı iznini isteyin.",
+            "Ödemeleri elden nakit yerine banka üzerinden yapın ve dekontları saklayın.",
+            "İlk aşamada yazışmayı uygulama içinde tutun ve kişisel bilgilerinizi hemen paylaşmayın.",
+            "Şüpheli bir ilan veya mesaj görürseniz raporlayın."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Dolandırıldığınızı düşünüyorsanız Cumhuriyet başsavcılığına veya kolluk kuvvetlerine başvurabilirsiniz. Acil bir durumda 112'yi arayın. Yetkili makamlardan usulüne uygun bir talep geldiğinde ilgili kayıtları mevzuata uygun şekilde paylaşırız.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "moderasyon",
+      "heading": "13. Şikâyet, kaldırma ve yaptırımlar",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "İlanlar yayınlanmadan önce incelenmez. Kurallara aykırı ilanları büyük ölçüde sizin raporlarınızla fark ederiz. Bir ilanı veya ilan yazışmasındaki bir mesajı uygulama içindeki raporlama seçeneğiyle bildirebilirsiniz. Spam, taciz, nefret söylemi, şiddet, taklit, dolandırıcılık veya diğer nedenlerden birini seçebilir, isterseniz en fazla 500 karakterlik açıklama ekleyebilirsiniz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Kurallara aykırı ilanlar Chaput yöneticileri tarafından kaldırılır.",
+            "Kurallar tekrar tekrar ihlal edilirse hesap kısıtlanabilir veya kalıcı olarak kapatılabilir. Kısıtlanan hesapların ilanları diğer kullanıcılardan gizlenebilir.",
+            "Dolandırıcılık, cinsel içerik veya reşit olmayanları riske atma gibi ağır ihlallerde hesap ilk ihlalde kapatılabilir.",
+            "Kalıcı olarak kapatılan hesapların e-posta adresi ve kullanıcı adı, yeniden kayıt olunmasını önlemek için engel listesine alınır."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Moderasyon kararlarına itiraz etmek için [hello@goktigin.com](mailto:hello@goktigin.com) adresine yazabilirsiniz. İtirazlar 14 gün içinde değerlendirilir. Sürecin tamamı [İçerik Moderasyonu ve Şikâyet](doc:moderation) belgesindedir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Reşit olmayan birini ilgilendiren bir risk fark ederseniz uygulamadan raporlayın ve [child-safety@goktigin.com](mailto:child-safety@goktigin.com) adresine yazın.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "chatgpt",
+      "heading": "14. ChatGPT üzerinden ilan işlemleri",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Dilerseniz Chaput hesabınızı ChatGPT'ye bağlayarak ilan arayabilir, ilan oluşturabilir ve ilanlarınızı yönetebilirsiniz. Bu bağlantıyı yalnızca siz başlatırsınız. Bağlantıyı kullandığınızda ilanlarınızla ilgili bilgiler isteğiniz üzerine OpenAI'ye iletilir; iletişim bilgileri maskelenir. Bu yoldan oluşturulan ilanlar da bu kurallara tabidir. Bağlantının kendi koşulları [ChatGPT bağlantısı yasal metinleri](https://chaput.app/chatgpt-legal/) sayfasında yayımlanır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "iletisim",
+      "heading": "15. İletişim",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Bu kurallarla ilgili sorularınız için aşağıdaki bilgilerden bize ulaşabilirsiniz. Bu kuralların güncel sürümü her zaman bu sayfada yayımlanır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Unvan: GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ",
+            "Adres: Pınarbaşı Mah. Hürriyet Cad. Akdeniz Üniversitesi Uluğbey Ar-Ge 2 No: 3A İç Kapı No: B103 Konyaaltı / Antalya",
+            "MERSİS No: 0406072354000001",
+            "Vergi No: 4060723540",
+            "E-posta: [hello@goktigin.com](mailto:hello@goktigin.com)",
+            "Çocuk güvenliği: [child-safety@goktigin.com](mailto:child-safety@goktigin.com)",
+            "Web sitesi: [https://chaput.app](https://chaput.app)"
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    }
+  ]
+}

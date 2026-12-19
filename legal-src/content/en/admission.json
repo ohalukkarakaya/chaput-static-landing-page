@@ -1,0 +1,449 @@
+{
+  "title": "Admission and Account Approval",
+  "description": "How women's and men's accounts join Chaput, how men's accounts open after approval by 3 women users, time limits and personal data.",
+  "summary": "This document explains the steps you go through when joining Chaput and how men's accounts are opened with the approval of women users. It is written for everyone who signs up, for men waiting for approval, and for women users who review applications.",
+  "highlights": [
+    "Women's accounts open without waiting for approval once a profile photo and at least one gallery photo are uploaded.",
+    "Men's accounts stay pending until 3 women users approve them, and they are not visible in the app during this time.",
+    "If a man's account is not approved within 2 months, he is told by e-mail and the account and photos are permanently deleted; he can apply again.",
+    "Chaput does not verify identity or faces; an approval is not a guarantee that the applicant can be trusted.",
+    "Stating a false gender or using someone else's photos is a reason for closing the account.",
+    "Women users who review applications may not save or share applicants' photos."
+  ],
+  "sections": [
+    {
+      "id": "kapsam",
+      "heading": "1. Scope of this document",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "This document explains the steps for joining the Chaput app, provided by GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ (\"Chaput\", \"we\"), and the approval process for men's accounts. This document is part of the [User Agreement](doc:terms). The detailed rules in this document apply to joining and account approval.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "You must be at least 15 years old to use Chaput. The app does not allow anyone under 15 to sign up. Users aged 15 to 17 are minors and are considered to use the service with their parents' or guardians' knowledge. The rules on the safety of minors are in the [Child Safety Standards](doc:children).",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "neden",
+      "heading": "2. Why does this admission model exist?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Chaput is a social network shaped by women. Our goal is to build a community where women users feel safe. For this reason, men's accounts must be approved by women users before they join the community.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "The legitimate purpose of this model is community safety. It aims to reduce the risk of fake accounts, harassment and unwanted contact. The process is limited to this purpose: approval only decides whether the account will be visible in the app and whether it can interact with others. The review uses the applicant's profile photo, gallery photos and basic profile information.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "ortak-adimlar",
+      "heading": "3. Sign-up steps for everyone",
+      "blocks": [
+        {
+          "type": "ol",
+          "text": "",
+          "items": [
+            "You enter your name, username, date of birth and gender (woman or man).",
+            "You enter the 6-digit verification code sent to your e-mail address. Chaput does not use passwords. The code is valid for 10 minutes.",
+            "You accept the User Agreement, Privacy Policy, KVKK Information Notice, Explicit Consent Text and Community Guidelines.",
+            "You upload a profile photo.",
+            "You upload at least 1 and at most 4 photos to your profile gallery."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Photos can only be picked from your device's gallery. Chaput does not ask for access to your camera, location or contacts. Details on sign-up and account security are in the [User Agreement](doc:terms).",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "kadin-hesaplar",
+      "heading": "4. Women's accounts",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Once a profile photo and at least one gallery photo are uploaded, the account opens right away. There is no waiting for approval.",
+            "Women users have no daily limit on starting chaputs on other profiles.",
+            "Women users can review men's applications that are waiting for approval. Reviewing is optional."
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "erkek-hesaplar",
+      "heading": "5. Men's accounts and the approval process",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "New accounts registered as men go through the following stages before they are opened to the community.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Stage",
+            "What happens?"
+          ],
+          "rows": [
+            [
+              "Photo",
+              "You upload your profile photo."
+            ],
+            [
+              "Gallery",
+              "You upload at least 1 and at most 4 photos to your gallery."
+            ],
+            [
+              "Awaiting approval",
+              "Your application is opened for review by women users. During this time you are not visible in the app."
+            ],
+            [
+              "Approved",
+              "When 3 women users approve you, your account opens and you can use Chaput like any other user."
+            ],
+            [
+              "Expired",
+              "If you are not approved within 2 months, your account and photos are permanently deleted (see section 7)."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Your account needs **approval from 3 women users** to open. One user not approving does not on its own reject your application. An application either reaches 3 approvals or expires. The role of administrators is explained in section 8.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Accounts opened before this approval system came into force can keep being used without going through the approval process again.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "onay-beklerken",
+      "heading": "6. While you wait for approval",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "While your application is awaiting approval, your account is closed to other users. During this time:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "You do not appear in searches or among suggested users.",
+            "Your profile, chaputs and listings are not shown to other users.",
+            "You cannot leave chaputs, write replies, apply to listings or interact with other users.",
+            "Other users do not receive notifications about you."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "**\"Approve me\" invite link:** You can send a woman you know your personal invite link from the app (it starts with https://chaput.app/approve/). A woman user who opens the link can see and review your application with her Chaput account. Her approval counts as one of the 3 approvals needed. Share the link only with people you know. Sending the link in bulk to strangers or pressuring anyone to approve you is prohibited.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "sure-dolmasi",
+      "heading": "7. If you are not approved within 2 months",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "If your account does not reach 3 approvals within 2 months, your application expires.",
+            "An e-mail is sent to your registered e-mail address telling you that your application has ended.",
+            "Your account and all photos you uploaded are permanently deleted. A deleted account cannot be restored.",
+            "If you want, you can sign up again later and start a new application."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Which records may be kept after deletion, and for how long, is explained in [Account and Data Deletion](doc:deletion).",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "yonetici",
+      "heading": "8. The role of administrators",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Chaput administrators can approve an application directly when needed.",
+            "If false information, someone else's photo or content that breaks the rules is found in an application, administrators can reject the application and close the account.",
+            "For accounts closed for breaking the rules, the e-mail address and username may be kept on a block list for as long as the ban lasts, to prevent signing up again."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "How administrator decisions are made and how you can appeal them is explained in [Content Moderation and Complaints](doc:moderation).",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "degerlendiren-sorumluluk",
+      "heading": "9. Responsibilities of women users who review applications",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "When you review an application, you are making a decision for the safety of the community. For this reason, you must follow these rules:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Vote honestly. Base your decision on community safety. Do not decide based on prejudice about ethnic origin, religion, disability or similar personal characteristics.",
+            "**Do not save, share or take out of the app** applicants' photos, whether by screenshot or any other means.",
+            "Do not make mocking or degrading comments about applicants' photos, inside or outside the app.",
+            "Do not ask for or accept money, gifts or anything else in return for approving.",
+            "If you notice a fake photo, someone else's photo or a false gender statement in an application, report it through the app."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "note",
+          "text": "Your approval is not a guarantee that the applicant is trustworthy. Chaput does not verify identity. Look after your own safety when talking to approved accounts too. If something makes you uncomfortable, block and report the person.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "If these rules are broken, the measures in the [Community Guidelines](doc:community) and [Content Moderation and Complaints](doc:moderation) may be applied. Sharing applicants' photos without permission may count as unlawful disclosure of personal data and may lead to civil or criminal liability.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "beyan",
+      "heading": "10. Gender and photo statements",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Chaput works on the basis of the gender you state at sign-up and the photos you upload. This information must be accurate for the community to be safe.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Stating a false gender at sign-up is a reason for closing the account.",
+            "Using someone else's photo, impersonating someone else, or uploading misleading photos to hide your identity is a reason for closing the account.",
+            "Your profile and gallery photos must show you and must follow the [Community Guidelines](doc:community)."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "note",
+          "text": "Chaput does not check identity documents and does not use face recognition or selfie verification. Gender and age are based on what the user states. For this reason, the approval process reduces the risk of fake accounts but cannot remove it completely. Report accounts you are suspicious of through the app.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "onay-sonrasi",
+      "heading": "11. What we expect from men after approval",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Approved men must follow all of the [Community Guidelines](doc:community) and, in addition, the following expectations:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "**Consent:** Do not move to personal or sexual conversation unless the other person clearly wants it. Do not send sexual photos or messages.",
+            "**No pushing:** If a chaput is not answered within 24 hours, it goes to the archive. Treat no reply as an answer. Do not leave chaputs for the same person again and again. Do not try to reach them through other accounts or through listing application messages.",
+            "**Respect boundaries in the first chaput:** In a first chaput, avoid commenting on looks, pushing compliments, or asking for a phone number or accounts on other platforms.",
+            "**Respect blocks and restrictions:** If a user has blocked or restricted you, do not try to contact them in other ways.",
+            "**Minors:** Any sexual or exploitative contact with users aged 15 to 17 is strictly prohibited. In such cases the account may be permanently closed and the matter may be reported to the competent authorities. Details are in the [Child Safety Standards](doc:children)."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Men have a daily limit on starting free chaputs. This limit and the paid options are explained in the [Subscription and Purchase Terms](doc:subscriptions).",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "ilan-hedef-kitle",
+      "heading": "12. The \"women only / men only\" option in listings",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "When posting a listing, the audience can be set to \"women only\", \"men only\" or \"everyone\". In the app, only women users can see and apply to \"women only\" listings, and only men users can see and apply to \"men only\" listings. These listings can also only be created by users of that gender.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Listings are also published publicly on the chaput.app website. The web page does not show who posted the listing and hides contact details. The audience appears on the web page only as a label. For details, see the [Listing Rules](doc:listings).",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "kisisel-veriler",
+      "heading": "13. Personal data in the approval process",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The table below summarizes which data is seen by whom during admission and approval, and how long it is kept. \"KVKK\" in the table means Law No. 6698 on the Protection of Personal Data (KVKK).",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Data",
+            "Who sees it?",
+            "Purpose and legal basis",
+            "Retention"
+          ],
+          "rows": [
+            [
+              "Gender statement",
+              "Authorized Chaput staff. Other users may learn it indirectly through the approval process and listing audience.",
+              "Setting up the admission flow and listing audience. KVKK Art. 5(2)(c): formation and performance of a contract.",
+              "As long as the account stays open."
+            ],
+            [
+              "Profile and gallery photos and basic profile information of a man awaiting approval",
+              "Women users reviewing the application and authorized Chaput staff. Users who have a block in place with the applicant do not see the application.",
+              "Reviewing the application and community safety. KVKK Art. 5(2)(c) and Art. 5(2)(f): legitimate interest.",
+              "If approved, as long as the account stays open. If not approved within 2 months, permanently deleted together with the account."
+            ],
+            [
+              "Review votes",
+              "Authorized Chaput staff.",
+              "Counting approvals and detecting abuse. KVKK Art. 5(2)(c) and Art. 5(2)(f).",
+              "As long as the account stays open. For afterwards, see [Account and Data Deletion](doc:deletion)."
+            ],
+            [
+              "E-mail address and notification e-mails",
+              "Chaput and its e-mail delivery service provider.",
+              "Verification codes and notice that the application has ended. KVKK Art. 5(2)(c).",
+              "As long as the account stays open. For afterwards, see [Account and Data Deletion](doc:deletion)."
+            ],
+            [
+              "Invite link (contains an identifier unique to your account)",
+              "People you share the link with.",
+              "Letting someone you know review your application. KVKK Art. 5(2)(c).",
+              "The link stops working when your account is deleted."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Chaput does not use face recognition or biometric analysis in the approval process. Photos are shown only so users can look at them and review. Detailed information on transfers of data abroad, retention periods and your rights is in the [Privacy Policy](doc:privacy) and the [KVKK Information Notice](doc:kvkk).",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "itiraz-iletisim",
+      "heading": "14. Appeals and contact",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "To appeal the rejection of your application, the closing of your account or any other decision about the approval process, you can e-mail [hello@goktigin.com](mailto:hello@goktigin.com). There is no separate appeal flow in the app. Appeals are reviewed within 14 days.",
+            "You can report a user or content using the report option in the app.",
+            "You can send safety concerns about minors to [child-safety@goktigin.com](mailto:child-safety@goktigin.com).",
+            "For KVKK requests about your personal data, you can use the methods described in the [KVKK Information Notice](doc:kvkk). Requests are answered within 30 days at the latest."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ, Pınarbaşı Mah. Hürriyet Cad. Akdeniz Üniversitesi Uluğbey Ar-Ge 2 No: 3A İç Kapı No: B103 Konyaaltı / Antalya. MERSIS No: 0406072354000001. Tax No: 4060723540. Website: [https://chaput.app](https://chaput.app).",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    }
+  ]
+}

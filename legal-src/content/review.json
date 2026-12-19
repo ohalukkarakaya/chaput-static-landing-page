@@ -1,0 +1,373 @@
+{
+  "privacy": {
+    "verdict": "fix",
+    "issues": [
+      {
+        "severity": "medium",
+        "kind": "contradiction",
+        "where": "14. Haklarınız – \"Hakkınızda yalnızca otomatik sistemlerle hukuki sonuç doğuran karar alınmaz.\"",
+        "problem": "Bu cümle mutlak bir taahhüt veriyor ancak gerçek durumla çelişiyor. Onay bekleyen erkek hesaplar 2 takvim ayı sonunda insan incelemesi olmadan otomatik olarak kalıcı silinir. Tek kullanımlık e-posta alan adlarıyla kayıt da otomatik olarak engellenir. Bu hâli, KVKK m.11/1-g ve GDPR m.22 bakımından şirket aleyhine delil oluşturabilir.",
+        "fix": "Cümleyi sınırlayın. Örnek: \"Hesap onayı kadın kullanıcıların oylarıyla, yaptırımlar ekibimizin incelemesiyle verilir. Onay süresi dolan başvuruların silinmesi ve tek kullanımlık e-posta engeli gibi bazı işlemler, önceden belirlenmiş kurallara göre otomatik olarak uygulanır.\" Ardından itiraz yolu olarak hello@goktigin.com adresini belirtin."
+      },
+      {
+        "severity": "low",
+        "kind": "missing",
+        "where": "7. Hizmet sağlayıcılar – tablo",
+        "problem": "Brif, gerçek durumda varsa GIF sağlayıcısının yazılmasını istiyor. GIF mesajları ürünün gerçek durumunda var, ancak tabloda GIF içeriğini sunan sağlayıcıya hiç değinilmemiş.",
+        "fix": ""
+      },
+      {
+        "severity": "low",
+        "kind": "invented",
+        "where": "13. Çocuklar ve gençler – \"öğrenirsek hesap kapatılır ve verileri silinir\"",
+        "problem": "Koddaki gerçek durumda 15 yaş altı hesapları tespit edip kapatan tanımlı bir süreç yok. Belge bunu otomatik bir süreç gibi vaat ediyor.",
+        "fix": ""
+      },
+      {
+        "severity": "low",
+        "kind": "cross-doc",
+        "where": "5. Erkek hesapların onay süreci – \"kaydetmek veya başkalarıyla paylaşmak Topluluk Kuralları gereğince yasaktır\"",
+        "problem": "Bu belge, Topluluk Kuralları'nda inceleyici fotoğraflarına özel bir yasak bulunduğunu varsayıyor. community belgesinde böyle bir madde yoksa iki belge çelişir.",
+        "fix": ""
+      },
+      {
+        "severity": "low",
+        "kind": "contradiction",
+        "where": "Highlights ve 3. Toplamadığımız veriler (telefon numarası) / 15. Başvuru (\"telefon numaranız\")",
+        "problem": "Belge \"telefon numarası toplamayız\" diyor. Oysa KVKK başvurusunda telefon numarası isteniyor. Ayrıca kullanıcılar ilan açıklamalarına telefon numarası yazabiliyor. Bu nedenle mutlak ifade yanıltıcı olabilir.",
+        "fix": ""
+      }
+    ]
+  },
+  "consent": {
+    "verdict": "fix",
+    "issues": [
+      {
+        "severity": "medium",
+        "kind": "legal-risk",
+        "where": "6. Rızanızı nasıl geri alırsınız – iOS maddesi: \"ATT izni olmadan uygulamalar arası izleme yapılmaz ve IDFA paylaşılmaz.\"",
+        "problem": "Snap Conversions API, ATT izninden bağımsız olarak karma e-posta, IP, user agent ve IDFV gönderir. Apple'ın tanımına göre karma e-postanın reklam ağıyla ölçüm amacıyla paylaşılması da \"izleme\" sayılabilir. Bu mutlak cümle, şirket aleyhine delil oluşturabilir ve App Store 5.1.2 incelemesinde çelişki olarak görülebilir.",
+        "fix": "Cümleyi yalnızca doğrulanabilir kısımla sınırlayın: \"ATT izni vermezseniz IDFA paylaşılmaz.\" \"İzleme yapılmaz\" ifadesini çıkarın."
+      },
+      {
+        "severity": "low",
+        "kind": "legal-risk",
+        "where": "3. Yurt dışına veri aktarımı ve 4. Rıza beyanları, 2. beyan",
+        "problem": "KVKK m.9'un güncel hâlinde açık rıza, yalnızca arızi (tekrarlanmayan) aktarımlar için dayanak olabilir. Firebase, Meta ve Snap gibi sürekli aktarımlar için rızaya dayanılabileceği izlenimi hukuken zayıftır.",
+        "fix": ""
+      },
+      {
+        "severity": "low",
+        "kind": "legal-risk",
+        "where": "Genel – rızanın kayıtta zorunlu onay olarak alınması",
+        "problem": "Kayıtta 5 belgenin işaretlenmesi zorunludur ve bu belgelerden biri Açık Rıza Metni'dir. Bu durum Kurul'un \"hizmet şartına bağlı rıza\" yaklaşımı karşısında rızanın geçerliliğini zayıflatabilir. Metin rızayı ihtiyatî ek dayanak olarak konumlandırdığı için risk sınırlıdır.",
+        "fix": ""
+      },
+      {
+        "severity": "low",
+        "kind": "cross-doc",
+        "where": "doc:cookies, doc:deletion, doc:children bağlantıları",
+        "problem": "Uygulamada yayınlanan belge seti terms, privacy, kvkk, consent ve community'den oluşur. Bu üç slug'ın belge setinde var olduğu teyit edilmelidir; yoksa bağlantılar kırık kalır.",
+        "fix": ""
+      }
+    ]
+  },
+  "kvkk": {
+    "verdict": "fix",
+    "issues": [
+      {
+        "severity": "medium",
+        "kind": "legal-risk",
+        "where": "4. İşleme amaçları tablosu, 'İlanların chaput.app'te herkese açık gösterilmesi' satırı; 5. bölüm (d) maddesi",
+        "problem": "İlanların web'de yayımlanması ve arama motorlarına bildirilmesi, kullanıcının değil Chaput'un tasarım tercihidir. Yalnızca kadınlara veya erkeklere açık ilanlar da web'de herkese görünür. Alenileştirme (m.5/2-d) ilgili kişinin kendi iradesiyle veriyi kamuya açmasını gerektirir. Bu sebebe dayanmak zayıf ve itiraza açıktır. Ayrıca profiller varsayılan olarak gizlidir.",
+        "fix": "Web yayını ve dizine ekleme satırında hukuki sebebi (c) sözleşmenin ifası ve (f) meşru menfaat ile sınırlayın; (d) alenileştirmeyi bu satırdan çıkarın. 5. bölümdeki (d) açıklamasını yalnızca kullanıcının uygulamada bilerek herkese açık yaptığı içeriklerle sınırlayın."
+      },
+      {
+        "severity": "medium",
+        "kind": "legal-risk",
+        "where": "9. bölüm, 'geri çevrilemeyen bir şifreleme özeti' ifadesi",
+        "problem": "SHA-256 karma bir şifreleme değildir. Ölçüm sağlayıcısı (Snap) karma e-postayı kendi kullanıcılarıyla eşleştirmek için kullanır. Bu nedenle veri kişisel veri olmaya devam eder (takma adlı veri). 'Geri çevrilemeyen' ifadesi verinin anonim olduğu izlenimi yaratır ve aydınlatmayı yanıltıcı kılabilir.",
+        "fix": "İfadeyi şöyle düzeltin: 'SHA-256 ile karma (e-posta adresinin okunamaz bir özete dönüştürülmüş hâli) olarak gönderilir; sağlayıcı bu özeti kendi kayıtlarıyla eşleştirerek ölçüm yapabilir ve bu hâliyle de kişisel veri sayılır.'"
+      },
+      {
+        "severity": "low",
+        "kind": "cross-doc",
+        "where": "Atıflar: doc:admission, doc:listings, doc:cookies, doc:deletion, doc:children, doc:moderation",
+        "problem": "Kayıtta onaylatılan belge seti terms, privacy, kvkk, consent ve community'den oluşur. Diğer slug'ların yayında olup olmadığı belirsizdir; yayında değillerse bağlantılar kırık kalır.",
+        "fix": ""
+      }
+    ]
+  },
+  "terms": {
+    "verdict": "fix",
+    "issues": [
+      {
+        "severity": "medium",
+        "kind": "invented",
+        "where": "23. Sözleşme değişiklikleri, üçüncü paragraf",
+        "problem": "Metin \"Değişikliği kabul edip etmediğinizi uygulama içinde açıkça sorarız\" ve \"onayınız olmadan size karşı uygulanmaz\" diyor. Kodda değişiklikleri onaylatan bir uygulama içi akış yok. Strateji yalnızca en az 15 gün önce bildirim yapılmasını, susmanın kabul sayılmamasını ve kullanıcının hesabı kapatma hakkını öngörüyor. Bu cümleler işleyişte karşılığı olmayan bir süreç vaat ediyor. Ayrıca değişikliği onaylamayan kullanıcıya eski metnin uygulanmaya devam etmesi gerektiği gibi bir yükümlülük doğuruyor.",
+        "fix": "Bu iki cümleyi çıkarın. Şu çerçeveyle sınırlı kalın: esaslı değişiklik en az 15 gün önce uygulama içinde veya e-postayla bildirilir, susma kabul sayılmaz, kabul etmeyen kullanıcı hesabını bedelsiz kapatabilir ve mevzuattan doğan hakları saklıdır."
+      },
+      {
+        "severity": "medium",
+        "kind": "legal-risk",
+        "where": "11. Abonelikler ve satın almalar, cayma hakkı paragrafı",
+        "problem": "Mesafeli Sözleşmeler Yönetmeliği m.15/1-ğ istisnası, cayma süresi dolmadan ifaya tüketicinin onayıyla başlanmasına bağlıdır. Metin bu koşulu hiç anmadan cayma hakkının kullanılamayabileceğini söylüyor. Ödeme öncesi bilgilendirme ve onay alınmadığı durumlarda istisna geçersiz kalır. Metin bu hâliyle cayma hakkını koşulsuz kaldırıyormuş gibi okunabilir. Süreli abonelik için istisnanın kapsamı da tartışmalıdır.",
+        "fix": "İstisnanın, ifaya onayınızla başlanan dijital içerik ve anında ifa edilen hizmetler için geçerli olduğunu yazın. İstisnanın uygulanmadığı durumlarda kanuni cayma hakkının saklı olduğunu ekleyin. Mağazaların kendi iade politikalarının daha geniş haklar tanıyabileceğini belirtip doc:refunds'a bağlantı verin."
+      },
+      {
+        "severity": "medium",
+        "kind": "legal-risk",
+        "where": "3. Sözleşmenin ekleri (tablo ve son paragraf)",
+        "problem": "KVKK Aydınlatma Metni ve Açık Rıza Metni sözleşmenin \"eki\" sayılıyor ve sözleşme ile birlikte uygulanacağı söyleniyor. Kurul uygulamasına göre aydınlatma metni ile açık rıza, sözleşme hükümlerinden ayrı tutulmalıdır. Açık rızanın sözleşme kabulüne bağlanması \"özgür irade\" ve \"hizmet şartına bağlama\" yönünden rızanın geçersizliği riskini doğurur.",
+        "fix": "Gizlilik ve KVKK metinlerinin sözleşme hükmü değil bilgilendirme metni olduğunu, Açık Rıza Metni'nin ise sözleşmeden bağımsız ayrı bir irade beyanı olduğunu açıkça yazın. Çelişki halinde ekin uygulanacağı kuralının bu metinleri kapsamadığını belirtin. Stratejideki yasaklı 'isteğe bağlı' iddiasını yazmayın."
+      },
+      {
+        "severity": "low",
+        "kind": "cross-doc",
+        "where": "17. Hesabın dondurulması ve silinmesi, saklanan kayıtlar maddesi",
+        "problem": "Silme sonrası tutulan kayıtlar sınırlı bir liste gibi sayılıyor. Gerçekte geri bildirim ekran görüntüleri ve reklam dönüşüm kayıtları da (kullanıcı kimliği boşaltılarak) tutuluyor. Bu liste doc:deletion ve doc:privacy ile çelişebilir.",
+        "fix": "Listeyi \"başlıca\" diye niteleyin ya da tam listenin doc:deletion'da olduğunu belirterek oraya yönlendirin."
+      }
+    ]
+  },
+  "community": {
+    "verdict": "fix",
+    "issues": [
+      {
+        "severity": "high",
+        "kind": "legal-risk",
+        "where": "4. bölüm note; 12. bölüm son paragraf; 16. bölüm tablosu, 'Yetkili mercilere bildirim' satırı",
+        "problem": "Metin yetkili mercilere bildirimi kesin ve otomatik bir süreç gibi vaat ediyor: 'durum yetkili mercilere bildirilir', 'yetkili mercilere bildirimde bulunulur', 'yetkili mercilerle paylaşılır'. Kodda böyle bir otomatik bildirim süreci yok. Yazım kuralı 'bildirilebilir' kipini zorunlu tutuyor. Gerçekleşmeyen bir vaat, şirket aleyhine delil oluşturabilir.",
+        "fix": "Üç yerde de ifadeyi 'yetkili mercilere bildirilebilir' ya da 'mevzuata uygun olarak yetkili mercilerle paylaşılabilir' şeklinde değiştirin. 12. bölümdeki 'hesap kalıcı olarak kapatılır' ifadesini de 'kapatılabilir' yapın."
+      },
+      {
+        "severity": "low",
+        "kind": "invented",
+        "where": "16. bölüm tablosu, 'Askıya alma' ve 'Uyarı' satırları",
+        "problem": "Kodda yalnızca BANNED ve shadow ban yaptırımları var. Süreli askıya alma ve kullanıcıya uyarı gönderme mekanizması bulunmuyor. Bu satırlar brifte istendiği için 'uygulanabilir' kipiyle yazılmaları kabul edilebilir. Ancak 'belirli bir süre erişemezsiniz' ifadesi var olan bir süreç izlenimi veriyor.",
+        "fix": ""
+      }
+    ]
+  },
+  "admission": {
+    "verdict": "fix",
+    "issues": [
+      {
+        "severity": "high",
+        "kind": "legal-risk",
+        "where": "11. Onaylandıktan sonra erkek kullanıcılardan beklentiler – \"Reşit olmayanlar\" maddesi",
+        "problem": "\"Bu tür durumlar hesabın kalıcı kapatılmasıyla sonuçlanır ve yetkili makamlara bildirilir\" ifadesi otomatik bir yaptırım ve resmî bildirim vaadi veriyor. Kodda böyle bir süreç yok. Yazım kuralları bu tür kesin vaatleri açıkça yasaklıyor.",
+        "fix": "İfadeyi şöyle değiştirin: \"Bu tür durumlarda hesap kalıcı olarak kapatılabilir ve durum yetkili makamlara bildirilebilir.\""
+      },
+      {
+        "severity": "low",
+        "kind": "contradiction",
+        "where": "highlights – son madde",
+        "problem": "\"aday fotoğraflarını kaydedemez ve paylaşamaz\" ifadesi teknik bir engel varmış gibi okunuyor. Uygulamada ekran görüntüsünü önleyen bir mekanizma yok; bu bir yasaktır.",
+        "fix": ""
+      },
+      {
+        "severity": "low",
+        "kind": "cross-doc",
+        "where": "1. Bu belgenin kapsamı – 15–17 yaş cümlesi",
+        "problem": "\"onlar için geçerli ek kurallar\" ifadesi reşit olmayanlara özel bir koruma mekanizması varmış izlenimi verebilir. Bu, strateji ve Çocuk Güvenliği belgesiyle çelişebilir.",
+        "fix": ""
+      }
+    ]
+  },
+  "listings": {
+    "verdict": "ok",
+    "issues": [
+      {
+        "severity": "low",
+        "kind": "legal-risk",
+        "where": "2. Chaput'un rolü, 1. paragraf ve 7. Yasaklı ilanlar giriş cümlesi",
+        "problem": "'Haberdar olduğumuzda onu kaldırırız' ve 'fark edildiğinde kaldırılır' ifadeleri kesin ve otomatik bir kaldırma taahhüdü gibi okunuyor. 5651 m.5'teki yükümlülük, usulüne uygun bildirim üzerine kaldırma yükümlülüğüdür. İlanlar önceden incelenmediği için bu mutlak dil, aleyhe delil olarak kullanılabilir.",
+        "fix": ""
+      }
+    ]
+  },
+  "moderation": {
+    "verdict": "fix",
+    "issues": [
+      {
+        "severity": "high",
+        "kind": "legal-risk",
+        "where": "9. Ağır ihlaller ve yetkili makamlara bildirim, ikinci paragraf",
+        "problem": "\"Durumu ... yetkili makamlara bildiririz\" ve \"kanunun saklamamızı gerektirdiği kayıtları koruruz\" ifadeleri, gerçekte olmayan otomatik bir bildirim ve kayıt koruma süreci vaat ediyor. Hukuki sebep stratejisi \"bildirilebilir\" ve \"saklanabilir\" denmesini şart koşuyor. Ayrıca yaptırım tablosu kalıcı kapatmada hesabın ve içeriklerin kalıcı olarak silindiğini söylüyor. Bu da kayıtların korunacağı vaadiyle çelişiyor ve şirket aleyhine delil oluşturabilir.",
+        "fix": "Cümleyi şöyle değiştirin: \"Bir içeriğin veya davranışın suç oluşturduğuna dair makul şüphe varsa durum Cumhuriyet başsavcılığı veya kolluk gibi yetkili makamlara bildirilebilir. Bu durumda yetkili makamlara iletilmek üzere gerekli bilgiler saklanabilir ve yalnızca gerekli olanlar paylaşılır.\""
+      },
+      {
+        "severity": "low",
+        "kind": "invented",
+        "where": "8. Yaptırımlar tablosu, \"Uyarı\" satırı",
+        "problem": "Kodda moderasyon kararı olarak yalnızca NONE/BANNED var. E-postayla uyarı gönderen bir süreç yok. \"Size e-postayla ihlal hakkında bilgi verilir\" ifadesi, olmayan bir süreci kesin bir dille anlatıyor.",
+        "fix": ""
+      }
+    ]
+  },
+  "children": {
+    "verdict": "fix",
+    "issues": [
+      {
+        "severity": "medium",
+        "kind": "legal-risk",
+        "where": "highlights[0]; 3. Sıfır tolerans ilkesi; 10. İnceleme (son madde); 11. Yetkili makamlarla iş birliği (ilk iki madde)",
+        "problem": "Belge her CSAE/CSAM olayının yetkili makamlara ve uygun durumlarda NCMEC'e bildirileceğini kesin bir dille vaat ediyor (\"bildirilir\", \"bildiririz\", \"bildirim yaparız\"). Strateji, otomatik ya da kesin resmî bildirim vaadini yasaklıyor. Kodda bu yönde bir süreç de yok. Bu ifadeler şirket aleyhine taahhüt ve delil oluşturabilir.",
+        "fix": "İfadeleri \"yetkili makamlara bildirilebilir\" ve \"uygun olduğu durumlarda NCMEC'e de bildirim yapılabilir\" şeklinde değiştirin."
+      },
+      {
+        "severity": "medium",
+        "kind": "invented",
+        "where": "8. Nasıl bildirirsiniz, son paragraf",
+        "problem": "\"Çocuk güvenliği bildirimleri diğer şikâyetlerden önce ele alınır\" cümlesi gerçek durumda olmayan bir süreç vaat ediyor. Kodda öncelik sırası yok. Rapor nedenleri arasında çocuk güvenliği seçeneği de bulunmuyor.",
+        "fix": "Cümleyi çıkarın ya da \"çocuk güvenliği bildirimlerini öncelikli olarak incelemeye çalışırız\" gibi taahhüt içermeyen bir ifade kullanın."
+      },
+      {
+        "severity": "medium",
+        "kind": "invented",
+        "where": "10. İnceleme, yaptırım ve kayıtlar, ilk madde",
+        "problem": "\"İçeriği veya ilanı derhal erişimden kaldırırız\" kesin ve anlık bir işlem vaat ediyor. Admin araçlarında ilan kaldırma, yasaklama ve gölge yasaklama var. Tek tek chaput veya mesaj kaldırma akışı ise gerçek durumda belirtilmemiş.",
+        "fix": "\"İlgili içeriği veya ilanı erişimden kaldırırız ya da hesabı görünmez hâle getiririz\" gibi \"derhal\" içermeyen ve mevcut araçlara uyan bir ifade kullanın."
+      },
+      {
+        "severity": "low",
+        "kind": "legal-risk",
+        "where": "10. İnceleme, yaptırım ve kayıtlar, kanıt saklama paragrafı",
+        "problem": "Yasaklama işlemi hesabı ve kullanıcı hakkındaki raporları kalıcı olarak siliyor. Kanıtı önceden ayırmaya yönelik bir mekanizma kodda yok. \"Ayırmaya çalışırız\" ifadesi ölçülü olsa da stratejideki \"saklanabilir\" kalıbına tam uymuyor.",
+        "fix": ""
+      }
+    ]
+  },
+  "subscriptions": {
+    "verdict": "fix",
+    "issues": [
+      {
+        "severity": "medium",
+        "kind": "legal-risk",
+        "where": "15. Şartların değişmesi ve hizmetin sona ermesi, ilk paragraf",
+        "problem": "Esaslı değişiklikler için en az 15 günlük ön bildirim süresi yazılmamış. Tüketici aleyhine esaslı değişikliklerde susmanın kabul sayılmayacağı ve kullanıcının hesabını kapatma hakkı da belirtilmemiş. Bu eksikler bağlayıcı stratejiye aykırıdır ve Kullanıcı Sözleşmesi ile çelişme riski taşır.",
+        "fix": "Şu ifadeleri ekleyin: esaslı değişiklikler en az 15 gün önce uygulama içinde veya e-postayla bildirilir; aleyhinize esaslı değişikliklerde susmanız kabul sayılmaz; değişikliği kabul etmezseniz aboneliğinizi iptal edip hesabınızı kapatabilirsiniz."
+      },
+      {
+        "severity": "low",
+        "kind": "invented",
+        "where": "7. Kredilerin kullanımı, 'son kullanma tarihi uygulanmaz' maddesi",
+        "problem": "Satın alınan kredilerin süresiz olduğu ürün bilgisinde doğrulanmıyor. Yalnızca oyun ödüllerinin süresinin dolabildiği biliniyor. Madde, kodda karşılığı olmayan bir taahhüt oluşturuyor.",
+        "fix": ""
+      },
+      {
+        "severity": "low",
+        "kind": "legal-risk",
+        "where": "11. Cayma hakkı, note kutusu",
+        "problem": "Mağaza ekranındaki onayın, hizmetin hemen başlatılmasına açık onay sayıldığı söyleniyor. Chaput bu onayı kendi ekranında ayrıca almıyor. Ayrıca istisnanın sürekli ifa edilen aylık veya yıllık aboneliklere uygulanması tartışmalı olabilir.",
+        "fix": ""
+      }
+    ]
+  },
+  "refunds": {
+    "verdict": "fix",
+    "issues": [
+      {
+        "severity": "medium",
+        "kind": "legal-risk",
+        "where": "14. Yasal haklarınız – Cayma hakkı paragrafı",
+        "problem": "İstisna, abonelikler dahil tüm ürünlere koşulsuz uygulanmış. Mesafeli Sözleşmeler Yönetmeliği m.15'teki istisnalar, tüketicinin satın almadan önce bilgilendirilmesine ve ifaya başlanmasına onay vermesine bağlıdır. Süreye yayılan abonelik hizmetinin 'anında ifa edilen hizmet' sayılması da tartışmalıdır. Bu hâliyle madde geçersiz sayılabilir ve tüketici aleyhine yanıltıcı bulunabilir.",
+        "fix": "İstisnanın, satın alma öncesinde verilen bilgilendirme ve ifanın hemen başlamasına verilen onay şartına bağlı olduğunu yazın. Abonelikler için 'kural olarak' ifadesini koruyun ve 'mevzuatın izin verdiği ölçüde' kaydını ekleyin. İstisnanın uygulanmadığı durumlarda kanuni cayma hakkının saklı olduğunu belirtin."
+      },
+      {
+        "severity": "low",
+        "kind": "invented",
+        "where": "5. Bize yazarak destek isteme – 'en geç 14 gün içinde değerlendirip'",
+        "problem": "14 günlük süre, gerçek durumda yalnızca moderasyon itirazları için verilmiş. Ödeme ve iade destek talepleri için belirlenmiş bir süre yok. Bu süre başka bir taahhütten genişletilerek iade taleplerine uygulanmış.",
+        "fix": ""
+      }
+    ]
+  },
+  "deletion": {
+    "verdict": "fix",
+    "issues": [
+      {
+        "severity": "medium",
+        "kind": "contradiction",
+        "where": "5. Silme ile silinen veriler (satın alma ve abonelik kayıtları) / 6. Saklanan veriler tablosu",
+        "problem": "Metin, Chaput tarafındaki satın alma ve abonelik kayıtlarının silindiğini söylüyor. Bölüm 6'daki tablo da saklanan verileri eksiksiz bir liste gibi sunuyor. Oysa koddaki RevenueCat webhook olay kayıtları ve satın alma payload tabloları hesap silindiğinde temizlenmiyor. Bu kayıtlar Chaput sunucusunda kalmaya devam ediyor ve metinde hiç anılmıyor.",
+        "fix": "Bölüm 6 tablosuna Chaput tarafında kalan ödeme/abonelik bildirim kayıtları (mağaza ve RevenueCat'ten gelen işlem bildirimleri) için bir satır ekleyin. Hukuki sebep olarak ticari kayıt yükümlülüğü ve hakkın korunması, süre olarak 'ilgili mevzuatın öngördüğü süre' yazın. Bölüm 5'teki ifadeyi 'hesaba bağlı satın alma ve abonelik durumu' olarak daraltın."
+      },
+      {
+        "severity": "low",
+        "kind": "legal-risk",
+        "where": "6. Saklananlar tablosu: Reklam ölçümü ve kampanya atfı kayıtları; Geri bildirim raporları",
+        "problem": "Bu satırlarda 'hesapla bağlantısı kaldırılır' deniyor. Ancak dönüşüm kayıtlarında karma e-posta, IP ve cihaz kimliği, geri bildirim kayıtlarında da e-posta adresi kalıyor. Bu nedenle kayıtlar kişiyle ilişkilendirilebilir durumda. İfade, verilerin anonimleştirildiği izlenimi veriyor.",
+        "fix": ""
+      },
+      {
+        "severity": "low",
+        "kind": "legal-risk",
+        "where": "6. Saklananlar tablosu: Satın alma geri yükleme bilgisi, hukuki sebep (c)",
+        "problem": "Kullanıcı hesabını sildikten sonra sözleşme sona erer. Bu nedenle m.5/2-c (sözleşmenin ifası) dayanağı zayıf kalır. Bu satırda (f) meşru menfaat birincil dayanak olarak daha savunulabilir.",
+        "fix": ""
+      },
+      {
+        "severity": "low",
+        "kind": "missing",
+        "where": "3. Uygulama içinden hesap silme, adım 2 (yardım görüşmesi)",
+        "problem": "Ücretsiz yardım görüşmesi, sağlayıcısı bilinmeyen bir randevu sayfası (webview) üzerinden alınıyor. Bu sayfaya girilen verilerin üçüncü bir tarafa gidebileceği belirtilmemiş.",
+        "fix": ""
+      }
+    ]
+  },
+  "cookies": {
+    "verdict": "fix",
+    "issues": [
+      {
+        "severity": "medium",
+        "kind": "cross-doc",
+        "where": "12. Chaput uygulaması – [Uygulama Mağazası Gizlilik Özetleri](doc:store-privacy)",
+        "problem": "Belge setinde 'store-privacy' adlı bir belge yok. Gerçek durumdaki yasal belgeler terms, privacy, kvkk, consent ve community; bu belgeyle cookies ekleniyor. Atıf kırık bir bağlantı oluşturabilir. Ayrıca mağaza beyanlarının ayrı bir sayfada tutulduğu izlenimini veriyor.",
+        "fix": "store-privacy atfını kaldırın, yalnızca [Gizlilik Politikası](doc:privacy) atfı kalsın. Böyle bir belge gerçekten yayımlanacaksa slug'ın belge setinde var olduğunu doğrulayın."
+      },
+      {
+        "severity": "low",
+        "kind": "missing",
+        "where": "8. Alıcılar ve yurt dışına aktarım",
+        "problem": "Hukuki sebep stratejisi, istisnai durumlar için m.9/6 arızi aktarım hâllerinin yanında kullanıcının açık rızasını da ek dayanak olarak sayıyor. Bu bölüm açık rızayı anmıyor. Ayrıca api.chaput.app sunucusunun barındırma ülkesi bilinmiyor. Buna rağmen metin, yurt dışında işlem yapan sağlayıcı olarak yalnızca GitHub ve Cloudflare'i sayıyor; bu da ölçüm sunucusunun yurt içinde olduğu izlenimini verebiliyor.",
+        "fix": ""
+      },
+      {
+        "severity": "low",
+        "kind": "missing",
+        "where": "11. Haklarınız ve iletişim",
+        "problem": "Başvuru yolu olarak yalnızca e-posta verilmiş. Tebliğ yazılı başvuru ve KEP yollarını da öngörüyor. Hesabı olmayan bir web ziyaretçisinin 'sistemde kayıtlı e-posta' koşulunu sağlayamayacağı da dikkate alınmamış. Ayrıntı kvkk belgesine yönlendirildiği için risk düşük.",
+        "fix": ""
+      }
+    ]
+  },
+  "store-privacy": {
+    "verdict": "fix",
+    "issues": [
+      {
+        "severity": "high",
+        "kind": "contradiction",
+        "where": "3. bölüm tablo, 'E-posta adresi' satırı ('iOS'ta ATT izni varsa'); highlights 4; 6. bölüm note ('iOS'ta izleme yalnızca ATT izni verirseniz yapılır')",
+        "problem": "Kodda Snap Conversions API'ye ATT izniyle sınırlanan tek veri IDFA'dır. SHA-256 karma e-posta, IDFV, IP ve user agent ATT durumundan bağımsız gönderilir. Metin ise karma e-postanın ve 'izleme'nin yalnızca ATT izniyle yapıldığını söylüyor. Bu, gerçek işleyişle çelişen bir beyan. Apple 5.1.2 bakımından da ATT olmadan izleme yapıldığını belgeleyen, şirket aleyhine delil oluşturabilecek bir tutarsızlık doğuruyor.",
+        "fix": "E-posta satırından 'iOS'ta ATT izni varsa' ifadesini kaldırın. ATT koşulunu yalnızca IDFA için yazın (Snap için 'ATT izni varsa IDFA'). Highlights ve note'taki genel 'izleme yalnızca ATT izniyle' iddiasını daraltın: 'iOS'ta reklam kimliğine (IDFA) erişim ve Meta/TikTok SDK'larının izlemesi ATT iznine bağlıdır.' Ürün tarafının, karma e-posta ve IP gönderimini iOS'ta ATT iznine bağlaması gerektiğini ayrıca not edin."
+      },
+      {
+        "severity": "low",
+        "kind": "contradiction",
+        "where": "3. bölüm giriş paragrafı: '“İzleme” kavramı [5. bölümde](doc:store-privacy#izleme) açıklanır'",
+        "problem": "İzleme bölümü 6 numaralıdır, 5. bölüm amaç eşleştirmesidir. Bölüm numarası yanlış.",
+        "fix": ""
+      },
+      {
+        "severity": "low",
+        "kind": "invented",
+        "where": "8. bölüm, 'Engelleme ve kısıtlama' maddesi",
+        "problem": "Engellemenin profil ve içeriklerin tamamını gizlediği kodda ayrıntılı olarak doğrulanmamış. Kısıtlama özelliğinin ne yaptığı da açıklanmıyor.",
+        "fix": ""
+      }
+    ]
+  }
+}

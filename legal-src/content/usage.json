@@ -1,0 +1,943 @@
+{
+  "total_usd": 28.4186,
+  "calls": [
+    {
+      "at": "2026-12-19T21:23:06.069Z",
+      "slug": "refunds",
+      "lang": "tr",
+      "usd": 0.2083,
+      "input_tokens": 1781,
+      "output_tokens": 7141,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 11665
+    },
+    {
+      "at": "2026-12-19T21:25:18.455Z",
+      "slug": "refunds",
+      "lang": "tr",
+      "usd": 0.2941,
+      "input_tokens": 1781,
+      "output_tokens": 14233,
+      "cache_read_input_tokens": 11665,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T21:31:14.412Z",
+      "slug": "terms",
+      "lang": "tr",
+      "usd": 0.8623,
+      "input_tokens": 5942,
+      "output_tokens": 41808,
+      "cache_read_input_tokens": 11665,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T21:32:47.031Z",
+      "slug": "terms",
+      "lang": "en",
+      "usd": 0.3496,
+      "input_tokens": 20218,
+      "output_tokens": 13149,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 1148
+    },
+    {
+      "at": "2026-12-19T21:34:44.499Z",
+      "slug": "consent",
+      "lang": "tr",
+      "usd": 0.3296,
+      "input_tokens": 1287,
+      "output_tokens": 13308,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 11665
+    },
+    {
+      "at": "2026-12-19T21:35:16.352Z",
+      "slug": "consent",
+      "lang": "en",
+      "usd": 0.1132,
+      "input_tokens": 6363,
+      "output_tokens": 4378,
+      "cache_read_input_tokens": 1148,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T21:37:27.187Z",
+      "slug": "admission",
+      "lang": "tr",
+      "usd": 0.3104,
+      "input_tokens": 950,
+      "output_tokens": 15213,
+      "cache_read_input_tokens": 11665,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T21:37:36.808Z",
+      "slug": "privacy",
+      "lang": "tr",
+      "usd": 0.7797,
+      "input_tokens": 4322,
+      "output_tokens": 35205,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 11665
+    },
+    {
+      "at": "2026-12-19T21:37:45.573Z",
+      "slug": "kvkk",
+      "lang": "tr",
+      "usd": 0.7887,
+      "input_tokens": 2790,
+      "output_tokens": 35959,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 11665
+    },
+    {
+      "at": "2026-12-19T21:38:05.535Z",
+      "slug": "admission",
+      "lang": "en",
+      "usd": 0.1428,
+      "input_tokens": 8444,
+      "output_tokens": 5442,
+      "cache_read_input_tokens": 1148,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T21:38:49.397Z",
+      "slug": "privacy",
+      "lang": "en",
+      "usd": 0.2703,
+      "input_tokens": 15776,
+      "output_tokens": 10350,
+      "cache_read_input_tokens": 1148,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T21:38:53.496Z",
+      "slug": "kvkk",
+      "lang": "en",
+      "usd": 0.2564,
+      "input_tokens": 14730,
+      "output_tokens": 9862,
+      "cache_read_input_tokens": 1148,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T21:41:45.709Z",
+      "slug": "moderation",
+      "lang": "tr",
+      "usd": 0.4117,
+      "input_tokens": 1946,
+      "output_tokens": 20079,
+      "cache_read_input_tokens": 11665,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T21:41:57.251Z",
+      "slug": "community",
+      "lang": "tr",
+      "usd": 0.5614,
+      "input_tokens": 1995,
+      "output_tokens": 27553,
+      "cache_read_input_tokens": 11665,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T21:42:29.384Z",
+      "slug": "listings",
+      "lang": "tr",
+      "usd": 0.5337,
+      "input_tokens": 1164,
+      "output_tokens": 26336,
+      "cache_read_input_tokens": 11665,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T21:42:38.611Z",
+      "slug": "moderation",
+      "lang": "en",
+      "usd": 0.1798,
+      "input_tokens": 10499,
+      "output_tokens": 6881,
+      "cache_read_input_tokens": 1148,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T21:42:46.648Z",
+      "slug": "community",
+      "lang": "en",
+      "usd": 0.1836,
+      "input_tokens": 10741,
+      "output_tokens": 7020,
+      "cache_read_input_tokens": 1148,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T21:43:16.954Z",
+      "slug": "listings",
+      "lang": "en",
+      "usd": 0.1757,
+      "input_tokens": 10171,
+      "output_tokens": 6738,
+      "cache_read_input_tokens": 1148,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T21:43:57.852Z",
+      "slug": "refunds",
+      "lang": "en",
+      "usd": 0.1514,
+      "input_tokens": 8168,
+      "output_tokens": 5923,
+      "cache_read_input_tokens": 1148,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T21:45:11.137Z",
+      "slug": "children",
+      "lang": "tr",
+      "usd": 0.371,
+      "input_tokens": 5437,
+      "output_tokens": 17344,
+      "cache_read_input_tokens": 11665,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T21:45:56.064Z",
+      "slug": "children",
+      "lang": "en",
+      "usd": 0.1643,
+      "input_tokens": 9746,
+      "output_tokens": 6256,
+      "cache_read_input_tokens": 1148,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T21:46:15.557Z",
+      "slug": "subscriptions",
+      "lang": "tr",
+      "usd": 0.5233,
+      "input_tokens": 2243,
+      "output_tokens": 25601,
+      "cache_read_input_tokens": 11665,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T21:47:02.594Z",
+      "slug": "deletion",
+      "lang": "tr",
+      "usd": 0.4708,
+      "input_tokens": 1593,
+      "output_tokens": 23103,
+      "cache_read_input_tokens": 11665,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T21:47:03.629Z",
+      "slug": "subscriptions",
+      "lang": "en",
+      "usd": 0.1775,
+      "input_tokens": 9883,
+      "output_tokens": 6888,
+      "cache_read_input_tokens": 1148,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T21:47:10.999Z",
+      "slug": "cookies",
+      "lang": "tr",
+      "usd": 0.1791,
+      "input_tokens": 426,
+      "output_tokens": 8752,
+      "cache_read_input_tokens": 11665,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T21:47:39.978Z",
+      "slug": "cookies",
+      "lang": "en",
+      "usd": 0.107,
+      "input_tokens": 6056,
+      "output_tokens": 4128,
+      "cache_read_input_tokens": 1148,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T21:47:45.257Z",
+      "slug": "deletion",
+      "lang": "en",
+      "usd": 0.1621,
+      "input_tokens": 9216,
+      "output_tokens": 6249,
+      "cache_read_input_tokens": 1148,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T21:50:45.160Z",
+      "slug": "store-privacy",
+      "lang": "tr",
+      "usd": 0.5624,
+      "input_tokens": 1156,
+      "output_tokens": 27770,
+      "cache_read_input_tokens": 11665,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T21:51:35.449Z",
+      "slug": "store-privacy",
+      "lang": "en",
+      "usd": 0.1937,
+      "input_tokens": 11477,
+      "output_tokens": 7379,
+      "cache_read_input_tokens": 1148,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T21:52:20.570Z",
+      "slug": "privacy",
+      "lang": "review",
+      "usd": 0.1879
+    },
+    {
+      "at": "2026-12-19T21:52:20.608Z",
+      "slug": "consent",
+      "lang": "review",
+      "usd": 0.1478
+    },
+    {
+      "at": "2026-12-19T21:52:30.206Z",
+      "slug": "kvkk",
+      "lang": "review",
+      "usd": 0.2023
+    },
+    {
+      "at": "2026-12-19T21:52:31.652Z",
+      "slug": "terms",
+      "lang": "review",
+      "usd": 0.2355
+    },
+    {
+      "at": "2026-12-19T21:52:40.771Z",
+      "slug": "community",
+      "lang": "review",
+      "usd": 0.0892
+    },
+    {
+      "at": "2026-12-19T21:52:43.492Z",
+      "slug": "admission",
+      "lang": "review",
+      "usd": 0.0834
+    },
+    {
+      "at": "2026-12-19T21:52:45.933Z",
+      "slug": "listings",
+      "lang": "review",
+      "usd": 0.0798
+    },
+    {
+      "at": "2026-12-19T21:52:57.288Z",
+      "slug": "moderation",
+      "lang": "review",
+      "usd": 0.0996
+    },
+    {
+      "at": "2026-12-19T21:53:04.887Z",
+      "slug": "children",
+      "lang": "review",
+      "usd": 0.0948
+    },
+    {
+      "at": "2026-12-19T21:53:07.439Z",
+      "slug": "subscriptions",
+      "lang": "review",
+      "usd": 0.0956
+    },
+    {
+      "at": "2026-12-19T21:53:08.586Z",
+      "slug": "refunds",
+      "lang": "review",
+      "usd": 0.0849
+    },
+    {
+      "at": "2026-12-19T21:53:26.830Z",
+      "slug": "deletion",
+      "lang": "review",
+      "usd": 0.103
+    },
+    {
+      "at": "2026-12-19T21:53:31.413Z",
+      "slug": "cookies",
+      "lang": "review",
+      "usd": 0.0813
+    },
+    {
+      "at": "2026-12-19T21:53:32.916Z",
+      "slug": "store-privacy",
+      "lang": "review",
+      "usd": 0.1016
+    },
+    {
+      "at": "2026-12-19T21:56:37.618Z",
+      "slug": "terms",
+      "lang": "tr",
+      "usd": 0.6643,
+      "input_tokens": 26946,
+      "output_tokens": 24910,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 11665
+    },
+    {
+      "at": "2026-12-19T21:58:11.776Z",
+      "slug": "terms",
+      "lang": "en",
+      "usd": 0.361,
+      "input_tokens": 20871,
+      "output_tokens": 13589,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 1148
+    },
+    {
+      "at": "2026-12-19T21:59:35.494Z",
+      "slug": "children",
+      "lang": "tr",
+      "usd": 0.3114,
+      "input_tokens": 15635,
+      "output_tokens": 12324,
+      "cache_read_input_tokens": 11665,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T21:59:39.303Z",
+      "slug": "deletion",
+      "lang": "tr",
+      "usd": 0.2976,
+      "input_tokens": 11233,
+      "output_tokens": 12518,
+      "cache_read_input_tokens": 11665,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T22:00:20.584Z",
+      "slug": "children",
+      "lang": "en",
+      "usd": 0.1644,
+      "input_tokens": 9846,
+      "output_tokens": 6241,
+      "cache_read_input_tokens": 1148,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T22:00:24.648Z",
+      "slug": "deletion",
+      "lang": "en",
+      "usd": 0.1711,
+      "input_tokens": 9666,
+      "output_tokens": 6611,
+      "cache_read_input_tokens": 1148,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T22:01:52.049Z",
+      "slug": "subscriptions",
+      "lang": "tr",
+      "usd": 0.5574,
+      "input_tokens": 2243,
+      "output_tokens": 27306,
+      "cache_read_input_tokens": 11665,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T22:01:58.497Z",
+      "slug": "store-privacy",
+      "lang": "tr",
+      "usd": 0.3439,
+      "input_tokens": 13094,
+      "output_tokens": 14459,
+      "cache_read_input_tokens": 11665,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T22:02:40.829Z",
+      "slug": "subscriptions",
+      "lang": "en",
+      "usd": 0.183,
+      "input_tokens": 10319,
+      "output_tokens": 7076,
+      "cache_read_input_tokens": 1148,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T22:02:48.942Z",
+      "slug": "store-privacy",
+      "lang": "en",
+      "usd": 0.1959,
+      "input_tokens": 11603,
+      "output_tokens": 7462,
+      "cache_read_input_tokens": 1148,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T22:13:13.283Z",
+      "slug": "privacy",
+      "lang": "tr",
+      "usd": 0.8981,
+      "input_tokens": 4322,
+      "output_tokens": 40730,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 13240
+    },
+    {
+      "at": "2026-12-19T22:14:31.806Z",
+      "slug": "privacy",
+      "lang": "en",
+      "usd": 0.302,
+      "input_tokens": 17498,
+      "output_tokens": 11313,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 1148
+    },
+    {
+      "at": "2026-12-19T22:16:07.637Z",
+      "slug": "consent",
+      "lang": "tr",
+      "usd": 0.2957,
+      "input_tokens": 1287,
+      "output_tokens": 11216,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 13240
+    },
+    {
+      "at": "2026-12-19T22:16:38.656Z",
+      "slug": "consent",
+      "lang": "en",
+      "usd": 0.1133,
+      "input_tokens": 6321,
+      "output_tokens": 4390,
+      "cache_read_input_tokens": 1148,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T22:17:08.036Z",
+      "slug": "deletion",
+      "lang": "tr",
+      "usd": 0.4665,
+      "input_tokens": 1593,
+      "output_tokens": 19694,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 13240
+    },
+    {
+      "at": "2026-12-19T22:17:45.281Z",
+      "slug": "deletion",
+      "lang": "en",
+      "usd": 0.1423,
+      "input_tokens": 8046,
+      "output_tokens": 5496,
+      "cache_read_input_tokens": 1148,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T22:17:48.775Z",
+      "slug": "cookies",
+      "lang": "tr",
+      "usd": 0.1739,
+      "input_tokens": 426,
+      "output_tokens": 8477,
+      "cache_read_input_tokens": 13240,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T22:18:17.035Z",
+      "slug": "cookies",
+      "lang": "en",
+      "usd": 0.1069,
+      "input_tokens": 6055,
+      "output_tokens": 4125,
+      "cache_read_input_tokens": 1148,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T22:18:41.678Z",
+      "slug": "kvkk",
+      "lang": "tr",
+      "usd": 0.6861,
+      "input_tokens": 2790,
+      "output_tokens": 30436,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 13240
+    },
+    {
+      "at": "2026-12-19T22:19:52.808Z",
+      "slug": "kvkk",
+      "lang": "en",
+      "usd": 0.2621,
+      "input_tokens": 15121,
+      "output_tokens": 10067,
+      "cache_read_input_tokens": 1148,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T22:21:27.204Z",
+      "slug": "store-privacy",
+      "lang": "tr",
+      "usd": 0.5485,
+      "input_tokens": 1156,
+      "output_tokens": 27059,
+      "cache_read_input_tokens": 13240,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T22:22:17.625Z",
+      "slug": "store-privacy",
+      "lang": "en",
+      "usd": 0.1949,
+      "input_tokens": 11390,
+      "output_tokens": 7456,
+      "cache_read_input_tokens": 1148,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T22:25:15.787Z",
+      "slug": "terms",
+      "lang": "tr",
+      "usd": 0.6391,
+      "input_tokens": 27599,
+      "output_tokens": 26301,
+      "cache_read_input_tokens": 13240,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T22:26:51.299Z",
+      "slug": "terms",
+      "lang": "en",
+      "usd": 0.3586,
+      "input_tokens": 21260,
+      "output_tokens": 13669,
+      "cache_read_input_tokens": 1148,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T22:27:27.014Z",
+      "slug": "consent",
+      "lang": "review",
+      "usd": 0.1443
+    },
+    {
+      "at": "2026-12-19T22:27:38.360Z",
+      "slug": "kvkk",
+      "lang": "review",
+      "usd": 0.2084
+    },
+    {
+      "at": "2026-12-19T22:27:42.104Z",
+      "slug": "privacy",
+      "lang": "review",
+      "usd": 0.23
+    },
+    {
+      "at": "2026-12-19T22:27:47.152Z",
+      "slug": "admission",
+      "lang": "review",
+      "usd": 0.0867
+    },
+    {
+      "at": "2026-12-19T22:27:52.560Z",
+      "slug": "terms",
+      "lang": "review",
+      "usd": 0.2654
+    },
+    {
+      "at": "2026-12-19T22:27:57.277Z",
+      "slug": "community",
+      "lang": "review",
+      "usd": 0.0929
+    },
+    {
+      "at": "2026-12-19T22:28:11.542Z",
+      "slug": "listings",
+      "lang": "review",
+      "usd": 0.119
+    },
+    {
+      "at": "2026-12-19T22:28:14.009Z",
+      "slug": "moderation",
+      "lang": "review",
+      "usd": 0.1081
+    },
+    {
+      "at": "2026-12-19T22:28:17.407Z",
+      "slug": "children",
+      "lang": "review",
+      "usd": 0.1027
+    },
+    {
+      "at": "2026-12-19T22:28:27.796Z",
+      "slug": "subscriptions",
+      "lang": "review",
+      "usd": 0.1178
+    },
+    {
+      "at": "2026-12-19T22:28:36.633Z",
+      "slug": "refunds",
+      "lang": "review",
+      "usd": 0.0928
+    },
+    {
+      "at": "2026-12-19T22:28:37.455Z",
+      "slug": "cookies",
+      "lang": "review",
+      "usd": 0.0722
+    },
+    {
+      "at": "2026-12-19T22:28:44.478Z",
+      "slug": "deletion",
+      "lang": "review",
+      "usd": 0.1037
+    },
+    {
+      "at": "2026-12-19T22:28:51.235Z",
+      "slug": "store-privacy",
+      "lang": "review",
+      "usd": 0.1
+    },
+    {
+      "at": "2026-12-19T22:32:16.347Z",
+      "slug": "terms",
+      "lang": "tr",
+      "usd": 0.7485,
+      "input_tokens": 28515,
+      "output_tokens": 28413,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 13240
+    },
+    {
+      "at": "2026-12-19T22:33:54.913Z",
+      "slug": "terms",
+      "lang": "en",
+      "usd": 0.3752,
+      "input_tokens": 21839,
+      "output_tokens": 14105,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 1148
+    },
+    {
+      "at": "2026-12-19T22:34:51.834Z",
+      "slug": "consent",
+      "lang": "tr",
+      "usd": 0.1958,
+      "input_tokens": 7987,
+      "output_tokens": 8059,
+      "cache_read_input_tokens": 13240,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T22:35:25.046Z",
+      "slug": "consent",
+      "lang": "en",
+      "usd": 0.1194,
+      "input_tokens": 6614,
+      "output_tokens": 4635,
+      "cache_read_input_tokens": 1148,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T22:35:59.891Z",
+      "slug": "privacy",
+      "lang": "tr",
+      "usd": 0.4736,
+      "input_tokens": 22298,
+      "output_tokens": 19086,
+      "cache_read_input_tokens": 13240,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T22:36:02.717Z",
+      "slug": "kvkk",
+      "lang": "tr",
+      "usd": 0.4533,
+      "input_tokens": 18717,
+      "output_tokens": 18791,
+      "cache_read_input_tokens": 13240,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T22:36:36.330Z",
+      "slug": "admission",
+      "lang": "tr",
+      "usd": 0.2461,
+      "input_tokens": 9705,
+      "output_tokens": 10233,
+      "cache_read_input_tokens": 13240,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T22:37:15.596Z",
+      "slug": "admission",
+      "lang": "en",
+      "usd": 0.1449,
+      "input_tokens": 8546,
+      "output_tokens": 5524,
+      "cache_read_input_tokens": 1148,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T22:37:16.672Z",
+      "slug": "kvkk",
+      "lang": "en",
+      "usd": 0.2704,
+      "input_tokens": 15600,
+      "output_tokens": 10389,
+      "cache_read_input_tokens": 1148,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T22:37:17.763Z",
+      "slug": "privacy",
+      "lang": "en",
+      "usd": 0.2982,
+      "input_tokens": 17674,
+      "output_tokens": 11364,
+      "cache_read_input_tokens": 1148,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T22:38:40.014Z",
+      "slug": "community",
+      "lang": "tr",
+      "usd": 0.3081,
+      "input_tokens": 13171,
+      "output_tokens": 12639,
+      "cache_read_input_tokens": 13240,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T22:38:40.922Z",
+      "slug": "moderation",
+      "lang": "tr",
+      "usd": 0.3018,
+      "input_tokens": 12941,
+      "output_tokens": 12371,
+      "cache_read_input_tokens": 13240,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T22:38:51.545Z",
+      "slug": "children",
+      "lang": "tr",
+      "usd": 0.3345,
+      "input_tokens": 16117,
+      "output_tokens": 13368,
+      "cache_read_input_tokens": 13240,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T22:39:29.873Z",
+      "slug": "moderation",
+      "lang": "en",
+      "usd": 0.1817,
+      "input_tokens": 10648,
+      "output_tokens": 6946,
+      "cache_read_input_tokens": 1148,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T22:39:31.670Z",
+      "slug": "community",
+      "lang": "en",
+      "usd": 0.1877,
+      "input_tokens": 10924,
+      "output_tokens": 7188,
+      "cache_read_input_tokens": 1148,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T22:39:36.168Z",
+      "slug": "children",
+      "lang": "en",
+      "usd": 0.1662,
+      "input_tokens": 9946,
+      "output_tokens": 6309,
+      "cache_read_input_tokens": 1148,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T22:40:39.870Z",
+      "slug": "refunds",
+      "lang": "tr",
+      "usd": 0.2458,
+      "input_tokens": 10409,
+      "output_tokens": 10077,
+      "cache_read_input_tokens": 13240,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T22:40:46.366Z",
+      "slug": "deletion",
+      "lang": "tr",
+      "usd": 0.2462,
+      "input_tokens": 10130,
+      "output_tokens": 10150,
+      "cache_read_input_tokens": 13240,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T22:40:58.289Z",
+      "slug": "subscriptions",
+      "lang": "tr",
+      "usd": 0.3158,
+      "input_tokens": 12945,
+      "output_tokens": 13071,
+      "cache_read_input_tokens": 13240,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T22:41:23.063Z",
+      "slug": "refunds",
+      "lang": "en",
+      "usd": 0.1554,
+      "input_tokens": 8480,
+      "output_tokens": 6064,
+      "cache_read_input_tokens": 1148,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T22:41:25.290Z",
+      "slug": "deletion",
+      "lang": "en",
+      "usd": 0.1471,
+      "input_tokens": 8428,
+      "output_tokens": 5656,
+      "cache_read_input_tokens": 1148,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T22:41:48.762Z",
+      "slug": "subscriptions",
+      "lang": "en",
+      "usd": 0.1883,
+      "input_tokens": 10597,
+      "output_tokens": 7285,
+      "cache_read_input_tokens": 1148,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T22:42:58.316Z",
+      "slug": "store-privacy",
+      "lang": "tr",
+      "usd": 0.3357,
+      "input_tokens": 13154,
+      "output_tokens": 14020,
+      "cache_read_input_tokens": 13240,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T22:43:49.209Z",
+      "slug": "store-privacy",
+      "lang": "en",
+      "usd": 0.1963,
+      "input_tokens": 11489,
+      "output_tokens": 7505,
+      "cache_read_input_tokens": 1148,
+      "cache_creation_input_tokens": 0
+    }
+  ]
+}

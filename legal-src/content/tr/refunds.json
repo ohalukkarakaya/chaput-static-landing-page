@@ -1,0 +1,549 @@
+{
+  "title": "İade ve İptal Politikası",
+  "description": "Chaput'ta abonelik ve kredi satın alımlarında iade nasıl istenir, abonelik nasıl iptal edilir? Apple ve Google Play adımları ve yasal haklarınız.",
+  "summary": "Bu belge, Chaput uygulamasında yaptığınız abonelik ve kredi satın alımları için paranızı nasıl geri isteyebileceğinizi ve aboneliğinizi nasıl iptal edeceğinizi adım adım anlatır. Apple App Store veya Google Play üzerinden satın alma yapan tüm kullanıcılar için hazırlanmıştır.",
+  "highlights": [
+    "Chaput'taki satın alımların ödemesini Apple veya Google alır, iade talebi de önce o mağazaya yapılır.",
+    "Apple satın alımlarını yalnızca Apple iade edebilir; Google Play'de 48 saat geçtiyse bize yazabilirsiniz.",
+    "Aboneliği iptal etmek parayı geri getirmez, ödediğiniz dönemin sonuna kadar kullanmaya devam edersiniz.",
+    "Hesabınızı silmek aboneliği iptal etmez; önce mağazadan iptal etmeniz gerekir.",
+    "İade onaylanırsa o satın almaya bağlı abonelik ve krediler hesabınızdan geri alınır.",
+    "Cayma hakkı ve ayıplı hizmet dahil kanundan doğan tüketici haklarınız saklıdır."
+  ],
+  "sections": [
+    {
+      "id": "kapsam",
+      "heading": "1. Kapsam",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Bu politika, Chaput uygulaması içinden yaptığınız ücretli satın alımları kapsar. Chaput, **GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ** tarafından sunulur (bundan sonra \"Chaput\" veya \"biz\").",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Uygulamada iki tür ücretli ürün vardır:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "**Abonelikler:** Chaput Plus (aylık), Chaput Pro (aylık veya yıllık). Abonelik, siz iptal edene kadar her dönem sonunda otomatik olarak yenilenir.",
+            "**Krediler:** Chaput başlatma, gizli chaput, özel (Super) chaput, fısıltı ve süresi geçmiş bir chaput'u yeniden açma kredileri. Krediler kullanıldıkça hesabınızdan düşer."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Tüm ödemeler **Apple App Store** veya **Google Play** üzerinden alınır. Chaput, web sitesinden ya da başka bir yoldan ödeme almaz. Fiyatlar, satın alma anında mağaza ekranında gösterilir. Ürünlerin ayrıntıları ve satın alma şartları [Abonelik ve Satın Alma Şartları](doc:subscriptions) belgesindedir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "genel-yol",
+      "heading": "2. Paranız nasıl geri gelir: genel yol",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Ödemeyi mağaza aldığı için iadeyi de mağaza yapar. Para, satın almada kullandığınız ödeme yöntemine mağaza tarafından geri gönderilir. Aşağıdaki tablo kimin neye karar verdiğini özetler.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Satın aldığınız yer",
+            "İadeyi nereden istersiniz",
+            "Kim karar verir"
+          ],
+          "rows": [
+            [
+              "Apple App Store (iPhone, iPad)",
+              "Apple'ın \"Sorun Bildir\" sayfası",
+              "Yalnızca Apple"
+            ],
+            [
+              "Google Play (Android), ilk 48 saat",
+              "Google Play sipariş geçmişi",
+              "Google"
+            ],
+            [
+              "Google Play (Android), 48 saatten sonra",
+              "Bize e-posta ile ([hello@goktigin.com](mailto:hello@goktigin.com))",
+              "Chaput, Google Play'in geliştiricilere tanıdığı imkânlar ölçüsünde"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Hangi mağazadan satın aldığınızdan emin değilseniz, ödeme makbuzunun geldiği e-postaya bakın. Apple makbuzları Apple'dan, Google Play makbuzları Google'dan gelir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "apple",
+      "heading": "3. Apple App Store'dan satın aldıysanız",
+      "blocks": [
+        {
+          "type": "note",
+          "text": "Apple üzerinden yapılan satın alımları Chaput iade edemez. Apple bu yetkiyi geliştiricilere vermez. İade talebi doğrudan Apple'a yapılmalıdır. Biz yalnızca talebinizi destekleyecek bilgi verebiliriz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ol",
+          "text": "",
+          "items": [
+            "[reportaproblem.apple.com](https://reportaproblem.apple.com) adresine gidin.",
+            "Satın almada kullandığınız Apple Kimliği ile giriş yapın.",
+            "\"Ne yapmak istersiniz?\" menüsünden **İade iste** seçeneğini seçin.",
+            "İade nedeninizi seçin ve kısaca açıklayın.",
+            "Listeden ilgili Chaput satın alımını işaretleyip talebi gönderin."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Apple talebi kendi kurallarına göre değerlendirir ve sonucu e-postayla bildirir. Süreler ve şartlar Apple tarafından belirlenir ve zaman içinde değişebilir. Apple'ın sayfasındaki adımlar bu metinden farklı görünürse Apple'ın güncel yönlendirmesini izleyin.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "google-play",
+      "heading": "4. Google Play'den satın aldıysanız",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**Satın almanın üzerinden 48 saat geçmediyse** iadeyi doğrudan Google Play'den isteyebilirsiniz:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ol",
+          "text": "",
+          "items": [
+            "Tarayıcıdan [Google Play sipariş geçmişine](https://play.google.com/store/account/orderhistory) gidin ve satın almada kullandığınız Google hesabıyla giriş yapın.",
+            "Chaput siparişini bulun.",
+            "**İade iste** veya **Sorun bildir** seçeneğini seçin.",
+            "Formu doldurup gönderin."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Google'ın güncel adımları ve şartları için [Google Play iade yardım sayfasına](https://support.google.com/googleplay/answer/2479637) bakabilirsiniz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "**48 saat geçtiyse** Google, talebi uygulamanın geliştiricisine yönlendirir. Bu durumda bize [hello@goktigin.com](mailto:hello@goktigin.com) adresinden yazın. Geliştirici olarak Google Play satın alımları için iade talebinizi değerlendirebiliriz. Onaylanan iade, Google tarafından ödeme yönteminize gönderilir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "destek",
+      "heading": "5. Bize yazarak destek isteme",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Hangi mağazadan satın almış olursanız olun, bir sorun yaşadığınızda bize [hello@goktigin.com](mailto:hello@goktigin.com) adresinden yazabilirsiniz. Talebinizi hızlı inceleyebilmemiz için şu bilgileri ekleyin:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Chaput hesabınıza kayıtlı e-posta adresi ve kullanıcı adınız",
+            "Sipariş numarası (Apple makbuzlarında \"Sipariş Kimliği\", Google Play'de \"GPA.\" ile başlayan numara)",
+            "Satın alma tarihi ve satın aldığınız ürün",
+            "Sorunun kısa açıklaması",
+            "Varsa makbuz veya ekran görüntüsü"
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Talebinizi en geç **14 gün** içinde değerlendirip size e-postayla cevap veririz. Kimliğinizi ve satın almanın size ait olduğunu doğrulamak için ek bilgi isteyebiliriz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "desteklenen-durumlar",
+      "heading": "6. İadeyi desteklediğimiz durumlar",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Aşağıdaki durumlarda iadeyi destekleriz. Google Play satın alımlarında talebi biz değerlendiririz. Apple satın alımlarında Apple'a iade talebinde bulunmanızı öneririz; gerekirse durumu doğrulayan bilgi veririz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Durum",
+            "Önce ne yapmalısınız"
+          ],
+          "rows": [
+            [
+              "Teknik bir hata nedeniyle satın aldığınız hizmet size verilmedi",
+              "Bize yazın, sorunu inceleyelim. Çözemezsek iadeyi destekleriz."
+            ],
+            [
+              "Aynı ürünü yanlışlıkla birden fazla kez satın aldınız",
+              "Fazladan alınan satın alma için mağazadan iade isteyin ve bize yazın."
+            ],
+            [
+              "Ödeme alındı ama abonelik veya kredi hesabınıza yansımadı",
+              "Önce uygulamadaki satın alımları geri yükleme seçeneğini kullanın. Sorun sürerse sipariş numarasıyla bize yazın."
+            ],
+            [
+              "Hesabınız hatalı bir kararla kapatıldı",
+              "Bize yazın. Hata tespit edilirse haklarınızı yeniden tanımlarız veya iadeyi destekleriz."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Haklarınızı yeniden tanımlayarak sorunu çözebiliyorsak (örneğin eksik krediyi hesabınıza ekleyerek), önce bu yolu öneririz. İade istemeye devam etme hakkınız saklıdır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "iade-beklenmeyen",
+      "heading": "7. İade beklenmeyen durumlar",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Aşağıdaki durumlarda kural olarak iade yapılmaz. Bu kural, mağazaların kendi değerlendirmesini ve kanundan doğan haklarınızı ([bölüm 14](doc:refunds#yasal-haklar)) ortadan kaldırmaz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "**Kullanılmış krediler:** Bir chaput başlatmak veya fısıltı göndermek gibi işlemlerde harcanmış krediler.",
+            "**Kullanılan abonelik dönemi:** Abonelik dönemi başladıktan sonra iptal etseniz de o dönemin kalan kısmı için kısmi iade yapılmaz. Haklarınız dönem sonuna kadar sürer.",
+            "**Kural ihlali nedeniyle kapatılan hesaplar:** [Kullanıcı Sözleşmesi](doc:terms) veya [Topluluk Kuralları](doc:community) ihlal edildiği için kapatılan hesaplardaki kalan süre ve krediler.",
+            "**Fikir değişikliği:** Hizmet sorunsuz verildiği hâlde yalnızca vazgeçmiş olmanız."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Hesabınızın kapatılmasının hatalı olduğunu düşünüyorsanız [hello@goktigin.com](mailto:hello@goktigin.com) adresine itiraz edebilirsiniz. İtirazlar 14 gün içinde değerlendirilir. Ayrıntılar [İçerik Moderasyonu ve Şikâyet](doc:moderation) belgesindedir. Kapatılan hesapta aktif bir abonelik varsa, yenilenmemesi için mağazadan iptal etmeyi unutmayın.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "iade-sonrasi",
+      "heading": "8. İade sonrasında hesabınızda ne olur",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Mağaza bir iadeyi onayladığında bu bilgi, ödeme altyapısı aracılığıyla Chaput'a otomatik olarak iletilir. Bilgi gelince iade edilen satın almaya bağlı haklar hesabınızdan kaldırılır:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "İade edilen abonelik sona erer ve hesabınız ücretsiz plana döner.",
+            "İade edilen kredi paketiyle tanımlanan krediler geri alınır."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Aynı işlem, mağazanın bir satın almayı geri çekmesi (örneğin ödeme itirazı) durumunda da uygulanır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "iptal",
+      "heading": "9. Aboneliği iptal etme",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Abonelikler mağaza tarafından yönetilir. İptal de mağazadan yapılır. Uygulamayı telefonunuzdan silmek aboneliği iptal etmez.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "**iPhone veya iPad:**",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ol",
+          "text": "",
+          "items": [
+            "Ayarlar uygulamasını açın ve en üstteki adınıza dokunun.",
+            "**Abonelikler** bölümüne girin.",
+            "Chaput aboneliğini seçin ve **Aboneliği İptal Et** seçeneğine dokunun."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Aynı ekrana [apps.apple.com/account/subscriptions](https://apps.apple.com/account/subscriptions) adresinden de ulaşabilirsiniz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "**Android:**",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ol",
+          "text": "",
+          "items": [
+            "Google Play Store uygulamasını açın ve profil simgenize dokunun.",
+            "**Ödemeler ve abonelikler** > **Abonelikler** bölümüne girin.",
+            "Chaput aboneliğini seçin ve **Aboneliği iptal et** seçeneğine dokunun."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Aynı ekrana [play.google.com/store/account/subscriptions](https://play.google.com/store/account/subscriptions) adresinden de ulaşabilirsiniz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "**İptal, iade anlamına gelmez.** İptal ettiğinizde abonelik bir sonraki dönem için yenilenmez. Ödediğiniz dönemin sonuna kadar abonelik haklarınızı kullanmaya devam edersiniz. O döneme ait ücretin geri ödenmesini istiyorsanız ayrıca iade talebinde bulunmanız gerekir. Yenileme ücreti alınmaması için iptali yenileme tarihinden en az 24 saat önce yapmanızı öneririz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "hesap-silme",
+      "heading": "10. Hesap silme ve abonelik",
+      "blocks": [
+        {
+          "type": "note",
+          "text": "Chaput hesabınızı silmek aboneliğinizi iptal etmez. Mağaza sizden ücret almaya devam eder. Hesabınızı silmeden önce aboneliğinizi Apple veya Google Play üzerinden iptal edin.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Hesap silindiğinde kalan abonelik ve kredi bilginiz, aynı e-posta adresiyle yeniden kayıt olursanız geri yüklenebilmesi için en fazla 1 yıl saklanır. Hesap kural ihlali nedeniyle kapatıldıysa bu bilgi saklanmaz. Ayrıntılar [Hesap Silme ve Veri Silme](doc:deletion) belgesindedir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "onay-bekleyen",
+      "heading": "11. Onay bekleyen erkek hesaplar",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Erkek kullanıcıların hesapları, kadın kullanıcıların onayıyla açılır. Süreç [Katılım ve Hesap Onayı](doc:admission) belgesinde anlatılır. Onay bekleyen hesaplar 2 ay içinde onaylanmazsa silinir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Onay beklerken herhangi bir satın alma yapmanız gerekmez.",
+            "Hiçbir ücretli ürün onay sürecini hızlandırmaz veya onayı garanti etmez.",
+            "Onay sürecinde bir satın alma yaptıysanız ve hesabınız onaylanmadan silindiyse, aktif aboneliğinizi mağazadan iptal edin. Ardından bu belgedeki adımlarla mağazadan iade isteyin ve sipariş numaranızla bize yazın. Durumunuzu ayrıca değerlendiririz."
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "ucretsiz-ve-ilan",
+      "heading": "12. Ücretsiz krediler ve ilanlardaki ödemeler",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Kayıt hediyesi, abonelikle birlikte verilen hediye krediler, görev ve oyun ödülleri ya da Chaput'un hediye ettiği krediler ve abonelikler için ödeme yapılmadığından bunlar iade konusu olmaz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "İlanlarda yazan fiyat yalnızca bilgi amaçlıdır. Chaput ilanlar üzerinden ödeme, kapora veya depozito almaz. Kullanıcılar arasında yapılan para alışverişleri bu politikanın kapsamında değildir ve Chaput bu ödemeleri iade edemez. Güvenlik önerileri için [İlan Kuralları](doc:listings) belgesine bakın.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "resit-olmayan",
+      "heading": "13. 18 yaşından küçük kullanıcılar",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Chaput'u 15 yaşından itibaren kullanabilirsiniz. 18 yaşından küçükseniz satın alma yapmadan önce velinizin iznini almalısınız. Velisi olduğunuz bir çocuğun izniniz olmadan satın alma yaptığını düşünüyorsanız, bu belgedeki mağaza adımlarıyla iade isteyebilir ve bize [hello@goktigin.com](mailto:hello@goktigin.com) adresinden yazabilirsiniz. Apple ve Google, aile hesapları için satın alma onayı gibi ebeveyn denetimleri de sunar.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "yasal-haklar",
+      "heading": "14. Yasal haklarınız",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "**Cayma hakkı:** Cayma hakkı, internet gibi uzaktan yapılan satın almalarda, kanunda belirtilen süre içinde gerekçe göstermeden sözleşmeden dönebilme hakkıdır. Mesafeli Sözleşmeler Yönetmeliği'nin 15. maddesi bu hakkın bazı durumlarda kullanılamayacağını düzenler. Bunlar arasında elektronik ortamda anında ifa edilen hizmetler, anında teslim edilen dijital içerikler ve cayma süresi dolmadan tüketicinin onayıyla ifasına başlanan hizmetler yer alır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Bu istisna kendiliğinden uygulanmaz. İstisnanın geçerli olması için satın almadan önce size bu konuda bilgi verilmiş olması ve hizmetin hemen başlamasına onay vermiş olmanız gerekir. Chaput kredileri ve abonelikleri, satın almayı onayladığınız anda hesabınıza tanımlanır ve kullanıma açılır. Bu şartlar yerine getirildiğinde krediler ve abonelikler bakımından cayma hakkı, mevzuatın izin verdiği ölçüde, kural olarak kullanılamaz. İstisnanın şartlarının oluşmadığı durumlarda kanuni cayma hakkınız saklıdır. Mağazaların kendi iade imkânları bundan bağımsız olarak geçerlidir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "**Ayıplı hizmet:** Satın aldığınız hizmet hiç verilmez veya söylenenden farklı ya da eksik verilirse, 6502 sayılı Tüketicinin Korunması Hakkında Kanun kapsamında ayıplı hizmete ilişkin haklarınız saklıdır. Bu haklar arasında hizmetin yeniden verilmesi, ücretten indirim yapılması veya ücretin iadesi yer alır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "**Şikâyet yolları:** Bizimle çözüme ulaşamazsanız, Ticaret Bakanlığı'nın her yıl belirlediği parasal sınırlar içinde Tüketici Hakem Heyetine, bu sınırları aşan uyuşmazlıklarda Tüketici Mahkemesine başvurabilirsiniz. Tüketici hakem heyeti başvuruları e-Devlet üzerinden de yapılabilir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Bu politikadaki hiçbir hüküm, kanunun size tanıdığı ve sözleşmeyle kaldırılamayan hakları sınırlamaz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "iletisim",
+      "heading": "15. İletişim",
+      "blocks": [
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Bilgi",
+            "Değer"
+          ],
+          "rows": [
+            [
+              "Unvan",
+              "GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ"
+            ],
+            [
+              "Adres",
+              "Pınarbaşı Mah. Hürriyet Cad. Akdeniz Üniversitesi Uluğbey Ar-Ge 2 No: 3A İç Kapı No: B103 Konyaaltı / Antalya"
+            ],
+            [
+              "MERSİS No",
+              "0406072354000001"
+            ],
+            [
+              "Vergi No",
+              "4060723540"
+            ],
+            [
+              "E-posta",
+              "[hello@goktigin.com](mailto:hello@goktigin.com)"
+            ],
+            [
+              "Web sitesi",
+              "[chaput.app](https://chaput.app)"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Kişisel verilerinizin nasıl işlendiğini [Gizlilik Politikası](doc:privacy) belgesinde bulabilirsiniz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    }
+  ]
+}

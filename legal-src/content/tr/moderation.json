@@ -1,0 +1,596 @@
+{
+  "title": "İçerik Moderasyonu ve Şikâyet",
+  "description": "Chaput'ta içerik raporlama, engelleme, insan moderasyonu, yaptırımlar, 5651 başvuruları, fikri mülkiyet bildirimi ve itiraz süreci.",
+  "summary": "Bu belge, Chaput'ta kullanıcıların paylaştığı içeriklerin nasıl raporlandığını, nasıl incelendiğini ve kurallar çiğnendiğinde hangi önlemlerin alınabileceğini anlatır. Chaput kullanıcıları, ilan sayfalarını ziyaret edenler, hakları ihlal edildiğini düşünen kişiler ve resmî makamlar için hazırlanmıştır.",
+  "highlights": [
+    "Profilleri, chaputları, cevapları, ilanları ve ilan yazışmalarını uygulama içinden raporlayabilir, kişileri engelleyebilir veya kısıtlayabilirsiniz.",
+    "Raporları ekibimizdeki yetkili kişiler inceler; içerikleri otomatik tarayan bir filtre kullanmıyoruz.",
+    "Çocuk güvenliğiyle ilgili raporlara öncelik veririz; diğer raporlarda ilk değerlendirmeyi 24 saat içinde yapmayı hedefleriz.",
+    "İhlalin ağırlığına göre içerik kaldırma, gölge kısıtlama, askıya alma veya kalıcı kapatma uygulanabilir.",
+    "Kişilik hakkı ihlali ve fikri mülkiyet bildirimlerini hesabınız olmasa da e-postayla yapabilirsiniz.",
+    "Moderasyon kararlarına hello@goktigin.com adresinden itiraz edebilirsiniz; itirazlar 14 gün içinde değerlendirilir."
+  ],
+  "sections": [
+    {
+      "id": "kapsam",
+      "heading": "1. Amaç ve kapsam",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Bu politika, GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ'nin (bundan sonra Chaput veya biz) Chaput uygulamasında ve chaput.app web sitesinde kullanıcı içeriklerini nasıl incelediğini, şikâyetleri nasıl ele aldığını ve hangi önlemleri alabileceğini anlatır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "**Kullanıcı içeriği**, kullanıcıların Chaput'a yüklediği veya yazdığı her şeydir. Buna profil bilgileri ve fotoğrafları, kullanıcı adı, biyografi, sosyal medya bağlantıları, chaputlar, cevaplar, fısıltılar, GIF'ler, ilanlar, ilan fotoğrafları ve ilan başvurusu yazışmaları dahildir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Hangi içeriklerin yasak olduğu [Topluluk Kuralları](doc:community) ve [İlan Kuralları](doc:listings) belgelerinde yazılıdır. Bu belge, o kurallar çiğnendiğinde ne olduğunu anlatır. Hizmete ilişkin genel şartlar için [Kullanıcı Sözleşmesi](doc:terms) geçerlidir. ChatGPT üzerinden LinkUp ile oluşturulan veya yönetilen ilanlar da aynı kurallara tabidir. LinkUp'ın kendi koşulları [chaput.app/chatgpt-legal](https://chaput.app/chatgpt-legal/) adresinde yayımlanır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "sorumluluk",
+      "heading": "2. İçerikten kim sorumludur",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Paylaştığınız içerikten siz sorumlusunuz. Chaput, kullanıcı içeriklerini yayımlanmadan önce tek tek kontrol etmez. Kullanıcı içerikleri bakımından Chaput, 5651 sayılı Kanun'daki **yer sağlayıcı**dır. Yer sağlayıcı, başkalarının oluşturduğu içeriği barındıran taraf demektir. Hukuka aykırı bir içerikten haberdar olduğumuzda, kanunun öngördüğü şekilde o içeriği yayından kaldırırız.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Bir içeriği paylaştığınızda, onu paylaşma hakkınız olduğunu ve içeriğin başkalarının kişilik haklarını, özel hayatını veya fikri haklarını ihlal etmediğini kabul etmiş olursunuz. Başka birinin fotoğrafını ya da kişisel bilgisini onun izni olmadan paylaşmayın.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Gizli chaput, fısıltı ve gizli profil gibi ayarlar, içeriğin diğer kullanıcılara nasıl görüneceğini belirler. Bu ayarlar içeriği moderasyonun dışında bırakmaz. Bir rapor, güvenlik riski veya hukuki zorunluluk olduğunda yetkili ekibimiz bu içerikleri ve gizli chaputu gönderen kişinin kimliğini görebilir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "raporlanabilenler",
+      "heading": "3. Neleri raporlayabilirsiniz",
+      "blocks": [
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Raporlanabilen",
+            "Kapsadığı içerik"
+          ],
+          "rows": [
+            [
+              "Profil",
+              "Profil ve galeri fotoğrafları, kullanıcı adı, ad, biyografi, sosyal medya bağlantıları, başkasını taklit eden hesaplar"
+            ],
+            [
+              "Chaput",
+              "Bir profil ağacına bırakılan ve yazışmayı başlatan cümle"
+            ],
+            [
+              "Cevap",
+              "Chaput içindeki cevaplar, fısıltılar ve GIF'ler"
+            ],
+            [
+              "İlan",
+              "İlan başlığı, açıklaması, fotoğrafları ve fiyat bilgisi"
+            ],
+            [
+              "İlan yazışması",
+              "Bir ilana başvurunca açılan yazışmadaki mesajlar"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Katılım onayı sürecinde incelediğiniz bir başvuruda uygunsuz bir fotoğraf görürseniz, başvuru sahibinin kullanıcı adıyla birlikte [hello@goktigin.com](mailto:hello@goktigin.com) adresine bildirebilirsiniz. Onay süreci [Katılım ve Hesap Onayı](doc:admission) belgesinde anlatılır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "rapor-nedenleri",
+      "heading": "4. Rapor nedenleri",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Rapor verirken aşağıdaki nedenlerden birini seçersiniz. İsterseniz en fazla 500 karakterlik bir açıklama da ekleyebilirsiniz. Açıklama, ne olduğunu anlamamızı kolaylaştırır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Neden",
+            "Ne zaman seçilir"
+          ],
+          "rows": [
+            [
+              "Spam",
+              "Aynı içeriğin tekrar tekrar gönderilmesi, alakasız reklam veya yönlendirme, sahte etkileşim"
+            ],
+            [
+              "Taciz",
+              "Israrla rahatsız etme, aşağılama, korkutma, istenmeyen cinsel içerik gönderme"
+            ],
+            [
+              "Nefret",
+              "Bir kişiyi veya grubu cinsiyeti, etnik kökeni, inancı, engelliliği, cinsel yönelimi gibi özellikleri nedeniyle hedef alan içerik"
+            ],
+            [
+              "Şiddet",
+              "Şiddet tehdidi, şiddeti övme veya teşvik etme, kendine zarar vermeyi özendirme"
+            ],
+            [
+              "Taklit",
+              "Başka bir kişiyi, kurumu veya markayı taklit eden hesap ya da içerik"
+            ],
+            [
+              "Dolandırıcılık",
+              "Sahte ilan, kapora veya ön ödeme isteme, kimlik ya da hesap bilgisi toplamaya çalışma"
+            ],
+            [
+              "Diğer",
+              "Listede olmayan durumlar. Örneğin çocuk güvenliği, rıza olmadan paylaşılan özel görüntü veya bilgi, fikri hak ihlali"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Bir çocuğun güvenliğiyle ilgili endişeniz varsa Diğer nedenini seçip durumu açıklama alanına yazın. Ayrıca [child-safety@goktigin.com](mailto:child-safety@goktigin.com) adresine de bildirin. Ayrıntılar [Çocuk Güvenliği Standartları](doc:children) belgesindedir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "uygulama-ici",
+      "heading": "5. Uygulamada raporlama, engelleme ve kısıtlama",
+      "blocks": [
+        {
+          "type": "ol",
+          "text": "",
+          "items": [
+            "Raporlamak istediğiniz profili, chaputu, cevabı, ilanı veya ilan yazışmasındaki mesajı açın.",
+            "Seçenekler menüsünden raporlama seçeneğine dokunun.",
+            "Bir rapor nedeni seçin ve isterseniz kısa bir açıklama ekleyin.",
+            "Raporu gönderin. Raporunuz inceleme sırasına alınır."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Raporlamanın yanında kendinizi korumak için şu araçları kullanabilirsiniz:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "**Engelleme:** Engellediğiniz kişiyle uygulamada birbirinizi göremez ve birbirinizle etkileşime giremezsiniz. Engellenen kişinin ilanları da size gösterilmez.",
+            "**Kısıtlama:** Kişiyi engellemeden onunla etkileşiminizi sınırlamanızı sağlar.",
+            "**Gizli profil:** Profilinizi gizli yaparsanız sizi takip etmek isteyenler sizin onayınızı bekler."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Raporu kimin verdiğini raporlanan kişiye söylemeyiz. Bu bilgi yalnızca kanunen zorunlu olduğunda yetkili makamlarla paylaşılabilir. Hesabınızı silerseniz verdiğiniz raporlar da silinir. Ciddi bir konuyu raporladıysanız ve hesabınızı silmeyi düşünüyorsanız durumu ayrıca e-postayla bildirin.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "e-posta-bildirim",
+      "heading": "6. Hesabı olmayanlar ve web sitesinden bildirim",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "chaput.app üzerindeki herkese açık ilan sayfaları ve diğer içerikler hakkında ya da Chaput hesabınız olmadan bildirimde bulunmak için [hello@goktigin.com](mailto:hello@goktigin.com) adresine yazabilirsiniz. Çocuk güvenliğiyle ilgili bildirimler için [child-safety@goktigin.com](mailto:child-safety@goktigin.com) adresini kullanın.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Bildiriminizi hızlı değerlendirebilmemiz için şunları ekleyin:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "İçeriğin bağlantısı (örneğin ilan sayfasının adresi) veya ilgili kullanıcı adı",
+            "Varsa ekran görüntüsü",
+            "Sorunun ne olduğuna dair kısa açıklama",
+            "Size ulaşabileceğimiz bir e-posta adresi"
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "inceleme",
+      "heading": "7. İnceleme nasıl yapılır",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Raporları ekibimizdeki yetkili kişiler inceler. Moderasyon araçlarına yalnızca görevi gereği yetki verilmiş kişiler erişebilir. Her kişi yalnızca yetkisi olan işlemleri yapabilir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Chaput'ta içerikleri otomatik olarak tarayan bir kelime veya görsel filtresi yoktur. Bu nedenle sorunlu içerikleri büyük ölçüde sizin raporlarınız sayesinde fark ederiz. İki sınırlı otomatik kontrol vardır. Herkese açık ilan sayfalarında e-posta, telefon, IBAN, bağlantı ve sosyal medya kullanıcı adı gibi iletişim bilgileri otomatik olarak gizlenir. Kayıt sırasında da e-posta, kullanıcı adı ve ad, engel listesiyle karşılaştırılır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "İnceleme yaparken içeriği bağlamıyla birlikte değerlendiririz. Kurallarımıza ve kanuna uygunluğa, ihlalin ağırlığına, kişinin önceki ihlallerine, başkalarına yönelik riske ve ilgili teknik kayıtlara bakarız.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Rapor durumu",
+            "Anlamı"
+          ],
+          "rows": [
+            [
+              "Açık",
+              "Rapor alındı, inceleme sırasında bekliyor"
+            ],
+            [
+              "İnceleniyor",
+              "Ekibimiz raporu değerlendiriyor"
+            ],
+            [
+              "Sonuçlandı",
+              "Gerekli önlem alındı"
+            ],
+            [
+              "Reddedildi",
+              "İncelenen içerikte kural ihlali bulunmadı"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Hedef süreler:** Çocuk güvenliğiyle ilgili raporları ve reşit olmayan kullanıcıları ilgilendiren durumları önce ele alırız. Diğer raporlarda ilk değerlendirmeyi 24 saat içinde yapmayı hedefleriz. Bu süre bir hedeftir, garanti edilmez. Karmaşık durumlar, rapor yoğunluğu veya ek bilgi gerektiren konular daha uzun sürebilir. Raporunuzun sonucu hakkında size her zaman ayrıntılı bilgi vermeyebiliriz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "note",
+          "text": "Biri hemen tehlikedeyse önce 112'yi arayın. Bir çocuğun güvenliği risk altındaysa ayrıca [child-safety@goktigin.com](mailto:child-safety@goktigin.com) adresine yazın.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "yaptirimlar",
+      "heading": "8. Yaptırımlar",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Önlemi ihlalin ağırlığına, tekrarlanıp tekrarlanmadığına ve başkalarına verdiği zarara göre seçeriz. Aynı ihlal için birden fazla önlem birlikte uygulanabilir. İhlal hafif görünse bile ciddi bir risk varsa daha ağır bir önlem seçebiliriz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Önlem",
+            "Ne olur",
+            "Ne zaman uygulanabilir"
+          ],
+          "rows": [
+            [
+              "İçerik kaldırma",
+              "Chaput, cevap, fotoğraf veya profil bilgisi yayından kaldırılır.",
+              "İçerik kurallara veya kanuna aykırıysa"
+            ],
+            [
+              "İlan kaldırma",
+              "İlan kaldırıldı durumuna geçer, uygulamadan ve web sitesinden çıkar, ilana bağlı yazışmalar kapanır.",
+              "İlan, İlan Kuralları'na veya kanuna aykırıysa"
+            ],
+            [
+              "Uyarı",
+              "İhlal hakkında size e-postayla bilgi verilir.",
+              "Hafif veya ilk ihlallerde"
+            ],
+            [
+              "Gölge kısıtlama",
+              "Hesabınız açık kalır, ancak profiliniz ve içerikleriniz diğer kullanıcılara gösterilmez. Bu önlem ayrıca bildirilmeyebilir.",
+              "Spam, sahte etkileşim, tekrarlanan ihlal veya inceleme sürerken başkalarını koruma ihtiyacında"
+            ],
+            [
+              "Askıya alma",
+              "Hesap belirli bir süre veya inceleme bitene kadar kullanıma kapatılır.",
+              "Ciddi ihlal şüphesinde veya tekrarlanan ihlallerde"
+            ],
+            [
+              "Kalıcı kapatma",
+              "Hesap kapatılır, hesap ve hesaba bağlı içerikler kullanıcılar için kalıcı olarak kaldırılır. Abonelik ve kredi bilgilerinin geri yükleme kaydı da silinir.",
+              "Ağır veya tekrarlanan ihlallerde"
+            ],
+            [
+              "Engel listesi",
+              "E-posta adresi, kullanıcı adı ve ad engel listesine eklenir. Bu bilgilerle yeni hesap açılamaz. Kayıt, yasak sürdüğü sürece tutulur.",
+              "Kalıcı kapatmayla birlikte"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Kalıcı kapatmada ve diğer önlemlerde, suç şüphesi olan durumlarda yetkili makamlara iletilmek üzere gerekli bilgiler saklanabilir. Mevzuattan doğan saklama yükümlülükleri de saklıdır. Askıya alma ve kalıcı kapatma kararlarını, güvenliği veya yürüyen bir soruşturmayı tehlikeye atmayacaksa, kayıtlı e-posta adresinize bildirmeye çalışırız.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Abonelikler Apple App Store veya Google Play üzerinden yenilenir. Hesabınız kapatılsa bile aboneliğinizi ilgili mağazanın ayarlarından ayrıca iptal etmeniz gerekir. Kullanılmamış krediler ve abonelikle ilgili kanuni haklarınız mevzuatın tanıdığı ölçüde saklıdır. Ayrıntılar için [Abonelik ve Satın Alma Şartları](doc:subscriptions) ve [İade ve İptal Politikası](doc:refunds) belgelerine bakabilirsiniz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "agir-ihlaller",
+      "heading": "9. Ağır ihlaller ve yetkili makamlara bildirim",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Aşağıdaki durumlarda hesap önceden uyarı yapılmadan kalıcı olarak kapatılabilir:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Çocukların cinsel istismarı, çocukları cinselleştiren her türlü içerik veya bir çocukla cinsel amaçlı iletişim kurma girişimi",
+            "Ciddi şiddet tehdidi, terör propagandası veya şiddete çağrı",
+            "İnsan ticareti, fuhşa aracılık veya cinsel sömürü",
+            "Sahte ilanla para toplama gibi planlı dolandırıcılık",
+            "Bir kişinin özel görüntülerini veya kişisel bilgilerini rızası olmadan paylaşma ya da bununla tehdit etme",
+            "5816 sayılı Atatürk Aleyhine İşlenen Suçlar Hakkında Kanun kapsamına giren içerikler"
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Bir içeriğin veya davranışın suç oluşturduğuna dair makul şüphe varsa durum Cumhuriyet başsavcılığı veya kolluk gibi yetkili makamlara bildirilebilir. Bu durumda yetkili makamlara iletilmek üzere gerekli bilgiler saklanabilir ve yalnızca gerekli olanlar paylaşılır. Çocuk güvenliğine ilişkin ayrıntılı kurallarımız [Çocuk Güvenliği Standartları](doc:children) belgesindedir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "5651",
+      "heading": "10. Hukuka aykırı içerik ve kişilik hakkı başvuruları",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Chaput'taki bir içerik nedeniyle kişilik haklarınızın ihlal edildiğini düşünüyorsanız, 5651 sayılı Kanun'un 9. maddesine göre içeriğin yayından kaldırılması için bize başvurabilirsiniz. Dilerseniz doğrudan sulh ceza hâkimliğine de başvurabilirsiniz. Başvurunuzu [hello@goktigin.com](mailto:hello@goktigin.com) adresine gönderin ve şunları ekleyin:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Adınız ve soyadınız (tüzel kişiler için unvan ve yetkili kişinin adı)",
+            "İletişim bilgileriniz",
+            "İçeriğin bağlantısı veya ilgili kullanıcı adı ve ekran görüntüsü",
+            "Hangi hakkınızın nasıl ihlal edildiğine dair açıklama",
+            "Başkası adına başvuruyorsanız yetkinizi gösteren belge"
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Bu kapsamdaki başvurulara Kanun'un öngördüğü süre içinde, en geç 24 saatte cevap veririz. Sulh ceza hâkimliği kararlarını ve diğer resmî kararları kanuni süreler içinde uygularız.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Özel hayatınızın gizliliğinin ihlal edildiğini düşünüyorsanız 5651 sayılı Kanun'un 9/A maddesine göre doğrudan Bilgi Teknolojileri ve İletişim Kurumu'na da başvurabilirsiniz. Kişilik hakkı dışındaki hukuka aykırı içerikleri de aynı e-posta adresine bildirebilirsiniz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "resmi-talepler",
+      "heading": "11. Resmî makam talepleri",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Mahkemelerden, Cumhuriyet başsavcılıklarından, kolluk birimlerinden ve diğer yetkili kurumlardan gelen bilgi ve içerik kaldırma taleplerini, talebin hukuki dayanağını ve talepte bulunan makamın yetkisini kontrol ederek değerlendiririz. Yalnızca talebin gerektirdiği verileri paylaşırız. Bu paylaşım, KVKK'daki kanunlarda açıkça öngörülme ve hukuki yükümlülüğün yerine getirilmesi hukuki sebeplerine dayanır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Kanun yasakladığında veya bildirim bir soruşturmayı tehlikeye atacaksa, talep hakkında ilgili kullanıcıyı bilgilendirmeyebiliriz. Resmî talepler [hello@goktigin.com](mailto:hello@goktigin.com) adresine veya şirket adresimize iletilebilir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "fikri-mulkiyet",
+      "heading": "12. Fikri mülkiyet ihlali bildirimi",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Chaput'taki bir içeriğin, 5846 sayılı Fikir ve Sanat Eserleri Kanunu veya 6769 sayılı Sınai Mülkiyet Kanunu kapsamındaki haklarınızı ihlal ettiğini düşünüyorsanız [hello@goktigin.com](mailto:hello@goktigin.com) adresine bildirebilirsiniz. Bildirimde şunlar olmalıdır:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Hak sahibinin veya yetkili temsilcinin adı ve iletişim bilgileri",
+            "İhlal edildiği düşünülen eser, marka veya diğer hak",
+            "İhlal eden içeriğin bağlantısı veya kullanıcı adı ve ekran görüntüsü",
+            "Hak sahibi olduğunuzu veya yetkili olduğunuzu gösteren bilgi ya da belge",
+            "Bildirimdeki bilgilerin doğru olduğuna dair beyanınız"
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Haklı bulunan bildirimlerde içeriği kaldırır ve içeriği paylaşan kullanıcıyı bilgilendiririz. Kullanıcı, içeriği paylaşma hakkı olduğunu düşünüyorsa gerekçesi ve belgeleriyle birlikte e-postayla itiraz edebilir. Fikri hakları tekrar tekrar ihlal eden hesapları kapatabiliriz. Gerçeğe aykırı bildirimlerin hukuki sorumluluğu bildirimi yapana aittir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "itiraz",
+      "heading": "13. Kararlara itiraz",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Uygulamada şu an bir itiraz ekranı yoktur. Bir moderasyon kararının hatalı olduğunu düşünüyorsanız konu satırına Moderasyon itirazı yazarak [hello@goktigin.com](mailto:hello@goktigin.com) adresine e-posta gönderin. E-postanıza şunları ekleyin:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Kullanıcı adınız ve hesabınıza kayıtlı e-posta adresi",
+            "İtiraz ettiğiniz karar (örneğin kaldırılan içerik veya hesap kapatma)",
+            "Kararın neden hatalı olduğunu düşündüğünüz",
+            "Varsa destekleyici bilgi veya ekran görüntüsü"
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "İtirazınızı 14 gün içinde değerlendirir ve sonucu e-postayla bildiririz. Karar aynen kalabilir, değiştirilebilir veya kaldırılabilir. Güvenlik, başkalarının hakları veya yürüyen bir soruşturma nedeniyle kararın tüm gerekçelerini ve delillerini paylaşamayabiliriz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Kalıcı kapatma kararına yaptığınız itiraz haklı bulunursa engel listesi kaydınızı kaldırırız ve yeniden hesap açabilirsiniz. Kalıcı kapatmada kaldırılan içerikler teknik olarak geri getirilemeyebilir. Bu durumda ücretli haklarınıza ilişkin taleplerinizi de birlikte değerlendiririz. İtiraz yoluna başvurmanız, tüketici hakem heyetine veya mahkemeye başvurma hakkınızı etkilemez.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "kisisel-veriler",
+      "heading": "14. Kişisel veriler",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Bir rapor verildiğinde raporu veren hesabı, raporlanan içeriği veya hesabı, seçilen nedeni, eklenen açıklamayı, raporun durumunu ve verilen kararı kaydederiz. Bu verileri platformun güvenliğini sağlamak, kurallarımızı uygulamak ve hukuki yükümlülüklerimizi yerine getirmek için işleriz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Raporu veren veya raporlanan hesap silindiğinde ilgili rapor kayıtları da silinir. Suç şüphesi olan durumlarda yetkili makamlara iletilmek üzere gerekli bilgiler saklanabilir; mevzuattan doğan saklama yükümlülükleri de saklıdır. Verilerin işlenmesi ve haklarınız hakkında ayrıntılar [Gizlilik Politikası](doc:privacy) ve [KVKK Aydınlatma Metni](doc:kvkk) belgelerinde, hesap silindikten sonra tutulan bilgiler [Hesap Silme ve Veri Silme](doc:deletion) belgesindedir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "iletisim",
+      "heading": "15. İletişim",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Unvan: GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ",
+            "Adres: Pınarbaşı Mah. Hürriyet Cad. Akdeniz Üniversitesi Uluğbey Ar-Ge 2 No: 3A İç Kapı No: B103 Konyaaltı / Antalya",
+            "MERSİS No: 0406072354000001",
+            "Vergi No: 4060723540",
+            "Genel başvurular, şikâyetler ve itirazlar: [hello@goktigin.com](mailto:hello@goktigin.com)",
+            "Çocuk güvenliği bildirimleri: [child-safety@goktigin.com](mailto:child-safety@goktigin.com)",
+            "Web sitesi: [chaput.app](https://chaput.app)"
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    }
+  ]
+}

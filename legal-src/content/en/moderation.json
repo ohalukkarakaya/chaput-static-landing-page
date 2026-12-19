@@ -1,0 +1,596 @@
+{
+  "title": "Content Moderation and Reporting",
+  "description": "How reporting, blocking, human moderation, penalties, Law No. 5651 requests, intellectual property notices and appeals work on Chaput.",
+  "summary": "This document explains how content shared by users on Chaput is reported and reviewed, and what action can be taken when the rules are broken. It is written for Chaput users, visitors to listing pages, people who believe their rights have been violated, and public authorities.",
+  "highlights": [
+    "You can report profiles, chaputs, replies, listings and listing conversations from inside the app, and you can block or restrict people.",
+    "Reports are reviewed by authorized people on our team. We do not use a filter that scans content automatically.",
+    "Reports about child safety get priority. For other reports, we aim to make a first assessment within 24 hours.",
+    "Depending on how serious a violation is, we may remove content, shadow restrict, suspend or permanently close an account.",
+    "You can send personal rights and intellectual property notices by e-mail, even without an account.",
+    "You can appeal moderation decisions at hello@goktigin.com. Appeals are assessed within 14 days."
+  ],
+  "sections": [
+    {
+      "id": "kapsam",
+      "heading": "1. Purpose and scope",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "This policy explains how GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ (\"Chaput\", \"we\" or \"us\") reviews user content in the Chaput app and on the chaput.app website, how we handle complaints, and what action we may take.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "**User content** is everything users upload or write on Chaput. This includes profile information and photos, usernames, bios, social media links, chaputs, replies, whispers, GIFs, listings, listing photos and listing application conversations.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "The [Community Guidelines](doc:community) and [Listing Rules](doc:listings) set out which content is not allowed. This document explains what happens when those rules are broken. The [Terms of Use](doc:terms) apply to the service in general. Listings created or managed with LinkUp through ChatGPT follow the same rules. LinkUp's own terms are published at [chaput.app/chatgpt-legal](https://chaput.app/chatgpt-legal/).",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "sorumluluk",
+      "heading": "2. Who is responsible for content",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "You are responsible for the content you share. Chaput does not check user content one by one before it is published. For user content, Chaput is a **hosting provider** under Law No. 5651 on the Regulation of Internet Publications and Combating Crimes Committed Through Such Publications (Law No. 5651). A hosting provider is the party that hosts content created by others. When we become aware of unlawful content, we remove it as the law requires.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "When you share content, you confirm that you have the right to share it and that it does not violate anyone else's personal rights, privacy or intellectual property rights. Do not share another person's photo or personal information without their permission.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Settings such as anonymous chaputs, whispers and private profiles control how content appears to other users. These settings do not exempt content from moderation. When there is a report, a safety risk or a legal requirement, our authorized team can see this content and the identity of the person who sent an anonymous chaput.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "raporlanabilenler",
+      "heading": "3. What you can report",
+      "blocks": [
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "What you can report",
+            "Content covered"
+          ],
+          "rows": [
+            [
+              "Profile",
+              "Profile and gallery photos, username, name, bio, social media links, accounts impersonating someone else"
+            ],
+            [
+              "Chaput",
+              "The sentence left on a profile tree that starts a conversation"
+            ],
+            [
+              "Reply",
+              "Replies, whispers and GIFs inside a chaput"
+            ],
+            [
+              "Listing",
+              "Listing title, description, photos and price information"
+            ],
+            [
+              "Listing conversation",
+              "Messages in the conversation that opens when someone applies to a listing"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "If you see an inappropriate photo in an application you are reviewing during the admission approval process, you can report it to [hello@goktigin.com](mailto:hello@goktigin.com) together with the applicant's username. The approval process is described in [Admission and Account Approval](doc:admission).",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "rapor-nedenleri",
+      "heading": "4. Reasons for reporting",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "When you make a report, you choose one of the reasons below. You can also add a description of up to 500 characters if you want. A description helps us understand what happened.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Reason",
+            "When to choose it"
+          ],
+          "rows": [
+            [
+              "Spam",
+              "The same content sent over and over, unrelated ads or redirects, fake engagement"
+            ],
+            [
+              "Harassment",
+              "Persistently bothering, humiliating or frightening someone, sending unwanted sexual content"
+            ],
+            [
+              "Hate",
+              "Content that targets a person or group because of characteristics such as gender, ethnic origin, belief, disability or sexual orientation"
+            ],
+            [
+              "Violence",
+              "Threats of violence, praising or encouraging violence, encouraging self-harm"
+            ],
+            [
+              "Impersonation",
+              "An account or content that impersonates another person, organization or brand"
+            ],
+            [
+              "Fraud",
+              "Fake listings, asking for a deposit or advance payment, trying to collect identity or account information"
+            ],
+            [
+              "Other",
+              "Situations not on this list. For example child safety, private images or information shared without consent, intellectual property violations"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "If you have a concern about a child's safety, choose Other and describe the situation in the description field. Also report it to [child-safety@goktigin.com](mailto:child-safety@goktigin.com). Details are in the [Child Safety Standards](doc:children).",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "uygulama-ici",
+      "heading": "5. Reporting, blocking and restricting in the app",
+      "blocks": [
+        {
+          "type": "ol",
+          "text": "",
+          "items": [
+            "Open the profile, chaput, reply, listing or listing conversation message you want to report.",
+            "Tap the report option in the options menu.",
+            "Choose a reason and add a short description if you want.",
+            "Send the report. Your report is added to the review queue."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Besides reporting, you can use these tools to protect yourself:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "**Blocking:** You and the person you block cannot see or interact with each other in the app. The blocked person's listings are also hidden from you.",
+            "**Restricting:** Lets you limit your interaction with someone without blocking them.",
+            "**Private profile:** If you make your profile private, people who want to follow you must wait for your approval."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "We do not tell the reported person who made the report. This information may be shared with authorities only when the law requires it. If you delete your account, the reports you made are also deleted. If you reported something serious and are thinking about deleting your account, please also report it by e-mail.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "e-posta-bildirim",
+      "heading": "6. Reporting without an account or from the website",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "To report public listing pages and other content on chaput.app, or to report anything without a Chaput account, write to [hello@goktigin.com](mailto:hello@goktigin.com). For child safety reports, use [child-safety@goktigin.com](mailto:child-safety@goktigin.com).",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "To help us assess your report quickly, include:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "A link to the content (for example the listing page address) or the relevant username",
+            "A screenshot, if you have one",
+            "A short description of the problem",
+            "An e-mail address where we can reach you"
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "inceleme",
+      "heading": "7. How reviews work",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Reports are reviewed by authorized people on our team. Only people authorized because of their role can access moderation tools. Each person can only take the actions they are authorized for.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Chaput has no word or image filter that scans content automatically. This means we mostly find problem content through your reports. There are two limited automatic checks. On public listing pages, contact details such as e-mail addresses, phone numbers, IBANs, links and social media usernames are hidden automatically. At sign-up, the e-mail address, username and name are checked against the ban list.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "When reviewing, we look at content in its context. We consider whether it complies with our rules and the law, how serious the violation is, the person's previous violations, the risk to others and relevant technical records.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Report status",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Open",
+              "The report was received and is waiting in the review queue"
+            ],
+            [
+              "Under review",
+              "Our team is assessing the report"
+            ],
+            [
+              "Resolved",
+              "The necessary action was taken"
+            ],
+            [
+              "Rejected",
+              "No rule violation was found in the reviewed content"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "**Target times:** We handle reports about child safety and situations involving minors first. For other reports, we aim to make a first assessment within 24 hours. This is a target and is not guaranteed. Complex cases, high report volumes or issues that need more information may take longer. We may not always give you detailed information about the outcome of your report.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "note",
+          "text": "If someone is in immediate danger, call 112 first. If a child's safety is at risk, also write to [child-safety@goktigin.com](mailto:child-safety@goktigin.com).",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "yaptirimlar",
+      "heading": "8. Penalties",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "We choose the action based on how serious the violation is, whether it has been repeated and the harm it caused to others. More than one action may be applied for the same violation. Even if a violation seems minor, we may choose a stronger action if there is a serious risk.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Action",
+            "What happens",
+            "When it may apply"
+          ],
+          "rows": [
+            [
+              "Content removal",
+              "The chaput, reply, photo or profile information is taken down.",
+              "If the content breaks the rules or the law"
+            ],
+            [
+              "Listing removal",
+              "The listing is marked as removed, disappears from the app and website, and conversations linked to it are closed.",
+              "If the listing breaks the Listing Rules or the law"
+            ],
+            [
+              "Warning",
+              "You are informed about the violation by e-mail.",
+              "For minor or first violations"
+            ],
+            [
+              "Shadow restriction",
+              "Your account stays open, but your profile and content are not shown to other users. You may not be told separately about this action.",
+              "For spam, fake engagement, repeated violations, or when others need protection while a review is ongoing"
+            ],
+            [
+              "Suspension",
+              "The account is closed for a set period or until the review ends.",
+              "When a serious violation is suspected or for repeated violations"
+            ],
+            [
+              "Permanent closure",
+              "The account is closed, and the account and its content are permanently removed for users. The restore record for subscription and credit information is also deleted.",
+              "For serious or repeated violations"
+            ],
+            [
+              "Ban list",
+              "The e-mail address, username and name are added to the ban list. No new account can be opened with this information. The record is kept for as long as the ban lasts.",
+              "Together with permanent closure"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "With permanent closure and other actions, where a crime is suspected, the necessary information may be kept so it can be passed to the authorities. Retention obligations under the law also remain in place. Where it will not put safety or an ongoing investigation at risk, we try to notify you of suspension and permanent closure decisions at your registered e-mail address.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Subscriptions renew through the Apple App Store or Google Play. Even if your account is closed, you must cancel your subscription separately in that store's settings. Your legal rights regarding unused credits and subscriptions are preserved to the extent the law provides. For details, see the [Subscription and Purchase Terms](doc:subscriptions) and the [Refund and Cancellation Policy](doc:refunds).",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "agir-ihlaller",
+      "heading": "9. Serious violations and reporting to authorities",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "In the following cases, an account may be permanently closed without prior warning:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Child sexual abuse, any content that sexualizes children, or any attempt to contact a child for sexual purposes",
+            "Serious threats of violence, terrorist propaganda or calls to violence",
+            "Human trafficking, facilitating prostitution or sexual exploitation",
+            "Planned fraud, such as collecting money through fake listings",
+            "Sharing a person's private images or personal information without consent, or threatening to do so",
+            "Content covered by Law No. 5816 on Crimes Committed Against Atatürk"
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "If there is reasonable suspicion that content or behavior is a crime, it may be reported to authorities such as the Chief Public Prosecutor's Office or the police. In that case, the necessary information may be kept to be passed to the authorities, and only what is necessary is shared. Our detailed child safety rules are in the [Child Safety Standards](doc:children).",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "5651",
+      "heading": "10. Unlawful content and personal rights requests",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "If you believe content on Chaput violates your personal rights, you can ask us to remove it under Article 9 of Law No. 5651. You can also apply directly to a criminal judgeship of peace (sulh ceza hâkimliği) if you prefer. Send your request to [hello@goktigin.com](mailto:hello@goktigin.com) and include:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Your first and last name (for legal entities, the company name and the name of the authorized person)",
+            "Your contact details",
+            "A link to the content, or the relevant username and a screenshot",
+            "An explanation of which of your rights was violated and how",
+            "If you are applying on someone else's behalf, a document showing your authority"
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "We respond to these requests within the time set by the Law, no later than 24 hours. We carry out decisions of criminal judgeships of peace and other official decisions within the legal time limits.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "If you believe your privacy has been violated, you can also apply directly to the Information and Communication Technologies Authority (Bilgi Teknolojileri ve İletişim Kurumu) under Article 9/A of Law No. 5651. You can also report unlawful content that does not concern personal rights to the same e-mail address.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "resmi-talepler",
+      "heading": "11. Requests from public authorities",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "We assess requests for information and content removal from courts, Chief Public Prosecutor's Offices, police units and other competent bodies by checking the legal basis of the request and the authority of the body making it. We share only the data the request requires. This sharing is based on the legal grounds in Law No. 6698 on the Protection of Personal Data (KVKK) of being expressly provided for by law and of complying with a legal obligation.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Where the law prohibits it, or where notice would put an investigation at risk, we may not inform the user concerned about the request. Official requests can be sent to [hello@goktigin.com](mailto:hello@goktigin.com) or to our company address.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "fikri-mulkiyet",
+      "heading": "12. Intellectual property notices",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "If you believe content on Chaput violates your rights under Law No. 5846 on Intellectual and Artistic Works or Law No. 6769 on Industrial Property, you can report it to [hello@goktigin.com](mailto:hello@goktigin.com). Your notice must include:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "The name and contact details of the rights holder or authorized representative",
+            "The work, trademark or other right you believe is being violated",
+            "A link to the infringing content, or the username and a screenshot",
+            "Information or documents showing that you are the rights holder or are authorized",
+            "A statement that the information in the notice is accurate"
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "If a notice is found to be justified, we remove the content and inform the user who shared it. If the user believes they have the right to share the content, they can object by e-mail with their reasons and supporting documents. We may close accounts that repeatedly infringe intellectual property rights. The person making a false notice is legally responsible for it.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "itiraz",
+      "heading": "13. Appealing decisions",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "There is currently no appeal screen in the app. If you believe a moderation decision was wrong, send an e-mail to [hello@goktigin.com](mailto:hello@goktigin.com) with Moderation appeal in the subject line. Include:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Your username and the e-mail address registered to your account",
+            "The decision you are appealing (for example removed content or account closure)",
+            "Why you think the decision was wrong",
+            "Any supporting information or screenshots"
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "We assess your appeal within 14 days and tell you the outcome by e-mail. The decision may stay the same, be changed or be reversed. Because of safety, the rights of others or an ongoing investigation, we may not be able to share all the reasons and evidence for the decision.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "If your appeal against a permanent closure is upheld, we remove your ban list record and you can open a new account. Content removed in a permanent closure may not be technically recoverable. In that case, we also assess any claims you have about paid entitlements. Appealing does not affect your right to apply to a consumer arbitration committee or a court.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "kisisel-veriler",
+      "heading": "14. Personal data",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "When a report is made, we record the account that made it, the reported content or account, the reason chosen, any description added, the report status and the decision made. We process this data to keep the platform safe, enforce our rules and meet our legal obligations.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "When the reporting or reported account is deleted, the related report records are also deleted. Where a crime is suspected, the necessary information may be kept so it can be passed to the authorities; retention obligations under the law also remain in place. Details about data processing and your rights are in the [Privacy Policy](doc:privacy) and the [KVKK Privacy Notice](doc:kvkk). Information kept after an account is deleted is described in [Account and Data Deletion](doc:deletion).",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "iletisim",
+      "heading": "15. Contact",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Company name: GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ",
+            "Address: Pınarbaşı Mah. Hürriyet Cad. Akdeniz Üniversitesi Uluğbey Ar-Ge 2 No: 3A İç Kapı No: B103 Konyaaltı / Antalya",
+            "MERSIS No: 0406072354000001",
+            "Tax No: 4060723540",
+            "General requests, complaints and appeals: [hello@goktigin.com](mailto:hello@goktigin.com)",
+            "Child safety reports: [child-safety@goktigin.com](mailto:child-safety@goktigin.com)",
+            "Website: [chaput.app](https://chaput.app)"
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    }
+  ]
+}

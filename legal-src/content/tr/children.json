@@ -1,0 +1,508 @@
+{
+  "title": "Çocuk Güvenliği Standartları",
+  "description": "Chaput'un çocuk istismarına karşı sıfır tolerans ilkesi, yaş sınırı, bildirim yolları, yetkili makamlarla iş birliği ve çocukların gizliliği.",
+  "summary": "Bu belge, Chaput'un çocukların cinsel istismarı ve sömürüsüne karşı uyguladığı kuralları anlatır. Yaş sınırını, bildirim yollarını ve yetkili makamlarla iş birliğini de açıklar. Tüm kullanıcılar, özellikle 15–17 yaş arasındaki gençler, ebeveynler, veliler ve uygulama mağazaları için hazırlanmıştır.",
+  "highlights": [
+    "Çocukların cinsel istismarı ve sömürüsüne karşı sıfır tolerans uygularız; ihlal eden hesap kalıcı olarak kapatılır ve olay yetkili makamlara bildirilebilir.",
+    "Chaput'a 15 yaşından küçükler kayıt olamaz; 15 yaşından küçük olduğu anlaşılan hesaplar kapatılır ve silinir.",
+    "15–17 yaş arasındaki kullanıcılar hukuken çocuktur; onlarla cinsel ya da romantik içerikli yazışmak ve buluşma ayarlamak yasaktır.",
+    "Çocuk güvenliği bildirimlerini uygulama içinden veya child-safety@goktigin.com adresinden yapabilirsiniz; hayati tehlikede hemen 112'yi arayın.",
+    "İstismar içeren bir görüntüyü asla indirmeyin, kaydetmeyin veya paylaşmayın; yalnızca bize ve resmî makamlara bildirin."
+  ],
+  "sections": [
+    {
+      "id": "kapsam",
+      "heading": "1. Kapsam",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Bu belge, GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ (“Chaput”, “biz”) tarafından işletilen Chaput mobil uygulaması ile [chaput.app](https://chaput.app) web sitesindeki herkese açık sayfalar için geçerlidir. Çocuk güvenliği standartlarımızı ve çocukların gizliliğine ilişkin yaklaşımımızı açıklar.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Chaput, kullanıcıların profil ağaçlarına chaput bıraktığı, bu chaput'lara cevap verdiği, ilan yayımladığı ve mini oyunlar oynadığı bir sosyal ağdır. Kullanıcıların oluşturduğu içeriği barındırdığı için çocukları korumaya yönelik kuralları açıkça yazıyoruz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Bu belge [Kullanıcı Sözleşmesi](doc:terms) ve [Topluluk Kuralları](doc:community) ile birlikte uygulanır. Şikâyetlerin genel olarak nasıl incelendiği [İçerik Moderasyonu ve Şikâyet](doc:moderation) belgesinde anlatılır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "tanimlar",
+      "heading": "2. Tanımlar",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Bu belgede geçen bazı terimlerin anlamları şunlardır:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Terim",
+            "Anlamı"
+          ],
+          "rows": [
+            [
+              "Çocuk / reşit olmayan",
+              "18 yaşını doldurmamış kişi (5395 sayılı Çocuk Koruma Kanunu m.3). Chaput'taki 15–17 yaş arasındaki kullanıcılar da hukuken çocuktur."
+            ],
+            [
+              "CSAE",
+              "Çocukların cinsel istismarı ve sömürüsü (Child Sexual Abuse and Exploitation). Bir çocuğu cinsel amaçla kullanan, buna aracılık eden veya bunu kolaylaştıran her türlü davranış."
+            ],
+            [
+              "CSAM",
+              "Çocuk cinsel istismarı materyali (Child Sexual Abuse Material). Bir çocuğu cinsel bağlamda gösteren fotoğraf, video, çizim, metin veya yapay zekâ ile üretilmiş görüntü."
+            ],
+            [
+              "Grooming",
+              "Bir yetişkinin, çocuğu cinsel amaçla kullanmak için güvenini kazanmaya, onu yalnızlaştırmaya ve sır tutmaya ikna etmeye çalışması."
+            ],
+            [
+              "Sextortion (cinsel şantaj)",
+              "Birinin cinsel içerikli görüntüsünü yaymakla tehdit ederek ondan para, yeni görüntü veya başka bir şey istemek."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sifir-tolerans",
+      "heading": "3. Sıfır tolerans ilkesi",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Chaput, CSAE ve CSAM'a karşı **sıfır tolerans** uygular. İhlal ilk kez yapılmış olsa bile hesabı uyarı vermeden kalıcı olarak kapatırız. Olay ayrıca yetkili makamlara bildirilebilir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Bu davranışlar Türk hukukunda da ağır suçtur. Örneğin çocukların cinsel istismarı 5237 sayılı Türk Ceza Kanunu (TCK) m.103, reşit olmayanla cinsel ilişki m.104 kapsamında cezalandırılır. Çocukların kullanıldığı müstehcen ürünleri üretmek, bulundurmak veya yaymak ise m.226 kapsamında suçtur.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "yasaklar",
+      "heading": "4. Yasaklı içerik ve davranışlar",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Chaput'un hiçbir bölümünde (profil, fotoğraf, galeri, chaput, cevap, fısıltı, yorum, ilan, ilan başvurusu yazışması, mini oyunlar) aşağıdakilere izin verilmez:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "CSAM paylaşmak, yüklemek, bağlantısını vermek, istemek, satın almak, saklamak veya yaymak ya da bunlara teşebbüs etmek.",
+            "Reşit olmayanları cinsel bağlamda göstermek, cinselleştirmek veya bunu ima etmek. Çizim, karikatür ve yapay zekâ ile üretilmiş görüntüler de buna dahildir.",
+            "Reşit olmayan bir kullanıcıdan cinsel içerikli fotoğraf, video veya mesaj istemek ya da onu buna teşvik etmek.",
+            "Reşit olmayan olduğunu bildiğiniz veya anlamanız gereken bir kullanıcıyla romantik ya da cinsel içerikli yazışmak.",
+            "Grooming: çocuğa iltifat, hediye, para, kredi veya başka bir çıkar teklif ederek güvenini kazanmaya, onu ailesinden uzaklaştırmaya ya da sır tutmaya zorlamaya çalışmak.",
+            "Sextortion: cinsel içerikli bir görüntüyü yaymakla tehdit ederek şantaj yapmak.",
+            "Reşit olmayan biriyle cinsel veya istismar amaçlı yüz yüze buluşma ayarlamak ya da bunun için ilanları, chaput'ları veya mini oyunları kullanmak.",
+            "Reşit olmayan bir kullanıcıyı, korumasız bir ortamda konuşmak amacıyla başka bir uygulamaya veya platforma geçmeye yönlendirmek.",
+            "Bir çocuğu cinsel amaçla başka birine yönlendirmek, satmak veya ticaretine aracılık etmek.",
+            "Bir çocuğun adını, okulunu, adresini veya fotoğrafını onu hedef alacak, küçük düşürecek ya da tehlikeye atacak şekilde paylaşmak.",
+            "Çocuk güvenliği önlemlerini aşmak için yaşını yanlış beyan etmek. Buna 15 yaşından küçük olduğu hâlde kayıt olmak ve bir yetişkinin kendini reşit olmayan gibi göstermesi de dahildir."
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "yas-siniri",
+      "heading": "5. Yaş sınırı ve 15 yaşından küçük hesaplar",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Chaput'u kullanmak için en az **15 yaşında** olmanız gerekir. Bulunduğunuz ülkenin hukuku sosyal ağ kullanımı için daha yüksek bir yaş öngörüyorsa o yaş geçerlidir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Kayıt sırasında doğum tarihinizi beyan edersiniz. Uygulama, 15 yaşından küçük bir doğum tarihiyle kayda izin vermez. Kimlik belgesiyle yaş doğrulaması yapmıyoruz. Bu nedenle beyanınızın doğru olması ve diğer kullanıcıların bildirimleri önemlidir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Bir hesabın 15 yaşından küçük birine ait olduğunu bir bildirimden, kullanıcının kendi beyanından veya hesaptaki içeriklerden öğrenirsek hesabı kapatır ve [Hesap Silme ve Veri Silme](doc:deletion) belgesine uygun olarak sileriz. Yaşı yanlış beyan etmek [Kullanıcı Sözleşmesi](doc:terms) ihlalidir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "genc-kullanicilar",
+      "heading": "6. 15–17 yaş arasındaki kullanıcılar",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "15–17 yaş arasındaki kullanıcıların Chaput'u velilerinin bilgisi dahilinde kullandığı kabul edilir. Chaput'ta bu yaş grubu için ayrı bir hesap türü yoktur. Aşağıdaki korumalar tüm kullanıcılar için geçerlidir ve gençler için de önemlidir:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Profiliniz kayıt sırasında varsayılan olarak herkese açık değildir. Sizi kimin takip edeceğine takip isteklerini onaylayarak siz karar verirsiniz.",
+            "Yeni erkek hesaplar, doğrulanmış üç kadın kullanıcının onayı alınana kadar aramada, önerilerde, profillerde ve ilanlarda görünmez. Ayrıntılar [Katılım ve Hesap Onayı](doc:admission) belgesindedir.",
+            "Gizli chaput'ta gönderenin kimliği başkalarına gösterilmez ama alıcıya görünür. Size kim yazarsa yazsın onu görebilir, engelleyebilir ve bildirebilirsiniz.",
+            "Uygulama cihazınızın konumuna, kamerasına, mikrofonuna veya rehberinize erişmez ve telefon numaranızı istemez. Şehir bilgisini listeden siz seçersiniz. Fotoğrafları yalnızca galerinizden siz seçip yüklersiniz.",
+            "Herhangi bir kullanıcıyı engelleyebilir, kısıtlayabilir veya bildirebilirsiniz.",
+            "chaput.app'teki herkese açık ilan sayfalarında ilan sahibinin kimliği gösterilmez. Açıklamadaki e-posta, telefon, IBAN, bağlantı ve kullanıcı adları gizlenir."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Bir chaput ve ona verilen cevaplar, iki taraftan en az birini takip eden kullanıcılar tarafından görülebilir. Fısıltılar yalnızca iki taraf arasında kalır. Yazdığınız her şeyin başkaları tarafından görülebileceğini düşünerek paylaşım yapın.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "18 yaşından küçükseniz şu önerilere dikkat etmenizi isteriz:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Ev adresinizi, okulunuzu, telefon numaranızı ve günlük programınızı paylaşmayın.",
+            "Sizden fotoğraf isteyen, sır tutmanızı söyleyen veya başka bir uygulamaya geçmenizi isteyen kişiyi engelleyin ve bildirin.",
+            "Biri sizi bir görüntüyle tehdit ederse para ödemeyin, yeni bir şey göndermeyin. Hesabı bildirin, güvendiğiniz bir yetişkine anlatın ve 9. bölümdeki kurumlara başvurun.",
+            "Uygulama içi satın alma yapmadan önce velinizin iznini alın. Satın alma koşulları [Abonelik ve Satın Alma Şartları](doc:subscriptions) belgesindedir."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Yetişkin kullanıcılar, karşısındakinin 18 yaşından küçük olduğunu öğrendiklerinde romantik veya cinsel içerikli her türlü iletişimi hemen bırakmak zorundadır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "ilanlar",
+      "heading": "7. İlanlar ve yüz yüze buluşmalar",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Ev arkadaşı, kiralık ev, etkinlik ve oyun/spor arkadaşı ilanları insanların gerçek hayatta bir araya gelmesine yol açabilir. Bu da reşit olmayanlar için ek risk demektir. İlanlarla ilgili tüm kurallar [İlan Kuralları](doc:listings) belgesindedir. Çocuk güvenliği açısından şunlar geçerlidir:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Reşit olmayan birine oda, ev veya kalacak yer teklif ederek onu ailesinden uzaklaştırmaya çalışmak yasaktır.",
+            "Reşit olmayan biriyle, velisinin bilgisi dışında baş başa buluşmak için ilan veya ilan başvurusu yazışması kullanmak yasaktır.",
+            "İlan fotoğraflarında ve açıklamalarında çocukların yüzünü, adını veya okulunu paylaşmayın.",
+            "İlan sahibi bir başvuruya ilk cevabı verdiğinde iki taraf birbirini takip etmeye başlar. Tanımadığınız biriyle bu bağlantıyı istemiyorsanız takibi kaldırabilir veya kişiyi engelleyebilirsiniz.",
+            "18 yaşından küçükseniz ev arkadaşı ve kiralık ev ilanı vermemenizi ve bu ilanlara başvurmamanızı öneririz. Kira sözleşmesi gibi işlemler için yasal temsilcinizin onayı gerekir.",
+            "Etkinlik veya oyun/spor buluşmalarına katılacaksanız kalabalık ve herkese açık bir yer seçin, ailenize nereye gittiğinizi söyleyin ve tek başınıza gitmeyin."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Chaput üzerinden ödeme, kapora veya depozito alınıp verilmez. İlandaki fiyat yalnızca bilgi amaçlıdır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "bildirim",
+      "heading": "8. Nasıl bildirirsiniz",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Kullanıcıları, profilleri, chaput'ları, yorumları, mesajları ve ilanları uygulama içinden bildirebilirsiniz:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ol",
+          "text": "",
+          "items": [
+            "İlgili profilde, chaput'ta, yorumda, mesajda veya ilanda bildirme seçeneğine dokunun.",
+            "En uygun nedeni seçin. Tam uyan bir neden yoksa “Diğer”i seçin.",
+            "Açıklama alanına (en fazla 500 karakter) “Çocuk güvenliği” yazın ve ne olduğunu kısaca anlatın.",
+            "Gerekirse kişiyi engelleyin.",
+            "Durum ciddiyse ayrıca [child-safety@goktigin.com](mailto:child-safety@goktigin.com) adresine kullanıcı adını, içeriğin bağlantısını ve olayın ne zaman olduğunu yazın."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "note",
+          "text": "**İstismar içeren bir görüntüyü indirmeyin, ekran görüntüsünü almayın, kaydetmeyin ve kimseye göndermeyin.** Bu görüntüleri bulundurmak veya iletmek, iyi niyetle yapılsa bile suç oluşturabilir. Bize yalnızca kullanıcı adını, bağlantıyı ve kısa bir açıklamayı iletin.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Chaput hesabı olmayanlar da [child-safety@goktigin.com](mailto:child-safety@goktigin.com) adresine yazabilir. Örneğin ebeveynler veya web sitesindeki herkese açık bir ilanı görenler bu yolu kullanabilir. Çocuk güvenliği bildirimlerini öncelikli olarak incelemeye çalışırız.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "resmi-makamlar",
+      "heading": "9. Acil durumlar ve resmî kurumlar",
+      "blocks": [
+        {
+          "type": "note",
+          "text": "Bir çocuğun hayatı veya güvenliği hemen tehlikedeyse önce **112**'yi arayın. Bize yapılan bildirim, resmî makamlara başvurmanın yerini tutmaz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Durum",
+            "Nereye başvurabilirsiniz"
+          ],
+          "rows": [
+            [
+              "Hayati tehlike veya bir çocuğun hemen zarar görme riski",
+              "112 Acil Çağrı Merkezi"
+            ],
+            [
+              "Çocuk istismarı veya sömürüsüne ilişkin suç duyurusu",
+              "En yakın Cumhuriyet Başsavcılığı, polis veya jandarma; Emniyet Genel Müdürlüğü Siber Suçlarla Mücadele Daire Başkanlığı"
+            ],
+            [
+              "İnternetteki yasa dışı içeriği ihbar etme",
+              "[İhbar Web](https://www.ihbarweb.org.tr)"
+            ],
+            [
+              "18 yaşından küçükken çekilmiş cinsel içerikli bir görüntünün internette yayılmasını önleme",
+              "NCMEC [Take It Down](https://takeitdown.ncmec.org) ve [CyberTipline](https://report.cybertip.org)"
+            ],
+            [
+              "Destek ve danışma",
+              "ALO 183 Sosyal Destek Hattı"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inceleme",
+      "heading": "10. İnceleme, yaptırım ve kayıtlar",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Bildirimler, Chaput'un yetkili inceleme ekibi tarafından insan eliyle değerlendirilir. Bunun yanında ad, kullanıcı adı ve e-posta için bir engel listesi kullanırız. Herkese açık ilan sayfalarında iletişim bilgileri gizlenir. Kullanıcı bildirimleri güvenliğin temel parçasıdır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Çocuk güvenliğini ihlal eden bir durum tespit ettiğimizde şu adımları uygularız:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "İlgili içeriği veya ilanı erişimden kaldırırız ya da hesabı diğer kullanıcılara görünmez hâle getiririz. Görünmez hâle getirilen hesabın içerikleri başkalarına gösterilmez.",
+            "CSAE veya CSAM söz konusu olduğunda hesabı uyarı vermeden kalıcı olarak kapatırız. Kapatılan hesabın profili ve içerikleri sistemimizden silinir. Hesabın e-posta adresi, kullanıcı adı ve adı engel listesine alınır; böylece aynı bilgilerle yeniden hesap açılması önlenir.",
+            "Olay, 11. bölümde anlatıldığı şekilde yetkili makamlara bildirilebilir."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Suç şüphesi bulunan durumlarda, yetkili makamlara iletilmek üzere hesabı ve olayı tanımlayan gerekli bilgiler saklanabilir. Ayrıca 5651 sayılı Kanun kapsamındaki erişim kayıtları gibi mevzuatın saklamamızı öngördüğü kayıtlar, öngörülen süre boyunca saklanır. Bu bilgiler yalnızca yetkili makamlara iletmek ve hukuki yükümlülüklerimizi yerine getirmek için kullanılır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Bir karara itiraz etmek isterseniz [hello@goktigin.com](mailto:hello@goktigin.com) adresine yazabilirsiniz. İtirazlar 14 gün içinde değerlendirilir. Ayrıntılar [İçerik Moderasyonu ve Şikâyet](doc:moderation) belgesindedir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "is-birligi",
+      "heading": "11. Yetkili makamlarla iş birliği",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "CSAE veya CSAM içeren durumlar, Türkiye'de Cumhuriyet Başsavcılığı ve Emniyet Genel Müdürlüğü Siber Suçlarla Mücadele birimleri başta olmak üzere yetkili makamlara bildirilebilir.",
+            "Uygun olduğu durumlarda, örneğin içerik veya kişiler Amerika Birleşik Devletleri ile bağlantılıysa, ABD'deki Ulusal Kayıp ve İstismara Uğramış Çocuklar Merkezi'ne (NCMEC) de bildirim yapılabilir.",
+            "Mahkemelerden, savcılıklardan ve diğer yetkili kurumlardan gelen talepleri hukuka uygunluk yönünden inceler ve mevzuatın gerektirdiği ölçüde yanıtlarız.",
+            "5651 sayılı Kanun kapsamında verilen içerik çıkarma ve erişim engelleme kararlarını uygularız."
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "cocuk-gizliligi",
+      "heading": "12. Çocukların gizliliği",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Chaput 15 yaşından küçük çocuklara yönelik değildir ve onlardan bilerek kişisel veri toplamaz. 15 yaşından küçük birinin verilerini işlediğimizi öğrenirsek hesabı ve ilgili verileri sileriz. Mevzuattan doğan saklama yükümlülükleri ve aynı kişinin yeniden kayıt olmasını önlemek için gereken asgari kayıtlar, [Hesap Silme ve Veri Silme](doc:deletion) belgesinde yazılı sürelerle sınırlı olarak saklanabilir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "15–17 yaş arasındaki kullanıcıların verileri, diğer kullanıcılarınki gibi 6698 sayılı Kişisel Verilerin Korunması Kanunu'na (KVKK) uygun olarak işlenir. Veriler belirli ve meşru amaçlarla ve yalnızca gerektiği kadar kullanılır. Hangi verileri neden işlediğimiz [Gizlilik Politikası](doc:privacy) ve [KVKK Aydınlatma Metni](doc:kvkk) belgelerinde anlatılır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "veliler",
+      "heading": "13. Ebeveynler ve veliler için",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Çocuğunuzun Chaput'ta hesabı olduğunu düşünüyorsanız veya çocuğunuzla ilgili bir güvenlik endişeniz varsa [child-safety@goktigin.com](mailto:child-safety@goktigin.com) adresine yazabilirsiniz. Mümkünse hesabın kullanıcı adını belirtin.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Çocuğunuzun verileriyle ilgili KVKK kapsamındaki başvurularınızı (verilere erişme, düzeltme, silme gibi) [hello@goktigin.com](mailto:hello@goktigin.com) adresine veya [KVKK Aydınlatma Metni](doc:kvkk) belgesinde yazılı diğer yollarla yapabilirsiniz. Başvurular en geç 30 gün içinde yanıtlanır. Çocuğun verilerini korumak için, başvuru yapan kişinin yasal temsilci olduğunu makul ölçüde doğrulamaya yarayacak bilgi isteyebiliriz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Uygulama içi satın almalar Apple App Store veya Google Play üzerinden yapılır. Bu mağazaların aile ve satın alma onayı ayarlarını kullanarak çocuğunuzun harcamalarını sınırlayabilirsiniz. İade süreçleri [İade ve İptal Politikası](doc:refunds) belgesinde anlatılır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "iletisim",
+      "heading": "14. Çocuk güvenliği iletişim noktası",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Google Play Çocuk Güvenliği Standartları kapsamında belirlediğimiz iletişim noktası, child-safety@goktigin.com adresini yöneten çocuk güvenliği sorumlumuzdur. Bu kişi bildirimleri almaya, inceleme sürecini yürütmeye ve yetkili makamlarla iletişim kurmaya yetkilidir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Bilgi",
+            "Ayrıntı"
+          ],
+          "rows": [
+            [
+              "Uygulama",
+              "Chaput"
+            ],
+            [
+              "Unvan",
+              "GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ"
+            ],
+            [
+              "Adres",
+              "Pınarbaşı Mah. Hürriyet Cad. Akdeniz Üniversitesi Uluğbey Ar-Ge 2 No: 3A İç Kapı No: B103 Konyaaltı / Antalya"
+            ],
+            [
+              "MERSİS No",
+              "0406072354000001"
+            ],
+            [
+              "Vergi No",
+              "4060723540"
+            ],
+            [
+              "Çocuk güvenliği, CSAE ve CSAM bildirimleri",
+              "[child-safety@goktigin.com](mailto:child-safety@goktigin.com)"
+            ],
+            [
+              "Genel destek, gizlilik ve itirazlar",
+              "[hello@goktigin.com](mailto:hello@goktigin.com)"
+            ],
+            [
+              "Web sitesi",
+              "[https://chaput.app](https://chaput.app)"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

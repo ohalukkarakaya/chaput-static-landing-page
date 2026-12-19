@@ -1,0 +1,602 @@
+{
+  "title": "Listings Rules",
+  "description": "Chaput listings rules: roommate, home rental, games/sports and event listings, web visibility, applications, prohibited content and safety.",
+  "summary": "This document explains how to post roommate, home rental, game and sports buddy, and event listings on Chaput. It explains who can see them, what is prohibited and how to stay safe. It is for every user who posts a listing or applies to one.",
+  "highlights": [
+    "Listings are for individuals; real estate agents and businesses cannot post listings.",
+    "Chaput does not collect money and does not verify listing owners or homes; rent, deposits and meetups are between the parties.",
+    "Active listings are published publicly on chaput.app and may appear in search engines; your name is not shown and contact details are masked.",
+    "Only users in the selected group can apply in the app to listings for women only or men only, but the listing's web page is public.",
+    "Do not send money before seeing the home, and report listings that ask for a deposit."
+  ],
+  "sections": [
+    {
+      "id": "kapsam",
+      "heading": "1. Scope",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "These Listings Rules cover the listings feature in the Chaput app and the public pages of listings on chaput.app. Chaput is provided by GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ. In this document the company is called “Chaput” or “we”.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "These rules apply together with the [Terms of Use](doc:terms) and the [Community Guidelines](doc:community). Anyone who posts a listing or applies to one agrees to follow these rules. How personal data related to listings is processed is explained in the [Privacy Policy](doc:privacy) and the [KVKK Privacy Notice](doc:kvkk).",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "chaput-rolu",
+      "heading": "2. Chaput's role",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Chaput provides a space where listings are published and people can reach each other. Legally, for listings, Chaput is a **hosting provider** within the meaning of Law No. 5651 on Regulating Internet Publications. A hosting provider is a service provider that hosts content created by users and has no duty to check that content in advance. When we become aware of an unlawful listing, we remove it.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Chaput is not a party to any lease, roommate arrangement or participation in an event.",
+            "Rent, security deposits, holding deposits, building fees, cost sharing and meetups are entirely between the listing owner and the applicant.",
+            "Chaput does not collect money for listings, does not act as a payment intermediary and does not hold anyone's money in escrow. The price in a listing is for information only.",
+            "Chaput does not verify the identity of listing owners, whether a home really exists, who owns it or whether someone has the right to rent it out."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "note",
+          "text": "**Chaput never asks you for a holding deposit, security deposit or any payment for a listing.** If you receive a message asking for money on behalf of Chaput, do not pay and [let us know](doc:listings#iletisim).",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "To the extent the law allows, Chaput cannot be held liable for disputes between users or for damage users cause each other. Chaput's liability arising from its own fault that cannot be limited by law remains unaffected.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "kategoriler",
+      "heading": "3. Listing categories",
+      "blocks": [
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Category",
+            "Who it is for",
+            "Example"
+          ],
+          "rows": [
+            [
+              "Roommate: have a place",
+              "People with a spare room at home looking for a roommate",
+              "“I have a free room in my place and I'm looking for a roommate.”"
+            ],
+            [
+              "Roommate: looking for a place",
+              "People looking for a place to stay and a roommate",
+              "“Looking for a room from September.”"
+            ],
+            [
+              "Home for rent",
+              "People who want to rent out a home they live in or have the right to rent out",
+              "“I'm renting out the flat I live in.”"
+            ],
+            [
+              "Game and sports buddy",
+              "People looking for someone to play games or do sports with",
+              "“Looking for a tennis partner at the weekend.”"
+            ],
+            [
+              "Event",
+              "People looking for someone to go to an event with",
+              "“Anyone want to join a hike on Saturday?”"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Post your listing in the category that matches its content. You cannot post listings on topics outside these categories, such as selling products, job ads, advertising or promoting services. In game, sports and event listings you may share common costs such as court rental or travel.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "hedef-kitle",
+      "heading": "4. Audience",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "When you post a listing you choose the audience: **Women**, **Men** or **Everyone**. The audience is applied based on the gender you declared when signing up.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Audience",
+            "Who can create it in the app",
+            "Who sees and applies in the app",
+            "Web page"
+          ],
+          "rows": [
+            [
+              "Women",
+              "Female users",
+              "Female users only",
+              "Public"
+            ],
+            [
+              "Men",
+              "Male users",
+              "Male users only",
+              "Public"
+            ],
+            [
+              "Everyone",
+              "All users",
+              "All users",
+              "Public"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Listings for women only or men only are part of this feature and are allowed. The audience restriction limits viewing, creating and applying inside the app. Anyone can see the listing's web page. Someone who sees the web page can apply only through the app and only if they are in the chosen audience.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Male users' accounts are opened with the approval of female users. Accounts awaiting approval do not appear in listings. Details are in the [Admission and Account Approval](doc:admission) document. Account approval and the gender you declare do not count as identity verification. Even in a restricted listing, you must check for yourself who the other person is.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "You and a person you have blocked do not see each other's listings in the app.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "limitler",
+      "heading": "5. Limits and format rules",
+      "blocks": [
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Rule",
+            "Limit"
+          ],
+          "rows": [
+            [
+              "Title",
+              "Between 6 and 90 characters"
+            ],
+            [
+              "Description",
+              "Between 20 and 1,500 characters"
+            ],
+            [
+              "Photos",
+              "Up to 4 per listing"
+            ],
+            [
+              "Active listings",
+              "Up to 5 at the same time"
+            ],
+            [
+              "New listings",
+              "Up to 8 per day"
+            ],
+            [
+              "Applications",
+              "Up to 15 per day; only once per listing"
+            ],
+            [
+              "End date",
+              "Up to 90 days ahead"
+            ],
+            [
+              "City",
+              "Chosen from the city list in the app"
+            ],
+            [
+              "Price",
+              "Optional; for information only"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Opening multiple accounts to get around the limits, posting the same listing over and over, or sending mass and irrelevant applications to listings is prohibited. The limits may change over time for the safety of the service.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "kimler",
+      "heading": "6. Who can post listings",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Listings are between individuals. You can post a listing in your own name and for your own needs.",
+            "Real estate brokers, real estate offices, dormitory and guesthouse businesses and other businesses cannot post listings. Listings that ask for a commission, service fee or consultancy fee are prohibited.",
+            "You can post a home rental listing only for a home you live in or a home you have the right to rent out. Having the right to rent it out means you own the home or have the owner's permission.",
+            "If you are a tenant, check your lease before renting your home or a room in it to someone else. Under Turkish Code of Obligations No. 6098, subletting a residence requires the landlord's written permission.",
+            "You must be at least 15 years old to use Chaput. Details are in the [Terms of Use](doc:terms)."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "**If you are under 18:** You cannot validly make legal and financial arrangements such as a lease or a deposit without your parent's or guardian's consent. Talk to your parent or guardian and get their consent before posting or applying to a roommate or home rental listing. Tell an adult when you go to an event or sports meetup. The rules on protecting minors are in the [Child Safety Standards](doc:children) document.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "yasakli-ilanlar",
+      "heading": "7. Prohibited listings",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The following listings are prohibited and are removed when noticed:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "**Fake listings:** a home that does not exist, is not yours or that you have no right to rent out; photos taken from another listing or from the internet.",
+            "**Listings asking for upfront payment:** listings that ask for a holding deposit, security deposit, “reservation” fee or “key” fee before you see the home or sign an agreement.",
+            "**Misleading listings:** an unreal price, hidden extra costs or false information about the home or event.",
+            "**Listings containing personal data:** phone number, e-mail, IBAN, full address, ID details, social media username, or information and photos belonging to someone else.",
+            "**Sexual listings:** escort listings and listings expecting a sexual or romantic relationship in exchange for rent or costs. Listings cannot be used for dating or meeting people romantically.",
+            "**Illegal products or services:** such as drugs, weapons, forged documents, illegal betting or gambling.",
+            "**Discriminatory language:** exclusionary or degrading statements of the kind described in the paragraph below.",
+            "**Commercial listings:** advertising, product sales, job ads and listings outside the categories.",
+            "**Listings that put minors at risk:** listings inviting people under 18 to alcohol, gambling or age-inappropriate activities, and any listing aimed at inappropriate contact with minors.",
+            "**Impersonation:** a listing posted on behalf of someone else or by imitating someone else."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Statements that exclude or degrade people because of race, ethnic origin, colour, language, religion, belief, sect, political opinion, hometown, disability or health condition are prohibited. For example, sentences like “People from this background should not apply” are not accepted. Choosing women or men as the audience for a roommate listing does not fall under this ban. You can write your preferences about lifestyle habits such as smoking, pets, working hours or how the home is kept.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "fotograflar",
+      "heading": "8. Photos and personal information",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Photos must relate to the subject of the listing and show the real situation.",
+            "Photos must not show other people's faces, documents, door numbers or vehicle licence plates.",
+            "Do not write your full address. The city and general neighbourhood are enough. Share the address in the listing conversation with someone you trust.",
+            "In the app, the listing description is shown as written to all users in the audience. Automatic masking of contact details applies only on the web page and in the ChatGPT connection. So do not write your contact details in the description."
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "web-sayfalari",
+      "heading": "9. Public web pages",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Active listings are published on a public page at chaput.app/ilan and its equivalents in other languages (for example chaput.app/en/listings). These pages may appear in search engines such as Google, Bing or Yandex. We use a sitemap and IndexNow to tell search engines about new pages. IndexNow is a system that notifies search engines about new or changed pages on a website.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Information",
+            "Status on the web page"
+          ],
+          "rows": [
+            [
+              "Title",
+              "Visible"
+            ],
+            [
+              "Description",
+              "Visible; e-mails, phone numbers, IBANs, links and usernames are masked with “•••”"
+            ],
+            [
+              "City and price",
+              "Visible"
+            ],
+            [
+              "Photos",
+              "Visible as reduced-size previews; the full-size version is not shown"
+            ],
+            [
+              "Audience and end date",
+              "Visible"
+            ],
+            [
+              "Listing owner's name, username and profile",
+              "Not shown"
+            ],
+            [
+              "Listing owner badge",
+              "Only the “woman”, “approved man” or “member” badge is shown"
+            ],
+            [
+              "Applications and listing conversations",
+              "Not shown"
+            ]
+          ]
+        },
+        {
+          "type": "note",
+          "text": "**Listings for women only or men only are also public on the web.** Do not put anything in your listing that you do not want everyone to see.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Masking works automatically and may not catch every way of writing something. Trying to get around masking by writing your contact details in different forms breaks these rules.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Listings marked as found are not shown in lists on the web. If the page is opened through a direct link, the listing appears as “not accepting applications”. The pages of expired listings may stay online and may continue to appear in search engines.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Search engines may keep a copy of a page in their own systems for some time. These copies are not under Chaput's control. If you have a request about a listing page, you can write to [hello@goktigin.com](mailto:hello@goktigin.com). You can also share your listing in the app as a card in chaput messages.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "basvuru",
+      "heading": "10. Applications and listing conversations",
+      "blocks": [
+        {
+          "type": "ol",
+          "text": "",
+          "items": [
+            "When you apply to a listing, a separate **listing conversation** opens between you and the listing owner. This conversation does not count as a chaput and does not appear in the profile tree.",
+            "Your application goes to the listing owner's inbox. The applicant cannot write new messages until the listing owner replies.",
+            "You can apply to each listing only once.",
+            "When the listing owner sends the first reply, the two accounts automatically start following each other. If you want, you can unfollow, restrict or block the person.",
+            "When the listing is marked as found, expires or is removed, the conversation is locked and hidden for both sides."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Records of locked conversations are kept so that complaints can be reviewed. Retention periods and what happens when an account is deleted are explained in the [Privacy Policy](doc:privacy) and the [Account and Data Deletion](doc:deletion) document.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "The [Community Guidelines](doc:community) also apply to listing conversations. Harassment, pressure, persistent messages unrelated to the listing, and moving the other person off the app to ask for money are prohibited. Listings you save are visible only to you.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "ilan-durumu",
+      "heading": "11. Listing status",
+      "blocks": [
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Status",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Draft",
+              "Not yet published; only you can see it."
+            ],
+            [
+              "Active",
+              "Published; the audience can see it and apply. The web page is public."
+            ],
+            [
+              "Found",
+              "You found what you were looking for; no new applications are accepted and conversations are locked."
+            ],
+            [
+              "Expired",
+              "The end date has passed; no new applications are accepted and conversations are locked."
+            ],
+            [
+              "Removed",
+              "You or a Chaput administrator removed the listing; conversations are locked."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Keep the information in your listing up to date. When you find what you were looking for, mark the listing as found. When you delete your account, your listings and listing photos are also deleted.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "guvenlik",
+      "heading": "12. Safety tips",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Do not send money before seeing the home and making a written agreement.",
+            "Be careful with people who ask for a deposit, rush you or pressure you by saying “someone else wants it too”.",
+            "Be careful if the price is much lower than similar homes.",
+            "Have the first meetup during the day, in a busy public place.",
+            "Before going to a meetup, tell someone close to you where you are going and who you are meeting.",
+            "If possible, take someone with you when you go to see the home.",
+            "See the other person's ID and the title deed or lease. If they are a tenant, ask for the landlord's written permission.",
+            "Make payments through a bank instead of in cash, and keep the receipts.",
+            "At first, keep the conversation inside the app and do not share your personal information right away.",
+            "If you see a suspicious listing or message, report it."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "If you think you have been defrauded, you can go to the Chief Public Prosecutor's Office or the police. In an emergency, call 112. When we receive a proper request from the competent authorities, we share the relevant records in line with the law.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "moderasyon",
+      "heading": "13. Complaints, removal and sanctions",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Listings are not reviewed before they are published. We find out about listings that break the rules mostly through your reports. You can report a listing or a message in a listing conversation using the report option in the app. You can choose spam, harassment, hate speech, violence, impersonation, fraud or another reason, and if you want, add an explanation of up to 500 characters.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Listings that break the rules are removed by Chaput administrators.",
+            "If the rules are broken repeatedly, the account may be restricted or permanently closed. Listings of restricted accounts may be hidden from other users.",
+            "For serious violations such as fraud, sexual content or putting minors at risk, the account may be closed on the first violation.",
+            "The e-mail address and username of permanently closed accounts are added to a block list to prevent them from signing up again."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "To appeal a moderation decision, you can write to [hello@goktigin.com](mailto:hello@goktigin.com). Appeals are reviewed within 14 days. The full process is in the [Content Moderation and Complaints](doc:moderation) document.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "If you notice a risk involving a minor, report it in the app and write to [child-safety@goktigin.com](mailto:child-safety@goktigin.com).",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "chatgpt",
+      "heading": "14. Listing actions through ChatGPT",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "If you wish, you can connect your Chaput account to ChatGPT to search for listings, create listings and manage your listings. Only you can start this connection. When you use the connection, information about your listings is sent to OpenAI at your request; contact details are masked. Listings created this way are also subject to these rules. The connection's own terms are published on the [ChatGPT connection legal texts](https://chaput.app/chatgpt-legal/) page.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "iletisim",
+      "heading": "15. Contact",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "For questions about these rules, you can reach us using the details below. The current version of these rules is always published on this page.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Company name: GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ",
+            "Address: Pınarbaşı Mah. Hürriyet Cad. Akdeniz Üniversitesi Uluğbey Ar-Ge 2 No: 3A İç Kapı No: B103 Konyaaltı / Antalya",
+            "MERSIS No: 0406072354000001",
+            "Tax No: 4060723540",
+            "E-mail: [hello@goktigin.com](mailto:hello@goktigin.com)",
+            "Child safety: [child-safety@goktigin.com](mailto:child-safety@goktigin.com)",
+            "Website: [https://chaput.app](https://chaput.app)"
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,466 @@
+{
+  "title": "Account and Data Deletion",
+  "description": "Learn how to delete your Chaput account in the app or by email, how it differs from freezing, and which data is kept after deletion and for how long.",
+  "summary": "This document explains how you can freeze your Chaput account or delete it permanently. It describes which data is deleted after deletion, and which data is kept, why and for how long. It is written for every Chaput user who is thinking about closing their account.",
+  "highlights": [
+    "You can delete your account from Settings in the app, or by writing to hello@goktigin.com from your registered email address.",
+    "Deletion in the app happens instantly and cannot be undone. If you want a break, you can freeze your account instead.",
+    "The deletion record is kept for up to 2 years, and purchase restore information for up to 1 year.",
+    "Deleting your account does not cancel your App Store or Google Play subscription. You must cancel the subscription separately in the store.",
+    "Male accounts awaiting approval are deleted automatically if they are not approved within 2 calendar months.",
+    "Deletion requests sent by email are completed within 30 days at the latest."
+  ],
+  "sections": [
+    {
+      "id": "kapsam",
+      "heading": "1. What this document covers",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "This document explains how you can freeze or permanently delete your account in the Chaput app. It also explains which data is deleted after deletion, and which data is kept, why and for how long.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Chaput is operated by GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ (\"Chaput\" or \"we\"). This company is the data controller for your personal data. The data controller is the person who decides why and how your data is processed and is responsible for it.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Company name: GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ",
+            "Address: Pınarbaşı Mah. Hürriyet Cad. Akdeniz Üniversitesi Uluğbey Ar-Ge 2 No: 3A İç Kapı No: B103 Konyaaltı / Antalya",
+            "MERSIS No: 0406072354000001",
+            "Tax No: 4060723540",
+            "Email: [hello@goktigin.com](mailto:hello@goktigin.com)",
+            "Website: [chaput.app](https://chaput.app)"
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "How your personal data is processed in general is described in the [Privacy Policy](doc:privacy) and the [KVKK Privacy Notice](doc:kvkk). This document focuses only on deletion and retention.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "dondurma-ve-silme",
+      "heading": "2. The difference between freezing and deleting",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "If you want to take a break from Chaput for a while, you can freeze your account. If you want to leave Chaput completely, you can delete your account. Both can be done from the Settings section of the app.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Topic",
+            "Freezing the account",
+            "Deleting the account"
+          ],
+          "rows": [
+            [
+              "Your profile",
+              "Hidden from other users.",
+              "Removed permanently."
+            ],
+            [
+              "Your data",
+              "Not deleted. It continues to be stored.",
+              "The data listed in Section 5 is deleted immediately."
+            ],
+            [
+              "Undoing",
+              "You can reactivate your account later.",
+              "Cannot be undone. Deleted content cannot be restored."
+            ],
+            [
+              "Store subscription",
+              "Not cancelled automatically.",
+              "Not cancelled automatically."
+            ],
+            [
+              "When it fits",
+              "When you want to take a break for a while.",
+              "When you want to stop using Chaput completely."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uygulama-icinden",
+      "heading": "3. Deleting your account in the app",
+      "blocks": [
+        {
+          "type": "ol",
+          "text": "",
+          "items": [
+            "Open the **Settings** section in the app and tap the account deletion option.",
+            "On the deletion screen you can, if you wish, request a free help call of about 10 minutes. This step is optional and you can skip it.",
+            "Write why you are deleting your account. This field is required and the text must be between 12 and 500 characters.",
+            "Confirm the deletion."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "note",
+          "text": "**Deletion happens instantly and cannot be undone.** There is no waiting or cancellation period. As soon as you confirm, your sessions are closed and the data in Section 5 is deleted. If you are not sure, consider freezing your account first.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "The text you write as your reason for deletion is kept in the deletion record (see [Section 6](doc:deletion#saklananlar)). For this reason, we recommend that you do not write special categories of personal data, such as health information, or any unnecessary personal information in this field.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "e-posta-ile",
+      "heading": "4. Requesting deletion by email from outside the app",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "If you cannot access the app, for example because you uninstalled it or cannot log in, you can ask for your account to be deleted by email.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ol",
+          "text": "",
+          "items": [
+            "Write to [hello@goktigin.com](mailto:hello@goktigin.com) from the email address registered to your Chaput account.",
+            "Write \"Account deletion request\" in the subject line and include your username in the message.",
+            "If you wish, add your reason for deletion."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "To confirm that the account belongs to you, the request must come from your registered email address. If you write from a different address, we may ask you to repeat your request from your registered address. This check stops someone else from getting your account deleted in your name.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "We will complete your request within **30 days** at the latest and tell you the result by email. Deletion by email has the same scope as deletion in the app.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "This request is a use of your right to erasure under Article 11 of Law No. 6698 on the Protection of Personal Data (KVKK). Under the Communiqué on the Procedures and Principles of Applications to the Data Controller, besides your registered email address, you can also apply in writing to the company address, by registered electronic mail (KEP), or with a secure electronic signature or mobile signature. Details are in the [KVKK Privacy Notice](doc:kvkk).",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "silinenler",
+      "heading": "5. Data deleted when you delete your account",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "When your account is deleted, the following data is permanently deleted from our systems:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Your profile: full name, username, bio, date of birth, gender, city preference and social media links.",
+            "Your profile photo and gallery photos. The photo files are also deleted from the server.",
+            "The chaputs, replies and comments you sent, and the chaput threads that belong to you.",
+            "Your listings, listing photos and the application messages linked to your listings. The public pages of your listings on chaput.app are also taken down.",
+            "Follow relationships, follow requests, and block and restrict records.",
+            "Your notifications and the device keys used to send push notifications.",
+            "Your sessions and login keys (tokens).",
+            "Credit transactions linked to your account, and your purchase and subscription status. See Section 6 for transaction notifications from the stores and Section 7 for cancelling subscriptions.",
+            "Complaint (report) records made by you and about you."
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "saklananlar",
+      "heading": "6. Data kept after deletion",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Some data is kept for the purposes below and for a limited time. This data is not shown to other users and is used only for the purposes written in the table. The legal grounds are given according to the subparagraphs of KVKK Article 5(2).",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Data",
+            "Why it is kept",
+            "Legal ground",
+            "Period"
+          ],
+          "rows": [
+            [
+              "Deletion record: email, username, full name, gender, reason for deletion, account creation and deletion dates",
+              "Defence against legal claims; preventing banned accounts from coming back by deleting and re-registering",
+              "(e) establishing, exercising or protecting a right; (f) legitimate interest",
+              "Up to 2 years"
+            ],
+            [
+              "Purchase restore information: email address, subscription plan and unused credit balance",
+              "Restoring the subscription or credits you bought if you register again with the same email address",
+              "(c) performance of a contract; (f) legitimate interest",
+              "Up to 1 year"
+            ],
+            [
+              "Payment and subscription notification records: transaction notifications from Apple App Store, Google Play and RevenueCat (e.g. purchase, renewal, cancellation, refund)",
+              "Meeting commercial record-keeping obligations; protecting our rights in refunds, store disputes and other disputes",
+              "(ç) legal obligation; (e) establishing, exercising or protecting a right",
+              "The period set by the relevant legislation"
+            ],
+            [
+              "Block list: email, username, full name (only for banned accounts)",
+              "Preventing a person banned under the rules from opening a new account",
+              "(f) legitimate interest; (e) protecting a right",
+              "As long as the ban lasts"
+            ],
+            [
+              "Feedback reports: feedback text, screenshot, email, device model, operating system, app version (the link to the account is removed)",
+              "Reviewing reported bugs and suggestions",
+              "(f) legitimate interest",
+              "As long as needed for the review"
+            ],
+            [
+              "Ad measurement and campaign attribution records (the link to the account is removed)",
+              "Measuring promotion and advertising spend",
+              "(f) legitimate interest",
+              "As long as needed for measurement"
+            ],
+            [
+              "Other records required by law (e.g. traffic and access records under Law No. 5651, commercial records)",
+              "Meeting legal obligations",
+              "(ç) legal obligation",
+              "The period set by the relevant legislation"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "When the period ends, this data is deleted, destroyed or anonymised. Anonymising means making the data impossible to link to any person. If you want your feedback report deleted earlier, you can write to [hello@goktigin.com](mailto:hello@goktigin.com).",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Payment and billing records are also kept by Apple, Google and our payment infrastructure provider RevenueCat, under these companies' own policies. Chaput cannot delete the records held by these companies.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Where a crime is suspected, the necessary information may be kept under the relevant legislation so it can be passed to the competent authorities, even if the account has been deleted.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "abonelikler",
+      "heading": "7. Subscriptions and credits",
+      "blocks": [
+        {
+          "type": "note",
+          "text": "**Deleting your account does not cancel your App Store or Google Play subscription.** Subscription fees are charged through the store. To avoid being charged for renewal, cancel your subscription in the store: [App Store subscriptions](https://apps.apple.com/account/subscriptions), [Google Play subscriptions](https://play.google.com/store/account/subscriptions).",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "When your account is deleted, your unused credits and subscription benefits can no longer be used. If you register again with the same email address within 1 year, your plan and credit status may be restored. This restore does not apply to banned accounts.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Refund requests for purchases go through the relevant store's refund process: [Apple](https://reportaproblem.apple.com) and [Google Play](https://support.google.com/googleplay/answer/2479637). Details are in the [Subscription and Purchase Terms](doc:subscriptions) and the [Refund and Cancellation Policy](doc:refunds).",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "kontrol-disi",
+      "heading": "8. Things outside Chaput's control",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "When we delete your account, we delete the data in our own systems as described in this document. The following, however, are not under our control:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Notifications and emails that have already reached other users' devices.",
+            "Screenshots taken by other users, or content they copied and shared elsewhere.",
+            "Previews created on social media or in other apps by shared chaput or listing links.",
+            "Copies of your listing pages cached by search engines. After a page is taken down, these copies usually drop out of search results after a while.",
+            "If you used the ChatGPT LinkUp plugin, listing information sent to OpenAI at your request. The [LinkUp terms](https://chaput.app/chatgpt-legal/) apply to this.",
+            "Data already sent to analytics and ad measurement providers (Firebase, Meta, TikTok, Snap, Apple). This data is subject to each provider's own policy. Details are in the [Privacy Policy](doc:privacy).",
+            "The visitor ID that the chaput.app website stores in your browser. You can delete it by clearing your browser's local storage ([Cookie and Local Storage Notice](doc:cookies))."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "If you think your content has been shared without your permission, you can report it in the app or write to us before deleting your account. See [Content Moderation and Complaints](doc:moderation).",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "bekleyen-hesaplar",
+      "heading": "9. Automatic deletion of accounts awaiting approval",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Accounts of male users go through an approval process before they become visible to other users. This process is described in [Admission and Account Approval](doc:admission).",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "If the account is not approved within 2 calendar months, the application expires. In that case you will be informed by email. Your account, together with your photos, is then permanently deleted within the scope of Section 5. The retention rules in Section 6 also apply to this deletion.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "If you want to delete your account yourself before this period ends, you can use the methods in Section 3 or Section 4.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "yasaklanan",
+      "heading": "10. Banned accounts and the block list",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Accounts that seriously or repeatedly break the [Community Guidelines](doc:community) may be banned. A banned account is permanently deleted within the scope of Section 5. In addition:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "The email address, username and full name are added to the block list. A new account cannot be opened with this information.",
+            "Purchase restore information is deleted. Subscriptions and credits are not transferred to a new account.",
+            "The store subscription is not cancelled automatically. See Section 7 for cancellation and refunds."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "If you want to appeal a ban, you can write to [hello@goktigin.com](mailto:hello@goktigin.com). Appeals are reviewed within 14 days. Details are in [Content Moderation and Complaints](doc:moderation).",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "kismi-silme",
+      "heading": "11. Deleting data without deleting your account",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "If you want to keep your account but delete some of your data, you can:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Edit your profile information and photos in the app.",
+            "Remove your listings in the app.",
+            "Ask for specific data to be deleted under KVKK Article 11 by writing to [hello@goktigin.com](mailto:hello@goktigin.com). We will complete your request within 30 days at the latest."
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "iletisim",
+      "heading": "12. Contact and right to complain",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "For questions about deletion and data retention, you can write to [hello@goktigin.com](mailto:hello@goktigin.com). For reports about child safety, you can use [child-safety@goktigin.com](mailto:child-safety@goktigin.com).",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "If your KVKK application is rejected, if you find the answer inadequate, or if no answer is given within 30 days, you can file a complaint with the Personal Data Protection Board (Kişisel Verileri Koruma Kurulu) under KVKK Article 14.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    }
+  ]
+}

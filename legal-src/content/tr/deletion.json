@@ -1,0 +1,466 @@
+{
+  "title": "Hesap Silme ve Veri Silme",
+  "description": "Chaput hesabınızı uygulamadan veya e-postayla nasıl sileceğinizi, dondurmayla farkını ve silme sonrası hangi verilerin ne kadar saklandığını öğrenin.",
+  "summary": "Bu belge, Chaput hesabınızı nasıl dondurabileceğinizi ya da kalıcı olarak silebileceğinizi anlatır. Silme sonrasında hangi verilerin silindiğini, hangilerinin neden ve ne kadar süreyle saklandığını açıklar. Hesabını kapatmayı düşünen bütün Chaput kullanıcıları için hazırlanmıştır.",
+  "highlights": [
+    "Hesabınızı uygulamada Ayarlar bölümünden ya da kayıtlı e-posta adresinizden hello@goktigin.com adresine yazarak silebilirsiniz.",
+    "Uygulamadaki silme anında gerçekleşir ve geri alınamaz; ara vermek isterseniz hesabınızı dondurabilirsiniz.",
+    "Silme kaydı en fazla 2 yıl, satın alma geri yükleme bilgisi en fazla 1 yıl saklanır.",
+    "Hesabı silmek App Store veya Google Play aboneliğinizi iptal etmez; aboneliği mağazadan ayrıca iptal etmeniz gerekir.",
+    "Onay bekleyen erkek hesapları 2 takvim ayı içinde onaylanmazsa otomatik olarak silinir.",
+    "E-postayla gönderilen silme talepleri en geç 30 gün içinde sonuçlandırılır."
+  ],
+  "sections": [
+    {
+      "id": "kapsam",
+      "heading": "1. Bu belge ne anlatır",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Bu belge, Chaput uygulamasındaki hesabınızı nasıl dondurabileceğinizi veya kalıcı olarak silebileceğinizi açıklar. Ayrıca silme sonrasında hangi verilerin silindiğini, hangilerinin neden ve ne kadar süreyle saklandığını anlatır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Chaput'u GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ (\"Chaput\" veya \"biz\") işletir. Kişisel verileriniz bakımından veri sorumlusu bu şirkettir. Veri sorumlusu, verilerinizin neden ve nasıl işleneceğine karar veren ve bundan sorumlu olan kişidir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Unvan: GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ",
+            "Adres: Pınarbaşı Mah. Hürriyet Cad. Akdeniz Üniversitesi Uluğbey Ar-Ge 2 No: 3A İç Kapı No: B103 Konyaaltı / Antalya",
+            "MERSİS No: 0406072354000001",
+            "Vergi No: 4060723540",
+            "E-posta: [hello@goktigin.com](mailto:hello@goktigin.com)",
+            "Web sitesi: [chaput.app](https://chaput.app)"
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Kişisel verilerinizin genel olarak nasıl işlendiği [Gizlilik Politikası](doc:privacy) ve [KVKK Aydınlatma Metni](doc:kvkk) belgelerinde anlatılır. Bu belge yalnızca silme ve saklama konusuna odaklanır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "dondurma-ve-silme",
+      "heading": "2. Dondurma ile silme arasındaki fark",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Chaput'a bir süre ara vermek istiyorsanız hesabınızı dondurabilirsiniz. Chaput'u tamamen bırakmak istiyorsanız hesabınızı silebilirsiniz. Her iki işlem de uygulamanın Ayarlar bölümünden yapılır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Konu",
+            "Hesabı dondurma",
+            "Hesabı silme"
+          ],
+          "rows": [
+            [
+              "Profiliniz",
+              "Diğer kullanıcılardan gizlenir.",
+              "Kalıcı olarak kaldırılır."
+            ],
+            [
+              "Verileriniz",
+              "Silinmez, saklanmaya devam eder.",
+              "Bölüm 5'te sayılan veriler hemen silinir."
+            ],
+            [
+              "Geri alma",
+              "Hesabınızı daha sonra yeniden etkinleştirebilirsiniz.",
+              "Geri alınamaz. Silinen içerik geri getirilemez."
+            ],
+            [
+              "Mağaza aboneliği",
+              "Kendiliğinden iptal olmaz.",
+              "Kendiliğinden iptal olmaz."
+            ],
+            [
+              "Ne zaman uygun",
+              "Bir süre ara vermek istediğinizde.",
+              "Chaput'u kullanmayı tamamen bırakmak istediğinizde."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "uygulama-icinden",
+      "heading": "3. Uygulama içinden hesap silme",
+      "blocks": [
+        {
+          "type": "ol",
+          "text": "",
+          "items": [
+            "Uygulamada **Ayarlar** bölümünü açın ve hesap silme seçeneğine dokunun.",
+            "Silme ekranında isterseniz yaklaşık 10 dakikalık ücretsiz bir yardım görüşmesi talep edebilirsiniz. Bu adım isteğe bağlıdır, atlayabilirsiniz.",
+            "Hesabınızı neden sildiğinizi yazın. Bu alanın doldurulması zorunludur ve metin 12 ile 500 karakter arasında olmalıdır.",
+            "Silme işlemini onaylayın."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "note",
+          "text": "**Silme anında gerçekleşir ve geri alınamaz.** Bekleme veya vazgeçme süresi yoktur. Onayladığınız anda oturumlarınız kapanır ve Bölüm 5'teki veriler silinir. Emin değilseniz önce hesabınızı dondurmayı düşünebilirsiniz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Silme nedeni olarak yazdığınız metin, silme kaydında saklanır (bkz. [Bölüm 6](doc:deletion#saklananlar)). Bu yüzden bu alana sağlık bilgisi gibi özel nitelikli kişisel veri ya da gereksiz kişisel bilgi yazmamanızı öneririz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "e-posta-ile",
+      "heading": "4. Uygulama dışından e-postayla silme talebi",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Uygulamaya erişemiyorsanız, örneğin uygulamayı kaldırdıysanız veya giriş yapamıyorsanız, hesabınızın silinmesini e-postayla isteyebilirsiniz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ol",
+          "text": "",
+          "items": [
+            "Chaput hesabınıza kayıtlı e-posta adresinden [hello@goktigin.com](mailto:hello@goktigin.com) adresine yazın.",
+            "Konu satırına \"Hesap silme talebi\" yazın ve mesajda kullanıcı adınızı belirtin.",
+            "İsterseniz silme nedeninizi de ekleyin."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Hesabın size ait olduğunu doğrulamak için talebin kayıtlı e-posta adresinizden gelmesi gerekir. Başka bir adresten yazarsanız, talebinizi kayıtlı adresinizden yinelemenizi isteyebiliriz. Bu kontrol, başka birinin sizin adınıza hesabınızı sildirmesini önler.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Talebinizi en geç **30 gün** içinde sonuçlandırır ve sonucu size e-postayla bildiririz. E-postayla yapılan silme, uygulama içindeki silmeyle aynı kapsamdadır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Bu talep, 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) m.11'deki silme hakkınızın bir kullanımıdır. Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ'e göre başvurunuzu kayıtlı e-posta adresinizin yanında yazılı olarak şirket adresine, kayıtlı elektronik posta (KEP) ile ya da güvenli elektronik imza veya mobil imza ile de yapabilirsiniz. Ayrıntılar [KVKK Aydınlatma Metni](doc:kvkk) belgesindedir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "silinenler",
+      "heading": "5. Silme ile silinen veriler",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Hesabınız silindiğinde aşağıdaki veriler sistemlerimizden kalıcı olarak silinir:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Profiliniz: ad soyad, kullanıcı adı, biyografi, doğum tarihi, cinsiyet, şehir tercihi ve sosyal medya bağlantılarınız.",
+            "Profil fotoğrafınız ve galeri fotoğraflarınız. Fotoğraf dosyaları sunucudan da silinir.",
+            "Gönderdiğiniz chaput'lar, cevaplar ve yorumlar ile size ait chaput başlıkları.",
+            "İlanlarınız, ilan fotoğraflarınız ve ilanlarınıza bağlı başvuru yazışmaları. İlanlarınızın chaput.app üzerindeki herkese açık sayfaları da yayından kalkar.",
+            "Takip ilişkileri, takip istekleri, engelleme ve kısıtlama kayıtları.",
+            "Bildirimleriniz ve bildirim (push) gönderimi için kullanılan cihaz anahtarları.",
+            "Oturumlarınız ve giriş anahtarlarınız (token).",
+            "Hesabınıza bağlı kredi hareketleri ile satın alma ve abonelik durumu. Mağazadan gelen işlem bildirimleri için Bölüm 6'ya, abonelik iptali için Bölüm 7'ye bakın.",
+            "Sizin yaptığınız ve sizin hakkınızda yapılan şikâyet (rapor) kayıtları."
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "saklananlar",
+      "heading": "6. Silme sonrasında saklanan veriler",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Bazı veriler, aşağıdaki amaçlarla ve sınırlı süreyle saklanır. Bu veriler diğer kullanıcılara gösterilmez ve yalnızca tabloda yazan amaçlar için kullanılır. Hukuki sebepler KVKK m.5/2'deki bentlere göre belirtilmiştir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Veri",
+            "Neden saklanır",
+            "Hukuki sebep",
+            "Süre"
+          ],
+          "rows": [
+            [
+              "Silme kaydı: e-posta, kullanıcı adı, ad soyad, cinsiyet, silme nedeni, hesabın açılış ve silinme tarihi",
+              "Hukuki taleplere karşı savunma; yasaklanmış hesapların silme yoluyla yeniden açılmasının önlenmesi",
+              "(e) bir hakkın tesisi, kullanılması veya korunması; (f) meşru menfaat",
+              "En fazla 2 yıl"
+            ],
+            [
+              "Satın alma geri yükleme bilgisi: e-posta adresi, abonelik planı ve kullanılmamış kredi bakiyesi",
+              "Aynı e-posta adresiyle yeniden kayıt olursanız satın aldığınız abonelik veya kredilerin geri yüklenebilmesi",
+              "(c) sözleşmenin ifası; (f) meşru menfaat",
+              "En fazla 1 yıl"
+            ],
+            [
+              "Ödeme ve abonelik bildirim kayıtları: Apple App Store, Google Play ve RevenueCat'ten gelen işlem bildirimleri (ör. satın alma, yenileme, iptal, iade)",
+              "Ticari kayıt yükümlülüklerinin yerine getirilmesi; iade, mağaza itirazı ve uyuşmazlıklarda hakkın korunması",
+              "(ç) hukuki yükümlülük; (e) bir hakkın tesisi, kullanılması veya korunması",
+              "İlgili mevzuatın öngördüğü süre"
+            ],
+            [
+              "Engel listesi: e-posta, kullanıcı adı, ad soyad (yalnızca yasaklanan hesaplar için)",
+              "Kurallar nedeniyle yasaklanan kişinin yeniden hesap açmasının önlenmesi",
+              "(f) meşru menfaat; (e) bir hakkın korunması",
+              "Yasak sürdüğü sürece"
+            ],
+            [
+              "Geri bildirim raporları: geri bildirim metni, ekran görüntüsü, e-posta, cihaz modeli, işletim sistemi, uygulama sürümü (hesapla bağlantısı kaldırılır)",
+              "Bildirilen hata ve önerilerin değerlendirilmesi",
+              "(f) meşru menfaat",
+              "Değerlendirme amacının gerektirdiği süre"
+            ],
+            [
+              "Reklam ölçümü ve kampanya atfı kayıtları (hesapla bağlantısı kaldırılır)",
+              "Tanıtım ve reklam harcamasının ölçülmesi",
+              "(f) meşru menfaat",
+              "Ölçüm amacının gerektirdiği süre"
+            ],
+            [
+              "Mevzuattan doğan diğer kayıtlar (ör. 5651 sayılı Kanun kapsamındaki trafik ve erişim kayıtları, ticari kayıtlar)",
+              "Kanuni yükümlülüklerin yerine getirilmesi",
+              "(ç) hukuki yükümlülük",
+              "İlgili mevzuatın öngördüğü süre"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Süre dolduğunda bu veriler silinir, yok edilir veya anonim hâle getirilir. Anonim hâle getirmek, verinin artık hiçbir kişiyle ilişkilendirilemeyecek duruma getirilmesidir. Geri bildirim raporunuzun daha erken silinmesini isterseniz [hello@goktigin.com](mailto:hello@goktigin.com) adresine yazabilirsiniz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Ödeme ve fatura kayıtları ayrıca Apple, Google ve ödeme altyapısı sağlayıcısı RevenueCat tarafında, bu şirketlerin kendi politikalarına göre tutulur. Chaput bu şirketlerdeki kayıtları silemez.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Suç şüphesi bulunan durumlarda, yetkili makamlara iletilmek üzere gerekli bilgiler hesap silinmiş olsa bile ilgili mevzuat çerçevesinde saklanabilir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "abonelikler",
+      "heading": "7. Abonelikler ve krediler",
+      "blocks": [
+        {
+          "type": "note",
+          "text": "**Hesabınızı silmek, App Store veya Google Play aboneliğinizi iptal etmez.** Abonelik ücretleri mağaza üzerinden alınır. Yenileme ücreti alınmaması için aboneliğinizi mağazadan iptal edin: [App Store abonelikleri](https://apps.apple.com/account/subscriptions), [Google Play abonelikleri](https://play.google.com/store/account/subscriptions).",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Hesap silindiğinde kullanılmamış kredileriniz ve abonelik avantajlarınız kullanılamaz hâle gelir. 1 yıl içinde aynı e-posta adresiyle yeniden kayıt olursanız plan ve kredi durumunuz geri yüklenebilir. Yasaklanan hesaplarda bu geri yükleme yapılmaz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Satın almalar için iade talepleri ilgili mağazanın iade süreciyle yürür: [Apple](https://reportaproblem.apple.com) ve [Google Play](https://support.google.com/googleplay/answer/2479637). Ayrıntılar [Abonelik ve Satın Alma Şartları](doc:subscriptions) ile [İade ve İptal Politikası](doc:refunds) belgelerindedir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "kontrol-disi",
+      "heading": "8. Chaput'un kontrolü dışında kalanlar",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Hesabınızı sildiğimizde kendi sistemlerimizdeki verileri bu belgede anlatılan şekilde sileriz. Aşağıdakiler ise bizim kontrolümüzde değildir:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Diğer kullanıcıların cihazlarına daha önce ulaşmış bildirimler ve e-postalar.",
+            "Başka kullanıcıların aldığı ekran görüntüleri ya da kopyalayıp başka yerlerde paylaştığı içerikler.",
+            "Paylaşılmış chaput veya ilan bağlantılarının sosyal medyada ya da başka uygulamalarda oluşturduğu önizlemeler.",
+            "Arama motorlarının ilan sayfalarınızdan önbelleğe aldığı kopyalar. Sayfa yayından kalktıktan sonra bu kopyalar genellikle bir süre içinde arama sonuçlarından düşer.",
+            "ChatGPT LinkUp eklentisini kullandıysanız, isteğiniz üzerine OpenAI'ye iletilmiş ilan bilgileri. Bu konuda [LinkUp koşulları](https://chaput.app/chatgpt-legal/) geçerlidir.",
+            "Analitik ve reklam ölçümü sağlayıcılarına (Firebase, Meta, TikTok, Snap, Apple) daha önce iletilmiş veriler. Bu veriler ilgili sağlayıcının kendi politikasına tabidir. Ayrıntılar [Gizlilik Politikası](doc:privacy) belgesindedir.",
+            "chaput.app web sitesinin tarayıcınıza yazdığı ziyaretçi kimliği. Bunu tarayıcınızın yerel depolamasını temizleyerek silebilirsiniz ([Çerez ve Yerel Depolama Bildirimi](doc:cookies))."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Bir içeriğinizin izniniz olmadan paylaşıldığını düşünüyorsanız, hesabınızı silmeden önce uygulama içinden şikâyet edebilir veya bize yazabilirsiniz. Bkz. [İçerik Moderasyonu ve Şikâyet](doc:moderation).",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "bekleyen-hesaplar",
+      "heading": "9. Onay bekleyen hesapların otomatik silinmesi",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Erkek kullanıcıların hesapları, diğer kullanıcılara görünür olmadan önce bir onay sürecinden geçer. Bu süreç [Katılım ve Hesap Onayı](doc:admission) belgesinde anlatılır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Hesap 2 takvim ayı içinde onaylanmazsa başvurunun süresi dolar. Bu durumda size e-postayla bilgi verilir. Ardından hesabınız, fotoğraflarınızla birlikte Bölüm 5'teki kapsamda kalıcı olarak silinir. Bölüm 6'daki saklama kuralları bu silmede de geçerlidir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Bu süre dolmadan hesabınızı kendiniz silmek isterseniz Bölüm 3 veya Bölüm 4'teki yolları kullanabilirsiniz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "yasaklanan",
+      "heading": "10. Yasaklanan hesaplar ve engel listesi",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "[Topluluk Kuralları](doc:community) belgesini ağır biçimde veya tekrar tekrar ihlal eden hesaplar yasaklanabilir. Yasaklanan hesap, Bölüm 5'teki kapsamda kalıcı olarak silinir. Ayrıca:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "E-posta adresi, kullanıcı adı ve ad soyad engel listesine eklenir. Bu bilgilerle yeniden hesap açılamaz.",
+            "Satın alma geri yükleme bilgisi silinir. Abonelik ve krediler yeni bir hesaba aktarılmaz.",
+            "Mağaza aboneliği kendiliğinden iptal olmaz. İptal ve iade için Bölüm 7'ye bakın."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Yasak kararına itiraz etmek isterseniz [hello@goktigin.com](mailto:hello@goktigin.com) adresine yazabilirsiniz. İtirazlar 14 gün içinde değerlendirilir. Ayrıntılar [İçerik Moderasyonu ve Şikâyet](doc:moderation) belgesindedir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "kismi-silme",
+      "heading": "11. Hesabı silmeden veri silme",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Hesabınızı korumak ama bazı verilerinizi silmek isterseniz şu yolları kullanabilirsiniz:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Profil bilgilerinizi ve fotoğraflarınızı uygulamadan düzenleyebilirsiniz.",
+            "İlanlarınızı uygulamadan kaldırabilirsiniz.",
+            "Belirli bir verinizin silinmesini KVKK m.11 kapsamında [hello@goktigin.com](mailto:hello@goktigin.com) adresine yazarak isteyebilirsiniz. Talebinizi en geç 30 gün içinde sonuçlandırırız."
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "iletisim",
+      "heading": "12. İletişim ve şikâyet hakkı",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Silme ve veri saklama ile ilgili sorularınız için [hello@goktigin.com](mailto:hello@goktigin.com) adresine yazabilirsiniz. Çocuk güvenliğiyle ilgili bildirimler için [child-safety@goktigin.com](mailto:child-safety@goktigin.com) adresini kullanabilirsiniz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "KVKK başvurunuz reddedilirse, cevabı yetersiz bulursanız veya 30 gün içinde cevap verilmezse, KVKK m.14 uyarınca Kişisel Verileri Koruma Kurulu'na şikâyette bulunabilirsiniz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    }
+  ]
+}

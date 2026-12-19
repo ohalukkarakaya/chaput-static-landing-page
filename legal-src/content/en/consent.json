@@ -1,0 +1,332 @@
+{
+  "title": "Explicit Consent Text",
+  "description": "Chaput Explicit Consent Text: what your explicit consent covers for ad measurement, campaign attribution and transfers abroad, and how to withdraw it.",
+  "summary": "This text explains which data processing activities GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ asks for your explicit consent for as part of Chaput. It is written for Chaput users and should be read together with the KVKK Privacy Notice.",
+  "highlights": [
+    "Explicit consent is used in this text for only two things: ad measurement and campaign attribution, and transferring data abroad.",
+    "This consent is a backup basis for cases where other legal grounds cannot apply. Processing needed to run the service relies on other grounds, such as the contract and legitimate interest.",
+    "Your e-mail address is sent to advertising partners only in hashed form using SHA-256.",
+    "On iOS, if you do not give tracking (ATT) permission, your advertising identifier (IDFA) is not shared.",
+    "You can withdraw your consent at any time by sending an e-mail to hello@goktigin.com.",
+    "Withdrawing consent does not make processing carried out before that date unlawful."
+  ],
+  "sections": [
+    {
+      "id": "amac",
+      "heading": "1. Purpose of this text",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "This text is prepared by **GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ** (\"Chaput\", \"we\"), which operates the Chaput app and the chaput.app website. Our address: Pınarbaşı Mah. Hürriyet Cad. Akdeniz Üniversitesi Uluğbey Ar-Ge 2 No: 3A İç Kapı No: B103 Konyaaltı / Antalya. MERSIS No: 0406072354000001. Tax No: 4060723540. E-mail: [hello@goktigin.com](mailto:hello@goktigin.com).",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Under Article 3 of Law No. 6698 on the Protection of Personal Data (KVKK), **explicit consent** is consent that relates to a specific matter, is based on information, and is given freely. This text explains separately each matter your consent relates to.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "The data processing Chaput carries out to provide the service relies on legal grounds such as entering into and performing a contract (KVKK Art. 5/2-c), legal obligation (Art. 5/2-ç) and legitimate interest (Art. 5/2-f). Processing needed for the core operation of the service does not depend on explicit consent. All of this is described in the [KVKK Privacy Notice](doc:kvkk) and the [Privacy Policy](doc:privacy).",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "The explicit consent in this text is used as a **precautionary additional basis** for the processing listed below, in cases where those legal grounds cannot apply. In other words, if the main basis turns out to be insufficient, the processing relies on your consent.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "reklam-olcumu",
+      "heading": "2. Consent matter 1: Ad measurement and campaign attribution",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "We may run campaigns on advertising platforms to promote Chaput. **Ad measurement** means understanding whether these campaigns work. **Campaign attribution** means determining which ad or campaign led to the app being downloaded or a purchase being made.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "The primary legal ground for this processing is our legitimate interest in measuring the promotion of the service and our advertising spend, improving the service and preventing fraud (KVKK Art. 5/2-f). Your explicit consent is an additional basis, as explained in section 1. The data shared is limited to the companies and the scope listed below.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Recipient",
+            "Purpose",
+            "Data that may be shared"
+          ],
+          "rows": [
+            [
+              "Meta Platforms (Facebook SDK)",
+              "Ad measurement and campaign attribution",
+              "App events (such as install, app open, purchase), device and operating system information, app version, IP address"
+            ],
+            [
+              "TikTok (TikTok Business SDK)",
+              "Ad measurement and campaign attribution",
+              "App events, device and operating system information, app version, IP address, advertising identifier where the operating system allows it"
+            ],
+            [
+              "Snap Inc. (Snap Conversions API, server-side)",
+              "Ad measurement and campaign attribution",
+              "Install, sign-up, login and purchase events; e-mail hashed with SHA-256; IDFV; IDFA if you gave ATT permission; IP address; user agent; device and app information"
+            ],
+            [
+              "Apple (Apple Search Ads)",
+              "Attribution of App Store search ads",
+              "The attribution token Apple creates on your device and the matching campaign information"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Short explanation of terms:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "**Hash:** Your e-mail address converted with the SHA-256 method into a string of letters and numbers that is practically impossible to reverse. Your e-mail address is never sent to advertising partners in readable form.",
+            "**IDFA:** Your iOS device's advertising identifier. It is shared only if you gave permission on the iOS tracking permission (ATT) screen.",
+            "**IDFV:** A device identifier specific to apps from the same developer. It does not carry the same value in other companies' apps.",
+            "**Android advertising ID:** Your Android device's advertising identifier. You can reset or delete it in your device settings.",
+            "**User agent:** Technical information showing the type of your device and software."
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "yurt-disi",
+      "heading": "3. Consent matter 2: Transferring data abroad",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Some service providers we use to run Chaput process data on systems located abroad. For transfers abroad, we rely first on the **appropriate safeguards** set out in KVKK Art. 9. Appropriate safeguards are provided, for example, by signing the standard contract published by the Personal Data Protection Board and notifying the Personal Data Protection Authority of that contract.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "In exceptional cases where this is not possible, we rely on the incidental (non-repeated, occasional) transfer cases in KVKK Art. 9/6 and on your explicit consent.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Provider",
+            "Service",
+            "Data that may be transferred"
+          ],
+          "rows": [
+            [
+              "Google (Firebase)",
+              "App analytics and push notification delivery",
+              "App usage events, device information, in-app identifier, notification token"
+            ],
+            [
+              "Apple and Google Play",
+              "App store, purchases and attribution",
+              "Purchase and subscription information, attribution token"
+            ],
+            [
+              "RevenueCat",
+              "Purchase verification and subscription management",
+              "In-app user identifier, purchased product, subscription status"
+            ],
+            [
+              "Meta, TikTok, Snap",
+              "Ad measurement and campaign attribution",
+              "The data listed in the table in section 2"
+            ],
+            [
+              "Resend",
+              "Sending e-mails (verification codes and account confirmation e-mails)",
+              "E-mail address, content of the e-mail"
+            ],
+            [
+              "Cloudflare and GitHub",
+              "Hosting the website, public listing pages and share previews",
+              "IP address, request and page information"
+            ],
+            [
+              "OpenAI (ChatGPT)",
+              "Managing your listings through ChatGPT, only if you set up the ChatGPT LinkUp connection yourself",
+              "The listing data you request; contact details are masked"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The separate terms for the ChatGPT LinkUp connection are published at [chaput.app/chatgpt-legal](https://chaput.app/chatgpt-legal/).",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "**Possible risks:** The countries data is transferred to may not have data protection laws at the same level as Türkiye. Authorities in those countries may request access to this data under their own laws. To reduce these risks, we apply the contractual and technical measures required by law with our providers.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "beyan",
+      "heading": "4. Consent statements",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "When you approve this text, you give the following two separate statements:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ol",
+          "text": "",
+          "items": [
+            "\"I have read the [KVKK Privacy Notice](doc:kvkk) and this text. I give explicit consent, to the extent the other legal grounds in KVKK Art. 5 cannot apply, to my data listed in section 2 of this text being shared with Meta, TikTok, Snap and Apple for measuring Chaput ads and for campaign attribution.\"",
+            "\"Having been informed about the possible risks, I give explicit consent to my data listed in section 3 of this text being transferred to service providers abroad for the purposes stated in that section, for cases where the appropriate safeguards in KVKK Art. 9 cannot be provided.\""
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "kapsam-disi",
+      "heading": "5. What this text does not cover",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "**Commercial electronic messages:** This text does not include approval to send you e-mails, SMS or notifications with campaign or promotional content. If we want to send such messages, we will ask for your separate approval under Law No. 6563 on the Regulation of Electronic Commerce.",
+            "**Service notifications:** Verification code e-mails, account confirmation e-mails, and notifications about new chaputs, replies and listing applications are part of the service and rely on performance of the contract. You can turn off push notifications in your device settings.",
+            "**Website measurement:** First-party measurement on chaput.app relies on legitimate interest and is described in the [Website Cookie and Local Storage Notice](doc:cookies)."
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "geri-alma",
+      "heading": "6. How to withdraw your consent",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "You can withdraw your explicit consent at any time without giving a reason.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "**E-mail:** You can write \"I withdraw my explicit consent\" from the e-mail address registered on Chaput to [hello@goktigin.com](mailto:hello@goktigin.com). If you only want to withdraw your consent for one matter, say so.",
+            "**iOS:** You can turn off permission for Chaput under Settings > Privacy & Security > Tracking, or turn off the \"Allow Apps to Request to Track\" setting. If you do not give ATT permission, your IDFA is not shared.",
+            "**Android:** You can reset or delete your advertising ID in the advertising ID section of your device settings (on most devices, Settings > Google > Ads).",
+            "**Deleting your account:** You can delete your account from within the app. Details are in the [Account Deletion and Data Deletion](doc:deletion) document."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "note",
+          "text": "Withdrawing consent does not apply retroactively. Processing carried out based on your consent before the withdrawal date remains lawful.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Once your withdrawal request reaches us, processing based on your consent is stopped. Processing based on other legal grounds, such as legitimate interest or performance of the contract, may continue as permitted by law. You can also object by e-mail to processing based on legitimate interest under KVKK Art. 11.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "resit-olmayanlar",
+      "heading": "7. Users aged 15 to 17",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "People under 15 cannot sign up for Chaput. Users aged 15 to 17 are minors and are deemed to use the service with their parents' or guardians' knowledge. Parents or guardians can request withdrawal of consent on behalf of their child at [hello@goktigin.com](mailto:hello@goktigin.com). For child safety matters, see the [Child Safety Standards](doc:children) document.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "iletisim",
+      "heading": "8. Your rights and contact",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Your rights under KVKK Art. 11 (such as access to, correction, deletion of and objection to your data) are explained in the [KVKK Privacy Notice](doc:kvkk).",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Under the Communiqué on the Procedures and Principles of Applications to the Data Controller, you can submit your request in the following ways:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "In writing, to our company address (Pınarbaşı Mah. Hürriyet Cad. Akdeniz Üniversitesi Uluğbey Ar-Ge 2 No: 3A İç Kapı No: B103 Konyaaltı / Antalya),",
+            "By registered electronic mail (KEP), secure electronic signature or mobile signature,",
+            "From the e-mail address you previously gave Chaput and that is registered in our system, to [hello@goktigin.com](mailto:hello@goktigin.com)."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "We will resolve your request free of charge as soon as possible depending on its nature, and within **30 days** at the latest. If the action requires an additional cost, a fee may be charged according to the tariff set by the Board.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    }
+  ]
+}

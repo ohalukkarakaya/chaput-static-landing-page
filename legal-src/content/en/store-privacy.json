@@ -1,0 +1,703 @@
+{
+  "title": "App Store Privacy Summaries",
+  "description": "Summary of Chaput's App Store and Google Play privacy disclosures: data collected, tracking, sharing, security and deletion.",
+  "summary": "This page is a public summary of the information entered in the App Store \"App Privacy\" and Google Play \"Data safety\" forms for the Chaput mobile app. It is for users, parents and store reviewers who want to check the statements on the store pages. The Privacy Policy and the KVKK Privacy Notice explain in detail how your data is processed.",
+  "highlights": [
+    "This page summarizes the store forms; the detailed and governing text is the Privacy Policy.",
+    "We do not collect camera, microphone, GPS location, contacts or phone numbers.",
+    "Because Chaput uses Meta, TikTok, Snap and Apple Search Ads to measure its own campaigns, \"tracking\" is marked in the store forms.",
+    "On iOS, access to the advertising identifier (IDFA) and tracking by the Meta and TikTok SDKs depend on ATT permission; your e-mail is sent to Snap only as a SHA-256 hash.",
+    "Data is encrypted in transit with TLS, and Chaput does not sell personal data.",
+    "You can delete your account immediately in the app or request deletion by e-mail."
+  ],
+  "sections": [
+    {
+      "id": "kapsam",
+      "heading": "1. Purpose and scope of this page",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "This page is a public summary of the information that GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ (\"Chaput\" or \"we\") has entered for the Chaput mobile app in the \"App Privacy\" section of the Apple App Store and the \"Data safety\" form on Google Play.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Our goal is to show that the statements you see on the store page match our legal documents. The main text explaining how your data is processed is the [Privacy Policy](doc:privacy). For legal grounds, retention periods and your rights, see the [KVKK Privacy Notice](doc:kvkk).",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "note",
+          "text": "If this summary differs from the Privacy Policy or the KVKK Privacy Notice, the detailed documents prevail.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "This summary covers only the mobile app. For measurement on the chaput.app website, see the [Website Cookie and Local Storage Notice](doc:cookies). The terms of the LinkUp plugin, which lets you manage listings through ChatGPT, are published on a [separate page](https://chaput.app/chatgpt-legal/).",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "toplanmayanlar",
+      "heading": "2. Data we do not collect",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The Chaput app does not collect the following data and does not ask for device permissions for it:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Camera images, microphone or audio recordings. Photos are only the images you choose from your gallery.",
+            "GPS or device location. Your city is the one you pick from a list in the app.",
+            "Contacts (address book).",
+            "Phone number.",
+            "Face scans, selfies or ID document verification.",
+            "Credit card and bank details. Apple and Google take payments; this information is not passed to Chaput.",
+            "Health and fitness data."
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "veri-ozeti",
+      "heading": "3. Summary of data types collected",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The table below shows, in plain language, the data types we declare in the store forms. \"Tracking\" is explained in [Section 6](doc:store-privacy#izleme). The \"Required\" column shows whether the data is needed to use the service, or is collected only when you use a feature or give permission.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Data type",
+            "Collected",
+            "Used for tracking",
+            "Purpose",
+            "Shared",
+            "Required"
+          ],
+          "rows": [
+            [
+              "E-mail address",
+              "Yes",
+              "Yes, sent to Snap only as a SHA-256 hash (an irreversible digest)",
+              "Account creation, sending login codes (OTP), account and approval e-mails, security, ad measurement",
+              "Yes: e-mail delivery provider; ad measurement provider (Snap) in hashed form",
+              "Required"
+            ],
+            [
+              "Full name and username",
+              "Yes",
+              "No",
+              "Account, profile, display to other users, security",
+              "No (only service providers working on our behalf)",
+              "Required"
+            ],
+            [
+              "Gender and date of birth",
+              "Yes",
+              "No",
+              "Age limit check, admission and account approval process, listing audience",
+              "No",
+              "Required"
+            ],
+            [
+              "Profile photo and gallery photos (up to 4)",
+              "Yes",
+              "No",
+              "Profile; approval process for male accounts",
+              "No",
+              "Profile photo and at least 1 gallery photo required"
+            ],
+            [
+              "Bio and social media links",
+              "Yes",
+              "No",
+              "Profile",
+              "No",
+              "Optional"
+            ],
+            [
+              "City preference (chosen from a list)",
+              "Yes",
+              "No",
+              "Discovery, profile suggestions, listings",
+              "No",
+              "Optional on profile; needed to post a listing"
+            ],
+            [
+              "Chaputs, replies, GIFs, whispers and likes",
+              "Yes",
+              "No",
+              "Core app function",
+              "No",
+              "If you use the feature"
+            ],
+            [
+              "Listings, listing photos, listing application messages, saved listings",
+              "Yes",
+              "No",
+              "Listings feature; public web page for the listing",
+              "No (the listing web page is public; the owner's identity is not shown)",
+              "Optional"
+            ],
+            [
+              "Mini game data (Rock-Paper-Scissors, Code Hunt, tasks, streaks, rewards)",
+              "Yes",
+              "No",
+              "Running games and rewards",
+              "No",
+              "Optional"
+            ],
+            [
+              "Social interactions (follows, follow requests, blocks, restrictions, view and read receipts, invite links)",
+              "Yes",
+              "No",
+              "App function, security",
+              "No",
+              "Automatic while using the app"
+            ],
+            [
+              "App usage and analytics events (Firebase Analytics)",
+              "Yes",
+              "No",
+              "Measuring and improving how the app is used",
+              "No (Google Firebase works on our behalf)",
+              "Automatic"
+            ],
+            [
+              "Ad measurement and attribution events (install, sign-up, login, purchase; Apple Search Ads attribution token; Android install referrer)",
+              "Yes",
+              "Yes",
+              "Measuring Chaput campaigns, preventing fraud",
+              "Yes: Meta, TikTok, Snap, Apple",
+              "Automatic; on iOS, use of the advertising identifier (IDFA) depends on ATT permission"
+            ],
+            [
+              "App device ID, IDFV and push token",
+              "Yes",
+              "IDFV may be sent to Snap for ad attribution",
+              "Session and device management, security, sending notifications, ad attribution",
+              "Yes: notification infrastructure (Firebase); Snap for IDFV",
+              "Device ID automatic; push token depends on notification permission"
+            ],
+            [
+              "Advertising identifier (iOS IDFA, Android advertising ID)",
+              "Only if ATT permission is given on iOS or Android device settings allow it",
+              "Yes",
+              "Ad measurement and attribution",
+              "Yes: ad measurement providers",
+              "Optional"
+            ],
+            [
+              "IP address and browser/device information (user agent)",
+              "Yes",
+              "Sent to Snap for attribution",
+              "Security, abuse prevention, legal logging obligations, ad attribution",
+              "Yes: Snap; competent authorities if they request it",
+              "Automatic"
+            ],
+            [
+              "Purchase history (subscription, credits, renewal, cancellation and refund status)",
+              "Yes",
+              "Yes; purchase events may be reported for ad measurement",
+              "Verifying purchases, granting entitlements, restoring, ad measurement",
+              "Yes: RevenueCat, Apple, Google; ad measurement providers",
+              "If you make a purchase"
+            ],
+            [
+              "Report and moderation records",
+              "Yes",
+              "No",
+              "Safety and moderation",
+              "No; to competent authorities where legally required",
+              "If you report or are reported"
+            ],
+            [
+              "Feedback (screenshot, e-mail, device model, operating system, app version)",
+              "Yes",
+              "No",
+              "Support and bug fixing",
+              "No",
+              "Optional"
+            ],
+            [
+              "Account deletion reason",
+              "Yes",
+              "No",
+              "Deletion process, improving the service, defending against legal claims",
+              "No",
+              "Required when deleting your account"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Chaput works through accounts. For this reason, the data in the table is declared in the App Store form as \"Data Linked to You\". Data used for tracking is also shown in the \"Data Used to Track You\" section.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "magaza-kategorileri",
+      "heading": "4. Mapping to store categories",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Apple and Google ask for data types under their own category names. The table below shows which category each type of Chaput data is declared under.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Chaput data",
+            "App Store category",
+            "Google Play category"
+          ],
+          "rows": [
+            [
+              "E-mail address",
+              "Contact Info > Email Address",
+              "Personal info > Email address"
+            ],
+            [
+              "Full name",
+              "Contact Info > Name",
+              "Personal info > Name"
+            ],
+            [
+              "Username, account ID",
+              "Identifiers > User ID",
+              "Personal info > User IDs"
+            ],
+            [
+              "Gender, date of birth",
+              "Other Data",
+              "Personal info > Other info"
+            ],
+            [
+              "Social media links",
+              "Contact Info > Other User Contact Info",
+              "Personal info > Other info"
+            ],
+            [
+              "Selected city",
+              "Location > Coarse Location",
+              "Location > Approximate location"
+            ],
+            [
+              "Profile, gallery, listing and feedback images",
+              "User Content > Photos or Videos",
+              "Photos and videos > Photos"
+            ],
+            [
+              "Chaputs, replies, whispers, listing application messages",
+              "User Content > Emails or Text Messages; Other User Content",
+              "Messages > Other in-app messages"
+            ],
+            [
+              "Bio, listing texts",
+              "User Content > Other User Content",
+              "App activity > Other user-generated content"
+            ],
+            [
+              "Mini game data",
+              "User Content > Gameplay Content",
+              "App activity > Other actions"
+            ],
+            [
+              "Reports and feedback",
+              "User Content > Customer Support",
+              "App activity > Other user-generated content"
+            ],
+            [
+              "Follows, likes, views, analytics events",
+              "Usage Data > Product Interaction",
+              "App activity > App interactions"
+            ],
+            [
+              "Ad attribution events",
+              "Usage Data > Advertising Data",
+              "App activity > App interactions"
+            ],
+            [
+              "App device ID, IDFV, advertising ID, push token",
+              "Identifiers > Device ID",
+              "Device or other IDs"
+            ],
+            [
+              "Purchase history",
+              "Purchases > Purchase History",
+              "Financial info > Purchase history"
+            ],
+            [
+              "Device model, operating system, app version",
+              "Diagnostics > Other Diagnostic Data",
+              "App info and performance > Diagnostics"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "amaclar",
+      "heading": "5. How processing purposes map to the stores",
+      "blocks": [
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Purpose at Chaput",
+            "App Store purpose",
+            "Google Play purpose"
+          ],
+          "rows": [
+            [
+              "Account creation, login and profile management",
+              "App Functionality",
+              "Account management"
+            ],
+            [
+              "Running features such as chaputs, replies, listings, mini games and notifications",
+              "App Functionality",
+              "App functionality"
+            ],
+            [
+              "Measuring and improving app usage",
+              "Analytics",
+              "Analytics"
+            ],
+            [
+              "Suggested profiles and city-based content",
+              "Product Personalization",
+              "Personalization"
+            ],
+            [
+              "Measuring and attributing Chaput's own promotional campaigns",
+              "Developer's Advertising or Marketing",
+              "Advertising or marketing"
+            ],
+            [
+              "Security, moderation, fraud prevention, legal obligations",
+              "App Functionality",
+              "Fraud prevention, security, and compliance"
+            ],
+            [
+              "Service e-mails such as login codes, account approval and application deadlines",
+              "App Functionality",
+              "Developer communications"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "izleme",
+      "heading": "6. Tracking and ad measurement",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Under Apple's definition, **tracking** means linking data collected in the app with data owned by other companies for advertising or ad measurement. The tools Chaput uses to measure its own promotional campaigns can fall under this definition, so tracking is marked in the store forms.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "**Meta and TikTok SDKs:** They send app events such as install, app open, sign-up and purchase, along with basic device information, for campaign measurement. Advertising ID collection is turned off in the Meta SDK.",
+            "**Snap Conversions API (server-side):** It sends install, sign-up, login and purchase events; your e-mail address hashed with SHA-256; the IDFV (a device identifier specific to the app developer); IP address; user agent; and the IDFA only if ATT permission is given.",
+            "**Apple Search Ads:** Through Apple's AdServices framework, an attribution token is used to show whether the app was installed from an Apple Search Ads campaign.",
+            "**Android:** The Google Play install referrer is used, and the Android advertising ID is used if device settings allow it."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "In the App Store form, the data types used for tracking are: Email Address (hashed), Device ID, Purchase History, Product Interaction and Advertising Data.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "note",
+          "text": "On iOS, access to the advertising identifier (IDFA) and tracking by the Meta and TikTok SDKs depend on the \"Allow Apps to Request to Track\" (ATT) permission. The app asks for this permission after the intro screens. You can turn it off at any time in Settings > Privacy & Security > Tracking.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "On Android, you can reset or delete your advertising ID in your device settings under Privacy > Ads. Menu names may vary by device.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "The primary legal ground for this processing is **legitimate interest** under Article 5(2)(f) of Law No. 6698 on the Protection of Personal Data (KVKK) (measuring promotion and ad spending, improving the service, preventing fraud). For technical data needed to run the service, Article 5(2)(c) KVKK (performance of a contract) is a supporting ground. The [Explicit Consent Statement](doc:consent) is a precautionary additional basis for cases where these grounds do not apply. You can object to processing based on legitimate interest by writing to [hello@goktigin.com](mailto:hello@goktigin.com). Details are in the [KVKK Privacy Notice](doc:kvkk).",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "paylasim",
+      "heading": "7. Parties data is transferred to",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Under Google Play's definition, transfers to providers that work only on our behalf and under our instructions do not count as \"sharing\". We do mark transfers to ad measurement providers as sharing in the form.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Recipient",
+            "Role",
+            "Data transferred"
+          ],
+          "rows": [
+            [
+              "Apple (App Store, Apple Search Ads)",
+              "App distribution, payment, campaign attribution",
+              "Purchase information, attribution token"
+            ],
+            [
+              "Google (Google Play, Firebase Analytics, Firebase Cloud Messaging)",
+              "App distribution, payment, analytics, sending notifications",
+              "Purchase information, usage events, app and device identifiers, push token"
+            ],
+            [
+              "RevenueCat",
+              "Purchase verification and subscription management",
+              "App user ID, purchase and subscription status"
+            ],
+            [
+              "Meta, TikTok",
+              "Ad measurement and attribution (SDK)",
+              "App events, device information, advertising ID if permission and settings allow"
+            ],
+            [
+              "Snap",
+              "Ad measurement and attribution (server-side)",
+              "App events, hashed e-mail, IDFV, IP address, user agent, IDFA if ATT permission is given"
+            ],
+            [
+              "Resend",
+              "E-mail delivery",
+              "E-mail address, content of login codes and account notices"
+            ],
+            [
+              "Cloudflare",
+              "Web infrastructure (public listing pages, share previews)",
+              "Public listing information, connection data"
+            ],
+            [
+              "OpenAI (ChatGPT, LinkUp)",
+              "Only listing actions you start yourself",
+              "Information about your listings; contact details are masked"
+            ],
+            [
+              "Competent public authorities",
+              "Legal obligation",
+              "Information requested through a proper legal request"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Some of these providers process data abroad. For transfers abroad, we rely on the appropriate safeguards under Article 9 KVKK, in particular the standard contract announced by the Personal Data Protection Board and its notification to the Authority. In exceptional cases where this is not possible, the occasional transfer cases in Article 9(6) and your explicit consent are additional grounds. For details, see the [KVKK Privacy Notice](doc:kvkk).",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Chaput does not sell personal data.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "gorunurluk",
+      "heading": "8. Information visible to other users and the public",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Store forms do not count other users under \"sharing\". Still, it is important that you know which information is visible to whom:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "**Profile:** Your name, username, profile photo, tree, bio and links are visible to other users. You can make your profile private and approve follow requests.",
+            "**Chaput conversations:** Users who follow at least one of the two profiles can see them. In a secret chaput, the sender's identity is visible only to the recipient. Whispers are visible only to the two parties.",
+            "**Account approval:** For male accounts, profile and gallery photos are shown to verified female reviewers during the approval process. Details: [Admission and Account Approval](doc:admission).",
+            "**Listings:** They are published on public web pages on chaput.app and may appear in search engines. The listing owner's identity is not shown, contact details in the description are masked, and photos are shown at preview size. Listings aimed only at women or only at men also appear on the web. Details: [Listing Rules](doc:listings).",
+            "**Blocking and restricting:** People you block cannot see your profile or your content."
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "guvenlik",
+      "heading": "9. Security practices",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Data traffic between the app and our servers is encrypted in transit (HTTPS/TLS).",
+            "Login is passwordless: a 6-digit one-time code valid for 10 minutes is sent to your e-mail, with a maximum of 5 attempts.",
+            "Sessions are managed with short-lived access tokens; sign-up and login attempts are rate-limited.",
+            "Access to the admin panel is based on roles and permissions; only authorized team members can take actions such as reviewing reports and banning accounts."
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "silme",
+      "heading": "10. Account and data deletion",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "You can delete your account in the app using the account deletion steps in **Settings**. You will be asked to write a short reason for deleting. Deletion happens immediately and cannot be undone. If you want a reversible option instead, you can freeze your account.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "If you cannot access the app, you can request deletion by writing to [hello@goktigin.com](mailto:hello@goktigin.com) from the e-mail address registered on Chaput.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "After deletion, some limited records are kept: the deletion record (e-mail, name, gender, deletion reason) for up to 2 years; subscription and credit information for up to 1 year so it can be restored with the same e-mail; and the e-mail and username block for banned accounts for as long as the ban lasts. Payment and billing records are kept by Apple, Google and the payment infrastructure. Retention obligations under the law remain reserved. Where a crime is suspected, the necessary information may be kept to be passed to the competent authorities. Full details: [Account and Data Deletion](doc:deletion).",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "haklar",
+      "heading": "11. Your rights and the controls you have",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "On iOS, you can turn off ATT permission in Settings > Privacy & Security > Tracking.",
+            "On Android, you can reset or delete your advertising ID.",
+            "You can turn off notification permission in your device settings.",
+            "You can limit or remove gallery access permission in your device settings.",
+            "You can use your rights under Article 11 KVKK, including the right to object to processing based on legitimate interest."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "You can send your KVKK request, in line with the Communiqué on the Procedures and Principles for Applications to the Data Controller, from the e-mail address registered on Chaput to [hello@goktigin.com](mailto:hello@goktigin.com), or in writing to the company address. Requests are answered within 30 days at the latest. Details: [KVKK Privacy Notice](doc:kvkk).",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "yas",
+      "heading": "12. Age limit",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "People under 15 cannot register on Chaput. Users aged 15 to 17 are minors and are considered to use the service with the knowledge of their parents or guardians. You can send child safety reports to [child-safety@goktigin.com](mailto:child-safety@goktigin.com). Details: [Child Safety Standards](doc:children).",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "guncelleme",
+      "heading": "13. Updates",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "When a new data type, permission or third-party service is added to the app, we update the store forms and this page together. Material changes to the privacy documents are announced in advance as described in the [User Agreement](doc:terms).",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "iletisim",
+      "heading": "14. Data controller and contact",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Company name: GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ",
+            "Address: Pınarbaşı Mah. Hürriyet Cad. Akdeniz Üniversitesi Uluğbey Ar-Ge 2 No: 3A İç Kapı No: B103 Konyaaltı / Antalya",
+            "MERSIS No: 0406072354000001",
+            "Tax No: 4060723540",
+            "E-mail: [hello@goktigin.com](mailto:hello@goktigin.com)",
+            "Child safety: [child-safety@goktigin.com](mailto:child-safety@goktigin.com)",
+            "Website: [https://chaput.app](https://chaput.app)"
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    }
+  ]
+}

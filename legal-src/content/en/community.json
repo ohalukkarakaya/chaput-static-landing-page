@@ -1,0 +1,573 @@
+{
+  "title": "Community Guidelines",
+  "description": "Chaput Community Guidelines: rules for chaputs, replies, whispers, listings and admission approval, plus reporting, enforcement and appeals.",
+  "summary": "This document explains the rules you must follow on Chaput: when leaving a chaput, writing a reply, posting a listing, playing mini games and taking part in admission approval. It is written for everyone who uses the app and the listing pages on chaput.app. It also covers the penalties that may apply when the rules are broken, and how to report and appeal.",
+  "highlights": [
+    "Harassment, repeatedly sending chaputs, threats and hate speech are not allowed.",
+    "Nudity and explicit sexual content cannot be shared. We have zero tolerance for content that sexualizes minors.",
+    "The same rules apply to whispers and secret chaputs, and this content can be reported.",
+    "Listings must be real. No payments are made through Chaput; do not send a deposit before seeing the home.",
+    "You can report violations from a profile, chaput, comment, message or listing, and you can block the person.",
+    "You can appeal enforcement decisions at hello@goktigin.com; appeals are reviewed within 14 days."
+  ],
+  "sections": [
+    {
+      "id": "kapsam",
+      "heading": "1. What these guidelines cover",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "On Chaput, people read and reply to chaputs left on profile trees, post listings and play mini games. These guidelines explain how we treat each other in these spaces. Our goal is to keep a respectful environment where everyone, and young women in particular, feels safe.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "The guidelines apply in all of the following areas:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Profile information, username, bio, profile and gallery photos",
+            "Profile tree, chaputs, replies, comments and GIFs",
+            "Secret chaputs, super chaputs and whispers",
+            "Listings and listing application conversations",
+            "Mini games and invite links",
+            "The admission approval process for male users"
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "The Community Guidelines are part of the [Terms of Use](doc:terms). Details specific to listings are in the [Listing Rules](doc:listings), and how reports are reviewed is explained on the [Content Moderation and Complaints](doc:moderation) page. You are free to share different opinions and to criticize. These guidelines deal with content and behavior that harms people.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "taciz",
+      "heading": "2. Harassment and persistent pursuit",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Humiliating, frightening or constantly bothering someone, or forcing them into contact they do not want, is not allowed. If a person does not reply, has blocked you, restricted you or unfollowed you, respect that decision. The following are examples of breaking this rule:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Reopening an unanswered or archived chaput again and again using revival credits.",
+            "Sending chaputs, secret chaputs or whispers to the same person one after another.",
+            "After being blocked, trying to reach the same person through another account, a friend's account or a listing conversation.",
+            "Making degrading comments about a person's looks, body, clothing, relationships or private life.",
+            "Singling a person out as a target or encouraging others to harass them as a group.",
+            "Finding and following a person outside the app (at school, at work, on social media) or hinting that you will."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "If you feel uncomfortable, you can block or restrict the person and report the behavior to us. The reporting steps are explained in [section 15](doc:community#bildirme).",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "cinsel-icerik",
+      "heading": "3. Sexual content and nudity",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Chaput is a social network that can be used from age 15. For this reason, nudity and explicit sexual content cannot be shared anywhere on it. Examples:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Photos, GIFs and texts that contain nudity or sexual activity.",
+            "Sending sexual chaputs, replies or whispers when the other person does not want them.",
+            "Asking for photos, pushing someone into sexual conversation, or offering credits, money or gifts in exchange for this.",
+            "Offering or seeking sexual services, or sharing links that lead to them.",
+            "Sharing someone else's intimate images without their permission, or threatening to share them. This behavior may be a crime and may lead to the account being permanently closed."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "What you wear is your choice. Swimsuit or everyday photos are not covered by this rule. The rule is about nudity, explicit sexual content and sexual contact without consent.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "resit-olmayanlar",
+      "heading": "4. Protecting minors",
+      "blocks": [
+        {
+          "type": "note",
+          "text": "We apply **zero tolerance** to any content or behavior that sexualizes minors. When such content is found, the account may be permanently closed and the matter may be reported to the competent authorities.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Chaput is for people aged 15 and over. Users aged 15 to 17 are minors and have extra legal protection. The following are strictly forbidden:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Images, GIFs and texts that show anyone under 18 in a sexual, obscene or sexualizing way.",
+            "Sending sexual messages to a minor user, asking them for photos, or trying to start a romantic or sexual relationship with them.",
+            "Gaining a child's trust to prepare them for abuse (grooming), or pressuring them to meet outside the platform.",
+            "Opening an account while under 15, or entering a false age."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "If you think a child is in danger, report the content in the app and write to [child-safety@goktigin.com](mailto:child-safety@goktigin.com). In an emergency, call 112. Details are on the [Child Safety Standards](doc:children) page.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "nefret-soylemi",
+      "heading": "5. Hate speech and discrimination",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Humiliating or targeting people or groups, or stirring up hostility against them, because of their ethnic origin, language, religion or belief, gender, sexual orientation, disability, age, hometown or similar characteristics is not allowed. Examples:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Statements comparing a group to animals, diseases or filth.",
+            "Posts calling for exclusion of, violence against or discrimination against a group.",
+            "Degrading nicknames and stereotypes used as insults."
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "siddet",
+      "heading": "6. Violence, threats and self-harm",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Threatening to harm a person or their loved ones.",
+            "Praising or calling for violence, or spreading propaganda for terrorist organizations.",
+            "Sharing shocking images of blood, injury or death for no purpose.",
+            "Encouraging self-harm, suicide or harmful eating behaviors, describing methods, or steering someone toward them."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Sharing that you are going through a hard time is not forbidden. If you come across such a post, do not mock it. If you are worried about the person's safety, report the content to us.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "note",
+          "text": "If you or someone else is in immediate danger, call the **112 Emergency Call Center** right away. In cases of violence or neglect, you can get support from the **ALO 183** Social Support Line, and you can quickly alert the police with the **KADES** app. Chaput does not provide an emergency service.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "mahremiyet",
+      "heading": "7. Personal information, photos and screenshots",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Doxxing means spreading information that identifies a person or lets others reach them, without their permission. Doxxing and sharing without permission are not allowed on Chaput. Examples:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Sharing someone else's home address, phone number, school, workplace, ID number, license plate or bank details.",
+            "Using someone else's photo in a profile, chaput, reply or listing without their permission.",
+            "Spreading screenshots of a whisper, secret chaput or listing conversation to expose or humiliate someone.",
+            "Saving, sharing or mocking candidate photos you see during admission approval."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Whether you share your own information is your decision. Still, we recommend that you do not share details such as your phone number, address or school in places everyone can see. How your personal data is processed is explained in the [Privacy Policy](doc:privacy).",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "fisilti-gizli-chaput",
+      "heading": "8. Whispers and secret chaputs",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Regular chaput conversations can be seen by people who follow at least one of the two sides. In a secret chaput, the sender's identity is shown only to the recipient. Whispers are visible to no one except the two people in the conversation. These options give you a more controlled space for sharing, and the rules apply here just the same. The following are not allowed:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Sending insults, threats or sexual content through a secret chaput or whisper because you think others will not see it.",
+            "Repeatedly trying to reach someone who has not replied or has blocked you by using secret chaputs.",
+            "Using information shared with you in confidence in a whisper as leverage against the person, or threatening to spread it."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Even though your identity is not shown to other users in a secret chaput, Chaput knows who you are. Whispers and secret chaputs can also be reported and may be reviewed during an investigation. Please also remember that we cannot technically stop the other person from taking screenshots. Choose what you share with this in mind.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "onay-sureci",
+      "heading": "9. Respecting the admission approval process",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Accounts of new male users are opened with the approval of three verified female users. This process exists for the safety of the community. Details are on the [Admission and Account Approval](doc:admission) page. Abusing the process is not allowed. Examples:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Trading approvals for money, credits, gifts or anything else in return (selling or buying votes).",
+            "Creating fake accounts or using other people's accounts to give or collect approvals.",
+            "Deliberately entering a false age or gender to get around the approval process.",
+            "Applying with photos that belong to someone else or do not reflect reality.",
+            "Sharing your invite link through persistent messages, pressure or threats, or bothering someone who does not approve you."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Users who give approvals are expected to assess candidates honestly. You do not have to approve someone you do not know or do not trust.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "ilanlar",
+      "heading": "10. Listings, scams and moving people off the platform",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Listings for roommates, homes for rent, events and game or sports partners must be real and up to date. Besides the app, listings may also appear on public pages on chaput.app. On these pages, the poster's identity is not shown and contact details are hidden. Details are in the [Listing Rules](doc:listings). The following are not allowed:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Posting a listing for a home, room or event that does not exist, or using photos that belong to someone else.",
+            "Creating a listing to collect advance payments called a down payment, deposit or reservation fee.",
+            "Knowingly giving false information about the price, location or content of a listing.",
+            "Humiliating or excluding a person or group in the listing text because of characteristics such as ethnic origin, religion, disability, sexual orientation or hometown.",
+            "In an application conversation, quickly moving the person to other platforms such as WhatsApp or Telegram and asking there for payment, ID photos or personal information.",
+            "Asking for an ID card, bank card details, a password or a verification code sent to someone's phone."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "You are free to choose who a listing is open to (women, men or everyone) and to state lifestyle preferences such as smoking, pets or tidiness. What is forbidden is language that humiliates or belittles people because of who they are.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "No payments are received or sent through Chaput. Prices in listings are for information only. Rentals and other agreements are made between the users involved.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "hesap-durustlugu",
+      "heading": "11. Fake accounts, impersonation, spam and account trading",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Creating an account that impersonates another person, brand or organization.",
+            "Creating a new account to get around a block, restriction or penalty.",
+            "Sending the same content to many people, flooding others with ads or links, or buying followers or engagement.",
+            "Using an account with bots, scripts or automated tools, or exploiting bugs in the app for personal gain.",
+            "Selling, renting or transferring accounts, usernames, credits or subscriptions.",
+            "Creating fake accounts to earn invite rewards, cheating in mini games such as rock-paper-scissors and the weekly code hunt, or using more than one account to collect rewards."
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "yasa-disi-icerik",
+      "heading": "12. Illegal goods, services and content",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Selling or brokering drugs, weapons, ammunition, explosives, prescription medicines, forged documents, or stolen or counterfeit products.",
+            "Directing people to illegal betting, gambling or schemes such as pyramid schemes.",
+            "Sharing copyrighted content without the rights holder's permission.",
+            "Sharing a username, profile name, bio, photo, chaput, reply, whisper, listing or any other content that insults, curses or degrades the memory of Gazi Mustafa Kemal Atatürk. Such content may be a crime under Law No. 5816 on Crimes Committed Against Atatürk.",
+            "Other content that is a crime under Turkish law."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "When such content targeting Atatürk's memory is found, the account may be permanently closed and the matter may be reported to the competent authorities.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "yaniltici-bilgi",
+      "heading": "13. Misleading information and false reports",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Giving false information about your age, identity or intentions to deceive others.",
+            "Knowingly spreading false information that could harm health, safety or a person's reputation.",
+            "Filing untrue reports to punish or silence someone."
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "bulusma-guvenligi",
+      "heading": "14. Safety tips for meeting in person",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "If you are going to meet someone in person whom you met for a roommate search, an event or sports, these tips will help you protect yourself:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Hold the first meeting in a busy, public place.",
+            "Tell someone you trust where you are going, who with and when. If possible, take someone with you when viewing a home.",
+            "Do not pay a down payment or deposit before seeing the home and the landlord and signing a written rental agreement.",
+            "Do not share your ID photo, bank password or verification codes sent to your phone with anyone.",
+            "Keep conversations inside Chaput as much as you can. That way, if a problem comes up, you can report the content to us.",
+            "End the meeting as soon as you feel uncomfortable. You do not owe anyone an explanation.",
+            "In danger, call 112. You can install the KADES app on your phone in advance."
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "bildirme",
+      "heading": "15. How to report violations",
+      "blocks": [
+        {
+          "type": "ol",
+          "text": "",
+          "items": [
+            "Open the report option on the profile, chaput, comment, message or listing you want to report.",
+            "Choose a reason: spam, harassment, hate, violence, impersonation, scam or other.",
+            "If you like, add a description of up to 500 characters. A short note on what happened makes the review easier."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "After reporting, you can block or restrict the person. If you cannot access the app, you can write to [hello@goktigin.com](mailto:hello@goktigin.com). For reports about child safety, use [child-safety@goktigin.com](mailto:child-safety@goktigin.com). How reports are reviewed is explained on the [Content Moderation and Complaints](doc:moderation) page.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "yaptirimlar",
+      "heading": "16. What happens when the rules are broken",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "We review reports and content we detect ourselves. When deciding on a penalty, we consider how serious the violation is, whether it has been repeated, whether it was intentional, and the harm it caused to others, especially minors. Penalties are usually applied step by step. A single serious violation can lead directly to the heaviest penalty.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Penalty",
+            "What it means",
+            "When it may apply"
+          ],
+          "rows": [
+            [
+              "Content removal",
+              "A chaput, reply, photo or listing that breaks the rules may be removed.",
+              "For one-off or minor violations."
+            ],
+            [
+              "Warning",
+              "You may be told which rule you broke.",
+              "For first and minor violations, usually together with content removal."
+            ],
+            [
+              "Restriction",
+              "Your account and content may be hidden from other users, or your use of some features may be limited.",
+              "For repeated violations, spam and fake engagement."
+            ],
+            [
+              "Suspension",
+              "Your access to your account may be temporarily stopped.",
+              "For violations that continue despite a warning, or moderately serious violations."
+            ],
+            [
+              "Permanent closure and block list",
+              "The account and its content may be permanently deleted. The e-mail address, username and full name may be added to a block list, and no new account can be opened with this information.",
+              "For serious or ongoing violations, such as sexualizing minors, sharing intimate images, serious threats, scams and insulting Atatürk's memory."
+            ],
+            [
+              "Reporting to authorities",
+              "Content that may be a crime and related information may be shared with the competent authorities in line with the law.",
+              "In cases such as child abuse, serious threats and scams, and when competent authorities make lawful requests."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Where a crime is suspected, the necessary information may be kept, within the limits of the law, so it can be passed to the competent authorities. Which records are kept after an account is closed is explained on the [Account and Data Deletion](doc:deletion) page.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Credits and subscription benefits on a permanently closed account can no longer be used. Because subscriptions are renewed by the Apple App Store or Google Play, you must cancel automatic renewal separately in your store account. Your legal rights regarding purchases are preserved; details are on the [Subscription and Purchase Terms](doc:subscriptions) and [Refund and Cancellation Policy](doc:refunds) pages.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "itiraz",
+      "heading": "17. Appealing a decision",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "If you think a penalty was a mistake, you can send an e-mail to [hello@goktigin.com](mailto:hello@goktigin.com). In your e-mail, include your username, the e-mail address registered to your account, the decision you are appealing and your reasons. Appeals are reviewed within 14 days. There is no separate appeals section inside the app. Details of the process are on the [Content Moderation and Complaints](doc:moderation) page.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "iletisim",
+      "heading": "18. Contact",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Company name: GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ",
+            "Address: Pınarbaşı Mah. Hürriyet Cad. Akdeniz Üniversitesi Uluğbey Ar-Ge 2 No: 3A İç Kapı No: B103 Konyaaltı / Antalya",
+            "MERSIS No: 0406072354000001",
+            "Tax No: 4060723540",
+            "E-mail: [hello@goktigin.com](mailto:hello@goktigin.com)",
+            "Child safety: [child-safety@goktigin.com](mailto:child-safety@goktigin.com)",
+            "Website: [https://chaput.app](https://chaput.app)"
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    }
+  ]
+}

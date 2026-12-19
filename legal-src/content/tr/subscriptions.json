@@ -1,0 +1,606 @@
+{
+  "title": "Abonelik ve Satın Alma Şartları",
+  "description": "Chaput Plus ve Pro abonelikleri, krediler, otomatik yenileme, iptal, geri yükleme, cayma hakkı ve şikâyet yollarına ilişkin satın alma şartları.",
+  "summary": "Bu belge, Chaput uygulamasında satın alınabilen Plus ve Pro aboneliklerinin ve kredilerin şartlarını anlatır. Ödeme, otomatik yenileme, iptal, geri yükleme, cayma hakkı ve şikâyet yollarını açıklar. Satın alma yapan veya yapmayı düşünen tüm kullanıcılar içindir.",
+  "highlights": [
+    "Ödemeler Apple App Store veya Google Play üzerinden yapılır; kart bilgilerinizi görmeyiz.",
+    "Abonelikler, dönem bitmeden en az 24 saat önce mağazadan iptal edilmezse otomatik olarak yenilenir.",
+    "Uygulamayı silmek ya da Chaput hesabınızı silmek aboneliği iptal etmez; iptal mağazadan yapılır.",
+    "Harcanan krediler geri alınamaz, nakde çevrilemez ve başkasına devredilemez.",
+    "Anında kullanıma açılan dijital ürünlerde cayma hakkı yoktur, ancak ayıplı hizmete ilişkin yasal haklarınız saklıdır.",
+    "Para iadesi talepleri Apple veya Google Play'in iade süreciyle yürür."
+  ],
+  "sections": [
+    {
+      "id": "kapsam",
+      "heading": "1. Kapsam ve taraflar",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Bu şartlar, Chaput mobil uygulamasında satın alabileceğiniz abonelikleri ve kredileri düzenler. Chaput'u kullanmanıza ilişkin genel kurallar [Kullanıcı Sözleşmesi](doc:terms)'nde yer alır. Bu belge, satın almalar konusunda o sözleşmenin bir parçasıdır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Hizmeti sunan taraf aşağıdaki şirkettir. Bu belgede Chaput veya biz dediğimizde bu şirketi kastediyoruz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Bilgi",
+            "Değer"
+          ],
+          "rows": [
+            [
+              "Unvan",
+              "GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ"
+            ],
+            [
+              "Adres",
+              "Pınarbaşı Mah. Hürriyet Cad. Akdeniz Üniversitesi Uluğbey Ar-Ge 2 No: 3A İç Kapı No: B103 Konyaaltı / Antalya"
+            ],
+            [
+              "MERSİS No",
+              "0406072354000001"
+            ],
+            [
+              "Vergi No",
+              "4060723540"
+            ],
+            [
+              "E-posta",
+              "[hello@goktigin.com](mailto:hello@goktigin.com)"
+            ],
+            [
+              "Web sitesi",
+              "[chaput.app](https://chaput.app)"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Ödemeyi Apple App Store veya Google Play tahsil eder. Bu mağazalar satın alma sırasında kendi kullanım koşullarını da uygular.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "urunler",
+      "heading": "2. Satın alınabilen ürünler",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Chaput'ta iki tür dijital ürün vardır. **Abonelikler**, belirli bir süre boyunca geçerli olan ve otomatik olarak yenilenen planlardır. **Krediler** ise bir kez kullanıldığında harcanan tekil haklardır. Hesap açmak ve temel özellikleri kullanmak ücretsizdir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Chaput, bir profilin ağacına bırakılan ve bir konuşma başlatan tek cümlelik mesajdır. Abonelik planlarının sağladığı haklar şunlardır:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Özellik",
+            "Ücretsiz",
+            "Chaput Plus",
+            "Chaput Pro"
+          ],
+          "rows": [
+            [
+              "Süre seçenekleri",
+              "Yok",
+              "Aylık",
+              "Aylık veya yıllık"
+            ],
+            [
+              "Günlük yeni chaput başlatma (erkek kullanıcılar)",
+              "Günde 1",
+              "Günde 5",
+              "Sınırsız"
+            ],
+            [
+              "Günlük yeni chaput başlatma (kadın kullanıcılar)",
+              "Sınırsız ve ücretsiz",
+              "Sınırsız ve ücretsiz",
+              "Sınırsız ve ücretsiz"
+            ],
+            [
+              "Abonelik başladığında verilen hediye krediler",
+              "Yok",
+              "2 gizli, 1 özel, 10 fısıltı",
+              "5 gizli, 4 özel, 30 fısıltı"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Kadın kullanıcılar için yeni chaput başlatma her planda ücretsiz ve sınırsızdır. Bu nedenle abonelik onlara ek başlatma hakkı sağlamaz. Satın almadan önce plan ekranında gösterilen avantajları kontrol etmenizi öneririz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Bir chaput konuşmasını, iki profilden en az birini takip eden kullanıcılar görebilir. Gizli chaput ve fısıltı bu görünürlüğü sınırlar. Satın alınabilen krediler şunlardır:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Kredi",
+            "Ne işe yarar",
+            "Paket seçenekleri (adet)"
+          ],
+          "rows": [
+            [
+              "Bağlama",
+              "Günlük ücretsiz başlatma hakkınız bittiğinde yeni bir chaput başlatmanızı sağlar.",
+              "1, 5, 20"
+            ],
+            [
+              "Gizli chaput",
+              "Başlattığınız chaput'ta kimliğiniz yalnızca alıcıya görünür. Konuşmayı görebilen diğer kullanıcılar başlatanın kim olduğunu görmez.",
+              "1, 5, 20"
+            ],
+            [
+              "Özel chaput (Süper)",
+              "Özel olarak işaretlenen bir chaput başlatmanızı sağlar.",
+              "1, 5, 20"
+            ],
+            [
+              "Fısıltı",
+              "Konuşmaya yalnızca sizin ve karşı tarafın görebildiği bir mesaj eklemenizi sağlar. Konuşmayı görebilen diğer kullanıcılar bu mesajın içeriğini göremez.",
+              "1, 10, 30"
+            ],
+            [
+              "Canlandırma",
+              "24 saat içinde cevaplanmadığı için arşive alınan bir chaput'u yeniden açar.",
+              "1"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Günlük ücretsiz hakkınız bittiğinde bağlama kredisi yerine Code Hunt oyunundan kazandığınız ödülleri de kullanabilirsiniz (bkz. [Bölüm 8](doc:subscriptions#hediyeler)). Her ürünün güncel adı ve kapsamı satın alma ekranında ve mağaza sayfasında gösterilir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "fiyat",
+      "heading": "3. Fiyatlar ve ön bilgilendirme",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Bu belgede fiyat yazmıyoruz. Güncel fiyat, vergiler dahil toplam tutar, para birimi ve yenileme süresi satın alma ekranında ve mağaza sayfasında gösterilir. Fiyatlar, ülkenize ve mağaza hesabınızın bölgesine göre farklı olabilir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Mesafeli sözleşme, satıcı ile tüketicinin yüz yüze gelmeden, internet gibi uzaktan iletişim araçlarıyla kurduğu sözleşmedir. Satın almayı onaylamadan önce ekranda gösterilen ürün bilgileri, bu belge ve [Kullanıcı Sözleşmesi](doc:terms) birlikte ön bilgilendirmenizi oluşturur.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Ödeme makbuzu, mağaza tarafından mağaza hesabınıza kayıtlı e-posta adresine gönderilir. Satın alma geçmişinizi mağaza hesabınızdan görebilirsiniz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "odeme",
+      "heading": "4. Ödeme altyapısı",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "iOS'ta ödemeler Apple App Store, Android'de Google Play Faturalandırma sistemi üzerinden yapılır. Web sitesinde veya başka bir kanalda satış yapılmaz.",
+            "Kart veya ödeme bilgilerinizi göremeyiz ve saklamayız. Bu bilgileri yalnızca mağaza işler.",
+            "Abonelik durumunu ve kredi tanımlamalarını yönetmek için **RevenueCat** adlı hizmet sağlayıcıyı kullanırız. RevenueCat, mağazadan gelen işlem bilgisini doğrular ve hesabınıza hangi hakların tanımlanacağını bize bildirir.",
+            "Bu amaçla ürün kimliği, işlem kimliği, satın alma ve bitiş tarihleri ile yenileme, iptal ve iade durumu gibi bilgiler işlenir. Ayrıntılar [Gizlilik Politikası](doc:privacy)'ndadır."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Ödediğiniz bir hak hesabınıza geçmediyse önce uygulamadaki satın alımları geri yükleme seçeneğini deneyin (bkz. [Bölüm 9](doc:subscriptions#geri-yukleme)). Sorun sürerse mağaza makbuzunuzla birlikte [hello@goktigin.com](mailto:hello@goktigin.com) adresine yazın.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "yenileme-iptal",
+      "heading": "5. Otomatik yenileme ve iptal",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Abonelikler, seçtiğiniz döneme göre aylık veya yıllık olarak otomatik yenilenir.",
+            "Mevcut dönem bitmeden en az 24 saat önce iptal etmezseniz, sonraki dönemin ücreti dönemin bitişinden önceki 24 saat içinde mağaza hesabınızdan tahsil edilir.",
+            "İptal ettiğinizde aboneliğiniz hemen kapanmaz. Ödediğiniz dönemin sonuna kadar avantajlardan yararlanmaya devam edersiniz. Sonraki dönem için ücret alınmaz.",
+            "Dönem ortasında iptal etmek, kalan günler için kendiliğinden para iadesi sağlamaz. İade konusu için [İade ve İptal Politikası](doc:refunds)'na bakın."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "note",
+          "text": "**Uygulamayı telefonunuzdan silmek, hesabınızı dondurmak veya Chaput hesabınızı silmek aboneliği iptal etmez.** Abonelik mağaza tarafından yönetilir. İptali mutlaka App Store veya Google Play üzerinden yapmanız gerekir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "**iPhone veya iPad'de iptal:**",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ol",
+          "text": "",
+          "items": [
+            "Ayarlar uygulamasını açın.",
+            "En üstteki adınıza dokunun.",
+            "Abonelikler'e dokunun.",
+            "Listeden Chaput'u seçin.",
+            "Aboneliği İptal Et'e dokunun ve onaylayın."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Aynı sayfaya [apps.apple.com/account/subscriptions](https://apps.apple.com/account/subscriptions) bağlantısıyla da ulaşabilirsiniz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "**Android'de iptal:**",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ol",
+          "text": "",
+          "items": [
+            "Google Play Store uygulamasını açın.",
+            "Sağ üstteki profil simgenize dokunun.",
+            "Ödemeler ve abonelikler, ardından Abonelikler bölümüne girin.",
+            "Listeden Chaput'u seçin.",
+            "Aboneliği iptal et'e dokunun ve adımları tamamlayın."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Aynı sayfaya [play.google.com/store/account/subscriptions](https://play.google.com/store/account/subscriptions) bağlantısıyla da ulaşabilirsiniz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Plan değişikliği (örneğin Plus'tan Pro'ya veya aylıktan yıllığa geçiş) de mağaza üzerinden yapılır. Değişikliğin ne zaman geçerli olacağı ve ücret farkının nasıl hesaplanacağı mağazanın kurallarına göre belirlenir ve geçiş ekranında gösterilir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "deneme-fiyat",
+      "heading": "6. Deneme süreleri, kampanyalar ve fiyat değişiklikleri",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Bir abonelik için ücretsiz deneme veya indirimli giriş dönemi sunulursa, bu dönemin süresi, sona erdiğinde alınacak ücret ve yenileme dönemi satın alma ekranında gösterilir.",
+            "Deneme süresi bitmeden en az 24 saat önce iptal etmezseniz abonelik ücretli olarak devam eder ve ilk ücret tahsil edilir.",
+            "Deneme süresi içinde iptal ederseniz, deneme hakkınızın hemen mi yoksa süre sonunda mı biteceği mağazanın kurallarına göre belirlenir.",
+            "Deneme ve kampanya hakları, mağazanın belirlediği koşullara bağlıdır. Örneğin daha önce deneme kullanmış hesaplara yeniden deneme verilmeyebilir.",
+            "Yeni satın almalar için fiyatları değiştirebiliriz. Mevcut aboneliğinizin fiyatı artarsa mağaza sizi yenilemeden önce bilgilendirir. Mağaza kuralları gerektiriyorsa onayınız istenir. Onay vermezseniz abonelik dönem sonunda yenilenmeden sona erer.",
+            "Ücretini ödediğiniz dönem içinde aboneliğin temel avantajlarını aleyhinize değiştirmeyiz. Değişiklik gerekirse en az 15 gün önce bildirir ve sonraki dönemden itibaren uygularız. Kabul etmezseniz aboneliği yenilenmeden önce iptal edebilirsiniz."
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "krediler",
+      "heading": "7. Kredilerin kullanımı",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Krediler, satın alma onaylandığında hesabınıza tanımlanır.",
+            "Bir kredi, ilgili özelliği kullandığınızda harcanır. Örneğin gizli chaput gönderdiğinizde bir gizli kredi düşer. Kredinin harcanıp harcanmadığı sunucu kayıtlarına göre belirlenir.",
+            "Harcanan kredi geri alınamaz. Başlattığınız chaput cevapsız kalsa veya karşı taraf sizi engellese de harcanan kredi iade edilmez.",
+            "Krediler nakde çevrilemez, satılamaz ve başka bir hesaba devredilemez.",
+            "Satın aldığınız krediler, satın alma ekranında farklı bir süre belirtilmedikçe hesabınız açık kaldığı sürece kullanılabilir.",
+            "Teknik bir hata yüzünden kredi düştüğü hâlde özellik çalışmadıysa bize yazın. Kayıtları inceleriz. Hata doğrulanırsa krediyi hesabınıza yeniden tanımlarız.",
+            "Hataları veya sistem açıklarını kullanarak kredi elde etmek yasaktır. Bu yolla elde edilen krediler geri alınır ve [Kullanıcı Sözleşmesi](doc:terms) kapsamında işlem yapılabilir."
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "hediyeler",
+      "heading": "8. Hediye krediler ve oyun ödülleri",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Satın alma dışında da kredi edinebilirsiniz:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Kayıt olduğunuzda hesabınıza başlangıç hediyesi olarak bazı krediler tanımlanır.",
+            "Davet bağlantınızla kayıt olan kişiler için size görev kredisi verilebilir.",
+            "Başlangıç görevlerini tamamladığınızda ve Code Hunt gibi mini oyunlarda ödül kazanabilirsiniz. Oyun ödüllerinin kullanım süresi dolabilir; süre oyunda gösterilir.",
+            "Abonelik başladığında [Bölüm 2](doc:subscriptions#urunler)'deki hediye krediler tanımlanır.",
+            "Kampanya, telafi veya destek talebi sonucunda ekibimiz hesabınıza kredi ya da abonelik tanımlayabilir."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Hediye krediler ve ücretsiz tanımlanan abonelikler için ödeme yapılmadığından bunlar para iadesine konu olmaz. Nakde çevrilemez ve devredilemezler. Bir abonelik mağaza tarafından iade edilirse, o aboneliğe bağlı olarak verilen hediye krediler de geri alınabilir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "geri-yukleme",
+      "heading": "9. Satın alımları geri yükleme",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Telefon değiştirdiyseniz veya uygulamayı yeniden yüklediyseniz, uygulamadaki satın alımları geri yükleme seçeneğiyle aktif aboneliğinizi Chaput hesabınıza yeniden bağlayabilirsiniz.",
+            "Geri yükleme için, satın almayı yaptığınız mağaza hesabıyla (Apple Kimliği veya Google hesabı) cihazınızda oturum açmış olmanız gerekir.",
+            "Harcanmış krediler geri yükleme ile geri gelmez."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "**Hesabınızı silip aynı e-postayla yeniden kayıt olursanız:** Hesap silindiğinde, satın aldığınız abonelik planı ve kalan kredi bakiyeniz e-posta adresinizle birlikte en fazla 1 yıl saklanır. Bu süre içinde aynı e-posta adresiyle yeniden kayıt olursanız kalan kredileriniz ve geçerlilik süresi devam eden planınız yeni hesabınıza tanımlanır. Kurallara aykırılık nedeniyle kalıcı olarak kapatılan hesaplar için bu kayıt tutulmaz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Hesap silmenin diğer sonuçları için [Hesap Silme ve Veri Silme](doc:deletion) belgesine bakın.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "kapatma",
+      "heading": "10. Hesabın dondurulması, silinmesi ve kapatılması",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "**Dondurma:** Hesabınızı dondurduğunuzda profiliniz gizlenir. Aboneliğiniz ve kredileriniz hesabınızda kalır. Abonelik mağazada yenilenmeye devam eder.",
+            "**Silme:** Hesabınızı sildiğinizde kalan kredileriniz ve abonelik avantajlarınız silinen hesapla birlikte kullanılamaz hâle gelir. Geri yükleme imkânı için [Bölüm 9](doc:subscriptions#geri-yukleme)'a bakın. Mağazadaki aboneliğinizi ayrıca iptal etmezseniz ücretlendirme devam eder.",
+            "**Kurallara aykırılık nedeniyle kapatma:** [Topluluk Kuralları](doc:community) veya [Kullanıcı Sözleşmesi](doc:terms) ağır biçimde ya da tekrar tekrar ihlal edildiğinde hesap kalıcı olarak kapatılabilir. Bu durumda kalan krediler ve abonelik avantajları kullanılamaz. Mağazadaki aboneliğinizi ayrıca iptal etmeniz gerekir."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Kapatma kararının hatalı olduğunu düşünüyorsanız [hello@goktigin.com](mailto:hello@goktigin.com) adresine itiraz edebilirsiniz. İtirazlar 14 gün içinde değerlendirilir. Ayrıntılar [İçerik Moderasyonu ve Şikâyet](doc:moderation) belgesindedir. Kararın haksız olduğu anlaşılırsa kayıplarınızı gidermek için gerekli adımları atarız. Mevzuattan doğan haklarınız her durumda saklıdır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "cayma",
+      "heading": "11. Cayma hakkı",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Cayma hakkı, mesafeli sözleşmelerde tüketicinin 14 gün içinde gerekçe göstermeden sözleşmeden dönebilme hakkıdır. Mesafeli Sözleşmeler Yönetmeliği'nin 15. maddesinin birinci fıkrasının (ğ) bendi, **elektronik ortamda anında ifa edilen hizmetler** ve **tüketiciye anında teslim edilen gayrimaddi mallar** için bu hakkı tanımaz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Chaput abonelikleri ve kredileri, satın alma onaylandığı anda hesabınıza tanımlanır ve kullanıma açılır. Bu nedenle bu ürünlerde cayma hakkı bulunmaz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "note",
+          "text": "Satın almayı mağaza ekranında onayladığınızda, hizmetin hemen başlatılmasını kabul etmiş olursunuz. Bu belgeyle, bu nedenle cayma hakkınızın bulunmadığı konusunda bilgilendirilirsiniz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Bu istisna, ayıplı hizmete ilişkin haklarınızı ortadan kaldırmaz. Satın aldığınız bir özellik bizden kaynaklanan bir nedenle çalışmıyor veya vaat edilen niteliği taşımıyorsa, 6502 sayılı Kanun'un ayıplı hizmete ilişkin hükümleri uyarınca hizmetin yeniden görülmesini, bedelden indirim yapılmasını veya sözleşmeden dönmeyi talep edebilirsiniz. Mevzuattan doğan diğer haklarınız da saklıdır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "iade",
+      "heading": "12. İadeler",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Ödemeyi mağaza tahsil ettiği için para iadesini de mağaza yapar. Chaput, mağazaya ödenen bir tutarı doğrudan iade edemez. Talebinizi şu sayfalardan iletebilirsiniz:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Apple App Store: [reportaproblem.apple.com](https://reportaproblem.apple.com)",
+            "Google Play: [Google Play iade sayfası](https://support.google.com/googleplay/answer/2479637)"
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Mağaza bir iadeyi onayladığında, iade edilen ürüne bağlı haklar hesabınızdan kaldırılır. Ayıplı hizmet gibi yasal haklarınız mağaza yoluyla karşılanmazsa bize başvurabilirsiniz. Ayrıntılar [İade ve İptal Politikası](doc:refunds)'ndadır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "resit-olmayan",
+      "heading": "13. 18 yaşından küçük kullanıcılar",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Chaput'u 15 yaşından itibaren kullanabilirsiniz. 18 yaşını doldurmamış kullanıcılar reşit değildir ve Chaput'u velilerinin bilgisi dahilinde kullandıkları kabul edilir. Satın alma yapmadan önce velinizin veya yasal temsilcinizin iznini almanız gerekir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Veliler, Apple'ın Aile Paylaşımı ve Google Play'in aile grubu ayarlarındaki satın alma onayı özellikleriyle çocuklarının satın almalarını denetleyebilir. İzinsiz yapılan bir satın alma için mağazanın iade sürecine başvurabilir veya [hello@goktigin.com](mailto:hello@goktigin.com) adresine yazabilirsiniz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "veriler",
+      "heading": "14. Kişisel veriler",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Satın almalar sırasında işlenen veriler, bu verilerin aktarıldığı hizmet sağlayıcılar ve satın alma olaylarının reklam ölçümünde kullanılması [Gizlilik Politikası](doc:privacy) ve [KVKK Aydınlatma Metni](doc:kvkk)'nde açıklanır. Mağazalarda yayımlanan veri özetleri için [Uygulama Mağazası Gizlilik Özetleri](doc:store-privacy) belgesine bakabilirsiniz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "degisiklik",
+      "heading": "15. Şartların değişmesi ve hizmetin sona ermesi",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Bu şartları değiştirebiliriz. Esaslı değişiklikleri, yani haklarınızı veya ödeme koşullarınızı önemli ölçüde etkileyen değişiklikleri, yürürlüğe girmeden en az 15 gün önce uygulama içinde veya e-postayla bildiririz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Aleyhinize olan esaslı bir değişiklik karşısında susmanız, değişikliği kabul ettiğiniz anlamına gelmez. Değişikliği kabul etmezseniz aboneliğinizi mağaza üzerinden iptal edebilir ve hesabınızı kapatabilirsiniz. Değişiklikler, yürürlüğe girdikten sonraki satın almalara ve yenilemelere uygulanır. Ücretini ödediğiniz dönemi geriye dönük olarak etkilemez. Değişikliklere ilişkin genel kurallar [Kullanıcı Sözleşmesi](doc:terms)'nde de yer alır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Chaput'un sunumunu sona erdirirsek bunu makul bir süre önce duyurur, yeni satın almaları ve yenilemeleri durdururuz. Ödediğiniz ancak kullanamayacağınız döneme ilişkin bedel, mevzuatın gerektirdiği ölçüde iade edilir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "basvuru",
+      "heading": "16. Başvuru ve şikâyet yolları",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Satın almalarla ilgili sorularınız için [hello@goktigin.com](mailto:hello@goktigin.com) adresine yazabilirsiniz. Mesajınıza mağaza makbuzundaki sipariş numarasını ve Chaput kullanıcı adınızı eklemeniz incelemeyi hızlandırır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "**Tüketici Hakem Heyeti:** Ticaret Bakanlığı'nın her yıl belirlediği parasal sınırlar içinde kalan uyuşmazlıklarda, yerleşim yerinizdeki veya işlemi yaptığınız yerdeki tüketici hakem heyetine başvurabilirsiniz. Başvuruyu e-Devlet üzerinden Tüketici Bilgi Sistemi (TÜBİS) ile de yapabilirsiniz.",
+            "**Tüketici Mahkemesi:** Hakem heyeti sınırını aşan uyuşmazlıklarda tüketici mahkemesi yetkilidir. Kanunun aradığı durumlarda dava açmadan önce arabulucuya başvurmanız gerekir."
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,508 @@
+{
+  "title": "Child Safety Standards",
+  "description": "Chaput's zero-tolerance policy on child abuse, age limit, reporting channels, cooperation with authorities and children's privacy.",
+  "summary": "This document explains the rules Chaput applies against the sexual abuse and exploitation of children. It also covers the age limit, how to report, and how we cooperate with the authorities. It is written for all users, especially young people aged 15 to 17, parents, guardians and app stores.",
+  "highlights": [
+    "We have zero tolerance for the sexual abuse and exploitation of children. Accounts that break this rule are permanently closed, and the incident may be reported to the authorities.",
+    "Children under 15 cannot sign up for Chaput. Accounts found to belong to someone under 15 are closed and deleted.",
+    "Users aged 15 to 17 are legally children. Sending them sexual or romantic messages or arranging to meet them is forbidden.",
+    "You can report child safety concerns in the app or at child-safety@goktigin.com. If a life is in danger, call 112 right away.",
+    "Never download, save or share an image showing abuse. Only report it to us and to the official authorities."
+  ],
+  "sections": [
+    {
+      "id": "kapsam",
+      "heading": "1. Scope",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "This document applies to the Chaput mobile app operated by GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ (\"Chaput\", \"we\") and to the public pages of the [chaput.app](https://chaput.app) website. It explains our child safety standards and our approach to children's privacy.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Chaput is a social network where users leave chaputs on profile trees, reply to those chaputs, post listings and play mini games. Because Chaput hosts content created by users, we set out our rules for protecting children clearly.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "This document applies together with the [User Agreement](doc:terms) and the [Community Guidelines](doc:community). How reports are reviewed in general is explained in the [Content Moderation and Complaints](doc:moderation) document.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "tanimlar",
+      "heading": "2. Definitions",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Some terms used in this document mean the following:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Term",
+            "Meaning"
+          ],
+          "rows": [
+            [
+              "Child / minor",
+              "A person under 18 (Article 3 of Law No. 5395 on Child Protection). Users on Chaput aged 15 to 17 are also legally children."
+            ],
+            [
+              "CSAE",
+              "Child Sexual Abuse and Exploitation. Any behaviour that uses a child for sexual purposes, helps someone do so, or makes it easier."
+            ],
+            [
+              "CSAM",
+              "Child Sexual Abuse Material. A photo, video, drawing, text or AI-generated image that shows a child in a sexual context."
+            ],
+            [
+              "Grooming",
+              "When an adult tries to win a child's trust, isolate them and persuade them to keep secrets in order to use them for sexual purposes."
+            ],
+            [
+              "Sextortion",
+              "Threatening to spread someone's sexual image in order to demand money, new images or anything else from them."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "sifir-tolerans",
+      "heading": "3. Zero tolerance",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Chaput has **zero tolerance** for CSAE and CSAM. Even for a first violation, we permanently close the account without warning. The incident may also be reported to the authorities.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "These acts are also serious crimes under Turkish law. For example, sexual abuse of children is punished under Article 103 of Turkish Criminal Code No. 5237 (TCK), and sexual intercourse with a minor under Article 104. Producing, possessing or spreading obscene material involving children is a crime under Article 226.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "yasaklar",
+      "heading": "4. Prohibited content and behaviour",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The following is not allowed anywhere on Chaput (profiles, photos, galleries, chaputs, replies, whispers, comments, listings, listing application messages, mini games):",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Sharing, uploading, linking to, requesting, buying, storing or spreading CSAM, or attempting any of these.",
+            "Showing minors in a sexual context, sexualising them or implying this. This includes drawings, cartoons and AI-generated images.",
+            "Asking a minor user for sexual photos, videos or messages, or encouraging them to send them.",
+            "Sending romantic or sexual messages to a user you know, or should realise, is a minor.",
+            "Grooming: trying to win a child's trust by offering compliments, gifts, money, credits or any other benefit, trying to separate them from their family, or pressuring them to keep secrets.",
+            "Sextortion: blackmailing someone by threatening to spread a sexual image.",
+            "Arranging a face-to-face meeting with a minor for sexual or abusive purposes, or using listings, chaputs or mini games to do so.",
+            "Directing a minor user to move to another app or platform to talk in an unprotected setting.",
+            "Directing a child to another person for sexual purposes, selling a child, or helping to traffic a child.",
+            "Sharing a child's name, school, address or photo in a way that targets, humiliates or endangers them.",
+            "Lying about your age to get around child safety measures. This includes signing up while under 15 and an adult pretending to be a minor."
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "yas-siniri",
+      "heading": "5. Age limit and accounts of users under 15",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "You must be at least **15 years old** to use Chaput. If the law of your country sets a higher age for using social networks, that age applies.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "You state your date of birth when signing up. The app does not allow sign-up with a date of birth showing an age under 15. We do not verify age with identity documents. This is why it matters that your statement is true and that other users report problems.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "If we learn from a report, from the user's own statement or from the account's content that an account belongs to someone under 15, we close the account and delete it in line with the [Account Deletion and Data Deletion](doc:deletion) document. Giving a false age is a breach of the [User Agreement](doc:terms).",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "genc-kullanicilar",
+      "heading": "6. Users aged 15 to 17",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Users aged 15 to 17 are considered to use Chaput with their guardians' knowledge. Chaput has no separate account type for this age group. The protections below apply to all users and are also important for young people:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Your profile is not public by default when you sign up. You decide who follows you by approving follow requests.",
+            "New male accounts do not appear in search, suggestions, profiles or listings until three verified female users approve them. Details are in the [Admission and Account Approval](doc:admission) document.",
+            "In a secret chaput, the sender's identity is hidden from others but visible to the recipient. Whoever writes to you, you can see them, block them and report them.",
+            "The app does not access your device's location, camera, microphone or contacts, and does not ask for your phone number. You choose your city from a list. You choose and upload photos only from your own gallery.",
+            "You can block, restrict or report any user.",
+            "Public listing pages on chaput.app do not show the identity of the person who posted the listing. E-mail addresses, phone numbers, IBANs, links and usernames in the description are hidden."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "A chaput and its replies can be seen by users who follow at least one of the two people involved. Whispers stay between the two people only. Post as if anything you write could be seen by others.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "If you are under 18, please follow this advice:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Do not share your home address, school, phone number or daily routine.",
+            "Block and report anyone who asks you for photos, tells you to keep secrets or asks you to move to another app.",
+            "If someone threatens you with an image, do not pay and do not send anything new. Report the account, tell an adult you trust and contact the organisations listed in section 9.",
+            "Get your guardian's permission before making in-app purchases. Purchase terms are in the [Subscription and Purchase Terms](doc:subscriptions) document."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Adult users must immediately stop any romantic or sexual communication once they learn the other person is under 18.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "ilanlar",
+      "heading": "7. Listings and face-to-face meetings",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Listings for flatmates, rentals, events and game or sports partners can lead people to meet in real life. This means extra risk for minors. All listing rules are in the [Listing Rules](doc:listings) document. For child safety, the following apply:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Offering a minor a room, home or place to stay in order to draw them away from their family is forbidden.",
+            "Using a listing or listing application messages to meet a minor alone without their guardian's knowledge is forbidden.",
+            "Do not share children's faces, names or schools in listing photos or descriptions.",
+            "When the listing owner first replies to an application, the two people start following each other. If you do not want this connection with someone you do not know, you can unfollow or block them.",
+            "If you are under 18, we advise you not to post flatmate or rental listings and not to apply to them. Things like a rental contract require your legal representative's consent.",
+            "If you go to an event or a game or sports meetup, choose a busy public place, tell your family where you are going and do not go alone."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "No payments, deposits or down payments are made through Chaput. The price in a listing is for information only.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "bildirim",
+      "heading": "8. How to report",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "You can report users, profiles, chaputs, comments, messages and listings from within the app:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ol",
+          "text": "",
+          "items": [
+            "Tap the report option on the profile, chaput, comment, message or listing.",
+            "Choose the reason that fits best. If none fits exactly, choose \"Other\".",
+            "In the description field (up to 500 characters), write \"Child safety\" and briefly explain what happened.",
+            "Block the person if needed.",
+            "If the situation is serious, also write to [child-safety@goktigin.com](mailto:child-safety@goktigin.com) with the username, the link to the content and when it happened."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "note",
+          "text": "**Do not download, screenshot, save or send anyone an image showing abuse.** Possessing or passing on these images can be a crime even if you mean well. Send us only the username, the link and a short description.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "People without a Chaput account can also write to [child-safety@goktigin.com](mailto:child-safety@goktigin.com). For example, parents or people who see a public listing on the website can use this channel. We aim to review child safety reports as a priority.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "resmi-makamlar",
+      "heading": "9. Emergencies and official organisations",
+      "blocks": [
+        {
+          "type": "note",
+          "text": "If a child's life or safety is in immediate danger, call **112** first. Reporting to us does not replace contacting the official authorities.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Situation",
+            "Where you can go"
+          ],
+          "rows": [
+            [
+              "Danger to life or risk of a child being harmed right away",
+              "112 Emergency Call Centre"
+            ],
+            [
+              "Criminal complaint about child abuse or exploitation",
+              "The nearest Chief Public Prosecutor's Office, police or gendarmerie; the Cybercrime Department of the General Directorate of Security"
+            ],
+            [
+              "Reporting illegal content online",
+              "[İhbar Web](https://www.ihbarweb.org.tr)"
+            ],
+            [
+              "Stopping the online spread of a sexual image taken when you were under 18",
+              "NCMEC [Take It Down](https://takeitdown.ncmec.org) and [CyberTipline](https://report.cybertip.org)"
+            ],
+            [
+              "Support and advice",
+              "ALO 183 Social Support Line"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "inceleme",
+      "heading": "10. Review, enforcement and records",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Reports are reviewed by people on Chaput's authorised review team. We also use a block list for names, usernames and e-mail addresses. Contact details are hidden on public listing pages. User reports are a core part of safety.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "When we find a breach of child safety, we take these steps:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "We remove the content or listing, or make the account invisible to other users. The content of an invisible account is not shown to others.",
+            "For CSAE or CSAM, we permanently close the account without warning. The closed account's profile and content are deleted from our systems. The account's e-mail address, username and name are added to the block list so that no new account can be opened with the same details.",
+            "The incident may be reported to the authorities as described in section 11."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Where a crime is suspected, the information needed to identify the account and the incident may be kept so it can be passed to the authorities. Records that the law requires us to keep, such as access logs under Law No. 5651 on Regulating Internet Publications, are kept for the required period. This information is used only to pass to the authorities and to meet our legal obligations.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "If you want to appeal a decision, write to [hello@goktigin.com](mailto:hello@goktigin.com). Appeals are reviewed within 14 days. Details are in the [Content Moderation and Complaints](doc:moderation) document.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "is-birligi",
+      "heading": "11. Cooperation with the authorities",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Cases involving CSAE or CSAM may be reported to the authorities, mainly the Chief Public Prosecutor's Office and the cybercrime units of the General Directorate of Security in Türkiye.",
+            "Where appropriate, for example if the content or people are connected to the United States, a report may also be made to the National Center for Missing & Exploited Children (NCMEC) in the US.",
+            "We check requests from courts, prosecutors and other competent authorities for lawfulness and respond to the extent the law requires.",
+            "We carry out content removal and access-blocking orders issued under Law No. 5651."
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "cocuk-gizliligi",
+      "heading": "12. Children's privacy",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Chaput is not intended for children under 15 and does not knowingly collect personal data from them. If we learn that we are processing data of someone under 15, we delete the account and the related data. Records needed to meet legal retention obligations, and the minimum records needed to stop the same person from signing up again, may be kept only for the periods stated in the [Account Deletion and Data Deletion](doc:deletion) document.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "The data of users aged 15 to 17, like that of other users, is processed in line with Law No. 6698 on the Protection of Personal Data (KVKK). Data is used for specific and legitimate purposes and only as much as needed. What data we process and why is explained in the [Privacy Policy](doc:privacy) and the [KVKK Information Notice](doc:kvkk).",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "veliler",
+      "heading": "13. For parents and guardians",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "If you think your child has a Chaput account, or you have a safety concern about your child, write to [child-safety@goktigin.com](mailto:child-safety@goktigin.com). If possible, include the account's username.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "You can make requests under KVKK about your child's data (such as access, correction or deletion) at [hello@goktigin.com](mailto:hello@goktigin.com) or through the other channels listed in the [KVKK Information Notice](doc:kvkk). Requests are answered within 30 days at the latest. To protect the child's data, we may ask for information that lets us reasonably confirm that the person making the request is the legal representative.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "In-app purchases are made through the Apple App Store or Google Play. You can limit your child's spending using these stores' family and purchase approval settings. Refunds are explained in the [Refund and Cancellation Policy](doc:refunds) document.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "iletisim",
+      "heading": "14. Child safety point of contact",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Our point of contact under Google Play's Child Safety Standards is our child safety officer, who manages the child-safety@goktigin.com address. This person is authorised to receive reports, run the review process and communicate with the authorities.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Item",
+            "Details"
+          ],
+          "rows": [
+            [
+              "App",
+              "Chaput"
+            ],
+            [
+              "Company name",
+              "GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ"
+            ],
+            [
+              "Address",
+              "Pınarbaşı Mah. Hürriyet Cad. Akdeniz Üniversitesi Uluğbey Ar-Ge 2 No: 3A İç Kapı No: B103 Konyaaltı / Antalya"
+            ],
+            [
+              "MERSIS No",
+              "0406072354000001"
+            ],
+            [
+              "Tax No",
+              "4060723540"
+            ],
+            [
+              "Child safety, CSAE and CSAM reports",
+              "[child-safety@goktigin.com](mailto:child-safety@goktigin.com)"
+            ],
+            [
+              "General support, privacy and appeals",
+              "[hello@goktigin.com](mailto:hello@goktigin.com)"
+            ],
+            [
+              "Website",
+              "[https://chaput.app](https://chaput.app)"
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

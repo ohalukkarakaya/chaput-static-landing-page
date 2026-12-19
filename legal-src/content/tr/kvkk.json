@@ -1,0 +1,897 @@
+{
+  "title": "KVKK Aydınlatma Metni",
+  "description": "Chaput'un kişisel verilerinizi hangi amaçla ve hukuki sebeple işlediğini, kimlere aktardığını ve KVKK kapsamındaki haklarınızı anlatan metin.",
+  "summary": "Bu metin, 6698 sayılı KVKK'nın 10. maddesi uyarınca Chaput uygulamasını ve chaput.app web sitesini kullananları kişisel verilerinin işlenmesi konusunda bilgilendirir. Hangi verilerin hangi amaçla ve hangi hukuki sebeple işlendiğini, kimlere aktarıldığını ve ne kadar saklandığını anlatır. Haklarınızı nasıl kullanabileceğinizi de açıklar.",
+  "highlights": [
+    "Chaput'u GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ işletir ve verilerinizin veri sorumlusudur.",
+    "Verilerinizi çoğunlukla hizmeti sunmak ve güvenlik, ölçüm gibi meşru menfaatler için işleriz; açık rıza yalnızca ek dayanaktır.",
+    "Erkek hesapların onayı için profil ve galeri fotoğrafları, onay yetkisi olan kadın kullanıcılara gösterilir.",
+    "İlanlar chaput.app'te ilan sahibinin kimliği gösterilmeden herkese açık yayımlanır.",
+    "Reklam ölçümü için e-postanız yalnızca karma (hash) hâlinde paylaşılır; iOS'ta izniniz olmadan izleme yapılmaz.",
+    "Haklarınız için hello@goktigin.com adresine başvurabilirsiniz; en geç 30 gün içinde cevap veririz."
+  ],
+  "sections": [
+    {
+      "id": "veri-sorumlusu",
+      "heading": "1. Veri sorumlusu ve kapsam",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Bu metin, 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) m.10 ve Aydınlatma Yükümlülüğünün Yerine Getirilmesinde Uyulacak Usul ve Esaslar Hakkında Tebliğ uyarınca hazırlanmıştır. Chaput mobil uygulamasını ve chaput.app web sitesini kullanırken kişisel verilerinizin nasıl işlendiğini anlatır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Veri sorumlusu, kişisel verilerin neden ve nasıl işleneceğine karar veren kişidir. Bu metinde “Chaput” veya “biz” dediğimizde aşağıdaki şirketi kastediyoruz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Bilgi",
+            "Değer"
+          ],
+          "rows": [
+            [
+              "Unvan",
+              "GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ"
+            ],
+            [
+              "Adres",
+              "Pınarbaşı Mah. Hürriyet Cad. Akdeniz Üniversitesi Uluğbey Ar-Ge 2 No: 3A İç Kapı No: B103 Konyaaltı / Antalya"
+            ],
+            [
+              "MERSİS No",
+              "0406072354000001"
+            ],
+            [
+              "Vergi No",
+              "4060723540"
+            ],
+            [
+              "E-posta",
+              "[hello@goktigin.com](mailto:hello@goktigin.com)"
+            ],
+            [
+              "Çocuk güvenliği",
+              "[child-safety@goktigin.com](mailto:child-safety@goktigin.com)"
+            ],
+            [
+              "Web sitesi",
+              "[https://chaput.app](https://chaput.app)"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Gizlilik uygulamalarımızın genel anlatımı [Gizlilik Politikası](doc:privacy)'nda, hizmetin kullanım şartları [Kullanıcı Sözleşmesi](doc:terms)'nde yer alır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "kavramlar",
+      "heading": "2. Kısa kavramlar",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "**Kişisel veri:** Sizi doğrudan veya dolaylı olarak tanımlamaya yarayan her bilgi. Adınız, e-posta adresiniz ve fotoğrafınız gibi.",
+            "**İşleme:** Verinin toplanması, kaydedilmesi, saklanması, kullanılması, aktarılması ve silinmesi gibi her türlü işlem.",
+            "**Hukuki sebep:** Kanunun veri işlemeye izin verdiği gerekçe. KVKK m.5'te sayılır.",
+            "**Meşru menfaat:** Temel hak ve özgürlüklerinize zarar vermemek şartıyla, hizmeti yürütmek ve geliştirmek için sahip olduğumuz haklı çıkar.",
+            "**Açık rıza:** Belirli bir konuya ilişkin, bilgilendirilmeye dayanan ve özgür iradeyle verilen onay.",
+            "**Karma (hash):** Bir bilginin, örneğin e-posta adresinin, okunamaz sabit uzunlukta bir özete dönüştürülmüş hâli. Karma hâlindeki veri de kişisel veri sayılabilir.",
+            "**Aktarım:** Verinin başka bir kişi veya kuruluşa iletilmesi."
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "veri-kategorileri",
+      "heading": "3. İşlenen kişisel veri kategorileri",
+      "blocks": [
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Kategori",
+            "Örnekler"
+          ],
+          "rows": [
+            [
+              "Kimlik",
+              "Ad soyad, kullanıcı adı, doğum tarihi, beyan ettiğiniz cinsiyet (kadın veya erkek)"
+            ],
+            [
+              "İletişim",
+              "E-posta adresi"
+            ],
+            [
+              "Profil",
+              "Biyografi, sosyal medya bağlantıları, seçtiğiniz şehir, profil ağacınız ve özelleştirmeleri, hesabın herkese açık veya gizli olma ayarı"
+            ],
+            [
+              "Görsel kayıtlar",
+              "Profil fotoğrafı, en fazla 4 galeri fotoğrafı, ilan fotoğrafları"
+            ],
+            [
+              "Kullanıcı içerikleri",
+              "Chaput'lar, cevaplar, beğeniler, GIF'ler, fısıltılar, chaput türleri (normal, gizli, özel), paylaşım bağlantıları, ilan başvurusu yazışmaları"
+            ],
+            [
+              "Sosyal etkileşim",
+              "Takip ve takip istekleri, engelleme ve kısıtlama kayıtları, profil ve chaput görüntüleme kayıtları, okundu bilgisi, öneriler, mini oyun kayıtları (taş-kâğıt-makas, Kod Avı), görevler, davet kodu"
+            ],
+            [
+              "Hesap onayı",
+              "Onay aşaması, değerlendiren kullanıcıların oyları, “Bana kefil ol” davet bağlantısı"
+            ],
+            [
+              "İlan",
+              "Kategori, başlık, açıklama, isteğe bağlı fiyat ve alan bilgisi, şehir, bitiş tarihi, hedef kitle, kaydedilen ilanlar, başvurular"
+            ],
+            [
+              "Müşteri işlem",
+              "Abonelik planı, kredi bakiyesi, satın alma ve yenileme durumu, iptal ve iade bilgisi, destek ve geri bildirim kayıtları, ekran görüntüleri, hesap silme nedeni"
+            ],
+            [
+              "İşlem güvenliği",
+              "Cihaz kimliği, oturum anahtarları, IP adresi, doğrulama kodu denemeleri, sistem kayıtları (log)"
+            ],
+            [
+              "Ölçüm ve atıf",
+              "Kurulum, kayıt, giriş ve satın alma olayları, cihaz ve uygulama bilgisi, IDFV, izin varsa reklam kimliği (IDFA veya Android reklam kimliği), SHA-256 ile karma hâle getirilmiş e-posta, kampanya kaynağı, user agent"
+            ],
+            [
+              "Bildirim",
+              "Bildirim anahtarı (push token), dil ve bildirim tercihleri"
+            ],
+            [
+              "Şikâyet ve moderasyon",
+              "Şikâyet kayıtları, moderasyon kararları, yasaklı hesap engel listesi"
+            ],
+            [
+              "Web sitesi ziyaretçi",
+              "Tarayıcıda oluşturulan rastgele ziyaretçi kimliği, sayfa yolu, kaynak ve UTM bilgisi, yönlendiren alan adı"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Uygulama kamera, mikrofon, konum, rehber veya telefon numarası erişimi istemez. Fotoğraflar yalnızca sizin seçtiğiniz galeri görsellerinden yüklenir. Şehir bilgisi cihaz konumundan alınmaz; bir listeden siz seçersiniz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "amaclar",
+      "heading": "4. İşleme amaçları ve hukuki sebepler",
+      "blocks": [
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Amaç",
+            "İşlenen veriler",
+            "Hukuki sebep (KVKK m.5/2)"
+          ],
+          "rows": [
+            [
+              "Üyelik, e-posta ile doğrulama kodu gönderme, giriş ve oturum yönetimi",
+              "Kimlik, iletişim, işlem güvenliği",
+              "(c) sözleşmenin kurulması ve ifası; (f) meşru menfaat (hesap güvenliği)"
+            ],
+            [
+              "Yaş sınırının uygulanması",
+              "Doğum tarihi",
+              "(c) sözleşmenin kurulması; (f) meşru menfaat"
+            ],
+            [
+              "Profil, ağaç, chaput, cevap, fısıltı, takip, görünürlük ayarları, öneriler, mini oyunlar ve davet özelliklerinin sunulması",
+              "Kimlik, profil, görsel kayıtlar, kullanıcı içerikleri, sosyal etkileşim",
+              "(c) sözleşmenin ifası"
+            ],
+            [
+              "Cinsiyete bağlı hizmet kurallarının uygulanması (hesap onayı, ilan hedef kitlesi, günlük chaput başlatma hakları, varsayılan profil görseli)",
+              "Cinsiyet, hesap onayı",
+              "(c) sözleşmenin ifası; (f) meşru menfaat (güvenli topluluk)"
+            ],
+            [
+              "Erkek hesapların kadın kullanıcılarca onaylanması",
+              "Görsel kayıtlar, kimlik, hesap onayı",
+              "(c) sözleşmenin ifası; (f) meşru menfaat"
+            ],
+            [
+              "İlanların yayımlanması, başvuruların ve ilan başvurusu yazışmalarının yürütülmesi",
+              "İlan, görsel kayıtlar, kullanıcı içerikleri",
+              "(c) sözleşmenin ifası"
+            ],
+            [
+              "İlanların chaput.app'te herkese açık gösterilmesi ve arama motorlarında bulunabilmesi",
+              "İlan (iletişim bilgileri maskelenmiş), ilan fotoğraflarının önizlemesi",
+              "(c) sözleşmenin ifası; (f) meşru menfaat"
+            ],
+            [
+              "Uygulama içi bildirim, anlık bildirim ve e-posta gönderimi",
+              "İletişim, bildirim",
+              "(c) sözleşmenin ifası"
+            ],
+            [
+              "Abonelik, kredi satın alma, doğrulama, geri yükleme, iptal ve iade sonuçlarının uygulanması",
+              "Müşteri işlem, kimlik",
+              "(c) sözleşmenin ifası; (ç) hukuki yükümlülük; (e) hakkın tesisi, kullanılması veya korunması"
+            ],
+            [
+              "Şikâyetlerin incelenmesi, moderasyon, engelleme, yasaklama ve yasaklı hesapların yeniden açılmasının önlenmesi",
+              "Şikâyet ve moderasyon, kullanıcı içerikleri, kimlik, iletişim",
+              "(f) meşru menfaat; (e) hakkın korunması; (ç) hukuki yükümlülük"
+            ],
+            [
+              "Hizmetin kullanımının istatistiksel olarak ölçülmesi ve geliştirilmesi",
+              "Ölçüm ve atıf, işlem güvenliği",
+              "(f) meşru menfaat; destekleyici olarak (c)"
+            ],
+            [
+              "Reklam kampanyalarının ve reklam harcamasının ölçülmesi, kampanya atfı, sahte kurulum ve dolandırıcılığın önlenmesi",
+              "Ölçüm ve atıf",
+              "(f) meşru menfaat; destekleyici olarak (c)"
+            ],
+            [
+              "Destek taleplerine ve uygulama içi geri bildirime cevap verilmesi",
+              "İletişim, müşteri işlem, cihaz ve uygulama sürümü",
+              "(c) sözleşmenin ifası; (f) meşru menfaat"
+            ],
+            [
+              "Resmî makam taleplerine cevap ve mevzuattan doğan kayıt saklama",
+              "İlgili tüm kategoriler, talep kapsamında",
+              "(a) kanunlarda açıkça öngörülme; (ç) hukuki yükümlülük"
+            ],
+            [
+              "Hesap silindikten sonra silme kaydının ve satın alma geri yükleme bilgisinin tutulması",
+              "Kimlik, iletişim, cinsiyet, silme nedeni, plan ve kredi bilgisi",
+              "(e) hakkın tesisi, kullanılması veya korunması; (f) meşru menfaat"
+            ],
+            [
+              "Web sitesi ziyaretlerinin ölçülmesi",
+              "Web sitesi ziyaretçi",
+              "(f) meşru menfaat"
+            ],
+            [
+              "ChatGPT LinkUp ile ilan arama ve yönetme",
+              "İlan (iletişim bilgileri maskelenmiş), yetkilendirme kayıtları",
+              "(c) sözleşmenin ifası; yalnızca sizin başlattığınız kullanımda"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "hukuki-sebepler",
+      "heading": "5. Hukuki sebeplerin açıklaması",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "KVKK m.5/2'de sayılan hukuki sebepler ve Chaput'ta hangi durumlarda kullanıldıkları şunlardır:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "**(a) Kanunlarda açıkça öngörülmesi:** 5651 sayılı Kanun ve ticari mevzuat gibi düzenlemelerin öngördüğü kayıtlar.",
+            "**(b) Fiilî imkânsızlık:** Rızasını açıklayamayacak durumdaki bir kişinin hayatı veya beden bütünlüğü için acil tehlike bulunan istisnai durumlar.",
+            "**(c) Sözleşmenin kurulması veya ifası:** Hesap, profil, chaput, ilan, bildirim ve satın alma gibi hizmetin kendisi. Sözleşme [Kullanıcı Sözleşmesi](doc:terms)'dir.",
+            "**(ç) Hukuki yükümlülük:** Resmî makam talepleri, kayıt saklama yükümlülükleri ve KVKK başvurularına cevap.",
+            "**(d) Alenileştirme:** Uygulamada kendi tercihinizle herkese açık hâle getirdiğiniz içerikler. Örneğin profilinizi herkese açık yaptığınızda profil bilgileriniz, bu açıklık amacıyla sınırlı olarak gösterilir. İlanların chaput.app'te yayımlanması bu sebebe dayanmaz; bkz. [8. bölüm](doc:kvkk#ilanlar).",
+            "**(e) Bir hakkın tesisi, kullanılması veya korunması:** Uyuşmazlıklar, şikâyetler, iade ve iptal sonuçları, silme kayıtları.",
+            "**(f) Meşru menfaat:** Hesap ve platform güvenliği, dolandırıcılığın önlenmesi, moderasyon, ilanların web'de yayımlanması, hizmet analitiği, reklam ölçümü ve kampanya atfı, web sitesi ölçümü."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "note",
+          "text": "Bu metin bir bilgilendirmedir; okumanız açık rıza verdiğiniz anlamına gelmez. Yukarıdaki sebeplerin uygulanamadığı sınırlı durumlar için açık rıza ihtiyatî ek dayanak olarak kullanılır. Kapsamı ve geri alınması yalnızca [Açık Rıza Metni](doc:consent)'nde anlatılır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "ozel-nitelikli",
+      "heading": "6. Özel nitelikli kişisel veriler",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "KVKK m.6'da sayılan özel nitelikli kişisel verileri (ör. sağlık, din, biyometrik ve genetik veriler) sizden istemeyiz ve hizmet amacıyla işlemeyiz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Cinsiyet bilgisi m.6 kapsamında özel nitelikli veri sayılmaz. Kayıtta kadın veya erkek seçeneklerinden birini kendiniz beyan edersiniz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Profil, galeri ve ilan fotoğrafları yüz tanıma veya başka bir biyometrik yöntemle işlenmez. Fotoğraflar yalnızca görsel olarak gösterilir ve insan değerlendirmesine sunulur.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Chaput'larda, cevaplarda veya ilanlarda sağlık ya da inanç gibi özel nitelikli bilgilerinizi paylaşmamanızı öneririz. Kendi isteğinizle paylaşırsanız bu bilgiler yalnızca içeriğin görünürlük kurallarına göre gösterilir; ayrı bir amaçla işlenmez.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "hesap-onayi",
+      "heading": "7. Hesap onayı ve fotoğrafların gösterilmesi",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Kayıtta bütün kullanıcılar bir profil fotoğrafı ve en az bir galeri fotoğrafı ekler. Kadın kullanıcıların hesabı bu adımdan sonra açılır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Erkek kullanıcıların hesabı onay sürecinden geçer. Bu süreçte fotoğraflarınız ve temel profil bilgileriniz, onay yetkisi verilmiş kadın kullanıcılara gösterilir. Üç onay alındığında hesabınız açılır. Chaput yetkilileri de bir başvuruyu onaylayabilir. Aranızda engelleme bulunan kullanıcılar başvurunuzu görmez.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Onay bekleyen hesaplar arama, öneriler, profiller, chaput'lar, bildirimler ve ilanlarda görünmez.",
+            "“Bana kefil ol” bağlantısını (chaput.app/approve/...) paylaşırsanız, bağlantıyı açan kadın kullanıcı başvurunuzu görebilir.",
+            "Başvurudan itibaren iki takvim ayı içinde onay alınmazsa başvuru sona erer. Size e-posta gönderilir; hesabınız ve fotoğraflarınız kalıcı olarak silinir.",
+            "Değerlendiren kullanıcıların oyları da onların kişisel verisi olarak kaydedilir."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Bu işleme m.5/2-c (hizmetin bu katılım kurallarıyla sunulması) ve m.5/2-f (güvenli bir topluluk sağlama menfaati) hukuki sebeplerine dayanır. Sürecin ayrıntıları [Katılım ve Hesap Onayı](doc:admission) belgesindedir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "ilanlar",
+      "heading": "8. İlanlar",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Ev arkadaşı, kiralık ev, oyun ve spor arkadaşı ve etkinlik ilanları verebilirsiniz. İlanlar uygulamada hedef kitleye göre gösterilir. Yalnızca kadınlara veya yalnızca erkeklere açık ilanları uygulamada sadece o cinsiyetteki kullanıcılar görür ve başvurabilir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Bir ilana başvurduğunuzda ilan sahibiyle aranızda ayrı bir ilan başvurusu yazışması açılır. Bu yazışma profil ağacında görünmez. İlan sahibi ilk cevabı verdiğinde iki taraf birbirini takip etmeye başlar. Chaput üzerinden ödeme alınmaz; fiyat bilgisi yalnızca ilanda gösterilir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "İlanlar chaput.app'te herkese açık sayfalarda da yayımlanır. Bu sayfalarda şunlar görünür: başlık, iletişim bilgileri maskelenmiş açıklama, şehir, fiyat, önizleme boyutunda fotoğraflar, hedef kitle etiketi ve bitiş tarihi.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "İlan sahibinin adı, kullanıcı adı ve profili web sayfasında gösterilmez. Yalnızca “kadın üye” veya “onaylı erkek üye” gibi bir rozet görünür.",
+            "Yalnızca kadınlara veya erkeklere açık ilanlar da web sayfasında herkes tarafından görülebilir.",
+            "Açıklamadaki e-posta, telefon, web adresi, IBAN ve sosyal medya kullanıcı adları otomatik olarak maskelenir. Maskeleme her durumu yakalayamayabilir; ilana kişisel iletişim bilgisi yazmamanızı öneririz.",
+            "İlan sayfaları arama motorlarınca dizine eklenebilir. Yeni ilan adresleri IndexNow aracılığıyla arama motorlarına bildirilir.",
+            "Bulundu olarak işaretlenen ilanlar listelerden çıkar. Süresi dolan ilanlar başvuruya kapalı olarak yayında kalabilir. İlanı kaldırdığınızda veya hesabınızı sildiğinizde yayından kalkar."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "İlanların web'de yayımlanması ve arama motorlarında bulunabilmesi, ilan hizmetinin bu şekilde sunulmasına (m.5/2-c) ve ilanların ilgilenen kişilere ulaşabilmesine ilişkin meşru menfaatimize (m.5/2-f) dayanır. Bu işlemeye itiraz etmek isterseniz ilanınızı kaldırabilir veya [16. bölüm](doc:kvkk#basvuru)'deki yollarla bize başvurabilirsiniz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "ChatGPT LinkUp bağlantısını kendiniz yetkilendirirseniz, ilanlarınızı ChatGPT üzerinden arayabilir, oluşturabilir ve yönetebilirsiniz. Bu durumda ilanlarınıza ilişkin veriler, talebiniz üzerine OpenAI'ye iletilir; iletişim bilgileri maskelenir. Ayrıntılar [ChatGPT LinkUp koşulları](https://chaput.app/chatgpt-legal/) sayfasındadır. İlan kuralları için [İlan Kuralları](doc:listings) belgesine bakınız.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "olcum-ve-atif",
+      "heading": "9. Analitik, reklam ölçümü ve kampanya atfı",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Uygulamanın nasıl kullanıldığını anlamak ve Chaput'un tanıtımı için yapılan reklam harcamasını ölçmek amacıyla aşağıdaki araçları kullanırız.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Araç",
+            "Amaç",
+            "İşlenen veriler"
+          ],
+          "rows": [
+            [
+              "Firebase Analytics (Google)",
+              "Kullanım istatistikleri ve hizmetin geliştirilmesi",
+              "Uygulama içi olaylar, cihaz, işletim sistemi ve uygulama sürümü bilgisi"
+            ],
+            [
+              "Meta SDK",
+              "Kampanya ölçümü ve atıf",
+              "Otomatik kaydedilen uygulama olayları, cihaz ve uygulama bilgisi. SDK'nın reklam kimliği toplama ayarı kapalıdır."
+            ],
+            [
+              "TikTok Business SDK",
+              "Kampanya ölçümü ve atıf",
+              "Uygulama olayları, cihaz ve uygulama bilgisi, işletim sistemi izin verdiyse reklam kimliği"
+            ],
+            [
+              "Snap Conversions API (sunucudan sunucuya)",
+              "Kampanya ölçümü ve atıf",
+              "Kurulum, kayıt, giriş ve satın alma olayları; SHA-256 ile karma hâle getirilmiş e-posta, IDFV, ATT izni varsa IDFA, IP adresi, user agent, cihaz ve uygulama bilgisi"
+            ],
+            [
+              "Apple Search Ads (AdServices)",
+              "Apple Search Ads kampanyalarının atfı",
+              "Apple'ın oluşturduğu atıf belirteci"
+            ],
+            [
+              "Google Play Install Referrer",
+              "Android'de kurulum kaynağının belirlenmesi",
+              "Kurulumun geldiği kampanya bilgisi"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Bu işlemenin birincil hukuki sebebi m.5/2-f'deki meşru menfaattir: hizmetin tanıtımının ve reklam harcamasının ölçülmesi, hizmetin geliştirilmesi ve sahte kurulumların ve dolandırıcılığın önlenmesi. Hizmetin işletilmesi için gerekli teknik veriler bakımından m.5/2-c destekleyici sebeptir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Veriyi en aza indirmek için e-posta adresiniz ölçüm sağlayıcısına yalnızca SHA-256 ile karma (e-posta adresinin okunamaz bir özete dönüştürülmüş hâli) olarak gönderilir. Sağlayıcı bu özeti kendi kayıtlarıyla eşleştirerek ölçüm yapabilir; bu hâliyle de kişisel veri sayılır. Reklam kimliği yalnızca işletim sistemi izin verdiğinde işlenir. iOS'ta izin vermediğiniz sürece izleme yapılmaz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "**iOS:** Ayarlar > Gizlilik ve Güvenlik > İzleme bölümündeki “Uygulamaların İzleme İsteğinde Bulunmasına İzin Ver” ayarıyla reklam kimliği (IDFA) erişimini kapatabilirsiniz.",
+            "**Android:** Cihaz ayarlarındaki Google reklam kimliği bölümünden reklam kimliğinizi sıfırlayabilir veya silebilirsiniz.",
+            "**Bildirimler:** Bildirim izinlerini cihaz ayarlarından yönetebilirsiniz.",
+            "**İtiraz:** Meşru menfaate dayanan işlemelere ilişkin itirazınızı [hello@goktigin.com](mailto:hello@goktigin.com) adresine iletebilirsiniz.",
+            "**Web sitesi:** chaput.app ölçümü için [Web Sitesi Çerez ve Yerel Depolama Bildirimi](doc:cookies)'ne bakınız."
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "toplama-yontemi",
+      "heading": "10. Verilerin toplanma yöntemi",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Kişisel verileriniz otomatik veya kısmen otomatik yollarla, elektronik ortamda şu kaynaklardan toplanır:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Kayıt, giriş, profil, chaput, ilan, şikâyet ve geri bildirim ekranlarına sizin girdiğiniz bilgiler",
+            "Cihazınız ve uygulamaya entegre yazılım geliştirme kitleri (SDK)",
+            "Apple App Store, Google Play ve RevenueCat'ten gelen satın alma ve abonelik bildirimleri",
+            "Apple Search Ads ve Google Play'den gelen kampanya atıf bilgileri",
+            "Diğer kullanıcıların işlemleri (ör. size bırakılan chaput'lar, onay oyları, hakkınızda yapılan şikâyetler)",
+            "chaput.app web sitesi ve ziyaretçi ölçümü",
+            "E-posta ile yaptığınız yazışmalar",
+            "Kendiniz yetkilendirdiyseniz ChatGPT LinkUp bağlantısı"
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "aktarim",
+      "heading": "11. Verilerin aktarıldığı alıcılar",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Hizmetin doğası gereği bazı verileriniz diğer kullanıcılara görünür. Profiller kayıtta varsayılan olarak gizlidir. Gizli profili yalnızca takip isteğini onayladığınız kullanıcılar, herkese açık profili ise tüm kullanıcılar görür. Bir chaput ve cevapları, iki profilden en az birini takip eden kullanıcılar tarafından görülebilir. Fısıltılar yalnızca iki tarafa görünür. Gizli chaput'ta gönderenin kimliği yalnızca alıcıya görünür. Ayrıntılar [Gizlilik Politikası](doc:privacy)'ndadır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Alıcı grubu",
+            "Aktarılan veriler",
+            "Amaç",
+            "Hukuki sebep",
+            "Yer"
+          ],
+          "rows": [
+            [
+              "Yetkili kamu kurum ve kuruluşları, yargı mercileri",
+              "Talep kapsamındaki veriler",
+              "Hukuki yükümlülüklerin yerine getirilmesi",
+              "m.5/2-a, ç",
+              "Yurt içi"
+            ],
+            [
+              "Sunucu ve altyapı hizmeti sağlayıcıları",
+              "Uygulamada işlenen veriler",
+              "Barındırma ve saklama",
+              "m.5/2-c, f",
+              "Yurt içi veya yurt dışı"
+            ],
+            [
+              "Apple (App Store) ve Google (Google Play)",
+              "Satın alma, abonelik, iptal ve iade bilgisi",
+              "Ödeme ve abonelik yönetimi",
+              "m.5/2-c",
+              "Yurt dışı"
+            ],
+            [
+              "RevenueCat",
+              "Chaput kullanıcı kimliği, satın alma ve abonelik durumu",
+              "Satın alma doğrulama ve geri yükleme",
+              "m.5/2-c",
+              "Yurt dışı"
+            ],
+            [
+              "Google Firebase",
+              "Bildirim anahtarı, kullanım ve cihaz verileri",
+              "Anlık bildirim ve analitik",
+              "m.5/2-c, f",
+              "Yurt dışı"
+            ],
+            [
+              "Meta, TikTok, Snap, Apple (Search Ads)",
+              "9. bölümdeki ölçüm ve atıf verileri",
+              "Reklam ölçümü ve kampanya atfı",
+              "m.5/2-f, c",
+              "Yurt dışı"
+            ],
+            [
+              "Resend",
+              "E-posta adresi ve e-posta içeriği (doğrulama kodu, hesap onayı bildirimleri)",
+              "E-posta gönderimi",
+              "m.5/2-c",
+              "Yurt dışı"
+            ],
+            [
+              "Cloudflare ve GitHub (GitHub Pages)",
+              "IP adresi, tarayıcı bilgisi, ziyaret edilen sayfa, herkese açık ilan ve paylaşım önizleme içeriği",
+              "Web sitesinin ve paylaşım bağlantılarının sunulması",
+              "m.5/2-c, f",
+              "Yurt dışı"
+            ],
+            [
+              "OpenAI (ChatGPT LinkUp)",
+              "İlanlarınıza ilişkin veriler, iletişim bilgileri maskelenmiş",
+              "Yalnızca sizin başlattığınız ilan arama ve yönetme işlemleri",
+              "m.5/2-c",
+              "Yurt dışı"
+            ],
+            [
+              "Arama motorları (IndexNow aracılığıyla Microsoft Bing ve Yandex)",
+              "Herkese açık ilan sayfalarının adresi",
+              "İlanların bulunabilmesi",
+              "m.5/2-f",
+              "Yurt dışı"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "yurt-disi",
+      "heading": "12. Yurt dışına aktarım",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Yukarıdaki sağlayıcıların önemli bir kısmı verileri yurt dışında işler. Yurt dışına aktarımda KVKK m.9'un güncel hâli esas alınır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Aktarım yapılan ülke hakkında Kurul'un yeterlilik kararı varsa aktarım bu karara dayanır.",
+            "Yeterlilik kararı yoksa m.9/4'teki uygun güvenceler esas alınır. Bunların başında Kurul'un ilan ettiği standart sözleşme gelir. Standart sözleşme, mevzuatın öngördüğü süre içinde Kişisel Verileri Koruma Kurumu'na bildirilir.",
+            "Uygun güvencenin sağlanamadığı istisnai durumlarda m.9/6'daki arızi aktarım hâllerine (ör. sözleşmenin ifası için zorunlu olması) dayanılabilir.",
+            "Bunların da uygulanamadığı durumlarda, [Açık Rıza Metni](doc:consent) kapsamındaki açık rızanız ek dayanak olarak kullanılır."
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "saklama",
+      "heading": "13. Saklama ve imha",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Verilerinizi işlendikleri amaç için gerekli süre ve mevzuatın öngördüğü süreler boyunca saklarız.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Veri",
+            "Saklama süresi"
+          ],
+          "rows": [
+            [
+              "Hesap, profil, fotoğraflar, içerikler, takip ve engelleme kayıtları, ilanlar",
+              "Hesabınız açık olduğu sürece. Hesabı sildiğinizde, aşağıdaki istisnalar dışında derhal ve geri alınamaz şekilde silinir. Hesap dondurma silme sayılmaz; hesabınız gizlenir ve geri açılabilir."
+            ],
+            [
+              "Onay bekleyen erkek hesapları",
+              "Başvurudan itibaren en fazla iki takvim ayı; onay gelmezse hesap ve fotoğraflar silinir."
+            ],
+            [
+              "Doğrulama kodu ve oturum anahtarları",
+              "Doğrulama kodu 10 dakika, erişim anahtarı 5 dakika, yenileme anahtarı 30 gün geçerlidir."
+            ],
+            [
+              "Şikâyet ve moderasyon kayıtları",
+              "Hesap açık olduğu sürece; hesap silindiğinde bu tablodaki istisnalar dışında silinir."
+            ],
+            [
+              "Silme kaydı (e-posta, ad, kullanıcı adı, cinsiyet, silme nedeni, hesap açılış tarihi)",
+              "Yasal taleplere karşı savunma ve yasaklı hesapların yeniden açılmasını önlemek için en fazla 2 yıl"
+            ],
+            [
+              "Satın alınmış abonelik ve kredi bilgisi (e-posta ile eşleştirilmiş)",
+              "Aynı e-postayla yeniden kayıt olursanız geri yüklenebilmesi için en fazla 1 yıl"
+            ],
+            [
+              "Yasaklanan hesapların e-posta, kullanıcı adı ve ad engel listesi",
+              "Yasak sürdüğü sürece"
+            ],
+            [
+              "Ödeme ve fatura kayıtları",
+              "Apple, Google ve ödeme altyapısında, kendi politikaları ve mevzuat çerçevesinde"
+            ],
+            [
+              "Ölçüm olayları ve uygulama içi geri bildirimler",
+              "Hesap silindiğinde hesapla bağlantısı kaldırılır; amaç için gerekli süre boyunca saklanır"
+            ],
+            [
+              "Trafik ve erişim kayıtları, ticari kayıtlar",
+              "5651 sayılı Kanun ve ilgili mevzuatın öngördüğü süreler boyunca"
+            ],
+            [
+              "Web sitesi ziyaretçi kimliği",
+              "Tarayıcınızda, siz silene kadar"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Suç şüphesi bulunan durumlarda, yetkili makamlara iletilmek üzere gerekli bilgiler saklanabilir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Saklama süresi dolan veriler, Kişisel Verilerin Silinmesi, Yok Edilmesi veya Anonim Hale Getirilmesi Hakkında Yönetmelik'te öngörülen yöntemlerle silinir, yok edilir veya anonim hâle getirilir. Hesap silme adımları ve ayrıntılar [Hesap Silme ve Veri Silme](doc:deletion) belgesindedir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "resit-olmayanlar",
+      "heading": "14. 15–17 yaş arasındaki kullanıcılar",
+      "blocks": [
+        {
+          "type": "note",
+          "text": "Chaput'a 15 yaşından küçükler kayıt olamaz. 15–17 yaş arasındaki kullanıcılar reşit değildir; hizmeti velisinin bilgisi dahilinde kullandıkları kabul edilir. Veli veya vasi, kanuni temsilci olarak bu metindeki hakları çocuk adına kullanabilir; başvuruda temsil yetkisini gösteren belge istenir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Çocukların güvenliğine ilişkin kurallar ve bildirim yolu [Çocuk Güvenliği Standartları](doc:children) belgesindedir. Çocuk güvenliğiyle ilgili endişelerinizi [child-safety@goktigin.com](mailto:child-safety@goktigin.com) adresine iletebilirsiniz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "haklar",
+      "heading": "15. KVKK m.11 kapsamındaki haklarınız",
+      "blocks": [
+        {
+          "type": "ol",
+          "text": "",
+          "items": [
+            "Kişisel verilerinizin işlenip işlenmediğini öğrenme",
+            "İşlenmişse buna ilişkin bilgi talep etme",
+            "İşleme amacını ve verilerin amaca uygun kullanılıp kullanılmadığını öğrenme",
+            "Yurt içinde veya yurt dışında verilerin aktarıldığı üçüncü kişileri bilme",
+            "Eksik veya yanlış işlenmişse düzeltilmesini isteme",
+            "KVKK m.7'deki şartlar çerçevesinde silinmesini veya yok edilmesini isteme",
+            "Düzeltme, silme ve yok etme işlemlerinin verilerin aktarıldığı üçüncü kişilere bildirilmesini isteme",
+            "Verilerin münhasıran otomatik sistemlerle analiz edilmesi sonucu aleyhinize bir sonuç çıkmasına itiraz etme",
+            "Kanuna aykırı işleme nedeniyle zarara uğramanız hâlinde zararın giderilmesini talep etme"
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Meşru menfaate dayanan işlemelere ilişkin itiraz ve taleplerinizi de aynı yolla iletebilirsiniz. Talebiniz, menfaatler dengesi gözetilerek değerlendirilir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Hesabınızı uygulamada Ayarlar bölümünden kendiniz silebilirsiniz. Bu yol, silme talebi için en hızlı yöntemdir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "basvuru",
+      "heading": "16. Başvuru yolları ve şikâyet",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Başvurunuzu, Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ'e uygun olarak şu yollardan biriyle yapabilirsiniz:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Islak imzalı dilekçeyle şahsen veya posta yoluyla: Pınarbaşı Mah. Hürriyet Cad. Akdeniz Üniversitesi Uluğbey Ar-Ge 2 No: 3A İç Kapı No: B103 Konyaaltı / Antalya",
+            "Chaput hesabınıza kayıtlı e-posta adresinizden [hello@goktigin.com](mailto:hello@goktigin.com) adresine e-posta göndererek",
+            "Güvenli elektronik imza veya mobil imzalı başvurunuzu [hello@goktigin.com](mailto:hello@goktigin.com) adresine ileterek"
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Başvurunuzda şu bilgiler bulunmalıdır:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Ad, soyad ve yazılı başvurularda imza",
+            "Türk vatandaşıysanız T.C. kimlik numarası; yabancıysanız uyruk ile pasaport veya kimlik numarası",
+            "Tebligata esas yerleşim yeri veya iş yeri adresi",
+            "Varsa bildirime esas e-posta adresi, telefon veya faks numarası",
+            "Talebinizin konusu ve varsa ilgili belgeler"
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Başvurunuz, niteliğine göre en kısa sürede ve en geç **30 gün** içinde ücretsiz sonuçlandırılır. İşlemin ayrıca bir maliyet gerektirmesi hâlinde Kurul'un belirlediği tarifedeki ücret alınabilir. Kimliğinizi doğrulamak için ek bilgi isteyebiliriz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Başvurunuz reddedilirse, cevabı yetersiz bulursanız veya süresinde cevap verilmezse; cevabı öğrendiğiniz tarihten itibaren 30 gün ve her hâlde başvuru tarihinden itibaren 60 gün içinde [Kişisel Verileri Koruma Kurulu](https://www.kvkk.gov.tr)'na şikâyette bulunabilirsiniz (KVKK m.14).",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Moderasyon kararlarına itiraz ve şikâyet süreçleri ayrı bir konudur; bunlar için [İçerik Moderasyonu ve Şikâyet](doc:moderation) belgesine bakınız.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "degisiklikler",
+      "heading": "17. Bu metindeki değişiklikler",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Bu metni, hizmetteki veya mevzuattaki değişikliklere göre güncelleriz. Güncel sürüm her zaman bu sayfada yayımlanır. Veri işleme faaliyetlerinde esaslı bir değişiklik olduğunda sizi uygulama içinde veya e-postayla bilgilendiririz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    }
+  ]
+}

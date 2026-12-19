@@ -1,0 +1,573 @@
+{
+  "title": "Topluluk Kuralları",
+  "description": "Chaput Topluluk Kuralları: chaput, cevap, fısıltı, ilan ve onay sürecinde uyulacak kurallar, bildirim yolları, yaptırımlar ve itiraz.",
+  "summary": "Bu belge, Chaput'ta uyulması gereken kuralları anlatır: chaput bırakırken, cevap yazarken, ilan verirken, mini oyun oynarken ve katılım onayı sürecinde. Uygulamayı ve chaput.app'teki ilan sayfalarını kullanan herkes için yazılmıştır. Kurallar ihlal edildiğinde uygulanabilecek yaptırımlar ile bildirim ve itiraz yolları da burada yer alır.",
+  "highlights": [
+    "Taciz, ısrarlı chaput gönderme, tehdit ve nefret söylemi yasaktır.",
+    "Çıplaklık ve açık cinsel içerik paylaşılamaz. Reşit olmayanları cinselleştiren içeriğe sıfır tolerans uygulanır.",
+    "Fısıltı ve gizli chaput'larda da aynı kurallar geçerlidir ve bu içerikler bildirilebilir.",
+    "İlanlar gerçek olmalıdır. Chaput üzerinden ödeme yapılmaz; evi görmeden kapora göndermeyin.",
+    "İhlalleri profil, chaput, yorum, mesaj ya da ilan üzerinden bildirebilir, kişiyi engelleyebilirsiniz.",
+    "Yaptırım kararlarına hello@goktigin.com adresinden itiraz edebilirsiniz; itirazlar 14 gün içinde değerlendirilir."
+  ],
+  "sections": [
+    {
+      "id": "kapsam",
+      "heading": "1. Bu kurallar neyi kapsar",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Chaput'ta herkes profil ağacına bırakılan chaput'ları okur ve cevaplar, ilan verir, mini oyunlar oynar. Bu kurallar, bu alanlarda birbirimize nasıl davranacağımızı anlatır. Amacımız, herkesin ve özellikle genç kadınların kendini güvende hissettiği saygılı bir ortamı korumaktır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Kurallar şu alanların tamamında geçerlidir:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Profil bilgileri, kullanıcı adı, biyografi, profil ve galeri fotoğrafları",
+            "Profil ağacı, chaput'lar, cevaplar, yorumlar ve GIF'ler",
+            "Gizli chaput, süper chaput ve fısıltılar",
+            "İlanlar ve ilan başvurusu yazışmaları",
+            "Mini oyunlar ve davet bağlantıları",
+            "Erkek kullanıcılar için katılım onayı süreci"
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Topluluk Kuralları, [Kullanıcı Sözleşmesi](doc:terms)'nin bir parçasıdır. İlanlara özel ayrıntılar [İlan Kuralları](doc:listings)'nda, bildirimlerin nasıl incelendiği [İçerik Moderasyonu ve Şikâyet](doc:moderation) sayfasında yer alır. Farklı görüş bildirmek ve eleştirmek serbesttir. Bu kurallar, kişilere zarar veren içerik ve davranışlarla ilgilidir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "taciz",
+      "heading": "2. Taciz ve ısrarlı takip",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Bir kişiyi aşağılamak, korkutmak, sürekli rahatsız etmek ya da istemediği bir iletişime zorlamak yasaktır. Bir kişi cevap vermiyorsa, sizi engellediyse, kısıtladıysa ya da takipten çıktıysa bu kararına saygı gösterin. Aşağıdakiler bu kuralın ihlaline örnektir:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Cevaplanmayan ya da arşive düşen bir chaput'u canlandırma kredisiyle tekrar tekrar açmak.",
+            "Aynı kişiye üst üste chaput, gizli chaput ya da fısıltı göndermek.",
+            "Engellendikten sonra başka bir hesapla, bir arkadaşın hesabıyla ya da ilan yazışması üzerinden aynı kişiye ulaşmaya çalışmak.",
+            "Bir kişinin görünüşü, bedeni, kıyafeti, ilişkileri ya da özel hayatı hakkında aşağılayıcı yorum yapmak.",
+            "Bir kişiyi hedef göstermek ya da başkalarını ona karşı toplu biçimde rahatsız etmeye kışkırtmak.",
+            "Kişiyi uygulama dışında (okulunda, iş yerinde, sosyal medyada) bulup takip etmek ya da bunu ima etmek."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Rahatsız olduğunuzda kişiyi engelleyebilir ya da kısıtlayabilir, davranışı bize bildirebilirsiniz. Bildirme adımları [15. bölümde](doc:community#bildirme) anlatılır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "cinsel-icerik",
+      "heading": "3. Cinsel içerik ve çıplaklık",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Chaput 15 yaşından itibaren kullanılabilen bir sosyal ağdır. Bu nedenle çıplaklık ve açık cinsel içerik hiçbir alanda paylaşılamaz. Örnekler:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Çıplaklık ya da cinsel ilişki içeren fotoğraf, GIF ve metinler.",
+            "Karşı taraf istemediği hâlde cinsel içerikli chaput, cevap veya fısıltı göndermek.",
+            "Fotoğraf istemek, cinsel içerikli konuşmaya zorlamak ya da bunun karşılığında kredi, para veya hediye teklif etmek.",
+            "Cinsel hizmet sunmak, aramak ya da buna yönlendiren bağlantı paylaşmak.",
+            "Başkasının mahrem görüntüsünü izni olmadan paylaşmak ya da paylaşmakla tehdit etmek. Bu davranış suç oluşturabilir ve hesabın kalıcı olarak kapatılmasına yol açabilir."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Kıyafet tercihleriniz size aittir. Mayolu ya da gündelik fotoğraflar bu kuralın konusu olmaz. Kural; çıplaklık, açık cinsel içerik ve rızaya dayanmayan cinsel iletişimle ilgilidir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "resit-olmayanlar",
+      "heading": "4. Reşit olmayanların korunması",
+      "blocks": [
+        {
+          "type": "note",
+          "text": "Reşit olmayanları cinselleştiren her türlü içerik ve davranışa **sıfır tolerans** uygulanır. Bu tür içerik tespit edildiğinde hesap kalıcı olarak kapatılabilir ve durum yetkili mercilere bildirilebilir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Chaput 15 yaş ve üzerindeki kişiler içindir. 15 ile 17 yaş arasındaki kullanıcılar reşit değildir ve hukuken ek korumaya sahiptir. Aşağıdakiler kesinlikle yasaktır:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "18 yaşından küçük birini cinsel, müstehcen ya da cinselleştiren biçimde gösteren görsel, GIF ve metinler.",
+            "Reşit olmayan bir kullanıcıya cinsel içerikli mesaj göndermek, fotoğraf istemek ya da onunla romantik veya cinsel bir ilişki kurmaya çalışmak.",
+            "Bir çocuğun güvenini kazanarak onu istismara hazırlamak ya da onu platform dışında görüşmeye zorlamak.",
+            "15 yaşından küçük olduğu hâlde hesap açmak ya da yaşını yanlış girmek."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Bir çocuğun tehlikede olduğunu düşünüyorsanız içeriği uygulamadan bildirin ve [child-safety@goktigin.com](mailto:child-safety@goktigin.com) adresine yazın. Acil durumlarda 112'yi arayın. Ayrıntılar [Çocuk Güvenliği Standartları](doc:children) sayfasındadır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "nefret-soylemi",
+      "heading": "5. Nefret söylemi ve ayrımcılık",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Kişileri ya da grupları etnik kökeni, dili, dini ya da inancı, cinsiyeti, cinsel yönelimi, engelliliği, yaşı, memleketi veya benzeri özellikleri nedeniyle aşağılamak, hedef göstermek ya da onlara karşı düşmanlığı kışkırtmak yasaktır. Örnekler:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Bir grubu hayvanlara, hastalıklara ya da pisliğe benzeten ifadeler.",
+            "Bir grubu dışlamaya, şiddete ya da ayrımcılığa çağıran paylaşımlar.",
+            "Hakaret amacıyla kullanılan aşağılayıcı lakaplar ve kalıp yargılar."
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "siddet",
+      "heading": "6. Şiddet, tehdit ve kendine zarar verme",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Bir kişiye ya da yakınlarına zarar vermekle tehdit etmek.",
+            "Şiddeti övmek, şiddete çağırmak ya da terör örgütlerinin propagandasını yapmak.",
+            "Kan, yaralanma ya da ölüm içeren sarsıcı görüntüleri amaçsız biçimde paylaşmak.",
+            "Kendine zarar vermeyi, intiharı ya da zararlı yeme davranışlarını özendirmek, yöntem anlatmak ya da bir kişiyi buna yönlendirmek."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Zor bir dönemden geçtiğinizi paylaşmanız yasak değildir. Böyle bir paylaşımla karşılaşırsanız alay etmeyin. Kişinin güvenliğinden endişe ediyorsanız içeriği bize bildirin.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "note",
+          "text": "Siz ya da bir başkası hayati tehlikedeyse hemen **112 Acil Çağrı Merkezi**'ni arayın. Şiddet ya da ihmal durumlarında **ALO 183** Sosyal Destek Hattı'ndan destek alabilir, **KADES** uygulamasıyla emniyete hızlıca ihbarda bulunabilirsiniz. Chaput bir acil yardım hizmeti sunmaz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "mahremiyet",
+      "heading": "7. Kişisel bilgiler, fotoğraflar ve ekran görüntüleri",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Doxxing, bir kişinin izni olmadan onu tanımlayan ya da ona ulaşmayı sağlayan bilgilerin yayılmasıdır. Chaput'ta doxxing ve izinsiz paylaşım yasaktır. Örnekler:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Başkasının ev adresini, telefon numarasını, okulunu, iş yerini, kimlik numarasını, plakasını ya da banka bilgilerini paylaşmak.",
+            "Başkasının fotoğrafını izni olmadan profilde, chaput'ta, cevapta ya da ilanda kullanmak.",
+            "Fısıltı, gizli chaput ya da ilan yazışmasının ekran görüntüsünü kişiyi teşhir etmek veya küçük düşürmek amacıyla yaymak.",
+            "Katılım onayı sırasında gördüğünüz aday fotoğraflarını kaydetmek, paylaşmak ya da alay konusu yapmak."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Kendi bilgilerinizi paylaşıp paylaşmamak sizin kararınızdır. Yine de telefon numarası, adres ve okul gibi bilgileri herkesin görebileceği alanlarda paylaşmamanızı öneririz. Kişisel verilerinizin nasıl işlendiği [Gizlilik Politikası](doc:privacy)'nda anlatılır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "fisilti-gizli-chaput",
+      "heading": "8. Fısıltı ve gizli chaput",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Normal chaput yazışmaları, iki taraftan en az birini takip eden kişiler tarafından görülebilir. Gizli chaput'ta gönderenin kimliği yalnızca alıcıya gösterilir. Fısıltılar ise yazışmadaki iki kişi dışında kimseye görünmez. Bu seçenekler daha kontrollü bir paylaşım alanı sağlar ve kurallar burada da aynen geçerlidir. Aşağıdakiler yasaktır:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Başkalarının görmeyeceğini düşünerek gizli chaput ya da fısıltıyla hakaret, tehdit veya cinsel içerik göndermek.",
+            "Cevap alamadığınız ya da sizi engelleyen bir kişiye gizli chaput ile tekrar tekrar ulaşmaya çalışmak.",
+            "Fısıltıda size güvenilerek paylaşılan bir bilgiyi kişiye karşı koz olarak kullanmak ya da yaymakla tehdit etmek."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Gizli chaput'ta kimliğiniz diğer kullanıcılara gösterilmese de Chaput tarafından bilinir. Fısıltılar ve gizli chaput'lar da bildirilebilir ve inceleme sırasında değerlendirilebilir. Karşı tarafın ekran görüntüsü almasını teknik olarak engelleyemediğimizi de hatırlatırız. Paylaştığınız bilgiyi buna göre seçin.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "onay-sureci",
+      "heading": "9. Katılım onayı sürecine saygı",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Yeni erkek kullanıcıların hesapları, doğrulanmış üç kadın kullanıcının onayıyla açılır. Bu süreç topluluğun güvenliği içindir. Ayrıntılar [Katılım ve Hesap Onayı](doc:admission) sayfasındadır. Süreci kötüye kullanmak yasaktır. Örnekler:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Onay vermeyi ya da onay almayı para, kredi, hediye veya başka bir karşılıkla takas etmek (oy satmak ya da satın almak).",
+            "Onay vermek ya da toplamak için sahte hesap açmak veya başkalarının hesaplarını kullanmak.",
+            "Onay sürecini atlatmak amacıyla yaş ya da cinsiyet bilgisini kasten yanlış girmek.",
+            "Başkasına ait ya da gerçeği yansıtmayan fotoğraflarla başvurmak.",
+            "Davet bağlantısını ısrarlı mesajlarla, baskıyla ya da tehditle paylaşmak; onay vermeyen kişiyi rahatsız etmek."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Onay veren kullanıcılardan adayı dürüstçe değerlendirmeleri beklenir. Tanımadığınız ya da güvenmediğiniz birini onaylamak zorunda değilsiniz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "ilanlar",
+      "heading": "10. İlanlar, dolandırıcılık ve platform dışına çekme",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Ev arkadaşı, kiralık ev, etkinlik ve oyun/spor arkadaşı ilanları gerçek ve güncel olmalıdır. İlanlar uygulamanın yanı sıra chaput.app üzerindeki herkese açık sayfalarda da görünebilir. Bu sayfalarda ilan sahibinin kimliği gösterilmez ve iletişim bilgileri gizlenir. Ayrıntılar [İlan Kuralları](doc:listings)'ndadır. Aşağıdakiler yasaktır:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Var olmayan bir ev, oda ya da etkinlik için ilan vermek; başkasına ait fotoğrafları kullanmak.",
+            "Kapora, depozito ya da rezervasyon ücreti adı altında ön ödeme toplamak amacıyla ilan açmak.",
+            "Fiyat, konum ya da ilanın içeriği hakkında bilerek yanlış bilgi vermek.",
+            "İlan metninde bir kişiyi ya da grubu etnik kökeni, dini, engelliliği, cinsel yönelimi, memleketi gibi özellikleri nedeniyle aşağılamak ya da dışlamak.",
+            "Başvuru yazışmasında kişiyi hızla WhatsApp, Telegram gibi başka platformlara çekip orada ödeme, kimlik fotoğrafı ya da kişisel bilgi istemek.",
+            "Kimlik kartı, banka kartı bilgisi, şifre ya da telefona gelen doğrulama kodunu istemek."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "İlanın kimlere açık olduğunu (kadınlar, erkekler ya da herkes) seçmek ve sigara, evcil hayvan, düzen gibi yaşam tarzı tercihlerini yazmak serbesttir. Yasak olan, insanları kimliği nedeniyle aşağılayan ya da küçük düşüren dildir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Chaput üzerinden ödeme alınmaz ve gönderilmez. İlanlardaki fiyat yalnızca bilgi amaçlıdır. Kiralama ya da başka anlaşmalar ilgili kullanıcılar arasında yapılır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "hesap-durustlugu",
+      "heading": "11. Sahte hesap, taklit, spam ve hesap ticareti",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Başka bir kişiyi, markayı ya da kurumu taklit eden hesap açmak.",
+            "Engelleme, kısıtlama ya da yaptırımı aşmak için yeni bir hesap açmak.",
+            "Aynı içeriği çok sayıda kişiye göndermek, reklam veya bağlantı yağdırmak, takipçi ya da etkileşim satın almak.",
+            "Bot, betik ya da otomatik araçlarla hesap kullanmak; uygulamadaki hataları kişisel kazanç için kullanmak.",
+            "Hesap, kullanıcı adı, kredi ya da abonelik satmak, kiralamak veya devretmek.",
+            "Davet ödülü almak için sahte hesaplar açmak; taş-kâğıt-makas ve haftalık kod avı gibi mini oyunlarda hile yapmak ya da ödül toplamak için birden fazla hesap kullanmak."
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "yasa-disi-icerik",
+      "heading": "12. Yasa dışı mal, hizmet ve içerik",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Uyuşturucu, silah, mermi, patlayıcı, reçeteli ilaç, sahte belge, çalıntı ya da sahte ürün satmak veya bunlara aracılık etmek.",
+            "Yasa dışı bahis, kumar ya da saadet zinciri gibi düzenlere yönlendirmek.",
+            "Telif hakkıyla korunan içeriği hak sahibinin izni olmadan paylaşmak.",
+            "Gazi Mustafa Kemal Atatürk'ün hatırasına hakaret, sövme ya da aşağılama içeren kullanıcı adı, profil adı, biyografi, fotoğraf, chaput, cevap, fısıltı, ilan veya başka bir içerik paylaşmak. Bu tür içerik 5816 sayılı Atatürk Aleyhine İşlenen Suçlar Hakkında Kanun kapsamında suç oluşturabilir.",
+            "Türk hukukuna göre suç oluşturan diğer içerikler."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Atatürk'ün hatırasına yönelik bu tür içerik tespit edildiğinde hesap kalıcı olarak kapatılabilir ve durum yetkili mercilere bildirilebilir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "yaniltici-bilgi",
+      "heading": "13. Yanıltıcı bilgi ve asılsız bildirim",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Başkalarını kandırmak için yaşınız, kimliğiniz ya da niyetiniz hakkında yanlış bilgi vermek.",
+            "Sağlığa, güvenliğe ya da bir kişinin itibarına zarar verebilecek bilgileri yanlış olduğunu bilerek yaymak.",
+            "Bir kişiyi cezalandırmak ya da susturmak amacıyla gerçeğe aykırı bildirim yapmak."
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "bulusma-guvenligi",
+      "heading": "14. Yüz yüze görüşmeler için güvenlik önerileri",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Ev arkadaşı, etkinlik ya da spor için tanıştığınız biriyle yüz yüze görüşecekseniz şu öneriler kendinizi korumanıza yardım eder:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "İlk görüşmeyi kalabalık ve herkese açık bir yerde yapın.",
+            "Nereye, kiminle ve ne zaman gittiğinizi güvendiğiniz birine söyleyin. Ev görmeye mümkünse yanınızda biriyle gidin.",
+            "Evi ve ev sahibini görmeden, yazılı kira sözleşmesi yapmadan kapora ya da depozito ödemeyin.",
+            "Kimlik fotoğrafınızı, banka şifrenizi ya da telefonunuza gelen doğrulama kodlarını kimseyle paylaşmayın.",
+            "Yazışmaları mümkün olduğunca Chaput içinde sürdürün. Böylece bir sorun çıkarsa içeriği bize bildirebilirsiniz.",
+            "Kendinizi rahatsız hissettiğiniz anda görüşmeyi bitirin. Açıklama yapmak zorunda değilsiniz.",
+            "Tehlike anında 112'yi arayın. KADES uygulamasını telefonunuza önceden yükleyebilirsiniz."
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "bildirme",
+      "heading": "15. İhlalleri nasıl bildirirsiniz",
+      "blocks": [
+        {
+          "type": "ol",
+          "text": "",
+          "items": [
+            "Bildirmek istediğiniz profil, chaput, yorum, mesaj ya da ilandaki bildirme seçeneğini açın.",
+            "Bir neden seçin: spam, taciz, nefret, şiddet, taklit, dolandırıcılık ya da diğer.",
+            "İsterseniz en fazla 500 karakterlik bir açıklama ekleyin. Ne olduğunu kısaca yazmanız incelemeyi kolaylaştırır."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Bildirimden sonra kişiyi engelleyebilir ya da kısıtlayabilirsiniz. Uygulamaya erişemiyorsanız [hello@goktigin.com](mailto:hello@goktigin.com) adresine yazabilirsiniz. Çocuk güvenliğiyle ilgili bildirimler için [child-safety@goktigin.com](mailto:child-safety@goktigin.com) adresini kullanın. Bildirimlerin nasıl incelendiği [İçerik Moderasyonu ve Şikâyet](doc:moderation) sayfasında anlatılır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "yaptirimlar",
+      "heading": "16. Kurallar ihlal edildiğinde neler olur",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Bildirimleri ve tespit ettiğimiz içerikleri inceleriz. Yaptırımı belirlerken ihlalin ağırlığını, tekrar edip etmediğini, kasıtlı olup olmadığını ve başkalarına, özellikle reşit olmayanlara verdiği zararı dikkate alırız. Yaptırımlar genellikle kademeli uygulanır. Ağır bir ihlal tek başına en ağır yaptırıma yol açabilir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Yaptırım",
+            "Ne anlama gelir",
+            "Ne zaman uygulanabilir"
+          ],
+          "rows": [
+            [
+              "İçerik kaldırma",
+              "Kuralı ihlal eden chaput, cevap, fotoğraf ya da ilan kaldırılabilir.",
+              "Tek seferlik ya da hafif ihlallerde."
+            ],
+            [
+              "Uyarı",
+              "Hangi kuralı ihlal ettiğiniz size bildirilebilir.",
+              "İlk ve hafif ihlallerde, çoğunlukla içerik kaldırmayla birlikte."
+            ],
+            [
+              "Kısıtlama",
+              "Hesabınız ve içerikleriniz diğer kullanıcılara gösterilmeyebilir ya da bazı özellikleri kullanmanız sınırlanabilir.",
+              "Tekrarlayan ihlallerde, spam ve sahte etkileşimde."
+            ],
+            [
+              "Askıya alma",
+              "Hesabınıza erişiminiz geçici olarak durdurulabilir.",
+              "Uyarıya rağmen süren ya da orta ağırlıktaki ihlallerde."
+            ],
+            [
+              "Kalıcı kapatma ve engel listesi",
+              "Hesap ve içerikleri kalıcı olarak silinebilir. E-posta adresi, kullanıcı adı ve ad soyad engel listesine eklenebilir; bu bilgilerle yeniden hesap açılamaz.",
+              "Ağır ya da süregelen ihlallerde; reşit olmayanların cinselleştirilmesi, mahrem görüntü paylaşımı, ciddi tehdit, dolandırıcılık ve Atatürk'ün hatırasına hakaret gibi durumlarda."
+            ],
+            [
+              "Yetkili mercilere bildirim",
+              "Suç oluşturabilecek içerik ve ilgili bilgiler mevzuata uygun olarak yetkili mercilerle paylaşılabilir.",
+              "Çocuk istismarı, ciddi tehdit ve dolandırıcılık gibi durumlarda ve yetkili makamların yasal taleplerinde."
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Suç şüphesi bulunan durumlarda, yetkili makamlara iletilmek üzere gerekli bilgiler mevzuat çerçevesinde saklanabilir. Hesap kapatıldıktan sonra hangi kayıtların tutulduğu [Hesap Silme ve Veri Silme](doc:deletion) sayfasında anlatılır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Kalıcı olarak kapatılan hesaptaki kredi ve abonelik ayrıcalıkları kullanılamaz hâle gelir. Abonelikler Apple App Store veya Google Play tarafından yenilendiği için otomatik yenilemeyi mağaza hesabınızdan ayrıca iptal etmeniz gerekir. Satın alımlarla ilgili yasal haklarınız saklıdır; ayrıntılar [Abonelik ve Satın Alma Şartları](doc:subscriptions) ve [İade ve İptal Politikası](doc:refunds) sayfalarındadır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "itiraz",
+      "heading": "17. Karara itiraz",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Bir yaptırımın hatalı olduğunu düşünüyorsanız [hello@goktigin.com](mailto:hello@goktigin.com) adresine e-posta gönderebilirsiniz. E-postanıza kullanıcı adınızı, hesabınızda kayıtlı e-posta adresini, itiraz ettiğiniz kararı ve gerekçenizi yazın. İtirazlar 14 gün içinde değerlendirilir. Uygulama içinde ayrı bir itiraz bölümü bulunmaz. Sürecin ayrıntıları [İçerik Moderasyonu ve Şikâyet](doc:moderation) sayfasındadır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "iletisim",
+      "heading": "18. İletişim",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Unvan: GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ",
+            "Adres: Pınarbaşı Mah. Hürriyet Cad. Akdeniz Üniversitesi Uluğbey Ar-Ge 2 No: 3A İç Kapı No: B103 Konyaaltı / Antalya",
+            "MERSİS No: 0406072354000001",
+            "Vergi No: 4060723540",
+            "E-posta: [hello@goktigin.com](mailto:hello@goktigin.com)",
+            "Çocuk güvenliği: [child-safety@goktigin.com](mailto:child-safety@goktigin.com)",
+            "Web sitesi: [https://chaput.app](https://chaput.app)"
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    }
+  ]
+}

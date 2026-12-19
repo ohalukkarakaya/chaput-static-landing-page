@@ -1,0 +1,380 @@
+{
+  "title": "Website Cookie and Local Storage Notice",
+  "description": "Explains which cookies and local storage entries the chaput.app website uses, why it uses them, and how you can delete them.",
+  "summary": "This notice explains which entries are stored in your browser when you visit the chaput.app website and which information reaches us. It applies to all visitors to the website. Data processing in the Chaput mobile app is described in the Privacy Policy.",
+  "highlights": [
+    "Our website does not use third-party advertising or tracking cookies.",
+    "For our own visit statistics, we write a random visitor ID to your browser's local storage.",
+    "This ID does not contain your name, your e-mail address or your Chaput account.",
+    "Cloudflare may use strictly necessary cookies to keep the site secure and fast.",
+    "You can stop the measurement by deleting or blocking site data in your browser.",
+    "Data processing inside the app is covered by the Privacy Policy."
+  ],
+  "sections": [
+    {
+      "id": "kapsam",
+      "heading": "1. Scope and data controller",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "This notice applies to the website at [chaput.app](https://chaput.app). The website contains dream interpretations, horoscopes, guide articles and public listing pages.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "The data controller, meaning the party that decides why and how personal data is processed, is the following company:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "**Company name:** GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ",
+            "**Address:** Pınarbaşı Mah. Hürriyet Cad. Akdeniz Üniversitesi Uluğbey Ar-Ge 2 No: 3A İç Kapı No: B103 Konyaaltı / Antalya",
+            "**MERSIS No:** 0406072354000001",
+            "**Tax No:** 4060723540",
+            "**E-mail:** [hello@goktigin.com](mailto:hello@goktigin.com)"
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "In this document, \"Chaput\", \"we\" or \"us\" refers to this company.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "tanimlar",
+      "heading": "2. What are cookies and local storage?",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "A **cookie** is a small text file that a website saves in your browser. Your browser can send this file back to the site with later requests.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "**Local storage (localStorage)** is a small storage area that your browser sets aside for a website. Information stored there is not sent to the site automatically. The site reads it with its own code and sends it. It stays in your browser until you delete it.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "A **first-party** entry belongs to the site you are visiting. A **third-party** entry belongs to another company (for example, an advertising network).",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "kullanmadiklarimiz",
+      "heading": "3. Entries we do not use",
+      "blocks": [
+        {
+          "type": "note",
+          "text": "The chaput.app website **does not use third-party advertising or tracking cookies.** The site does not include advertising networks, social media pixels or any tools that follow you across other websites.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "tutulan-kayitlar",
+      "heading": "4. Entries stored in your browser",
+      "blocks": [
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Entry",
+            "Type",
+            "Belongs to",
+            "Purpose",
+            "How long it stays"
+          ],
+          "rows": [
+            [
+              "Visitor ID",
+              "Local storage (localStorage)",
+              "Chaput (first party)",
+              "Statistics on page views and app store button clicks",
+              "Until you delete it from your browser"
+            ],
+            [
+              "Security and performance cookies",
+              "Cookie",
+              "Cloudflare",
+              "Protecting the site against attacks and automated traffic, and serving pages quickly",
+              "Periods set by Cloudflare, usually short"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "The visitor ID is a random string of characters that your browser generates on your first visit. It does not contain your name, your e-mail address or your Chaput account. This kind of data is called **pseudonymous data**: on its own it does not identify you, but it lets visits from the same browser be linked together. We still protect this ID as personal data.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "gonderilen-bilgiler",
+      "heading": "5. Information sent to api.chaput.app",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "When you open a page or click the App Store or Google Play button, the site sends the following information to our own server at api.chaput.app:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Information",
+            "Description"
+          ],
+          "rows": [
+            [
+              "Visitor ID",
+              "The random ID in local storage"
+            ],
+            [
+              "Event type",
+              "Page view or app store button click"
+            ],
+            [
+              "Page path",
+              "The address of the page you visited (for example, a guide article or a listing page)"
+            ],
+            [
+              "Source and UTM information",
+              "Which campaign or link brought you to the site. UTM is a tag added to the end of a link that shows where the visit came from."
+            ],
+            [
+              "Referring domain",
+              "The domain name of the site that sent you to our site (for example, a search engine)"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "As with any internet request, your IP address and browser information (user agent) also technically reach the server. This information may be logged to keep the site secure and to operate the service.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "barindirma",
+      "heading": "6. Hosting and security providers",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "**GitHub Pages:** The website's pages are hosted on GitHub Pages. GitHub may keep technical records of visits (e.g. IP address) to provide the service and keep it secure.",
+            "**Cloudflare:** Public listing pages and link previews are served through Cloudflare's infrastructure. Cloudflare may use strictly necessary cookies and technical records to protect the site against attacks and misuse and to improve performance."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "These providers process their own records under their own privacy policies. These records are needed for the site to work. If you block them, you may find it harder to access some parts of the site.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "hukuki-sebep",
+      "heading": "7. Purpose and legal basis",
+      "blocks": [
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Processing",
+            "Purpose",
+            "Legal basis (KVKK Art. 5)"
+          ],
+          "rows": [
+            [
+              "Visitor ID and measurement information",
+              "Measuring which content is read, where visitors come from and how our promotional work performs; improving the site",
+              "Art. 5(2)(f) legitimate interest"
+            ],
+            [
+              "IP address and browser information",
+              "Running the site, keeping it secure, preventing misuse",
+              "Art. 5(2)(f) legitimate interest; Art. 5(2)(ç) legal obligation where the law requires records to be kept"
+            ],
+            [
+              "Cloudflare security and performance cookies",
+              "Protecting the site against attacks and serving it quickly",
+              "Art. 5(2)(f) legitimate interest"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "KVKK refers to Law No. 6698 on the Protection of Personal Data. **Legitimate interest** means processing data for a justified need of the business, provided that this does not harm your fundamental rights and freedoms. To keep this balance, we measure with as little data as possible:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "The visitor ID is random and does not contain information such as your name, e-mail or phone number.",
+            "No third-party advertising or tracking cookies are used.",
+            "Measurement information is not used to track your behavior on other sites and is not sold to advertising networks.",
+            "You can stop the measurement at any time from your browser (see Section 10)."
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "aktarim",
+      "heading": "8. Recipients and transfers abroad",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Measurement information is processed on our own server (api.chaput.app). Because GitHub and Cloudflare provide hosting and security services, they can access technical information about your visit. These providers carry out processing outside Turkey.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Transfers abroad are based on the appropriate safeguards set out in KVKK Art. 9 (the standard contract published by the Personal Data Protection Board and notification of that contract to the Personal Data Protection Authority). In exceptional cases where this is not possible, we may rely on the occasional transfer grounds in Art. 9(6). Details are in the [KVKK Privacy Notice](doc:kvkk).",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "saklama",
+      "heading": "9. Retention period",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The visitor ID stays in your browser until you delete it. Measurement and technical records that reach our server are kept for as long as needed for statistics and security purposes and for the periods required by law. When these periods end, the records are deleted, destroyed or anonymized.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "silme-engelleme",
+      "heading": "10. Deleting and blocking entries",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "To stop the measurement, you can do any of the following. Menu names may differ depending on your browser and its version.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "**Delete site data:** In your browser settings, go to \"Cookies and site data\" or a similar section and delete the data stored for chaput.app. This also deletes the visitor ID.",
+            "**Safari on iPhone or iPad:** You can delete the chaput.app entry under Settings > Safari > Advanced > Website Data.",
+            "**Block:** In your browser settings, you can block chaput.app from storing site data.",
+            "**Use a private window:** Data saved in an incognito or private browsing window is deleted when the window is closed."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "If you delete the visitor ID, a new ID with no link to the old one is created on your next visit. If you block local storage, no ID is stored permanently. In both cases the site keeps working. If you block Cloudflare's strictly necessary cookies, you may find it harder to access some pages.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "haklariniz",
+      "heading": "11. Your rights and contact",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Under KVKK Art. 11, you have the right to learn whether your data is being processed, to ask for it to be corrected or deleted, and to object to processing based on legitimate interest. All of your rights and how to apply are explained in the [KVKK Privacy Notice](doc:kvkk).",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "You can send your requests to [hello@goktigin.com](mailto:hello@goktigin.com) in line with the Communiqué on the Procedures and Principles of Applications to the Data Controller. Your request will be answered within 30 days at the latest.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "note",
+          "text": "Because the visitor ID does not contain your name or e-mail, you may need to send us the ID from your browser so that we can find the measurement records that belong to you. If you have deleted the ID from your browser, we may not be able to match old records to you.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "uygulama",
+      "heading": "12. The Chaput app",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "This notice covers the website only. The analytics, notification and advertising measurement tools used in the Chaput mobile app (e.g. Firebase, Meta, TikTok) and their legal bases are described in the [Privacy Policy](doc:privacy). For a summary of the privacy declarations in the app stores, see the [App Store Privacy Summaries](doc:store-privacy) page.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "degisiklikler",
+      "heading": "13. Changes",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "We may update this notice from time to time. The current version is always published on this page. If there is a material change in the types of entries used on the website, we will announce it on this page before we start applying the change.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    }
+  ]
+}

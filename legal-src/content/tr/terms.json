@@ -1,0 +1,1001 @@
+{
+  "title": "Kullanıcı Sözleşmesi",
+  "description": "Chaput Kullanıcı Sözleşmesi: yaş sınırı, hesap onayı, chaput'lar, ilanlar, satın almalar, içerik kuralları, yaptırımlar ve yasal haklarınız.",
+  "summary": "Bu belge, GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ ile Chaput uygulamasını ve chaput.app web sitesini kullanan kişiler arasındaki ana sözleşmedir. Hesap açmayı, hesap onay sürecini, chaput'ları, ilanları, satın almaları, içerik kurallarını ve yasal haklarınızı anlatır. Kural ve şart içeren diğer Chaput belgeleri bu sözleşmenin ekidir. Gizlilik metinleri ve Açık Rıza Metni ise sözleşmeden ayrıdır.",
+  "highlights": [
+    "Chaput'u kullanmak için en az 15 yaşında olmalısınız; 18 yaşından küçükseniz velinizin bilgisi dahilinde kullanmalısınız.",
+    "Erkek hesaplar, topluluk güvenliği için 3 kadın kullanıcının onayıyla etkinleşir; 2 ay içinde onaylanmayan başvurular silinir.",
+    "Chaput ilanlarda yalnızca yayın aracıdır; ödemeye aracılık etmez ve ilan verenleri doğrulamaz.",
+    "Satın almalar Apple App Store veya Google Play üzerinden yapılır; iade talepleri ilgili mağazaya iletilir.",
+    "Kabul edilemez içeriğe sıfır tolerans uygulanır; içerikleri ve kullanıcıları uygulama içinden raporlayabilir ve engelleyebilirsiniz.",
+    "Aleyhinize esaslı değişiklikler en az 15 gün önce bildirilir ve sessiz kalmanız kabul sayılmaz."
+  ],
+  "sections": [
+    {
+      "id": "taraflar",
+      "heading": "1. Taraflar ve kapsam",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Bu Kullanıcı Sözleşmesi (“Sözleşme”), GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ (“Chaput”, “Şirket” veya “biz”) ile Chaput mobil uygulamasını ve chaput.app web sitesini kullanan gerçek kişi (“Kullanıcı” veya “siz”) arasındaki ilişkiyi düzenler.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Bilgi",
+            "Değer"
+          ],
+          "rows": [
+            [
+              "Unvan",
+              "GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ"
+            ],
+            [
+              "Adres",
+              "Pınarbaşı Mah. Hürriyet Cad. Akdeniz Üniversitesi Uluğbey Ar-Ge 2 No: 3A İç Kapı No: B103 Konyaaltı / Antalya"
+            ],
+            [
+              "MERSİS No",
+              "0406072354000001"
+            ],
+            [
+              "Vergi No",
+              "4060723540"
+            ],
+            [
+              "E-posta",
+              "[hello@goktigin.com](mailto:hello@goktigin.com)"
+            ],
+            [
+              "Çocuk güvenliği",
+              "[child-safety@goktigin.com](mailto:child-safety@goktigin.com)"
+            ],
+            [
+              "Web sitesi",
+              "[https://chaput.app](https://chaput.app)"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Chaput, Türk kültürüne dayanan ve kadınların yön verdiği bir sosyal ağdır. Adını, dilek ağacına çaput bağlama geleneğinden alır. Her kullanıcının bir profil ağacı vardır. Kullanıcılar birbirlerinin ağacına chaput bırakır ve bu chaput'lara cevap verir. Chaput'ta ayrıca ilanlar ve mini oyunlar bulunur.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Bu Sözleşme; iOS ve Android için Chaput uygulamasını, chaput.app web sitesini, herkese açık ilan sayfalarını ve bunlara bağlı hizmetleri (birlikte “Hizmet”) kapsar.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Hizmet'i ticari veya mesleki olmayan amaçlarla kullanıyorsanız, 6502 sayılı Tüketicinin Korunması Hakkında Kanun ve ilgili mevzuat kapsamında tüketicisiniz. Bu Sözleşme'deki hiçbir hüküm, tüketici olarak sahip olduğunuz yasal hakları ortadan kaldırmaz veya sınırlamaz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "kurulus",
+      "heading": "2. Sözleşmenin kurulması, süresi ve dili",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Sözleşme, kayıt sırasında bu Sözleşme'yi kabul ettiğinizi onaylayıp hesabınızı oluşturduğunuzda kurulur. Sözleşme belirsiz sürelidir. Hesabınızı sildiğinizde veya Sözleşme bu metinde anlatılan şekilde feshedildiğinde sona erer.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Sözleşme'nin güncel metni her zaman [chaput.app/legal/tr/terms/](https://chaput.app/legal/tr/terms/) adresinde yayımlanır. Yasal belgeler Türkçe ve İngilizce olarak hazırlanır. Uygulamayı Türkçe dışında bir dilde kullanıyorsanız belgeleri İngilizce görürsünüz. İki sürüm arasında fark olursa Türkçe metin esas alınır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "ekler",
+      "heading": "3. Sözleşmenin ekleri ve ayrı metinler",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Aşağıdaki belgeler bu Sözleşme'nin ekidir ve Sözleşme ile birlikte uygulanır. Her biri kendi konusunu ayrıntılı olarak anlatır. Bir ek ile bu Sözleşme arasında çelişki olursa o konuya özgü ek uygulanır. Bir hüküm açık değilse, tüketici mevzuatı gereği sizin lehinize yorumlanır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Sözleşme eki",
+            "Neyi düzenler"
+          ],
+          "rows": [
+            [
+              "[Topluluk Kuralları](doc:community)",
+              "Chaput'ta hangi içerik ve davranışların yasak olduğu"
+            ],
+            [
+              "[Katılım ve Hesap Onayı](doc:admission)",
+              "Fotoğraf adımı ve erkek hesapların onay süreci"
+            ],
+            [
+              "[İlan Kuralları](doc:listings)",
+              "İlan verme, ilana başvurma ve ilan güvenliği"
+            ],
+            [
+              "[İçerik Moderasyonu ve Şikâyet](doc:moderation)",
+              "Raporların nasıl incelendiği, yaptırımlar ve itiraz"
+            ],
+            [
+              "[Çocuk Güvenliği Standartları](doc:children)",
+              "Reşit olmayanların korunması ve istismarla mücadele"
+            ],
+            [
+              "[Abonelik ve Satın Alma Şartları](doc:subscriptions)",
+              "Abonelikler, krediler ve ödeme"
+            ],
+            [
+              "[İade ve İptal Politikası](doc:refunds)",
+              "Abonelik iptali, iade ve cayma hakkı"
+            ],
+            [
+              "[Hesap Silme ve Veri Silme](doc:deletion)",
+              "Hesabın dondurulması, silinmesi ve silmeden sonra tutulan kayıtlar"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "Aşağıdaki metinler ise kişisel verilerinizin nasıl işlendiğini anlatan bilgilendirme metinleridir. 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) ve mağaza kuralları gereği size bilgi vermek için hazırlanmıştır. Sözleşme hükmü niteliğinde değildir ve yukarıdaki çelişki kuralı bu metinlere uygulanmaz. Kayıt sırasında bu metinleri okuduğunuzu onaylamanız, bilgilendirildiğinizi gösterir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "table",
+          "text": "",
+          "items": [],
+          "head": [
+            "Bilgilendirme metni",
+            "Neyi anlatır"
+          ],
+          "rows": [
+            [
+              "[Gizlilik Politikası](doc:privacy)",
+              "Hangi kişisel verilerin neden ve nasıl işlendiği"
+            ],
+            [
+              "[KVKK Aydınlatma Metni](doc:kvkk)",
+              "KVKK kapsamındaki bilgilendirme ve başvuru hakları"
+            ],
+            [
+              "[Web Sitesi Çerez ve Yerel Depolama Bildirimi](doc:cookies)",
+              "chaput.app'te kullanılan yerel depolama ve ölçüm"
+            ],
+            [
+              "[Uygulama Mağazası Gizlilik Özetleri](doc:store-privacy)",
+              "App Store ve Google Play gizlilik beyanlarının özeti"
+            ]
+          ]
+        },
+        {
+          "type": "p",
+          "text": "[Açık Rıza Metni](doc:consent) bu Sözleşme'nin eki veya parçası değildir. Açık rıza, Sözleşme'den bağımsız, ayrı bir irade beyanıdır ve yalnızca o metinde anlatılan konularla sınırlıdır. Sözleşme ekleri için geçerli çelişki kuralı bu metne de uygulanmaz. Rızanızı dilediğiniz zaman [hello@goktigin.com](mailto:hello@goktigin.com) adresine e-posta göndererek geri alabilirsiniz. Geri alma, daha önce yapılmış işlemleri etkilemez. Sonuçları Açık Rıza Metni'nde anlatılır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "tanimlar",
+      "heading": "4. Tanımlar",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "**Profil ağacı:** Her profilde bulunan ve kişiselleştirilebilen 3D ağaç.",
+            "**Chaput:** Bir kullanıcının başka bir kullanıcının profil ağacına bıraktığı tek cümlelik ileti. Her chaput bir yazışma başlatır.",
+            "**Cevap:** Chaput yazışmasında verilen yanıtlar. Cevaplarda GIF, alıntı ve beğeni kullanılabilir.",
+            "**Fısıltı:** Bir chaput yazışmasında, yalnızca yazışmanın iki tarafının okuyabildiği ileti.",
+            "**Kredi:** Belirli özellikleri kullanmak için harcanan dijital hak. Örneğin chaput başlatma, gizli chaput, özel chaput, fısıltı ve yeniden canlandırma kredileri.",
+            "**İlan:** Ev arkadaşı, kiralık ev, oyun veya spor arkadaşı ya da etkinlik için yayımlanan duyuru.",
+            "**İlan başvurusu yazışması:** Bir ilana başvurduğunuzda ilan sahibiyle aranızda açılan ayrı yazışma.",
+            "**Kullanıcı içeriği:** Hizmet'te oluşturduğunuz her türlü metin, fotoğraf, bağlantı, GIF, ilan ve benzeri içerik."
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "uygunluk",
+      "heading": "5. Uygunluk ve yaş sınırı",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Chaput'u kullanmak için en az 15 yaşında olmanız gerekir. Uygulama, 15 yaşından küçüklerin kayıt olmasına izin vermez. Doğum tarihinizi kayıt sırasında kendiniz beyan edersiniz ve bu beyanın doğru olmasından siz sorumlusunuz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "15, 16 veya 17 yaşındaysanız henüz reşit değilsiniz. Bu durumda Chaput'u velinizin (anne, baba veya vasiniz) bilgisi dahilinde kullandığınız kabul edilir. Ücretli bir abonelik veya kredi satın almadan önce velinizin iznini almanız gerekir. Velilerin soruları için [hello@goktigin.com](mailto:hello@goktigin.com) adresine yazabilirsiniz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "15 yaşından küçük olduğunuzu ya da yaşınızı yanlış beyan ettiğinizi tespit edersek hesabınızı kapatırız. 15 yaşından küçük olduğunu düşündüğünüz bir kullanıcıyı uygulama içinden raporlayabilir veya [child-safety@goktigin.com](mailto:child-safety@goktigin.com) adresine bildirebilirsiniz. Ayrıntılar için [Çocuk Güvenliği Standartları](doc:children) belgesine bakın.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Daha önce Chaput'tan kalıcı olarak yasaklandıysanız ya da yürürlükteki hukuk Hizmet'i kullanmanızı yasaklıyorsa hesap açamazsınız.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "note",
+          "text": "15 yaşından küçükler Chaput'u kullanamaz. 18 yaşından küçükseniz Chaput'u velinizin bilgisi dahilinde kullanın ve satın alma yapmadan önce velinizden izin alın.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "hesap",
+      "heading": "6. Hesap oluşturma ve hesap güvenliği",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Chaput'ta şifre kullanılmaz. Kayıt ve giriş, e-posta adresinize gönderilen 6 haneli doğrulama koduyla yapılır. Bu kod 10 dakika geçerlidir ve sınırlı sayıda denenebilir. Geçici (tek kullanımlık) e-posta adresleriyle kayıt olunamaz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Kayıt sırasında ad soyad, kullanıcı adı, e-posta adresi, doğum tarihi ve cinsiyet (kadın veya erkek) bilgilerinizi verirsiniz. Bir davet koduyla geldiyseniz bu kodu da girebilirsiniz. Profilinize ayrıca profil fotoğrafı, en fazla 4 galeri fotoğrafı, kısa biyografi, sosyal medya bağlantıları ve şehir tercihi ekleyebilirsiniz. Fotoğraflar cihazınızın galerisinden seçilir. Şehir bilginiz, uygulamadaki listeden sizin seçtiğiniz şehirdir. Chaput kamera, konum veya rehber erişimi istemez.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Verdiğiniz bilgilerin doğru, güncel ve size ait olması gerekir.",
+            "E-posta hesabınıza ve cihazınıza erişimi korumak sizin sorumluluğunuzdadır. Doğrulama kodunu kimseyle paylaşmayın.",
+            "Hesabınız kişiseldir. Başkasına devredemez, satamaz, kiralayamaz veya kullandıramazsınız.",
+            "Hesabınızın izniniz olmadan kullanıldığını fark ederseniz hemen [hello@goktigin.com](mailto:hello@goktigin.com) adresine bildirin."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Hesap güvenliği için cihaz tanımlayıcısı, oturum kayıtları ve deneme sınırları kullanılır. Bu verilerin nasıl işlendiğini [Gizlilik Politikası](doc:privacy) anlatır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "topluluk-onay",
+      "heading": "7. Kadınların yön verdiği topluluk ve hesap onayı",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Chaput, kadınların kendini güvende hissettiği bir topluluk olarak tasarlanmıştır. Bu amaçla katılım süreci, kayıtta beyan edilen cinsiyete göre farklı adımlar içerir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Tüm yeni hesaplar bir profil fotoğrafı ve en az bir galeri fotoğrafı yükler.",
+            "Kadın hesaplar bu adımdan sonra Hizmet'i hemen kullanmaya başlar.",
+            "Erkek hesaplar fotoğraf adımından sonra onay bekler. Hesap, 3 kadın kullanıcının onayıyla etkinleşir.",
+            "Başvuruyu değerlendiren kadın kullanıcılar adayın profil ve galeri fotoğraflarını görür. Birbirini engellemiş kullanıcılar birbirinin başvurusunu görmez.",
+            "Onay bekleyen hesaplar aramada, önerilerde, profillerde, yazışmalarda, bildirimlerde ve ilanlarda diğer kullanıcılara görünmez.",
+            "Erkek kullanıcılar, kendilerine özel davet bağlantısını tanıdıkları bir kadın arkadaşlarıyla paylaşarak başvurularının değerlendirilmesini isteyebilir.",
+            "Chaput ekibi gerekli gördüğünde bir başvuruyu doğrudan onaylayabilir.",
+            "Başvuru 2 ay içinde 3 onaya ulaşmazsa süresi dolar. Size e-postayla bilgi verilir ve hesabınız fotoğraflarınızla birlikte kalıcı olarak silinir. Dilerseniz daha sonra yeniden kayıt olarak yeni bir başvuru başlatabilirsiniz."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Bu süreç, kullanıcıları taciz ve istenmeyen temas riskine karşı korumak ve topluluk güvenliğini sağlamak amacıyla uygulanır. Erkek kullanıcılar Chaput'tan dışlanmaz. Onaylandıktan sonra Hizmet'in bölümlerini kullanabilirler. Süreçte yalnızca onaylar sayılır. Başvuruyu kişi hakkında olumsuz bir kararla sonuçlandıran bir ret adımı yoktur.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Bazı özellikler hesap türüne göre farklılık gösterir. Örneğin kadın kullanıcılar sınırsız chaput başlatabilir. Erkek kullanıcıların günlük ücretsiz chaput başlatma hakkı planlarına göre belirlenir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Onay süreci uygulamaya alınmadan önce açılmış hesaplar bu süreçten muaf tutulmuştur. Cinsiyetin yanlış beyan edilmesi veya onay sürecinin manipüle edilmesi hesabın kapatılmasına yol açabilir. Ayrıntılar için [Katılım ve Hesap Onayı](doc:admission) belgesine bakın.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "hizmet",
+      "heading": "8. Hizmetin bölümleri",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "**Profil ağacı:** Her hesaba kayıtta bir ağaç atanır ve bu ağaç kişiselleştirilebilir. Profiliniz herkese açık veya gizli olabilir. Yeni hesaplarda profil gizli olarak başlar. Gizli profilleri görmek için takip isteği gönderilir.",
+            "**Chaput ve cevaplar:** Chaput, alıcının cevabını bekleyen bir yazışma başlatır. Alıcı 24 saat içinde cevap vermezse chaput arşive düşer. Arşivdeki bir yazışma, yeniden canlandırma kredisiyle tekrar açılabilir.",
+            "**Chaput türleri:** Normal chaput'un yanında gizli chaput (gönderenin kimliğini yalnızca alıcı görür), özel (Süper) chaput ve bu ikisini birleştiren gizli özel chaput bulunur. Bu türler kredi kullanılarak gönderilir.",
+            "**Fısıltı:** Bir yazışmada kredi kullanılarak gönderilen ve yalnızca yazışmanın iki tarafının okuyabildiği iletidir. Yazışmayı gören diğer kullanıcılar fısıltının içeriğini göremez.",
+            "**Yazışmaların görünürlüğü:** Bir chaput yazışmasını, iki profilden en az birini takip eden kullanıcılar görebilir. Yazışmalarda okundu bilgisi gösterilir.",
+            "**Takip, engelleme ve kısıtlama:** Kullanıcıları takip edebilir, engelleyebilir veya kısıtlayabilirsiniz.",
+            "**Mini oyunlar ve görevler:** Kullanıcılar arasında Taş-Kâğıt-Makas, haftalık kodların arandığı Kod Avı ve başlangıç görevleri bulunur. Bu oyunlardan kazanılan ödüller süreli olabilir ve nakit değeri yoktur.",
+            "**Öneriler:** Uygulama size zaman zaman başka kullanıcıların profillerini önerir.",
+            "**İlanlar:** Ev arkadaşı, kiralık ev, oyun veya spor arkadaşı ve etkinlik ilanları verebilir ve bunlara başvurabilirsiniz (bkz. [bölüm 10](doc:terms#ilanlar)).",
+            "**Web sayfaları ve bağlantılar:** İlanlar chaput.app üzerinde herkese açık sayfalarda yayımlanır. Profil ve chaput bağlantılarını paylaştığınızda, bağlantının açıldığı yerde kısa bir önizleme görünebilir.",
+            "**Bildirimler:** Anlık bildirimler, uygulama içi bildirimler ve e-posta (doğrulama kodu ve hesap onayı gibi) kullanılır. Anlık bildirimleri cihaz ayarlarınızdan kapatabilirsiniz."
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "gorunurluk",
+      "heading": "9. Görünürlük ve gizliliğin sınırları",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "“Gizli”, “özel” ve “fısıltı” gibi adlar, bir iletinin kimlere gösterileceğini belirler. Bu adlar mutlak gizlilik vaadi içermez. Gizli bir chaput'ta alıcı, gönderenin kim olduğunu görür. Fısıltıyı yazışmanın iki tarafı görür ve karşı taraf iletinin ekran görüntüsünü alabilir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Chaput ekibindeki yetkili kişiler; şikâyet incelemesi, güvenlik, teknik destek ve yasal yükümlülükler için gerekli olduğu ölçüde içeriklere erişebilir. Yetkili makamların hukuka uygun talepleri üzerine içerikler bu makamlarla paylaşılabilir. Kişisel verilerinizin işlenmesini [Gizlilik Politikası](doc:privacy) ve [KVKK Aydınlatma Metni](doc:kvkk) anlatır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "ilanlar",
+      "heading": "10. İlanlar",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Chaput, kullanıcıların ilan yayımlamasını sağlayan bir araçtır. İlanlar ev arkadaşı (kiralık oda veya kalacak yer arayan), kiralık ev, oyun ve spor ile etkinlik kategorilerinde verilir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Chaput; kira, depozito, ev arkadaşlığı, etkinlik veya oyun ve spor buluşmasından doğan ilişkinin tarafı olmaz.",
+            "Chaput üzerinden ödeme yapılmaz. İlandaki fiyat yalnızca bilgi amaçlıdır. Chaput ödemeye, depozitoya veya taraflar arasındaki sözleşmeye aracılık etmez.",
+            "Chaput ilan verenlerin kimliğini, mülkün varlığını veya ilan bilgilerinin doğruluğunu doğrulamaz. İlanın doğru ve hukuka uygun olmasından ilanı veren kişi sorumludur.",
+            "İlanlar kadınlara, erkeklere veya herkese yönelik olabilir. Kitlesi sınırlı bir ilanı uygulamada yalnızca o kitledeki kullanıcılar görür ve başvurabilir.",
+            "İlanlar chaput.app üzerinde herkese açık sayfalarda yayımlanır ve arama motorlarında görünebilir. Bu sayfalarda başlık, açıklama, şehir, fiyat, önizleme fotoğrafları, kitle bilgisi ve bitiş tarihi gösterilir. İlan sahibinin kimliği gösterilmez. Açıklamadaki telefon, e-posta, IBAN, bağlantı ve kullanıcı adı gibi iletişim bilgileri gizlenir. Kitlesi sınırlı ilanlar da web'de herkese açık olarak görünür.",
+            "Bir ilana başvurduğunuzda ilan sahibiyle aranızda ayrı bir ilan başvurusu yazışması açılır. Her ilana bir kez başvurabilirsiniz. İlan sahibi başvurunuza ilk kez cevap verdiğinde iki taraf birbirini otomatik olarak takip etmeye başlar.",
+            "İlan bulundu olarak işaretlendiğinde, süresi dolduğunda veya kaldırıldığında başvuru yazışmaları kapanır. Bulundu olarak işaretlenen ilan, web'de başvuru almadığı belirtilerek gösterilmeye devam edebilir."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "note",
+          "text": "Evi veya kişiyi görmeden para, depozito ya da kimlik belgesi göndermeyin. İlk buluşmaları kalabalık ve herkese açık yerlerde yapın. Şüpheli bir ilanı uygulama içinden raporlayın.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "İlan sayısı, süresi ve içeriğiyle ilgili kurallar ile ilanlarda yasak olan içerikler [İlan Kuralları](doc:listings) belgesinde yer alır. Bu kurallara uymayan ilanları yayından kaldırabiliriz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "satin-alma",
+      "heading": "11. Abonelikler ve satın almalar",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Chaput'un temel özellikleri ücretsizdir. Bazı ek özellikler için Plus veya Pro aboneliği ya da kredi satın alabilirsiniz. Krediler; chaput başlatma, gizli chaput, özel chaput, fısıltı ve yeniden canlandırma için kullanılır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Ödeme, uygulamayı indirdiğiniz mağaza üzerinden (Apple App Store veya Google Play) yapılır. Chaput kart bilgilerinizi görmez. Satın almalar RevenueCat altyapısıyla doğrulanır ve hesabınıza tanımlanır.",
+            "Fiyat, para birimi ve yenileme dönemi satın alma ekranında ve mağazada gösterilir.",
+            "Abonelikler, siz iptal edene kadar mağazanın kurallarına göre otomatik olarak yenilenir. İptali mağaza hesap ayarlarınızdan yaparsınız. İptal ettiğinizde abonelik, ödediğiniz dönemin sonuna kadar devam eder.",
+            "Chaput hesabınızı silmeniz mağazadaki aboneliğinizi iptal etmez. Aboneliği mağazadan ayrıca iptal etmeniz gerekir.",
+            "Krediler ve oyun ödülleri yalnızca Hizmet içinde kullanılan dijital haklardır. Nakit değerleri yoktur, paraya çevrilemez ve başkasına devredilemez.",
+            "Satın almalarınızı aynı mağaza hesabıyla uygulama içinden geri yükleyebilirsiniz. Hesabınızı silerseniz, aynı e-posta adresiyle 1 yıl içinde yeniden kayıt olduğunuzda planınız ve kalan kredileriniz geri yüklenebilir.",
+            "18 yaşından küçükseniz satın alma yapmadan önce velinizden izin almalısınız."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Chaput doğrudan para iadesi yapmaz. İade talepleri ilgili mağazanın iade süreciyle yürür: Apple için [reportaproblem.apple.com](https://reportaproblem.apple.com), Google Play için [Google Play iade sayfası](https://support.google.com/googleplay/answer/2479637). Mağaza bir iadeyi onayladığında ilgili abonelik veya kredi hesabınızdan geri alınır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Cayma hakkı, mesafeli olarak kurulan bir sözleşmeden belirli bir süre içinde gerekçe göstermeden dönme hakkıdır. Mesafeli Sözleşmeler Yönetmeliği'nin 15. maddesine göre, elektronik ortamda anında ifa edilen hizmetlerde ve anında teslim edilen dijital içeriklerde, ifaya cayma süresi dolmadan onayınızla başlanmışsa cayma hakkı kullanılamaz. Bu istisna, satın alma sırasında bilgilendirildiğiniz ve ifanın hemen başlamasına onay verdiğiniz durumlar için geçerlidir. İstisnanın satın aldığınız ürüne uygulanıp uygulanmadığı ürünün niteliğine göre değerlendirilir. İstisnanın uygulanmadığı durumlarda kanuni cayma hakkınız saklıdır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Apple ve Google'ın kendi iade politikaları size bunun ötesinde haklar tanıyabilir. Satın aldığınız hakkın hesabınıza tanımlanmaması gibi ayıplı ifa hallerinde yasal haklarınız her durumda saklıdır. Böyle bir sorun yaşarsanız [hello@goktigin.com](mailto:hello@goktigin.com) adresine yazın. Ayrıntılar için [Abonelik ve Satın Alma Şartları](doc:subscriptions) ile [İade ve İptal Politikası](doc:refunds) belgelerine bakın.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "icerik",
+      "heading": "12. Kullanıcı içeriği ve lisans",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Kullanıcı içeriğiniz üzerindeki haklar size aittir. Paylaştığınız içerikten siz sorumlusunuz. Başkasına ait fotoğraf, metin veya eser paylaşacaksanız gerekli izinlere sahip olmanız gerekir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "İçerik paylaştığınızda Chaput'a, Hizmet'i işletmek için gerekli olduğu ölçüde sınırlı bir kullanım izni (lisans) verirsiniz. Bu izin dünya genelinde geçerli, münhasır olmayan ve bedelsizdir. Münhasır olmaması, içeriğinizi başka yerlerde de kullanmaya devam edebileceğiniz anlamına gelir. İzin şu işlemleri kapsar:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "İçeriğinizi saklamak ve yedeklemek",
+            "Teknik olarak biçimlendirmek, örneğin fotoğrafları boyutlandırmak veya önizleme oluşturmak",
+            "İçeriğinizi gizlilik ve görünürlük ayarlarınıza uygun olarak diğer kullanıcılara göstermek",
+            "İlanlarınızı chaput.app üzerindeki herkese açık sayfalarda yayımlamak",
+            "Şikâyet incelemesi, güvenlik ve yasal yükümlülükler kapsamında içeriği incelemek"
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Bu izni yalnızca Hizmet'i işletmemize yardım eden hizmet sağlayıcılarla ve bu amaçla sınırlı olarak paylaşabiliriz. İçeriğinizi satmayız ve izniniz olmadan Chaput'un tanıtımında kullanmayız.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "İzin, içeriği sildiğinizde veya hesabınızı sildiğinizde sona erer. Mevzuat gereği saklamamız gereken kayıtlar bu durumdan etkilenmez. Arama motorlarının önbelleklerindeki kopyalar ve diğer kullanıcıların aldığı ekran görüntüleri bizim kontrolümüz dışındadır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "yer-saglayici",
+      "heading": "13. Yer sağlayıcı sıfatı ve uyar-kaldır",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Kullanıcıların oluşturduğu içerikler bakımından Chaput, 5651 sayılı İnternet Ortamında Yapılan Yayınların Düzenlenmesi Kanunu kapsamında yer sağlayıcıdır. Yer sağlayıcı, başkalarının oluşturduğu içerikleri barındıran sistemi sağlayan kişidir. Kanun gereği yer sağlayıcı, barındırdığı içeriği önceden kontrol etmek veya hukuka aykırı olup olmadığını araştırmakla yükümlü değildir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Hukuka aykırı bir içerik bize bildirildiğinde bildirimi inceleriz. Hukuka aykırılık tespit edilirse içeriği yayından kaldırır veya erişimini engelleriz. Bildirimi şu yollarla yapabilirsiniz:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Uygulama içindeki raporlama seçeneğiyle",
+            "[hello@goktigin.com](mailto:hello@goktigin.com) adresine; içeriğin bağlantısını veya ekran görüntüsünü, neden hukuka aykırı olduğunu ve iletişim bilgilerinizi içeren bir e-postayla"
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Kişilik haklarınızın ihlal edildiği iddiasıyla yaptığınız başvuruları, 5651 sayılı Kanun'un 9. maddesine uygun olarak en geç 24 saat içinde cevaplarız. Mahkeme ve yetkili idari makam kararlarını mevzuata uygun şekilde yerine getiririz. Fikri hak ihlali iddiaları da aynı yollarla bildirilebilir. Yer sağlayıcı olarak mevzuatın öngördüğü trafik kayıtlarını mevzuatın öngördüğü süreler boyunca saklarız.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "yasaklar",
+      "heading": "14. Yasaklı kullanımlar",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Hizmet'i kullanırken [Topluluk Kuralları](doc:community)'na uymanız gerekir. Özellikle şunlar yasaktır:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Taciz, tehdit, zorbalık, nefret söylemi, ayrımcılık veya şiddet çağrısı içeren içerik paylaşmak",
+            "Çocukların cinsel istismarına ilişkin her türlü içerik ve reşit olmayanlarla cinsel içerikli iletişim (ayrıntılar için [Çocuk Güvenliği Standartları](doc:children))",
+            "Müstehcen içerik paylaşmak veya cinsel hizmet teklif etmek",
+            "Dolandırıcılık, sahte ilan, kapora veya depozito dolandırıcılığı",
+            "Başkasının kişisel bilgilerini veya fotoğraflarını izinsiz paylaşmak, ifşa etmek",
+            "Gazi Mustafa Kemal Atatürk'ün hatırasına yönelik, 5816 sayılı Kanun kapsamına girebilecek veya hakaret içeren kullanıcı adı, profil, görsel ya da içerik oluşturmak",
+            "Sahte hesap açmak, başkasını taklit etmek, yaşınızı veya cinsiyetinizi yanlış beyan etmek",
+            "Onay sürecini manipüle etmek: sahte hesaplarla onay vermek, onay karşılığında para veya başka bir çıkar sağlamak, başkasının fotoğraflarıyla başvurmak, onayları organize şekilde toplamak",
+            "Hesap, kredi veya abonelik ticareti yapmak; Kod Avı, görevler ve davet sistemi gibi ödül mekanizmalarını hileyle kötüye kullanmak",
+            "Bot veya otomasyon kullanmak, verileri otomatik araçlarla toplamak (scraping), uygulamayı tersine mühendislikle çözümlemek, güvenlik açıklarından yararlanmak, sistemi aşırı yüklemek veya zararlı yazılım yaymak",
+            "Engelleme ve kısıtlamaları aşmaya çalışmak, yasaklandıktan sonra yeni hesap açmak",
+            "Spam veya izinsiz ticari tanıtım yapmak",
+            "Hukuka aykırı mal veya hizmet sunmak"
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Bir güvenlik açığı fark ederseniz bunu kullanmadan [hello@goktigin.com](mailto:hello@goktigin.com) adresine bildirin.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "sifir-tolerans",
+      "heading": "15. Sıfır tolerans, raporlama ve engelleme",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Chaput, kabul edilemez içeriğe ve kötü niyetli kullanıcılara karşı sıfır tolerans uygular. Bu Sözleşme'yi kabul ederek bu tür içerik ve davranışlara izin verilmediğini kabul etmiş olursunuz. Kendinizi korumak için şu araçları kullanabilirsiniz:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "**Raporla:** Bir kullanıcıyı, chaput'u, cevabı, iletiyi veya ilanı uygulama içinden raporlayabilirsiniz. Bir neden seçer ve isterseniz 500 karaktere kadar açıklama eklersiniz.",
+            "**Engelle:** Engellediğiniz kullanıcı sizinle etkileşime giremez ve sizin içeriklerinizi göremez.",
+            "**Kısıtla:** Bir kullanıcıyı engellemeden onunla etkileşimi sınırlandırabilirsiniz.",
+            "**Profil gizliliği:** Profilinizi gizli yaparak yalnızca onayladığınız takipçilerin görmesini sağlayabilirsiniz."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Raporlar Chaput ekibindeki yetkili kişilerce incelenir. İhlal tespit edilirse içerik kaldırılır ve ihlalin ağırlığına göre hesap kalıcı olarak yasaklanabilir. Bu kural, Gazi Mustafa Kemal Atatürk'ün hatırasına yönelik içerikler için de geçerlidir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Çocukların cinsel istismarı veya ciddi tehdit gibi suç şüphesi taşıyan durumlarda, mevzuatın gerektirdiği hallerde yetkili makamlarla iş birliği yapılır ve durum yetkili makamlara bildirilebilir. Raporların nasıl incelendiği [İçerik Moderasyonu ve Şikâyet](doc:moderation) belgesinde anlatılır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "yaptirimlar",
+      "heading": "16. Yaptırımlar, askıya alma ve fesih",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Bu Sözleşme'yi veya eklerini ihlal ederseniz, ihlalin ağırlığıyla orantılı olarak şu tedbirleri uygulayabiliriz:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "İçeriği kaldırmak veya görünürlüğünü sınırlamak",
+            "İlanı yayından kaldırmak",
+            "Hesabınızın görünürlüğünü askıya almak; bu durumda hesabınız ve içerikleriniz diğer kullanıcılardan gizlenir",
+            "Hesabı kalıcı olarak yasaklamak. Bu durumda hesabınız ve verileriniz kalıcı olarak silinir, satın alma bakiyeniz geri yüklenemez ve e-posta adresiniz, kullanıcı adınız ve adınız yasak sürdüğü sürece engel listesinde tutulur. Mevzuattan doğan saklama yükümlülükleri saklıdır."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Ağır ihlallerde, yasal zorunluluk bulunduğunda veya önceden bildirim yapmak başka kullanıcıları riske atacaksa tedbiri bildirim yapmadan uygulayabiliriz. Kalıcı yasak halinde mağazadaki aboneliğiniz kendiliğinden sona ermez; aboneliği mağaza ayarlarınızdan iptal etmeniz gerekir. Sözleşme'yi ihlal nedeniyle feshetmemiz halinde mevzuattan doğan haklarınız saklıdır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Bir karara itiraz etmek için [hello@goktigin.com](mailto:hello@goktigin.com) adresine yazabilirsiniz. Uygulama içinde ayrı bir itiraz akışı bulunmaz. İtirazınız 14 gün içinde değerlendirilir. Tedbirin hatalı olduğu anlaşılırsa, mümkün olan ölçüde geri alınır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "dondurma-silme",
+      "heading": "17. Hesabın dondurulması ve silinmesi",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "**Dondurma:** Hesabınızı ayarlardan dondurabilirsiniz. Dondurulan hesap diğer kullanıcılardan gizlenir ve verileriniz silinmez. Dondurma geri alınabilir.",
+            "**Silme:** Hesabınızı Ayarlar bölümündeki hesap silme adımlarıyla silebilirsiniz. Sizden silme nedeninizi kısaca yazmanız istenir. İsterseniz silmeden önce ücretsiz kısa bir yardım görüşmesi teklifini değerlendirebilirsiniz. Silme işlemi anında gerçekleşir ve geri alınamaz.",
+            "Silme ile profiliniz, fotoğraflarınız, chaput'larınız, cevaplarınız, ilanlarınız, takip ilişkileriniz, kredi ve satın alma kayıtlarınız silinir. Ödeme ve fatura kayıtları Apple, Google ve ödeme altyapısında tutulur.",
+            "Silmeden sonra sınırlı kayıtlar belirli sürelerle tutulur: silme kaydı en fazla 2 yıl, plan ve kredi bilgisi en fazla 1 yıl, yasaklı hesapların engel listesi yasak sürdüğü sürece. Mevzuattan doğan saklama yükümlülükleri saklıdır.",
+            "Suç şüphesi bulunan durumlarda, yetkili makamlara iletilmek üzere gerekli bilgiler saklanabilir.",
+            "Aboneliğinizi mağazadan ayrıca iptal etmeyi unutmayın."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Ayrıntılar için [Hesap Silme ve Veri Silme](doc:deletion) belgesine bakın.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "fikri-mulkiyet",
+      "heading": "18. Fikri mülkiyet",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Chaput adı, logosu, ağaç tasarımları, 3D modeller, arayüz, yazılım ve web sitesi içerikleri Şirket'e veya lisans verenlerine aittir. Size, Hizmet'i bu Sözleşme'ye uygun olarak kişisel ve ticari olmayan amaçlarla kullanmanız için kişisel, münhasır olmayan, devredilemez ve geri alınabilir bir kullanım hakkı veriyoruz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Hizmet'in herhangi bir bölümünü izinsiz kopyalayamaz, dağıtamaz, değiştiremez, ondan türev eser oluşturamaz veya ticari amaçla kullanamazsınız. Hizmet'te yer alan üçüncü kişilere ait içerikler kendi sahiplerinin haklarına tabidir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Uygulama içindeki geri bildirim formuyla ilettiğiniz öneri ve fikirleri, size karşı bir yükümlülük doğmadan Hizmet'i geliştirmek için kullanabiliriz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "web-icerik",
+      "heading": "19. Web sitesindeki içerikler",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "chaput.app; rüya tabirleri, burç yorumları, rehber yazıları ve herkese açık ilan sayfaları içerir. Rüya, burç ve rehber içerikleri genel bilgi ve eğlence amaçlıdır. Sağlık, hukuk, finans veya psikolojik danışmanlık yerine geçmez. Önemli kararlarınız için bir uzmana danışın.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Bu içeriklerin hazırlanmasında yapay zekâ araçlarından yardım alınmış olabilir ve içerikler editoryal olarak gözden geçirilir. Chaput uygulamasının içinde yapay zekâ özelliği yoktur. Web sitesinin kullandığı yerel depolama için [Web Sitesi Çerez ve Yerel Depolama Bildirimi](doc:cookies) belgesine bakın.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "ucuncu-taraf",
+      "heading": "20. Üçüncü taraf hizmetler ve bağlantılar",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Hizmet; profillere eklenen sosyal medya bağlantıları, uygulama mağazaları ve benzeri üçüncü taraf hizmetlere yönlendirme içerebilir. Bu hizmetler kendi koşullarına ve gizlilik politikalarına tabidir. Bu hizmetlerin içeriğinden ve işleyişinden mevzuatın izin verdiği ölçüde sorumlu değiliz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "LinkUp eklentisi, ilanlarınızı ChatGPT üzerinden aramanızı, oluşturmanızı ve yönetmenizi sağlar. Eklentiyi kullanıp kullanmamak size kalmıştır. Eklentiyi kullandığınızda, talebiniz doğrultusunda ilan bilgileriniz OpenAI'a iletilir. Eklentinin koşulları [chaput.app/chatgpt-legal/](https://chaput.app/chatgpt-legal/) adresinde ayrıca yayımlanır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "hizmet-degisiklik",
+      "heading": "21. Hizmetin sürekliliği ve değişiklikler",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Hizmet'i geliştirmek için özellik ekleyebilir, değiştirebilir veya kaldırabiliriz. Bakım, güvenlik çalışmaları, üçüncü taraf altyapı kesintileri veya mevzuat değişiklikleri nedeniyle Hizmet'in bir bölümü geçici olarak kullanılamayabilir. Hizmet'in kesintisiz veya hatasız çalışacağını garanti etmeyiz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Ücretli bir özelliği önemli ölçüde kısıtlarsak veya Hizmet'i tamamen sonlandırırsak bunu makul bir süre önce bildiririz. Bu durumda mevzuattan doğan haklarınız saklıdır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "sorumluluk",
+      "heading": "22. Sorumluluğun sınırlandırılması",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Mevzuatın izin verdiği ölçüde şu durumlardan doğan zararlardan sorumlu değiliz:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Diğer kullanıcıların içerik ve davranışları",
+            "Kullanıcılar arasındaki ilişkiler; ilanlardan doğan kira, depozito, ev arkadaşlığı veya etkinlik ilişkileri dahil",
+            "Üçüncü taraf hizmetlerin işleyişi",
+            "Doğrulama kodunuzu paylaşmanız gibi sizin kusurunuzdan kaynaklanan durumlar"
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Dolaylı zararlar, kâr kaybı ve veri kaybı bakımından sorumluluğumuz mevzuatın izin verdiği ölçüde sınırlıdır. Bu sınırlamalar; kasıt veya ağır ihmalimizden doğan zararlara (6098 sayılı Türk Borçlar Kanunu m.115), hayat ve sağlığa ilişkin zararlara ve tüketici mevzuatından doğan haklarınıza uygulanmaz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Bu Sözleşme'yi ihlal etmeniz nedeniyle üçüncü kişilerin bize yönelttiği taleplerden doğan zararlardan, kusurunuz oranında sorumlusunuz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "sozlesme-degisiklik",
+      "heading": "23. Sözleşme değişiklikleri",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Bu Sözleşme'yi güncelleyebiliriz. Güncel metin ve yürürlük tarihi bu sayfada gösterilir. Değişiklikler geriye yürümez.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Lehinize olan veya yalnızca biçimsel nitelikteki değişiklikler, örneğin yazım düzeltmeleri ya da yeni bir ücretsiz özelliğin eklenmesi, bu sayfada yayımlandığı tarihte yürürlüğe girer.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Haklarınızı daraltan, yükümlülüklerinizi artıran veya ücretli özellikleri etkileyen esaslı değişiklikleri, yürürlüğe girmeden en az 15 gün önce uygulama içinde veya e-postayla bildiririz. Aleyhinize olan esaslı değişikliklerde sessiz kalmanız kabul sayılmaz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Esaslı bir değişikliği kabul etmiyorsanız hesabınızı herhangi bir bedel veya ceza ödemeden kapatarak Sözleşme'yi feshedebilirsiniz. Bunun için hesabınızı silmeniz ve varsa aboneliğinizi mağazadan iptal etmeniz yeterlidir. Mevzuattan doğan haklarınız saklıdır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Yasal zorunluluk veya kullanıcı güvenliği nedeniyle yapılması gereken değişiklikler daha kısa sürede yürürlüğe girebilir. Bu durumda da size bildirim yaparız ve hesabınızı kapatma hakkınız saklıdır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "magaza",
+      "heading": "24. Apple ve Google ile ilgili hükümler",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Uygulamayı Apple App Store'dan indirdiyseniz şu hükümler de geçerlidir:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Bu Sözleşme siz ve Chaput arasında kurulur. Apple bu Sözleşme'nin tarafı değildir ve uygulamadan ya da içeriğinden sorumlu tutulamaz.",
+            "Uygulamayı, Apple Medya Hizmetleri Şartları'ndaki Kullanım Kuralları'na uygun olarak sahip olduğunuz veya kontrol ettiğiniz Apple markalı cihazlarda kullanabilirsiniz.",
+            "Uygulamanın bakımı ve desteği Chaput'un sorumluluğundadır. Apple'ın bu konuda bir yükümlülüğü yoktur.",
+            "Uygulama geçerli bir garantiye uymazsa Apple'a bildirebilirsiniz. Apple, varsa uygulamanın satın alma bedelini size iade eder. Mevzuatın izin verdiği ölçüde Apple'ın uygulamayla ilgili başka bir garanti yükümlülüğü yoktur.",
+            "Ürün sorumluluğu, mevzuata uygunluk ve tüketici korumasıyla ilgili talepleri Chaput'a yöneltirsiniz. Apple bu taleplerden sorumlu değildir.",
+            "Uygulamanın üçüncü kişilerin fikri mülkiyet haklarını ihlal ettiği iddialarının incelenmesi ve çözümü Chaput'un sorumluluğundadır.",
+            "ABD hükümetinin ambargo uyguladığı veya terörü destekleyen ülke olarak belirlediği bir ülkede bulunmadığınızı ve ABD hükümetinin yasaklı veya kısıtlı kişi listelerinde yer almadığınızı beyan edersiniz.",
+            "Uygulamayı kullanırken internet veya mobil veri sağlayıcınız gibi üçüncü tarafların koşullarına uymanız gerekir.",
+            "Apple ve bağlı şirketleri bu Sözleşme'nin üçüncü taraf lehtarıdır. Sözleşme'yi kabul ettiğinizde Apple, bu Sözleşme'yi lehtar olarak size karşı uygulama hakkı kazanır."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Uygulamayı Google Play'den indirdiyseniz Google Play Hizmet Şartları da geçerlidir. Google bu Sözleşme'nin tarafı değildir ve Chaput'un bu Sözleşme'den doğan yükümlülüklerinden sorumlu değildir. Google Play üzerinden yapılan satın almalar Google Play'in koşullarına tabidir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "hukuk",
+      "heading": "25. Uygulanacak hukuk ve uyuşmazlıklar",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Bu Sözleşme Türkiye Cumhuriyeti hukukuna tabidir. Bulunduğunuz ülkenin emredici tüketici koruma hükümleri saklıdır. Bir sorun yaşarsanız önce [hello@goktigin.com](mailto:hello@goktigin.com) adresine yazmanızı rica ederiz; çoğu konuyu bu şekilde hızlıca çözebiliriz. Bu adım zorunlu değildir ve aşağıdaki başvuru haklarınızı etkilemez.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "**Tüketici Hakem Heyetleri:** Ticaret Bakanlığı'nın her yıl belirlediği parasal sınırın altındaki uyuşmazlıklarda, yerleşim yerinizdeki veya işlemi yaptığınız yerdeki tüketici hakem heyetine başvurabilirsiniz.",
+            "**Tüketici Mahkemeleri:** Bu sınırın üzerindeki uyuşmazlıklarda kendi yerleşim yerinizdeki veya Şirket'in yerleşim yerindeki tüketici mahkemesinde dava açabilirsiniz. Kanunda öngörülen hallerde dava açmadan önce arabulucuya başvurmanız gerekir.",
+            "**Tüketici sıfatı taşımayan kullanıcılar:** Uyuşmazlıklarda Antalya Mahkemeleri ve İcra Daireleri yetkilidir."
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "diger",
+      "heading": "26. Diğer hükümler",
+      "blocks": [
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Bu Sözleşme'nin bir hükmü geçersiz sayılırsa diğer hükümler geçerliliğini korur.",
+            "Bir hakkımızı kullanmamamız, o haktan vazgeçtiğimiz anlamına gelmez.",
+            "Şirket birleşmesi, devri veya benzeri durumlarda bu Sözleşme'yi haklarınızı azaltmamak koşuluyla devralan şirkete devredebiliriz. Bu durumda size bilgi veririz.",
+            "Bu Sözleşme'den doğan haklarınızı ve yükümlülüklerinizi iznimiz olmadan başkasına devredemezsiniz."
+          ],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "iletisim",
+      "heading": "27. İletişim ve bildirimler",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Size yapacağımız bildirimleri hesabınıza kayıtlı e-posta adresine veya uygulama içi bildirim olarak göndeririz. E-posta adresinizi güncel tutmanız gerekir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Genel sorular, itirazlar ve uyar-kaldır başvuruları: [hello@goktigin.com](mailto:hello@goktigin.com)",
+            "Çocuk güvenliği bildirimleri: [child-safety@goktigin.com](mailto:child-safety@goktigin.com)",
+            "Posta adresi: GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ, Pınarbaşı Mah. Hürriyet Cad. Akdeniz Üniversitesi Uluğbey Ar-Ge 2 No: 3A İç Kapı No: B103 Konyaaltı / Antalya",
+            "Uygulama içinden: raporlama seçenekleri ve geri bildirim formu. Geri bildirim formu, eklediğiniz ekran görüntüsünü ve cihaz modeli, işletim sistemi ve uygulama sürümü bilgilerini de iletir."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Kişisel verilerinizle ilgili başvurularınızı Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ'e uygun olarak yapabilirsiniz. Başvurunuzu en geç 30 gün içinde cevaplarız. Başvuru yolları [KVKK Aydınlatma Metni](doc:kvkk) belgesinde yer alır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    }
+  ]
+}
