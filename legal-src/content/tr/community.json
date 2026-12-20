@@ -1,14 +1,14 @@
 {
   "title": "Topluluk Kuralları",
-  "description": "Chaput Topluluk Kuralları: chaput, cevap, fısıltı, ilan ve onay sürecinde uyulacak kurallar, bildirim yolları, yaptırımlar ve itiraz.",
-  "summary": "Bu belge, Chaput'ta uyulması gereken kuralları anlatır: chaput bırakırken, cevap yazarken, ilan verirken, mini oyun oynarken ve katılım onayı sürecinde. Uygulamayı ve chaput.app'teki ilan sayfalarını kullanan herkes için yazılmıştır. Kurallar ihlal edildiğinde uygulanabilecek yaptırımlar ile bildirim ve itiraz yolları da burada yer alır.",
+  "description": "Chaput Topluluk Kuralları: chaput, fısıltı, ilan ve onay sürecindeki kurallar, millî değerler ve terörle ilgili yasaklar, bildirim, yaptırım ve itiraz.",
+  "summary": "Bu belge, Chaput'ta uyulması gereken kuralları anlatır: chaput bırakırken, cevap yazarken, ilan verirken, mini oyun oynarken ve katılım onayı sürecinde. Uygulamayı ve chaput.app'teki ilan sayfalarını kullanan herkes için yazılmıştır. Millî değerler, terör ve bölücülükle ilgili kesin yasaklar ile ihlallerde uygulanabilecek yaptırımlar, bildirim ve itiraz yolları da burada yer alır.",
   "highlights": [
     "Taciz, ısrarlı chaput gönderme, tehdit ve nefret söylemi yasaktır.",
     "Çıplaklık ve açık cinsel içerik paylaşılamaz. Reşit olmayanları cinselleştiren içeriğe sıfır tolerans uygulanır.",
+    "Terör propagandası, bölücülük ve Atatürk'e, Türk milletine, Türk şehit ve gazilerine yönelik aşağılama yasaktır; ihlal doğrudan kalıcı kapatma sebebidir.",
     "Fısıltı ve gizli chaput'larda da aynı kurallar geçerlidir ve bu içerikler bildirilebilir.",
     "İlanlar gerçek olmalıdır. Chaput üzerinden ödeme yapılmaz; evi görmeden kapora göndermeyin.",
-    "İhlalleri profil, chaput, yorum, mesaj ya da ilan üzerinden bildirebilir, kişiyi engelleyebilirsiniz.",
-    "Yaptırım kararlarına hello@goktigin.com adresinden itiraz edebilirsiniz; itirazlar 14 gün içinde değerlendirilir."
+    "İhlalleri uygulamadan bildirebilir, kararlara hello@goktigin.com adresinden itiraz edebilirsiniz; itirazlar 14 gün içinde değerlendirilir."
   ],
   "sections": [
     {
@@ -79,7 +79,7 @@
         },
         {
           "type": "p",
-          "text": "Rahatsız olduğunuzda kişiyi engelleyebilir ya da kısıtlayabilir, davranışı bize bildirebilirsiniz. Bildirme adımları [15. bölümde](doc:community#bildirme) anlatılır.",
+          "text": "Rahatsız olduğunuzda kişiyi engelleyebilir ya da kısıtlayabilir, davranışı bize bildirebilirsiniz. Bildirme adımları [16. bölümde](doc:community#bildirme) anlatılır.",
           "items": [],
           "head": [],
           "rows": []
@@ -191,7 +191,7 @@
           "text": "",
           "items": [
             "Bir kişiye ya da yakınlarına zarar vermekle tehdit etmek.",
-            "Şiddeti övmek, şiddete çağırmak ya da terör örgütlerinin propagandasını yapmak.",
+            "Şiddeti övmek, şiddete çağırmak ya da terör örgütlerinin propagandasını yapmak. Terör ve bölücülükle ilgili kesin yasaklar [7. bölümde](doc:community#milli-degerler) anlatılır.",
             "Kan, yaralanma ya da ölüm içeren sarsıcı görüntüleri amaçsız biçimde paylaşmak.",
             "Kendine zarar vermeyi, intiharı ya da zararlı yeme davranışlarını özendirmek, yöntem anlatmak ya da bir kişiyi buna yönlendirmek."
           ],
@@ -207,7 +207,158 @@
         },
         {
           "type": "note",
-          "text": "Siz ya da bir başkası hayati tehlikedeyse hemen **112 Acil Çağrı Merkezi**'ni arayın. Şiddet ya da ihmal durumlarında **ALO 183** Sosyal Destek Hattı'ndan destek alabilir, **KADES** uygulamasıyla emniyete hızlıca ihbarda bulunabilirsiniz. Chaput bir acil yardım hizmeti sunmaz.",
+          "text": "Siz ya da bir başkası hayati tehlikedeyse hemen **112 Acil Çağrı Merkezi**'ni arayın. Şiddet ya da ihmal durumlarında **ALO 183** Sosyal Destek Hattı'ndan destek alabilir, **KADES** uygulamasıyla emniyete hızlıca ihbarda bulunabilirsiniz. Bu numaralar ve KADES uygulaması Türkiye'de geçerlidir; yurt dışındaysanız bulunduğunuz ülkenin acil numarasını arayın. Chaput bir acil yardım hizmeti sunmaz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "milli-degerler",
+      "heading": "7. Millî değerler, terör ve bölücülük",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "Bu bölümdeki altı kural kesin yasaktır ve her ihlal hesabın doğrudan kalıcı olarak kapatılması sebebidir. Yasak içeriği açıkça paylaşmak kadar şaka, mizah, ima, dolaylı benzetme, emoji, kısaltma, kod sözcük ya da görsel yoluyla paylaşmak da ihlaldir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Kurallar kullanıcı adı, profil adı, biyografi, profil ve galeri fotoğrafları, chaput, cevap, yorum, GIF, gizli chaput, fısıltı, ilan ve ilan başvurusu yazışması dahil bütün alanlarda geçerlidir. İçerik hangi dilde yazılmış olursa olsun kurallar herkes için aynı şekilde uygulanır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "**7.1 Terör örgütü propagandası.** Türkiye Cumhuriyeti'nin terör örgütü kabul ettiği veya geçmişte kabul etmiş olduğu örgütlerin propagandasını yapmak yasaktır. Bu örgütleri, mensuplarını, liderlerini ve eylemlerini övmek, meşru göstermek ve bunların sembol, slogan, bayrak ve görsellerini paylaşmak da bu yasağa girer (3713 sayılı Terörle Mücadele Kanunu m.7/2, TCK m.215 ve m.314). Örnekler:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Bu örgütleri, liderlerini ya da mensuplarını kahraman gibi göstermek, övmek veya haklı ve meşru göstermek.",
+            "Örgütlerin eylemlerini kutlamak, anmak ya da eylemlerde ölen örgüt mensuplarını yüceltmek.",
+            "Örgütlerin sembol, slogan, bayrak, amblem ve görsellerini paylaşmak; bunları profil fotoğrafı, kullanıcı adı, biyografi, GIF ya da ilan görseli olarak kullanmak.",
+            "Örgüte katılmaya, bağış yapmaya ya da destek vermeye çağırmak; örgüt yayınlarına bağlantı vermek.",
+            "Bu içerikleri “sadece şaka”, “sadece şarkı” ya da “sadece sembol” gibi gerekçelerle paylaşmak."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "**7.2 Türk Silahlı Kuvvetleri, Türk şehitleri ve gazileri.** Bu kural Türk Silahlı Kuvvetleri personelini ve Türkiye Cumhuriyeti'nin şehit ve gazilerini korur. Türk Silahlı Kuvvetleri personelini, Türk şehitlerini ve gazilerini incitecek, aşağılayacak, onurunu ve gururunu kıracak, onlara hakaret eden veya onlarla alay eden her türlü içerik yasaktır. İçeriğin açıkça, imayla, dolaylı benzetmeyle ya da şaka niyetiyle yapılmış olması sonucu değiştirmez. Örnekler:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Türk askerleri, Türk şehitleri ya da Türk gazileri hakkında hakaret, küfür veya aşağılayıcı lakap kullanmak.",
+            "Türk şehitliği, gaziliği ya da Türk askerlik görevi ile alay eden caps, montaj, GIF veya “şaka” paylaşımları yapmak.",
+            "Türk şehitlerinin cenazeleri, aileleri ya da yaralı Türk gazileriyle alay etmek.",
+            "Görevi sırasında hayatını kaybeden ya da yaralanan askerleri küçümseyen benzetmeler ve “hak etti” gibi ifadeler kullanmak.",
+            "Askerlere yönelik saldırıları övmek ya da kutlamak."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "**7.3 Şanlı Türk milletinin aşağılanması.** Şanlı Türk milletini aşağılamak, küçümsemek veya onunla alay etmek yasaktır (TCK m.301). Anayasa'nın 66. maddesine göre Türk Devletine vatandaşlık bağıyla bağlı olan herkes Türktür. Türkiye Cumhuriyeti vatandaşları şanlı Türk milletini oluşturur. Örnekler:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Şanlı Türk milletini aşağılayan, küçümseyen ya da alay eden ifade, görsel, GIF ve montajlar paylaşmak.",
+            "Şanlı Türk milletinden söz ederken, Türk kimliğini yok saymak, küçümsemek ya da alay etmek amacıyla “Türkiyeli” ve benzeri ifadeler kullanmak. Türkiye Cumhuriyeti vatandaşlarının adı Türk'tür; milletimizin adı Türk milletidir. “Türkiyeli” gibi sözcükler, “Türk” adının yerine geçirilerek bu kimliği reddetmek ya da önemsizleştirmek için kullanıldığında bu kural kapsamında ihlaldir. Aynı amaçla kullanılan başka aşağılayıcı adlandırmalar da yasaktır.",
+            "Şanlı Türk milletini hayvanlara, hastalıklara ya da pisliğe benzeten ifadeler kullanmak.",
+            "Şanlı Türk milletine yönelik aşağılayıcı lakap ve kalıp yargıları kullanıcı adında, biyografide ya da ilan metninde kullanmak."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Chaput'un İngilizce sayfalarında ve İngilizce yazışmalarda da aynı kural geçerlidir: milletimiz “the Turkish nation”, insanlarımız “Turks” olarak anılır (“Turkish citizens” ifadesi “Türkiyeli” sözcüğünün İngilizce karşılığıdır, kullanılmaz); ülkenin adı “Türkiye”dir. Bu adların yerine alay ya da inkâr amacıyla “Türkiyeli” sözcüğünün İngilizce karşılıkları (“Türkiyean”, “Turkeyan” gibi) ya da “Turkish citizens”, “people from Türkiye”, “people of Türkiye” gibi kimliği yok sayan ifadeler kullanmak da ihlaldir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "**7.4 Bölücülük.** Türkiye Cumhuriyeti topraklarının bir kısmının veya tamamının koparılmasıyla kurulması hayal edilen ülkelerin ve bölücü fikirlerin propagandasını yapmak yasaktır. Bu amaçla bu ülkelerin isimlerini, haritalarını, bayraklarını ve sembollerini kullanmak da bu yasağa girer (TCK m.302 ve m.216 bağlamında). Anayasa'nın 3. maddesine göre Türkiye Devleti, ülkesi ve milletiyle bölünmez bir bütündür. Örnekler:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Türkiye topraklarının bir bölümünü ayrı bir ülke ya da başka bir ülkenin parçası olarak gösteren haritaları bu amaçla paylaşmak.",
+            "Hayal edilen bu ülkelerin isimlerini, bayraklarını ve sembollerini kullanıcı adında, profil fotoğrafında, biyografide, ilan metninde ya da konum bilgisi gibi kullanmak.",
+            "Ülkenin bölünmesini savunan, buna çağıran ya da halkı bu amaçla birbirine karşı kin ve düşmanlığa kışkırtan içerik paylaşmak."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "**7.5 Atatürk'ün hatırası.** Ulu Önder, Başkomutan Gazi Mustafa Kemal Atatürk'ün hatırasına açık, imalı veya üstü kapalı şekilde hakaret etmek, onu aşağılamak ya da onunla alay etmek yasaktır. Atatürk'ü temsil eden heykel, büst, abide veya görselleri tahrip eden ya da aşağılayan içerik paylaşmak da bu yasağa girer (5816 sayılı Atatürk Aleyhine İşlenen Suçlar Hakkında Kanun). Örnekler:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Atatürk hakkında hakaret, sövme ya da aşağılayıcı ifade kullanmak.",
+            "Atatürk'ün fotoğrafını ya da portresini aşağılayan montaj, caps, GIF veya karikatür paylaşmak.",
+            "Atatürk heykeli, büstü ya da abidesinin tahrip edilmesini gösteren, öven veya buna çağıran içerik paylaşmak.",
+            "Atatürk'ün hatırasını aşağılayan kullanıcı adı, profil adı, biyografi ya da ilan metni kullanmak."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "**7.6 Terör örgütü bağlantısı.** Hesap sahibinin, Türkiye Cumhuriyeti'nin terör örgütü kabul ettiği veya geçmişte kabul etmiş olduğu bir örgüte üyeliği, iltisakı, irtibatı ya da bu örgütlere destek verdiğinin tespit edilmesi hesabın kalıcı olarak kapatılma sebebidir. Bu yönde kamuya açık güvenilir bilgilerle gündeme gelmesi de aynı sonucu doğurur. Uygulama içinde ayrıca bir ihlal bulunması gerekmez. İltisak, kişinin örgütün yapısı içinde yer alması ya da onunla organik bağ kurmasıdır. İrtibat ise örgütle bağlantı ve iletişim içinde olmaktır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Bu değerlendirme yetkili makamların kararları, resmî açıklamalar ve güvenilir kamuya açık bilgiler gibi somut bilgilere dayanır. Hesabın bu sebeple kapatılması, Chaput'un kişi hakkında bir suç tespiti yaptığı anlamına gelmez. Bu karar, Chaput'un topluluğunu korumak için [Kullanıcı Sözleşmesi](doc:terms) kapsamında verdiği bir sözleşme kararıdır.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "**Yaptırım.** Bu bölümdeki ihlallerde kademeli yaptırım uygulanmaz; uyarı ya da geçici yaptırım aşaması yoktur. İhlal tespit edildiğinde içerik kaldırılır, hesap kalıcı olarak kapatılır ve e-posta adresi ile kullanıcı adı engel listesine alınır. Bu bilgilerle yeniden hesap açılamaz. Suç oluşturabilecek durumlar yetkili makamlara bildirilebilir ve bu amaçla gerekli bilgiler mevzuat çerçevesinde saklanabilir. Kararın hatalı olduğunu düşünüyorsanız [itiraz yolunu](doc:community#itiraz) kullanabilirsiniz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Bu bölüme aykırı içerikleri uygulamada “nefret”, “şiddet” ya da “diğer” nedeniyle bildirebilirsiniz. Bildirimlerin nasıl incelendiği [İçerik Moderasyonu ve Şikâyet](doc:moderation) sayfasında anlatılır.",
           "items": [],
           "head": [],
           "rows": []
@@ -216,7 +367,7 @@
     },
     {
       "id": "mahremiyet",
-      "heading": "7. Kişisel bilgiler, fotoğraflar ve ekran görüntüleri",
+      "heading": "8. Kişisel bilgiler, fotoğraflar ve ekran görüntüleri",
       "blocks": [
         {
           "type": "p",
@@ -248,7 +399,7 @@
     },
     {
       "id": "fisilti-gizli-chaput",
-      "heading": "8. Fısıltı ve gizli chaput",
+      "heading": "9. Fısıltı ve gizli chaput",
       "blocks": [
         {
           "type": "p",
@@ -279,7 +430,7 @@
     },
     {
       "id": "onay-sureci",
-      "heading": "9. Katılım onayı sürecine saygı",
+      "heading": "10. Katılım onayı sürecine saygı",
       "blocks": [
         {
           "type": "p",
@@ -312,7 +463,7 @@
     },
     {
       "id": "ilanlar",
-      "heading": "10. İlanlar, dolandırıcılık ve platform dışına çekme",
+      "heading": "11. İlanlar, dolandırıcılık ve platform dışına çekme",
       "blocks": [
         {
           "type": "p",
@@ -353,7 +504,7 @@
     },
     {
       "id": "hesap-durustlugu",
-      "heading": "11. Sahte hesap, taklit, spam ve hesap ticareti",
+      "heading": "12. Sahte hesap, taklit, spam ve hesap ticareti",
       "blocks": [
         {
           "type": "ul",
@@ -373,7 +524,7 @@
     },
     {
       "id": "yasa-disi-icerik",
-      "heading": "12. Yasa dışı mal, hizmet ve içerik",
+      "heading": "13. Yasa dışı mal, hizmet ve içerik",
       "blocks": [
         {
           "type": "ul",
@@ -382,16 +533,9 @@
             "Uyuşturucu, silah, mermi, patlayıcı, reçeteli ilaç, sahte belge, çalıntı ya da sahte ürün satmak veya bunlara aracılık etmek.",
             "Yasa dışı bahis, kumar ya da saadet zinciri gibi düzenlere yönlendirmek.",
             "Telif hakkıyla korunan içeriği hak sahibinin izni olmadan paylaşmak.",
-            "Gazi Mustafa Kemal Atatürk'ün hatırasına hakaret, sövme ya da aşağılama içeren kullanıcı adı, profil adı, biyografi, fotoğraf, chaput, cevap, fısıltı, ilan veya başka bir içerik paylaşmak. Bu tür içerik 5816 sayılı Atatürk Aleyhine İşlenen Suçlar Hakkında Kanun kapsamında suç oluşturabilir.",
+            "Gazi Mustafa Kemal Atatürk'ün hatırasına hakaret eden içerik, terör örgütü propagandası ve bölücü içerik paylaşmak. Bu içerikler [7. bölümdeki](doc:community#milli-degerler) kurallara tabidir ve hesabın doğrudan kalıcı olarak kapatılmasına yol açar.",
             "Türk hukukuna göre suç oluşturan diğer içerikler."
           ],
-          "head": [],
-          "rows": []
-        },
-        {
-          "type": "p",
-          "text": "Atatürk'ün hatırasına yönelik bu tür içerik tespit edildiğinde hesap kalıcı olarak kapatılabilir ve durum yetkili mercilere bildirilebilir.",
-          "items": [],
           "head": [],
           "rows": []
         }
@@ -399,7 +543,7 @@
     },
     {
       "id": "yaniltici-bilgi",
-      "heading": "13. Yanıltıcı bilgi ve asılsız bildirim",
+      "heading": "14. Yanıltıcı bilgi ve asılsız bildirim",
       "blocks": [
         {
           "type": "ul",
@@ -416,7 +560,7 @@
     },
     {
       "id": "bulusma-guvenligi",
-      "heading": "14. Yüz yüze görüşmeler için güvenlik önerileri",
+      "heading": "15. Yüz yüze görüşmeler için güvenlik önerileri",
       "blocks": [
         {
           "type": "p",
@@ -435,7 +579,7 @@
             "Kimlik fotoğrafınızı, banka şifrenizi ya da telefonunuza gelen doğrulama kodlarını kimseyle paylaşmayın.",
             "Yazışmaları mümkün olduğunca Chaput içinde sürdürün. Böylece bir sorun çıkarsa içeriği bize bildirebilirsiniz.",
             "Kendinizi rahatsız hissettiğiniz anda görüşmeyi bitirin. Açıklama yapmak zorunda değilsiniz.",
-            "Tehlike anında 112'yi arayın. KADES uygulamasını telefonunuza önceden yükleyebilirsiniz."
+            "Türkiye'de tehlike anında 112'yi arayın; Türkiye'de yaşıyorsanız KADES uygulamasını telefonunuza önceden yükleyebilirsiniz. Yurt dışındaysanız bulunduğunuz ülkenin acil numarasını arayın."
           ],
           "head": [],
           "rows": []
@@ -444,7 +588,7 @@
     },
     {
       "id": "bildirme",
-      "heading": "15. İhlalleri nasıl bildirirsiniz",
+      "heading": "16. İhlalleri nasıl bildirirsiniz",
       "blocks": [
         {
           "type": "ol",
@@ -459,6 +603,13 @@
         },
         {
           "type": "p",
+          "text": "Terör propagandası, bölücülük ya da Atatürk'e, Türk milletine, Türk askerlerine, Türk şehitlerine ve gazilerine yönelik aşağılayıcı içerikleri “nefret”, “şiddet” ya da “diğer” nedeniyle bildirebilirsiniz.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
           "text": "Bildirimden sonra kişiyi engelleyebilir ya da kısıtlayabilirsiniz. Uygulamaya erişemiyorsanız [hello@goktigin.com](mailto:hello@goktigin.com) adresine yazabilirsiniz. Çocuk güvenliğiyle ilgili bildirimler için [child-safety@goktigin.com](mailto:child-safety@goktigin.com) adresini kullanın. Bildirimlerin nasıl incelendiği [İçerik Moderasyonu ve Şikâyet](doc:moderation) sayfasında anlatılır.",
           "items": [],
           "head": [],
@@ -468,11 +619,11 @@
     },
     {
       "id": "yaptirimlar",
-      "heading": "16. Kurallar ihlal edildiğinde neler olur",
+      "heading": "17. Kurallar ihlal edildiğinde neler olur",
       "blocks": [
         {
           "type": "p",
-          "text": "Bildirimleri ve tespit ettiğimiz içerikleri inceleriz. Yaptırımı belirlerken ihlalin ağırlığını, tekrar edip etmediğini, kasıtlı olup olmadığını ve başkalarına, özellikle reşit olmayanlara verdiği zararı dikkate alırız. Yaptırımlar genellikle kademeli uygulanır. Ağır bir ihlal tek başına en ağır yaptırıma yol açabilir.",
+          "text": "Bildirimleri ve tespit ettiğimiz içerikleri inceleriz. Yaptırımı belirlerken ihlalin ağırlığını, tekrar edip etmediğini, kasıtlı olup olmadığını ve başkalarına, özellikle reşit olmayanlara verdiği zararı dikkate alırız. Yaptırımlar genellikle kademeli uygulanır. Ağır bir ihlal tek başına en ağır yaptırıma yol açabilir. [7. bölümdeki](doc:community#milli-degerler) millî değerler, terör ve bölücülükle ilgili ihlallerde kademeli yaptırım uygulanmaz; hesap doğrudan kalıcı olarak kapatılır.",
           "items": [],
           "head": [],
           "rows": []
@@ -510,12 +661,17 @@
             [
               "Kalıcı kapatma ve engel listesi",
               "Hesap ve içerikleri kalıcı olarak silinebilir. E-posta adresi, kullanıcı adı ve ad soyad engel listesine eklenebilir; bu bilgilerle yeniden hesap açılamaz.",
-              "Ağır ya da süregelen ihlallerde; reşit olmayanların cinselleştirilmesi, mahrem görüntü paylaşımı, ciddi tehdit, dolandırıcılık ve Atatürk'ün hatırasına hakaret gibi durumlarda."
+              "Ağır ya da süregelen ihlallerde; reşit olmayanların cinselleştirilmesi, mahrem görüntü paylaşımı, ciddi tehdit ve dolandırıcılık gibi durumlarda."
+            ],
+            [
+              "Doğrudan kalıcı kapatma (millî değerler, terör ve bölücülük)",
+              "İçerik kaldırılır, hesap kalıcı olarak kapatılır, e-posta adresi ve kullanıcı adı engel listesine alınır. Uyarı ya da geçici yaptırım aşaması yoktur.",
+              "Terör örgütü propagandasında; Türk Silahlı Kuvvetleri personeline, Türk şehitlerine ve gazilerine, Türk milletine ya da Atatürk'ün hatırasına yönelik aşağılayıcı içerikte; bölücü propagandada ve hesap sahibinin terör örgütüyle bağlantısının tespitinde."
             ],
             [
               "Yetkili mercilere bildirim",
               "Suç oluşturabilecek içerik ve ilgili bilgiler mevzuata uygun olarak yetkili mercilerle paylaşılabilir.",
-              "Çocuk istismarı, ciddi tehdit ve dolandırıcılık gibi durumlarda ve yetkili makamların yasal taleplerinde."
+              "Çocuk istismarı, ciddi tehdit, dolandırıcılık, terör propagandası ve 7. bölümdeki suç oluşturabilecek içeriklerde ve yetkili makamların yasal taleplerinde."
             ]
           ]
         },
@@ -537,7 +693,7 @@
     },
     {
       "id": "itiraz",
-      "heading": "17. Karara itiraz",
+      "heading": "18. Karara itiraz",
       "blocks": [
         {
           "type": "p",
@@ -550,7 +706,7 @@
     },
     {
       "id": "iletisim",
-      "heading": "18. İletişim",
+      "heading": "19. İletişim",
       "blocks": [
         {
           "type": "ul",

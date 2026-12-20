@@ -7,7 +7,7 @@
     "Raporları ekibimizdeki yetkili kişiler inceler; içerikleri otomatik tarayan bir filtre kullanmıyoruz.",
     "Çocuk güvenliğiyle ilgili raporlara öncelik veririz; diğer raporlarda ilk değerlendirmeyi 24 saat içinde yapmayı hedefleriz.",
     "İhlalin ağırlığına göre içerik kaldırma, gölge kısıtlama, askıya alma veya kalıcı kapatma uygulanabilir.",
-    "Kişilik hakkı ihlali ve fikri mülkiyet bildirimlerini hesabınız olmasa da e-postayla yapabilirsiniz.",
+    "Terör propagandası, bölücülük ve Türk milletine, Türk şehitlerine, gazilerine, Türk Silahlı Kuvvetleri personeline veya Atatürk'ün hatırasına yönelik aşağılayıcı içerikler, uyarı yapılmadan kalıcı kapatma sebebidir.",
     "Moderasyon kararlarına hello@goktigin.com adresinden itiraz edebilirsiniz; itirazlar 14 gün içinde değerlendirilir."
   ],
   "sections": [
@@ -162,6 +162,13 @@
         {
           "type": "p",
           "text": "Bir çocuğun güvenliğiyle ilgili endişeniz varsa Diğer nedenini seçip durumu açıklama alanına yazın. Ayrıca [child-safety@goktigin.com](mailto:child-safety@goktigin.com) adresine de bildirin. Ayrıntılar [Çocuk Güvenliği Standartları](doc:children) belgesindedir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Terör örgütü propagandası, bölücü propaganda, Türk milletini aşağılama, Türk Silahlı Kuvvetleri personelini, Türk şehitlerini veya gazilerini aşağılama ya da Atatürk'ün hatırasına hakaret içeren içerikler için ayrı bir rapor nedeni yoktur. Bu içerikleri **Nefret**, **Şiddet** veya **Diğer** nedenlerinden birini seçerek raporlayabilirsiniz. Hangisini seçtiğiniz incelemenin sonucunu değiştirmez. Açıklama alanına içeriğin neden bu kapsamda olduğunu kısaca yazmanız incelemeyi hızlandırır. Bu kurallar [9. bölümde](doc:moderation#agir-ihlaller) özetlenir, ayrıntıları [Topluluk Kuralları](doc:community) belgesindedir.",
           "items": [],
           "head": [],
           "rows": []
@@ -363,11 +370,23 @@
               "Ağır veya tekrarlanan ihlallerde"
             ],
             [
+              "Doğrudan kalıcı kapatma",
+              "İhlal eden içerik kaldırılır, hesap uyarı veya geçici önlem uygulanmadan kalıcı olarak kapatılır, e-posta adresi ve kullanıcı adı engel listesine alınır.",
+              "Terör örgütü propagandası, bölücü propaganda, Türk milletini, Türk Silahlı Kuvvetleri personelini, Türk şehitlerini ve gazilerini aşağılama, Atatürk'ün hatırasına hakaret ve hesap sahibinin terör örgütüyle bağlantısının tespiti hâllerinde, ilk ihlalde (bkz. 9. bölüm)"
+            ],
+            [
               "Engel listesi",
               "E-posta adresi, kullanıcı adı ve ad engel listesine eklenir. Bu bilgilerle yeni hesap açılamaz. Kayıt, yasak sürdüğü sürece tutulur.",
-              "Kalıcı kapatmayla birlikte"
+              "Kalıcı kapatmayla ve doğrudan kalıcı kapatmayla birlikte"
             ]
           ]
+        },
+        {
+          "type": "p",
+          "text": "Doğrudan kalıcı kapatma gerektiren ihlallerde kademeli yaptırım uygulanmaz. Yani önce uyarı, gölge kısıtlama veya askıya alma gibi hafif önlemler denenmez. İhlalin ilk kez yapılmış olması, şaka veya mizah amacı taşıdığının söylenmesi ya da ima veya dolaylı benzetme yoluyla yapılması bu sonucu değiştirmez.",
+          "items": [],
+          "head": [],
+          "rows": []
         },
         {
           "type": "p",
@@ -401,12 +420,46 @@
           "text": "",
           "items": [
             "Çocukların cinsel istismarı, çocukları cinselleştiren her türlü içerik veya bir çocukla cinsel amaçlı iletişim kurma girişimi",
-            "Ciddi şiddet tehdidi, terör propagandası veya şiddete çağrı",
+            "Ciddi şiddet tehdidi veya şiddete çağrı",
             "İnsan ticareti, fuhşa aracılık veya cinsel sömürü",
             "Sahte ilanla para toplama gibi planlı dolandırıcılık",
-            "Bir kişinin özel görüntülerini veya kişisel bilgilerini rızası olmadan paylaşma ya da bununla tehdit etme",
-            "5816 sayılı Atatürk Aleyhine İşlenen Suçlar Hakkında Kanun kapsamına giren içerikler"
+            "Bir kişinin özel görüntülerini veya kişisel bilgilerini rızası olmadan paylaşma ya da bununla tehdit etme"
           ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "**Millî değerler, terör ve bölücülük.** Aşağıdaki ihlaller kesin olarak yasaktır ve kademeli yaptırımın dışındadır. Bu ihlallerde içerik kaldırılır, hesap kalıcı olarak kapatılır ve e-posta adresi ile kullanıcı adı engel listesine alınır:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ol",
+          "text": "",
+          "items": [
+            "Terör örgütlerinin propagandasını yapmak. Türkiye Cumhuriyeti'nin terör örgütü kabul ettiği veya geçmişte kabul etmiş olduğu örgütleri, bunların mensuplarını, liderlerini ve eylemlerini övmek ya da meşru göstermek. Bu örgütlerin sembol, slogan, bayrak ve görsellerini paylaşmak (3713 sayılı Terörle Mücadele Kanunu m.7/2, Türk Ceza Kanunu m.215 ve m.314).",
+            "Türk Silahlı Kuvvetleri personelini, Türk şehitlerini ve gazilerini incitecek, aşağılayacak, onurunu ve gururunu kıracak, onlara hakaret eden veya onlarla alay eden her türlü içerik.",
+            "Türk milletini aşağılamak, küçümsemek veya Türk milletiyle alay etmek (Türk Ceza Kanunu m.301). Türkiye Cumhuriyeti vatandaşları Türk milletini oluşturur (Anayasa m.66). Türk milletinden söz ederken alay, küçümseme veya aşağılama amacıyla \"Türkiyeli\" gibi ifadeler ya da başka aşağılayıcı adlandırmalar kullanmak da bu kapsamdadır.",
+            "Türkiye Cumhuriyeti topraklarının bir kısmının veya tamamının koparılmasıyla kurulması hayal edilen ülkelerin ve bölücü fikirlerin propagandasını yapmak. Bu amaçla bu ülkelerin isimlerini, haritalarını, bayraklarını ve sembollerini kullanmak (Türk Ceza Kanunu m.302 ve m.216 bağlamında). Devletin ülkesi ve milletiyle bölünmez bütünlüğü (Anayasa m.3) esastır.",
+            "Ulu Önder, Başkomutan Gazi Mustafa Kemal Atatürk'ün hatırasına açık, imalı veya üstü kapalı şekilde hakaret etmek, onu aşağılamak veya onunla alay etmek. Atatürk'ü temsil eden heykel, büst, abide veya görselleri tahrip eden ya da aşağılayan içerik paylaşmak (5816 sayılı Atatürk Aleyhine İşlenen Suçlar Hakkında Kanun).",
+            "Hesap sahibinin, Türkiye Cumhuriyeti'nin terör örgütü kabul ettiği veya geçmişte kabul etmiş olduğu bir örgüte üyeliğinin, iltisakının, irtibatının ya da bu örgütlere destek verdiğinin tespit edilmesi veya bu yönde kamuya açık güvenilir bilgilerle gündeme gelmesi. Bu durum, uygulama içinde bir ihlal olmasa bile hesabın kalıcı olarak kapatılma sebebidir."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Bu kurallar her dilde ve herkes için aynı şekilde geçerlidir. İçeriğin açıkça, imayla, dolaylı benzetmeyle, şaka veya mizah amacıyla paylaşılmış olması ihlali ortadan kaldırmaz. Kuralların örneklerle ayrıntılı açıklaması [Topluluk Kuralları](doc:community) belgesindedir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "note",
+          "text": "Terör propagandası, bölücülük ve millî değerlere yönelik aşağılama ihlallerinde uyarı verilmez. Hesap ilk ihlalde kalıcı olarak kapatılır ve aynı e-posta adresi veya kullanıcı adıyla yeniden hesap açılamaz.",
+          "items": [],
           "head": [],
           "rows": []
         },

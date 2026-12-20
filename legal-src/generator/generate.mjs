@@ -157,6 +157,7 @@ const systemEn = `You translate Chaput's Turkish legal documents into English fo
 Output the same JSON structure: same section count and order, same ids, same block types, same links (keep "doc:slug" targets as they are).
 Write natural, plain legal English a 16-year-old can follow. Keep Turkish law names with an English gloss on first use (e.g. "Law No. 6698 on the Protection of Personal Data (KVKK)").
 Keep company name, address, MERSIS, tax number and e-mail addresses exactly as written. Do not add, drop or soften any obligation.
+Terms of national values, translate exactly like this: "Türk milleti" / "şanlı Türk milleti" = "the Turkish nation" / "the glorious Turkish nation"; "Ulu Önder, Başkomutan Veteran Mustafa Kemal Atatürk" = "the Great Leader, Commander-in-Chief Veteran Mustafa Kemal Atatürk" (always the full respectful form where the Turkish uses it); "şehit" = "martyr"; "gazi" = "veteran"; "Türk Silahlı Kuvvetleri" = "the Turkish Armed Forces"; keep "Türkiyeli" in quotes as a Turkish word with a short gloss.
 Avoid AI tells: no "not X but Y" constructions, no em dashes, no filler.`;
 
 // --with-review: the issues review.mjs found in the previous version go back to Claude
@@ -174,7 +175,18 @@ function reviewNotesSync(slug) {
   return `\n\n## Önceki taslağın denetiminde bulunan sorunlar (hepsini düzelt; denetçi yanılıyorsa gerçek durum dosyası esastır)\n${list}\n\n## Önceki taslak (iyi kısımlarını koru)\n${prev}`;
 }
 
+// --amend=file.md: add the instructions in that file to the current Turkish text instead of rewriting it
+async function amendTr(d) {
+  const cur = JSON.parse(await fs.readFile(path.join(contentDir, "tr", `${d.slug}.json`), "utf8"));
+  const note = await fs.readFile(path.resolve(src, String(args.amend)), "utf8");
+  const user = `Belge: **${d.tr}** (slug: ${d.slug})\n\n## Yapılacak ekleme\n${note}\n\n## Mevcut belge (JSON)\n${JSON.stringify(cur)}`;
+  const doc = await call({ system: systemTr, user, effort: "high", slug: d.slug, lang: "tr" });
+  if (doc.sections.length < cur.sections.length) throw new Error(`amend dropped sections (${doc.sections.length} < ${cur.sections.length})`);
+  return doc;
+}
+
 async function writeTr(d) {
+  if (args.amend) return amendTr(d);
   const user = `Belge: **${d.tr}** (slug: ${d.slug})
 
 ## Bu belgede ne olmalı

@@ -6,7 +6,7 @@
     "We have zero tolerance for the sexual abuse and exploitation of children. Accounts that break this rule are permanently closed, and the incident may be reported to the authorities.",
     "Children under 15 cannot sign up for Chaput. Accounts found to belong to someone under 15 are closed and deleted.",
     "Users aged 15 to 17 are legally children. Sending them sexual or romantic messages or arranging to meet them is forbidden.",
-    "You can report child safety concerns in the app or at child-safety@goktigin.com. If a life is in danger, call 112 right away.",
+    "You can report child safety concerns in the app or at child-safety@goktigin.com. If a life is in danger, call 112 (the emergency number in Türkiye; elsewhere, your local emergency number) right away.",
     "Never download, save or share an image showing abuse. Only report it to us and to the official authorities."
   ],
   "sections": [
@@ -300,7 +300,7 @@
       "blocks": [
         {
           "type": "note",
-          "text": "If a child's life or safety is in immediate danger, call **112** first. Reporting to us does not replace contacting the official authorities.",
+          "text": "If a child's life or safety is in immediate danger, call **112** (in Türkiye; elsewhere, your local emergency number) first. Reporting to us does not replace contacting the official authorities.",
           "items": [],
           "head": [],
           "rows": []
@@ -316,15 +316,15 @@
           "rows": [
             [
               "Danger to life or risk of a child being harmed right away",
-              "112 Emergency Call Centre"
+              "112 Emergency Call Centre (Türkiye)"
             ],
             [
               "Criminal complaint about child abuse or exploitation",
-              "The nearest Chief Public Prosecutor's Office, police or gendarmerie; the Cybercrime Department of the General Directorate of Security"
+              "The nearest Chief Public Prosecutor's Office, police or gendarmerie; the Cybercrime Department of the General Directorate of Security (Türkiye)"
             ],
             [
               "Reporting illegal content online",
-              "[İhbar Web](https://www.ihbarweb.org.tr)"
+              "[İhbar Web](https://www.ihbarweb.org.tr) (Türkiye)"
             ],
             [
               "Stopping the online spread of a sexual image taken when you were under 18",
@@ -332,9 +332,16 @@
             ],
             [
               "Support and advice",
-              "ALO 183 Social Support Line"
+              "ALO 183 Social Support Line (Türkiye)"
             ]
           ]
+        },
+        {
+          "type": "p",
+          "text": "The numbers, offices and services marked (Türkiye) work in Türkiye. If you are in another country, contact that country's emergency number and authorities.",
+          "items": [],
+          "head": [],
+          "rows": []
         }
       ]
     },

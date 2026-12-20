@@ -7,7 +7,7 @@
     "Erkek hesaplar, topluluk güvenliği için 3 kadın kullanıcının onayıyla etkinleşir; 2 ay içinde onaylanmayan başvurular silinir.",
     "Chaput ilanlarda yalnızca yayın aracıdır; ödemeye aracılık etmez ve ilan verenleri doğrulamaz.",
     "Satın almalar Apple App Store veya Google Play üzerinden yapılır; iade talepleri ilgili mağazaya iletilir.",
-    "Kabul edilemez içeriğe sıfır tolerans uygulanır; içerikleri ve kullanıcıları uygulama içinden raporlayabilir ve engelleyebilirsiniz.",
+    "Kabul edilemez içeriğe sıfır tolerans uygulanır; terör propagandası ve millî değerlere yönelik aşağılama gibi ağır ihlaller doğrudan kalıcı kapatma sebebidir.",
     "Aleyhinize esaslı değişiklikler en az 15 gün önce bildirilir ve sessiz kalmanız kabul sayılmaz."
   ],
   "sections": [
@@ -593,7 +593,7 @@
             "Müstehcen içerik paylaşmak veya cinsel hizmet teklif etmek",
             "Dolandırıcılık, sahte ilan, kapora veya depozito dolandırıcılığı",
             "Başkasının kişisel bilgilerini veya fotoğraflarını izinsiz paylaşmak, ifşa etmek",
-            "Gazi Mustafa Kemal Atatürk'ün hatırasına yönelik, 5816 sayılı Kanun kapsamına girebilecek veya hakaret içeren kullanıcı adı, profil, görsel ya da içerik oluşturmak",
+            "**Millî değerler, terör ve bölücülük:** Terör örgütlerinin propagandasını yapmak; Türkiye Cumhuriyeti'nin terör örgütü kabul ettiği veya geçmişte kabul etmiş olduğu örgütleri, mensuplarını, liderlerini ve eylemlerini övmek veya meşru göstermek, bunların sembol, slogan, bayrak ve görsellerini paylaşmak; Türk Silahlı Kuvvetleri personelini, Türk şehitlerini ve gazilerini aşağılamak veya alay etmek; Türk milletini aşağılamak, küçümsemek veya alay etmek; Türkiye Cumhuriyeti topraklarının bölünmesini amaçlayan bölücü propaganda yapmak; Ulu Önder Gazi Mustafa Kemal Atatürk'ün hatırasına hakaret etmek veya onu temsil eden heykel, büst, abide ve görselleri aşağılamak. Bu yasak kullanıcı adı, profil, görsel, ilan ve diğer tüm içerikler için geçerlidir. Şaka, mizah, ima veya dolaylı benzetme yoluyla yapılması da ihlaldir ve doğrudan kalıcı kapatma sebebidir. Ayrıntılar ve örnekler için [Topluluk Kuralları](doc:community).",
             "Sahte hesap açmak, başkasını taklit etmek, yaşınızı veya cinsiyetinizi yanlış beyan etmek",
             "Onay sürecini manipüle etmek: sahte hesaplarla onay vermek, onay karşılığında para veya başka bir çıkar sağlamak, başkasının fotoğraflarıyla başvurmak, onayları organize şekilde toplamak",
             "Hesap, kredi veya abonelik ticareti yapmak; Kod Avı, görevler ve davet sistemi gibi ödül mekanizmalarını hileyle kötüye kullanmak",
@@ -607,7 +607,7 @@
         },
         {
           "type": "p",
-          "text": "Bir güvenlik açığı fark ederseniz bunu kullanmadan [hello@goktigin.com](mailto:hello@goktigin.com) adresine bildirin.",
+          "text": "Bu kurallar her dilde yazılan içerik ve her kullanıcı için aynı şekilde geçerlidir. Bir güvenlik açığı fark ederseniz bunu kullanmadan [hello@goktigin.com](mailto:hello@goktigin.com) adresine bildirin.",
           "items": [],
           "head": [],
           "rows": []
@@ -639,14 +639,14 @@
         },
         {
           "type": "p",
-          "text": "Raporlar Chaput ekibindeki yetkili kişilerce incelenir. İhlal tespit edilirse içerik kaldırılır ve ihlalin ağırlığına göre hesap kalıcı olarak yasaklanabilir. Bu kural, Gazi Mustafa Kemal Atatürk'ün hatırasına yönelik içerikler için de geçerlidir.",
+          "text": "Raporlar Chaput ekibindeki yetkili kişilerce incelenir. İhlal tespit edilirse içerik kaldırılır ve ihlalin ağırlığına göre hesap kalıcı olarak yasaklanabilir. Terör propagandası, Türk Silahlı Kuvvetleri personeline, Türk şehitlerine, gazilerine ve Türk milletine yönelik aşağılama, bölücü propaganda ve Gazi Mustafa Kemal Atatürk'ün hatırasına yönelik ihlallerde kademeli yaptırım uygulanmaz; hesap doğrudan kalıcı olarak kapatılır (bkz. [bölüm 16](doc:terms#yaptirimlar)).",
           "items": [],
           "head": [],
           "rows": []
         },
         {
           "type": "p",
-          "text": "Çocukların cinsel istismarı veya ciddi tehdit gibi suç şüphesi taşıyan durumlarda, mevzuatın gerektirdiği hallerde yetkili makamlarla iş birliği yapılır ve durum yetkili makamlara bildirilebilir. Raporların nasıl incelendiği [İçerik Moderasyonu ve Şikâyet](doc:moderation) belgesinde anlatılır.",
+          "text": "Çocukların cinsel istismarı, ciddi tehdit veya terör propagandası gibi suç şüphesi taşıyan durumlarda, mevzuatın gerektirdiği hallerde yetkili makamlarla iş birliği yapılır ve durum yetkili makamlara bildirilebilir. Raporların nasıl incelendiği [İçerik Moderasyonu ve Şikâyet](doc:moderation) belgesinde anlatılır.",
           "items": [],
           "head": [],
           "rows": []
@@ -673,6 +673,30 @@
             "Hesabınızın görünürlüğünü askıya almak; bu durumda hesabınız ve içerikleriniz diğer kullanıcılardan gizlenir",
             "Hesabı kalıcı olarak yasaklamak. Bu durumda hesabınız ve verileriniz kalıcı olarak silinir, satın alma bakiyeniz geri yüklenemez ve e-posta adresiniz, kullanıcı adınız ve adınız yasak sürdüğü sürece engel listesinde tutulur. Mevzuattan doğan saklama yükümlülükleri saklıdır."
           ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Aşağıdaki durumlar kademeli yaptırım uygulanmadan doğrudan kalıcı kapatma sebebidir. Bu durumlarda içerik kaldırılır, hesap kalıcı olarak kapatılır ve e-posta adresi ile kullanıcı adı engel listesine alınır. Suç teşkil eden durumlar yetkili makamlara bildirilebilir.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Terör örgütlerinin propagandası; Türk Silahlı Kuvvetleri personelini, Türk şehitlerini, gazilerini veya Türk milletini aşağılayan içerikler; bölücü propaganda; Gazi Mustafa Kemal Atatürk'ün hatırasına hakaret. Bu içeriklerin şaka, mizah, ima veya dolaylı benzetme yoluyla paylaşılması da bu kapsamdadır (bkz. [Topluluk Kuralları](doc:community)).",
+            "Hesap sahibinin, Türkiye Cumhuriyeti'nin terör örgütü kabul ettiği veya geçmişte kabul etmiş olduğu bir örgüte üyeliği, iltisakı, irtibatı veya bu örgütlere destek verdiğinin tespit edilmesi ya da bu yönde kamuya açık güvenilir bilgilerle gündeme gelmesi. Hizmet içinde ayrı bir ihlal bulunmasa da bu durum hesabın kalıcı olarak kapatılma sebebidir."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Diğer doğrudan kalıcı kapatma halleri [İçerik Moderasyonu ve Şikâyet](doc:moderation) belgesinde yer alır.",
+          "items": [],
           "head": [],
           "rows": []
         },

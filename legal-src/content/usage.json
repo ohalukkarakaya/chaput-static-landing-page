@@ -1,5 +1,5 @@
 {
-  "total_usd": 28.4186,
+  "total_usd": 30.8751,
   "calls": [
     {
       "at": "2026-12-19T21:23:06.069Z",
@@ -937,6 +937,66 @@
       "input_tokens": 11489,
       "output_tokens": 7505,
       "cache_read_input_tokens": 1148,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-19T23:57:14.743Z",
+      "slug": "terms",
+      "lang": "tr",
+      "usd": 0.6935,
+      "input_tokens": 23549,
+      "output_tokens": 26657,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 13240
+    },
+    {
+      "at": "2026-12-19T23:58:58.031Z",
+      "slug": "terms",
+      "lang": "en",
+      "usd": 0.3995,
+      "input_tokens": 23077,
+      "output_tokens": 15011,
+      "cache_read_input_tokens": 0,
+      "cache_creation_input_tokens": 1389
+    },
+    {
+      "at": "2026-12-20T00:00:45.416Z",
+      "slug": "moderation",
+      "lang": "tr",
+      "usd": 0.3608,
+      "input_tokens": 12358,
+      "output_tokens": 15434,
+      "cache_read_input_tokens": 13240,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-20T00:01:45.852Z",
+      "slug": "moderation",
+      "lang": "en",
+      "usd": 0.2237,
+      "input_tokens": 12949,
+      "output_tokens": 8580,
+      "cache_read_input_tokens": 1389,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-20T00:01:47.940Z",
+      "slug": "community",
+      "lang": "tr",
+      "usd": 0.5132,
+      "input_tokens": 12627,
+      "output_tokens": 23001,
+      "cache_read_input_tokens": 13240,
+      "cache_creation_input_tokens": 0
+    },
+    {
+      "at": "2026-12-20T00:03:00.156Z",
+      "slug": "community",
+      "lang": "en",
+      "usd": 0.2658,
+      "input_tokens": 15309,
+      "output_tokens": 10215,
+      "cache_read_input_tokens": 1389,
       "cache_creation_input_tokens": 0
     }
   ]

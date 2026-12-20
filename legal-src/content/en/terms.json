@@ -1,14 +1,14 @@
 {
   "title": "Terms of Service",
-  "description": "Chaput Terms of Service: age limit, account approval, chaputs, listings, purchases, content rules, enforcement and your legal rights.",
-  "summary": "This document is the main agreement between GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ and the people who use the Chaput app and the chaput.app website. It covers opening an account, the account approval process, chaputs, listings, purchases, content rules and your legal rights. Other Chaput documents that contain rules and conditions are annexes to this agreement, while the privacy notices and the Explicit Consent Notice are separate from it.",
+  "description": "Chaput Terms of Service: age limit, account approval, chaputs, listings, purchases, content rules, sanctions and your legal rights.",
+  "summary": "This document is the main agreement between GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ and the people who use the Chaput app and the chaput.app website. It covers opening an account, the account approval process, chaputs, listings, purchases, content rules and your legal rights. Other Chaput documents that contain rules and conditions are annexes to this agreement. The privacy notices and the Explicit Consent Notice are separate from the agreement.",
   "highlights": [
     "You must be at least 15 to use Chaput. If you are under 18, you must use it with your parent's or guardian's knowledge.",
-    "Male accounts become active once 3 female users approve them, for community safety. Applications not approved within 2 months are deleted.",
+    "Male accounts become active once 3 female users approve them, for the safety of the community. Applications not approved within 2 months are deleted.",
     "For listings, Chaput is only a publishing tool. It does not handle payments and does not verify the people who post listings.",
     "Purchases are made through the Apple App Store or Google Play, and refund requests go to the relevant store.",
-    "Chaput has zero tolerance for objectionable content. You can report and block content and users from inside the app.",
-    "Material changes that work against you are announced at least 15 days in advance, and your silence does not count as acceptance."
+    "Chaput has zero tolerance for unacceptable content. Serious violations such as terrorist propaganda or insulting national values lead directly to permanent account closure.",
+    "Material changes that work against you are announced at least 15 days in advance, and staying silent does not count as accepting them."
   ],
   "sections": [
     {
@@ -17,7 +17,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "These Terms of Service (the “Terms”) govern the relationship between GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ (“Chaput”, the “Company” or “we”) and the individual who uses the Chaput mobile app and the chaput.app website (the “User” or “you”).",
+          "text": "These Terms of Service (the “Agreement”) govern the relationship between GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ (“Chaput”, the “Company” or “we”) and the individual who uses the Chaput mobile app and the chaput.app website (the “User” or “you”).",
           "items": [],
           "head": [],
           "rows": []
@@ -27,8 +27,8 @@
           "text": "",
           "items": [],
           "head": [
-            "Detail",
-            "Value"
+            "Information",
+            "Details"
           ],
           "rows": [
             [
@@ -63,21 +63,21 @@
         },
         {
           "type": "p",
-          "text": "Chaput is a social network rooted in Turkish culture and shaped by women. Its name comes from the tradition of tying a piece of cloth (a chaput) to a wishing tree. Every user has a profile tree. Users leave chaputs on each other's trees and reply to those chaputs. Chaput also offers listings and mini games.",
+          "text": "Chaput is a social network rooted in Turkish culture and shaped by women. Its name comes from the tradition of tying a piece of cloth (a chaput) to a wishing tree. Every user has a profile tree. Users leave chaputs on each other's trees and reply to those chaputs. Chaput also has listings and mini games.",
           "items": [],
           "head": [],
           "rows": []
         },
         {
           "type": "p",
-          "text": "These Terms cover the Chaput app for iOS and Android, the chaput.app website, the public listing pages and the related services (together, the “Service”).",
+          "text": "This Agreement covers the Chaput app for iOS and Android, the chaput.app website, the public listing pages and all related services (together, the “Service”).",
           "items": [],
           "head": [],
           "rows": []
         },
         {
           "type": "p",
-          "text": "If you use the Service for purposes that are not commercial or professional, you are a consumer under Law No. 6502 on Consumer Protection and related legislation. Nothing in these Terms removes or limits the legal rights you have as a consumer.",
+          "text": "If you use the Service for purposes that are not commercial or professional, you are a consumer under Law No. 6502 on the Protection of Consumers and related legislation. Nothing in this Agreement removes or limits the legal rights you have as a consumer.",
           "items": [],
           "head": [],
           "rows": []
@@ -86,18 +86,18 @@
     },
     {
       "id": "kurulus",
-      "heading": "2. Formation, term and language of the agreement",
+      "heading": "2. Formation, term and language of the Agreement",
       "blocks": [
         {
           "type": "p",
-          "text": "The agreement is formed when you confirm during sign-up that you accept these Terms and create your account. The agreement has no fixed end date. It ends when you delete your account or when it is terminated as described in these Terms.",
+          "text": "The Agreement is formed when, during sign-up, you confirm that you accept this Agreement and create your account. The Agreement has no fixed end date. It ends when you delete your account or when the Agreement is terminated as described in this document.",
           "items": [],
           "head": [],
           "rows": []
         },
         {
           "type": "p",
-          "text": "The current version of these Terms is always published at [chaput.app/legal/tr/terms/](https://chaput.app/legal/tr/terms/). The legal documents are prepared in Turkish and English. If you use the app in a language other than Turkish, you see the documents in English. If the two versions differ, the Turkish text prevails.",
+          "text": "The current version of the Agreement is always published at [chaput.app/legal/tr/terms/](https://chaput.app/legal/tr/terms/). Legal documents are prepared in Turkish and English. If you use the app in a language other than Turkish, you will see the documents in English. If the two versions differ, the Turkish text prevails.",
           "items": [],
           "head": [],
           "rows": []
@@ -106,11 +106,11 @@
     },
     {
       "id": "ekler",
-      "heading": "3. Annexes and separate documents",
+      "heading": "3. Annexes to the Agreement and separate notices",
       "blocks": [
         {
           "type": "p",
-          "text": "The documents below are annexes to these Terms and apply together with them. Each one explains its own topic in detail. If an annex conflicts with these Terms, the annex specific to that topic applies. If a provision is unclear, it is interpreted in your favour, as consumer law requires.",
+          "text": "The documents below are annexes to this Agreement and apply together with it. Each one explains its own topic in detail. If an annex conflicts with this Agreement, the annex specific to that topic applies. If a provision is unclear, it is interpreted in your favour, as consumer law requires.",
           "items": [],
           "head": [],
           "rows": []
@@ -138,7 +138,7 @@
             ],
             [
               "[Content Moderation and Complaints](doc:moderation)",
-              "How reports are reviewed, enforcement actions and appeals"
+              "How reports are reviewed, sanctions and appeals"
             ],
             [
               "[Child Safety Standards](doc:children)",
@@ -153,14 +153,14 @@
               "Cancelling subscriptions, refunds and the right of withdrawal"
             ],
             [
-              "[Account and Data Deletion](doc:deletion)",
+              "[Account Deletion and Data Deletion](doc:deletion)",
               "Freezing and deleting your account, and records kept after deletion"
             ]
           ]
         },
         {
           "type": "p",
-          "text": "The documents below are information notices that explain how your personal data is processed. They are prepared to inform you as required by Law No. 6698 on the Protection of Personal Data (KVKK) and app store rules. They are not contractual terms, and the conflict rule above does not apply to them. Confirming during sign-up that you have read them shows that you have been informed.",
+          "text": "The texts below are information notices that explain how your personal data is processed. They are prepared to inform you as required by Law No. 6698 on the Protection of Personal Data (KVKK) and app store rules. They are not contractual terms, and the conflict rule above does not apply to them. Confirming during sign-up that you have read them shows that you have been informed.",
           "items": [],
           "head": [],
           "rows": []
@@ -180,7 +180,7 @@
             ],
             [
               "[KVKK Information Notice](doc:kvkk)",
-              "Information and your application rights under KVKK"
+              "Information and your rights to apply under the KVKK"
             ],
             [
               "[Website Cookie and Local Storage Notice](doc:cookies)",
@@ -188,13 +188,13 @@
             ],
             [
               "[App Store Privacy Summaries](doc:store-privacy)",
-              "A summary of the App Store and Google Play privacy disclosures"
+              "Summary of the App Store and Google Play privacy disclosures"
             ]
           ]
         },
         {
           "type": "p",
-          "text": "The [Explicit Consent Notice](doc:consent) is not an annex to or part of these Terms. Explicit consent is a separate statement of your will, independent of these Terms, and is limited to the matters described in that notice. The conflict rule for annexes does not apply to it either. You can withdraw your consent at any time by e-mailing [hello@goktigin.com](mailto:hello@goktigin.com). Withdrawal does not affect processing already carried out. Its consequences are explained in the Explicit Consent Notice.",
+          "text": "The [Explicit Consent Notice](doc:consent) is not an annex to or part of this Agreement. Explicit consent is a separate statement of your will, independent of the Agreement, and is limited to the matters described in that notice. The conflict rule for annexes does not apply to it either. You can withdraw your consent at any time by e-mailing [hello@goktigin.com](mailto:hello@goktigin.com). Withdrawal does not affect anything done before it. Its consequences are explained in the Explicit Consent Notice.",
           "items": [],
           "head": [],
           "rows": []
@@ -210,11 +210,11 @@
           "text": "",
           "items": [
             "**Profile tree:** The customisable 3D tree on every profile.",
-            "**Chaput:** A one-sentence message a user leaves on another user's profile tree. Every chaput starts a conversation.",
-            "**Reply:** A response in a chaput conversation. Replies can include GIFs, quotes and likes.",
+            "**Chaput:** A one-sentence message that a user leaves on another user's profile tree. Every chaput starts a conversation.",
+            "**Reply:** A response given in a chaput conversation. Replies can include GIFs, quotes and likes.",
             "**Whisper:** A message in a chaput conversation that only the two people in the conversation can read.",
-            "**Credit:** A digital entitlement spent to use certain features, such as credits for starting a chaput, hidden chaputs, special chaputs, whispers and revivals.",
-            "**Listing:** A post published to find a flatmate, a home to rent, a gaming or sports partner, or for an event.",
+            "**Credit:** A digital right spent to use certain features. Examples include credits for starting a chaput, hidden chaputs, special chaputs, whispers and revivals.",
+            "**Listing:** An announcement posted to find a flatmate, a home to rent, a gaming or sports partner, or for an event.",
             "**Listing application conversation:** The separate conversation opened between you and the listing owner when you apply to a listing.",
             "**User content:** Any text, photo, link, GIF, listing or similar content you create on the Service."
           ],
@@ -229,35 +229,35 @@
       "blocks": [
         {
           "type": "p",
-          "text": "You must be at least 15 years old to use Chaput. The app does not allow anyone under 15 to sign up. You state your own date of birth during sign-up, and you are responsible for that statement being true.",
+          "text": "You must be at least 15 years old to use Chaput. The app does not let anyone under 15 sign up. You state your date of birth yourself during sign-up, and you are responsible for making sure it is correct.",
           "items": [],
           "head": [],
           "rows": []
         },
         {
           "type": "p",
-          "text": "If you are 15, 16 or 17, you are still a minor. In that case you are considered to be using Chaput with the knowledge of your parent or guardian (mother, father or legal guardian). You must get your parent's or guardian's permission before buying a paid subscription or credits. Parents and guardians can send questions to [hello@goktigin.com](mailto:hello@goktigin.com).",
+          "text": "If you are 15, 16 or 17, you are still a minor. In that case, you are considered to be using Chaput with the knowledge of your parent or guardian (mother, father or legal guardian). You must get your parent's or guardian's permission before buying a paid subscription or credits. Parents and guardians can send questions to [hello@goktigin.com](mailto:hello@goktigin.com).",
           "items": [],
           "head": [],
           "rows": []
         },
         {
           "type": "p",
-          "text": "If we find that you are under 15 or that you gave a false age, we will close your account. If you think a user is under 15, you can report them from inside the app or write to [child-safety@goktigin.com](mailto:child-safety@goktigin.com). For details, see the [Child Safety Standards](doc:children).",
+          "text": "If we find that you are under 15 or that you gave a false age, we will close your account. If you think a user is under 15, you can report them in the app or write to [child-safety@goktigin.com](mailto:child-safety@goktigin.com). For details, see the [Child Safety Standards](doc:children).",
           "items": [],
           "head": [],
           "rows": []
         },
         {
           "type": "p",
-          "text": "You cannot open an account if you have previously been permanently banned from Chaput or if applicable law prohibits you from using the Service.",
+          "text": "You cannot open an account if you have previously been permanently banned from Chaput or if the applicable law prohibits you from using the Service.",
           "items": [],
           "head": [],
           "rows": []
         },
         {
           "type": "note",
-          "text": "Children under 15 cannot use Chaput. If you are under 18, use Chaput with your parent's or guardian's knowledge and get their permission before making any purchase.",
+          "text": "Anyone under 15 cannot use Chaput. If you are under 18, use Chaput with your parent's or guardian's knowledge and get their permission before making any purchase.",
           "items": [],
           "head": [],
           "rows": []
@@ -270,14 +270,14 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Chaput does not use passwords. You sign up and log in with a 6-digit verification code sent to your e-mail address. The code is valid for 10 minutes and can only be tried a limited number of times. You cannot sign up with a temporary (disposable) e-mail address.",
+          "text": "Chaput does not use passwords. You sign up and log in with a 6-digit verification code sent to your e-mail address. The code is valid for 10 minutes and can only be tried a limited number of times. You cannot sign up with temporary (disposable) e-mail addresses.",
           "items": [],
           "head": [],
           "rows": []
         },
         {
           "type": "p",
-          "text": "During sign-up you provide your full name, username, e-mail address, date of birth and gender (female or male). If you came with an invite code, you can enter it too. You can also add a profile photo, up to 4 gallery photos, a short bio, social media links and a city to your profile. Photos are chosen from your device's gallery. Your city is the one you pick from the list in the app. Chaput does not ask for camera, location or contacts access.",
+          "text": "During sign-up you provide your full name, username, e-mail address, date of birth and gender (female or male). If you came with an invite code, you can enter it too. You can also add a profile photo, up to 4 gallery photos, a short bio, social media links and a city to your profile. Photos are chosen from your device's gallery. Your city is the one you pick from the list in the app. Chaput does not ask for access to your camera, location or contacts.",
           "items": [],
           "head": [],
           "rows": []
@@ -286,7 +286,7 @@
           "type": "ul",
           "text": "",
           "items": [
-            "The information you give must be accurate, up to date and your own.",
+            "The information you provide must be accurate, up to date and your own.",
             "You are responsible for protecting access to your e-mail account and your device. Do not share your verification code with anyone.",
             "Your account is personal. You cannot transfer, sell, rent it out or let anyone else use it.",
             "If you notice your account is being used without your permission, report it right away to [hello@goktigin.com](mailto:hello@goktigin.com)."
@@ -305,11 +305,11 @@
     },
     {
       "id": "topluluk-onay",
-      "heading": "7. A community shaped by women, and account approval",
+      "heading": "7. A community shaped by women and account approval",
       "blocks": [
         {
           "type": "p",
-          "text": "Chaput is designed as a community where women feel safe. For this reason, the joining process includes different steps depending on the gender stated at sign-up.",
+          "text": "Chaput is designed as a community where women feel safe. For this reason, the admission process has different steps depending on the gender stated at sign-up.",
           "items": [],
           "head": [],
           "rows": []
@@ -322,17 +322,17 @@
             "Female accounts can start using the Service immediately after this step.",
             "Male accounts wait for approval after the photo step. The account becomes active once 3 female users approve it.",
             "Female users reviewing an application see the applicant's profile and gallery photos. Users who have blocked each other do not see each other's applications.",
-            "Accounts awaiting approval are not visible to other users in search, suggestions, profiles, conversations, notifications or listings.",
+            "Accounts waiting for approval are invisible to other users in search, suggestions, profiles, conversations, notifications and listings.",
             "Male users can ask for their application to be reviewed by sharing their personal invite link with a female friend they know.",
             "The Chaput team can approve an application directly when it considers this necessary.",
-            "If an application does not reach 3 approvals within 2 months, it expires. You are notified by e-mail and your account is permanently deleted along with your photos. You can sign up again later to start a new application if you wish."
+            "If an application does not reach 3 approvals within 2 months, it expires. You are informed by e-mail, and your account is permanently deleted together with your photos. If you wish, you can sign up again later and start a new application."
           ],
           "head": [],
           "rows": []
         },
         {
           "type": "p",
-          "text": "This process exists to protect users from harassment and unwanted contact and to keep the community safe. Male users are not excluded from Chaput. Once approved, they can use the parts of the Service. Only approvals are counted. There is no rejection step that ends an application with a negative decision about the person.",
+          "text": "This process is used to protect users from harassment and unwanted contact and to keep the community safe. Male users are not excluded from Chaput. Once approved, they can use the parts of the Service. Only approvals are counted in the process. There is no rejection step that ends an application with a negative decision about the person.",
           "items": [],
           "head": [],
           "rows": []
@@ -346,7 +346,7 @@
         },
         {
           "type": "p",
-          "text": "Accounts opened before the approval process was introduced are exempt from it. Giving a false gender or manipulating the approval process may lead to the account being closed. For details, see [Admission and Account Approval](doc:admission).",
+          "text": "Accounts opened before the approval process was introduced are exempt from it. Stating a false gender or manipulating the approval process can lead to the account being closed. For details, see [Admission and Account Approval](doc:admission).",
           "items": [],
           "head": [],
           "rows": []
@@ -361,17 +361,17 @@
           "type": "ul",
           "text": "",
           "items": [
-            "**Profile tree:** Every account is given a tree at sign-up, and the tree can be customised. Your profile can be public or private. New accounts start with a private profile. To see a private profile, you send a follow request.",
-            "**Chaputs and replies:** A chaput starts a conversation that waits for the recipient's reply. If the recipient does not reply within 24 hours, the chaput moves to the archive. An archived conversation can be reopened with a revival credit.",
-            "**Chaput types:** Besides the regular chaput, there is the hidden chaput (only the recipient sees who sent it), the special (Super) chaput, and the hidden special chaput that combines the two. These types are sent using credits.",
-            "**Whisper:** A message sent in a conversation using a credit, readable only by the two people in the conversation. Other users who can see the conversation cannot see what the whisper says.",
-            "**Conversation visibility:** A chaput conversation can be seen by users who follow at least one of the two profiles. Read receipts are shown in conversations.",
-            "**Follow, block and restrict:** You can follow, block or restrict users.",
-            "**Mini games and tasks:** There is Rock-Paper-Scissors between users, Code Hunt where you search for weekly codes, and starter tasks. Rewards earned from these games may be time-limited and have no cash value.",
-            "**Suggestions:** The app suggests other users' profiles to you from time to time.",
+            "**Profile tree:** Every account is assigned a tree at sign-up, and the tree can be customised. Your profile can be public or private. New accounts start with a private profile. To see a private profile, you send a follow request.",
+            "**Chaputs and replies:** A chaput starts a conversation that waits for the recipient's reply. If the recipient does not reply within 24 hours, the chaput goes to the archive. An archived conversation can be reopened with a revival credit.",
+            "**Chaput types:** Besides the normal chaput, there is the hidden chaput (only the recipient sees who sent it), the special (Super) chaput, and the hidden special chaput, which combines the two. These types are sent using credits.",
+            "**Whisper:** A message sent in a conversation using a credit, which only the two people in the conversation can read. Other users who see the conversation cannot see what the whisper says.",
+            "**Visibility of conversations:** A chaput conversation can be seen by users who follow at least one of the two profiles. Read receipts are shown in conversations.",
+            "**Following, blocking and restricting:** You can follow, block or restrict users.",
+            "**Mini games and tasks:** There is Rock-Paper-Scissors between users, Code Hunt where weekly codes are searched for, and starter tasks. Rewards won from these games may expire and have no cash value.",
+            "**Suggestions:** From time to time the app suggests other users' profiles to you.",
             "**Listings:** You can post and apply to listings for flatmates, homes to rent, gaming or sports partners and events (see [section 10](doc:terms#ilanlar)).",
             "**Web pages and links:** Listings are published on public pages on chaput.app. When you share profile and chaput links, a short preview may appear where the link is opened.",
-            "**Notifications:** Push notifications, in-app notifications and e-mails (such as verification codes and account approval) are used. You can turn off push notifications in your device settings."
+            "**Notifications:** Push notifications, in-app notifications and e-mail (for example for verification codes and account approval) are used. You can turn off push notifications in your device settings."
           ],
           "head": [],
           "rows": []
@@ -384,14 +384,14 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Names such as “hidden”, “special” and “whisper” decide who a message is shown to. They do not promise absolute secrecy. In a hidden chaput, the recipient sees who the sender is. Both people in the conversation see a whisper, and the other person can take a screenshot of it.",
+          "text": "Names such as “hidden”, “special” and “whisper” decide who a message is shown to. These names are not a promise of absolute privacy. In a hidden chaput, the recipient sees who the sender is. A whisper is seen by both people in the conversation, and the other person can take a screenshot of it.",
           "items": [],
           "head": [],
           "rows": []
         },
         {
           "type": "p",
-          "text": "Authorised members of the Chaput team can access content to the extent needed for reviewing complaints, security, technical support and legal obligations. Content may be shared with competent authorities in response to their lawful requests. The processing of your personal data is explained in the [Privacy Policy](doc:privacy) and the [KVKK Information Notice](doc:kvkk).",
+          "text": "Authorised people on the Chaput team can access content to the extent needed for reviewing complaints, security, technical support and legal obligations. Content may be shared with the competent authorities when they make a lawful request. The [Privacy Policy](doc:privacy) and the [KVKK Information Notice](doc:kvkk) explain how your personal data is processed.",
           "items": [],
           "head": [],
           "rows": []
@@ -404,7 +404,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Chaput is a tool that lets users publish listings. Listings are posted in these categories: flatmate (looking for a room to rent or a place to stay), home to rent, gaming and sports, and events.",
+          "text": "Chaput is a tool that lets users publish listings. Listings are posted in the categories of flatmate (looking for a room to rent or a place to stay), home to rent, gaming and sports, and events.",
           "items": [],
           "head": [],
           "rows": []
@@ -413,27 +413,27 @@
           "type": "ul",
           "text": "",
           "items": [
-            "Chaput is not a party to any relationship arising from rent, deposits, flat-sharing, events, or gaming and sports meetups.",
-            "No payments are made through Chaput. The price in a listing is for information only. Chaput does not act as an intermediary for payments, deposits or any agreement between the parties.",
-            "Chaput does not verify the identity of people who post listings, whether a property exists, or whether listing details are accurate. The person who posts a listing is responsible for it being accurate and lawful.",
+            "Chaput is not a party to any relationship arising from rent, deposits, flat-sharing, events or gaming and sports meet-ups.",
+            "No payments are made through Chaput. The price in a listing is for information only. Chaput does not act as an intermediary for payments, deposits or agreements between the parties.",
+            "Chaput does not verify the identity of people posting listings, whether a property exists or whether the listing information is accurate. The person who posts a listing is responsible for it being accurate and lawful.",
             "Listings can be aimed at women, men or everyone. In the app, a listing with a limited audience can only be seen and applied to by users in that audience.",
             "Listings are published on public pages on chaput.app and may appear in search engines. These pages show the title, description, city, price, preview photos, audience and end date. The listing owner's identity is not shown. Contact details in the description, such as phone numbers, e-mail addresses, IBANs, links and usernames, are hidden. Listings with a limited audience are also publicly visible on the web.",
-            "When you apply to a listing, a separate listing application conversation opens between you and the listing owner. You can apply to each listing once. When the listing owner replies to your application for the first time, you both automatically start following each other.",
-            "When a listing is marked as found, expires or is removed, its application conversations close. A listing marked as found may stay visible on the web with a note that it is no longer accepting applications."
+            "When you apply to a listing, a separate listing application conversation is opened between you and the listing owner. You can apply to each listing only once. When the listing owner replies to your application for the first time, both of you automatically start following each other.",
+            "When a listing is marked as found, expires or is removed, its application conversations close. A listing marked as found may continue to be shown on the web with a note that it is no longer accepting applications."
           ],
           "head": [],
           "rows": []
         },
         {
           "type": "note",
-          "text": "Do not send money, a deposit or identity documents before seeing the home or meeting the person. Hold first meetings in busy, public places. Report suspicious listings from inside the app.",
+          "text": "Do not send money, a deposit or identity documents before seeing the home or meeting the person. Hold first meetings in busy, public places. Report any suspicious listing in the app.",
           "items": [],
           "head": [],
           "rows": []
         },
         {
           "type": "p",
-          "text": "Rules on the number, duration and content of listings, and the content prohibited in listings, are set out in the [Listing Rules](doc:listings). We may remove listings that break these rules.",
+          "text": "The rules on the number, duration and content of listings, and the content prohibited in listings, are set out in the [Listing Rules](doc:listings). We may remove listings that do not follow these rules.",
           "items": [],
           "head": [],
           "rows": []
@@ -457,10 +457,10 @@
           "items": [
             "Payment is made through the store you downloaded the app from (Apple App Store or Google Play). Chaput does not see your card details. Purchases are verified and added to your account through RevenueCat.",
             "The price, currency and renewal period are shown on the purchase screen and in the store.",
-            "Subscriptions renew automatically under the store's rules until you cancel. You cancel through your store account settings. When you cancel, the subscription continues until the end of the period you have paid for.",
-            "Deleting your Chaput account does not cancel your store subscription. You must cancel the subscription separately in the store.",
-            "Credits and game rewards are digital entitlements usable only within the Service. They have no cash value, cannot be exchanged for money and cannot be transferred to anyone else.",
-            "You can restore your purchases from inside the app using the same store account. If you delete your account and sign up again with the same e-mail address within 1 year, your plan and remaining credits may be restored.",
+            "Subscriptions renew automatically under the store's rules until you cancel. You cancel in your store account settings. When you cancel, the subscription continues until the end of the period you paid for.",
+            "Deleting your Chaput account does not cancel your store subscription. You must cancel the subscription in the store separately.",
+            "Credits and game rewards are digital rights that can only be used within the Service. They have no cash value, cannot be exchanged for money and cannot be transferred to anyone else.",
+            "You can restore your purchases in the app using the same store account. If you delete your account and sign up again with the same e-mail address within 1 year, your plan and remaining credits may be restored.",
             "If you are under 18, you must get your parent's or guardian's permission before making a purchase."
           ],
           "head": [],
@@ -468,21 +468,21 @@
         },
         {
           "type": "p",
-          "text": "Chaput does not issue refunds directly. Refund requests go through the relevant store's refund process: for Apple, [reportaproblem.apple.com](https://reportaproblem.apple.com), and for Google Play, the [Google Play refund page](https://support.google.com/googleplay/answer/2479637). When a store approves a refund, the related subscription or credits are removed from your account.",
+          "text": "Chaput does not give refunds directly. Refund requests go through the relevant store's refund process: for Apple, [reportaproblem.apple.com](https://reportaproblem.apple.com); for Google Play, the [Google Play refund page](https://support.google.com/googleplay/answer/2479637). When a store approves a refund, the related subscription or credits are taken back from your account.",
           "items": [],
           "head": [],
           "rows": []
         },
         {
           "type": "p",
-          "text": "The right of withdrawal is the right to cancel a contract made at a distance within a set period without giving a reason. Under Article 15 of the Distance Contracts Regulation (Mesafeli Sözleşmeler Yönetmeliği), the right of withdrawal cannot be used for services performed instantly online or digital content delivered instantly, if performance started with your consent before the withdrawal period ended. This exception applies where you were informed at the time of purchase and agreed to performance starting immediately. Whether the exception applies to the product you bought is assessed according to the nature of the product. Where the exception does not apply, your statutory right of withdrawal is preserved.",
+          "text": "The right of withdrawal is the right to cancel a contract made at a distance within a set period without giving a reason. Under Article 15 of the Regulation on Distance Contracts, the right of withdrawal cannot be used for services performed instantly online or digital content delivered instantly, if performance started with your approval before the withdrawal period ended. This exception applies where you were informed at the time of purchase and agreed to performance starting immediately. Whether the exception applies to the product you bought is assessed based on the nature of the product. Where the exception does not apply, your statutory right of withdrawal is preserved.",
           "items": [],
           "head": [],
           "rows": []
         },
         {
           "type": "p",
-          "text": "Apple's and Google's own refund policies may give you rights beyond this. In cases of defective performance, such as a purchased entitlement not being added to your account, your legal rights are always preserved. If you have such a problem, write to [hello@goktigin.com](mailto:hello@goktigin.com). For details, see the [Subscription and Purchase Terms](doc:subscriptions) and the [Refund and Cancellation Policy](doc:refunds).",
+          "text": "Apple's and Google's own refund policies may give you rights beyond this. In cases of defective performance, such as a purchased right not being added to your account, your legal rights are preserved in every case. If you have such a problem, write to [hello@goktigin.com](mailto:hello@goktigin.com). For details, see the [Subscription and Purchase Terms](doc:subscriptions) and the [Refund and Cancellation Policy](doc:refunds).",
           "items": [],
           "head": [],
           "rows": []
@@ -502,7 +502,7 @@
         },
         {
           "type": "p",
-          "text": "When you share content, you give Chaput a limited permission to use it (a licence) to the extent needed to run the Service. This permission is worldwide, non-exclusive and free of charge. Non-exclusive means you can keep using your content elsewhere too. The permission covers:",
+          "text": "When you share content, you give Chaput a limited permission to use it (a licence) to the extent needed to run the Service. This permission is worldwide, non-exclusive and free of charge. Non-exclusive means you can keep using your content elsewhere too. The permission covers the following:",
           "items": [],
           "head": [],
           "rows": []
@@ -522,7 +522,7 @@
         },
         {
           "type": "p",
-          "text": "We may share this permission only with service providers that help us run the Service, and only for that purpose. We do not sell your content and we do not use it to promote Chaput without your permission.",
+          "text": "We may share this permission only with service providers who help us run the Service, and only for that purpose. We do not sell your content, and we do not use it to promote Chaput without your permission.",
           "items": [],
           "head": [],
           "rows": []
@@ -538,11 +538,11 @@
     },
     {
       "id": "yer-saglayici",
-      "heading": "13. Hosting provider status and notice and takedown",
+      "heading": "13. Hosting provider status and notice-and-takedown",
       "blocks": [
         {
           "type": "p",
-          "text": "For content created by users, Chaput is a hosting provider under Law No. 5651 on the Regulation of Publications on the Internet. A hosting provider is the party that provides the system hosting content created by others. Under this law, a hosting provider is not required to check hosted content in advance or investigate whether it is unlawful.",
+          "text": "For content created by users, Chaput is a hosting provider under Law No. 5651 on the Regulation of Publications on the Internet. A hosting provider is the party that provides the system hosting content created by others. Under the law, a hosting provider is not obliged to check the content it hosts in advance or to investigate whether it is unlawful.",
           "items": [],
           "head": [],
           "rows": []
@@ -566,7 +566,7 @@
         },
         {
           "type": "p",
-          "text": "We respond to complaints claiming a violation of your personal rights within 24 hours at the latest, in line with Article 9 of Law No. 5651. We carry out court decisions and decisions of competent administrative authorities as required by law. Claims of intellectual property infringement can be reported through the same channels. As a hosting provider, we keep the traffic records required by law for the periods required by law.",
+          "text": "We respond to requests claiming a violation of your personal rights within 24 hours at the latest, in line with Article 9 of Law No. 5651. We carry out court decisions and decisions of competent administrative authorities as the law requires. Claims of intellectual property infringement can be reported in the same ways. As a hosting provider, we keep the traffic records required by law for the periods the law requires.",
           "items": [],
           "head": [],
           "rows": []
@@ -589,17 +589,17 @@
           "text": "",
           "items": [
             "Sharing content that contains harassment, threats, bullying, hate speech, discrimination or calls to violence",
-            "Any content relating to the sexual abuse of children, and sexual communication with minors (for details, see the [Child Safety Standards](doc:children))",
+            "Any content related to the sexual abuse of children, and sexual communication with minors (for details, see the [Child Safety Standards](doc:children))",
             "Sharing obscene content or offering sexual services",
             "Fraud, fake listings, and down-payment or deposit scams",
             "Sharing or exposing other people's personal information or photos without permission",
-            "Creating a username, profile, image or content aimed at the memory of Gazi Mustafa Kemal Atatürk that may fall under Law No. 5816 (the law protecting Atatürk's memory) or that is insulting",
+            "**National values, terrorism and separatism:** Spreading propaganda for terrorist organisations; praising or legitimising organisations that the Republic of Türkiye recognises or has in the past recognised as terrorist organisations, or their members, leaders and actions, or sharing their symbols, slogans, flags and images; insulting or mocking personnel of the Turkish Armed Forces, Turkish martyrs and Turkish veterans; insulting, belittling or mocking the Turkish nation; spreading separatist propaganda aimed at dividing the territory of the Republic of Türkiye; insulting the memory of the Great Leader Veteran Mustafa Kemal Atatürk, or degrading statues, busts, monuments and images that represent him. This prohibition applies to usernames, profiles, images, listings and all other content. Doing this through jokes, humour, insinuation or indirect comparison is also a violation and is grounds for immediate permanent closure. For details and examples, see the [Community Guidelines](doc:community).",
             "Opening fake accounts, impersonating others, or giving a false age or gender",
-            "Manipulating the approval process: approving with fake accounts, offering money or other benefits in exchange for approval, applying with someone else's photos, or collecting approvals in an organised way",
+            "Manipulating the approval process: approving with fake accounts, giving or receiving money or other benefits in exchange for approval, applying with someone else's photos, or collecting approvals in an organised way",
             "Trading accounts, credits or subscriptions; cheating or abusing reward systems such as Code Hunt, tasks and the invite system",
             "Using bots or automation, collecting data with automated tools (scraping), reverse engineering the app, exploiting security vulnerabilities, overloading the system or spreading malware",
             "Trying to get around blocks and restrictions, or opening a new account after being banned",
-            "Spam or unauthorised commercial promotion",
+            "Sending spam or unauthorised commercial promotion",
             "Offering unlawful goods or services"
           ],
           "head": [],
@@ -607,7 +607,7 @@
         },
         {
           "type": "p",
-          "text": "If you find a security vulnerability, report it to [hello@goktigin.com](mailto:hello@goktigin.com) without exploiting it.",
+          "text": "These rules apply equally to content written in any language and to every user. If you discover a security vulnerability, report it to [hello@goktigin.com](mailto:hello@goktigin.com) without exploiting it.",
           "items": [],
           "head": [],
           "rows": []
@@ -620,7 +620,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Chaput has zero tolerance for objectionable content and abusive users. By accepting these Terms, you accept that such content and behaviour are not allowed. You can use these tools to protect yourself:",
+          "text": "Chaput has zero tolerance for unacceptable content and abusive users. By accepting this Agreement, you accept that such content and behaviour are not allowed. You can use these tools to protect yourself:",
           "items": [],
           "head": [],
           "rows": []
@@ -629,24 +629,24 @@
           "type": "ul",
           "text": "",
           "items": [
-            "**Report:** You can report a user, chaput, reply, message or listing from inside the app. You choose a reason and can add an explanation of up to 500 characters.",
-            "**Block:** A user you block cannot interact with you or see your content.",
+            "**Report:** You can report a user, chaput, reply, message or listing in the app. You choose a reason and can add an explanation of up to 500 characters if you wish.",
+            "**Block:** A user you block cannot interact with you and cannot see your content.",
             "**Restrict:** You can limit interaction with a user without blocking them.",
-            "**Profile privacy:** You can make your profile private so only followers you approve can see it."
+            "**Profile privacy:** You can make your profile private so that only followers you approve can see it."
           ],
           "head": [],
           "rows": []
         },
         {
           "type": "p",
-          "text": "Reports are reviewed by authorised members of the Chaput team. If a violation is found, the content is removed and, depending on how serious the violation is, the account may be permanently banned. This rule also applies to content aimed at the memory of Gazi Mustafa Kemal Atatürk.",
+          "text": "Reports are reviewed by authorised people on the Chaput team. If a violation is found, the content is removed and, depending on how serious the violation is, the account may be permanently banned. For terrorist propaganda, insults directed at personnel of the Turkish Armed Forces, Turkish martyrs, Turkish veterans and the Turkish nation, separatist propaganda, and violations against the memory of Veteran Mustafa Kemal Atatürk, no step-by-step sanctions are applied; the account is closed permanently right away (see [section 16](doc:terms#yaptirimlar)).",
           "items": [],
           "head": [],
           "rows": []
         },
         {
           "type": "p",
-          "text": "In cases involving a suspected crime, such as child sexual abuse or serious threats, we cooperate with competent authorities where the law requires, and the matter may be reported to them. How reports are reviewed is explained in [Content Moderation and Complaints](doc:moderation).",
+          "text": "In cases involving a suspected crime, such as child sexual abuse, serious threats or terrorist propaganda, we cooperate with the competent authorities where the law requires and may report the matter to them. How reports are reviewed is explained in [Content Moderation and Complaints](doc:moderation).",
           "items": [],
           "head": [],
           "rows": []
@@ -655,11 +655,11 @@
     },
     {
       "id": "yaptirimlar",
-      "heading": "16. Enforcement, suspension and termination",
+      "heading": "16. Sanctions, suspension and termination",
       "blocks": [
         {
           "type": "p",
-          "text": "If you break these Terms or their annexes, we may take the following measures in proportion to how serious the violation is:",
+          "text": "If you violate this Agreement or its annexes, we may take the following measures, in proportion to how serious the violation is:",
           "items": [],
           "head": [],
           "rows": []
@@ -670,7 +670,7 @@
           "items": [
             "Removing content or limiting its visibility",
             "Taking down a listing",
-            "Suspending your account's visibility, in which case your account and content are hidden from other users",
+            "Suspending your account's visibility; in this case your account and content are hidden from other users",
             "Permanently banning the account. In this case your account and data are permanently deleted, your purchase balance cannot be restored, and your e-mail address, username and name are kept on a block list for as long as the ban lasts. Retention obligations under the law are preserved."
           ],
           "head": [],
@@ -678,7 +678,31 @@
         },
         {
           "type": "p",
-          "text": "For serious violations, where the law requires it, or where advance notice would put other users at risk, we may act without notifying you first. A permanent ban does not automatically end your store subscription; you must cancel it in your store settings. If we terminate the agreement because of a violation, your rights under the law are preserved.",
+          "text": "The following cases are grounds for immediate permanent closure without step-by-step sanctions. In these cases the content is removed, the account is permanently closed and the e-mail address and username are added to the block list. Cases that amount to a crime may be reported to the competent authorities.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Propaganda for terrorist organisations; content insulting personnel of the Turkish Armed Forces, Turkish martyrs, Turkish veterans or the Turkish nation; separatist propaganda; insulting the memory of Veteran Mustafa Kemal Atatürk. Sharing such content through jokes, humour, insinuation or indirect comparison is also covered (see the [Community Guidelines](doc:community)).",
+            "It is found that the account holder is a member of, affiliated with, connected to or supports an organisation that the Republic of Türkiye recognises or has in the past recognised as a terrorist organisation, or this comes to light through reliable public information. Even if there is no separate violation within the Service, this is grounds for permanently closing the account."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "Other cases of immediate permanent closure are set out in [Content Moderation and Complaints](doc:moderation).",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "In serious violations, where the law requires it, or where advance notice would put other users at risk, we may take a measure without notice. A permanent ban does not automatically end your store subscription; you must cancel it in your store settings. If we terminate the Agreement because of a violation, your rights under the law are preserved.",
           "items": [],
           "head": [],
           "rows": []
@@ -700,19 +724,19 @@
           "type": "ul",
           "text": "",
           "items": [
-            "**Freezing:** You can freeze your account in settings. A frozen account is hidden from other users and your data is not deleted. Freezing can be undone.",
-            "**Deletion:** You can delete your account through the account deletion steps in Settings. You are asked to briefly write why you are leaving. Before deleting, you can choose to take up an offer of a free short help call. Deletion happens immediately and cannot be undone.",
+            "**Freezing:** You can freeze your account in the settings. A frozen account is hidden from other users and your data is not deleted. Freezing can be undone.",
+            "**Deletion:** You can delete your account using the account deletion steps in Settings. You will be asked to briefly write why you are deleting it. If you wish, you can consider an offer of a short free support call before deleting. Deletion happens immediately and cannot be undone.",
             "Deletion removes your profile, photos, chaputs, replies, listings, follow relationships, and credit and purchase records. Payment and billing records are kept by Apple, Google and the payment infrastructure.",
             "After deletion, limited records are kept for set periods: the deletion record for up to 2 years, plan and credit information for up to 1 year, and the block list for banned accounts for as long as the ban lasts. Retention obligations under the law are preserved.",
-            "Where a crime is suspected, the necessary information may be kept so it can be passed to competent authorities.",
-            "Remember to cancel your subscription separately in the store."
+            "Where a crime is suspected, the necessary information may be kept so it can be passed to the competent authorities.",
+            "Remember to cancel your subscription in the store separately."
           ],
           "head": [],
           "rows": []
         },
         {
           "type": "p",
-          "text": "For details, see [Account and Data Deletion](doc:deletion).",
+          "text": "For details, see [Account Deletion and Data Deletion](doc:deletion).",
           "items": [],
           "head": [],
           "rows": []
@@ -725,21 +749,21 @@
       "blocks": [
         {
           "type": "p",
-          "text": "The Chaput name, logo, tree designs, 3D models, interface, software and website content belong to the Company or its licensors. We give you a personal, non-exclusive, non-transferable and revocable right to use the Service for personal, non-commercial purposes in line with these Terms.",
+          "text": "The Chaput name, logo, tree designs, 3D models, interface, software and website content belong to the Company or its licensors. We give you a personal, non-exclusive, non-transferable and revocable right to use the Service for personal, non-commercial purposes in line with this Agreement.",
           "items": [],
           "head": [],
           "rows": []
         },
         {
           "type": "p",
-          "text": "You may not copy, distribute, modify, create derivative works from, or commercially use any part of the Service without permission. Third-party content on the Service is subject to its owners' rights.",
+          "text": "You may not copy, distribute, modify, create derivative works from or commercially use any part of the Service without permission. Third-party content on the Service is subject to the rights of its owners.",
           "items": [],
           "head": [],
           "rows": []
         },
         {
           "type": "p",
-          "text": "We may use suggestions and ideas you send through the in-app feedback form to improve the Service, without owing you anything for them.",
+          "text": "We may use suggestions and ideas you send through the in-app feedback form to improve the Service, without this creating any obligation towards you.",
           "items": [],
           "head": [],
           "rows": []
@@ -748,18 +772,18 @@
     },
     {
       "id": "web-icerik",
-      "heading": "19. Website content",
+      "heading": "19. Content on the website",
       "blocks": [
         {
           "type": "p",
-          "text": "chaput.app contains dream interpretations, horoscopes, guide articles and public listing pages. Dream, horoscope and guide content is for general information and entertainment. It does not replace medical, legal, financial or psychological advice. Consult a professional for important decisions.",
+          "text": "chaput.app includes dream interpretations, horoscopes, guide articles and public listing pages. Dream, horoscope and guide content is for general information and entertainment. It does not replace health, legal, financial or psychological advice. Consult an expert for important decisions.",
           "items": [],
           "head": [],
           "rows": []
         },
         {
           "type": "p",
-          "text": "AI tools may have helped prepare this content, and the content is editorially reviewed. The Chaput app itself has no AI features. For the local storage used by the website, see the [Website Cookie and Local Storage Notice](doc:cookies).",
+          "text": "AI tools may have been used to help prepare this content, and the content is reviewed editorially. The Chaput app itself has no AI features. For the local storage used by the website, see the [Website Cookie and Local Storage Notice](doc:cookies).",
           "items": [],
           "head": [],
           "rows": []
@@ -772,14 +796,14 @@
       "blocks": [
         {
           "type": "p",
-          "text": "The Service may link to third-party services, such as social media links added to profiles and app stores. These services are subject to their own terms and privacy policies. To the extent the law allows, we are not responsible for their content or how they work.",
+          "text": "The Service may direct you to third-party services, such as social media links added to profiles and app stores. These services are subject to their own terms and privacy policies. To the extent the law allows, we are not responsible for their content or how they work.",
           "items": [],
           "head": [],
           "rows": []
         },
         {
           "type": "p",
-          "text": "The LinkUp plugin lets you search, create and manage your listings through ChatGPT. Using the plugin is up to you. When you use it, your listing information is sent to OpenAI as needed to carry out your request. The plugin's terms are published separately at [chaput.app/chatgpt-legal/](https://chaput.app/chatgpt-legal/).",
+          "text": "The LinkUp plugin lets you search, create and manage your listings through ChatGPT. Using the plugin is up to you. When you use it, your listing information is sent to OpenAI as needed for your request. The plugin's terms are published separately at [chaput.app/chatgpt-legal/](https://chaput.app/chatgpt-legal/).",
           "items": [],
           "head": [],
           "rows": []
@@ -788,18 +812,18 @@
     },
     {
       "id": "hizmet-degisiklik",
-      "heading": "21. Service continuity and changes",
+      "heading": "21. Continuity of the Service and changes",
       "blocks": [
         {
           "type": "p",
-          "text": "We may add, change or remove features to improve the Service. Parts of the Service may be temporarily unavailable because of maintenance, security work, outages at third-party infrastructure providers or changes in the law. We do not guarantee that the Service will run without interruption or errors.",
+          "text": "We may add, change or remove features to improve the Service. Part of the Service may be temporarily unavailable because of maintenance, security work, third-party infrastructure outages or changes in the law. We do not guarantee that the Service will run without interruption or errors.",
           "items": [],
           "head": [],
           "rows": []
         },
         {
           "type": "p",
-          "text": "If we significantly restrict a paid feature or shut down the Service entirely, we will give you reasonable advance notice. In that case your rights under the law are preserved.",
+          "text": "If we significantly restrict a paid feature or shut down the Service completely, we will give notice a reasonable time in advance. In that case your rights under the law are preserved.",
           "items": [],
           "head": [],
           "rows": []
@@ -821,8 +845,8 @@
           "type": "ul",
           "text": "",
           "items": [
-            "Other users' content and behaviour",
-            "Relationships between users, including rent, deposit, flat-sharing or event relationships arising from listings",
+            "The content and behaviour of other users",
+            "Relationships between users, including rental, deposit, flat-sharing or event relationships arising from listings",
             "How third-party services work",
             "Situations caused by your own fault, such as sharing your verification code"
           ],
@@ -831,14 +855,14 @@
         },
         {
           "type": "p",
-          "text": "Our liability for indirect damage, loss of profit and loss of data is limited to the extent the law allows. These limitations do not apply to damage caused by our intent or gross negligence (Article 115 of Turkish Code of Obligations No. 6098), to damage relating to life and health, or to your rights under consumer law.",
+          "text": "Our liability for indirect damage, loss of profit and loss of data is limited to the extent the law allows. These limits do not apply to damage caused by our intent or gross negligence (Article 115 of Law No. 6098, the Turkish Code of Obligations), to damage to life and health, or to your rights under consumer law.",
           "items": [],
           "head": [],
           "rows": []
         },
         {
           "type": "p",
-          "text": "You are liable, in proportion to your fault, for damage arising from claims third parties bring against us because you broke these Terms.",
+          "text": "You are liable, in proportion to your fault, for damage arising from claims third parties bring against us because you violated this Agreement.",
           "items": [],
           "head": [],
           "rows": []
@@ -847,32 +871,32 @@
     },
     {
       "id": "sozlesme-degisiklik",
-      "heading": "23. Changes to these Terms",
+      "heading": "23. Changes to the Agreement",
       "blocks": [
         {
           "type": "p",
-          "text": "We may update these Terms. The current text and its effective date are shown on this page. Changes do not apply retroactively.",
+          "text": "We may update this Agreement. The current text and its effective date are shown on this page. Changes do not apply retroactively.",
           "items": [],
           "head": [],
           "rows": []
         },
         {
           "type": "p",
-          "text": "Changes that benefit you or are purely formal, such as correcting typos or adding a new free feature, take effect on the date they are published on this page.",
+          "text": "Changes that are in your favour or purely formal, such as fixing typos or adding a new free feature, take effect on the date they are published on this page.",
           "items": [],
           "head": [],
           "rows": []
         },
         {
           "type": "p",
-          "text": "We will notify you in the app or by e-mail at least 15 days before material changes take effect if they narrow your rights, increase your obligations or affect paid features. For material changes that work against you, your silence does not count as acceptance.",
+          "text": "We will notify you in the app or by e-mail at least 15 days before material changes take effect if they narrow your rights, increase your obligations or affect paid features. For material changes that work against you, staying silent does not count as acceptance.",
           "items": [],
           "head": [],
           "rows": []
         },
         {
           "type": "p",
-          "text": "If you do not accept a material change, you can terminate the agreement by closing your account without paying any fee or penalty. To do this, you only need to delete your account and, if you have one, cancel your subscription in the store. Your rights under the law are preserved.",
+          "text": "If you do not accept a material change, you can terminate the Agreement by closing your account without paying any fee or penalty. To do this, simply delete your account and cancel any subscription in the store. Your rights under the law are preserved.",
           "items": [],
           "head": [],
           "rows": []
@@ -901,22 +925,22 @@
           "type": "ul",
           "text": "",
           "items": [
-            "These Terms are between you and Chaput. Apple is not a party to these Terms and cannot be held responsible for the app or its content.",
+            "This Agreement is between you and Chaput. Apple is not a party to it and cannot be held responsible for the app or its content.",
             "You may use the app on Apple-branded devices that you own or control, in line with the Usage Rules in the Apple Media Services Terms and Conditions.",
-            "Chaput is responsible for maintaining and supporting the app. Apple has no obligation to do so.",
-            "If the app fails to meet an applicable warranty, you can notify Apple. Apple will refund the app's purchase price to you, if any. To the extent the law allows, Apple has no other warranty obligation relating to the app.",
+            "Chaput is responsible for maintaining and supporting the app. Apple has no obligation in this regard.",
+            "If the app fails to meet an applicable warranty, you can notify Apple. Apple will refund the purchase price of the app to you, if any. To the extent the law allows, Apple has no other warranty obligation for the app.",
             "You direct claims about product liability, legal compliance and consumer protection to Chaput. Apple is not responsible for these claims.",
-            "Chaput is responsible for investigating and resolving claims that the app infringes third-party intellectual property rights.",
-            "You confirm that you are not located in a country under a US government embargo or designated by the US government as a country supporting terrorism, and that you are not on any US government list of prohibited or restricted parties.",
-            "When using the app, you must comply with the terms of third parties such as your internet or mobile data provider.",
-            "Apple and its subsidiaries are third-party beneficiaries of these Terms. Once you accept these Terms, Apple has the right to enforce them against you as a beneficiary."
+            "Chaput is responsible for investigating and resolving claims that the app infringes third parties' intellectual property rights.",
+            "You declare that you are not located in a country under a US government embargo or designated by the US government as a country supporting terrorism, and that you are not on any US government list of prohibited or restricted parties.",
+            "When using the app, you must follow the terms of third parties such as your internet or mobile data provider.",
+            "Apple and its subsidiaries are third-party beneficiaries of this Agreement. When you accept the Agreement, Apple gains the right to enforce it against you as a beneficiary."
           ],
           "head": [],
           "rows": []
         },
         {
           "type": "p",
-          "text": "If you downloaded the app from Google Play, the Google Play Terms of Service also apply. Google is not a party to these Terms and is not responsible for Chaput's obligations under them. Purchases made through Google Play are subject to Google Play's terms.",
+          "text": "If you downloaded the app from Google Play, the Google Play Terms of Service also apply. Google is not a party to this Agreement and is not responsible for Chaput's obligations under it. Purchases made through Google Play are subject to Google Play's terms.",
           "items": [],
           "head": [],
           "rows": []
@@ -929,7 +953,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "These Terms are governed by the laws of the Republic of Türkiye. Mandatory consumer protection rules of the country you live in are preserved. If you have a problem, we ask that you first write to [hello@goktigin.com](mailto:hello@goktigin.com); we can solve most issues quickly this way. This step is optional and does not affect your rights to apply to the bodies below.",
+          "text": "This Agreement is governed by the law of the Republic of Türkiye. Mandatory consumer protection rules of the country you live in are preserved. If you have a problem, we ask you to write to [hello@goktigin.com](mailto:hello@goktigin.com) first; we can usually solve most issues quickly this way. This step is not mandatory and does not affect your rights to apply below.",
           "items": [],
           "head": [],
           "rows": []
@@ -939,7 +963,7 @@
           "text": "",
           "items": [
             "**Consumer Arbitration Committees:** For disputes below the monetary limit set each year by the Ministry of Trade, you can apply to the consumer arbitration committee where you live or where you made the transaction.",
-            "**Consumer Courts:** For disputes above that limit, you can file a case at the consumer court where you live or where the Company is based. In cases set out in the law, you must go to a mediator before filing a case.",
+            "**Consumer Courts:** For disputes above that limit, you can file a lawsuit at the consumer court where you live or where the Company is located. In cases set out in the law, you must go to mediation before filing a lawsuit.",
             "**Users who are not consumers:** The Courts and Enforcement Offices of Antalya have jurisdiction over disputes."
           ],
           "head": [],
@@ -955,10 +979,10 @@
           "type": "ul",
           "text": "",
           "items": [
-            "If any provision of these Terms is found invalid, the other provisions remain in effect.",
-            "If we do not use one of our rights, that does not mean we have given it up.",
-            "In a merger, transfer or similar event, we may transfer these Terms to the acquiring company, provided your rights are not reduced. We will inform you if this happens.",
-            "You may not transfer your rights and obligations under these Terms to anyone else without our permission."
+            "If any provision of this Agreement is found invalid, the other provisions remain valid.",
+            "If we do not use one of our rights, this does not mean we have given it up.",
+            "In a merger, transfer of the company or similar situation, we may transfer this Agreement to the acquiring company, provided your rights are not reduced. In that case we will inform you.",
+            "You may not transfer your rights and obligations under this Agreement to anyone else without our permission."
           ],
           "head": [],
           "rows": []
@@ -971,7 +995,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "We send notices to you at the e-mail address registered to your account or as in-app notifications. You must keep your e-mail address up to date.",
+          "text": "We send notices to the e-mail address registered to your account or as in-app notifications. You must keep your e-mail address up to date.",
           "items": [],
           "head": [],
           "rows": []
@@ -980,17 +1004,17 @@
           "type": "ul",
           "text": "",
           "items": [
-            "General questions, appeals and notice and takedown requests: [hello@goktigin.com](mailto:hello@goktigin.com)",
+            "General questions, appeals and notice-and-takedown requests: [hello@goktigin.com](mailto:hello@goktigin.com)",
             "Child safety reports: [child-safety@goktigin.com](mailto:child-safety@goktigin.com)",
             "Postal address: GÖKTİGİN BİLİŞİM TEKNOLOJİ LİMİTED ŞİRKETİ, Pınarbaşı Mah. Hürriyet Cad. Akdeniz Üniversitesi Uluğbey Ar-Ge 2 No: 3A İç Kapı No: B103 Konyaaltı / Antalya",
-            "In the app: the report options and the feedback form. The feedback form also sends any screenshot you attach, along with your device model, operating system and app version."
+            "In the app: report options and the feedback form. The feedback form also sends any screenshot you attach, along with your device model, operating system and app version."
           ],
           "head": [],
           "rows": []
         },
         {
           "type": "p",
-          "text": "You can make requests about your personal data in line with the Communiqué on the Procedures and Principles for Applications to the Data Controller (Veri Sorumlusuna Başvuru Usul ve Esasları Hakkında Tebliğ). We will respond within 30 days at the latest. How to apply is explained in the [KVKK Information Notice](doc:kvkk).",
+          "text": "You can submit requests about your personal data in line with the Communiqué on the Procedures and Principles of Applications to the Data Controller. We respond to your request within 30 days at the latest. The ways to apply are set out in the [KVKK Information Notice](doc:kvkk).",
           "items": [],
           "head": [],
           "rows": []

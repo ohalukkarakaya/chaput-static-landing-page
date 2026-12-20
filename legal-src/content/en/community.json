@@ -1,30 +1,30 @@
 {
   "title": "Community Guidelines",
-  "description": "Chaput Community Guidelines: rules for chaputs, replies, whispers, listings and admission approval, plus reporting, enforcement and appeals.",
-  "summary": "This document explains the rules you must follow on Chaput: when leaving a chaput, writing a reply, posting a listing, playing mini games and taking part in admission approval. It is written for everyone who uses the app and the listing pages on chaput.app. It also covers the penalties that may apply when the rules are broken, and how to report and appeal.",
+  "description": "Chaput Community Guidelines: rules for chaputs, whispers, listings and admission, bans on terrorism and attacks on national values, reporting, penalties, appeals.",
+  "summary": "This document explains the rules you must follow on Chaput: when leaving a chaput, writing a reply, posting a listing, playing a mini game and during the admission approval process. It is written for everyone who uses the app and the listing pages on chaput.app. It also sets out the strict bans on attacks on national values, terrorism and separatism, the penalties that may apply to violations, and how to report and appeal.",
   "highlights": [
-    "Harassment, repeatedly sending chaputs, threats and hate speech are not allowed.",
-    "Nudity and explicit sexual content cannot be shared. We have zero tolerance for content that sexualizes minors.",
+    "Harassment, persistently sending chaputs, threats and hate speech are banned.",
+    "Nudity and explicit sexual content cannot be shared. There is zero tolerance for content that sexualizes minors.",
+    "Terrorist propaganda, separatism and degrading Atatürk, the Turkish nation, Turkish martyrs or Turkish veterans are banned; any violation leads directly to permanent account closure.",
     "The same rules apply to whispers and secret chaputs, and this content can be reported.",
     "Listings must be real. No payments are made through Chaput; do not send a deposit before seeing the home.",
-    "You can report violations from a profile, chaput, comment, message or listing, and you can block the person.",
-    "You can appeal enforcement decisions at hello@goktigin.com; appeals are reviewed within 14 days."
+    "You can report violations in the app and appeal decisions at hello@goktigin.com; appeals are reviewed within 14 days."
   ],
   "sections": [
     {
       "id": "kapsam",
-      "heading": "1. What these guidelines cover",
+      "heading": "1. What these rules cover",
       "blocks": [
         {
           "type": "p",
-          "text": "On Chaput, people read and reply to chaputs left on profile trees, post listings and play mini games. These guidelines explain how we treat each other in these spaces. Our goal is to keep a respectful environment where everyone, and young women in particular, feels safe.",
+          "text": "On Chaput, people read and reply to chaputs left on their profile tree, post listings and play mini games. These rules explain how we should treat each other in these spaces. Our goal is to keep a respectful environment where everyone, and especially young women, feels safe.",
           "items": [],
           "head": [],
           "rows": []
         },
         {
           "type": "p",
-          "text": "The guidelines apply in all of the following areas:",
+          "text": "The rules apply in all of the following areas:",
           "items": [],
           "head": [],
           "rows": []
@@ -33,10 +33,10 @@
           "type": "ul",
           "text": "",
           "items": [
-            "Profile information, username, bio, profile and gallery photos",
-            "Profile tree, chaputs, replies, comments and GIFs",
+            "Profile details, username, bio, profile and gallery photos",
+            "The profile tree, chaputs, replies, comments and GIFs",
             "Secret chaputs, super chaputs and whispers",
-            "Listings and listing application conversations",
+            "Listings and listing application messages",
             "Mini games and invite links",
             "The admission approval process for male users"
           ],
@@ -45,7 +45,7 @@
         },
         {
           "type": "p",
-          "text": "The Community Guidelines are part of the [Terms of Use](doc:terms). Details specific to listings are in the [Listing Rules](doc:listings), and how reports are reviewed is explained on the [Content Moderation and Complaints](doc:moderation) page. You are free to share different opinions and to criticize. These guidelines deal with content and behavior that harms people.",
+          "text": "The Community Guidelines are part of the [Terms of Use](doc:terms). Details specific to listings are in the [Listing Rules](doc:listings), and how reports are reviewed is explained on the [Content Moderation and Complaints](doc:moderation) page. You are free to share different opinions and to criticize. These rules are about content and behavior that harm people.",
           "items": [],
           "head": [],
           "rows": []
@@ -58,7 +58,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Humiliating, frightening or constantly bothering someone, or forcing them into contact they do not want, is not allowed. If a person does not reply, has blocked you, restricted you or unfollowed you, respect that decision. The following are examples of breaking this rule:",
+          "text": "You must not humiliate, frighten or keep bothering a person, or force them into contact they do not want. If someone does not reply, has blocked you, restricted you or unfollowed you, respect their decision. The following are examples of violating this rule:",
           "items": [],
           "head": [],
           "rows": []
@@ -67,19 +67,19 @@
           "type": "ul",
           "text": "",
           "items": [
-            "Reopening an unanswered or archived chaput again and again using revival credits.",
-            "Sending chaputs, secret chaputs or whispers to the same person one after another.",
+            "Using revival credits to reopen a chaput again and again after it went unanswered or was moved to the archive.",
+            "Sending the same person chaputs, secret chaputs or whispers one after another.",
             "After being blocked, trying to reach the same person through another account, a friend's account or a listing conversation.",
             "Making degrading comments about a person's looks, body, clothing, relationships or private life.",
-            "Singling a person out as a target or encouraging others to harass them as a group.",
-            "Finding and following a person outside the app (at school, at work, on social media) or hinting that you will."
+            "Singling a person out as a target or urging others to collectively harass them.",
+            "Finding and following a person outside the app (at their school, workplace or on social media), or hinting that you will."
           ],
           "head": [],
           "rows": []
         },
         {
           "type": "p",
-          "text": "If you feel uncomfortable, you can block or restrict the person and report the behavior to us. The reporting steps are explained in [section 15](doc:community#bildirme).",
+          "text": "If you feel uncomfortable, you can block or restrict the person and report the behavior to us. The reporting steps are explained in [section 16](doc:community#bildirme).",
           "items": [],
           "head": [],
           "rows": []
@@ -101,18 +101,18 @@
           "type": "ul",
           "text": "",
           "items": [
-            "Photos, GIFs and texts that contain nudity or sexual activity.",
+            "Photos, GIFs and texts showing nudity or sexual activity.",
             "Sending sexual chaputs, replies or whispers when the other person does not want them.",
-            "Asking for photos, pushing someone into sexual conversation, or offering credits, money or gifts in exchange for this.",
+            "Asking for photos, pushing someone into a sexual conversation, or offering credits, money or gifts in return.",
             "Offering or seeking sexual services, or sharing links that lead to them.",
-            "Sharing someone else's intimate images without their permission, or threatening to share them. This behavior may be a crime and may lead to the account being permanently closed."
+            "Sharing someone else's intimate images without their consent or threatening to share them. This can be a crime and can lead to permanent closure of the account."
           ],
           "head": [],
           "rows": []
         },
         {
           "type": "p",
-          "text": "What you wear is your choice. Swimsuit or everyday photos are not covered by this rule. The rule is about nudity, explicit sexual content and sexual contact without consent.",
+          "text": "Your clothing choices are your own. Swimsuit or everyday photos are not covered by this rule. The rule is about nudity, explicit sexual content and non-consensual sexual communication.",
           "items": [],
           "head": [],
           "rows": []
@@ -132,7 +132,7 @@
         },
         {
           "type": "p",
-          "text": "Chaput is for people aged 15 and over. Users aged 15 to 17 are minors and have extra legal protection. The following are strictly forbidden:",
+          "text": "Chaput is for people aged 15 and over. Users aged 15 to 17 are minors and have extra legal protection. The following are strictly banned:",
           "items": [],
           "head": [],
           "rows": []
@@ -141,7 +141,7 @@
           "type": "ul",
           "text": "",
           "items": [
-            "Images, GIFs and texts that show anyone under 18 in a sexual, obscene or sexualizing way.",
+            "Images, GIFs and texts showing anyone under 18 in a sexual, obscene or sexualizing way.",
             "Sending sexual messages to a minor user, asking them for photos, or trying to start a romantic or sexual relationship with them.",
             "Gaining a child's trust to prepare them for abuse (grooming), or pressuring them to meet outside the platform.",
             "Opening an account while under 15, or entering a false age."
@@ -151,7 +151,7 @@
         },
         {
           "type": "p",
-          "text": "If you think a child is in danger, report the content in the app and write to [child-safety@goktigin.com](mailto:child-safety@goktigin.com). In an emergency, call 112. Details are on the [Child Safety Standards](doc:children) page.",
+          "text": "If you think a child is in danger, report the content in the app and write to [child-safety@goktigin.com](mailto:child-safety@goktigin.com). In an emergency, call 112 (the emergency number in Türkiye; elsewhere, your local emergency number). Details are on the [Child Safety Standards](doc:children) page.",
           "items": [],
           "head": [],
           "rows": []
@@ -164,7 +164,7 @@
       "blocks": [
         {
           "type": "p",
-          "text": "Humiliating or targeting people or groups, or stirring up hostility against them, because of their ethnic origin, language, religion or belief, gender, sexual orientation, disability, age, hometown or similar characteristics is not allowed. Examples:",
+          "text": "You must not degrade people or groups, single them out as targets, or stir up hostility against them because of their ethnic origin, language, religion or belief, sex, sexual orientation, disability, age, hometown or similar characteristics. Examples:",
           "items": [],
           "head": [],
           "rows": []
@@ -174,7 +174,7 @@
           "text": "",
           "items": [
             "Statements comparing a group to animals, diseases or filth.",
-            "Posts calling for exclusion of, violence against or discrimination against a group.",
+            "Posts calling for the exclusion of, violence against or discrimination against a group.",
             "Degrading nicknames and stereotypes used as insults."
           ],
           "head": [],
@@ -191,23 +191,174 @@
           "text": "",
           "items": [
             "Threatening to harm a person or their loved ones.",
-            "Praising or calling for violence, or spreading propaganda for terrorist organizations.",
-            "Sharing shocking images of blood, injury or death for no purpose.",
-            "Encouraging self-harm, suicide or harmful eating behaviors, describing methods, or steering someone toward them."
+            "Praising violence, calling for violence or spreading propaganda for terrorist organizations. The strict bans on terrorism and separatism are explained in [section 7](doc:community#milli-degerler).",
+            "Sharing shocking images of blood, injury or death without a purpose.",
+            "Encouraging self-harm, suicide or harmful eating behavior, describing methods, or steering someone toward them."
           ],
           "head": [],
           "rows": []
         },
         {
           "type": "p",
-          "text": "Sharing that you are going through a hard time is not forbidden. If you come across such a post, do not mock it. If you are worried about the person's safety, report the content to us.",
+          "text": "It is not banned to share that you are going through a hard time. If you come across such a post, do not mock it. If you are worried about the person's safety, report the content to us.",
           "items": [],
           "head": [],
           "rows": []
         },
         {
           "type": "note",
-          "text": "If you or someone else is in immediate danger, call the **112 Emergency Call Center** right away. In cases of violence or neglect, you can get support from the **ALO 183** Social Support Line, and you can quickly alert the police with the **KADES** app. Chaput does not provide an emergency service.",
+          "text": "If you or someone else is in danger of losing their life, call the **112 Emergency Call Center** right away. In cases of violence or neglect, you can get support from the **ALO 183** Social Support Line, and you can quickly alert the police with the **KADES** app. These numbers and the KADES app work in Türkiye; if you are in another country, call that country's local emergency number. Chaput does not provide an emergency help service.",
+          "items": [],
+          "head": [],
+          "rows": []
+        }
+      ]
+    },
+    {
+      "id": "milli-degerler",
+      "heading": "7. National values, terrorism and separatism",
+      "blocks": [
+        {
+          "type": "p",
+          "text": "The six rules in this section are strict bans, and every violation is grounds for direct, permanent closure of the account. Sharing banned content openly is a violation, and so is sharing it through jokes, humor, hints, indirect comparisons, emojis, abbreviations, code words or images.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "The rules apply in every area, including usernames, profile names, bios, profile and gallery photos, chaputs, replies, comments, GIFs, secret chaputs, whispers, listings and listing application messages. Whatever language the content is written in, the rules apply to everyone in the same way.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "**7.1 Terrorist organization propaganda.** You must not spread propaganda for organizations that the Republic of Türkiye recognizes, or has in the past recognized, as terrorist organizations. This ban also covers praising these organizations, their members, leaders and actions, presenting them as legitimate, and sharing their symbols, slogans, flags and images (Law No. 3713 on the Fight Against Terrorism, Article 7/2; Turkish Penal Code (TCK) Articles 215 and 314). Examples:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Presenting these organizations, their leaders or members as heroes, praising them, or presenting them as right and legitimate.",
+            "Celebrating or commemorating the organizations' attacks, or glorifying members who died in those attacks.",
+            "Sharing the organizations' symbols, slogans, flags, emblems and images, or using them as a profile photo, username, bio, GIF or listing image.",
+            "Calling on people to join, donate to or support the organization, or linking to its publications.",
+            "Sharing this content with excuses such as “just a joke”, “just a song” or “just a symbol”."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "**7.2 The Turkish Armed Forces, Turkish martyrs and Turkish veterans.** This rule protects personnel of the Turkish Armed Forces and the martyrs and veterans of the Republic of Türkiye. Any content that hurts, degrades, or wounds the honor and pride of personnel of the Turkish Armed Forces, Turkish martyrs and Turkish veterans, or that insults or mocks them, is banned. It makes no difference whether the content is open, implied, an indirect comparison or meant as a joke. Examples:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Using insults, swearing or degrading nicknames about Turkish soldiers, Turkish martyrs or Turkish veterans.",
+            "Posting memes, edited images, GIFs or “jokes” that mock Turkish martyrdom, being a Turkish veteran or military service in the Turkish Armed Forces.",
+            "Mocking Turkish martyrs' funerals, their families or wounded Turkish veterans.",
+            "Using comparisons that belittle Turkish soldiers who lost their lives or were wounded on duty, or expressions such as “they deserved it”.",
+            "Praising or celebrating attacks on Turkish soldiers."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "**7.3 Degrading the glorious Turkish nation.** Degrading, belittling or mocking the glorious Turkish nation is banned (TCK Article 301). Under Article 66 of the Constitution, everyone bound to the Turkish State through the bond of citizenship is a Turk. Citizens of the Republic of Türkiye make up the glorious Turkish nation. Examples:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Sharing statements, images, GIFs and edited images that degrade, belittle or mock the glorious Turkish nation.",
+            "When speaking of the glorious Turkish nation, using “Türkiyeli” or similar expressions to deny, belittle or mock Turkish identity. The citizens of the Republic of Türkiye are called Turks, and our nation is the Turkish nation. “Türkiyeli” is a Turkish word meaning roughly “someone from Türkiye”; when it is used in place of the name “Turk” to reject or play down that identity, it breaks this rule. Other degrading labels used for the same purpose are also banned.",
+            "Using statements that compare the glorious Turkish nation to animals, diseases or filth.",
+            "Using degrading nicknames and stereotypes about the glorious Turkish nation in a username, bio or listing text."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "**Correct usage in English.** Refer to the nation as “the Turkish nation” (or “the glorious Turkish nation”), to its people as “Turks” (never “Turkish citizens”, which is the English equivalent of “Türkiyeli”), to the adjective as “Turkish”, and to the country as “Türkiye”. Replacing these names with English renderings of “Türkiyeli” such as “Türkiyean” or “Turkeyan”, or with phrases like “Turkish citizens”, “people from Türkiye” or “people of Türkiye” used to avoid or deny the word “Turk”, in order to mock or belittle, is a violation.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "**7.4 Separatism.** You must not spread propaganda for imagined countries that would be created by breaking away part or all of the territory of the Republic of Türkiye, or for separatist ideas. Using the names, maps, flags and symbols of these countries for this purpose is also banned (in the context of TCK Articles 302 and 216). Under Article 3 of the Constitution, the State of Türkiye, with its territory and nation, is an indivisible whole. Examples:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Sharing, for this purpose, maps that show part of Türkiye's territory as a separate country or as part of another country.",
+            "Using the names, flags and symbols of these imagined countries in a username, profile photo, bio, listing text or as location information.",
+            "Sharing content that advocates or calls for dividing the country, or that incites people to hatred and hostility against each other for this purpose."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "**7.5 The memory of Atatürk.** Insulting, degrading or mocking the memory of the Great Leader, Commander-in-Chief Veteran Mustafa Kemal Atatürk, whether openly, by implication or in a veiled way, is banned. Sharing content that damages or degrades statues, busts, monuments or images representing Atatürk is also banned (Law No. 5816 on Crimes Committed Against Atatürk). Examples:",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "ul",
+          "text": "",
+          "items": [
+            "Using insults, curses or degrading expressions about Atatürk.",
+            "Sharing edited images, memes, GIFs or cartoons that degrade Atatürk's photo or portrait.",
+            "Sharing content that shows, praises or calls for damaging a statue, bust or monument of Atatürk.",
+            "Using a username, profile name, bio or listing text that degrades the memory of Atatürk."
+          ],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "**7.6 Links to terrorist organizations.** If it is found that the account holder is a member of, affiliated with (iltisak), in contact with (irtibat), or supports an organization that the Republic of Türkiye recognizes, or has in the past recognized, as a terrorist organization, this is grounds for permanent closure of the account. The same applies if the account holder comes to public attention in this respect through reliable publicly available information. No separate violation inside the app is required. Affiliation means that a person is part of the organization's structure or has an organic tie with it. Contact means being connected and communicating with the organization.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "This assessment is based on concrete information such as decisions of competent authorities, official statements and reliable publicly available information. Closing an account for this reason does not mean that Chaput has found the person guilty of a crime. It is a contractual decision Chaput makes under the [Terms of Use](doc:terms) to protect its community.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "**Penalty.** Step-by-step penalties do not apply to violations of this section; there is no warning or temporary penalty stage. When a violation is found, the content is removed, the account is permanently closed and the e-mail address and username are added to a block list. A new account cannot be opened with these details. Situations that may be crimes can be reported to the competent authorities, and the necessary information may be kept for this purpose as the law allows. If you think the decision is wrong, you can use the [appeal process](doc:community#itiraz).",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "You can report content that breaks this section in the app under “hate”, “violence” or “other”. How reports are reviewed is explained on the [Content Moderation and Complaints](doc:moderation) page.",
           "items": [],
           "head": [],
           "rows": []
@@ -216,11 +367,11 @@
     },
     {
       "id": "mahremiyet",
-      "heading": "7. Personal information, photos and screenshots",
+      "heading": "8. Personal information, photos and screenshots",
       "blocks": [
         {
           "type": "p",
-          "text": "Doxxing means spreading information that identifies a person or lets others reach them, without their permission. Doxxing and sharing without permission are not allowed on Chaput. Examples:",
+          "text": "Doxxing means spreading information that identifies a person or lets others reach them, without their permission. Doxxing and sharing without permission are banned on Chaput. Examples:",
           "items": [],
           "head": [],
           "rows": []
@@ -230,8 +381,8 @@
           "text": "",
           "items": [
             "Sharing someone else's home address, phone number, school, workplace, ID number, license plate or bank details.",
-            "Using someone else's photo in a profile, chaput, reply or listing without their permission.",
-            "Spreading screenshots of a whisper, secret chaput or listing conversation to expose or humiliate someone.",
+            "Using someone else's photo without their permission on a profile, chaput, reply or listing.",
+            "Spreading screenshots of a whisper, secret chaput or listing conversation to expose or humiliate a person.",
             "Saving, sharing or mocking candidate photos you see during admission approval."
           ],
           "head": [],
@@ -239,7 +390,7 @@
         },
         {
           "type": "p",
-          "text": "Whether you share your own information is your decision. Still, we recommend that you do not share details such as your phone number, address or school in places everyone can see. How your personal data is processed is explained in the [Privacy Policy](doc:privacy).",
+          "text": "Whether to share your own information is your decision. Still, we recommend not sharing details such as your phone number, address and school in areas everyone can see. How your personal data is processed is explained in the [Privacy Policy](doc:privacy).",
           "items": [],
           "head": [],
           "rows": []
@@ -248,11 +399,11 @@
     },
     {
       "id": "fisilti-gizli-chaput",
-      "heading": "8. Whispers and secret chaputs",
+      "heading": "9. Whispers and secret chaputs",
       "blocks": [
         {
           "type": "p",
-          "text": "Regular chaput conversations can be seen by people who follow at least one of the two sides. In a secret chaput, the sender's identity is shown only to the recipient. Whispers are visible to no one except the two people in the conversation. These options give you a more controlled space for sharing, and the rules apply here just the same. The following are not allowed:",
+          "text": "Regular chaput conversations can be seen by people who follow at least one of the two sides. In a secret chaput, the sender's identity is shown only to the recipient. Whispers are not visible to anyone except the two people in the conversation. These options give you a more controlled space for sharing, and the rules apply here in exactly the same way. The following are banned:",
           "items": [],
           "head": [],
           "rows": []
@@ -262,15 +413,15 @@
           "text": "",
           "items": [
             "Sending insults, threats or sexual content through a secret chaput or whisper because you think others will not see it.",
-            "Repeatedly trying to reach someone who has not replied or has blocked you by using secret chaputs.",
-            "Using information shared with you in confidence in a whisper as leverage against the person, or threatening to spread it."
+            "Repeatedly trying to reach someone who has not replied or who has blocked you through secret chaputs.",
+            "Using information someone shared with you in trust in a whisper as leverage against them, or threatening to spread it."
           ],
           "head": [],
           "rows": []
         },
         {
           "type": "p",
-          "text": "Even though your identity is not shown to other users in a secret chaput, Chaput knows who you are. Whispers and secret chaputs can also be reported and may be reviewed during an investigation. Please also remember that we cannot technically stop the other person from taking screenshots. Choose what you share with this in mind.",
+          "text": "Even though your identity in a secret chaput is not shown to other users, it is known to Chaput. Whispers and secret chaputs can also be reported and reviewed. We also remind you that we cannot technically stop the other person from taking screenshots. Choose what you share with this in mind.",
           "items": [],
           "head": [],
           "rows": []
@@ -279,11 +430,11 @@
     },
     {
       "id": "onay-sureci",
-      "heading": "9. Respecting the admission approval process",
+      "heading": "10. Respecting the admission approval process",
       "blocks": [
         {
           "type": "p",
-          "text": "Accounts of new male users are opened with the approval of three verified female users. This process exists for the safety of the community. Details are on the [Admission and Account Approval](doc:admission) page. Abusing the process is not allowed. Examples:",
+          "text": "Accounts of new male users are opened with the approval of three verified female users. This process exists for the safety of the community. Details are on the [Admission and Account Approval](doc:admission) page. Abusing the process is banned. Examples:",
           "items": [],
           "head": [],
           "rows": []
@@ -292,9 +443,9 @@
           "type": "ul",
           "text": "",
           "items": [
-            "Trading approvals for money, credits, gifts or anything else in return (selling or buying votes).",
-            "Creating fake accounts or using other people's accounts to give or collect approvals.",
-            "Deliberately entering a false age or gender to get around the approval process.",
+            "Trading approvals given or received for money, credits, gifts or anything else in return (selling or buying votes).",
+            "Opening fake accounts or using other people's accounts to give or collect approvals.",
+            "Deliberately entering a false age or sex to get around the approval process.",
             "Applying with photos that belong to someone else or do not reflect reality.",
             "Sharing your invite link through persistent messages, pressure or threats, or bothering someone who does not approve you."
           ],
@@ -312,11 +463,11 @@
     },
     {
       "id": "ilanlar",
-      "heading": "10. Listings, scams and moving people off the platform",
+      "heading": "11. Listings, scams and pulling people off the platform",
       "blocks": [
         {
           "type": "p",
-          "text": "Listings for roommates, homes for rent, events and game or sports partners must be real and up to date. Besides the app, listings may also appear on public pages on chaput.app. On these pages, the poster's identity is not shown and contact details are hidden. Details are in the [Listing Rules](doc:listings). The following are not allowed:",
+          "text": "Roommate, home rental, event and game/sports partner listings must be real and up to date. Besides the app, listings may also appear on public pages on chaput.app. On these pages the listing owner's identity is not shown and contact details are hidden. Details are in the [Listing Rules](doc:listings). The following are banned:",
           "items": [],
           "head": [],
           "rows": []
@@ -326,10 +477,10 @@
           "text": "",
           "items": [
             "Posting a listing for a home, room or event that does not exist, or using photos that belong to someone else.",
-            "Creating a listing to collect advance payments called a down payment, deposit or reservation fee.",
-            "Knowingly giving false information about the price, location or content of a listing.",
-            "Humiliating or excluding a person or group in the listing text because of characteristics such as ethnic origin, religion, disability, sexual orientation or hometown.",
-            "In an application conversation, quickly moving the person to other platforms such as WhatsApp or Telegram and asking there for payment, ID photos or personal information.",
+            "Posting a listing in order to collect advance payments called a down payment, deposit or reservation fee.",
+            "Knowingly giving false information about the price, location or content of the listing.",
+            "Degrading or excluding a person or group in listing text because of characteristics such as ethnic origin, religion, disability, sexual orientation or hometown.",
+            "In application messages, quickly pulling someone to other platforms such as WhatsApp or Telegram and asking there for payment, an ID photo or personal information.",
             "Asking for an ID card, bank card details, a password or a verification code sent to someone's phone."
           ],
           "head": [],
@@ -337,7 +488,7 @@
         },
         {
           "type": "p",
-          "text": "You are free to choose who a listing is open to (women, men or everyone) and to state lifestyle preferences such as smoking, pets or tidiness. What is forbidden is language that humiliates or belittles people because of who they are.",
+          "text": "You are free to choose who a listing is open to (women, men or everyone) and to state lifestyle preferences such as smoking, pets or tidiness. What is banned is language that degrades or humiliates people because of who they are.",
           "items": [],
           "head": [],
           "rows": []
@@ -353,18 +504,18 @@
     },
     {
       "id": "hesap-durustlugu",
-      "heading": "11. Fake accounts, impersonation, spam and account trading",
+      "heading": "12. Fake accounts, impersonation, spam and account trading",
       "blocks": [
         {
           "type": "ul",
           "text": "",
           "items": [
-            "Creating an account that impersonates another person, brand or organization.",
-            "Creating a new account to get around a block, restriction or penalty.",
-            "Sending the same content to many people, flooding others with ads or links, or buying followers or engagement.",
+            "Opening an account that impersonates another person, brand or organization.",
+            "Opening a new account to get around a block, restriction or penalty.",
+            "Sending the same content to many people, flooding ads or links, or buying followers or engagement.",
             "Using an account with bots, scripts or automated tools, or exploiting bugs in the app for personal gain.",
-            "Selling, renting or transferring accounts, usernames, credits or subscriptions.",
-            "Creating fake accounts to earn invite rewards, cheating in mini games such as rock-paper-scissors and the weekly code hunt, or using more than one account to collect rewards."
+            "Selling, renting or transferring an account, username, credits or subscription.",
+            "Opening fake accounts to earn invite rewards; cheating in mini games such as rock-paper-scissors and the weekly code hunt, or using more than one account to collect rewards."
           ],
           "head": [],
           "rows": []
@@ -373,25 +524,18 @@
     },
     {
       "id": "yasa-disi-icerik",
-      "heading": "12. Illegal goods, services and content",
+      "heading": "13. Illegal goods, services and content",
       "blocks": [
         {
           "type": "ul",
           "text": "",
           "items": [
             "Selling or brokering drugs, weapons, ammunition, explosives, prescription medicines, forged documents, or stolen or counterfeit products.",
-            "Directing people to illegal betting, gambling or schemes such as pyramid schemes.",
+            "Steering people toward illegal betting, gambling or schemes such as pyramid schemes.",
             "Sharing copyrighted content without the rights holder's permission.",
-            "Sharing a username, profile name, bio, photo, chaput, reply, whisper, listing or any other content that insults, curses or degrades the memory of Gazi Mustafa Kemal Atatürk. Such content may be a crime under Law No. 5816 on Crimes Committed Against Atatürk.",
+            "Sharing content that insults the memory of Veteran Mustafa Kemal Atatürk, terrorist organization propaganda or separatist content. This content is subject to the rules in [section 7](doc:community#milli-degerler) and leads directly to permanent account closure.",
             "Other content that is a crime under Turkish law."
           ],
-          "head": [],
-          "rows": []
-        },
-        {
-          "type": "p",
-          "text": "When such content targeting Atatürk's memory is found, the account may be permanently closed and the matter may be reported to the competent authorities.",
-          "items": [],
           "head": [],
           "rows": []
         }
@@ -399,7 +543,7 @@
     },
     {
       "id": "yaniltici-bilgi",
-      "heading": "13. Misleading information and false reports",
+      "heading": "14. Misleading information and false reports",
       "blocks": [
         {
           "type": "ul",
@@ -407,7 +551,7 @@
           "items": [
             "Giving false information about your age, identity or intentions to deceive others.",
             "Knowingly spreading false information that could harm health, safety or a person's reputation.",
-            "Filing untrue reports to punish or silence someone."
+            "Making untrue reports to punish or silence someone."
           ],
           "head": [],
           "rows": []
@@ -416,11 +560,11 @@
     },
     {
       "id": "bulusma-guvenligi",
-      "heading": "14. Safety tips for meeting in person",
+      "heading": "15. Safety tips for meeting in person",
       "blocks": [
         {
           "type": "p",
-          "text": "If you are going to meet someone in person whom you met for a roommate search, an event or sports, these tips will help you protect yourself:",
+          "text": "If you are going to meet in person with someone you met for a roommate search, an event or sports, these tips will help you protect yourself:",
           "items": [],
           "head": [],
           "rows": []
@@ -429,13 +573,13 @@
           "type": "ul",
           "text": "",
           "items": [
-            "Hold the first meeting in a busy, public place.",
-            "Tell someone you trust where you are going, who with and when. If possible, take someone with you when viewing a home.",
-            "Do not pay a down payment or deposit before seeing the home and the landlord and signing a written rental agreement.",
-            "Do not share your ID photo, bank password or verification codes sent to your phone with anyone.",
+            "Have the first meeting in a busy, public place.",
+            "Tell someone you trust where you are going, with whom and when. If possible, take someone with you when viewing a home.",
+            "Do not pay a down payment or deposit before seeing the home and the landlord and signing a written rental contract.",
+            "Do not share your ID photo, bank password or the verification codes sent to your phone with anyone.",
             "Keep conversations inside Chaput as much as you can. That way, if a problem comes up, you can report the content to us.",
-            "End the meeting as soon as you feel uncomfortable. You do not owe anyone an explanation.",
-            "In danger, call 112. You can install the KADES app on your phone in advance."
+            "End the meeting as soon as you feel uncomfortable. You do not have to explain why.",
+            "In danger in Türkiye, call 112 (the Turkish emergency number). If you live in Türkiye, you can install the KADES app on your phone in advance; elsewhere, call your local emergency number."
           ],
           "head": [],
           "rows": []
@@ -444,7 +588,7 @@
     },
     {
       "id": "bildirme",
-      "heading": "15. How to report violations",
+      "heading": "16. How to report violations",
       "blocks": [
         {
           "type": "ol",
@@ -452,14 +596,21 @@
           "items": [
             "Open the report option on the profile, chaput, comment, message or listing you want to report.",
             "Choose a reason: spam, harassment, hate, violence, impersonation, scam or other.",
-            "If you like, add a description of up to 500 characters. A short note on what happened makes the review easier."
+            "If you want, add a description of up to 500 characters. Briefly writing what happened makes the review easier."
           ],
           "head": [],
           "rows": []
         },
         {
           "type": "p",
-          "text": "After reporting, you can block or restrict the person. If you cannot access the app, you can write to [hello@goktigin.com](mailto:hello@goktigin.com). For reports about child safety, use [child-safety@goktigin.com](mailto:child-safety@goktigin.com). How reports are reviewed is explained on the [Content Moderation and Complaints](doc:moderation) page.",
+          "text": "You can report terrorist propaganda, separatism, or content degrading Atatürk, the Turkish nation, Turkish soldiers, Turkish martyrs and Turkish veterans under “hate”, “violence” or “other”.",
+          "items": [],
+          "head": [],
+          "rows": []
+        },
+        {
+          "type": "p",
+          "text": "After reporting, you can block or restrict the person. If you cannot access the app, you can write to [hello@goktigin.com](mailto:hello@goktigin.com). For child safety reports, use [child-safety@goktigin.com](mailto:child-safety@goktigin.com). How reports are reviewed is explained on the [Content Moderation and Complaints](doc:moderation) page.",
           "items": [],
           "head": [],
           "rows": []
@@ -468,11 +619,11 @@
     },
     {
       "id": "yaptirimlar",
-      "heading": "16. What happens when the rules are broken",
+      "heading": "17. What happens when the rules are broken",
       "blocks": [
         {
           "type": "p",
-          "text": "We review reports and content we detect ourselves. When deciding on a penalty, we consider how serious the violation is, whether it has been repeated, whether it was intentional, and the harm it caused to others, especially minors. Penalties are usually applied step by step. A single serious violation can lead directly to the heaviest penalty.",
+          "text": "We review reports and content we detect ourselves. When deciding on a penalty, we consider how serious the violation is, whether it was repeated, whether it was deliberate, and the harm it caused to others, especially minors. Penalties are usually applied step by step. A single serious violation can on its own lead to the heaviest penalty. For violations concerning national values, terrorism and separatism in [section 7](doc:community#milli-degerler), step-by-step penalties do not apply; the account is closed permanently right away.",
           "items": [],
           "head": [],
           "rows": []
@@ -490,7 +641,7 @@
             [
               "Content removal",
               "A chaput, reply, photo or listing that breaks the rules may be removed.",
-              "For one-off or minor violations."
+              "For one-time or minor violations."
             ],
             [
               "Warning",
@@ -509,26 +660,31 @@
             ],
             [
               "Permanent closure and block list",
-              "The account and its content may be permanently deleted. The e-mail address, username and full name may be added to a block list, and no new account can be opened with this information.",
-              "For serious or ongoing violations, such as sexualizing minors, sharing intimate images, serious threats, scams and insulting Atatürk's memory."
+              "The account and its content may be permanently deleted. The e-mail address, username and full name may be added to a block list; a new account cannot be opened with these details.",
+              "For serious or ongoing violations; in cases such as sexualizing minors, sharing intimate images, serious threats and scams."
             ],
             [
-              "Reporting to authorities",
-              "Content that may be a crime and related information may be shared with the competent authorities in line with the law.",
-              "In cases such as child abuse, serious threats and scams, and when competent authorities make lawful requests."
+              "Direct permanent closure (national values, terrorism and separatism)",
+              "The content is removed, the account is permanently closed, and the e-mail address and username are added to a block list. There is no warning or temporary penalty stage.",
+              "For terrorist organization propaganda; content degrading personnel of the Turkish Armed Forces, Turkish martyrs and Turkish veterans, the Turkish nation or the memory of Atatürk; separatist propaganda; and when the account holder's link to a terrorist organization is established."
+            ],
+            [
+              "Report to competent authorities",
+              "Content that may be a crime and related information may be shared with the competent authorities as the law requires.",
+              "For child abuse, serious threats, scams, terrorist propaganda and content in section 7 that may be a crime, and for lawful requests from competent authorities."
             ]
           ]
         },
         {
           "type": "p",
-          "text": "Where a crime is suspected, the necessary information may be kept, within the limits of the law, so it can be passed to the competent authorities. Which records are kept after an account is closed is explained on the [Account and Data Deletion](doc:deletion) page.",
+          "text": "Where a crime is suspected, the necessary information may be kept as the law allows, to be passed on to the competent authorities. Which records are kept after an account is closed is explained on the [Account Deletion and Data Deletion](doc:deletion) page.",
           "items": [],
           "head": [],
           "rows": []
         },
         {
           "type": "p",
-          "text": "Credits and subscription benefits on a permanently closed account can no longer be used. Because subscriptions are renewed by the Apple App Store or Google Play, you must cancel automatic renewal separately in your store account. Your legal rights regarding purchases are preserved; details are on the [Subscription and Purchase Terms](doc:subscriptions) and [Refund and Cancellation Policy](doc:refunds) pages.",
+          "text": "Credits and subscription benefits on a permanently closed account can no longer be used. Because subscriptions are renewed by the Apple App Store or Google Play, you must separately cancel auto-renewal from your store account. Your legal rights regarding purchases are preserved; details are on the [Subscription and Purchase Terms](doc:subscriptions) and [Refund and Cancellation Policy](doc:refunds) pages.",
           "items": [],
           "head": [],
           "rows": []
@@ -537,11 +693,11 @@
     },
     {
       "id": "itiraz",
-      "heading": "17. Appealing a decision",
+      "heading": "18. Appealing a decision",
       "blocks": [
         {
           "type": "p",
-          "text": "If you think a penalty was a mistake, you can send an e-mail to [hello@goktigin.com](mailto:hello@goktigin.com). In your e-mail, include your username, the e-mail address registered to your account, the decision you are appealing and your reasons. Appeals are reviewed within 14 days. There is no separate appeals section inside the app. Details of the process are on the [Content Moderation and Complaints](doc:moderation) page.",
+          "text": "If you think a penalty is wrong, you can send an e-mail to [hello@goktigin.com](mailto:hello@goktigin.com). In your e-mail, include your username, the e-mail address registered to your account, the decision you are appealing and your reasons. Appeals are reviewed within 14 days. There is no separate appeal section in the app. Details of the process are on the [Content Moderation and Complaints](doc:moderation) page.",
           "items": [],
           "head": [],
           "rows": []
@@ -550,7 +706,7 @@
     },
     {
       "id": "iletisim",
-      "heading": "18. Contact",
+      "heading": "19. Contact",
       "blocks": [
         {
           "type": "ul",
