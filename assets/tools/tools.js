@@ -66,4 +66,41 @@
     if (!btn) return;
     window.chaputShare(btn, btn.getAttribute('data-share'), btn.getAttribute('data-url') || undefined);
   });
+
+  // Phones: every "get the app" button opens that phone's own store. It clicks the page's real
+  // store link, so the visit is counted the same way.
+  var ua = navigator.userAgent || '';
+  var platform = /iPad|iPhone|iPod/.test(ua) && !window.MSStream ? 'ios' : /Android/i.test(ua) ? 'android' : '';
+  document.addEventListener('click', function (e) {
+    var btn = e.target.closest('[data-store-now]');
+    var link = btn && platform && document.querySelector('[data-store-target="' + platform + '"]');
+    if (!link) return;
+    e.preventDefault();
+    link.click();
+  });
+
+  // Bottom bar. iOS Safari already shows Apple's own app banner, so it is skipped there.
+  var bar = document.querySelector('.appbar');
+  var safari = platform === 'ios' && /Version\/[\d.]+.*Safari/.test(ua) && !/CriOS|FxiOS|EdgiOS|GSA\//.test(ua);
+  var closed = false;
+  try { closed = sessionStorage.getItem('chaput_bar_closed') === '1'; } catch (_) {}
+  if (bar && platform && !safari && !closed) {
+    var card = document.getElementById('chaput-cta');
+    var typing = function () { return /^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement || {}).tagName || ''); };
+    var update = function () {
+      var box = card && card.getBoundingClientRect();
+      var cardVisible = box && box.top < innerHeight && box.bottom > 0;
+      bar.hidden = closed || scrollY < 320 || cardVisible || typing();
+      document.body.classList.toggle('has-appbar', !bar.hidden);
+    };
+    addEventListener('scroll', update, { passive: true });
+    document.addEventListener('focusin', update);
+    document.addEventListener('focusout', function () { setTimeout(update, 0); });
+    bar.querySelector('.appbar__x').addEventListener('click', function () {
+      closed = true;
+      try { sessionStorage.setItem('chaput_bar_closed', '1'); } catch (_) {}
+      update();
+    });
+    update();
+  }
 })();

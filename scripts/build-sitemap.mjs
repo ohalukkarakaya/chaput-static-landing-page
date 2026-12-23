@@ -32,6 +32,9 @@ function urlBlock(url, priority = '0.7') {
 }
 
 const toolUrls = new Map();
+// Dream entries got new internal links and search descriptions; their readings (dateModified) did not change.
+const dreamLinksUpdated = '2026-12-23';
+const isDream = (url) => /^https:\/\/chaput\.app\/(ruya-tabirleri|en\/dream-meaning)\//.test(url);
 const previous = await readFile(sitemapPath, 'utf8');
 const legalBlocks = [...previous.matchAll(/<url>\s*<loc>https:\/\/chaput\.app\/legal\/[\s\S]*?<\/url>/g)].map((match) => match[0]);
 const files = await collectHtml(root);
@@ -47,7 +50,7 @@ for (const file of files) {
     const expected = 'https://chaput.app/' + relative(root, file).replace(/index\.html$/, '');
     if (canonical !== expected) throw Error(`Tool page canonical mismatch: ${file} → ${canonical}`);
     const modified = html.match(/"dateModified"\s*:\s*"(\d{4}-\d{2}-\d{2})"/)?.[1];
-    toolUrls.set(canonical, modified || homeUpdated);
+    toolUrls.set(canonical, isDream(canonical) ? [modified || homeUpdated, dreamLinksUpdated].sort().at(-1) : modified || homeUpdated);
   }
   if (canonical?.startsWith('https://chaput.app/')) urls.add(canonical);
 }

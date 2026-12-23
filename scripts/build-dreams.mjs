@@ -5,11 +5,12 @@
 //            /en/dream-meaning/letter/<letter>/, /en/dream-interpreter/
 // Plus the search/interpreter indexes in assets/tools/dreams-<lang>.json.
 // Run: node scripts/build-dreams.mjs   (node 20+)
+import { createHash } from 'node:crypto';
 import { readdir, readFile, rm, writeFile, mkdir } from 'node:fs/promises';
 import { join } from 'node:path';
 import { searchNote, writeSearchNote } from './tools/dream-search-note.mjs';
 import {
-  root, site, updated, catalogueUpdated, esc, rich, slugify, write, page, hook, crumbs, figure, shareButton, organization, L,
+  root, site, updated, catalogueUpdated, esc, rich, slugify, write, page, hook, inlineCta, crumbs, figure, shareButton, organization, L,
 } from './tools/shared.mjs';
 
 const dataDir = join(root, 'scripts', 'data', 'dreams');
@@ -236,6 +237,68 @@ function interpretForm(lang, place) {
 </form>`;
 }
 
+// Dreams where an app prompt in the middle of the reading would be out of place.
+const quietDreams = new Set(['suicide', 'witnessing-suicide', 'miscarriage', 'cancer-diagnosis', 'mother-with-cancer']);
+const isQuiet = (e) => quietDreams.has(e.id) || quietDreams.has(e.en.slug);
+
+function relatedIds(e) {
+  const children = topics.get(e.id) || [];
+  return [...new Set([...(topicParents.get(e.id) || []), ...e.related, ...(incoming.get(e.id) || [])])]
+    .filter(id => !children.includes(id)).slice(0, 5);
+}
+
+// "More dreams like this": without it, over half of the entries had no link from any other
+// entry and Google left them undiscovered. Every entry gets at least MIN_LINKS incoming links,
+// from the entries it names as related first, then from entries that share a related dream,
+// then from its category. No page lists more than MAX_MORE.
+const MIN_LINKS = 4;
+const MAX_MORE = 10;
+const more = new Map();
+function planMoreLinks() {
+  const shown = new Map(entries.map(e => [e.id, new Set([...relatedIds(e), ...(topics.get(e.id) || [])])]));
+  const count = new Map(entries.map(e => [e.id, 0]));
+  for (const ids of shown.values()) for (const id of ids) count.set(id, count.get(id) + 1);
+  for (const e of entries) more.set(e.id, []);
+  const sharing = new Map();
+  for (const e of entries) for (const id of e.related) sharing.set(id, [...(sharing.get(id) || []), e.id]);
+  const byCat = new Map();
+  for (const e of entries) byCat.set(e.cat, [...(byCat.get(e.cat) || []), e.id]);
+  const lightest = (ids) => [...ids].sort((a, b) => more.get(a).length - more.get(b).length);
+  for (const e of [...entries].sort((a, b) => count.get(a.id) - count.get(b.id))) {
+    const hosts = new Set([...e.related, ...lightest(e.related.flatMap(id => sharing.get(id) || [])), ...lightest(byCat.get(e.cat))]);
+    for (const host of hosts) {
+      if (count.get(e.id) >= MIN_LINKS) break;
+      if (host === e.id || shown.get(host).has(e.id) || more.get(host).length >= MAX_MORE) continue;
+      shown.get(host).add(e.id);
+      more.get(host).push(e.id);
+      count.set(e.id, count.get(e.id) + 1);
+    }
+    if (count.get(e.id) < MIN_LINKS) throw Error('Too few internal links: ' + e.id);
+  }
+}
+
+// Search snippet test, started 2026-12-23: half of the entries (by id hash) list the details
+// covered on the page instead of giving the whole answer away in the result.
+const listsDetails = (e) => createHash('sha1').update(e.id).digest()[0] % 2 === 0;
+function metaDescription(e, lang) {
+  if (!listsDetails(e) || isQuiet(e)) return e[lang].short;
+  const tail = lang === 'tr'
+    ? (n) => `. Rüyanda hangisi vardı? ${n} ayrıntının yorumunu oku.`
+    : (n) => `. Which one was in your dream? Read what ${n} details can mean.`;
+  const n = e[lang].variants.length;
+  const end = tail(n);
+  let list = '';
+  let used = 0;
+  for (const [title] of e[lang].variants) {
+    const name = lang === 'tr' ? stripRuyada(title) : title.replace(/^Dreaming (?:of|about|that) /i, '');
+    const next = list ? `${list}, ${name.charAt(0).toLocaleLowerCase(lang)}${name.slice(1)}` : trUpperFirst(name, lang);
+    if ((next + end).length > 158) break;
+    list = next;
+    used++;
+  }
+  return used >= 2 ? list + end : e[lang].short;
+}
+
 // ---------- entry pages ----------
 async function entryPage(e, lang) {
   const t = T[lang];
@@ -249,9 +312,8 @@ async function entryPage(e, lang) {
   const displayDate = new Intl.DateTimeFormat(lang === 'tr' ? 'tr-TR' : 'en-GB', {
     day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC',
   }).format(new Date(modified));
-  const children = topics.get(e.id) || [];
-  const related = [...new Set([...(topicParents.get(e.id) || []), ...e.related, ...(incoming.get(e.id) || [])])]
-    .filter(id => !children.includes(id)).slice(0, 5).map(id => byId.get(id));
+  const related = relatedIds(e).map(id => byId.get(id));
+  const moreDreams = more.get(e.id).map(id => byId.get(id));
   const letter = letterOf(e, lang);
   const c = crumbs(lang, [[BASE[lang], lang === 'tr' ? 'Rüya tabirleri' : 'Dream meanings'], [catUrl(e.cat, lang), catName(e.cat, lang)], [url(e, lang), E.title]]);
   const appCard = hook(lang, hookKind(e), 'entry');
@@ -269,6 +331,7 @@ ${topicLinks(e, lang)}<section class="dsec">
   ${E.meaning.map(p => `<p>${esc(p)}</p>`).join('\n  ')}
 ${E.note ? `  <p>${esc(E.note)}</p>` : ''}
 </section>
+${isQuiet(e) ? '' : inlineCta(lang, 'dream')}
 <section class="dsec">
   <h2>${esc(t.variants)}</h2>
   <div class="dvars">
@@ -276,13 +339,14 @@ ${E.variants.map(([vt2, vx], i) => `    <div class="dvar" id="${slugify(vt2, lan
   </div>
 </section>
 ${faq?.length ? `<section class="dsec"><h2>${lang === 'tr' ? 'Sık sorulanlar' : 'Common questions'}</h2>${faqBlock(faq)}</section>\n` : ''}${related.length ? `<section class="dsec"><h2>${esc(t.related)}</h2><ul class="dcards">${related.map(x => card(x, lang)).join('')}</ul></section>` : ''}
+${moreDreams.length ? `<nav class="dsec" aria-labelledby="more-dreams"><h2 id="more-dreams">${lang === 'tr' ? 'Bunlar da ilgini çekebilir' : 'More dreams to explore'}</h2>${chipList(moreDreams, lang)}</nav>` : ''}
 <nav class="dsec" aria-label="${esc(t.letters)}"><a class="tmore" href="${catUrl(e.cat, lang)}">${esc(catName(e.cat, lang))}</a> · <a class="tmore" href="${letterPath(letter, lang)}">${esc(plainTitle(fill(t.letterH1, { l: letter })))}</a></nav>
 ${(conversationDreams.has(e.id) ? [appCard, dreamForm] : [dreamForm, appCard]).join('\n')}
 </article>`;
 
   const html = page({
     lang, path: url(e, lang), alt: { tr: url(e, 'tr'), en: url(e, 'en') }, theme: 'dream',
-    title: `${pageTitle} | Chaput`, ogTitle: E.title, description: E.short,
+    title: `${pageTitle} | Chaput`, ogTitle: E.title, description: metaDescription(e, lang), ogDescription: E.short, bar: !isQuiet(e),
     schema: [
       c.schema,
       {
@@ -335,6 +399,7 @@ for (const [main, children] of topics) {
     topicParents.get(id).push(main);
   }
 }
+planMoreLinks();
 function topicLinks(e, lang) {
   const children = topics.get(e.id) || [];
   if (!children.length && e[lang].variants.length < 6) return '';

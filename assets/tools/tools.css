@@ -256,3 +256,28 @@
 .dresult blockquote { margin: 0 0 14px; padding-inline-start: 14px; border-inline-start: 2px solid var(--accent); overflow-wrap: anywhere; }
 .dresult__actions + p:not(:empty) { margin-top: 16px; }
 .dresult__actions [aria-pressed="true"] { background: var(--ink); color: white; }
+
+/* app prompt inside a reading */
+.tnudge { display: flex; align-items: center; gap: 16px; margin-top: clamp(32px, 4vw, 48px); padding: 18px 20px; border-radius: 20px; background: #fff; box-shadow: var(--card-shadow); }
+.tnudge img { flex: none; border-radius: 12px; }
+.tnudge > div { flex: 1; min-width: 0; }
+.tnudge__t { font-size: 18px; font-weight: 500; line-height: 1.3; }
+.tnudge__t em { font-style: normal; color: var(--accent); }
+.tnudge__s { margin-top: 4px; font-size: 14.5px; line-height: 1.5; color: var(--ink-2); }
+.tnudge .tbtn { flex: none; }
+@media (max-width: 600px) {
+  .tnudge { flex-wrap: wrap; gap: 14px; }
+  .tnudge .tbtn { width: 100%; }
+}
+
+/* bottom bar on phones */
+.appbar { position: fixed; inset: auto 0 0; z-index: 60; display: flex; align-items: center; gap: 10px; padding: 10px 14px calc(10px + env(safe-area-inset-bottom)) 6px; background: #fff; box-shadow: 0 -1px 0 var(--line), 0 -14px 30px -18px rgba(22, 20, 18, 0.35); }
+.appbar[hidden] { display: none; }
+.appbar img { flex: none; border-radius: 10px; }
+.appbar p { flex: 1; min-width: 0; line-height: 1.25; }
+.appbar b { display: block; font-size: 15px; font-weight: 500; }
+.appbar span { display: block; font-size: 12.5px; color: var(--ink-2); }
+.appbar .tbtn { flex: none; min-height: 44px; padding: 0 14px; font-size: 14px; border-radius: 12px; }
+.appbar__x { flex: none; width: 36px; height: 44px; padding: 0; display: grid; place-items: center; border: 0; background: none; color: var(--ink-2); cursor: pointer; }
+.appbar__x svg { width: 18px; height: 18px; }
+.has-appbar { padding-bottom: calc(66px + env(safe-area-inset-bottom)); }

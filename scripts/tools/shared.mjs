@@ -10,7 +10,7 @@ export const root = resolve(dirname(fileURLToPath(import.meta.url)), '..', '..')
 export const site = 'https://chaput.app';
 export const ios = 'https://apps.apple.com/us/app/chaput/id6777180189';
 export const android = 'https://play.google.com/store/apps/details?id=com.goktigin.chaput';
-export const version = '4';
+export const version = '5';
 export const updated = '2026-12-07';
 // Last substantive revision of dictionary navigation, sign profiles and compatibility readings.
 export const catalogueUpdated = '2026-12-10';
@@ -121,19 +121,20 @@ export function page(o) {
 <meta name="description" content="${esc(o.description)}">
 <meta name="robots" content="${o.noindex ? 'noindex, follow' : 'index, follow, max-image-preview:large, max-snippet:-1'}">
 <meta name="theme-color" content="${th.theme}">
+<meta name="apple-itunes-app" content="app-id=6777180189">
 <link rel="canonical" href="${site}${o.path}">
 ${altTr ? `<link rel="alternate" hreflang="tr" href="${site}${altTr}">\n` : ''}${altEn ? `<link rel="alternate" hreflang="en" href="${site}${altEn}">\n<link rel="alternate" hreflang="x-default" href="${site}${altEn}">\n` : ''}<meta property="og:type" content="${o.ogType || 'article'}">
 <meta property="og:locale" content="${t.locale}">
 <meta property="og:site_name" content="Chaput">
 <meta property="og:title" content="${esc(o.ogTitle || o.title)}">
-<meta property="og:description" content="${esc(o.description)}">
+<meta property="og:description" content="${esc(o.ogDescription || o.description)}">
 <meta property="og:url" content="${site}${o.path}">
 <meta property="og:image" content="${ogImage}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="${esc(o.ogTitle || o.title)}">
-<meta name="twitter:description" content="${esc(o.description)}">
+<meta name="twitter:description" content="${esc(o.ogDescription || o.description)}">
 <meta name="twitter:image" content="${ogImage}">
 <script type="application/ld+json">${json(graph)}</script>
 <link rel="preload" href="/assets/fonts/QanelasLight.otf" as="font" type="font/otf" crossorigin>
@@ -151,7 +152,7 @@ ${headIcons}
     ${nav.map(([href, label]) => `<a href="${href}"${o.path === href ? ' aria-current="page"' : o.path.startsWith(href) ? ' aria-current="location"' : ''}>${esc(label)}</a>`).join('\n    ')}
   </nav>
   ${other ? `<a class="lang" href="${other}" hreflang="${otherLang}" lang="${otherLang}">${otherLang.toUpperCase()}</a>` : ''}
-  <a class="top__cta" href="#chaput-cta" data-place="header">${esc(t.download)}</a>
+  <a class="top__cta" href="#chaput-cta" data-place="header" data-store-now>${esc(t.download)}</a>
 </header>
 <main id="main" class="tmain">
 ${o.body}
@@ -174,11 +175,51 @@ ${o.body}
     <p class="foot__made">${esc(foot.made).replace('Göktigin', '<a class="maker" href="https://goktigin.com" rel="noopener"><img src="/assets/home/goktigin.svg" alt="" width="14" height="15">Göktigin</a>')}</p>
   </div>
 </footer>
+${o.bar === false ? '' : appBar(o.lang, o.theme || 'dream')}
 ${o.data ? `<script type="application/json" id="tool-data">${json(o.data)}</script>\n` : ''}<script src="/assets/tools/tools.js?v=${version}" defer></script>
 ${(o.scripts || []).map((s) => `<script src="${s}?v=${version}" defer></script>`).join('\n')}
 ${protectedBlock}</body>
 </html>
 `;
+}
+
+const PROMPTS = {
+  tr: {
+    get: 'Uygulamayı indir', close: 'Kapat',
+    dream: { title: 'Bu rüyayı *bir arkadaşına anlat*', text: 'Chaput’ta arkadaşının ağacına tek cümle yaz, cevabı aynı dalda gelsin.', bar: 'Rüyanı bir arkadaşına anlat' },
+    zodiac: { bar: 'Arkadaşına yükselenini sor' },
+    guide: { bar: 'Yeni arkadaşlarla tanış' },
+  },
+  en: {
+    get: 'Get the app', close: 'Close',
+    dream: { title: 'Tell *a friend* about this dream', text: 'Leave one line on a friend’s tree on Chaput. Their reply lands on the same branch.', bar: 'Tell a friend your dream' },
+    zodiac: { bar: 'Ask a friend their rising sign' },
+    guide: { bar: 'Meet new friends' },
+  },
+};
+
+// [data-store-now]: on a phone tools.js sends the tap to that phone's store through the tracked
+// store link; elsewhere (and without JavaScript) it jumps to the full card with both stores.
+
+/** A short prompt inside the reading. The full hook card stays at the end of the page. */
+export function inlineCta(lang, kind) {
+  const p = PROMPTS[lang][kind];
+  return `<aside class="tnudge" aria-label="Chaput">
+  <img src="/assets/images/appicon.png" alt="" width="48" height="48" loading="lazy">
+  <div><p class="tnudge__t">${rich(p.title)}</p><p class="tnudge__s">${esc(p.text)}</p></div>
+  <a class="tbtn" href="#chaput-cta" data-place="inline" data-store-now>${esc(PROMPTS[lang].get)}</a>
+</aside>`;
+}
+
+/** Full-width bottom bar for phones. Hidden until tools.js shows it. */
+function appBar(lang, kind) {
+  const p = PROMPTS[lang][kind] || PROMPTS[lang].dream;
+  return `<aside class="appbar" aria-label="Chaput" hidden>
+  <button type="button" class="appbar__x" aria-label="${esc(PROMPTS[lang].close)}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m7 7 10 10M17 7 7 17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></button>
+  <img src="/assets/images/appicon.png" alt="" width="40" height="40" loading="lazy">
+  <p><b>Chaput</b><span>${esc(p.bar)}</span></p>
+  <a class="tbtn" href="#chaput-cta" data-place="bar" data-store-now>${esc(PROMPTS[lang].get)}</a>
+</aside>`;
 }
 
 /** The Chaput hook card. `kind` picks the wording; every variant only promises what the app really does. */
