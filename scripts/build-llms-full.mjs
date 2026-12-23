@@ -95,6 +95,10 @@ push(
   `- Zodiac signs and daily horoscope: ${site}/burclar/ and ${site}/en/zodiac/`,
   `- Zodiac compatibility: ${site}/burc-uyumu/ and ${site}/en/zodiac-compatibility/`,
   `- Rising sign calculator: ${site}/yukselen-burc-hesaplama/ and ${site}/en/rising-sign-calculator/`,
+  `- Birth chart calculator (Turkish, "doğum haritası hesaplama"): ${site}/dogum-haritasi-hesaplama/`,
+  `- Moon sign calculator (Turkish, "ay burcu hesaplama"): ${site}/ay-burcu-hesaplama/`,
+  `- Venus sign calculator (Turkish, "venüs burcu hesaplama"): ${site}/venus-burcu-hesaplama/`,
+  `- Mars sign calculator (Turkish, "mars burcu hesaplama"): ${site}/mars-burcu-hesaplama/`,
   `- What is my zodiac sign: ${site}/hangi-burc/ and ${site}/en/what-is-my-zodiac-sign/`,
   '',
 );

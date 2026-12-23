@@ -1,6 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url>
+<loc>https://chaput.app/ay-burcu-hesaplama/</loc>
+<lastmod>2026-12-23</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
 <loc>https://chaput.app/burc-uyumu/</loc>
 <lastmod>2026-12-10</lastmod>
 <changefreq>monthly</changefreq>
@@ -548,6 +554,12 @@
 </url>
 <url>
 <loc>https://chaput.app/burclar/yengec-burcu/</loc>
+<lastmod>2026-12-23</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://chaput.app/dogum-haritasi-hesaplama/</loc>
 <lastmod>2026-12-23</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
@@ -1119,6 +1131,18 @@
 <url>
 <loc>https://chaput.app/hangi-burc/</loc>
 <lastmod>2026-12-07</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://chaput.app/mars-burcu-hesaplama/</loc>
+<lastmod>2026-12-23</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.7</priority>
+</url>
+<url>
+<loc>https://chaput.app/venus-burcu-hesaplama/</loc>
+<lastmod>2026-12-23</lastmod>
 <changefreq>monthly</changefreq>
 <priority>0.7</priority>
 </url>

@@ -49,6 +49,10 @@ Chaput publishes a free bilingual dream dictionary with nearly 2,000 dream symbo
 - Zodiac signs (English): https://chaput.app/en/zodiac/
 - Zodiac compatibility: https://chaput.app/burc-uyumu/ and https://chaput.app/en/zodiac-compatibility/
 - Rising sign calculator: https://chaput.app/yukselen-burc-hesaplama/ and https://chaput.app/en/rising-sign-calculator/
+- Birth chart calculator (Turkish, "doğum haritası hesaplama"): https://chaput.app/dogum-haritasi-hesaplama/
+- Moon sign calculator (Turkish, "ay burcu hesaplama"): https://chaput.app/ay-burcu-hesaplama/
+- Venus sign calculator (Turkish, "venüs burcu hesaplama"): https://chaput.app/venus-burcu-hesaplama/
+- Mars sign calculator (Turkish, "mars burcu hesaplama"): https://chaput.app/mars-burcu-hesaplama/
 - What is my zodiac sign: https://chaput.app/hangi-burc/ and https://chaput.app/en/what-is-my-zodiac-sign/
 
 Full version with every FAQ: https://chaput.app/llms-full.txt

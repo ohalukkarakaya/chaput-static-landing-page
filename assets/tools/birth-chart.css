@@ -1,0 +1,65 @@
+/* Birth chart, Moon, Venus and Mars pages. Loaded after tools.css. */
+.bform__date { display: grid; grid-template-columns: 0.8fr 1.2fr 1fr; gap: 10px; }
+.zcalc select, .zcalc input { width: 100%; min-width: 0; }
+.zcalc .bform__check { display: flex; align-items: center; gap: 10px; min-height: 44px; font-weight: 400; font-size: 15px; cursor: pointer; }
+.zcalc .bform__check input { width: 22px; height: 22px; flex: none; margin: 0; padding: 0; accent-color: var(--accent); }
+.zcalc .bform__date select { padding: 0 8px 0 10px; }
+.zcalc input:disabled { opacity: 0.45; }
+.bform__error { color: #a3261b; font-size: 15px; }
+.bout:focus { outline: none; }
+.bout { scroll-margin-top: calc(var(--top) + 12px); }
+.bout > * + * { margin-top: 14px; }
+.bcard { padding: clamp(18px, 3.5vw, 30px); border-radius: 26px; background: #fff; box-shadow: var(--card-shadow); }
+.bcard h3 { font-size: clamp(20px, 2.4vw, 25px); margin-bottom: 12px; }
+.bcard > p { font-size: 15.5px; line-height: 1.6; color: var(--ink-2); }
+.bcard > p + p { margin-top: 10px; }
+.bwheel { display: block; width: 100%; max-width: 560px; height: auto; margin: 0 auto 12px; }
+.bcard--wheel { padding-left: 10px; padding-right: 10px; }
+.bcard--wheel > :not(svg) { padding-left: 8px; padding-right: 8px; }
+.btable { overflow-x: auto; }
+.btable table { width: 100%; border-collapse: collapse; font-size: 15px; font-variant-numeric: tabular-nums; }
+.btable th, .btable td { text-align: left; padding: 10px 8px 10px 0; border-bottom: 1px solid var(--line); vertical-align: baseline; }
+.btable tr:last-child > * { border-bottom: 0; }
+.btable thead th { font-size: 13px; font-weight: 500; color: var(--ink-2); }
+.btable tbody th { font-weight: 500; }
+.btable small { display: block; font-size: 12.5px; font-weight: 400; color: var(--ink-2); }
+.btable a { text-decoration: none; }
+.btable a:hover { text-decoration: underline; text-underline-offset: 3px; }
+.btable--years { margin-top: 18px; }
+.btable--years td { line-height: 1.7; }
+.btable--years b { font-weight: 500; }
+.bbars { display: grid; gap: 10px; margin: 0 0 14px; }
+.bbars div { display: grid; grid-template-columns: 74px 1fr 24px; align-items: center; gap: 10px; font-size: 15px; }
+.bbars i { height: 10px; border-radius: 5px; background: color-mix(in srgb, var(--bg) 70%, white); overflow: hidden; }
+.bbars i::before { content: ''; display: block; height: 100%; width: calc(var(--n) * 10%); border-radius: inherit; background: var(--accent); }
+.bbars b { font-weight: 500; text-align: right; }
+.basp { list-style: none; margin: 0; padding: 0; }
+.basp li { padding: 12px 0; border-top: 1px solid var(--line); font-size: 15.5px; line-height: 1.55; }
+.basp li:first-child { border-top: 0; padding-top: 0; }
+.basp b { display: block; font-weight: 500; }
+.bacts { display: flex; flex-wrap: wrap; gap: 10px; }
+.bacts .tbtn { flex: 1 1 200px; }
+.tbtn--line { background: #fff; color: var(--ink); box-shadow: inset 0 0 0 1px var(--line); }
+@media (hover: hover) { .tbtn--line:hover { color: #fff; } }
+.zres .bwhen { margin-top: 12px; font-size: 14.5px; }
+.zres__trio--two { grid-template-columns: repeat(2, 1fr); }
+.bdefs { margin: 0; }
+.bdefs div { display: grid; grid-template-columns: 190px 1fr; gap: 4px 18px; padding: 12px 0; border-bottom: 1px solid var(--line); font-size: 16px; line-height: 1.55; }
+.bdefs dt { font-weight: 500; }
+.bdefs dd { margin: 0; color: var(--ink-2); }
+.dsec p + .bdefs { margin-top: 14px; }
+.bsigns { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 12px; }
+.bsigns section { padding: 20px 22px; border-radius: 20px; background: rgba(255, 255, 255, 0.6); scroll-margin-top: calc(var(--top) + 16px); }
+.bsigns h3 { font-size: 19px; margin-bottom: 8px; }
+.bsigns h3 a { text-decoration: none; }
+.bsigns p { font-size: 15.5px; line-height: 1.6; }
+.bsigns b { font-weight: 500; }
+@media (max-width: 640px) {
+  .zres__trio { grid-template-columns: repeat(3, 1fr); }
+  .zres__trio--two { grid-template-columns: repeat(2, 1fr); }
+  .zres__trio div { padding: 12px 10px; }
+  .zres__trio dt { letter-spacing: 0; text-transform: none; font-size: 13px; }
+  .zres__trio dd { font-size: 17px; }
+  .bdefs div { grid-template-columns: 1fr; }
+}
+.bcard > p + .tfaq { margin-top: 14px; }

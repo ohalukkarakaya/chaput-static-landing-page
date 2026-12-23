@@ -139,7 +139,7 @@ for (const file of pageFiles) {
     if (alternates.get(lang) !== canonical) fail(scope, 'missing self-referencing hreflang');
     // Guides are written separately per language, so an article has no translation to pair with.
     // The friendship test exists only in Turkish.
-    if (!/\/(harf|letter)\//.test(canonical) && !/\/(rehber|en\/guides)\/[^/]+\/$/.test(canonical) && !canonical.includes('/arkadaslik-testi/') && (!alternates.has('en') || !alternates.has('tr'))) fail(scope, 'missing language pair');
+    if (!/\/(harf|letter)\//.test(canonical) && !/\/(rehber|en\/guides)\/[^/]+\/$/.test(canonical) && !canonical.includes('/arkadaslik-testi/') && !/\/(dogum-haritasi|ay-burcu|venus-burcu|mars-burcu)-hesaplama\/$/.test(canonical) && (!alternates.has('en') || !alternates.has('tr'))) fail(scope, 'missing language pair');
     localizedTools.set(canonical, { lang, alternates });
   }
 

@@ -137,7 +137,7 @@ function page(c, other) {
     title: 'Test, rüya ve burçlar', cards: [
       ['letterbox','Seni en iyi kim tanıyor?', 'Kendinle ilgili 10 soruyu cevapla, linki arkadaşlarına gönder. Kaçını bildiklerini gör.', '/arkadaslik-testi/', 'Arkadaşlık testi hazırla', '/arkadaslik-testi/sorular/', 'Soruları gör'],
       ['moonpillow','Rüyanda ne gördün?', 'Aklında kalan bir ayrıntıyı ara. Belki bir yılan, belki de sana mesaj atan bir kedi.', '/ruya-tabirleri/', 'Sözlüğü aç', '/ruya-yorumla/', 'Rüyamı yorumla'],
-      ['zodiacwheel','Sizin burçlar ne diyor?', 'Bugünün yorumunu oku ya da en yakın arkadaşınla ne kadar anlaştığınıza bak.', '/burclar/', 'Burcumu seç', '/burc-uyumu/', 'Uyumumuza bak'],
+      ['zodiacwheel','Sizin burçlar ne diyor?', 'Bugünün yorumunu oku ya da doğum haritanı çıkar, gezegenlerinin hangi burçta olduğunu gör.', '/burclar/', 'Burcumu seç', '/dogum-haritasi-hesaplama/', 'Doğum haritamı çıkar'],
     ],
   } : {
     title: 'Dreams and zodiac signs', cards: [

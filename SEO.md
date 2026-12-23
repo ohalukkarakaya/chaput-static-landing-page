@@ -159,6 +159,8 @@ node scripts/build-content-pages.mjs
 node scripts/data/validate-dreams.mjs
 node scripts/build-dreams.mjs
 node scripts/build-zodiac.mjs
+node scripts/build-birth-chart.mjs
+node scripts/test-birth-chart.mjs
 node scripts/build-sitemap.mjs
 node scripts/seo-smoke-test.mjs
 ```

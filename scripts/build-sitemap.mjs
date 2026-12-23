@@ -74,7 +74,7 @@ const sections = {
   'sitemap-ruya-tabirleri.xml': /^https:\/\/chaput\.app\/(ruya-tabirleri|ruya-yorumla)\//,
   'sitemap-dream-meaning.xml': /^https:\/\/chaput\.app\/en\/(dream-meaning|dream-interpreter)\//,
   'sitemap-rehber.xml': /^https:\/\/chaput\.app\/(rehber|en\/guides)\//,
-  'sitemap-burclar.xml': /^https:\/\/chaput\.app\/(burclar|burc-uyumu|yukselen-burc-hesaplama|hangi-burc|en\/zodiac|en\/zodiac-compatibility|en\/rising-sign-calculator|en\/what-is-my-zodiac-sign)\//,
+  'sitemap-burclar.xml': /^https:\/\/chaput\.app\/(burclar|burc-uyumu|yukselen-burc-hesaplama|dogum-haritasi-hesaplama|ay-burcu-hesaplama|venus-burcu-hesaplama|mars-burcu-hesaplama|hangi-burc|en\/zodiac|en\/zodiac-compatibility|en\/rising-sign-calculator|en\/what-is-my-zodiac-sign)\//,
 };
 for (const [name, pattern] of Object.entries(sections)) {
   const blocks = [...urls].sort().filter((u) => pattern.test(u)).map((u) => urlBlock(u));
