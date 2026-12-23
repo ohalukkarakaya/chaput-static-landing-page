@@ -85,6 +85,18 @@ push(
 );
 
 push(
+  '## Which member are you? quizzes (Turkish)',
+  '',
+  'Free, unofficial Turkish personality quizzes about four pop groups, 7 to 9 questions each. No sign-up. Answers stay in the browser and are not sent to a server. Chaput is not affiliated with the groups.',
+  '',
+  `- Which Manifest member are you (Turkish, "hangi Manifest kızısın"): ${site}/hangi-manifest-kizisin/`,
+  `- Which AURA member are you (Turkish, "hangi Aura kızısın"): ${site}/hangi-aura-kizisin/`,
+  `- Which CRUSH member are you (Turkish, "hangi Crush üyesisin"): ${site}/hangi-crush-uyesisin/`,
+  `- Which BLACKPINK member are you (Turkish, "hangi Blackpink üyesisin"): ${site}/hangi-blackpink-uyesisin/`,
+  '',
+);
+
+push(
   '## Free tools: dream dictionary and zodiac',
   '',
   'A free bilingual dream dictionary with nearly 2,000 dream symbols. Every article gives the common reading, what the dream may say about feelings and daily life, the scenes people remember most and common questions. Readings are secular, drawn from psychology, everyday life and Turkish folk culture, and never predict the future.',

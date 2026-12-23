@@ -90,6 +90,8 @@ const demo = packs[0].q[1];
     <p>Yakın arkadaş grubunda en çok kanka testi ve komik test işe yarar. Herkes kendi testini hazırlarsa sırayla çözebilirsiniz. Yan yanaysanız “Bu telefonda çözdür” düğmesine basıp telefonu arkadaşına vermen yeterli.</p></section>
   <section class="dsec"><h2>Sık sorulanlar</h2><div class="tfaq">${faqs.map(([q, a]) => `<details class="faq-item"><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('')}</div></section>
   <nav class="dsec" aria-label="Arkadaşlarınla yapabileceğin başka şeyler"><h2>Arkadaşlarınla yapabileceğin başka şeyler</h2><ul class="dlinks">
+    <li><a href="/hangi-manifest-kizisin/">Hangi Manifest kızısın?</a></li><li><a href="/hangi-aura-kizisin/">Hangi AURA kızısın?</a></li>
+    <li><a href="/hangi-crush-uyesisin/">Hangi CRUSH üyesisin?</a></li><li><a href="/hangi-blackpink-uyesisin/">Hangi BLACKPINK üyesisin?</a></li>
     <li><a href="/burc-uyumu/">Burç uyumunuza bakın</a></li><li><a href="/rehber/arkadaslarla-yapilacak-seyler/">Kız kıza yapılacak 50 eğlenceli şey</a></li>
     <li><a href="/rehber/pijama-partisi-fikirleri/">Pijama partisi fikirleri</a></li><li><a href="/rehber/arkadasa-dogum-gunu-surprizi/">Arkadaşa doğum günü sürprizi</a></li>
     <li><a href="/rehber/16-kisilik-tipi/">16 kişilik tipi</a></li><li><a href="/rehber/nasil-arkadas-edinilir/">Nasıl arkadaş edinilir?</a></li></ul></nav>

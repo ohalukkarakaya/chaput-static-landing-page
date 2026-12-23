@@ -138,8 +138,8 @@ for (const file of pageFiles) {
       .map(([, language, url]) => [language, url]));
     if (alternates.get(lang) !== canonical) fail(scope, 'missing self-referencing hreflang');
     // Guides are written separately per language, so an article has no translation to pair with.
-    // The friendship test exists only in Turkish.
-    if (!/\/(harf|letter)\//.test(canonical) && !/\/(rehber|en\/guides)\/[^/]+\/$/.test(canonical) && !canonical.includes('/arkadaslik-testi/') && !/\/(dogum-haritasi|ay-burcu|venus-burcu|mars-burcu)-hesaplama\/$/.test(canonical) && (!alternates.has('en') || !alternates.has('tr'))) fail(scope, 'missing language pair');
+    // The friendship test and the “which member are you” tests exist only in Turkish.
+    if (!/\/(harf|letter)\//.test(canonical) && !/\/(rehber|en\/guides)\/[^/]+\/$/.test(canonical) && !canonical.includes('/arkadaslik-testi/') && !/\/hangi-(manifest-kizisin|aura-kizisin|crush-uyesisin|blackpink-uyesisin)\/$/.test(canonical) && !/\/(dogum-haritasi|ay-burcu|venus-burcu|mars-burcu)-hesaplama\/$/.test(canonical) && (!alternates.has('en') || !alternates.has('tr'))) fail(scope, 'missing language pair');
     localizedTools.set(canonical, { lang, alternates });
   }
 

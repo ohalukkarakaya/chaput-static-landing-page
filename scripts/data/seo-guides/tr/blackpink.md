@@ -73,6 +73,8 @@ Lisa'nın tam adı Lalisa Manobal (sık aranan yazımıyla Manoban) ve grubun Ta
 
 Lisa, hem Tayland'da hem dünya genelinde çok sevilen bir isim. Rap tarzı hızlı ve net, dans hareketleri keskin. Bir BLACKPINK konserinde sahnenin en hareketli bölümlerinin çoğunda onu görürsün.
 
+Hangisine benzediğini merak ediyorsan 8 soruluk [Hangi BLACKPINK üyesisin?](/hangi-blackpink-uyesisin/) testini çöz.
+
 ## Gruptaki roller: kim ne yapıyor?
 
 K-pop gruplarında roller genellikle şu başlıklar altında anılır: ana vokal, lider vokal, ana rapçi, ana dansçı, görsel ve maknae (en küçük üye). BLACKPINK'te bu rollerin dağılımı hayran topluluğunda sık tartışılır, ama genel kabul görmüş bir rol dağılımı var.

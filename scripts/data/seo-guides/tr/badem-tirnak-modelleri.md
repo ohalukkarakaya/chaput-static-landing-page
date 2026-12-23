@@ -3,13 +3,15 @@ id: T12
 lang: tr
 slug: /rehber/badem-tirnak-modelleri/
 h1: "Badem Tırnak Modelleri: Eli İnce Gösteren 30 Tasarım"
-seo_title: "Badem Tırnak Modelleri: 30 Şık Tasarım Fikri"
-meta_description: "Badem tırnak modelleri: kısa ve uzun badem şekli için sade, French, parlak ve desenli 30 tasarım. Hangi renk ve nail art eli inceltir, burada."
+seo_title: "Badem Tırnak Modelleri 2026: Kısa ve Uzun 30 Tasarım"
+meta_description: "Badem tırnak modelleri: kısa ve uzun badem için sade, French, kalıcı oje, jel ve desenli 30 tasarım. Eli ince gösteren renkler ve doğru uzunluk burada."
 primary_keywords:
   - badem tırnak modelleri
   - kısa badem tırnak modelleri
   - badem nail art
   - badem protez tırnak modelleri
+  - badem tırnak kalıcı oje modelleri
+  - kısa badem jel tırnak
 internal_links:
   - slug: /rehber/tirnak-modelleri/
     anchor: tırnak modelleri rehberimize
@@ -57,6 +59,7 @@ image_briefs:
     description: Kütikül yağı sürülen ve eğelenen badem tırnak bakım anı
     alt: Badem tırnak bakımı ve kütikül yağı uygulaması
 needs_verification: []
+updated: "2026-12-23"
 cta_hook: "Yeni tırnaklarını kime göstereceksin?"
 cta_sub: Yeni tasarımını paylaş ya da salona birlikte gideceğin kızı bul. Ücretsiz indir.
 ---
@@ -148,7 +151,18 @@ Protez tırnak ve jel uygulamasında badem form, ustanın elinden çıkan simetr
 
 Protez tırnağı kendi başına çıkarmaya çalışmak tırnağa zarar verir. Çıkarma işlemini salonda yaptırmak ve ardından tırnaklara birkaç gün dinlenme vermek daha sağlıklıdır.
 
-Tasarım seçmek bir yana, bir de onu birlikte yapacak ya da gösterecek biri olması işi eğlenceli hale getirir. Yeni badem tasarımını sevdiğin kızlarla paylaşmak ya da salon günü için yanında gelecek birini bulmak istiyorsan, Chaput'ta herkesin kendine ait bir ağacı var. Tek cümlelik bir chaput bağlayarak tasarımını gösterebilirsin. Salon planı için bir etkinlik ilanı da açabilirsin, ilanını kimlerin göreceğini sen seçersin.
+## Badem tırnak kalıcı oje modelleri
+
+Kendi tırnağın yeterince uzunsa badem şekli için protez gerekmez. Tırnağı badem formunda eğeleyip üzerine kalıcı oje sürdürebilirsin. Şu tasarımlar kalıcı ojeyle iyi durur:
+
+- **Süt beyazı ya da şeffaf pembe:** Tırnak uzadıkça dipteki boşluk az belli olur.
+- **İnce beyaz French:** Badem ucun kıvrımını ortaya çıkarır.
+- **Kedi gözü bordo ya da yeşil:** Tek renkle bile hareketli görünür.
+- **Pembe beyaz ombre:** Sade ama özenli bir görünüm ister, geçişi salonda yaptırmak daha kolaydır.
+
+## Kısa badem jel tırnak
+
+Tırnağın çabuk kırılıyorsa kısa badem formunu jelle güçlendirmek iyi bir çözüm. Ucu parmağından yalnızca biraz uzun bırak ve jelin ince uygulanmasını iste. Kalın jel, kısa bademin zarif çizgisini bozar. Renk olarak şeffaf pembe, süt beyazı ve nude en güvenli başlangıç.
 
 ## Badem tırnağın bakımı ve dayanıklılığı
 
@@ -173,6 +187,10 @@ Hemen hemen her el yapısına yakışır. Kısa ve dolgun parmaklarda uzatıcı 
 ### Kısa badem tırnak modelleri nasıl yapılır?
 
 Doğal tırnağın serbest kenarını çok uzatmadan, kenarları hafifçe içe doğru eğeleyip ucu yuvarlak bırakırsın. Tırnağın yeterince uzun değilse protez ya da jel uzatma ile kısa badem formu verilebilir.
+
+### Badem tırnağa kalıcı oje sürülür mü?
+
+Sürülür. Kendi tırnağın badem formu verecek kadar uzunsa protez yaptırmadan kalıcı oje kullanabilirsin. Tırnağın kısa ya da çabuk kırılıyorsa jelle güçlendirmek daha uygun olur.
 
 ### Badem ile oval tırnak arasındaki fark nedir?
 

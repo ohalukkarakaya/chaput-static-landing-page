@@ -3,6 +3,7 @@
 //   English: /en/guides/ (hub) and /en/guides/<slug>/
 // Each article is Markdown with a small YAML frontmatter (see scripts/data/seo-guides/README.md).
 // <!-- CTA:inline --> and <!-- CTA:end --> become download boxes built from cta_hook / cta_sub.
+// An optional `updated: YYYY-MM-DD` line sets the shown date and dateModified after a real content change.
 // Image placeholders are skipped until real images exist. Links to /ilan/ and /en/listings/
 // pages are checked live; a city page that returns 404 falls back to the listings hub.
 // Run: node scripts/build-guides.mjs   (node 20+)
@@ -274,10 +275,10 @@ async function linkTarget(href, lang) {
 }
 
 // ---------- pages ----------
-const dateLabel = (lang) => new Intl.DateTimeFormat(lang === 'tr' ? 'tr-TR' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(PUBLISHED));
+const dateLabel = (lang, date) => new Intl.DateTimeFormat(lang === 'tr' ? 'tr-TR' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(date));
 const ogImage = (lang) => `${site}/assets/home/og-${lang}.png`;
 const footTools = (lang) => lang === 'tr'
-  ? [['/rehber/', 'Tüm rehberler'], ['/arkadaslik-testi/', 'Arkadaşlık testi'], ['/ilan/etkinlik/', 'Etkinlik ilanları'], ['/ilan/kiz-ev-arkadasi/', 'Kız ev arkadaşı ilanları'], ['/ruya-tabirleri/', 'Rüya tabirleri'], ['/burclar/', 'Burçlar']]
+  ? [['/rehber/', 'Tüm rehberler'], ['/arkadaslik-testi/', 'Arkadaşlık testi'], ['/hangi-manifest-kizisin/', 'Hangi Manifest kızısın?'], ['/ilan/etkinlik/', 'Etkinlik ilanları'], ['/ilan/kiz-ev-arkadasi/', 'Kız ev arkadaşı ilanları'], ['/ruya-tabirleri/', 'Rüya tabirleri'], ['/burclar/', 'Burçlar']]
   : [['/en/guides/', 'All guides'], ['/en/listings/events/', 'Event listings'], ['/en/listings/female-roommates/', 'Female roommate listings'], ['/en/dream-meaning/', 'Dream meanings'], ['/en/zodiac/', 'Zodiac']];
 const shell = (lang) => ({ theme: 'guide', css: CSS, nav: UI[lang].nav, footTools: UI[lang].footTools, tools: footTools(lang), disclaimer: UI[lang].disclaimer });
 const titleHtml = (s) => esc(s).replace(/\*([^*]+)\*/g, '<em>$1</em>');
@@ -322,7 +323,7 @@ ${c.html}
 <header class="ghead">
   <p class="eyebrow">${esc(CLUSTERS[a.lang][cluster]?.[0] || t.hub)}</p>
   <h1>${esc(a.h1)}</h1>
-  <p class="gdate">${esc(t.updated + dateLabel(a.lang))}</p>
+  <p class="gdate">${esc(t.updated + dateLabel(a.lang, a.updated || PUBLISHED))}</p>
 </header>
 <div class="gbody">
 ${bodyHtml}
@@ -333,7 +334,7 @@ ${related.length ? `<nav class="dsec grelated" aria-label="${esc(t.related)}"><h
     c.schema,
     {
       '@type': 'Article', headline: a.h1, description: a.meta_description, inLanguage: a.lang,
-      datePublished: PUBLISHED, dateModified: PUBLISHED, mainEntityOfPage: site + a.slug,
+      datePublished: PUBLISHED, dateModified: a.updated || PUBLISHED, mainEntityOfPage: site + a.slug,
       author: organization, publisher: organization, keywords: (a.primary_keywords || []).join(', '),
       image: hero ? { '@type': 'ImageObject', url: hero, width: imgs[0].w, height: imgs[0].h } : { '@type': 'ImageObject', url: ogImage(a.lang), width: 1200, height: 630 },
     },

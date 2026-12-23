@@ -3,8 +3,8 @@ id: T15
 lang: tr
 slug: /rehber/wattpad-kitap-onerileri/
 h1: "Wattpad Kitap Önerileri: Wattpad'den Çıkan En Sevilen Kitaplar"
-seo_title: "Wattpad Kitap Önerileri: Wattpad'den Çıkan Kitaplar"
-meta_description: Wattpad'de başlayıp kitap olarak basılan romanlar. Türk ve yabancı yazarlardan türlere göre 20 gerçek öneri, kısa konuları ve kitapçıda nasıl bulacağın.
+seo_title: "Wattpad Kitap Önerileri: Kitap Olan 20 Hikâye ve Türleri"
+meta_description: "Wattpad'de başlayıp kitap olan 20 hikâye: aşk, fantastik, gerilim ve gençlik. Kısa konuları, serinin kaç kitap sürdüğü ve nereden bulacağın."
 primary_keywords:
   - wattpad kitap önerileri
   - wattpad kitapları
@@ -31,6 +31,7 @@ image_briefs:
     description: "Özgün çizim: gece bir okul koridorunda el feneriyle ilerleyen üç genç siluet, duvarda gölgeler. Şiddet ya da silah öğesi yok."
     alt: Gece okul koridorunda el feneriyle ilerleyen gençler illüstrasyonu
 needs_verification: []
+updated: "2026-12-23"
 cta_hook: "Okuduğun kitabı konuşacak kızlar mı arıyorsun?"
 cta_sub: Her profil kişiye özel bir ağaç, her söz ağaca bağlanan bir chaput. Ücretsiz indir.
 ---
@@ -118,6 +119,25 @@ Chaput'ta her profil kişiye özel üç boyutlu bir ağaç ve birine bir şey s�
 
 <!-- CTA:inline -->
 
+## Seri Kaç Kitap Sürüyor?
+
+Uzun bir seriye başlamak istemeyenler için listedeki kitapların basılı cilt sayılarını topladık. Kısa bir şey arıyorsan üstten başla.
+
+| Kitap | Basılı cilt |
+|---|---|
+| Bir Kavanoz Aşk | 2 |
+| 4N1K | 2 |
+| Paralel Odalar Teorisi | 2 |
+| Operatöre Bağlanıyorsunuz | 3 |
+| Lacivert | 3 (Lacivert, Safir, Amber) |
+| Yabancı | 3 (Şahmeran, Veyl, Elyel) |
+| Gözlük | En az 3 |
+| Kötü Çocuk | 4 |
+| Karantina | 5 |
+| Av Dönencesi | En az 6 |
+
+Tek kitapta biten bir hikâye istiyorsan Sevgili Limon Çiçeği'ne bakabilirsin, bu yazıyı güncellerken bir devam kitabına rastlamadık. Yeni ciltler çıkabildiği için satın almadan önce yayınevinin sayfasını kontrol et.
+
 ## Fanfic Kökenli Kitaplar
 
 Wattpad'in en sevilen türlerinden biri de hayran kurgusu, yani sevilen bir şarkıcının, grubun ya da kitabın evreninden yola çıkan hikâyeler. Türün ne olduğunu merak ediyorsan [fanfic nedir](/rehber/fanfic-nedir/) yazısına bakabilirsin. Bu türden kitaplaşan iki bilinen örnek var.
@@ -169,6 +189,10 @@ Bu kitapların ortak bir yanı var: hepsi bir gencin telefonunda ya da bilgisaya
 ### Wattpad'den çıkan en ünlü kitap hangisi?
 
 Dünyada en bilinen örnek Anna Todd'un After serisi. Ancak seri yetişkin okurlara yönelik. Gençler için The Kissing Booth ve Walter Erkekleriyle Hayatım daha uygun, ikisi de dizi ya da film olarak uyarlandı. Türkiye'de ise Kötü Çocuk, Karantina ve 4N1K en çok konuşulan Wattpad kökenli kitaplar arasında.
+
+### Kısa Wattpad serileri hangileri?
+
+Bu listede Bir Kavanoz Aşk, 4N1K ve Paralel Odalar Teorisi iki kitaplık seriler. Lacivert, Yabancı ve Operatöre Bağlanıyorsunuz üçer kitap. Karantina beş, Av Dönencesi ise en az altı kitapla listenin uzun serileri.
 
 ### Wattpad kitapları nereden alınır?
 

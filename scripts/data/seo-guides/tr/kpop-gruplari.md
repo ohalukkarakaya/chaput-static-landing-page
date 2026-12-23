@@ -2,13 +2,14 @@
 id: "T01"
 lang: "tr"
 slug: "/rehber/kpop-gruplari/"
-h1: "K-pop Grupları: 2026'nın En Popüler 30 Grubu ve Üyeleri"
-seo_title: "Kpop Grupları 2026: En Popüler 30 Grup ve Üyeleri"
-meta_description: "Kpop grupları rehberi: 30 popüler kız ve erkek grubun çıkış yılı, şirketi, üye sayısı ve başlangıç için iki şarkı. Hangi gruptan başlayacağını da bul."
+h1: "K-pop Grupları ve Üyeleri: Kız, Erkek ve Yeni Gruplar (2026)"
+seo_title: "Kpop Grupları ve Üyeleri 2026: Kız, Erkek, Yeni Gruplar"
+meta_description: "Kpop grupları tek listede: 30 popüler kız ve erkek grubu, üyelerinin isimleri, çıkış yılı ve iki şarkı. 2025 ve 2026'da çıkan yeni gruplar da burada."
 primary_keywords: ["kpop grupları", "kpop grubu"]
 internal_links: [{slug: "/rehber/kpop-baslangic-rehberi/", anchor: "K-pop'a nereden başlanır rehberimiz"}, {slug: "/rehber/bts-uyeleri/", anchor: "BTS üyelerini tek tek anlattığımız yazı"}, {slug: "/rehber/blackpink/", anchor: "BLACKPINK üyeleri ve grup hakkında her şey"}, {slug: "/rehber/kore-dizi-onerileri/", anchor: "en iyi Kore dizileri listemiz"}]
 image_briefs: [{placement: "H1 altı, kapak", description: "Kendi üretimimiz illüstrasyon: renkli lightstick'ler tutan, yüzleri görünmeyen bir grup genç kadın silueti, konser ışıkları arka planda. Gerçek idol, logo ya da albüm kapağı yok.", alt: "Konserde lightstick tutan kpop hayranı kızlar illüstrasyonu"}, {placement: "Kpop nesilleri bölümü", description: "Özgün infografik: 2. nesilden 5. nesle uzanan zaman çizelgesi, her nesil için yalnızca yıl aralığı ve bu yazıdaki örnek grup adları düz metin olarak. Grup logosu kullanılmaz.", alt: "Kpop nesilleri zaman çizelgesi infografiği"}, {placement: "Yeni başlayanlar bölümü", description: "Özgün illüstrasyon: kulaklıklı bir kız telefonunda çalma listesi oluşturuyor, ekranda isimsiz şarkı kartları. Gerçek uygulama arayüzü ya da marka yok.", alt: "Kpop çalma listesi hazırlayan kız illüstrasyonu"}]
 needs_verification: []
+updated: "2026-12-23"
 cta_hook: "Bias'ını konuşacak kızlar mı arıyorsun?"
 cta_sub: "Profilin üç boyutlu bir ağaç. Aynı grubu seven bir kızın ağacına tek cümlelik bir chaput bağla. Ücretsiz."
 ---
@@ -19,6 +20,37 @@ Kpop grupları, Güney Kore'de müzik şirketlerinin yıllarca eğittiği, şark
 Listeyi baştan sona okumak zorunda değilsin. İçine en çok hangi tarz siniyorsa oradan başla. Yazının sonunda da "ben hangi gruptan başlamalıyım" sorusuna kısa bir yol haritası var.
 
 Küçük bir not: Kpop'ta kadrolar sık değişir. Üyeler askere gider, sözleşmeler biter, bazı üyeler ayrılır. Aşağıdaki üye sayıları grubun bilinen kadrosunu yansıtır. Güncel durumu grubun resmi hesaplarından kontrol etmeni öneririz.
+
+## Kpop grupları ve üyeleri: isim listesi
+
+Aradığın grubun üyelerini hızlıca bulman için kadroları tek tabloda topladık. Grupların hikâyesi ve başlangıç şarkıları tablonun altında.
+
+| Grup | Tür | Üyeler |
+|---|---|---|
+| BLACKPINK | Kız | Jisoo, Jennie, Rosé, Lisa |
+| TWICE | Kız | Nayeon, Jeongyeon, Momo, Sana, Jihyo, Mina, Dahyun, Chaeyoung, Tzuyu |
+| Red Velvet | Kız | Irene, Seulgi, Wendy, Joy, Yeri |
+| MAMAMOO | Kız | Solar, Moonbyul, Wheein, Hwasa |
+| ITZY | Kız | Yeji, Lia, Ryujin, Chaeryeong, Yuna |
+| (G)I-DLE | Kız | Miyeon, Minnie, Soyeon, Yuqi, Shuhua |
+| aespa | Kız | Karina, Giselle, Winter, Ningning |
+| IVE | Kız | Yujin, Gaeul, Rei, Wonyoung, Liz, Leeseo |
+| LE SSERAFIM | Kız | Sakura, Chaewon, Yunjin, Kazuha, Eunchae |
+| NMIXX | Kız | Lily, Haewon, Sullyoon, Bae, Jiwoo, Kyujin |
+| KISS OF LIFE | Kız | Julie, Natty, Belle, Haneul |
+| BABYMONSTER | Kız | Ruka, Pharita, Asa, Ahyeon, Rami, Rora, Chiquita |
+| ILLIT | Kız | Yunah, Minju, Moka, Wonhee, Iroha |
+| BTS | Erkek | RM, Jin, SUGA, j-hope, Jimin, V, Jung Kook |
+| SEVENTEEN | Erkek | S.Coups, Jeonghan, Joshua, Jun, Hoshi, Wonwoo, Woozi, DK, Mingyu, The8, Seungkwan, Vernon, Dino |
+| Stray Kids | Erkek | Bang Chan, Lee Know, Changbin, Hyunjin, Han, Felix, Seungmin, I.N |
+| ATEEZ | Erkek | Hongjoong, Seonghwa, Yunho, Yeosang, San, Mingi, Wooyoung, Jongho |
+| TXT | Erkek | Soobin, Yeonjun, Beomgyu, Taehyun, HueningKai |
+| ENHYPEN | Erkek | Jungwon, Jay, Jake, Sunghoon, Sunoo, Ni-ki |
+| RIIZE | Erkek | Shotaro, Eunseok, Sungchan, Wonbin, Sohee, Anton |
+| BOYNEXTDOOR | Erkek | Sungho, Riwoo, Jaehyun, Taesan, Leehan, Woonhak |
+| TWS | Erkek | Shinyu, Dohoon, Youngjae, Hanjin, Jihoon, Kyungmin |
+
+Hangi üyeye benzediğini merak ediyorsan [Hangi BLACKPINK üyesisin?](/hangi-blackpink-uyesisin/) testini çözebilirsin. Türkiye'deki gruplar için de [Hangi Manifest kızısın?](/hangi-manifest-kizisin/), [Hangi AURA kızısın?](/hangi-aura-kizisin/) ve [Hangi CRUSH üyesisin?](/hangi-crush-uyesisin/) testleri var.
 
 ## Kpop dünyası nasıl işler? Nesiller ve şirketler
 
@@ -237,6 +269,22 @@ Adından da anlaşılacağı gibi "yan komşunun oğulları" havasında, gündel
 
 SEVENTEEN'in şirket arkadaşları. Okul hayatını, ilk heyecanları ve gençliği tazecik bir dille anlatıyorlar. "plot twist" çıkış yılının en çok dinlenen erkek grubu şarkılarından biri oldu.
 
+## Yeni kpop grupları: 2025 ve 2026'da çıkanlar
+
+30 grupluk listenin dışında, son iki yılda çıkan ve adını sık duyacağın gruplar bunlar:
+
+| Grup | Çıkış | Şirket | Tür ve üye sayısı | İlk dinlenecek şarkı |
+|---|---|---|---|---|
+| Hearts2Hearts | Şubat 2025 | SM Entertainment | Kız, 8 | "The Chase" |
+| KiiiKiii | Mart 2025 | Starship Entertainment | Kız, 5 | "I DO ME" |
+| ALLDAY PROJECT | Haziran 2025 | The Black Label | Karma, 5 | "Famous" |
+| CORTIS | Ağustos 2025 | Big Hit Music (HYBE) | Erkek, 5 | "What You Want" |
+| ALPHA DRIVE ONE | Ocak 2026 | WakeOne | Erkek, 8 kişiyle çıktı | "Freak Alarm" |
+| LNGSHOT | Ocak 2026 | More Vision | Erkek, 4 | "Moonwalkin'" |
+| Tuide | Ağustos 2026 | ABD (HYBE) | Kız, 7 | "Sun Kiss" |
+
+aespa ya da Red Velvet seviyorsan Hearts2Hearts, IVE seviyorsan KiiiKiii, BTS ve TXT seviyorsan CORTIS ile başla. Üçü de aynı şirketlerin yeni grupları. ALLDAY PROJECT ise üç kadın ve iki erkek üyesiyle bu listedeki tek karma grup.
+
 ## Kpop'a yeni başlayanlar hangi gruptan başlamalı?
 
 30 grup gördün ve şu an muhtemelen "Peki ben nereden başlayacağım?" diye düşünüyorsun. Tek bir doğru cevap yok, ama sevdiğin müziğe göre bir yol çizebilirsin:
@@ -279,6 +327,10 @@ Dünya çapında en tanınan kpop grupları BTS ve BLACKPINK'tir. Bunları SEVEN
 ### Kpop kız grupları içinde yeni başlayanlara hangisi önerilir?
 
 Yeni başlayanlar için TWICE, BLACKPINK, IVE ve ITZY iyi birer giriş noktası. Şarkıları melodik, nakaratları akılda kalıcı ve klip içerikleri bol. Daha sakin bir şey istersen NewJeans'e de bakabilirsin.
+
+### 2026'da çıkan yeni kpop grupları hangileri?
+
+ALPHA DRIVE ONE ve LNGSHOT Ocak 2026'da, Tuide Ağustos 2026'da çıktı. 2025'te çıkan Hearts2Hearts, KiiiKiii, ALLDAY PROJECT ve CORTIS de hâlâ yeni gruplar arasında sayılıyor.
 
 ### K idol ne demek?
 

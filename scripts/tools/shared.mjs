@@ -98,10 +98,11 @@ const THEMES = {
 
 /**
  * page({ lang, path, alt: {tr, en} paths, title, description, theme, schema: [nodes], body, scripts, ogImage })
+ * colors: { bg, accent, theme } replaces the theme's own colours on that page.
  */
 export function page(o) {
   const t = L[o.lang];
-  const th = THEMES[o.theme || 'dream'];
+  const th = o.colors || THEMES[o.theme || 'dream'];
   const altTr = o.alt?.tr, altEn = o.alt?.en;
   const other = o.lang === 'tr' ? altEn : altTr;
   const otherLang = o.lang === 'tr' ? 'en' : 'tr';
@@ -252,6 +253,7 @@ const HOOKS = {
     wish: { title: 'Dilek ağacından *doğan* uygulama', text: 'Chaput adını Anadolu’daki çaput bağlama geleneğinden alıyor. Uygulamada herkesin bir ağacı var ve arkadaşlarının ağacına dilek yerine tek cümle bağlıyorsun.' },
     zodiac: { title: 'Burcunu bilen *arkadaşlarla* tanış', text: 'Bazen sohbet küçük bir soruyla başlar. Chaput’ta arkadaşının ağacına bir chaput bağla: “Senin yükselen ne?” Cevap gelince o dal ikinizin hikâyesi olur.' },
     friends: { title: 'Arkadaşının ağacına *bir satır yaz*', text: 'Chaput’ta herkesin bir ağacı var. Arkadaşının ağacına tek cümle yazıp bağlıyorsun, cevabı da aynı dalda görüyorsun.' },
+    fans: { title: 'Konsere birlikte gidecek *kız mı arıyorsun?*', text: 'Chaput’ta etkinlik ilanı aç, ilanı yalnızca kadın üyeler görsün. Aynı grubu seven bir kızın ağacına tek cümle yaz, cevabı aynı dalda gelsin.' },
     pair: { title: 'Arkadaşına *uyumunuzu* gönder', text: 'Bu sonucu en çok merak edecek kişi o arkadaşın. Chaput’ta onun ağacına bir chaput bağla, ne düşündüğünü sor.' },
   },
   en: {

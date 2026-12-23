@@ -1,0 +1,43 @@
+/* "Which member are you?" tests. Loaded after tools.css and quiz.css. */
+.fh1 em { color: var(--accent); font-style: normal; }
+.fquiz { margin-top: 18px; padding: clamp(18px, 4vw, 32px); border-radius: 26px; background: #fff; box-shadow: var(--card-shadow); scroll-margin-top: calc(var(--top, 64px) + 12px); }
+.fquiz .qbar p { margin: 0; }
+.fquiz h2.qq { margin: 18px 0; font-size: clamp(24px, 4.6vw, 34px); font-weight: 500; line-height: 1.18; outline: none; text-wrap: balance; }
+.fquiz .qopt { background: color-mix(in srgb, var(--bg) 34%, white); }
+.fquiz .qopt:disabled { cursor: default; }
+.fquiz .qopt.is-picked { background: var(--accent); }
+.fquiz .qback { margin-left: auto; }
+.ffriend { margin: 4px 0 0; padding: 13px 16px; border-radius: 14px; background: #fff; font-size: 16px; font-weight: 500; }
+.ffriend[hidden] { display: none; }
+
+/* result */
+.fres { padding: clamp(24px, 5vw, 40px); border-radius: 20px; background: var(--m); color: #fff; }
+.fres.is-dark { color: var(--ink); }
+.fres p { font-size: 16.5px; line-height: 1.5; }
+.fres h2 { margin: 6px 0 8px; font-size: clamp(46px, 11vw, 88px); line-height: .98; letter-spacing: -.03em; outline: none; overflow-wrap: anywhere; color: inherit; }
+.fres .ftitle { font-size: 21px; font-weight: 700; margin-bottom: 10px; }
+.fbars { list-style: none; margin: 24px 0; padding: 0; display: grid; gap: 10px; }
+.fbars li { display: grid; grid-template-columns: 104px 1fr 48px; align-items: center; gap: 12px; font-size: 15.5px; }
+.fbars b { font-weight: 500; }
+.fbars span { height: 10px; border-radius: 5px; background: rgba(22, 20, 18, .1); overflow: hidden; }
+.fbars i { display: block; height: 100%; border-radius: 5px; background: var(--m); }
+.fbars em { font-style: normal; text-align: right; font-variant-numeric: tabular-nums; }
+.fnear { font-size: 16.5px; line-height: 1.5; }
+.fbars + .fnear { margin-bottom: 20px; }
+.facts { display: grid; gap: 10px; }
+.facts .qlink { justify-self: center; }
+.fquiz .qapp { box-shadow: none; background: color-mix(in srgb, var(--bg) 55%, white); }
+.fstory canvas { display: block; width: min(230px, 62vw); height: auto; margin: 6px auto 16px; border-radius: 20px; }
+
+/* members */
+.fmembers { list-style: none; margin: 26px 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 28px 36px; }
+.fmembers li { border-top: 5px solid var(--m); padding-top: 12px; }
+.fmembers h3 { font-size: 21px; }
+.fmembers p { font-size: 16px; line-height: 1.55; }
+.fmembers .frole { margin: 2px 0 8px; font-size: 14.5px; color: rgba(22, 20, 18, .7); }
+.fmembers b { font-weight: 700; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .fquiz.is-next > :not(.qbar):not(.qprog) { animation: fin .24s ease-out both; }
+  @keyframes fin { from { opacity: 0; transform: translateX(12px); } }
+}

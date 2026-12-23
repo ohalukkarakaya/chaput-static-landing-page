@@ -3,14 +3,16 @@ id: T09
 lang: tr
 slug: /rehber/kisa-tirnak-modelleri/
 h1: "Kısa Tırnak Modelleri: Kısa Tırnağa Yakışan 40 Fikir"
-seo_title: "Kısa Tırnak Modelleri: 40 Sade ve Şık Fikir"
-meta_description: Kısa tırnak modelleri arıyorsan doğru yerdesin. Badem, jel, oje ve nail art ile kısa tırnağa yakışan 40 fikir, şekil ve renk önerileri burada.
+seo_title: "Kısa Tırnak Modelleri 2026: 40 Sade Oje ve Jel Fikri"
+meta_description: "Kısa tırnak modelleri: sade oje renkleri, kalıcı oje, jel, French ve nail art ile 40 fikir. Kısa tırnağı uzun gösteren şekil ve renkler de burada."
 primary_keywords:
   - kısa tırnak modelleri
   - kısa badem tırnak modelleri
   - kısa jel tırnak modelleri
   - kısa tırnak oje modelleri
   - kısa tırnak nail art
+  - kısa tırnak kalıcı oje modelleri
+  - kısa tırnak modelleri sade
 internal_links:
   - slug: /rehber/tirnak-modelleri/
     anchor: tırnak modelleri rehberimize
@@ -61,6 +63,7 @@ image_briefs:
     description: Kütikül yağı sürülen kısa tırnaklı el, yanında eğe ve yağ şişesi.
     alt: Kısa tırnak bakımı için kütikül yağı uygulaması
 needs_verification: []
+updated: "2026-12-23"
 cta_hook: "Yeni tırnaklarını kime göstereceksin?"
 cta_sub: Chaput'ta her profil bir ağaç. Tasarımını tek cümleyle ağacına as, salon planı için ilan aç.
 ---
@@ -69,6 +72,16 @@ cta_sub: Chaput'ta her profil bir ağaç. Tasarımını tek cümleyle ağacına 
 Kısa tırnak modelleri, uzun tırnakla yapılabilen neredeyse her şeyin sade ve günlük hayata uygun halini sunuyor. Doğru şekil, doğru renk ve ölçülü bir desenle kısa tırnak hem bakımlı hem de modern görünür. Bu yazıda kısa badem, kısa kare, oval gibi şekilleri, jel ve oje seçeneklerini, nail art fikirlerini ve bakım ipuçlarını bulacaksın. Listeyi mevsim mevsim, günlük ve özel gün diye ayırdım ki hangi fikrin sana uyduğunu hızlıca görebilesin.
 
 Daha geniş bir bakış istersen [tırnak modelleri rehberimize](/rehber/tirnak-modelleri/) göz atabilirsin. Burada ise yalnızca kısa tırnağa odaklanıyoruz.
+
+Acelen varsa önce şu tabloya bak:
+
+| Ne istiyorsun? | Şekil | Renk ya da desen |
+|---|---|---|
+| Okul ve iş için sade | Oval | Şeffaf pembe, süt kahvesi, sütlü beyaz |
+| Tırnağı uzun göstersin | Kısa badem | Ten rengine yakın tonlar, mikro French |
+| Uzun süre bozulmasın | Yumuşak kare | Kalıcı oje ya da jel, açık tek renk |
+| Özel gün | Oval ya da yumuşak kare | Koyu bordo, klasik kırmızı, kedi gözü |
+| Küçük bir desen | Hepsi | Tek parmakta kalp, nokta ya da ince çizgi |
 
 ## Kısa Tırnak Neden Bu Kadar Popüler?
 
@@ -145,11 +158,22 @@ Kısa tırnak nail art için altın kural: az olsun ama düzgün olsun. Tırnak 
 23. **Folyo ve altın yaprak.** Tırnağın yalnızca bir köşesine ya da ucuna.
 24. **Gradyan uç.** Tırnak ucundan başlayıp yukarı doğru dağılan renk.
 25. **Mermer desen.** İnce çizgilerle taş görünümü, beyaz ya da gri zeminde.
-26. **Çizgili geometrik French.** Klasik French'in yanlış köşeli ya da eğimli bir versiyonu.
+26. **Çizgili geometrik French.** Klasik French'in köşeli ya da eğimli bir versiyonu.
 
 Desen yaparken kural: bir elde en fazla iki ya da üç parmakta desen kullan. Geri kalanı düz bırak. Hem kısa tırnak kalabalık görünmez hem de tasarım nefes alır.
 
 Tırnak sanatına yeni başlıyorsan, önce tek parmakta deneme yap. Beğenmezsen kolayca çıkarırsın, beğenirsen diğer parmaklara yayarsın.
+
+## Kısa Tırnak Kalıcı Oje Modelleri
+
+Kalıcı oje, lamba altında kuruyan ve normal ojeden daha uzun süre parlak kalan bir oje türü. Tırnağı uzatmaz, bu yüzden kendi kısa tırnağıyla rahat eden ama sık sık oje sürmek istemeyenlere uygun. Kısa tırnakta en çok işe yarayan kalıcı oje seçimleri şunlar:
+
+- **Dip boyası belli olmayan tonlar:** şeffaf pembe, süt kahvesi ve sütlü beyaz. Tırnak uzadıkça dipte kalan boşluk az fark edilir.
+- **Mikro French:** İnce uç çizgisi kalıcı ojeyle düzgün kalır, sık sık düzeltmek gerekmez.
+- **Tek renk koyu bordo:** Kısa tırnakta net ve bakımlı durur. Tırnak uzayınca dipteki boşluk daha çabuk görünür, bunu hesaba kat.
+- **Kedi gözü:** Desen çizmeden hareketli bir görünüm verir.
+
+Kalıcı ojeyi soyarak çıkarma, tırnağın üst katmanını da kaldırabilirsin. Salonda ya da ürünün kendi talimatına göre çıkar.
 
 ## Kısa Jel Tırnak Modelleri
 
@@ -210,6 +234,10 @@ Nude, pudra pembe, süt kahvesi ve krem gibi cilt tonuna yakın açık renkler t
 ### Kısa tırnağa nail art yapılır mı?
 
 Yapılır, yeter ki ölçülü olsun. İnce çizgiler, küçük noktalar, mikro French ya da kedi gözü gibi sade desenler kısa tırnakta çok iyi durur. Bir elde en fazla iki üç parmağa desen yapıp gerisini düz bırakmak dengeli bir görünüm verir.
+
+### Kısa tırnağa kalıcı oje olur mu?
+
+Olur. Kalıcı oje tırnağı uzatmaz, kendi tırnağının üstüne sürülür ve lambada kurur. Kısa tırnakta şeffaf pembe ya da süt kahvesi gibi açık tonlar, tırnak uzadıkça daha uzun süre düzgün görünür.
 
 ### Kısa tırnağa jel yaptırmak zararlı mı?
 
