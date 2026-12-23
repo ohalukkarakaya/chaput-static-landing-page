@@ -277,7 +277,7 @@ async function linkTarget(href, lang) {
 const dateLabel = (lang) => new Intl.DateTimeFormat(lang === 'tr' ? 'tr-TR' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(PUBLISHED));
 const ogImage = (lang) => `${site}/assets/home/og-${lang}.png`;
 const footTools = (lang) => lang === 'tr'
-  ? [['/rehber/', 'Tüm rehberler'], ['/ilan/etkinlik/', 'Etkinlik ilanları'], ['/ilan/kiz-ev-arkadasi/', 'Kız ev arkadaşı ilanları'], ['/ruya-tabirleri/', 'Rüya tabirleri'], ['/burclar/', 'Burçlar']]
+  ? [['/rehber/', 'Tüm rehberler'], ['/arkadaslik-testi/', 'Arkadaşlık testi'], ['/ilan/etkinlik/', 'Etkinlik ilanları'], ['/ilan/kiz-ev-arkadasi/', 'Kız ev arkadaşı ilanları'], ['/ruya-tabirleri/', 'Rüya tabirleri'], ['/burclar/', 'Burçlar']]
   : [['/en/guides/', 'All guides'], ['/en/listings/events/', 'Event listings'], ['/en/listings/female-roommates/', 'Female roommate listings'], ['/en/dream-meaning/', 'Dream meanings'], ['/en/zodiac/', 'Zodiac']];
 const shell = (lang) => ({ theme: 'guide', css: CSS, nav: UI[lang].nav, footTools: UI[lang].footTools, tools: footTools(lang), disclaimer: UI[lang].disclaimer });
 const titleHtml = (s) => esc(s).replace(/\*([^*]+)\*/g, '<em>$1</em>');

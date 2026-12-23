@@ -78,6 +78,13 @@ for (const page of newPages) {
 }
 
 push(
+  '## Friendship test (Turkish)',
+  '',
+  `A free “how well do you know me?” quiz maker: answer 10 questions about yourself, send the link, and see how many each friend got right. No sign-up; the questions and the maker’s name stay in the link, and only a friend’s name and picked answers are stored to show the score. ${site}/arkadaslik-testi/ (question list: ${site}/arkadaslik-testi/sorular/)`,
+  '',
+);
+
+push(
   '## Free tools: dream dictionary and zodiac',
   '',
   'A free bilingual dream dictionary with nearly 2,000 dream symbols. Every article gives the common reading, what the dream may say about feelings and daily life, the scenes people remember most and common questions. Readings are secular, drawn from psychology, everyday life and Turkish folk culture, and never predict the future.',

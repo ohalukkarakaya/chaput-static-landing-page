@@ -10,6 +10,8 @@ primary_keywords:
   - yaratıcı doğum günü sürprizleri
   - arkadaşa doğum günü sürprizi
 internal_links:
+  - slug: /arkadaslik-testi/
+    anchor: Arkadaşlık testi hazırla
   - slug: /rehber/pijama-partisi-fikirleri/
     anchor: pijama partisi fikirleri
   - slug: /rehber/arkadaslarla-yapilacak-seyler/

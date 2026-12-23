@@ -134,7 +134,8 @@ function page(c, other) {
   const faq = c.faq.items.map(([q, a], i) => `      <details class="faq-item"${i === 0 ? ' open' : ''}><summary>${esc(q)}</summary><p>${esc(a)}</p></details>`).join('\n');
   const safety = c.safety.items.map(([t, d]) => `      <div class="safe"><h3>${esc(t)}</h3><p>${esc(d)}</p></div>`).join('\n');
   const explore = c.lang === 'tr' ? {
-    title: 'Rüyalar ve burçlar', cards: [
+    title: 'Test, rüya ve burçlar', cards: [
+      ['letterbox','Seni en iyi kim tanıyor?', 'Kendinle ilgili 10 soruyu cevapla, linki arkadaşlarına gönder. Kaçını bildiklerini gör.', '/arkadaslik-testi/', 'Arkadaşlık testi hazırla', '/arkadaslik-testi/sorular/', 'Soruları gör'],
       ['moonpillow','Rüyanda ne gördün?', 'Aklında kalan bir ayrıntıyı ara. Belki bir yılan, belki de sana mesaj atan bir kedi.', '/ruya-tabirleri/', 'Sözlüğü aç', '/ruya-yorumla/', 'Rüyamı yorumla'],
       ['zodiacwheel','Sizin burçlar ne diyor?', 'Bugünün yorumunu oku ya da en yakın arkadaşınla ne kadar anlaştığınıza bak.', '/burclar/', 'Burcumu seç', '/burc-uyumu/', 'Uyumumuza bak'],
     ],
@@ -358,7 +359,7 @@ ${safety}
 
 <section class="discovery wrap" id="kesfet" aria-labelledby="h-explore">
   <h2 id="h-explore">${esc(explore.title)}</h2>
-  <div class="discovery__grid">${explore.cards.map(([fig,title,desc,href,label,tool,action]) => `<article class="discovery__card">
+  <div class="discovery__grid"${explore.cards.length > 2 ? ' style="grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))"' : ''}>${explore.cards.map(([fig,title,desc,href,label,tool,action]) => `<article class="discovery__card">
     <div data-hairline="${fig}" class="hl" aria-hidden="true"></div>
     <h3>${esc(title)}</h3><p>${esc(desc)}</p>
     <div class="discovery__links"><a href="${href}">${esc(label)} <span aria-hidden="true">↗</span></a><a href="${tool}">${esc(action)}</a></div>

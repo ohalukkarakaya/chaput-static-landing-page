@@ -29,6 +29,13 @@ Free, practical guides in Turkish and English on friendship and things to do wit
 - Guides (Turkish, "rehberler"): https://chaput.app/rehber/
 - Guides (English): https://chaput.app/en/guides/
 
+## Friendship Test
+
+A free Turkish “how well do you know me?” quiz maker. You answer 10 questions about yourself, send the link, and see how many each friend got right. No sign-up; the questions and the maker’s name stay in the link, and only a friend’s name and picked answers are stored to show the score.
+
+- Friendship test (Turkish, "arkadaşlık testi"): https://chaput.app/arkadaslik-testi/
+- Question list: https://chaput.app/arkadaslik-testi/sorular/
+
 ## Free Tools: Dream Dictionary and Zodiac
 
 Chaput publishes a free bilingual dream dictionary with nearly 2,000 dream symbols. Each article covers the common reading, what the dream may say about your feelings and daily life, the scenes people remember most, and common questions. The readings are secular and written from psychology, everyday life and Turkish folk culture. They do not predict the future.

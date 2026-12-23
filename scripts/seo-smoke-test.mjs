@@ -102,6 +102,11 @@ for (const file of pageFiles) {
   const generated = html.includes('/assets/content.css');
   const toolPage = html.includes('/assets/tools/tools.css') || html.includes('/assets/linkup.css');
   if (file !== join(root, 'index.html') && file !== join(root, 'en', 'index.html') && !generated && !toolPage) continue;
+  // Opened only from a link a friend sent; it is noindex on purpose.
+  if (scope === join('arkadaslik-testi', 'coz', 'index.html')) {
+    if (!/noindex/i.test(html)) fail(scope, 'must stay noindex');
+    continue;
+  }
   if (toolPage) {
     for (const match of html.matchAll(/<link rel="alternate" hreflang="[^"]+" href="([^"]+)"|<meta property="og:image" content="([^"]+)"/g)) {
       const target = canonicalToLocal(match[1] || match[2]);
@@ -133,7 +138,8 @@ for (const file of pageFiles) {
       .map(([, language, url]) => [language, url]));
     if (alternates.get(lang) !== canonical) fail(scope, 'missing self-referencing hreflang');
     // Guides are written separately per language, so an article has no translation to pair with.
-    if (!/\/(harf|letter)\//.test(canonical) && !/\/(rehber|en\/guides)\/[^/]+\/$/.test(canonical) && (!alternates.has('en') || !alternates.has('tr'))) fail(scope, 'missing language pair');
+    // The friendship test exists only in Turkish.
+    if (!/\/(harf|letter)\//.test(canonical) && !/\/(rehber|en\/guides)\/[^/]+\/$/.test(canonical) && !canonical.includes('/arkadaslik-testi/') && (!alternates.has('en') || !alternates.has('tr'))) fail(scope, 'missing language pair');
     localizedTools.set(canonical, { lang, alternates });
   }
 

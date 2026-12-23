@@ -12,6 +12,8 @@ primary_keywords:
   - evde yapılabilecek aktivite
   - arkadaşlarla yapılabilecek eğlenceli şeyler
 internal_links:
+  - slug: /arkadaslik-testi/
+    anchor: Arkadaşlık testi hazırla
   - slug: /rehber/pijama-partisi-fikirleri/
     anchor: pijama partisi fikirleri
   - slug: /rehber/ankarada-yapilacaklar/

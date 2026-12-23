@@ -93,6 +93,7 @@ const THEMES = {
   dream: { bg: '#E9E2F3', accent: '#6a44b0', theme: '#E9E2F3' },
   zodiac: { bg: '#F2E6D6', accent: '#b4561c', theme: '#F2E6D6' },
   guide: { bg: '#F5E6EA', accent: '#b23a68', theme: '#F5E6EA' },
+  quiz: { bg: '#DFE9F7', accent: '#2350b0', theme: '#DFE9F7' },
 };
 
 /**
@@ -177,7 +178,7 @@ ${o.body}
 </footer>
 ${o.bar === false ? '' : appBar(o.lang, o.theme || 'dream')}
 ${o.data ? `<script type="application/json" id="tool-data">${json(o.data)}</script>\n` : ''}<script src="/assets/tools/tools.js?v=${version}" defer></script>
-${(o.scripts || []).map((s) => `<script src="${s}?v=${version}" defer></script>`).join('\n')}
+${(o.scripts || []).map((s) => `<script src="${s.includes('?') ? s : `${s}?v=${version}`}" defer></script>`).join('\n')}
 ${protectedBlock}</body>
 </html>
 `;
@@ -250,6 +251,7 @@ const HOOKS = {
     strange: { title: 'Bu rüya *anlatılmadan* kalmaz', text: 'Bu kadar tuhaf bir rüyayı tek başına taşıma. Chaput’ta arkadaşının ağacına bir chaput bağla, rüyanı ondan başka kim dinler?' },
     wish: { title: 'Dilek ağacından *doğan* uygulama', text: 'Chaput adını Anadolu’daki çaput bağlama geleneğinden alıyor. Uygulamada herkesin bir ağacı var ve arkadaşlarının ağacına dilek yerine tek cümle bağlıyorsun.' },
     zodiac: { title: 'Burcunu bilen *arkadaşlarla* tanış', text: 'Bazen sohbet küçük bir soruyla başlar. Chaput’ta arkadaşının ağacına bir chaput bağla: “Senin yükselen ne?” Cevap gelince o dal ikinizin hikâyesi olur.' },
+    friends: { title: 'Arkadaşının ağacına *bir satır yaz*', text: 'Chaput’ta herkesin bir ağacı var. Arkadaşının ağacına tek cümle yazıp bağlıyorsun, cevabı da aynı dalda görüyorsun.' },
     pair: { title: 'Arkadaşına *uyumunuzu* gönder', text: 'Bu sonucu en çok merak edecek kişi o arkadaşın. Chaput’ta onun ağacına bir chaput bağla, ne düşündüğünü sor.' },
   },
   en: {

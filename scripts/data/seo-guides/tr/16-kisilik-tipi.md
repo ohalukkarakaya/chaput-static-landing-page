@@ -10,6 +10,8 @@ primary_keywords:
   - mbti kişilik testi
   - 16 kişilik testi
 internal_links:
+  - slug: /arkadaslik-testi/
+    anchor: Arkadaşlık testi hazırla
   - slug: /rehber/hangi-meslek-bana-uygun/
     anchor: hangi meslek bana uygun
   - slug: /rehber/kadinlar-icin-en-iyi-meslekler/

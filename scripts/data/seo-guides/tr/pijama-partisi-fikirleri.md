@@ -11,6 +11,8 @@ primary_keywords:
   - evde yapılacak aktiviteler
   - doğum günü sürprizleri
 internal_links:
+  - slug: /arkadaslik-testi/
+    anchor: Arkadaşlık testi hazırla
   - slug: /ilan/etkinlik/
     anchor: etkinlik ilanlarına
   - slug: /rehber/kore-dizi-onerileri/

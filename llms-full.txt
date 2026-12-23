@@ -223,6 +223,10 @@ Stories on a tree show how someone thinks and what makes them laugh, which is of
 - Q: Who can join? A: People aged 15 and older, or older where local law requires. New male members join after three female users approve them.
 - Q: Is it on iPhone and Android? A: Yes, on the App Store and Google Play.
 
+## Friendship test (Turkish)
+
+A free “how well do you know me?” quiz maker: answer 10 questions about yourself, send the link, and see how many each friend got right. No sign-up; the questions and the maker’s name stay in the link, and only a friend’s name and picked answers are stored to show the score. https://chaput.app/arkadaslik-testi/ (question list: https://chaput.app/arkadaslik-testi/sorular/)
+
 ## Free tools: dream dictionary and zodiac
 
 A free bilingual dream dictionary with nearly 2,000 dream symbols. Every article gives the common reading, what the dream may say about feelings and daily life, the scenes people remember most and common questions. Readings are secular, drawn from psychology, everyday life and Turkish folk culture, and never predict the future.
