@@ -13,6 +13,7 @@ const ASSET = '1'; // raise after changing fan-quiz.js or fan-quiz.css
 const GUIDES = [
   ['/rehber/kpop-gruplari/', 'K-pop grupları ve üyeleri'], ['/rehber/blackpink/', 'BLACKPINK üyeleri'],
   ['/rehber/bts-uyeleri/', 'BTS üyeleri'], ['/rehber/kpop-baslangic-rehberi/', 'K-pop’a nereden başlanır?'],
+  ['/rehber/o-mu-bu-mu-sorulari/', 'O mu bu mu soruları'], ['/rehber/arkadasa-sorulacak-sorular/', 'Arkadaşa sorulacak sorular'],
   ['/arkadaslik-testi/', 'Arkadaşlık testi hazırla'], ['/rehber/16-kisilik-tipi/', '16 kişilik tipi'],
 ];
 

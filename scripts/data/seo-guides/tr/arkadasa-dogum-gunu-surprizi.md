@@ -10,6 +10,8 @@ primary_keywords:
   - yaratıcı doğum günü sürprizleri
   - arkadaşa doğum günü sürprizi
 internal_links:
+  - slug: /rehber/kankaya-dogum-gunu-mesaji/
+    anchor: kankaya doğum günü mesajı
   - slug: /arkadaslik-testi/
     anchor: Arkadaşlık testi hazırla
   - slug: /rehber/pijama-partisi-fikirleri/

@@ -4,6 +4,8 @@
 // Each article is Markdown with a small YAML frontmatter (see scripts/data/seo-guides/README.md).
 // <!-- CTA:inline --> and <!-- CTA:end --> become download boxes built from cta_hook / cta_sub.
 // An optional `updated: YYYY-MM-DD` line sets the shown date and dateModified after a real content change.
+// Lines starting with `#. ` are the page's own items: numbered through the whole article, and {N} becomes their total.
+// `play: <title>` adds a random-item box above the text (`play_sections` = short menu name for each section with items), `copy: "yes"` adds a copy button to each item.
 // Image placeholders are skipped until real images exist. Links to /ilan/ and /en/listings/
 // pages are checked live; a city page that returns 404 falls back to the listings hub.
 // Run: node scripts/build-guides.mjs   (node 20+)
@@ -14,13 +16,14 @@ import { root, site, esc, slugify, write, page, crumbs, figure, stores, organiza
 const PUBLISHED = '2026-12-17';
 const srcDir = join(root, 'scripts', 'data', 'seo-guides');
 const BASE = { tr: '/rehber/', en: '/en/guides/' };
-const CSS = ['/assets/tools/guides.css?v=3'];
+const CSS = ['/assets/tools/guides.css?v=4'];
+const LISTS_JS = '/assets/tools/guide-lists.js?v=1'; // random question box and copy buttons
 
 const UI = {
   tr: {
     hub: 'Rehberler', hubTitle: 'Kızlar İçin Rehberler: K-pop, Tırnak, Pilates, Kitap ve Daha Fazlası',
     hubH1: 'Kızlar için *rehberler*',
-    hubLead: 'K-pop gruplarından tırnak modellerine, evde pilatesten küçük köpek ırklarına, şehir şehir kız kıza planlara kadar merak ettiklerini sade ve dürüst rehberlerde topladık.',
+    hubLead: 'K-pop gruplarından tırnak modellerine, evde pilatesten küçük köpek ırklarına, soru oyunlarından Instagram sözlerine, şehir şehir kız kıza planlara kadar merak ettiklerini sade ve dürüst rehberlerde topladık.',
     hubDesc: 'K-pop, Kore dizileri, tırnak modelleri, pilates ve yoga, kitap önerileri, meslekler, küçük köpek ırkları ve kız kıza yapılacak şeyler üzerine rehberler.',
     updated: 'Güncellendi: ', related: 'Bunlar da ilgini çekebilir', readMore: 'Rehberi oku',
     eyebrowCta: 'Chaput', more: 'Chaput nasıl çalışıyor?', home: '/', faqNames: /^(sık sorulan sorular|sss)$/i,
@@ -46,6 +49,7 @@ const CLUSTERS = {
   tr: [
     ['K-pop ve Kore dizileri', 1, 6], ['Tırnak ve oje', 7, 14], ['Okuma ve yazma', 15, 19], ['Meslek ve gelecek', 20, 25],
     ['Pilates ve yoga', 26, 31], ['Küçük köpek ırkları', 32, 39], ['Kız kıza planlar ve şehirler', 40, 49], ['Kendini keşfet', 50, 51],
+    ['Soru oyunları', 52, 56], ['Sözler, isimler ve mesajlar', 57, 63],
   ],
   en: [
     ['Friends and things to do', 1, 6], ['K-pop and K-dramas', 7, 11], ['Nails', 12, 15], ['Pilates and yoga', 16, 18],
@@ -129,6 +133,7 @@ const inline = (s) => esc(s)
   .replace(/(^|[\s(])\*([^*\s][^*]*?)\*(?=[\s.,;:!?)]|$)/g, '$1<em>$2</em>');
 
 function markdown(body, lang, cta, figures = []) {
+  let listed = 0; // `#. ` items so far
   let h2s = 0; // figures go before the 1st, 3rd and 5th H2 (never before the FAQ)
   const lines = body.split('\n');
   const out = [];
@@ -173,6 +178,13 @@ function markdown(body, lang, cta, figures = []) {
       const q = [];
       while (i < lines.length && /^> /.test(lines[i])) q.push(lines[i++].slice(2));
       out.push(`<blockquote>${inline(q.join(' '))}</blockquote>`);
+      continue;
+    }
+    if (/^#\. /.test(line)) {
+      const items = [];
+      while (i < lines.length && /^#\. /.test(lines[i])) items.push(lines[i++].slice(3).trim());
+      out.push(`<ol class="glist" start="${listed + 1}">${items.map((x) => `<li>${inline(x)}</li>`).join('')}</ol>`);
+      listed += items.length;
       continue;
     }
     const ul = /^[-*] /, ol = /^(\d+)\. /;
@@ -226,7 +238,8 @@ function placeLinks(html, links) {
 const articles = [];
 for (const lang of ['tr', 'en']) {
   for (const file of (await readdir(join(srcDir, lang))).filter((f) => f.endsWith('.md')).sort()) {
-    const text = await readFile(join(srcDir, lang, file), 'utf8');
+    const raw = await readFile(join(srcDir, lang, file), 'utf8');
+    const text = raw.replaceAll('{N}', String((raw.match(/^#\. /gm) || []).length));
     const { data, body } = parseFrontmatter(text, file);
     for (const k of ['id', 'lang', 'slug', 'h1', 'seo_title', 'meta_description', 'cta_hook', 'cta_sub']) {
       if (!data[k] || typeof data[k] !== 'string') throw Error(`${file}: missing ${k}`);
@@ -278,7 +291,7 @@ async function linkTarget(href, lang) {
 const dateLabel = (lang, date) => new Intl.DateTimeFormat(lang === 'tr' ? 'tr-TR' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(date));
 const ogImage = (lang) => `${site}/assets/home/og-${lang}.png`;
 const footTools = (lang) => lang === 'tr'
-  ? [['/rehber/', 'Tüm rehberler'], ['/arkadaslik-testi/', 'Arkadaşlık testi'], ['/hangi-manifest-kizisin/', 'Hangi Manifest kızısın?'], ['/ilan/etkinlik/', 'Etkinlik ilanları'], ['/ilan/kiz-ev-arkadasi/', 'Kız ev arkadaşı ilanları'], ['/ruya-tabirleri/', 'Rüya tabirleri'], ['/burclar/', 'Burçlar']]
+  ? [['/rehber/', 'Tüm rehberler'], ['/arkadaslik-testi/', 'Arkadaşlık testi'], ['/rehber/arkadasa-sorulacak-sorular/', 'Arkadaşa sorulacak sorular'], ['/rehber/instagram-biyografi-sozleri/', 'Instagram biyografi sözleri'], ['/hangi-manifest-kizisin/', 'Hangi Manifest kızısın?'], ['/ilan/etkinlik/', 'Etkinlik ilanları'], ['/ilan/kiz-ev-arkadasi/', 'Kız ev arkadaşı ilanları'], ['/ruya-tabirleri/', 'Rüya tabirleri'], ['/burclar/', 'Burçlar']]
   : [['/en/guides/', 'All guides'], ['/en/listings/events/', 'Event listings'], ['/en/listings/female-roommates/', 'Female roommate listings'], ['/en/dream-meaning/', 'Dream meanings'], ['/en/zodiac/', 'Zodiac']];
 const shell = (lang) => ({ theme: 'guide', css: CSS, nav: UI[lang].nav, footTools: UI[lang].footTools, tools: footTools(lang), disclaimer: UI[lang].disclaimer });
 const titleHtml = (s) => esc(s).replace(/\*([^*]+)\*/g, '<em>$1</em>');
@@ -295,6 +308,18 @@ function ctaBox(a, kind) {
     <a class="hook__more" href="${t.home}">${esc(t.more)}</a>
   </div>
   ${figure('wishtree', t.figure, 'hl--hook')}
+</section>`;
+}
+
+function playBox(a) {
+  const first = a.body.match(/^#\. (.*)$/m)[1];
+  const sections = a.body.split(/^## /m).filter((s) => /^#\. /m.test(s)).length;
+  if (a.play_sections?.length !== sections) throw Error(`${a.slug}: play_sections needs ${sections} names`);
+  return `<section class="gplay" id="gplay" aria-labelledby="gplay-h">
+  <h2 id="gplay-h">${esc(a.play)}</h2>
+  <p class="gplay__q" id="gplay-q" aria-live="polite">${esc(first)}</p>
+  <div class="gplay__row"><label for="gplay-c">Bölüm</label><select id="gplay-c" disabled><option value="">Hepsi</option>${a.play_sections.map((s, i) => `<option value="${i}">${esc(s)}</option>`).join('')}</select>
+  <button type="button" id="gplay-b" disabled>Yenisini getir</button></div>
 </section>`;
 }
 
@@ -325,7 +350,8 @@ ${c.html}
   <h1>${esc(a.h1)}</h1>
   <p class="gdate">${esc(t.updated + dateLabel(a.lang, a.updated || PUBLISHED))}</p>
 </header>
-<div class="gbody">
+${a.play ? playBox(a) : ''}
+<div class="gbody"${a.copy ? ' data-copy' : ''}>
 ${bodyHtml}
 </div>
 ${related.length ? `<nav class="dsec grelated" aria-label="${esc(t.related)}"><h2>${esc(t.related)}</h2><ul class="dlinks">${related.map((r) => `<li><a href="${r.href}">${esc(r.label)}</a></li>`).join('')}</ul></nav>` : ''}
@@ -334,7 +360,7 @@ ${related.length ? `<nav class="dsec grelated" aria-label="${esc(t.related)}"><h
     c.schema,
     {
       '@type': 'Article', headline: a.h1, description: a.meta_description, inLanguage: a.lang,
-      datePublished: PUBLISHED, dateModified: a.updated || PUBLISHED, mainEntityOfPage: site + a.slug,
+      datePublished: a.published || PUBLISHED, dateModified: a.updated || PUBLISHED, mainEntityOfPage: site + a.slug,
       author: organization, publisher: organization, keywords: (a.primary_keywords || []).join(', '),
       image: hero ? { '@type': 'ImageObject', url: hero, width: imgs[0].w, height: imgs[0].h } : { '@type': 'ImageObject', url: ogImage(a.lang), width: 1200, height: 630 },
     },
@@ -342,7 +368,7 @@ ${related.length ? `<nav class="dsec grelated" aria-label="${esc(t.related)}"><h
   if (md.faq.length) schema.push({ '@type': 'FAQPage', mainEntity: md.faq.map(([q, ans]) => ({ '@type': 'Question', name: q, acceptedAnswer: { '@type': 'Answer', text: ans } })) });
   if (!/id="chaput-cta"/.test(bodyHtml)) { console.warn(`  ${a.id}: no CTA:inline marker`); warnings++; }
   const title = a.seo_title.length <= 52 ? `${a.seo_title} | Chaput` : a.seo_title;
-  await write(a.slug, page({ ...shell(a.lang), lang: a.lang, path: a.slug, alt: { [a.lang]: a.slug }, title, ogTitle: a.h1, description: a.meta_description, schema, body, ogImage: hero || ogImage(a.lang) }));
+  await write(a.slug, page({ ...shell(a.lang), scripts: a.play || a.copy ? [LISTS_JS] : [], lang: a.lang, path: a.slug, alt: { [a.lang]: a.slug }, title, ogTitle: a.h1, description: a.meta_description, schema, body, ogImage: hero || ogImage(a.lang) }));
 }
 
 // ---------- hubs ----------
@@ -362,7 +388,7 @@ ${groups}
 </div>`;
   const schema = [c.schema, {
     '@type': 'CollectionPage', name: t.hubTitle, description: t.hubDesc, inLanguage: lang, url: site + BASE[lang],
-    publisher: organization, dateModified: PUBLISHED,
+    publisher: organization, dateModified: list.map((a) => a.updated || PUBLISHED).sort().at(-1),
     mainEntity: { '@type': 'ItemList', itemListElement: list.map((a, i) => ({ '@type': 'ListItem', position: i + 1, url: site + a.slug, name: a.h1 })) },
   }];
   await write(BASE[lang], page({ ...shell(lang), lang, path: BASE[lang], alt: { tr: BASE.tr, en: BASE.en }, title: t.hubTitle, description: t.hubDesc, schema, body, ogType: 'website', ogImage: ogImage(lang) }));

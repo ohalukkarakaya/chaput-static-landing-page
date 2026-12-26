@@ -11,6 +11,10 @@ primary_keywords:
   - evde yapılacak aktiviteler
   - doğum günü sürprizleri
 internal_links:
+  - slug: /rehber/dogruluk-mu-cesaret-mi-sorulari/
+    anchor: Doğruluk mu cesaret mi
+  - slug: /rehber/ben-hic-sorulari/
+    anchor: Hiç yapmadım
   - slug: /arkadaslik-testi/
     anchor: Arkadaşlık testi hazırla
   - slug: /ilan/etkinlik/

@@ -9,6 +9,8 @@ primary_keywords:
   - nasıl arkadaş edinilir
   - arkadaş nasıl edinilir
 internal_links:
+  - slug: /rehber/arkadasa-sorulacak-sorular/
+    anchor: arkadaşa sorulacak sorular
   - slug: /arkadaslik-testi/
     anchor: Arkadaşlık testi hazırla
   - slug: /ilan/kiz-ev-arkadasi/

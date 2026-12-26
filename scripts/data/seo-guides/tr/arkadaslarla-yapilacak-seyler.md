@@ -12,6 +12,10 @@ primary_keywords:
   - evde yapılabilecek aktivite
   - arkadaşlarla yapılabilecek eğlenceli şeyler
 internal_links:
+  - slug: /rehber/o-mu-bu-mu-sorulari/
+    anchor: o mu bu mu soruları
+  - slug: /rehber/arkadasa-sorulacak-sorular/
+    anchor: arkadaşa sorulacak sorular
   - slug: /arkadaslik-testi/
     anchor: Arkadaşlık testi hazırla
   - slug: /rehber/pijama-partisi-fikirleri/

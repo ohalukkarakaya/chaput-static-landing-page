@@ -94,6 +94,7 @@ const demo = packs[0].q[1];
     <li><a href="/hangi-crush-uyesisin/">Hangi CRUSH üyesisin?</a></li><li><a href="/hangi-blackpink-uyesisin/">Hangi BLACKPINK üyesisin?</a></li>
     <li><a href="/burc-uyumu/">Burç uyumunuza bakın</a></li><li><a href="/rehber/arkadaslarla-yapilacak-seyler/">Kız kıza yapılacak 50 eğlenceli şey</a></li>
     <li><a href="/rehber/pijama-partisi-fikirleri/">Pijama partisi fikirleri</a></li><li><a href="/rehber/arkadasa-dogum-gunu-surprizi/">Arkadaşa doğum günü sürprizi</a></li>
+    <li><a href="/rehber/arkadasa-sorulacak-sorular/">Arkadaşa sorulacak sorular</a></li><li><a href="/rehber/dogruluk-mu-cesaret-mi-sorulari/">Doğruluk mu cesaret mi soruları</a></li>
     <li><a href="/rehber/16-kisilik-tipi/">16 kişilik tipi</a></li><li><a href="/rehber/nasil-arkadas-edinilir/">Nasıl arkadaş edinilir?</a></li></ul></nav>
 </div>
 </div>
