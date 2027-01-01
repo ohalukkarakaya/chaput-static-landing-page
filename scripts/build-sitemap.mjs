@@ -74,6 +74,7 @@ const sections = {
   'sitemap-ruya-tabirleri.xml': /^https:\/\/chaput\.app\/(ruya-tabirleri|ruya-yorumla)\//,
   'sitemap-dream-meaning.xml': /^https:\/\/chaput\.app\/en\/(dream-meaning|dream-interpreter)\//,
   'sitemap-rehber.xml': /^https:\/\/chaput\.app\/(rehber|en\/guides)\//,
+  'sitemap-beden-orgu.xml': /^https:\/\/chaput\.app\/(sutyen-bedeni-hesaplama|beden-hesaplama|kiyafete-gore-sutyen|orgu-ilmek-hesaplama|bebek-yelegi-hesaplama|battaniye-hesaplama|kol-yaka-kesimi-hesaplama|sis-tig-numaralari)\//,
   'sitemap-burclar.xml': /^https:\/\/chaput\.app\/(burclar|burc-uyumu|yukselen-burc-hesaplama|dogum-haritasi-hesaplama|ay-burcu-hesaplama|venus-burcu-hesaplama|mars-burcu-hesaplama|hangi-burc|en\/zodiac|en\/zodiac-compatibility|en\/rising-sign-calculator|en\/what-is-my-zodiac-sign)\//,
 };
 for (const [name, pattern] of Object.entries(sections)) {

@@ -18,3 +18,4 @@ Sitemap: https://chaput.app/sitemap-ruya-tabirleri.xml
 Sitemap: https://chaput.app/sitemap-dream-meaning.xml
 Sitemap: https://chaput.app/sitemap-burclar.xml
 Sitemap: https://chaput.app/sitemap-rehber.xml
+Sitemap: https://chaput.app/sitemap-beden-orgu.xml

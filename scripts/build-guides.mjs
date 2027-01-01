@@ -12,6 +12,7 @@
 import { readdir, readFile, rm, stat } from 'node:fs/promises';
 import { join } from 'node:path';
 import { root, site, esc, slugify, write, page, crumbs, figure, stores, organization } from './tools/shared.mjs';
+import { SIZE_TOOLS, KNIT_TOOLS } from './tools/measure-kit.mjs';
 
 const PUBLISHED = '2026-12-17';
 const srcDir = join(root, 'scripts', 'data', 'seo-guides');
@@ -50,6 +51,7 @@ const CLUSTERS = {
     ['K-pop ve Kore dizileri', 1, 6], ['Tırnak ve oje', 7, 14], ['Okuma ve yazma', 15, 19], ['Meslek ve gelecek', 20, 25],
     ['Pilates ve yoga', 26, 31], ['Küçük köpek ırkları', 32, 39], ['Kız kıza planlar ve şehirler', 40, 49], ['Kendini keşfet', 50, 51],
     ['Soru oyunları', 52, 56], ['Sözler, isimler ve mesajlar', 57, 63],
+    ['Beden ve bakım', 64, 65], ['Örgü', 66, 66],
   ],
   en: [
     ['Friends and things to do', 1, 6], ['K-pop and K-dramas', 7, 11], ['Nails', 12, 15], ['Pilates and yoga', 16, 18],
@@ -291,7 +293,7 @@ async function linkTarget(href, lang) {
 const dateLabel = (lang, date) => new Intl.DateTimeFormat(lang === 'tr' ? 'tr-TR' : 'en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' }).format(new Date(date));
 const ogImage = (lang) => `${site}/assets/home/og-${lang}.png`;
 const footTools = (lang) => lang === 'tr'
-  ? [['/rehber/', 'Tüm rehberler'], ['/arkadaslik-testi/', 'Arkadaşlık testi'], ['/rehber/arkadasa-sorulacak-sorular/', 'Arkadaşa sorulacak sorular'], ['/rehber/instagram-biyografi-sozleri/', 'Instagram biyografi sözleri'], ['/hangi-manifest-kizisin/', 'Hangi Manifest kızısın?'], ['/ilan/etkinlik/', 'Etkinlik ilanları'], ['/ilan/kiz-ev-arkadasi/', 'Kız ev arkadaşı ilanları'], ['/ruya-tabirleri/', 'Rüya tabirleri'], ['/burclar/', 'Burçlar']]
+  ? [['/rehber/', 'Tüm rehberler'], ['/beden-hesaplama/', 'Beden hesaplama'], ['/sutyen-bedeni-hesaplama/', 'Sütyen bedeni hesaplama'], ['/orgu-ilmek-hesaplama/', 'Örgü ilmek hesaplama'], ['/arkadaslik-testi/', 'Arkadaşlık testi'], ['/rehber/arkadasa-sorulacak-sorular/', 'Arkadaşa sorulacak sorular'], ['/rehber/instagram-biyografi-sozleri/', 'Instagram biyografi sözleri'], ['/hangi-manifest-kizisin/', 'Hangi Manifest kızısın?'], ['/ilan/etkinlik/', 'Etkinlik ilanları'], ['/ilan/kiz-ev-arkadasi/', 'Kız ev arkadaşı ilanları'], ['/ruya-tabirleri/', 'Rüya tabirleri'], ['/burclar/', 'Burçlar']]
   : [['/en/guides/', 'All guides'], ['/en/listings/events/', 'Event listings'], ['/en/listings/female-roommates/', 'Female roommate listings'], ['/en/dream-meaning/', 'Dream meanings'], ['/en/zodiac/', 'Zodiac']];
 const shell = (lang) => ({ theme: 'guide', css: CSS, nav: UI[lang].nav, footTools: UI[lang].footTools, tools: footTools(lang), disclaimer: UI[lang].disclaimer });
 const titleHtml = (s) => esc(s).replace(/\*([^*]+)\*/g, '<em>$1</em>');
@@ -381,9 +383,12 @@ for (const lang of ['tr', 'en']) {
     if (!items.length) return '';
     return `<section class="dsec ghub" aria-labelledby="g-${idx}"><h2 id="g-${idx}">${esc(name)}</h2><ul class="gcards">${items.map((a) => `<li><a href="${a.slug}"><b>${esc(a.h1)}</b><span>${esc(a.meta_description)}</span></a></li>`).join('')}</ul></section>`;
   }).join('\n');
+  // Calculators sit above the articles on the Turkish hub.
+  const calculators = lang !== 'tr' ? '' : [['Beden ve sütyen araçları', SIZE_TOOLS], ['Örgü araçları', KNIT_TOOLS]].map(([name, tools], i) => `<section class="dsec ghub" aria-labelledby="c-${i}"><h2 id="c-${i}">${esc(name)}</h2><ul class="gcards">${tools.filter(([u]) => !u.startsWith(BASE.tr)).map(([u, label, text]) => `<li><a href="${u}"><b>${esc(label)}</b><span>${esc(text)}</span></a></li>`).join('')}</ul></section>`).join('\n');
   const body = `<div class="wrap">
 ${c.html}
 <header class="ghubhead"><h1>${titleHtml(t.hubH1)}</h1><p class="lead">${esc(t.hubLead)}</p></header>
+${calculators}
 ${groups}
 </div>`;
   const schema = [c.schema, {

@@ -254,6 +254,8 @@ const HOOKS = {
     zodiac: { title: 'Burcunu bilen *arkadaşlarla* tanış', text: 'Bazen sohbet küçük bir soruyla başlar. Chaput’ta arkadaşının ağacına bir chaput bağla: “Senin yükselen ne?” Cevap gelince o dal ikinizin hikâyesi olur.' },
     friends: { title: 'Arkadaşının ağacına *bir satır yaz*', text: 'Chaput’ta herkesin bir ağacı var. Arkadaşının ağacına tek cümle yazıp bağlıyorsun, cevabı da aynı dalda görüyorsun.' },
     fans: { title: 'Konsere birlikte gidecek *kız mı arıyorsun?*', text: 'Chaput’ta etkinlik ilanı aç, ilanı yalnızca kadın üyeler görsün. Aynı grubu seven bir kızın ağacına tek cümle yaz, cevabı aynı dalda gelsin.' },
+    size: { title: 'Kombin için fikir soracak *kız kanka mı arıyorsun?*', text: 'Chaput’ta yeni kız arkadaşlarla tanış. Birinin ağacına tek cümle yaz: “Bu elbisenin altına ne giyerdin?” Cevabı aynı dalda gelsin.' },
+    knit: { title: 'Birlikte örgü örecek *kız arkadaş mı arıyorsun?*', text: 'Chaput’ta etkinlik ilanı aç, ilanı yalnızca kadın üyeler görsün. Şişini ve ipini alan gelsin, buluşmayı birlikte planlayın.' },
     pair: { title: 'Arkadaşına *uyumunuzu* gönder', text: 'Bu sonucu en çok merak edecek kişi o arkadaşın. Chaput’ta onun ağacına bir chaput bağla, ne düşündüğünü sor.' },
   },
   en: {

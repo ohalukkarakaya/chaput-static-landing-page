@@ -164,6 +164,9 @@ export const copy = {
       links: [
         ['/ilan/', 'Ev arkadaşı ve etkinlik ilanları'],
         ['/rehber/', 'Kızlar için rehberler'],
+        ['/beden-hesaplama/', 'Beden hesaplama'],
+        ['/sutyen-bedeni-hesaplama/', 'Sütyen bedeni hesaplama'],
+        ['/orgu-ilmek-hesaplama/', 'Örgü ilmek hesaplama'],
         ['/tr/women-led-social-network/', 'Kadınların yön verdiği sosyal ağ'],
         ['/tr/wish-tree-chaput-tradition/', 'Dilek ağacı ve çaput geleneği'],
         ['/tr/make-new-friends-app/', 'Chaput’ta arkadaş edinmek'],

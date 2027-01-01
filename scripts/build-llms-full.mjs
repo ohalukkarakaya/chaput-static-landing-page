@@ -97,6 +97,22 @@ push(
 );
 
 push(
+  '## Free tools: size and knitting calculators',
+  '',
+  `Free Turkish calculators. Sizes come from the brands' own charts and the EN 13402 standard; knitting results use the maker's own gauge swatch. Nothing typed is sent to a server.`,
+  '',
+  `- Bra size calculator (Turkish, "sütyen bedeni hesaplama"): ${site}/sutyen-bedeni-hesaplama/`,
+  `- Clothing size calculator with four brands' own charts (Turkish, "beden hesaplama"): ${site}/beden-hesaplama/`,
+  `- Which bra for which outfit (Turkish): ${site}/kiyafete-gore-sutyen/`,
+  `- Knitting cast-on calculator (Turkish, "kaç ilmek başlamalıyım"): ${site}/orgu-ilmek-hesaplama/`,
+  `- Top-down baby vest calculator (Turkish): ${site}/bebek-yelegi-hesaplama/`,
+  `- Blanket calculator (Turkish): ${site}/battaniye-hesaplama/`,
+  `- Armhole, neckline and sleeve shaping calculator (Turkish): ${site}/kol-yaka-kesimi-hesaplama/`,
+  `- Needle and hook sizes by yarn (Turkish, "şiş ve tığ numaraları"): ${site}/sis-tig-numaralari/`,
+  '',
+);
+
+push(
   '## Free tools: dream dictionary and zodiac',
   '',
   'A free bilingual dream dictionary with nearly 2,000 dream symbols. Every article gives the common reading, what the dream may say about feelings and daily life, the scenes people remember most and common questions. Readings are secular, drawn from psychology, everyday life and Turkish folk culture, and never predict the future.',

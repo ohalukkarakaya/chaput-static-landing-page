@@ -236,6 +236,19 @@ Free, unofficial Turkish personality quizzes about four pop groups, 7 to 9 quest
 - Which CRUSH member are you (Turkish, "hangi Crush üyesisin"): https://chaput.app/hangi-crush-uyesisin/
 - Which BLACKPINK member are you (Turkish, "hangi Blackpink üyesisin"): https://chaput.app/hangi-blackpink-uyesisin/
 
+## Free tools: size and knitting calculators
+
+Free Turkish calculators. Sizes come from the brands' own charts and the EN 13402 standard; knitting results use the maker's own gauge swatch. Nothing typed is sent to a server.
+
+- Bra size calculator (Turkish, "sütyen bedeni hesaplama"): https://chaput.app/sutyen-bedeni-hesaplama/
+- Clothing size calculator with four brands' own charts (Turkish, "beden hesaplama"): https://chaput.app/beden-hesaplama/
+- Which bra for which outfit (Turkish): https://chaput.app/kiyafete-gore-sutyen/
+- Knitting cast-on calculator (Turkish, "kaç ilmek başlamalıyım"): https://chaput.app/orgu-ilmek-hesaplama/
+- Top-down baby vest calculator (Turkish): https://chaput.app/bebek-yelegi-hesaplama/
+- Blanket calculator (Turkish): https://chaput.app/battaniye-hesaplama/
+- Armhole, neckline and sleeve shaping calculator (Turkish): https://chaput.app/kol-yaka-kesimi-hesaplama/
+- Needle and hook sizes by yarn (Turkish, "şiş ve tığ numaraları"): https://chaput.app/sis-tig-numaralari/
+
 ## Free tools: dream dictionary and zodiac
 
 A free bilingual dream dictionary with nearly 2,000 dream symbols. Every article gives the common reading, what the dream may say about feelings and daily life, the scenes people remember most and common questions. Readings are secular, drawn from psychology, everyday life and Turkish folk culture, and never predict the future.
@@ -309,6 +322,8 @@ Genç kadınlar için K-pop ve Kore dizileri, tırnak modelleri, pilates ve yoga
 - [Fanfic Nedir? Fanfiction Yazmaya Başlama Rehberi](https://chaput.app/rehber/fanfic-nedir/): Fanfic nedir, nasıl yazılır, hangi sınırlara dikkat edilir? Fanfiction türlerini, ilk bölümü yazmanın yollarını ve telif sınırlarını sade anlatımla öğren.
 - [Fotoğraf Altı Sözleri: Kısa, Anlamlı ve Cool 91 Söz](https://chaput.app/rehber/fotograf-alti-sozleri/): Instagram fotoğrafının altına yazılacak 91 söz: kısa, anlamlı, cool, tek başına, kız kankayla, deniz, kış ve komik. Fotoğrafına göre seç, kopyala.
 - [Geleceğin Meslekleri: 2030'a Kadar Öne Çıkacak 20 Meslek](https://chaput.app/rehber/gelecegin-meslekleri/): Geleceğin meslekleri hangileri? 2030'a kadar öne çıkması beklenen 20 mesleği, ne iş yaptıklarını ve hangi bölümlerle ilerlenebileceğini anlattık.
+- [Göğüs Altı Pişiği ve Omuzda Sütyen İzi: Ne Yapmalı?](https://chaput.app/rehber/gogus-alti-pisik/): Göğüs altı pişiği neden olur, evde ne yapılır, mantar mı nasıl anlaşılır, ne zaman doktora gidilir? Omuzdaki sütyen askısı izi için de öneriler.
+- [Göğüs Bandı Nasıl Kullanılır? Takma, Çıkarma ve Cildini Koruma](https://chaput.app/rehber/gogus-bandi/): Göğüs bandı adım adım nasıl takılır, acıtmadan nasıl çıkarılır, kaç saat durur? Sırtı açık ve derin V elbise için takma yolu ve cilt uyarıları.
 - [Grup İsimleri: WhatsApp ve Kız Grubu İçin 116 Öneri](https://chaput.app/rehber/grup-isimleri/): WhatsApp ve Instagram için 116 grup ismi: komik, kız grubu, 3 ve 4 kişilik, aile, sınıf ve iş grubu. Beğendiğine dokun, kopyala, gruba yapıştır.
 - [Hangi Meslek Bana Uygun? 15 Soruluk Meslek Testi](https://chaput.app/rehber/hangi-meslek-bana-uygun/): 15 soruluk testle ilgi alanına göre hangi meslek bana uygun sorusuna yanıt ara. Puanlamayı öğren, 3 meslek grubu önerisi al, sonucu nasıl okuyacağını gör.
 - [Hikâye Nasıl Yazılır? Okunan Bir Hikâye İçin 12 Adım](https://chaput.app/rehber/hikaye-nasil-yazilir/): Hikâye yazmaya nereden başlanır? Fikir, karakter, olay örgüsü ve ilk sayfa için 12 adımda sade rehber; kısa hikâye ve fanfic yazanlara da uygun.
@@ -333,6 +348,7 @@ Genç kadınlar için K-pop ve Kore dizileri, tırnak modelleri, pilates ve yoga
 - [Nasıl Arkadaş Edinilir? Yeni Şehirde, Üniversitede ve Yurtta 15 Yol](https://chaput.app/rehber/nasil-arkadas-edinilir/): Yeni şehirde, üniversitede ya da yurtta nasıl arkadaş edinilir? Utangaçlar için 15 gerçekçi yol, internetten tanışma güvenliği ve sık sorulan sorular.
 - [O mu Bu mu? 73 Soru: Arkadaşlar, Sevgililer ve Zor Seçimler](https://chaput.app/rehber/o-mu-bu-mu-sorulari/): O mu bu mu oyunu için 73 soru: yemek, dizi, tatil, arkadaşlık, sevgili ve en zor ikilemler. Rastgele düğmesine bas, üç saniyede cevap ver.
 - [Oje Renkleri: Ten Rengine Göre En Güzel 30 Oje Rengi](https://chaput.app/rehber/oje-renkleri/): Açık, buğday ve koyu ten tonuna yakışan 30 oje rengi. Nude, pembe, bordo, rakı beyazı ve pastel tonları alt tona göre nasıl seçeceğini bu rehberde bul.
+- [Örgüye Nasıl Başlanır, Nasıl Bitirilir?](https://chaput.app/rehber/orguye-baslama-ve-bitirme/): Şişle örgüye ilk kez başlayanlar için ilmek atma, düz ve ters ilmek, ilmek kesme ve ip gizleme. Hangi ip ve şişle başlanır, sık hatalar nasıl düzelir?
 - [Pijama Partisi Fikirleri: Kız Kıza Bir Gece İçin Oyunlar, Atıştırmalıklar ve Film Listesi](https://chaput.app/rehber/pijama-partisi-fikirleri/): Pijama partisi için kız kıza bir geceye uygun oyunlar, atıştırmalıklar, film önerileri, hazırlık listesi ve evde yapabileceğin aktiviteleri keşfet.
 - [Pilates Topu Hareketleri: Evde Yapabileceğin 12 Egzersiz](https://chaput.app/rehber/pilates-topu-hareketleri/): Pilates topuyla evde yapabileceğin 12 hareketi, doğru top boyunu ve ilk haftada nelere dikkat edeceğini adım adım anlattık. Yeni başlayanlara uygun.
 - [Pomeranian Boo: Özellikleri, Bakımı ve Fiyatını Belirleyen Şeyler](https://chaput.app/rehber/pomeranian/): Pomeranian ve Pomeranian Boo nedir? Boy, karakter, tüy bakımı, sağlık, apartman yaşamı ve fiyatı neyin belirlediğini sade bir dille anlattık.

@@ -29,6 +29,19 @@ Free, practical guides in Turkish and English on friendship and things to do wit
 - Guides (Turkish, "rehberler"): https://chaput.app/rehber/
 - Guides (English): https://chaput.app/en/guides/
 
+## Size and Knitting Calculators
+
+Free Turkish calculators. Sizes come from the brands' own charts and the EN 13402 standard; knitting results use the maker's own gauge swatch. Nothing typed is sent to a server.
+
+- Bra size calculator (Turkish, "sütyen bedeni hesaplama"): https://chaput.app/sutyen-bedeni-hesaplama/
+- Clothing size calculator with four brands' own charts (Turkish, "beden hesaplama"): https://chaput.app/beden-hesaplama/
+- Which bra for which outfit (Turkish): https://chaput.app/kiyafete-gore-sutyen/
+- Knitting cast-on calculator (Turkish, "kaç ilmek başlamalıyım"): https://chaput.app/orgu-ilmek-hesaplama/
+- Top-down baby vest calculator (Turkish): https://chaput.app/bebek-yelegi-hesaplama/
+- Blanket calculator (Turkish): https://chaput.app/battaniye-hesaplama/
+- Armhole, neckline and sleeve shaping calculator (Turkish): https://chaput.app/kol-yaka-kesimi-hesaplama/
+- Needle and hook sizes by yarn (Turkish, "şiş ve tığ numaraları"): https://chaput.app/sis-tig-numaralari/
+
 ## Friendship Test
 
 A free Turkish “how well do you know me?” quiz maker. You answer 10 questions about yourself, send the link, and see how many each friend got right. No sign-up; the questions and the maker’s name stay in the link, and only a friend’s name and picked answers are stored to show the score.
